@@ -25,8 +25,8 @@ uint32_t IwOkMenuConst(uintptr_t arg1, uintptr_t in_ebx, uint32_t in_edi, uintpt
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = ((struct o_10014ad0_v42 *)g_10668ff8)->f_14;
-    t2 = g_10668ff8;
+    t1 = ((struct o_10014ad0_v42 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_380)))->f_14;
+    t2 = *((uintptr_t *)&g_10668c78.a_0[0].p_380);
     ((struct o_10014ad0_v42 *)t2)->f_258 = (uint8_t)1u;
     if (t1 != 0)
     {
@@ -50,7 +50,7 @@ uint32_t IwOkMenuConst(uintptr_t arg1, uintptr_t in_ebx, uint32_t in_edi, uintpt
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        reg_ecx = g_10668ff8 + 0x24cu;
+        reg_ecx = (*((uintptr_t *)&g_10668c78.a_0[0].p_380)) + 0x24cu;
         ((XI_AT(-12) XiString_Assign_cstr(arg1, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     t4 = (*out_edx);

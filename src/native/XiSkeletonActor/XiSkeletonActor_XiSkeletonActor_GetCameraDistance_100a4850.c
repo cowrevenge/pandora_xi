@@ -4,7 +4,7 @@
 
 void XiSkeletonActor_XiSkeletonActor_GetCameraDistance(struct o_100a4850_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_663));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_663_1));
     return;
 }
 

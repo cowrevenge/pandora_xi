@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e4340 */
 #define XI_TYPED
 #include "gcZoneSysInit_step_gcZoneRecvCallBack2_a_100e4340.h"
-
-/* not converted yet: RecvPacketControl */
-#ifdef XI_JUDGE32
 #include "RecvPacketControl_100fc370.h"
-#define RecvPacketControl(a0, a1, a2) ((uintptr_t)(uint32_t)(RecvPacketControl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
-#else
-extern uintptr_t RecvPacketControl(uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 void gcZoneSysInit_step_gcZoneRecvCallBack2_a(struct o_100e4340_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t reg_edi = 0u;
@@ -71,31 +65,31 @@ L_100e4382:;
 L_100e4385:;
     if (param_1 != 0)
     {
-        param_1->a_2cfe4[6] = 0u;
-        edi = (uintptr_t)(&param_1->a_2cfe4[11]);
+        param_1->f_2cffc = 0u;
+        edi = (uintptr_t)(&param_1->p_2d010);
         eax = 0u;
         ecx = 0x180u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }
         t8 = param_1->f_40db5;
-        param_1->f_2d610 = eax;
+        param_1->f_2d610 = (uint32_t)eax;
         param_1->f_40db5 = (uint8_t)(t8 & 0xfeu);
-        edi = (uintptr_t)(&param_1->f_2d614);
+        edi = (uintptr_t)(&param_1->p_2d614);
         ecx = 9u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }
-        param_1->f_2d678 = eax;
+        param_1->f_2d678 = (uint32_t)eax;
         t9 = param_1->f_40db5;
         param_1->f_40db5 = (uint8_t)(t9 & 0xefu);
-        eax = ((uint32_t)eax & 0xffffff00u) | (t9 & 0xefu);
+        eax = (((uint32_t)eax) & 0xffffff00u) | (t9 & 0xefu);
     }
     reg_edi = in_edi;
     {
@@ -103,8 +97,6 @@ L_100e4385:;
         return;
     }
 }
-
-#undef RecvPacketControl
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcZoneSysInit_step_gcZoneRecvCallBack2_a(a0, a1, a2, a3, a4) gcZoneSysInit_step_gcZoneRecvCallBack2_a((struct o_100e4340_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

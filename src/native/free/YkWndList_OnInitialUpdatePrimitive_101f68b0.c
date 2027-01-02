@@ -15,8 +15,8 @@ void YkWndList_OnInitialUpdatePrimitive(uintptr_t self, uint32_t in_eax, uintptr
     t2 = ((uint32_t)self & 0xffff0000u) | ((struct o_101f68b0_0 *)self)->f_20;
     *out_eax = t1;
     t3 = (XI_AT(-16) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)((struct o_101f68b0_0 *)self)->f_8, t2, t1, in_edx, &pnx_callee_eax, &reg_ecx, out_edx));
-    ((struct o_101f68b0_0 *)self)->f_8->f_86 = (uint8_t)0u;
-    ((struct o_101f68b0_0 *)self)->f_8->f_85 = (uint8_t)0u;
+    ((struct o_101f68b0_0 *)self)->f_8->f_86_1 = (uint8_t)0u;
+    ((struct o_101f68b0_0 *)self)->f_8->f_85_1 = (uint8_t)0u;
     *out_esi = in_esi;
     *out_edx = (uintptr_t)((struct o_101f68b0_0 *)self)->f_0;
     {

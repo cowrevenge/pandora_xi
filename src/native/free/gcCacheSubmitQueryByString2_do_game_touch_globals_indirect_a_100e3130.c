@@ -4,7 +4,7 @@
 #include "FsReadingPages_close_wrapper_100da5c0.h"
 #include "game_touch_globals_indirect_a_100da5b0.h"
 
-uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t self, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t self, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,7 +41,7 @@ uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t 
     L_100e3147:;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = ((XI_AT(-20) FsReadingPages_close_wrapper(edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t4 = ((XI_AT(-24) FsReadingPages_close_wrapper(edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0)
@@ -55,7 +55,7 @@ uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t 
             eax = t4;
             ecx = t5;
             edx = eax;
-            eax = arg2 + (((uint16_t)esi) * 0x10u);
+            eax = (uint32_t)arg2 + (((uint16_t)esi) * 0x10u);
             esi = esi + 1u;
         L_100e3163:;
             t7 = *((uint8_t *)edx);
@@ -82,4 +82,4 @@ uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

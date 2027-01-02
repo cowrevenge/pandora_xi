@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "App_GetGlobalPair_10016560.h"
 
-uint32_t App_GetGlobalPair(struct o_100013c0_t3 *dst1, struct o_100013c0_t3 *dst2)
+uint32_t App_GetGlobalPair(struct o_10004ed0_0 *dst1, struct o_100013c0_t3 *dst2)
 {
     dst1->f_0 = g_10456a60;
     uint32_t result = g_10456c04;
@@ -12,4 +12,4 @@ uint32_t App_GetGlobalPair(struct o_100013c0_t3 *dst1, struct o_100013c0_t3 *dst
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define App_GetGlobalPair(a0, a1) App_GetGlobalPair((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))
+#define App_GetGlobalPair(a0, a1) App_GetGlobalPair((struct o_10004ed0_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))

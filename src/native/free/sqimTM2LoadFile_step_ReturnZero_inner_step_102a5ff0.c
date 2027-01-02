@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqimTM2LoadFile_step_ReturnZero_inner_step_102a5ff0.h"
 
-uint32_t sqimTM2LoadFile_step_ReturnZero_inner_step(struct o_102a5ff0_0 *arg1, uint32_t arg2)
+uintptr_t sqimTM2LoadFile_step_ReturnZero_inner_step(struct o_102a5ff0_0 *arg1, uintptr_t arg2)
 {
     if (arg1->f_13 == 4u)
     {
@@ -12,21 +12,21 @@ uint32_t sqimTM2LoadFile_step_ReturnZero_inner_step(struct o_102a5ff0_0 *arg1, u
     {
         goto L_102a6021;
     }
-    if (((int32_t)(arg2 & 0x1fu)) < 8)
+    if (((int32_t)((uint32_t)arg2 & 0x1fu)) < 8)
     {
         goto L_102a6025;
     }
-    if (((int32_t)(arg2 & 0x1fu)) >= 16)
+    if (((int32_t)((uint32_t)arg2 & 0x1fu)) >= 16)
     {
         goto L_102a6018;
     }
-    return arg2 + 8u;
+    return (uint32_t)arg2 + 8u;
 L_102a6018:;
-    if (((int32_t)(arg2 & 0x1fu)) >= 24)
+    if (((int32_t)((uint32_t)arg2 & 0x1fu)) >= 24)
     {
         goto L_102a6025;
     }
-    return arg2 - 8u;
+    return (uint32_t)arg2 - 8u;
 L_102a6021:;
 L_102a6025:;
     return arg2;
@@ -34,4 +34,4 @@ L_102a6025:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimTM2LoadFile_step_ReturnZero_inner_step(a0, a1) sqimTM2LoadFile_step_ReturnZero_inner_step((struct o_102a5ff0_0 *)(uintptr_t)(a0), (a1))
+#define sqimTM2LoadFile_step_ReturnZero_inner_step(a0, a1) ((uint32_t)(uintptr_t)sqimTM2LoadFile_step_ReturnZero_inner_step((struct o_102a5ff0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

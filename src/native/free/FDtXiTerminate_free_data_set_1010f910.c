@@ -4,20 +4,9 @@
 #include "FDtDataSet_empty_a_1010fed0.h"
 #include "FDtHistPathIter_wraps_free_10110070.h"
 #include "FDtHistPathIter_wraps_free_a_10110000.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: GNHeap_free_filled */
-#ifdef XI_JUDGE32
-#include "GNHeap_free_filled_10108600.h"
-#ifdef XI_STACK
-#define GNHeap_free_filled(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(GNHeap_free_filled)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define GNHeap_free_filled(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(GNHeap_free_filled)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t GNHeap_free_filled(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNHeap_free_filled(sp, ...) (GNHeap_free_filled)(__VA_ARGS__)
-#endif
 void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -46,7 +35,7 @@ void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
@@ -389,7 +378,7 @@ void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_
 E_1010f921:;
     t1 = ((struct o_1010f910_v141 *)ebp)->f_18;
     ((struct o_1010f910_v141 *)ebp)->f_0 = (uintptr_t)c_10332e9c;
-    ((struct o_1006baf0_1 *)t1)->f_8 = 0u;
+    ((struct o_1010f910_v143 *)t1)->f_8 = 0u;
     if (((struct o_1010f910_v141 *)ebp)->f_4 != 0u)
     {
         eax = ((uint32_t)t1 & 0xffffff00u) | ((struct o_1010f910_v141 *)ebp)->f_4;
@@ -397,12 +386,12 @@ E_1010f921:;
     else
     {
     E_1010f935:;
-        if (((struct o_10062900_v301 *)ebp)->f_10 == 0)
+        if (((struct o_10062900_v318 *)ebp)->f_10 == 0)
         {
-            eax = ((struct o_10062900_v301 *)ebp)->f_10;
+            eax = ((struct o_10062900_v318 *)ebp)->f_10;
             goto L_1010f945;
         }
-        eax = ((struct o_10062900_v301 *)ebp)->f_10;
+        eax = ((struct o_10062900_v318 *)ebp)->f_10;
     L_1010f93c:;
     E_1010f93c:;
         ((struct o_1010b790_v108 *)eax)->f_0 = 0u;
@@ -415,28 +404,28 @@ E_1010f921:;
     }
 L_1010f945:;
 E_1010f945:;
-    if (((struct o_1000c050_v5 *)ebp)->f_10 == 0u)
+    if (((struct o_100083d0_v160 *)ebp)->f_10 == 0u)
     {
         edx = in_edx;
     }
     else
     {
-        esi = ((struct o_1000c050_v5 *)ebp)->f_10;
+        esi = ((struct o_100083d0_v160 *)ebp)->f_10;
     E_1010f94e:;
         edx = in_edx;
     L_1010f94f:;
     E_1010f94f:;
-        t2 = ((struct o_1006ae30_v97 *)esi)->f_8;
-        ((struct o_1006ae30_v97 *)esi)->f_8 = 0u;
-        if (((struct o_1006ae30_v97 *)esi)->f_0 == 0u)
+        t2 = ((struct o_1010b790_v114 *)esi)->f_8;
+        ((struct o_1010b790_v114 *)esi)->f_8 = 0u;
+        if (((struct o_1010b790_v114 *)esi)->f_0 == 0u)
         {
             ebx = t2;
-            edi = ((struct o_1006ae30_v97 *)esi)->f_0;
+            edi = ((struct o_1010b790_v114 *)esi)->f_0;
         }
         else
         {
             ebx = t2;
-            edi = ((struct o_1006ae30_v97 *)esi)->f_0;
+            edi = ((struct o_1010b790_v114 *)esi)->f_0;
         E_1010f95f:;
             *out_eax = eax;
             *out_edx = edx;
@@ -455,8 +444,8 @@ E_1010f945:;
             edx = t9;
         }
     E_1010f977:;
-        t10 = ((struct o_1006ae30_v97 *)esi)->f_8;
-        ((struct o_1006ae30_v97 *)esi)->f_0 = 0xefefefefu;
+        t10 = ((struct o_1010b790_v114 *)esi)->f_8;
+        ((struct o_1010b790_v114 *)esi)->f_0 = 0xefefefefu;
         if (t10 == 0u)
         {
             ecx = t10;
@@ -470,7 +459,7 @@ E_1010f945:;
             *out_ebp = ebp;
             *out_eax = eax;
             t11 = (XI_AT(-24) FDtHistPathIter_wraps_free((struct o_10110070_0 *)ecx, 1u, edx, &pnx_callee_eax, out_ecx, out_edx));
-            t12 = (uint32_t)(*out_ecx);
+            t12 = (*out_ecx);
             t13 = (*out_edx);
             eax = t11;
             ecx = t12;
@@ -481,7 +470,7 @@ E_1010f945:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t14 = GNHeap_free_filled(-24, 0x0u, esi, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t14 = (XI_AT(-24) GNHeap_free_filled(0u, esi, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t15 = (*out_edx);
         if (ebx != 0)
@@ -521,10 +510,10 @@ E_1010f99b:;
         edx = t18;
     }
 E_1010f9bf:;
-    ((struct o_1006ae30_v97 *)esi)->f_0 = 0xefefefefu;
-    if (((struct o_1006ae30_v97 *)esi)->f_8 != 0u)
+    ((struct o_1010b790_v114 *)esi)->f_0 = 0xefefefefu;
+    if (((struct o_1010b790_v114 *)esi)->f_8 != 0u)
     {
-        esi = ((struct o_1006ae30_v97 *)esi)->f_8;
+        esi = ((struct o_1010b790_v114 *)esi)->f_8;
     E_1010f9cc:;
         *out_ebx = in_ebx;
         *out_edi = edi;
@@ -537,7 +526,7 @@ E_1010f9bf:;
         *out_edx = t21;
         {
             pnx_callee_eax = (*out_eax);
-            GNHeap_free_filled(-20, 0x0u, (uintptr_t)((struct o_10065bd0_1 *)esi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            (XI_AT(-20) GNHeap_free_filled(0u, (uintptr_t)((struct o_10065bd0_1 *)esi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t22 = (*out_ecx);
         t23 = (*out_edx);
@@ -545,13 +534,13 @@ E_1010f9bf:;
         edx = t23;
     }
 E_1010f9dc:;
-    if ((*((uintptr_t *)edi)) == 0)
+    if (((struct o_10005a40_v6146 *)edi)->f_0 == 0)
     {
-        eax = *((uintptr_t *)edi);
+        eax = ((struct o_10005a40_v6146 *)edi)->f_0;
     }
     else
     {
-        eax = *((uintptr_t *)edi);
+        eax = ((struct o_10005a40_v6146 *)edi)->f_0;
     E_1010f9e2:;
         *out_eax = eax;
         t24 = (XI_AT(-20) operator_delete(eax, &pnx_callee_eax, out_ecx));
@@ -562,10 +551,10 @@ E_1010f9dc:;
         edx = t26;
     }
 E_1010f9eb:;
-    ((struct o_1006ae30_v97 *)edi)->f_0 = 0xefefefefu;
-    if (((struct o_1006ae30_v97 *)edi)->f_8 != 0u)
+    ((struct o_1010b790_v114 *)edi)->f_0 = 0xefefefefu;
+    if (((struct o_1010b790_v114 *)edi)->f_8 != 0u)
     {
-        edi = ((struct o_1006ae30_v97 *)edi)->f_8;
+        edi = ((struct o_1010b790_v114 *)edi)->f_8;
     E_1010f9f8:;
         *out_ebx = in_ebx;
         *out_edi = (uintptr_t)((struct o_10065bd0_1 *)edi);
@@ -578,7 +567,7 @@ E_1010f9eb:;
         *out_edx = t29;
         {
             pnx_callee_eax = (*out_eax);
-            t30 = GNHeap_free_filled(-20, 0x0u, (uintptr_t)((struct o_10065bd0_1 *)edi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t30 = (XI_AT(-20) GNHeap_free_filled(0u, (uintptr_t)((struct o_10065bd0_1 *)edi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t31 = (*out_ecx);
         t32 = (*out_edx);
@@ -604,7 +593,6 @@ E_1010fa1f:;
     return;
 }
 
-#undef GNHeap_free_filled
 #undef l_10
 #undef l_4
 #undef l_8

@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014fc20 */
 #define XI_TYPED
 #include "menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds_1014fc20.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "draw_string_101c9780.h"
 #include "format_hours_minutes_seconds_101c93c0.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 /* not converted yet: draw_string_right */
 #ifdef XI_JUDGE32
 #include "draw_string_right_101c9b50.h"
@@ -65,7 +54,7 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     t1 = ((struct o_1014fc20_0 *)self)->f_24;
     *out_ebx = ((uint32_t)in_ebx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc20_0 *)self)->f_16 + 0x1au));
     *out_eax = t1;
@@ -85,7 +74,7 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     *out_edx = t6;
     {
         l_18.f_0 = 1u;
-        t9 = draw_string_right(-44, 0x0u, (uintptr_t)t5, 0x3f800000u, t4, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t8, t7, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t9 = ((uint32_t)draw_string_right(-44, 0x0u, (uintptr_t)t5, 0x3f800000u, t4, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t8, t7, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t10 = ((void *)(*out_ecx));
     t11 = (*out_edx);
@@ -93,7 +82,7 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     *out_edx = t11;
     t12 = ((struct o_1014fc20_0 *)self)->f_16;
     t13 = ((struct o_1014fc20_0 *)self)->f_14;
-    t14 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0xe7u, (*out_edx), 9u, 0xe7u, &pnx_callee_eax, out_ecx, out_edx);
+    t14 = StringPageDestroyAll(((void *)(*out_ecx)), 0xe7u, (*out_edx), 9u, 0xe7u, &pnx_callee_eax, out_ecx, out_edx);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     t17 = ((uint32_t)self & 0xffff0000u) | ((uint16_t)(t12 + 0x1au));
@@ -106,7 +95,6 @@ void menu_subwindo_OnDrawPrimitive_step_format_hours_minutes_seconds(uintptr_t s
     return;
 }
 
-#undef StringPageDestroyAll
 #undef draw_string_right
 #undef l_18
 #undef l_1c

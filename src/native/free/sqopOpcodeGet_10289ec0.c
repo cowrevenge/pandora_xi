@@ -1,40 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289ec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289ec0 */
+#define XI_TYPED
 #include "sqopOpcodeGet_10289ec0.h"
 
-uint32_t sqopOpcodeGet(uint32_t arg1, uint32_t arg2)
+uint32_t sqopOpcodeGet(struct o_10289ec0_0 *arg1, struct o_10004e90_0 *arg2)
 {
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1)) >= 0)
+    if (((int32_t)arg1->f_0) >= 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1));
+        eax = arg1->f_0;
         goto L_10289ece;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1));
+    eax = arg1->f_0;
     return 0xffffffffu;
-L_10289ece: ;
-    if (arg2 != 0u)
+L_10289ece:;
+    if (arg2 != 0)
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1 + 0xcu))));
-        xi_st32(XI_PTR(unsigned char *, arg2), (uint32_t)(t1));
-        eax = eax * 0xcu + 4u;
-        ecx = arg2 + 4u;
+        t1 = arg1->f_c->a_0[(int32_t)((uint32_t)eax)].f_0;
+        arg2->f_0 = t1;
+        eax = ((uint32_t)eax * 0xcu) + 4u;
+        ecx = (uintptr_t)(&arg2->p_4);
         esi = 2u;
-L_10289ef1: ;
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, arg1 + 0xcu))));
-        xi_st32(XI_PTR(unsigned char *, ecx), (uint32_t)(t2));
+    L_10289ef1:;
+        t2 = *(uint32_t *)&(*(uint8_t *)((unsigned char *)(arg1->f_c) + ((int32_t)((uint32_t)eax))));
+        *((uint32_t *)ecx) = t2;
         if (esi != 1u)
         {
-            eax = eax + 4u;
-            ecx = ecx + 4u;
+            eax = ((uint32_t)eax) + 4u;
+            ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
             esi = esi - 1u;
             goto L_10289ef1;
         }
     }
-    return xi_ld32(XI_PTR(unsigned char *, arg1));
+    return (uint32_t)arg1->f_0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqopOpcodeGet(a0, a1) sqopOpcodeGet((struct o_10289ec0_0 *)(uintptr_t)(a0), (struct o_10004e90_0 *)(uintptr_t)(a1))

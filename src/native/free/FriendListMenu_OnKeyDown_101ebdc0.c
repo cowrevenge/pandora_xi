@@ -19,7 +19,7 @@ uintptr_t FriendListMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     if (((uint16_t)arg1) != 5u)
@@ -44,7 +44,7 @@ uintptr_t FriendListMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax
         pnx_callee_eax = (*out_eax);
         t1 = ((XI_AT(-8) KaMenuAbilityOpenMenu(1u, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
 L_101ebde0:;

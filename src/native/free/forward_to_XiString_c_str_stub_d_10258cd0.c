@@ -7,7 +7,7 @@ uintptr_t forward_to_XiString_c_str_stub_d(struct o_10258820_0 *self, uintptr_t 
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t adjusted_self = 0u;
-    adjusted_self = (uintptr_t)(&self->a_4[0]);
+    adjusted_self = (uintptr_t)(&self->a_0[1]);
     *out_ecx = (uintptr_t)((struct o_10018370_0 *)adjusted_self);
     uintptr_t result = (XiString_c_str((struct o_1018d470_0 *)((struct o_10018370_0 *)adjusted_self), &pnx_callee_eax), pnx_callee_eax);
     *out_edx = (uint32_t)(*out_edx);

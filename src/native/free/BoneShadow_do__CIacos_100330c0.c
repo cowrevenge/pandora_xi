@@ -2,23 +2,23 @@
 #define XI_TYPED
 #include "BoneShadow_do__CIacos_100330c0.h"
 
-uintptr_t BoneShadow_do__CIacos(uint32_t pnx_entry, struct o_100330c0_1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_100330c0_1 *machine_esi, uintptr_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t BoneShadow_do__CIacos(uint32_t pnx_entry, struct o_100330c0_1 *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_100330c0_1 *machine_esi, uintptr_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uint32_t in_c0)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_18;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     double d1;
     double d10;
@@ -240,4 +240,4 @@ E_100331d7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BoneShadow_do__CIacos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a7) BoneShadow_do__CIacos(((a0) == 0x100330fbu ? 1u : (a0) == 0x10033118u ? 2u : (a0) == 0x10033129u ? 3u : (a0) == 0x10033158u ? 4u : (a0) == 0x10033173u ? 5u : (a0) == 0x1003318cu ? 6u : (a0) == 0x10033195u ? 7u : (a0) == 0x100331c9u ? 8u : (a0) == 0x100331d7u ? 9u : 0u), (struct o_100330c0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_100330c0_1 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define BoneShadow_do__CIacos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a7) BoneShadow_do__CIacos(((a0) == 0x100330fbu ? 1u : (a0) == 0x10033118u ? 2u : (a0) == 0x10033129u ? 3u : (a0) == 0x10033158u ? 4u : (a0) == 0x10033173u ? 5u : (a0) == 0x1003318cu ? 6u : (a0) == 0x10033195u ? 7u : (a0) == 0x100331c9u ? 8u : (a0) == 0x100331d7u ? 9u : 0u), (struct o_100330c0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_100330c0_1 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (a17))))

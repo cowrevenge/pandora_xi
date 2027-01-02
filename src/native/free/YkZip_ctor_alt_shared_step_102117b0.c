@@ -7,9 +7,9 @@ uint32_t YkZip_ctor_alt_shared_step(struct o_102117b0_0 *param_1, uintptr_t para
     param_1->f_8 = 0u;
     param_1->f_10 = 0u;
     param_1->f_c = param_3;
-    param_1->f_14 = (uint8_t)0u;
+    param_1->f_14_1 = (uint8_t)0u;
     param_1->f_4 = param_2;
-    param_1->f_15 = (uint8_t)((uint8_t)param_4);
+    param_1->f_15_1 = (uint8_t)((uint8_t)param_4);
     return (uint8_t)param_4;
 }
 

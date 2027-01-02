@@ -1,44 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d6b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d6b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkPost_PhaseRejectWait_1014d6b0.h"
 #include "CTkPost_commonTimeOutCheck_1014d910.h"
 
-void CTkPost_PhaseRejectWait(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CTkPost_PhaseRejectWait(struct o_1014d310_0 *self, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-
-    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u)) & 0x4000000u) == 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_1012f620_v20 *t1;
+    if (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_2c7d0 & 0x4000000u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u));
-        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = ((struct o_10014220_v6 *)g_104dfd98)->f_2c7d0;
+        edx = g_104dfd98;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u));
-        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-        if (xi_ld32(XI_PTR(unsigned char *, edx + 0x2c7c8u)) == 9u)
+        eax = ((struct o_10014220_v6 *)g_104dfd98)->f_2c7d0;
+        edx = g_104dfd98;
+        if (((struct o_10014220_v6 *)edx)->f_2c7c8 == 9u)
         {
-            xi_st32(XI_PTR(unsigned char *, edx + 0x2c7d0u), (uint32_t)(eax & 0xfbffffffu));
-            if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7ccu)) == 2u)
+            ((struct o_10014220_v6 *)edx)->f_2c7d0 = (uint32_t)((uint32_t)eax & 0xfbffffffu);
+            if (((struct o_10014220_v6 *)g_104dfd98)->f_2c7cc == 2u)
             {
-                eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+                eax = g_104dfd98;
             }
             else
             {
-                eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-                t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(0xffffffffu));
-                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(0xffffffffu));
-                xi_st8(XI_PTR(unsigned char *, t1 + 0x5du), (uint8_t)(0u));
-                xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(5u));
+                eax = g_104dfd98;
+                t1 = *(struct o_1012f620_v20 **)((unsigned char *)self + XI_BY(0x8, 0x10));
+                self->a_0[0].f_1c_4 = 0xffffffffu;
+                *(uintptr_t *)((unsigned char *)self + XI_BY(0x18, 0x30)) = 0xffffffffu;
+                t1->f_5d = (uint8_t)0u;
+                self->a_0[0].f_14_4 = 5u;
                 eax = 0xffffffffu;
-                edx = t1;
+                edx = (uintptr_t)t1;
             }
         }
     }
     *out_edx = edx;
-    CTkPost_commonTimeOutCheck(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)));
+    CTkPost_commonTimeOutCheck((struct o_1014d910_0 *)self);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_PhaseRejectWait(a0, a1, a2) CTkPost_PhaseRejectWait((struct o_1014d310_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

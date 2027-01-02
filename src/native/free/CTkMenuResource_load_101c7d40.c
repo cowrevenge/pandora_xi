@@ -17,16 +17,16 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_10001e70_v187 *t10;
+    struct o_10001520_v178 *t10;
     uintptr_t t11;
-    struct o_10001e70_v187 *t12;
+    struct o_10001520_v178 *t12;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10001e70_v187 *t8;
+    struct o_10001520_v178 *t8;
     uint32_t t9;
     switch (pnx_entry)
     {
@@ -107,7 +107,7 @@ void CTkMenuResource_load(uint32_t pnx_entry, struct o_101c7d40_1 *self, uintptr
         {
             pnx_callee_eax = (*out_eax);
             *out_edx = edx;
-            t8 = ((struct o_10001e70_v187 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), &pnx_callee_eax, out_ecx, out_edx)));
+            t8 = ((struct o_10001520_v178 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t7), &pnx_callee_eax, out_ecx, out_edx)));
         }
         self->f_c = t8;
     }
@@ -139,7 +139,7 @@ E_101c7d6e:;
         {
             pnx_callee_eax = (*out_eax);
             *out_edx = edx;
-            t12 = ((struct o_10001e70_v187 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), &pnx_callee_eax, out_ecx, out_edx)));
+            t12 = ((struct o_10001520_v178 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(t11), &pnx_callee_eax, out_ecx, out_edx)));
         }
         self->f_10 = (uint32_t *)t12;
     }

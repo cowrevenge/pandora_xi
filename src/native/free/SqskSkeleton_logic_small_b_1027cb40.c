@@ -109,7 +109,7 @@ E_1027cb40:;
     esi = (uintptr_t)arg1;
 L_1027cb4f:;
 E_1027cb4f:;
-    t1 = ((struct o_10278eb0_v376 *)esi)->f_64;
+    t1 = ((struct o_1027cb40_v26 *)esi)->f_64;
     *out_edx = edx;
     *out_eax = (uintptr_t)XI_CALL_AT(-12, (uintptr_t)arg3, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t2 = ((void *)(*out_ecx));

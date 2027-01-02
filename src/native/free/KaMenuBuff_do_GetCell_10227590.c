@@ -8,7 +8,7 @@
 #include "XiString_Assign_cstr_wrapper_b_10258a80.h"
 #include "forward_to_XiString_Assign_cstr_stub_b_10258c40.h"
 
-uintptr_t KaMenuBuff_do_GetCell(struct o_10076ff0_v2238 *self, struct o_10156e80_0 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uintptr_t KaMenuBuff_do_GetCell(struct o_10076ff0_v2238 *self, struct o_100c0500_v2409 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,7 +22,7 @@ uintptr_t KaMenuBuff_do_GetCell(struct o_10076ff0_v2238 *self, struct o_10156e80
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_101540a0_v174 *t14;
+    struct o_100186c0_v21 *t14;
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
@@ -86,13 +86,13 @@ L_102275c5:;
     t17 = DmsgText_GetCell(0u, self, arg2, 0u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     t18 = (*out_edx);
     *out_edx = t18;
-    (XI_AT(-16) forward_to_XiString_Assign_cstr_stub_b((struct o_101a2660_0 *)arg1, t17, (uintptr_t)arg1, edx, t17, &pnx_callee_ecx));
+    (XI_AT(-16) forward_to_XiString_Assign_cstr_stub_b((struct o_10043f00_0 *)arg1, t17, (uintptr_t)arg1, edx, t17, &pnx_callee_ecx));
     t19 = (*out_edx);
     *out_edx = t19;
     return eax;
 L_102275e2:;
     *out_edx = edx;
-    t14 = ((struct o_101540a0_v174 *)DmsgText_GetCell(0u, self, arg2, 0u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    t14 = ((struct o_100186c0_v21 *)DmsgText_GetCell(0u, self, arg2, 0u, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     t15 = (*out_edx);
     *out_edx = t15;
     ((XI_AT(-24) KaBuffData_do_Assign_cstr((struct o_102588c0_0 *)arg1, 2u, (uintptr_t)t14, 0xffffffffu, edx, &pnx_callee_ecx, out_edx)), 0u);
@@ -131,4 +131,4 @@ L_1022765f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuBuff_do_GetCell(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) KaMenuBuff_do_GetCell((struct o_10076ff0_v2238 *)(uintptr_t)(a0), (struct o_10156e80_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))
+#define KaMenuBuff_do_GetCell(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) KaMenuBuff_do_GetCell((struct o_10076ff0_v2238 *)(uintptr_t)(a0), (struct o_100c0500_v2409 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

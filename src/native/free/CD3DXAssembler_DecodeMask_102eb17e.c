@@ -14,16 +14,16 @@
 extern uintptr_t CD3DXAssembler_Error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CD3DXAssembler_Error(sp, ...) (CD3DXAssembler_Error)(__VA_ARGS__)
 #endif
-uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_ebx, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_esi, uintptr_t in_zf, uintptr_t machine_ebx, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -45,7 +45,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             self = (*out_ecx);
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -58,7 +58,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -72,7 +72,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -86,7 +86,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -100,7 +100,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -114,7 +114,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -128,7 +128,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -142,7 +142,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -156,7 +156,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -170,7 +170,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -184,7 +184,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -198,7 +198,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -211,7 +211,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             ecx = (*out_ecx);
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -225,7 +225,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -239,7 +239,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -253,7 +253,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -267,7 +267,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -281,7 +281,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -295,7 +295,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -309,7 +309,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -323,7 +323,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             self = machine_ebx;
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -336,7 +336,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             ecx = (*out_ecx);
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -349,7 +349,7 @@ uintptr_t CD3DXAssembler_DecodeMask(uint32_t pnx_entry, uintptr_t self, uintptr_
             ecx = (*out_ecx);
             edx = (uintptr_t)((struct o_10004f10_18 *)(*out_edx));
             esi = (uintptr_t)machine_esi;
-            zf = in_zf;
+            zf = (uint32_t)in_zf;
             in_esi = l_c.f_0;
             in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
@@ -482,7 +482,7 @@ E_102eb1ff:;
     *out_ebx = self;
     {
         l_10.f_0 = esi;
-        ((uint32_t)CD3DXAssembler_Error(-28, 0x0u, self, (uintptr_t)(&g_10346784), 0u, 0u, 0u, reg_eax, (uint32_t)(*out_ebp), (*out_ebx), reg_edi, (*out_esi), 0u, 0u, 0u, in_zf, reg_edi, (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, self, (uintptr_t)(&g_10346784)));
+        CD3DXAssembler_Error(-28, 0x0u, self, (uintptr_t)(&g_10346784), 0u, 0u, 0u, reg_eax, (*out_ebp), (*out_ebx), reg_edi, (*out_esi), 0u, 0u, 0u, in_zf, reg_edi, (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, self, (uintptr_t)(&g_10346784));
     }
 E_102eb20b:;
     ((struct o_102eb17e_1 *)self)->f_98 = 1u;
@@ -502,4 +502,4 @@ E_102eb21c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXAssembler_DecodeMask(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXAssembler_DecodeMask(((a0) == 0x102eb192u ? 1u : (a0) == 0x102eb19cu ? 2u : (a0) == 0x102eb19eu ? 3u : (a0) == 0x102eb1a6u ? 4u : (a0) == 0x102eb1a8u ? 5u : (a0) == 0x102eb1adu ? 6u : (a0) == 0x102eb1b0u ? 7u : (a0) == 0x102eb1b5u ? 8u : (a0) == 0x102eb1bau ? 9u : (a0) == 0x102eb1c1u ? 10u : (a0) == 0x102eb1c5u ? 11u : (a0) == 0x102eb1cau ? 12u : (a0) == 0x102eb1d4u ? 13u : (a0) == 0x102eb1d6u ? 14u : (a0) == 0x102eb1e0u ? 15u : (a0) == 0x102eb1e5u ? 16u : (a0) == 0x102eb1e8u ? 17u : (a0) == 0x102eb1ebu ? 18u : (a0) == 0x102eb1f5u ? 19u : (a0) == 0x102eb1ffu ? 20u : (a0) == 0x102eb20bu ? 21u : (a0) == 0x102eb21cu ? 22u : (a0) == 0x102eb221u ? 23u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (struct o_10004f10_18 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define CD3DXAssembler_DecodeMask(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXAssembler_DecodeMask(((a0) == 0x102eb192u ? 1u : (a0) == 0x102eb19cu ? 2u : (a0) == 0x102eb19eu ? 3u : (a0) == 0x102eb1a6u ? 4u : (a0) == 0x102eb1a8u ? 5u : (a0) == 0x102eb1adu ? 6u : (a0) == 0x102eb1b0u ? 7u : (a0) == 0x102eb1b5u ? 8u : (a0) == 0x102eb1bau ? 9u : (a0) == 0x102eb1c1u ? 10u : (a0) == 0x102eb1c5u ? 11u : (a0) == 0x102eb1cau ? 12u : (a0) == 0x102eb1d4u ? 13u : (a0) == 0x102eb1d6u ? 14u : (a0) == 0x102eb1e0u ? 15u : (a0) == 0x102eb1e5u ? 16u : (a0) == 0x102eb1e8u ? 17u : (a0) == 0x102eb1ebu ? 18u : (a0) == 0x102eb1f5u ? 19u : (a0) == 0x102eb1ffu ? 20u : (a0) == 0x102eb20bu ? 21u : (a0) == 0x102eb21cu ? 22u : (a0) == 0x102eb221u ? 23u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10004f10_18 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

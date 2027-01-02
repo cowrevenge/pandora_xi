@@ -1,36 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10077cf0 */
+#define XI_TYPED
 #include "Acter_CopyNameToBuffer_10077cf0.h"
 #include "Acter_ClearCurrentName_10077d70.h"
 
-uint32_t Acter_CopyNameToBuffer(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t Acter_CopyNameToBuffer(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         eax = arg1;
         edx = in_edx;
         goto L_10077d38;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1));
-    XI_GLOBAL(uint32_t, 0x1047d49cu) = (uint32_t)(t1);
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1 + 4u));
-    XI_GLOBAL(uint32_t, 0x1047d4a0u) = (uint32_t)(t2);
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u)) == 0u)
+    t1 = ((struct o_10077cf0_0 *)arg1)->f_0;
+    g_1047d49c = t1;
+    t2 = ((struct o_10077cf0_0 *)arg1)->f_4;
+    g_1047d4a0 = t2;
+    if (g_10480af0.a_0[(int32_t)(((struct o_10077cf0_0 *)arg1)->f_0)] == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u));
+        eax = g_10480af0.a_0[(int32_t)(((struct o_10077cf0_0 *)arg1)->f_0)];
         ecx = t1;
         edx = t2;
         goto L_10077d39;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1)) * 4u));
-    if (xi_ld16(XI_PTR(unsigned char *, eax + 0x210u)) != 0u)
+    eax = g_10480af0.a_0[(int32_t)(((struct o_10077cf0_0 *)arg1)->f_0)];
+    if (((struct o_10077950_v12 *)eax)->f_210 != 0u)
     {
         ecx = eax + 0x214u;
     }
@@ -38,23 +37,26 @@ uint32_t Acter_CopyNameToBuffer(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0
     {
         ecx = eax + 0x7cu;
     }
-    edx = 0x103553e8u;
-L_10077d2e: ;
-    t3 = xi_ld8(XI_PTR(unsigned char *, ecx));
-    xi_st8(XI_PTR(unsigned char *, edx), (uint8_t)((uint8_t)t3));
-    if ((uint8_t)t3 != 0u)
+    edx = (uintptr_t)(&g_103553e8);
+L_10077d2e:;
+    t3 = *((uint8_t *)ecx);
+    *((uint8_t *)edx) = (uint8_t)((uint8_t)t3);
+    if (((uint8_t)t3) != 0u)
     {
-        eax = (eax & 0xffffff00u) | t3;
-        ecx = ecx + 1u;
-        edx = edx + 1u;
+        eax = ((uint32_t)eax & 0xffffff00u) | t3;
+        ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
+        edx = (uintptr_t)(((uint8_t *)edx) + (1));
         goto L_10077d2e;
     }
-    eax = (eax & 0xffffff00u) | t3;
-    edx = edx + 1u;
-L_10077d38: ;
+    eax = ((uint32_t)eax & 0xffffff00u) | t3;
+    edx = (uintptr_t)(((uint8_t *)edx) + (1));
+L_10077d38:;
     *out_edx = edx;
     return eax;
-L_10077d39: ;
+L_10077d39:;
     *out_edx = edx;
     return Acter_ClearCurrentName();
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Acter_CopyNameToBuffer(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Acter_CopyNameToBuffer((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

@@ -12,15 +12,15 @@ uintptr_t FaqWndMainW_FaqWndMainW_mouseMoveCheck(struct o_10218560_0 *self, stru
         goto L_102185ba;
     }
     eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-    if (((struct o_100088f0_v38 *)eax)->f_4e == 0u)
+    if (((struct o_100016c0_v725 *)eax)->f_4e == 0u)
     {
         goto L_102185ba;
     }
-    if (((struct o_100088f0_v38 *)eax)->f_4d == 0u)
+    if (((struct o_100016c0_v725 *)eax)->f_4d == 0u)
     {
         goto L_10218580;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100088f0_v38 *)eax)->f_4d;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100016c0_v725 *)eax)->f_4d;
     if (((uint8_t)eax) == 1u)
     {
         goto L_10218580;
@@ -30,25 +30,25 @@ uintptr_t FaqWndMainW_FaqWndMainW_mouseMoveCheck(struct o_10218560_0 *self, stru
         goto L_102185ba;
     }
 L_10218580:;
-    if (((int32_t)arg1->f_0) < ((int16_t)((uintptr_t)self->f_52)))
+    if (((int32_t)arg1->f_0) < ((int16_t)((uintptr_t)self->a_0[0].f_52_2)))
     {
-        eax = (uint32_t)((int16_t)((uintptr_t)self->f_52));
+        eax = (uint32_t)((int16_t)((uintptr_t)self->a_0[0].f_52_2));
         goto L_102185ba;
     }
-    eax = (uint32_t)((int16_t)((uintptr_t)self->f_52));
+    eax = (uint32_t)((int16_t)((uintptr_t)self->a_0[0].f_52_2));
     edx = arg1->f_0;
-    if (((int32_t)edx) >= ((int32_t)((uint32_t)eax + self->f_5a)))
+    if (((int32_t)edx) >= ((int32_t)((uint32_t)eax + self->a_0[0].f_5a_2)))
     {
         goto L_102185ba;
     }
-    if (((int32_t)arg1->f_4) < ((int16_t)((uintptr_t)self->f_54)))
+    if (((int32_t)arg1->f_4) < ((int16_t)((uintptr_t)self->a_0[0].f_54_2)))
     {
-        eax = (uint32_t)((int16_t)((uintptr_t)self->f_54));
+        eax = (uint32_t)((int16_t)((uintptr_t)self->a_0[0].f_54_2));
         goto L_102185ba;
     }
-    eax = (uint32_t)((int16_t)((uintptr_t)self->f_54));
+    eax = (uint32_t)((int16_t)((uintptr_t)self->a_0[0].f_54_2));
     edx = arg1->f_4;
-    return ((int32_t)edx) < ((int32_t)(((uint32_t)eax) + self->f_5c));
+    return ((int32_t)edx) < ((int32_t)(((uint32_t)eax) + self->a_0[0].f_5c_2));
 L_102185ba:;
     return (uint32_t)eax & 0xffff0000u;
     return eax;

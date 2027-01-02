@@ -435,7 +435,7 @@ E_10103d61:;
     }
 E_10103d7e:;
     *arg2 = (uint8_t)((uint8_t)(edx - 1u));
-    q13 = (uint64_t)cow_mulu(0xc22e4507u, ecx + ((struct o_n18128 *)&g_10364814.a_0[(int32_t)esi])->a_0[(int32_t)edx]);
+    q13 = (uint64_t)cow_mulu(0xc22e4507u, ecx + ((struct o_n22120 *)&g_10364814.a_0[(int32_t)esi])->a_0[(int32_t)edx]);
     *((uint8_t *)arg3) = (uint8_t)((uint8_t)(cow_qhi(q13) >> 0x10u));
     *out_edx = cow_qhi(q13) >> 0x10u;
     return ((uint32_t)arg3 & 0xffffff00u) | 1u;

@@ -3,7 +3,7 @@
 #include "sqPlayOnlineGetFileName_wrapper_101ba460.h"
 #include "sqPlayOnlineGetFileName_101ba390.h"
 
-uint32_t sqPlayOnlineGetFileName_wrapper(uint32_t arg0, uintptr_t arg1, uint32_t ecx, uintptr_t in_df, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_101ba460_8 *arg_0xc, uintptr_t *out_eax)
+uint32_t sqPlayOnlineGetFileName_wrapper(uint32_t arg0, uintptr_t arg1, uint32_t ecx, uintptr_t in_df, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_101ba460_8 *arg_0xc, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -23,4 +23,4 @@ uint32_t sqPlayOnlineGetFileName_wrapper(uint32_t arg0, uintptr_t arg1, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqPlayOnlineGetFileName_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) sqPlayOnlineGetFileName_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_101ba460_8 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define sqPlayOnlineGetFileName_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) sqPlayOnlineGetFileName_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_101ba460_8 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

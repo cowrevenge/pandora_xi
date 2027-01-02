@@ -13,7 +13,7 @@ void gcFriendChrUpdateTimingCheck(uintptr_t in_eax, uintptr_t in_ecx, uintptr_t 
     uintptr_t t1;
     t1 = cow_net_clock_seconds();
     eax = t1;
-    if ((uint32_t)eax >= (((struct o_100e19a0_v0 *)g_104df770)->f_138 + ((struct o_100e19a0_v0 *)g_104df770)->f_13c))
+    if ((uint32_t)eax >= ((uint32_t)((struct o_100e19a0_v0 *)g_104df770)->f_138 + ((struct o_100e19a0_v0 *)g_104df770)->f_13c))
     {
         goto L_100e67b6;
     }

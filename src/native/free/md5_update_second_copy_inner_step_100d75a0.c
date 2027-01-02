@@ -75,16 +75,16 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
     uint32_t t14;
     uint32_t t140;
     uint32_t t141;
-    uint32_t t142;
+    uintptr_t t142;
     uint32_t t143;
     uint32_t t144;
-    uint32_t t145;
+    uintptr_t t145;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
     uint32_t t18;
     uint32_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t20;
     uint32_t t21;
     uint32_t t22;
@@ -176,23 +176,23 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
     l_48.f_0 = in_ebp;
     l_4c.f_0 = in_esi;
     l_50.f_0 = in_edi;
-    t1 = arg1->f_0;
+    t1 = (uint32_t)arg1->f_0;
     t2 = arg1->f_c;
     t3 = arg1->f_4;
     t4 = arg1->f_8;
-    esi = (uintptr_t)((struct o_10001e70_v187 *)arg_0x8);
+    esi = (uintptr_t)((struct o_100d7450_v48 *)arg_0x8);
     edi = (uintptr_t)(&l_40);
     ecx = 0x10u;
     while (ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100d75a0_v11 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    t5 = ((t1 + l_40) + (((~t3) & t2) | (t4 & t3))) - 0x28955b88u;
+    t5 = ((t1 + l_40) + (((~t3) & (uint32_t)t2) | (t4 & t3))) - 0x28955b88u;
     t6 = t3 + ((t5 >> 0x19u) | (t5 << 7u));
-    t7 = ((t2 + l_3c.f_0) + (((~t6) & t4) | (t3 & t6))) - 0x173848aau;
+    t7 = (((uint32_t)t2 + l_3c.f_0) + (((~t6) & t4) | (t3 & t6))) - 0x173848aau;
     t8 = t6 + ((t7 >> 0x14u) | (t7 << 0xcu));
     t9 = ((t4 + l_38.f_0) + (((~t8) & t3) | (t8 & t6))) + 0x242070dbu;
     t10 = t8 + ((t9 >> 0xfu) | (t9 << 0x11u));
@@ -328,13 +328,13 @@ void md5_update_second_copy_inner_step(struct o_100d75a0_0 *arg1, uint32_t in_df
     t139 = ((t127 + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u));
     t140 = ((~t139) | (((((((t138 >> 0x11u) | (t138 << 0xfu)) + ((t135 >> 0x16u) | (t135 << 0xau))) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u)))) ^ ((((((t135 >> 0x16u) | (t135 << 0xau)) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u)));
     t141 = ((t136 + t140) + l_1c.f_0) - 0x14792c6fu;
-    t142 = t139 + arg1->f_0;
+    t142 = t139 + (uint32_t)arg1->f_0;
     arg1->f_0 = t142;
     t143 = ((((((arg1->f_4 + ((t141 << 0x15u) | (t141 >> 0xbu))) + ((t138 >> 0x11u) | (t138 << 0xfu))) + ((t135 >> 0x16u) | (t135 << 0xau))) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u));
     arg1->f_4 = t143;
     t144 = (((((arg1->f_8 + ((t138 >> 0x11u) | (t138 << 0xfu))) + ((t135 >> 0x16u) | (t135 << 0xau))) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u));
     arg1->f_8 = t144;
-    t145 = ((((arg1->f_c + ((t135 >> 0x16u) | (t135 << 0xau))) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u));
+    t145 = (((((uint32_t)arg1->f_c + ((t135 >> 0x16u) | (t135 << 0xau))) + t127) + ((t131 << 0x15u) | (t131 >> 0xbu))) + ((t129 >> 0x11u) | (t129 << 0xfu))) + ((t132 >> 0x1au) | (t132 << 6u));
     arg1->f_c = t145;
     return;
 }

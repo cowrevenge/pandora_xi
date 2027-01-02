@@ -6,8 +6,8 @@ uint32_t D3DX_get_app0(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
@@ -29,8 +29,8 @@ uint32_t D3DX_get_app0(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
@@ -289,18 +289,18 @@ L_102edffe:;
     {
         goto L_102ee07c;
     }
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x73u;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x73u;
     t22 = l_17;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = t22;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = t22;
     t23 = l_16;
     t24 = ((struct o_102edf75_v41 *)esi)->f_0;
-    ((struct o_102ed251_v14 *)t24)->f_1c = t23;
+    ((struct o_102edf75_v105 *)t24)->f_1c = t23;
     l_2c.f_0 = 0xffffffffu;
     l_30.f_0 = (uintptr_t)((struct o_102edf75_v41 *)esi);
     *out_eax = ((struct o_102edf75_v41 *)esi)->f_0;
     *out_edx = edx;
     t25 = ((struct o_102edf75_v41 *)esi)->f_0;
-    t26 = XI_CALL_AT(-48, (uintptr_t)((struct o_102ed251_v14 *)t25)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 0u);
+    t26 = XI_CALL_AT(-48, (uintptr_t)((struct o_102edf75_v105 *)t25)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 0u);
     t27 = (*out_edx);
     eax = t26;
     edx = t27;
@@ -326,16 +326,16 @@ L_102ee0a5:;
     ((struct o_102edf75_v41 *)esi)->f_104 = (uint16_t)((uint16_t)((((uint32_t)edx & 0xffff0000u) | t34) + ((((((((uint32_t)eax | t32) & 0xffff0000u) | t35) << 8u) & 0xffff0000u) | t36) * 0x100u)));
     t37 = (uint16_t)(((((uint32_t)ecx) & 0xffff0000u) | t33) + (((((uint32_t)eax | t32) & 0xffff0000u) | t35) * 0x100u));
     t38 = ((struct o_102edf75_v41 *)esi)->f_0;
-    ((struct o_102ed251_v14 *)t38)->f_18 = t37;
+    ((struct o_102edf75_v105 *)t38)->f_18 = t37;
     t39 = ((struct o_102edf75_v41 *)esi)->f_104;
-    ((struct o_102ed251_v14 *)t38)->f_1c = t39;
+    ((struct o_102edf75_v105 *)t38)->f_1c = t39;
     t40 = ((struct o_102edf75_v41 *)esi)->f_101;
-    ((struct o_102ed251_v14 *)t38)->f_20 = t40;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x56u;
+    ((struct o_102edf75_v105 *)t38)->f_20 = t40;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x56u;
     *out_eax = ((struct o_102edf75_v41 *)esi)->f_0;
     *out_edx = ((uint32_t)edx & 0xffff0000u) | t34;
     t41 = ((struct o_102edf75_v41 *)esi)->f_0;
-    t42 = XI_CALL_AT(-48, (uintptr_t)((struct o_102ed251_v14 *)t41)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t40, (uintptr_t)0u, 0u);
+    t42 = XI_CALL_AT(-48, (uintptr_t)((struct o_102edf75_v105 *)t41)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t40, (uintptr_t)0u, 0u);
     t43 = (uint32_t)(*out_edx);
     if ((l_f | l_10) == 0u)
     {
@@ -344,16 +344,16 @@ L_102ee0a5:;
     else
     {
         edx = t43;
-        ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x59u;
+        ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x59u;
         t44 = l_10;
-        ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = t44;
+        ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = t44;
         t45 = l_f;
         t46 = ((struct o_102edf75_v41 *)esi)->f_0;
-        ((struct o_102ed251_v14 *)t46)->f_1c = t45;
+        ((struct o_102edf75_v105 *)t46)->f_1c = t45;
         l_2c.f_0 = 1u;
         l_30.f_0 = (uintptr_t)((struct o_102edf75_v41 *)esi);
         *out_edx = (uint32_t)edx;
-        XI_CALL_AT(-48, (uintptr_t)((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t46, (uintptr_t)0u, 0u);
+        XI_CALL_AT(-48, (uintptr_t)((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t46, (uintptr_t)0u, 0u);
         t47 = (uint32_t)(*out_edx);
         edx = t47;
     }
@@ -363,7 +363,7 @@ L_102ee0a5:;
         goto L_102ee190;
     }
     eax = l_8;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x57u;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x57u;
     loc_4 = l_4.f_0;
     loc_20 = l_20.f_0;
     loc_24 = l_24.f_0;
@@ -371,13 +371,13 @@ L_102ee0a5:;
     loc_8 = l_8;
 L_102ee16e:;
     t48 = ((struct o_102edf75_v41 *)esi)->f_0;
-    ((struct o_102ed251_v14 *)t48)->f_18 = (uint32_t)eax;
+    ((struct o_102edf75_v105 *)t48)->f_18 = (uint32_t)eax;
     ecx = t48;
 L_102ee186:;
     l_2c.f_0 = 1u;
     l_30.f_0 = (uintptr_t)((struct o_102edf75_v41 *)esi);
     *out_edx = edx;
-    XI_CALL_AT(-48, (uintptr_t)((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
+    XI_CALL_AT(-48, (uintptr_t)((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
     t49 = (*out_edx);
     ecx = 1u;
     edx = t49;
@@ -419,28 +419,28 @@ L_102ee07c:;
     {
         goto L_102ee0a5;
     }
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x58u;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = 1u;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x58u;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = 1u;
     l_2c.f_0 = 1u;
     t28 = l_16;
     t29 = ((struct o_102edf75_v41 *)esi)->f_0;
-    ((struct o_102ed251_v14 *)t29)->f_1c = t28;
+    ((struct o_102edf75_v105 *)t29)->f_1c = t28;
     l_30.f_0 = (uintptr_t)((struct o_102edf75_v41 *)esi);
     *out_eax = 1u;
     *out_edx = t29;
-    t30 = XI_CALL_AT(-48, (uintptr_t)((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_102edf75_v41 *)esi)->f_0, (uintptr_t)0u, 0u);
+    t30 = XI_CALL_AT(-48, (uintptr_t)((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_102edf75_v41 *)esi)->f_0, (uintptr_t)0u, 0u);
     t31 = (*out_edx);
     eax = t30;
     edx = t31;
     loc_2c = 1u;
     goto L_102ee0a3;
 L_102ee15f:;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x4cu;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x4cu;
     eax = loc_8 + 0xeu;
     goto L_102ee16e;
 L_102ee175:;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x4cu;
-    ((struct o_102ed251_v14 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = loc_8;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_14 = 0x4cu;
+    ((struct o_102edf75_v105 *)((struct o_102edf75_v41 *)esi)->f_0)->f_18 = loc_8;
     ecx = loc_8;
     goto L_102ee186;
     return 0u;

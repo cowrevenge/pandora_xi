@@ -38,7 +38,7 @@ uintptr_t menu_roomlist_fn_101d6cd0(struct o_1012e6d0_v172 *self, uint32_t in_ed
         edx = t3;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 2u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 2u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

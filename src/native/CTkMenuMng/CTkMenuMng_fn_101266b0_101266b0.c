@@ -8,7 +8,7 @@ void CTkMenuMng_fn_101266b0(struct o_101266b0_0 *param_1, struct o_101266b0_1 *p
 {
     XI_ENTER
     *out_edi = (uintptr_t)((struct o_101266b0_5 *)(*out_ecx));
-    struct o_10010020_4 *piVar1;
+    struct o_10005a40_v6732 *piVar1;
     struct o_101266b0_v13 *piVar2;
     if (param_2 == 0)
     {
@@ -23,7 +23,7 @@ void CTkMenuMng_fn_101266b0(struct o_101266b0_0 *param_1, struct o_101266b0_1 *p
     }
     piVar2->f_4 = (uintptr_t)piVar1;
     piVar2->f_0 = (uintptr_t)param_2;
-    param_2->f_4 = (struct o_10010020_4 *)piVar2;
+    param_2->f_4 = (struct o_10005a40_v6732 *)piVar2;
     if (piVar1 != 0)
     {
         piVar1->f_0 = (uintptr_t)piVar2;

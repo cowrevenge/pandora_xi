@@ -1,26 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0770 */
 #define XI_TYPED
 #include "recv_0x042_black_edit_100e0770.h"
-
-/* not converted yet: gcInitBlack_do_game_do_FindByNormalizedName_shared_step */
-#ifdef XI_JUDGE32
-#include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
-#define gcInitBlack_do_game_do_FindByNormalizedName_shared_step(a0, a1, a2, a3) (gcInitBlack_do_game_do_FindByNormalizedName_shared_step)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void gcInitBlack_do_game_do_FindByNormalizedName_shared_step(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: game_do_FindByNormalizedName */
-#ifdef XI_JUDGE32
 #include "game_do_FindByNormalizedName_100e0800.h"
-#ifdef XI_STACK
-#define game_do_FindByNormalizedName(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(game_do_FindByNormalizedName)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define game_do_FindByNormalizedName(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(game_do_FindByNormalizedName)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t game_do_FindByNormalizedName(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define game_do_FindByNormalizedName(sp, ...) (game_do_FindByNormalizedName)(__VA_ARGS__)
-#endif
+#include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
+
 uint32_t recv_0x042_black_edit(uint32_t pnx_entry, struct o_100e0770_1 *arg3, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -47,14 +30,14 @@ uint32_t recv_0x042_black_edit(uint32_t pnx_entry, struct o_100e0770_1 *arg3, ui
     {
         case 1:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             in_edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_100e078a;
         case 2:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             in_edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
@@ -67,28 +50,28 @@ uint32_t recv_0x042_black_edit(uint32_t pnx_entry, struct o_100e0770_1 *arg3, ui
             goto E_100e0798;
         case 4:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_100e07a1;
         case 5:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_100e07a4;
         case 6:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_100e07cd;
         case 7:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_100e0770_6 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
@@ -112,7 +95,7 @@ E_100e078a:;
     eax = (uint32_t)eax - 1u;
 E_100e078d:;
     *out_edx = in_edx;
-    ((uint32_t)game_do_FindByNormalizedName(-12, (uintptr_t)(&arg3->p_4), (uintptr_t)(&arg3->p_4), 0u, reg_ebp, reg_ebx, reg_edi, &pnx_callee_eax));
+    (XI_AT(-12) game_do_FindByNormalizedName((uintptr_t)(&arg3->p_4), (uintptr_t)(&arg3->p_4), 0u, reg_ebp, reg_ebx, reg_edi, &pnx_callee_eax));
     t1 = (*out_edx);
     edx = t1;
 L_100e07a1:;
@@ -149,7 +132,7 @@ E_100e0798:;
     *out_edx = (uintptr_t)(&arg3->p_4);
     {
         pnx_callee_eax = reg_eax;
-        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step((uintptr_t)(&arg3->p_4), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (gcInitBlack_do_game_do_FindByNormalizedName_shared_step((struct o_100e0680_0 *)(&arg3->p_4), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
     t2 = (*out_edx);
     edx = t2;
@@ -157,8 +140,6 @@ E_100e0798:;
     return 0u;
 }
 
-#undef gcInitBlack_do_game_do_FindByNormalizedName_shared_step
-#undef game_do_FindByNormalizedName
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

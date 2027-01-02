@@ -13,8 +13,8 @@ uint32_t XiAtelBuff_XiAtelBuff_Idle_inner_step(struct o_1008e3f0_0 *self, double
     struct o_1008e3f0_t3 *t1;
     struct o_1008e3f0_t3 *t3;
     struct o_1008e3f0_t3 *t5;
-    uint32_t t6;
-    uint32_t t8;
+    uintptr_t t6;
+    uintptr_t t8;
     if (((int8_t)self->f_120) >= 0)
     {
         eax = self->f_120;

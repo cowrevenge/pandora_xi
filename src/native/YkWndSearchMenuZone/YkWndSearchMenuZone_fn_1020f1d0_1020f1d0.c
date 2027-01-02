@@ -8,7 +8,7 @@ void YkWndSearchMenuZone_fn_1020f1d0(uint32_t pnx_entry, struct o_1020f1d0_1 *se
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10095900_v517 **reg_eax = 0;
+    struct o_10083430_v363 **reg_eax = 0;
     uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_ecx = (uintptr_t)self;

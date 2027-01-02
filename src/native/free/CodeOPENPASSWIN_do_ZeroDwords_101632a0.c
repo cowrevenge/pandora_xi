@@ -44,7 +44,7 @@ void CodeOPENPASSWIN_do_ZeroDwords(uintptr_t self, uintptr_t in_edi, uintptr_t i
     if (((struct o_101632a0_0 *)self)->f_10 != 0)
     {
         eax = ((struct o_101632a0_0 *)self)->f_10;
-        if (((struct o_10010020_4 *)eax)->f_0 != 0)
+        if (((struct o_10005a40_v6732 *)eax)->f_0 != 0)
         {
             if (eax != 0)
             {
@@ -52,7 +52,7 @@ void CodeOPENPASSWIN_do_ZeroDwords(uintptr_t self, uintptr_t in_edi, uintptr_t i
                 *out_edx = edx;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t3 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10010020_4 *)eax)->f_0, reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    t3 = (XI_AT(-8) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10005a40_v6732 *)eax)->f_0, reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 }
                 t4 = (*out_edx);
                 {

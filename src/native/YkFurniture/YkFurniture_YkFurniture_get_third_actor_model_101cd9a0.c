@@ -18,7 +18,7 @@ void YkFurniture_YkFurniture_get_third_actor_model(struct o_101190f0_0 *param_1,
     }
     eax = g_10480af0.a_0[(uint16_t)((uint32_t)eax)];
     {
-        *out_eax = ((struct o_10077cf0_v12 *)eax)->f_a0;
+        *out_eax = ((struct o_10077950_v12 *)eax)->f_a0;
         return;
     }
 L_101cd9c0:;

@@ -1,72 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10063550 */
+#define XI_TYPED
 #include "YmSpline_ReleaseTable_10063550.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-uint32_t YmSpline_ReleaseTable(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YmSpline_ReleaseTable(struct o_10063550_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    void *t1;
+    uintptr_t t2;
+    void *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    ecx = (uintptr_t)self;
     edx = in_edx;
     ebx = 3u;
-    esi = (uint32_t)(uintptr_t)(self) + 0xcu;
-L_1006355d: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi)) != 0u)
+    esi = (uintptr_t)(&self->a_0[3]);
+L_1006355d:;
+    if ((*((uint32_t *)esi)) != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi));
-        *out_ecx = ecx;
+        eax = *((uint32_t *)esi);
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x14u), eax);
-        t1 = (*out_ecx);
+        YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), eax);
+        t1 = ((void *)(*out_ecx));
         t2 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, esi), (uint32_t)(0u));
-        ecx = t1;
+        *((uint32_t *)esi) = 0u;
+        ecx = (uintptr_t)t1;
         edx = t2;
     }
     if (ebx != 1u)
     {
         ebx = ebx - 1u;
-        esi = esi + 4u;
+        esi = (uintptr_t)(((uint32_t *)esi) + (1));
         goto L_1006355d;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) != 0u)
+    if (self->f_20 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-        *out_ecx = ecx;
+        eax = self->f_20;
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x14u), eax);
-        t3 = (*out_ecx);
+        YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), eax);
+        t3 = ((void *)(*out_ecx));
         t4 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(0u));
-        ecx = t3;
+        self->f_20 = 0u;
+        ecx = (uintptr_t)t3;
         edx = t4;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) == 0u)
+    if (self->f_18 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+        eax = self->f_18;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+        eax = self->f_18;
         *out_eax = eax;
         *out_edx = edx;
-        t5 = YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_sp0_src - 0x14u), eax);
+        t5 = YmFreeMem_prefixed(((void *)(*out_ecx)), (*out_edx), eax);
         t6 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(0u));
+        self->f_18 = 0u;
         eax = t5;
         edx = t6;
     }
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSpline_ReleaseTable(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)YmSpline_ReleaseTable((struct o_10063550_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

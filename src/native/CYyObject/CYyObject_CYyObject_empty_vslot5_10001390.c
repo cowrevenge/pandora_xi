@@ -1,13 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10001390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10001390 */
+#define XI_TYPED
 #include "CYyObject_CYyObject_empty_vslot5_10001390.h"
 
-void CYyObject_CYyObject_empty_vslot5()
+void CYyObject_CYyObject_empty_vslot5(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     return;
-/* COW_LIFTED END */
 }

@@ -8,7 +8,7 @@ void static_init_XiFileBase_ctor_thunk_stub(uintptr_t *out_eax, uintptr_t *out_e
 {
     XI_ENTER
     *out_eax = (XiFileBase_ctor_thunk((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) call_atexit_stub_l((*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) call_atexit_stub_l((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

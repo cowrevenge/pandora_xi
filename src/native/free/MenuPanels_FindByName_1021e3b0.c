@@ -4,29 +4,29 @@
 #include "ResourceIter_FindNext_100745c0.h"
 #include "ResourceIter_Start_10074310.h"
 
-uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, uint32_t arg2, uint32_t in_cf, struct o_10004f10_18 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, uintptr_t arg2, uint32_t in_cf, struct o_10004f10_18 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n17878 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_n21897 *)(uintptr_t)(xi_my + (-28)))
 #else
-    struct o_10010020_4 l_3c;
+    struct o_10005a40_v6732 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_n17878 l_1c;
+    struct o_n21897 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t cf;
@@ -242,19 +242,19 @@ uint32_t MenuPanels_FindByName(uint32_t pnx_entry, struct o_10004f10_18 *arg1, u
     l_2c.f_0 = in_edi;
     l_30.f_0 = 0xffffffffu;
     l_34.f_0 = 0u;
-    l_38.f_0 = arg2;
-    l_3c.f_0 = (uintptr_t)g_1047d128;
+    l_38.f_0 = (uint32_t)arg2;
+    l_3c.f_0 = g_1047d128;
     *out_edx = in_edx;
-    (XI_AT(-64) ResourceIter_Start((uintptr_t)(&l_1c), 0xffffffffu, (uintptr_t)g_1047d128, arg2, 0u, (*out_ebp), (*out_ebx), (*out_esi), &pnx_callee_eax, out_edx));
+    (XI_AT(-64) ResourceIter_Start((uintptr_t)(&l_1c), 0xffffffffu, g_1047d128, arg2, 0u, (*out_ebp), (*out_ebx), (*out_esi), &pnx_callee_eax, out_edx));
     t1 = (*out_ecx);
     t2 = (*out_edx);
-    if (((struct o_10002780_0 *)&l_1c.a_0[5])->f_0 == 0)
+    if ((*(&l_1c.a_0[5])) == 0)
     {
         goto L_1021e422;
     }
     ecx = t1;
     edx = t2;
-    edi = ((struct o_10002780_0 *)&l_1c.a_0[5])->f_0;
+    edi = *(&l_1c.a_0[5]);
 E_1021e3d9:;
 L_1021e3dd:;
 E_1021e3dd:;
@@ -276,14 +276,14 @@ E_1021e3ea:;
         goto L_1021e402;
     }
 E_1021e3ee:;
-    if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+    if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
         goto L_1021e406;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
 E_1021e3f8:;
     if (((uint8_t)ecx) != 0u)
     {
@@ -309,11 +309,11 @@ E_1021e40f:;
     }
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (((struct o_10002780_0 *)&l_1c.a_0[5])->f_0 != 0)
+    if ((*(&l_1c.a_0[5])) != 0)
     {
         ecx = t3;
         edx = t4;
-        edi = ((struct o_10002780_0 *)&l_1c.a_0[5])->f_0;
+        edi = *(&l_1c.a_0[5]);
         goto L_1021e3dd;
     }
 L_1021e422:;
@@ -347,4 +347,4 @@ E_1021e42c:;
 #undef l_3c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10004f10_18 *)(uintptr_t)(a1), (a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define MenuPanels_FindByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a12) MenuPanels_FindByName(((a0) == 0x1021e3d9u ? 1u : (a0) == 0x1021e3ddu ? 2u : (a0) == 0x1021e3e2u ? 3u : (a0) == 0x1021e3eau ? 4u : (a0) == 0x1021e3eeu ? 5u : (a0) == 0x1021e3f8u ? 6u : (a0) == 0x1021e402u ? 7u : (a0) == 0x1021e406u ? 8u : (a0) == 0x1021e40bu ? 9u : (a0) == 0x1021e40fu ? 10u : (a0) == 0x1021e422u ? 11u : (a0) == 0x1021e42cu ? 12u : 0u), (struct o_10004f10_18 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

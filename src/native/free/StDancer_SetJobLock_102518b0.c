@@ -42,7 +42,7 @@ uintptr_t StDancer_SetJobLock(struct o_102518b0_0 *self, uintptr_t arg1, uintptr
                     ecx = 0u;
                 }
                 reg_eax = (uint32_t)arg1 - 1u;
-                t2 = (XI_AT(-16) StAvatar_SetLock((struct o_10250b30_0 *)(&g_10669158), (uint32_t)arg1 - 1u, ecx));
+                t2 = (XI_AT(-16) StAvatar_SetLock((struct o_10250b30_0 *)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0)), (uint32_t)arg1 - 1u, ecx));
                 eax = t2;
             }
         }

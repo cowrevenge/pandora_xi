@@ -9,31 +9,31 @@ void XiSkeletonActor_DeleteAllResp(struct o_100d44f0_0 *self, uintptr_t in_eax, 
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_100d44f0_v12 *t1;
+    uintptr_t t1;
     uintptr_t t2;
-    struct o_100d44f0_t3 *t3;
+    struct o_100013c0_v172 *t3;
     uintptr_t t4;
     uintptr_t t5;
     if (self->f_7e4 != 0)
     {
-        esi = (uintptr_t)self->f_7e4;
+        esi = self->f_7e4;
         eax = in_eax;
         edx = in_edx;
     L_100d44ff:;
         *out_edx = edx;
-        t1 = ((struct o_100d44f0_v3 *)esi)->f_4;
-        ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44f0_v3 *)esi), (struct o_10002780_0 *)(&self->f_7e4), out_edx);
+        t1 = (uintptr_t)((struct o_100d44f0_v3 *)esi)->f_4;
+        ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44f0_v3 *)esi), &self->f_7e4, out_edx);
         t2 = (*out_edx);
         *out_eax = (uintptr_t)((struct o_100d44f0_v3 *)esi)->f_0;
         *out_edx = t2;
         t3 = ((struct o_100d44f0_v3 *)esi)->f_0;
-        t4 = XI_CALL_AT(-12, (uintptr_t)t3->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100d44f0_v3 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t4 = XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t3 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100d44f0_v3 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t5 = (*out_edx);
         if (t1 != 0)
         {
             eax = t4;
             edx = t5;
-            esi = (uintptr_t)t1;
+            esi = t1;
             goto L_100d44ff;
         }
     }

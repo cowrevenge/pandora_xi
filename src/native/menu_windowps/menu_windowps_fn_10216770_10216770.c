@@ -11,14 +11,14 @@ uint32_t menu_windowps_fn_10216770(uint32_t pnx_entry, struct o_10216770_1 *self
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_102e5039_v51 l_c;
     struct o_102e5039_v51 l_8;
@@ -159,7 +159,7 @@ E_10212640:;
     {
         pnx_callee_eax = (*out_eax);
         *out_ecx = (uintptr_t)((struct o_10216770_v34 *)ecx);
-        t14 = (XI_AT(-24) faq_knowledge_base_load(0u, reg_ebp, (uint32_t)(*out_ebx), reg_edi, (*out_edx), (uint32_t)(*out_esi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t14 = (XI_AT(-24) faq_knowledge_base_load(0u, reg_ebp, (uint32_t)(*out_ebx), (uint32_t)reg_edi, (*out_edx), (uint32_t)(*out_esi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t15 = (*out_edx);
     if (((uint8_t)t14) != 0u)
@@ -191,7 +191,7 @@ E_1021273a:;
     E_10212744:;
         *out_eax = eax;
         *out_edx = edx;
-        t18 = (XI_AT(-24) CTkTitle_ClearTitleString_wrapper((struct o_102169e0_0 *)((struct o_10216770_v111 *)ecx), out_ecx, (uint32_t)(*out_eax)));
+        t18 = (uint32_t)(XI_AT(-24) CTkTitle_ClearTitleString_wrapper((struct o_102169e0_0 *)((struct o_10216770_v111 *)ecx), out_ecx, (*out_eax)));
         t19 = (*out_edx);
         if (g_10664530 == 0)
         {

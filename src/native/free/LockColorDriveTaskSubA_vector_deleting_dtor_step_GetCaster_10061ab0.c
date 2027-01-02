@@ -6,14 +6,14 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(struct o_10061ab0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(struct o_10060b10_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10061ab0_t3 *t3;
+    struct o_10057fb0_v32393 *t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -33,10 +33,10 @@ void LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(struct o_10061ab
     {
         edx = t2;
         *out_edx = edx;
-        t3 = ((struct o_10061ab0_t3 *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
+        t3 = ((struct o_10057fb0_v32393 *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
         t4 = (*out_edx);
         *out_edx = t4;
-        XiSkeletonActor_XiSkeletonActor_store_members((struct o_100ce0c0_0 *)t3);
+        XiSkeletonActor_XiSkeletonActor_store_members((struct o_100ce0b0_0 *)t3);
         t5 = 0u;
         t6 = (*out_edx);
         eax = t5;
@@ -55,4 +55,4 @@ void LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(struct o_10061ab
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster((struct o_10061ab0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster((struct o_10060b10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

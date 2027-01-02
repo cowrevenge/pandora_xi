@@ -7,7 +7,7 @@ void gpBazaarGetPriceIncludingTax(uintptr_t param_1, uint32_t param_2, uintptr_t
 {
     *out_eax = param_3;
     uint32_t iVar1;
-    iVar1 = gpBazaarGetTax(in_esi, in_edi, (*out_eax), 0u, in_edi, in_esi, (*out_eax));
+    iVar1 = (uint32_t)gpBazaarGetTax(in_esi, in_edi, (*out_eax), 0u, in_edi, in_esi, (*out_eax));
     *out_eax = (uint32_t)(iVar1 + ((uint32_t)param_1 * param_2));
     return;
 }

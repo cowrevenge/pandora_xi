@@ -7,7 +7,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    uintptr_t l_18;
+    struct o_10005a40_v6146 l_18;
     uint32_t l_c;
     struct x_menu_conf1 *l_8;
     struct o_100013c0_t3 l_4;
@@ -77,7 +77,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
@@ -91,7 +91,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
@@ -105,7 +105,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
@@ -119,7 +119,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
@@ -134,7 +134,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -149,7 +149,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -164,7 +164,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -179,7 +179,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -195,7 +195,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -210,7 +210,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -226,7 +226,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -244,7 +244,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -260,7 +260,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -273,7 +273,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -288,7 +288,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -306,7 +306,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -321,7 +321,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -337,7 +337,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -352,7 +352,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -368,7 +368,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -386,7 +386,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -403,7 +403,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -417,7 +417,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -433,7 +433,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -451,7 +451,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -466,7 +466,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -483,7 +483,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -499,7 +499,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -516,7 +516,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -534,7 +534,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -550,7 +550,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -563,7 +563,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -578,7 +578,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -596,7 +596,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -612,7 +612,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -628,7 +628,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -644,7 +644,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
             *out_edi = l_20.f_0;
@@ -660,7 +660,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -678,7 +678,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -696,7 +696,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -715,7 +715,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -733,7 +733,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -752,7 +752,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -772,7 +772,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -790,7 +790,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -809,7 +809,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -827,7 +827,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -846,7 +846,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -866,7 +866,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -885,7 +885,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -904,7 +904,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -920,7 +920,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -938,7 +938,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -958,7 +958,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -977,7 +977,7 @@ uintptr_t D3DX_png_do_gamma(uint32_t pnx_entry, uintptr_t self, uintptr_t *arg4,
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_c = l_c;
             loc_8 = (uintptr_t)l_8;
             *out_ebp = l_4.f_0;
@@ -1055,9 +1055,9 @@ E_102f0eaa:;
             }
         }
     E_102f112d:;
-        if (((struct o_102f0a24_v287 *)edi)->f_9 != 4u)
+        if (((struct o_102c1a72_v455 *)edi)->f_9 != 4u)
         {
-            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102f0a24_v287 *)edi)->f_9;
+            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102c1a72_v455 *)edi)->f_9;
         E_102f1178:;
             if (((uint8_t)ecx) != 8u)
             {
@@ -1077,7 +1077,7 @@ E_102f0eaa:;
                     L_102f11a4:;
                     E_102f11a4:;
                         t38 = ((struct o_100024f0_v27 *)eax)->f_0;
-                        t39 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_100024f0_v27 *)eax)->f_1 >> (arg5 & 0x1fu))])->a_0[((struct o_100024f0_v27 *)eax)->f_0];
+                        t39 = ((uint16_t *)arg4[(int32_t)(((struct o_100024f0_v27 *)eax)->f_1 >> (arg5 & 0x1fu))])[((struct o_100024f0_v27 *)eax)->f_0];
                         t40 = ((struct o_100024f0_v27 *)eax)->f_1;
                         ((struct o_100024f0_v27 *)eax)->f_0 = (uint8_t)((uint8_t)(t39 >> 8u));
                         ((struct o_100024f0_v27 *)eax)->f_1 = (uint8_t)((uint8_t)t39);
@@ -1169,26 +1169,26 @@ E_102f0eaa:;
                     of = 0u;
                 L_102f100d:;
                 E_102f100d:;
-                    t18 = ((struct o_102c0272_v745 *)eax)->f_0;
-                    t19 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c0272_v745 *)eax)->f_1 >> (arg5 & 0x1fu))])->a_0[((struct o_102c0272_v745 *)eax)->f_0];
-                    ((struct o_102c0272_v745 *)eax)->f_1 = (uint8_t)((uint8_t)t19);
-                    ((struct o_102c0272_v745 *)eax)->f_0 = (uint8_t)((uint8_t)(t19 >> 8u));
-                    t20 = ((struct o_102c0272_v745 *)eax)->f_2;
-                    t21 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c0272_v745 *)eax)->f_3 >> (arg5 & 0x1fu))])->a_0[((struct o_102c0272_v745 *)eax)->f_2];
-                    ((struct o_102c0272_v745 *)eax)->f_3 = (uint8_t)((uint8_t)t21);
-                    ((struct o_102c0272_v745 *)eax)->f_2 = (uint8_t)((uint8_t)(t21 >> 8u));
-                    t22 = ((struct o_102c0272_v745 *)eax)->f_4;
-                    t23 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c0272_v745 *)eax)->f_5 >> (arg5 & 0x1fu))])->a_0[((struct o_102c0272_v745 *)eax)->f_4];
-                    t24 = arg4[(int32_t)(((struct o_102c0272_v745 *)eax)->f_5 >> (arg5 & 0x1fu))];
-                    ((struct o_102c0272_v745 *)eax)->f_4 = (uint8_t)((uint8_t)(t23 >> 8u));
-                    ((struct o_102c0272_v745 *)eax)->f_5 = (uint8_t)((uint8_t)t23);
+                    t18 = ((struct o_102c1700_v673 *)eax)->f_0;
+                    t19 = ((uint16_t *)arg4[(int32_t)(((struct o_102c1700_v673 *)eax)->f_1 >> (arg5 & 0x1fu))])[((struct o_102c1700_v673 *)eax)->f_0];
+                    ((struct o_102c1700_v673 *)eax)->f_1 = (uint8_t)((uint8_t)t19);
+                    ((struct o_102c1700_v673 *)eax)->f_0 = (uint8_t)((uint8_t)(t19 >> 8u));
+                    t20 = ((struct o_102c1700_v673 *)eax)->f_2;
+                    t21 = ((uint16_t *)arg4[(int32_t)(((struct o_102c1700_v673 *)eax)->f_3 >> (arg5 & 0x1fu))])[((struct o_102c1700_v673 *)eax)->f_2];
+                    ((struct o_102c1700_v673 *)eax)->f_3 = (uint8_t)((uint8_t)t21);
+                    ((struct o_102c1700_v673 *)eax)->f_2 = (uint8_t)((uint8_t)(t21 >> 8u));
+                    t22 = ((struct o_102c1700_v673 *)eax)->f_4;
+                    t23 = ((uint16_t *)arg4[(int32_t)(((struct o_102c1700_v673 *)eax)->f_5 >> (arg5 & 0x1fu))])[((struct o_102c1700_v673 *)eax)->f_4];
+                    t24 = arg4[(int32_t)(((struct o_102c1700_v673 *)eax)->f_5 >> (arg5 & 0x1fu))];
+                    ((struct o_102c1700_v673 *)eax)->f_4 = (uint8_t)((uint8_t)(t23 >> 8u));
+                    ((struct o_102c1700_v673 *)eax)->f_5 = (uint8_t)((uint8_t)t23);
                     t25 = arg_0x4;
                     arg_0x4 = (uint32_t)t25 - 1u;
                     if (t25 != 1u)
                     {
                         ecx = (t22 & 0xffff0000u) | t23;
-                        cf = (uintptr_t)((((struct o_102c0272_v745 *)eax) + (1))) < (uintptr_t)(&((struct o_102c0272_v745 *)eax)->f_4);
-                        eax = (uintptr_t)((((struct o_102c0272_v745 *)eax) + (1)));
+                        cf = (uintptr_t)((((struct o_102c1700_v673 *)eax) + (1))) < (uintptr_t)(&((struct o_102c1700_v673 *)eax)->f_4);
+                        eax = (uintptr_t)((((struct o_102c1700_v673 *)eax) + (1)));
                         pf = PARITY((uint8_t)((uint32_t)t25 - 1u));
                         zf = t25 == 1u;
                         sf = ((int32_t)((uint32_t)t25 - 1u)) < 0;
@@ -1209,14 +1209,14 @@ E_102f0eaa:;
                     esi = edx;
                 L_102f0fd8:;
                 E_102f0fd8:;
-                    ((struct o_102c0272_v562 *)ecx)->f_0 = (uint8_t)arg3[((struct o_102c0272_v562 *)ecx)->f_0];
-                    ((struct o_102c0272_v562 *)ecx)->f_1 = (uint8_t)arg3[((struct o_102c0272_v562 *)ecx)->f_1];
-                    t16 = ((struct o_102c0272_v562 *)ecx)->f_2;
-                    t17 = arg3[((struct o_102c0272_v562 *)ecx)->f_2];
-                    ((struct o_102c0272_v562 *)ecx)->f_2 = (uint8_t)((uint8_t)t17);
+                    ((struct o_102a6970_v1572 *)ecx)->f_0 = (uint8_t)arg3[((struct o_102a6970_v1572 *)ecx)->f_0];
+                    ((struct o_102a6970_v1572 *)ecx)->f_1 = (uint8_t)arg3[((struct o_102a6970_v1572 *)ecx)->f_1];
+                    t16 = ((struct o_102a6970_v1572 *)ecx)->f_2;
+                    t17 = arg3[((struct o_102a6970_v1572 *)ecx)->f_2];
+                    ((struct o_102a6970_v1572 *)ecx)->f_2 = (uint8_t)((uint8_t)t17);
                     if (esi != 1u)
                     {
-                        ecx = (uintptr_t)((((struct o_102c0272_v562 *)ecx) + (1)));
+                        ecx = (uintptr_t)((((struct o_102a6970_v1572 *)ecx) + (1)));
                         esi = (uint32_t)esi - 1u;
                         goto L_102f0fd8;
                     }
@@ -1246,10 +1246,10 @@ E_102f0eaa:;
                         of = 0u;
                     L_102f0fa4:;
                     E_102f0fa4:;
-                        t14 = ((struct o_100eb1b0_v3 *)eax)->f_0;
-                        t15 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_100eb1b0_v3 *)eax)->f_1 >> (arg5 & 0x1fu))])->a_0[((struct o_100eb1b0_v3 *)eax)->f_0];
-                        ((struct o_100eb1b0_v3 *)eax)->f_0 = (uint8_t)((uint8_t)(t15 >> 8u));
-                        ((struct o_100eb1b0_v3 *)eax)->f_1 = (uint8_t)((uint8_t)t15);
+                        t14 = ((struct o_1000de20_2 *)eax)->f_0;
+                        t15 = ((uint16_t *)arg4[(int32_t)(((struct o_1000de20_2 *)eax)->f_1 >> (arg5 & 0x1fu))])[((struct o_1000de20_2 *)eax)->f_0];
+                        ((struct o_1000de20_2 *)eax)->f_0 = (uint8_t)((uint8_t)(t15 >> 8u));
+                        ((struct o_1000de20_2 *)eax)->f_1 = (uint8_t)((uint8_t)t15);
                         if (edx != 1u)
                         {
                             ecx = (t14 & 0xffff0000u) | t15;
@@ -1313,15 +1313,15 @@ E_102f0eaa:;
                         L_102f0f1b:;
                         E_102f0f1b:;
                             t4 = ((struct o_102c32b3_v47 *)eax)->f_0;
-                            t5 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_1 >> (arg5 & 0x1fu))])->a_0[((struct o_102c32b3_v47 *)eax)->f_0];
+                            t5 = ((uint16_t *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_1 >> (arg5 & 0x1fu))])[((struct o_102c32b3_v47 *)eax)->f_0];
                             ((struct o_102c32b3_v47 *)eax)->f_1 = (uint8_t)((uint8_t)t5);
                             ((struct o_102c32b3_v47 *)eax)->f_0 = (uint8_t)((uint8_t)(t5 >> 8u));
                             t6 = ((struct o_102c32b3_v47 *)eax)->f_2;
-                            t7 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_3 >> (arg5 & 0x1fu))])->a_0[((struct o_102c32b3_v47 *)eax)->f_2];
+                            t7 = ((uint16_t *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_3 >> (arg5 & 0x1fu))])[((struct o_102c32b3_v47 *)eax)->f_2];
                             ((struct o_102c32b3_v47 *)eax)->f_3 = (uint8_t)((uint8_t)t7);
                             ((struct o_102c32b3_v47 *)eax)->f_2 = (uint8_t)((uint8_t)(t7 >> 8u));
                             t8 = ((struct o_102c32b3_v47 *)eax)->f_4;
-                            t9 = ((struct o_10040220_v766 *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_5 >> (arg5 & 0x1fu))])->a_0[((struct o_102c32b3_v47 *)eax)->f_4];
+                            t9 = ((uint16_t *)arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_5 >> (arg5 & 0x1fu))])[((struct o_102c32b3_v47 *)eax)->f_4];
                             t10 = arg4[(int32_t)(((struct o_102c32b3_v47 *)eax)->f_5 >> (arg5 & 0x1fu))];
                             ((struct o_102c32b3_v47 *)eax)->f_4 = (uint8_t)((uint8_t)(t9 >> 8u));
                             ((struct o_102c32b3_v47 *)eax)->f_5 = (uint8_t)((uint8_t)t9);
@@ -1352,14 +1352,14 @@ E_102f0eaa:;
                             esi = edx;
                         L_102f0ee5:;
                         E_102f0ee5:;
-                            ((struct o_102c1700_v816 *)ecx)->f_0 = (uint8_t)arg3[((struct o_102c1700_v816 *)ecx)->f_0];
-                            ((struct o_102c1700_v816 *)ecx)->f_1 = (uint8_t)arg3[((struct o_102c1700_v816 *)ecx)->f_1];
-                            t2 = ((struct o_102c1700_v816 *)ecx)->f_2;
-                            t3 = arg3[((struct o_102c1700_v816 *)ecx)->f_2];
-                            ((struct o_102c1700_v816 *)ecx)->f_2 = (uint8_t)((uint8_t)t3);
+                            ((struct o_1021e120_v180 *)ecx)->f_0 = (uint8_t)arg3[((struct o_1021e120_v180 *)ecx)->f_0];
+                            ((struct o_1021e120_v180 *)ecx)->f_1 = (uint8_t)arg3[((struct o_1021e120_v180 *)ecx)->f_1];
+                            t2 = ((struct o_1021e120_v180 *)ecx)->f_2;
+                            t3 = arg3[((struct o_1021e120_v180 *)ecx)->f_2];
+                            ((struct o_1021e120_v180 *)ecx)->f_2 = (uint8_t)((uint8_t)t3);
                             if (esi != 1u)
                             {
-                                ecx = (uintptr_t)((((struct o_102c1700_v816 *)ecx) + (1)));
+                                ecx = (uintptr_t)((((struct o_1021e120_v180 *)ecx) + (1)));
                                 esi = (uint32_t)esi - 1u;
                                 goto L_102f0ee5;
                             }

@@ -32,7 +32,7 @@ uint32_t CIwPassMenu_do_SYS_getChrStatus(uint32_t pnx_entry, struct o_10004f10_1
     uint32_t sf;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_100da750_v752 *t3;
+    struct x_menu_conf1 *t3;
     uintptr_t t4;
     uintptr_t t5;
     struct o_10004f10_18 *t6;
@@ -404,7 +404,7 @@ L_1023dac4:;
 E_1023dac4:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = ((struct o_100da750_v752 *)NT_SYS_getChrName(ebp, (*out_eax), out_ecx, out_edx));
+    t3 = ((struct x_menu_conf1 *)NT_SYS_getChrName(ebp, (*out_eax), out_ecx, out_edx));
     t4 = (*out_edx);
     esi = (uintptr_t)t3;
     edi = (uintptr_t)(&g_1034f2b8);
@@ -418,8 +418,8 @@ E_1023dac4:;
     while ((uint32_t)ecx)
     {
         {
-            uint8_t a = ((struct o_10038720_v130 *)esi)->f_0_1;
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t a = *((uint8_t *)esi);
+            uint8_t b = ((struct o_100e3650_v71 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -448,7 +448,7 @@ E_1023dae2:;
     *out_ecx = g_103601bc;
     *out_edx = edx;
     t5 = g_103601bc;
-    t6 = NT_NT_SYS_getWorldName(ebp, (*out_eax), out_ecx, out_edx);
+    t6 = ((struct o_10004f10_18 *)NT_NT_SYS_getWorldName(ebp, (*out_eax), out_ecx, out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = (uintptr_t)t6;
@@ -471,14 +471,14 @@ E_1023daf8:;
         goto L_1023db10;
     }
 E_1023dafc:;
-    if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+    if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
         goto L_1023db14;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
 E_1023db06:;
     if (((uint8_t)ecx) != 0u)
     {

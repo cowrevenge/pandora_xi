@@ -12,7 +12,7 @@ uintptr_t friend_do_ClearBit0Slot(uintptr_t self, struct o_100e6690_1 *arg2, uin
     uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -102,7 +102,7 @@ L_100e671e:;
     *out_eax = t5;
     *out_edx = g_104df770;
     t6 = g_104df770;
-    t7 = friend_do_ClearBit0Slot_inner_step(t5, (struct o_10001e70_v187 *)t4, 0u);
+    t7 = friend_do_ClearBit0Slot_inner_step(t5, (struct o_10001520_v178 *)t4, 0u);
     t8 = (*out_edx);
     t9 = ((uint32_t)t8 & 0xffff0000u) | ((struct o_100e19a0_v0 *)g_104df770)->a_148[(int32_t)((uint32_t)((int8_t)((uint32_t)eax)))];
     *out_edx = t9;

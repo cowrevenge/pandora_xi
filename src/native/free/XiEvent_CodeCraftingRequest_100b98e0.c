@@ -3,15 +3,9 @@
 #include "XiEvent_CodeCraftingRequest_100b98e0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-void XiEvent_CodeCraftingRequest(struct o_100b63a0_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void XiEvent_CodeCraftingRequest(struct o_100b8b80_1 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -76,14 +70,14 @@ void XiEvent_CodeCraftingRequest(struct o_100b63a0_0 *self, uint32_t in_eax, uin
     uintptr_t t8;
     uintptr_t t9;
     t1 = (in_eax & 0xffff0000u) | self->f_256;
-    t2 = self->f_20->a_1[(uint16_t)t1];
+    t2 = ((struct o_100b1fa0_t3 *)self->f_20)->a_1[(uint16_t)t1];
     if (t2 > 5u)
     {
         goto L_100b9b42;
     }
     eax = t1;
     ecx = t2;
-    edx = (uintptr_t)self->f_20;
+    edx = self->f_20;
     switch (ecx)
     {
         case 0:
@@ -104,7 +98,7 @@ void XiEvent_CodeCraftingRequest(struct o_100b63a0_0 *self, uint32_t in_eax, uin
     return;
 L_100b9914:;
     *out_edx = edx;
-    t45 = ((struct o_100b98e0_v17 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx, 0x58u, 0u, 0u));
+    t45 = ((struct o_100b98e0_v17 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx));
     t46 = (*out_edx);
     if (t45 == 0)
     {
@@ -155,7 +149,7 @@ L_100b997c:;
     return;
 L_100b999e:;
     *out_edx = edx;
-    t32 = ((struct o_100b98e0_t32 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx, 0x58u, 0u, 0u));
+    t32 = ((struct o_100b98e0_t32 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx));
     t33 = (*out_edx);
     if (t32 == 0)
     {
@@ -198,7 +192,7 @@ L_100b999e:;
         t40 = ((XI_AT(-20) XiEvent_getwork(8u, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t41 = (*out_edx);
-    ((struct o_100b98e0_t32 *)edi)->f_c = (uint16_t)((uint16_t)t40);
+    ((struct o_100b98e0_t32 *)edi)->f_c_2 = (uint16_t)((uint16_t)t40);
     *out_edx = t41;
     {
         pnx_callee_eax = (*out_eax);
@@ -207,7 +201,7 @@ L_100b999e:;
     }
     t43 = (*out_ecx);
     t44 = (*out_edx);
-    ((struct o_100b98e0_t32 *)edi)->f_e = (uint16_t)((uint16_t)t42);
+    ((struct o_100b98e0_t32 *)edi)->f_e_2 = (uint16_t)((uint16_t)t42);
     enQueSet((struct o_100ddd20_0 *)((struct o_100b98e0_t32 *)edi), 0x14u, 0u, out_edx);
     g_10480a90 = (uint8_t)1u;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 0xcu));
@@ -215,7 +209,7 @@ L_100b999e:;
     return;
 L_100b9a28:;
     *out_edx = edx;
-    t21 = ((struct o_100b98e0_v136 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx, 0x58u, 0u, 0u));
+    t21 = ((struct o_100b98e0_v136 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx));
     t22 = (*out_edx);
     if (t21 == 0)
     {
@@ -268,7 +262,7 @@ L_100b9a46:;
     return;
 L_100b9aa5:;
     *out_edx = edx;
-    t19 = ((struct o_100b98e0_v136 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx, 0x58u, 0u, 0u));
+    t19 = ((struct o_100b98e0_v136 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx));
     t20 = (*out_edx);
     if (t19 == 0)
     {
@@ -281,7 +275,7 @@ L_100b9aa5:;
     goto L_100b9a46;
 L_100b9ac5:;
     *out_edx = edx;
-    t4 = ((struct o_100b98e0_v213 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx, 0x58u, 0u, 0u));
+    t4 = ((struct o_100b98e0_v213 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0x58u, &pnx_callee_eax, out_ecx, out_edx));
     t5 = (*out_edx);
     if (t4 != 0)
     {
@@ -347,7 +341,5 @@ L_100b9b42:;
     return;
 }
 
-#undef gcZoneSendQueSearch
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeCraftingRequest(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiEvent_CodeCraftingRequest((struct o_100b63a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiEvent_CodeCraftingRequest(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiEvent_CodeCraftingRequest((struct o_100b8b80_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

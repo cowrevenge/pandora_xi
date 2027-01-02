@@ -26,7 +26,7 @@ uintptr_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, u
     uint32_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (self->f_0 == 0u)
+    if (self->f_0_1 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
@@ -42,7 +42,7 @@ uintptr_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, u
             edi = (uintptr_t)self->f_208;
             *out_eax = in_eax;
             *out_edx = in_edx;
-            t1 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_10002780_0 *)((struct o_101bb2b0_12 *)edi), eax, out_edx)), 0u);
+            t1 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_101907a0_2 *)((struct o_101bb2b0_12 *)edi), eax, out_edx)), 0u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             *out_edx = t3;
@@ -54,7 +54,7 @@ uintptr_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, u
         *out_edx = edx;
         t5 = ((XI_AT(-20) FsWordCompletion__clearAllData((struct o_101bc720_0 *)self, out_eax, out_edx)), (*out_eax));
         t6 = (*out_edx);
-        self->f_0 = (uint8_t)0u;
+        self->f_0_1 = (uint8_t)0u;
         self->f_224 = 0u;
         self->f_228 = 0u;
         eax = t5;
@@ -65,11 +65,11 @@ uintptr_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, u
         edi = (uintptr_t)self->f_210;
         *out_eax = eax;
         *out_edx = edx;
-        t7 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_10002780_0 *)((struct o_10002760_0 *)edi), eax, out_edx)), 0u);
+        t7 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_101907a0_2 *)((struct o_101c2700_v48 **)edi), eax, out_edx)), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         *out_edx = t9;
-        t10 = (XI_AT(-24) operator_delete((uintptr_t)((struct o_10002760_0 *)edi), out_eax, out_ecx));
+        t10 = (XI_AT(-24) operator_delete((uintptr_t)((struct o_101c2700_v48 **)edi), out_eax, out_ecx));
         t11 = (*out_edx);
         self->f_210 = 0;
         self->f_218 = 0xffffffffu;
@@ -83,10 +83,10 @@ uintptr_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, u
         edi = (uintptr_t)self->f_20c;
         *out_eax = eax;
         *out_edx = edx;
-        t12 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_10002780_0 *)((struct o_10002760_0 *)edi), eax, out_edx)), 0u);
+        t12 = ((XI_AT(-20) FsWordCompletion_free_buffer((struct o_101907a0_2 *)((struct o_101c2700_v48 **)edi), eax, out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
-        t15 = (XI_AT(-24) operator_delete((uintptr_t)((struct o_10002760_0 *)edi), out_eax, out_ecx));
+        t15 = (XI_AT(-24) operator_delete((uintptr_t)((struct o_101c2700_v48 **)edi), out_eax, out_ecx));
         self->f_20c = 0;
         self->f_214 = 0xffffffffu;
         eax = t15;

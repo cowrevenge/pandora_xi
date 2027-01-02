@@ -4,35 +4,35 @@
 #include "CBaseOutputPin_ctor_10262fd0.h"
 #include "CDynamicOutputPin_Initialize_10264280.h"
 
-uintptr_t CDynamicOutputPin_ctor(uint32_t pnx_entry, struct o_102640f0_1 *self, struct o_100013c0_t3 *arg4, struct o_10001e70_v187 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_10010020_4 *in_fs_base, struct o_102640f0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDynamicOutputPin_ctor(uint32_t pnx_entry, struct o_102640f0_1 *self, struct o_100013c0_t3 *arg4, struct o_10001520_v178 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, struct o_102640f0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10078260_v172 *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10008020_v134 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10078260_v172 l_4;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10008020_v134 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -110,7 +110,7 @@ uintptr_t CDynamicOutputPin_ctor(uint32_t pnx_entry, struct o_102640f0_1 *self, 
     self->f_d0 = 0;
     self->f_d4 = 0u;
     self->f_d8 = 0u;
-    self->f_0 = (struct o_1001b230_v8 *)c_10340868;
+    self->f_0 = (struct o_10263010_v4 *)c_10340868;
     self->f_c = (uintptr_t)(&g_10340820);
     self->f_10 = (uintptr_t)c_10340808;
     self->f_a0 = (uintptr_t)c_103407f8;
@@ -151,4 +151,4 @@ E_102641a2:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a12) CDynamicOutputPin_ctor(((a0) == 0x102641a0u ? 1u : (a0) == 0x102641a2u ? 2u : 0u), (struct o_102640f0_1 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (struct o_10001e70_v187 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (struct o_10010020_4 *)(uintptr_t)(a10), (struct o_102640f0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))
+#define CDynamicOutputPin_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a12) CDynamicOutputPin_ctor(((a0) == 0x102641a0u ? 1u : (a0) == 0x102641a2u ? 2u : 0u), (struct o_102640f0_1 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (struct o_10005a40_v6732 *)(uintptr_t)(a10), (struct o_102640f0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

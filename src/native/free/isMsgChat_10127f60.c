@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10127f60 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "isMsgChat_10127f60.h"
 
@@ -7,7 +8,7 @@ uintptr_t isMsgChat(struct o_10127f60_0 *self, uint32_t arg1, uint32_t arg2, uin
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
-    eax = (uintptr_t)(&self->a_0[(int32_t)arg1]);
+    eax = (uintptr_t)(((unsigned char *)self + ((int32_t)arg1) * XI_BY(120, 144)));
     edx = 0u;
 L_10127f74:;
     if ((*((uint32_t *)eax)) == 0u)

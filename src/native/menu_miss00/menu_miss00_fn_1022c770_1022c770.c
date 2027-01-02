@@ -15,7 +15,7 @@ void menu_miss00_fn_1022c770(struct o_1022c770_0 *param_1, uintptr_t param_2, ui
     }
     if (((int32_t)param_2) < 0)
     {
-        menu_miss00_fn_1022c730((struct o_1022c730_0 *)((struct o_1022c770_3 *)(*out_ecx)), param_1->f_30, &pnx_callee_eax);
+        menu_miss00_fn_1022c730((struct o_1022c690_0 *)((struct o_1022c770_3 *)(*out_ecx)), param_1->f_30, &pnx_callee_eax);
         param_2 = pnx_callee_eax;
     }
     *out_eax = (uint32_t)((uint32_t)iVar1 + ((uint32_t)param_2 * 100));

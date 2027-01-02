@@ -1,22 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7da0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d7da0 */
+#define XI_TYPED
 #include "YkWndAuctionItem_wraps_GetCurPos_101d7da0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void YkWndAuctionItem_wraps_GetCurPos(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndAuctionItem_wraps_GetCurPos(struct o_101d7da0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-        iVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, param_1), (*out_eax), param_1, (*out_edx), &pnx_callee_ecx);
-        if ((((xi_ld32(XI_PTR(unsigned char *, param_1) + (2236)) != 0) && (-1 < iVar1)) && (((int16_t)(iVar1) < (int16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2204)))))
-            ) && (iVar1 < 8)) {
-          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (2236)) + 0x48 + iVar1 * 0x54))); return;
-        }
-      }
-      *out_eax = (uint32_t)(0xffffffff); return;
-/* COW_LIFTED END */
+    uintptr_t reg_ecx = (uintptr_t)param_1;
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    uintptr_t eax;
+    struct o_101d7da0_v19 *edx;
+    uint32_t t1;
+    if (param_1->f_8 == 0)
+    {
+        eax = param_1->f_8;
+        goto L_101d7ddf;
+    }
+    eax = param_1->f_8;
+    *out_eax = eax;
+    t1 = (uint32_t)YkWndList_GetCurPos((struct o_101f7100_0 *)param_1, (*out_eax), (uintptr_t)param_1, (*out_edx), &reg_ecx);
+    eax = t1;
+    if (param_1->f_8bc == 0)
+    {
+        goto L_101d7ddf;
+    }
+    edx = param_1->f_8bc;
+    if (((int32_t)((uint32_t)eax)) < 0)
+    {
+        goto L_101d7ddf;
+    }
+    if (((int32_t)((uint32_t)eax)) >= ((int16_t)param_1->f_89c))
+    {
+        goto L_101d7ddf;
+    }
+    if (((int32_t)((uint32_t)eax)) >= 8)
+    {
+        goto L_101d7ddf;
+    }
+    reg_esi = in_esi;
+    {
+        *out_eax = edx->a_48[(int32_t)((uint32_t)eax)].f_0;
+        return;
+    }
+L_101d7ddf:;
+    reg_esi = in_esi;
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndAuctionItem_wraps_GetCurPos(a0, a1, a2) YkWndAuctionItem_wraps_GetCurPos((struct o_101d7da0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

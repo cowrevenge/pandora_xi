@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f3310 */
 #define XI_TYPED
 #include "FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch_100f3310.h"
+#include "FFMsg_MsgOperation_launch_100f31c0.h"
 #include "FFMsg_fn_100f32b0_100f32b0.h"
 
-/* not converted yet: FFMsg_MsgOperation_launch */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_launch_100f31c0.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_launch(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_launch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define FFMsg_MsgOperation_launch(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_launch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t FFMsg_MsgOperation_launch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FFMsg_MsgOperation_launch(sp, ...) (FFMsg_MsgOperation_launch)(__VA_ARGS__)
-#endif
 uintptr_t FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(uint32_t pnx_entry, struct o_100f3310_1 *self, uintptr_t arg1, uint32_t arg2, struct o_100f27e0_2 *arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_100f3310_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -81,7 +70,7 @@ E_100f3310:;
     self->f_c5 = (uint8_t)1u;
     self->f_c6 = (uint8_t)0u;
     *out_eax = arg1;
-    t1 = FFMsg_MsgOperation_launch(-16, (uintptr_t)self, (uintptr_t)arg3, 0u, 0u, in_edx, 0u, out_eax, &pnx_callee_ecx, out_edx);
+    t1 = (XI_AT(-16) FFMsg_MsgOperation_launch((struct o_100f31c0_0 *)self, (struct o_100f31c0_1 *)arg3, 0u, 0u, in_edx, 0u, out_eax, &pnx_callee_ecx, out_edx));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
@@ -117,7 +106,6 @@ E_100f3377:;
     return eax;
 }
 
-#undef FFMsg_MsgOperation_launch
 #undef l_4
 #undef l_8
 

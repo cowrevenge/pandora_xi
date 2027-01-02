@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_MyroomOut_1008aec0.h"
 
-uint32_t XiAtelBuff_MyroomOut(struct o_1008aec0_0 *self, uint32_t arg1)
+uint32_t XiAtelBuff_MyroomOut(struct o_10003890_v365 *self, uint32_t arg1)
 {
     uintptr_t eax;
     uintptr_t t1;
@@ -41,4 +41,4 @@ L_1008aeec:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_MyroomOut(a0, a1) XiAtelBuff_MyroomOut((struct o_1008aec0_0 *)(uintptr_t)(a0), (a1))
+#define XiAtelBuff_MyroomOut(a0, a1) XiAtelBuff_MyroomOut((struct o_10003890_v365 *)(uintptr_t)(a0), (a1))

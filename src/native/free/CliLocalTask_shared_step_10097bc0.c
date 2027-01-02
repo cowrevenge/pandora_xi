@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CliLocalTask_shared_step_10097bc0.h"
 
-uintptr_t CliLocalTask_shared_step(uint32_t pnx_entry, uintptr_t in_eax, struct o_10097bc0_2 *in_ecx, uintptr_t in_edx, uint32_t in_zf, uintptr_t machine_eax, uintptr_t machine_edx)
+uintptr_t CliLocalTask_shared_step(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_edx, uint32_t in_zf, uintptr_t machine_eax, uintptr_t machine_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -13,188 +13,188 @@ uintptr_t CliLocalTask_shared_step(uint32_t pnx_entry, uintptr_t in_eax, struct 
     {
         case 1:
             in_eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097bd0;
         case 2:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097bd7;
         case 3:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097be7;
         case 4:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097bed;
         case 5:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097bfb;
         case 6:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c0a;
         case 7:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c1a;
         case 8:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c1b;
         case 9:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c27;
         case 10:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c28;
         case 11:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c34;
         case 12:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c35;
         case 13:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c41;
         case 14:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c42;
         case 15:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c49;
         case 16:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c4b;
         case 17:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c52;
         case 18:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c55;
         case 19:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c61;
         case 20:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c62;
         case 21:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c6e;
         case 22:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c6f;
         case 23:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c7b;
         case 24:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c7c;
         case 25:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c83;
         case 26:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c8a;
         case 27:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097c96;
         case 28:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             in_edx = machine_edx;
             zf = in_zf;
             goto E_10097c97;
         case 29:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097ca3;
         case 30:
             eax = machine_eax;
-            ecx = (uintptr_t)in_ecx;
+            ecx = in_ecx;
             edx = machine_edx;
             zf = in_zf;
             goto E_10097ca5;
         default:
             break;
     }
-    if (((struct o_10014220_v6 *)g_104dfd98)->f_40d82_2 == 0u)
+    if (((struct o_10014220_v6 *)g_104dfd98)->f_40d82 == 0u)
     {
         ecx = g_104dfd98;
         goto L_10097bd7;
@@ -491,4 +491,4 @@ E_10097ca5:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CliLocalTask_shared_step(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CliLocalTask_shared_step(((a0) == 0x10097bd0u ? 1u : (a0) == 0x10097bd7u ? 2u : (a0) == 0x10097be7u ? 3u : (a0) == 0x10097bedu ? 4u : (a0) == 0x10097bfbu ? 5u : (a0) == 0x10097c0au ? 6u : (a0) == 0x10097c1au ? 7u : (a0) == 0x10097c1bu ? 8u : (a0) == 0x10097c27u ? 9u : (a0) == 0x10097c28u ? 10u : (a0) == 0x10097c34u ? 11u : (a0) == 0x10097c35u ? 12u : (a0) == 0x10097c41u ? 13u : (a0) == 0x10097c42u ? 14u : (a0) == 0x10097c49u ? 15u : (a0) == 0x10097c4bu ? 16u : (a0) == 0x10097c52u ? 17u : (a0) == 0x10097c55u ? 18u : (a0) == 0x10097c61u ? 19u : (a0) == 0x10097c62u ? 20u : (a0) == 0x10097c6eu ? 21u : (a0) == 0x10097c6fu ? 22u : (a0) == 0x10097c7bu ? 23u : (a0) == 0x10097c7cu ? 24u : (a0) == 0x10097c83u ? 25u : (a0) == 0x10097c8au ? 26u : (a0) == 0x10097c96u ? 27u : (a0) == 0x10097c97u ? 28u : (a0) == 0x10097ca3u ? 29u : (a0) == 0x10097ca5u ? 30u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10097bc0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6)))
+#define CliLocalTask_shared_step(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CliLocalTask_shared_step(((a0) == 0x10097bd0u ? 1u : (a0) == 0x10097bd7u ? 2u : (a0) == 0x10097be7u ? 3u : (a0) == 0x10097bedu ? 4u : (a0) == 0x10097bfbu ? 5u : (a0) == 0x10097c0au ? 6u : (a0) == 0x10097c1au ? 7u : (a0) == 0x10097c1bu ? 8u : (a0) == 0x10097c27u ? 9u : (a0) == 0x10097c28u ? 10u : (a0) == 0x10097c34u ? 11u : (a0) == 0x10097c35u ? 12u : (a0) == 0x10097c41u ? 13u : (a0) == 0x10097c42u ? 14u : (a0) == 0x10097c49u ? 15u : (a0) == 0x10097c4bu ? 16u : (a0) == 0x10097c52u ? 17u : (a0) == 0x10097c55u ? 18u : (a0) == 0x10097c61u ? 19u : (a0) == 0x10097c62u ? 20u : (a0) == 0x10097c6eu ? 21u : (a0) == 0x10097c6fu ? 22u : (a0) == 0x10097c7bu ? 23u : (a0) == 0x10097c7cu ? 24u : (a0) == 0x10097c83u ? 25u : (a0) == 0x10097c8au ? 26u : (a0) == 0x10097c96u ? 27u : (a0) == 0x10097c97u ? 28u : (a0) == 0x10097ca3u ? 29u : (a0) == 0x10097ca5u ? 30u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6)))

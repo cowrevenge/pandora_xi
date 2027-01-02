@@ -10,7 +10,7 @@ void YkMyroom_YkMyroom_ReleaseObject38(struct o_101d30b0_0 *param_1, uintptr_t i
         param_1->f_4->f_a0 = 0;
         return;
     }
-    XI_CALL((uintptr_t)(*param_1->f_38)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)(*param_1->f_38) + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
     param_1->f_38 = 0;
     param_1->f_4->f_a0 = 0;
     return;

@@ -3,7 +3,7 @@
 #include "CMoD3bElem_wraps_GetGlobalByte_10002d80.h"
 #include "Acter_GetGlobalByte_10087110.h"
 
-uint32_t CMoD3bElem_wraps_GetGlobalByte(uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CMoD3bElem_wraps_GetGlobalByte(uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t edx;
@@ -29,4 +29,4 @@ L_10002d90:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoD3bElem_wraps_GetGlobalByte(a0, a1, a2, a3, a4, a5, a6) CMoD3bElem_wraps_GetGlobalByte((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CMoD3bElem_wraps_GetGlobalByte(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CMoD3bElem_wraps_GetGlobalByte((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

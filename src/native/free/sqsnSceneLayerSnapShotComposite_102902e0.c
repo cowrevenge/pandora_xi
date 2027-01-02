@@ -8,8 +8,8 @@ uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg
     XI_ENTER
 #ifdef XI_STACK
 #define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
+#define l_10c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
 #define l_104 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct o_100b0a00_v156 *)(uintptr_t)(xi_my + (-256)))
 #define l_fc (*(struct o_100b0a00_v156 *)(uintptr_t)(xi_my + (-252)))
@@ -47,8 +47,8 @@ uint32_t sqsnSceneLayerSnapShotComposite(struct o_102902e0_0 *arg1, uint32_t arg
 #define l_7c ((uint8_t *)(uintptr_t)(xi_my + (-124)))
 #else
     struct o_100013c0_t3 l_110;
-    struct o_10014390_v713 l_10c;
-    struct o_10010020_4 l_108;
+    struct o_10005a40_v6653 l_10c;
+    struct o_10005a40_v6732 l_108;
     struct o_100013c0_t3 l_104;
     struct o_100b0a00_v156 l_100;
     struct o_100b0a00_v156 l_fc;

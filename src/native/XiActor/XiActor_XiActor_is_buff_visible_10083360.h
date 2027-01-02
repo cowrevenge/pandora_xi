@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiActor_XiActor_is_buff_visible(struct o_10083360_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx);
+uintptr_t XiActor_XiActor_is_buff_visible(struct o_10083340_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_XiActor_is_buff_visible(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_XiActor_is_buff_visible((struct o_10083360_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiActor_XiActor_is_buff_visible(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_XiActor_is_buff_visible((struct o_10083340_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

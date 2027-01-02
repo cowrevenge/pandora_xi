@@ -71,13 +71,13 @@ uintptr_t Sq_PrintFloat4Indented(uint32_t pnx_entry, void *self, uintptr_t arg1,
     ecx = t1;
     edx = t2;
 E_1027b4aa:;
-    d3 = (double)((struct o_1027a9f0_2 *)arg1)->f_c;
-    d4 = (double)((struct o_1027a9f0_2 *)arg1)->f_8;
-    d5 = (double)((struct o_1027a9f0_2 *)arg1)->f_4;
+    d3 = (double)((struct o_1005ed30_2 *)arg1)->f_c;
+    d4 = (double)((struct o_1005ed30_2 *)arg1)->f_8;
+    d5 = (double)((struct o_1005ed30_2 *)arg1)->f_4;
     reg_eax = arg1;
     {
-        l_20.f_0 = (uint32_t)cow_dlo((double)((struct o_1027a9f0_2 *)arg1)->f_0);
-        l_1c.f_0 = (uint32_t)cow_dhi((double)((struct o_1027a9f0_2 *)arg1)->f_0);
+        l_20.f_0 = (uint32_t)cow_dlo((double)((struct o_1005ed30_2 *)arg1)->f_0);
+        l_1c.f_0 = (uint32_t)cow_dhi((double)((struct o_1005ed30_2 *)arg1)->f_0);
         l_18.f_0 = (uint32_t)cow_dlo(d5);
         l_14.f_0 = (uint32_t)cow_dhi(d5);
         l_10.f_0 = (uint32_t)cow_dlo(d4);

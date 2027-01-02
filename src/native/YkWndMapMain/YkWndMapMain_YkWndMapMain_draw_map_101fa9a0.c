@@ -5,7 +5,7 @@
 #include "YkWndMapMain_OnDrawPrimitive_101fa9c0.h"
 #include "menu_cnqframe_fn_101eebd0_101eebd0.h"
 
-uint32_t YkWndMapMain_YkWndMapMain_draw_map(uintptr_t self, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_zf, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndMapMain_YkWndMapMain_draw_map(uintptr_t self, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_zf, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -13,7 +13,7 @@ uint32_t YkWndMapMain_YkWndMapMain_draw_map(uintptr_t self, uint32_t in_ebp, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_eax = 0u;
-    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_ecx = self;
     uintptr_t reg_edi = in_edi;
@@ -34,11 +34,8 @@ uint32_t YkWndMapMain_YkWndMapMain_draw_map(uintptr_t self, uint32_t in_ebp, uin
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
-    {
-        (XI_AT(0) YkWndMapMain_CloseImage((struct o_101faaf0_0 *)self, t4, out_edx));
-        return 0u;
-    }
+    return (XI_AT(0) YkWndMapMain_CloseImage((struct o_101faaf0_0 *)self, t4, out_edx));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMapMain_YkWndMapMain_draw_map(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) YkWndMapMain_YkWndMapMain_draw_map((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define YkWndMapMain_YkWndMapMain_draw_map(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) YkWndMapMain_YkWndMapMain_draw_map((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

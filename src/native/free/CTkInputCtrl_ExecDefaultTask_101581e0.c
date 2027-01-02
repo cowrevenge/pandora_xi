@@ -5,32 +5,10 @@
 #include "CTkInputCtrl_FreeNotice_10157660.h"
 #include "CTkInputCtrl_SearchTargetedAtelWork_10157d60.h"
 #include "CTkInputCtrl_SendKeyEvent_10159420.h"
-#include "CTkInputCtrl_fn_101598b0_101598b0.h"
-
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
+#include "CTkInputCtrl_fn_101598b0_101598b0.h"
+#include "XiActorHandle_GetActor_10081550.h"
+
 /* not converted yet: CKaTarget_CheckValidChar */
 #ifdef XI_JUDGE32
 #include "CKaTarget_CheckValidChar_10157c60.h"
@@ -362,7 +340,7 @@ void CTkInputCtrl_ExecDefaultTask(uint32_t pnx_entry, struct o_101581e0_1 *self,
     *out_edx = in_edx;
     {
         l_18.f_0 = 0x3eu;
-        t1 = CTkInputCtrl_fn_10123a70(-28, 1u, in_eax, (*out_ebx), (*out_edx), 0x30u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t1 = (XI_AT(-28) CTkInputCtrl_fn_10123a70(1u, in_eax, (*out_ebx), (*out_edx), 0x30u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -404,7 +382,7 @@ E_1015820d:;
     *out_edx = edx;
     {
         l_18.f_0 = 0x3eu;
-        t7 = CTkInputCtrl_fn_10123a70(-28, 1u, eax, (*out_ebx), (*out_edx), 0x45u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t7 = (XI_AT(-28) CTkInputCtrl_fn_10123a70(1u, eax, (*out_ebx), (*out_edx), 0x45u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -465,7 +443,7 @@ E_10158243:;
 E_10158252:;
     *out_eax = eax;
     *out_edx = edx;
-    t16 = XiActorHandle_GetActor(-12, (uintptr_t)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx);
+    t16 = (XI_AT(-12) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
     t17 = (*out_edx);
     if (t16 == 0)
     {
@@ -496,7 +474,7 @@ E_10158265:;
         {
             eax = g_10480af0.a_0[(int32_t)((uint32_t)eax)];
         E_1015827a:;
-            if (((struct o_1005e540_0 *)eax)->f_a0 == 0u)
+            if (((struct o_1004e8d0_v14810 *)eax)->f_a0 == 0u)
             {
             E_10158282:;
                 self->f_9c = (uint8_t)0u;
@@ -510,10 +488,10 @@ E_1015829a:;
     if (ecx != 0)
     {
     E_1015829e:;
-        if (((struct o_10095e30_4 *)ecx)->f_170 == 1u)
+        if (((struct o_10084370_v0 *)ecx)->f_170 == 1u)
         {
         E_101582a7:;
-            if (((struct o_10079810_v28 *)g_1057876c)->f_c4 == 0)
+            if (((struct o_10020ba0_v258 *)g_1057876c)->f_c4 == 0)
             {
                 ecx = g_1057876c;
             }
@@ -561,8 +539,6 @@ E_101582e1:;
     return;
 }
 
-#undef XiActorHandle_GetActor
-#undef CTkInputCtrl_fn_10123a70
 #undef CKaTarget_CheckValidChar
 #undef l_14
 #undef l_18

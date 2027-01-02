@@ -68,7 +68,7 @@ uint32_t CTkInspect_CTkInspect_EditLine(uint32_t in_edx, uintptr_t *out_edx)
     KmItem_SortSet((struct o_101f4160_2 *)g_10666e68, 0u, 1u);
     t15 = (uint32_t)(*out_edx);
     *out_edx = t15;
-    t16 = KmItem_SortSet((struct o_101f4160_2 *)g_10666e6c, 0u, 1u);
+    t16 = (uint32_t)KmItem_SortSet((struct o_101f4160_2 *)g_10666e6c, 0u, 1u);
     t17 = (uint32_t)(*out_edx);
     *out_edx = t17;
     return t16;

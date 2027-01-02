@@ -5,7 +5,7 @@
 #include "YmGenerater_IsNever_100539e0.h"
 #include "YmGenerater_fn_100493c0_100493c0.h"
 
-uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struct o_100446a0_v333 **arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struct o_n22303 **arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -45,7 +45,7 @@ uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struc
         eax = ((struct o_1018ab60_v2 *)esi)->f_d8;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = YmGenerater_IsNever((struct o_100539e0_0 *)((struct o_1018ab60_v2 *)esi), (*out_edx), out_edx);
+        t1 = YmGenerater_IsNever((struct o_10044ae0_v155 *)((struct o_1018ab60_v2 *)esi), (*out_edx), out_edx);
         t2 = (uint32_t)(*out_edx);
         if (((uint8_t)t1) != 0u)
         {
@@ -60,7 +60,7 @@ uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struc
             *out_edx = (uint32_t)edx;
             {
                 pnx_callee_eax = (*out_eax);
-                t3 = (YmGenerater_fn_100493c0((struct o_100493c0_0 *)((struct o_1018ab60_v2 *)esi), &pnx_callee_eax, out_edx), ((uint8_t *)pnx_callee_eax));
+                t3 = (YmGenerater_fn_100493c0((uintptr_t)((struct o_1018ab60_v2 *)esi), &pnx_callee_eax, out_edx), ((uint8_t *)pnx_callee_eax));
             }
             t4 = (uint32_t)(*out_ecx);
             t5 = (uint32_t)(*out_edx);
@@ -77,7 +77,7 @@ uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struc
             *out_edx = (uint32_t)edx;
             {
                 pnx_callee_eax = (*out_eax);
-                t6 = (YmGenerater_fn_100493c0((struct o_100493c0_0 *)((struct o_1018ab60_v2 *)esi), &pnx_callee_eax, out_edx), pnx_callee_eax);
+                t6 = (YmGenerater_fn_100493c0((uintptr_t)((struct o_1018ab60_v2 *)esi), &pnx_callee_eax, out_edx), pnx_callee_eax);
             }
             t7 = (uint32_t)(*out_ecx);
             t8 = (uint32_t)(*out_edx);
@@ -94,7 +94,7 @@ uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(struc
             *out_edx = (uint32_t)edx;
             {
                 pnx_callee_eax = eax;
-                t9 = ((XI_AT(-12) YmCombineWeather_YmCombineWeather_release_resource((struct o_1018abb0_0 *)((struct o_1018ab60_v2 *)esi), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+                t9 = ((XI_AT(-12) YmCombineWeather_YmCombineWeather_release_resource((struct o_1017de20_v3378 *)((struct o_1018ab60_v2 *)esi), reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
             }
             t10 = (*out_edx);
             eax = t9;
@@ -107,4 +107,4 @@ L_1018aba9:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third((struct o_100446a0_v333 **)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third((struct o_n22303 **)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

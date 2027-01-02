@@ -4,7 +4,7 @@
 #include "YkBuffer_dtor_10211e80.h"
 #include "operator_delete_10311bf0.h"
 
-void YkZipSubA_deleting_dtor(struct o_1001d800_v71 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkZipSubA_deleting_dtor(struct o_10108150_1 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -20,4 +20,4 @@ void YkZipSubA_deleting_dtor(struct o_1001d800_v71 *param_1, uint32_t param_2, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkZipSubA_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YkZipSubA_deleting_dtor((struct o_1001d800_v71 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YkZipSubA_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) YkZipSubA_deleting_dtor((struct o_10108150_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -3,7 +3,7 @@
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_1025cd00.h"
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step_1025cae0.h"
 
-void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cce0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -13,7 +13,7 @@ void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint
     uint32_t t2;
     struct o_1025cd00_t3 *t3;
     uintptr_t t4;
-    self->f_0 = (uintptr_t)c_1033cf58;
+    self->f_0 = (struct o_1016fcd0_v2032 *)c_1033cf58;
     FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step();
     t1 = 0u;
     t2 = (uint32_t)(*out_edx);
@@ -35,9 +35,9 @@ void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint
         ecx = (uintptr_t)self->f_4;
         XI_CALL_AT(-4, (uintptr_t)(*((struct o_1025cd00_t3 **)ecx))->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1025cd00_t3 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
     }
-    self->f_0 = (uintptr_t)c_1033cf88;
+    self->f_0 = (struct o_1016fcd0_v2032 *)c_1033cf88;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FontGlyphCacheSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) (XI_SP(a2) FontGlyphCacheSubA_deleting_dtor_inner_step((struct o_1025cd00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define FontGlyphCacheSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) (XI_SP(a2) FontGlyphCacheSubA_deleting_dtor_inner_step((struct o_1025cce0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

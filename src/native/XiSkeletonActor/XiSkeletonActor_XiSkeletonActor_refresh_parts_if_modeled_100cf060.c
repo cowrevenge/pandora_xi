@@ -1,21 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100cf060 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled_100cf060.h"
 #include "XiSkeletonActor_XiSkeletonActor_refresh_part_visibility_100cf0b0.h"
-
-/* not converted yet: XiSkeletonActor_XiSkeletonActor_release_status_by_tag */
-#ifdef XI_JUDGE32
 #include "XiSkeletonActor_XiSkeletonActor_release_status_by_tag_100cef00.h"
-#ifdef XI_STACK
-#define XiSkeletonActor_XiSkeletonActor_release_status_by_tag(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_release_status_by_tag)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define XiSkeletonActor_XiSkeletonActor_release_status_by_tag(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(XiSkeletonActor_XiSkeletonActor_release_status_by_tag)((struct XiSkeletonActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t XiSkeletonActor_XiSkeletonActor_release_status_by_tag(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define XiSkeletonActor_XiSkeletonActor_release_status_by_tag(sp, ...) (XiSkeletonActor_XiSkeletonActor_release_status_by_tag)(__VA_ARGS__)
-#endif
-uintptr_t XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(struct o_100cf060_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+
+uint32_t XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(struct o_100cf060_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,9 +18,9 @@ uintptr_t XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(struct o_100c
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
-    if (self->f_b2 == 0u)
+    if (self->f_b2_2 == 0u)
     {
         goto L_100cf079;
     }
@@ -41,24 +31,22 @@ uintptr_t XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(struct o_100c
     *out_edx = t2;
     return (t1 & 0xffffff00u) | 1u;
 L_100cf079:;
-    if (((int8_t)self->f_840) >= 0)
+    if (((int8_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x840, 0x1074)))) >= 0)
     {
-        eax = self->f_840;
+        eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x840, 0x1074));
         goto L_100cf088;
     }
-    eax = self->f_840;
+    eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x840, 0x1074));
     return (uint32_t)eax & 0xffffff00u;
 L_100cf088:;
     t3 = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0x80u));
-    self->f_840 = t3;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x840, 0x1074)) = t3;
     *out_edx = arg1;
-    t4 = XiSkeletonActor_XiSkeletonActor_release_status_by_tag(-16, (uintptr_t)self, 0x3f6e6921u, arg1, 0u, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0x3f6e6921u, arg1, 0u);
+    t4 = (uint32_t)(XI_AT(-16) XiSkeletonActor_XiSkeletonActor_release_status_by_tag((struct o_100cef00_0 *)self, 0x3f6e6921u, arg1, 0u, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
 }
 
-#undef XiSkeletonActor_XiSkeletonActor_release_status_by_tag
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled((struct o_100cf060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled((struct o_100cf060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

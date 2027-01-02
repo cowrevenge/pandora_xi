@@ -6,7 +6,7 @@
 void XiDateTime_SetCurrentDateTime(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
-    (Time_Normalize((struct o_10037ef0_v12 *)((struct x_XiDateTime *)(*out_ecx)), in_eax, param_1, (*out_edx), &pnx_callee_edx), 0u);
+    (Time_Normalize((struct o_10005a40_v6732 *)(*out_ecx), in_eax, param_1, (*out_edx), &pnx_callee_edx), 0u);
     return;
 }
 

@@ -23,7 +23,7 @@ L_100f2561:;
     }
     t1 = ((uint32_t)arg1 & 0xffff0000u) | self->f_8;
     *out_eax = (uintptr_t)self;
-    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_b((struct o_100f3430_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)self, t1, (struct o_1000da80_t3 *)arg1, 0u, 0u));
+    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_b((struct o_100f3430_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)self, t1, (struct o_100033c0_v18 *)arg1, 0u, 0u));
     return t2;
     return 0u;
 }

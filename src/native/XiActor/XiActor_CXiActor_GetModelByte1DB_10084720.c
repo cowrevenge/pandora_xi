@@ -9,7 +9,7 @@ void XiActor_CXiActor_GetModelByte1DB(struct o_10084720_0 *param_1, uintptr_t *o
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)param_1->f_70->f_1db;
+    *out_eax = (uint32_t)param_1->f_70->f_1db_1;
     return;
 }
 

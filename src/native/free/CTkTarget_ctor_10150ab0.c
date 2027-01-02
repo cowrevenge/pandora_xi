@@ -1,41 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150ab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10150ab0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkTarget_ctor_10150ab0.h"
 #include "MenuPanels_InitPanelState_10220fd0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void CTkTarget_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkTarget_ctor(struct o_10150ab0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uint32_t in_ebx = 0u;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
     *out_edx = in_edx;
-    t1 = NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1 + 4u));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->a_0[0].f_4_4));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10333360u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0xeu), (uint16_t)(0xffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0xcu), (uint8_t)(1u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x14u), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x16u), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x18u), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x1au), (uint16_t)(0u));
-    MenuPanels_InitPanelState(XI_CAST(unsigned char *, param_1 + 0xa4u), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_esi), 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu));
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10334f78u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1cu), (uint8_t)(0u));
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_e_2 = (uint16_t)0xffffu;
+    *(struct o_1012bf60_v5 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)) = 0;
+    param_1->a_0[0].f_c_1 = (uint8_t)1u;
+    param_1->a_0[0].f_14_2 = (uint16_t)0u;
+    param_1->a_0[0].f_16_2 = (uint16_t)0u;
+    param_1->a_0[0].f_18_2 = (uint16_t)0u;
+    param_1->a_0[0].f_1a_2 = (uint16_t)0u;
+    (XI_AT(-12) MenuPanels_InitPanelState((struct o_10220fd0_0 *)(&param_1->a_9c[2]), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_esi), 0u, 0u, 0u, 0u));
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10334f78;
+    param_1->a_0[0].f_1c_1 = (uint8_t)0u;
     reg_ebx = in_ebx;
     *out_esi = in_esi;
-    { *out_eax = param_1; return; }
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTarget_ctor(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CTkTarget_ctor((struct o_10150ab0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

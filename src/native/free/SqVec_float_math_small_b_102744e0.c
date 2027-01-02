@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_float_math_small_b_102744e0.h"
 
-uintptr_t SqVec_float_math_small_b(struct o_10026f50_0 *arg1)
+uintptr_t SqVec_float_math_small_b(struct o_10021280_v129 *arg1)
 {
     double d1;
     double d2;
@@ -14,4 +14,4 @@ uintptr_t SqVec_float_math_small_b(struct o_10026f50_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_float_math_small_b(a0) ((uint32_t)(uintptr_t)SqVec_float_math_small_b((struct o_10026f50_0 *)(uintptr_t)(a0)))
+#define SqVec_float_math_small_b(a0) ((uint32_t)(uintptr_t)SqVec_float_math_small_b((struct o_10021280_v129 *)(uintptr_t)(a0)))

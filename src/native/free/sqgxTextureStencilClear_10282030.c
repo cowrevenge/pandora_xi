@@ -8,8 +8,8 @@ uintptr_t sqgxTextureStencilClear(uint32_t param_1, uintptr_t in_eax, uintptr_t 
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    reg_eax = *(&g_10669158.f_2c4);
-    t1 = *(&g_10669158.f_2c4);
+    reg_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
+    t1 = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     t2 = XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)t1)))->f_90, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 7u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)4u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)param_1);
     eax = t2;
     return eax;

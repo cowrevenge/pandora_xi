@@ -12,7 +12,7 @@ void CYyTexMng_ctor_alt(struct o_1003aa90_0 *self)
     if (t1 != 0)
     {
         ecx = t1;
-        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)(*ecx) + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         self->f_8 = 0;
     }
     return;

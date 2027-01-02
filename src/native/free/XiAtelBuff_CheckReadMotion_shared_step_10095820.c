@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_CheckReadMotion_shared_step_10095820.h"
 
-uintptr_t XiAtelBuff_CheckReadMotion_shared_step(struct o_10095680_0 *self, uintptr_t arg1)
+uintptr_t XiAtelBuff_CheckReadMotion_shared_step(struct o_10084350_v0 *self, uintptr_t arg1)
 {
     uintptr_t eax;
     if (arg1 != 0xffu)
@@ -28,4 +28,4 @@ L_10095840:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_CheckReadMotion_shared_step(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_CheckReadMotion_shared_step((struct o_10095680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define XiAtelBuff_CheckReadMotion_shared_step(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_CheckReadMotion_shared_step((struct o_10084350_v0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

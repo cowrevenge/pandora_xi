@@ -6,12 +6,12 @@ uintptr_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_1003e640_0 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1005e290_0 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_1003e640_0 *l_4;
+    struct o_1005e290_0 *l_4;
 #endif
-    struct o_1003e640_0 **local = &l_4;
-    l_4 = (struct o_1003e640_0 *)((struct o_10004f10_18 *)(*out_ecx));
+    struct o_1005e290_0 **local = &l_4;
+    l_4 = (struct o_1005e290_0 *)((struct o_10004f10_18 *)(*out_ecx));
     uintptr_t callee_eax = XI_CALL_AT(-4, (uintptr_t)c_100e47a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)local);
     if (((uint8_t)callee_eax) == 0u)
     {
@@ -24,7 +24,7 @@ uintptr_t Acter_CheckIdAgainstBlockBits(uintptr_t arg, uintptr_t edx_after_call,
         *out_edx = edx_after_call;
         return (uint32_t)eax & 0xFFFFFF00u;
     }
-    struct o_1003e640_0 *ecx = l_4;
+    struct o_1005e290_0 *ecx = l_4;
     eax = (uint32_t)eax & (0xFFFFu);
     uint32_t edx = ((uint32_t)edx_after_call & 0xFFFFFF00u) | ((uint32_t)ecx->f_1);
     uint8_t cl = g_1035b950[(int32_t)((uint32_t)eax)];

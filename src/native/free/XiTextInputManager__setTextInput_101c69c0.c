@@ -27,7 +27,7 @@ void XiTextInputManager__setTextInput(uint32_t pnx_entry, struct o_101c69c0_1 *s
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t eax;
     uintptr_t edx;
@@ -62,7 +62,7 @@ void XiTextInputManager__setTextInput(uint32_t pnx_entry, struct o_101c69c0_1 *s
     uint32_t t3;
     uint32_t t30;
     uint32_t t31;
-    struct o_100446a0_v233 *t32;
+    struct o_10005a40_v7194 *t32;
     uintptr_t t33;
     uintptr_t t34;
     uint32_t t35;

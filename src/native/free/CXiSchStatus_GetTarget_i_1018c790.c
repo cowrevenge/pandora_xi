@@ -3,13 +3,13 @@
 #include "CXiSchStatus_GetTarget_i_1018c790.h"
 #include "CXiMainToCalc_ctor_1018c760.h"
 
-uintptr_t CXiSchStatus_GetTarget_i(uintptr_t self, struct o_10085b50_v39 *arg1)
+uintptr_t CXiSchStatus_GetTarget_i(uintptr_t self, struct o_10085b50_0 *arg1)
 {
     uintptr_t reg_eax = 0u;
     uintptr_t reg_ecx = self;
     uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edx;
+    uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
@@ -30,7 +30,7 @@ L_1018c79e:;
     else
     {
         ecx = ((struct o_1018c790_0 *)self)->f_3_1;
-        edx = ((struct o_1018c790_v1 *)eax)->f_20;
+        edx = (uint32_t)((struct o_1018c790_v1 *)eax)->f_20;
         esi = (ecx * 0x34u) + (uint32_t)((struct o_1018c790_v1 *)eax)->f_20;
         ecx = ecx * 0xdu;
     }
@@ -58,4 +58,4 @@ L_1018c7ed:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSchStatus_GetTarget_i(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetTarget_i((uintptr_t)(uintptr_t)(a0), (struct o_10085b50_v39 *)(uintptr_t)(a1)))
+#define CXiSchStatus_GetTarget_i(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetTarget_i((uintptr_t)(uintptr_t)(a0), (struct o_10085b50_0 *)(uintptr_t)(a1)))

@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "numeric_grouping_fix_103226b8.h"
 
-void numeric_grouping_fix(uint32_t pnx_entry, struct o_10064440_0 *arg1, uint32_t in_eax, struct o_10004f10_18 *in_ecx, uint32_t in_edx, uintptr_t machine_eax, uint32_t machine_edx, uintptr_t *out_esi)
+uintptr_t numeric_grouping_fix(uint32_t pnx_entry, struct o_10067de0_1 *arg1, uintptr_t in_eax, struct o_10004f10_18 *in_ecx, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t machine_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     switch (pnx_entry)
@@ -84,10 +84,13 @@ void numeric_grouping_fix(uint32_t pnx_entry, struct o_10064440_0 *arg1, uint32_
         default:
             break;
     }
-E_103226b8:;
-    if (arg1->f_0 != 0u)
+    if (arg1->f_0 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | arg1->f_0;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->f_0;
+    }
+    else
+    {
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->f_0;
     E_103226c2:;
         ecx = (uintptr_t)arg1;
         edx = in_edx;
@@ -110,15 +113,16 @@ E_103226b8:;
         ecx = (uint32_t)ecx + 1u;
     L_103226d0:;
     E_103226d0:;
-        if (((struct o_10064440_0 *)ecx)->f_0 != 0u)
+        if (((struct o_10067de0_1 *)ecx)->f_0 != 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10064440_0 *)ecx)->f_0;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10067de0_1 *)ecx)->f_0;
             goto L_103226c3;
         }
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10067de0_1 *)ecx)->f_0;
     E_103226d6:;
     }
 E_103226d7:;
-    return;
+    return eax;
 L_103226d8:;
 E_103226d8:;
     if (((uint8_t)eax) != 0x3bu)
@@ -126,7 +130,7 @@ E_103226d8:;
         goto L_103226cf;
     }
 E_103226dc:;
-    eax = (uintptr_t)((struct o_10064440_0 *)ecx);
+    eax = (uintptr_t)((struct o_10067de0_1 *)ecx);
 L_103226de:;
 E_103226de:;
     t1 = ((struct o_10004f10_v370 *)eax)[1].f_0;
@@ -135,14 +139,15 @@ E_103226de:;
     if (((uint8_t)t2) != 0u)
     {
         eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
-        edx = (edx & 0xffffff00u) | t1;
+        edx = ((uint32_t)edx & 0xffffff00u) | t1;
         goto L_103226de;
     }
     eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
-    edx = (edx & 0xffffff00u) | t1;
+    edx = ((uint32_t)edx & 0xffffff00u) | t1;
 E_103226ed:;
     goto L_103226d0;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define numeric_grouping_fix(a0, a1, a2, a3, a4, a5, a6, a7, a8) numeric_grouping_fix(((a0) == 0x103226c2u ? 1u : (a0) == 0x103226c3u ? 2u : (a0) == 0x103226c7u ? 3u : (a0) == 0x103226cbu ? 4u : (a0) == 0x103226cfu ? 5u : (a0) == 0x103226d0u ? 6u : (a0) == 0x103226d6u ? 7u : (a0) == 0x103226d7u ? 8u : (a0) == 0x103226d8u ? 9u : (a0) == 0x103226dcu ? 10u : (a0) == 0x103226deu ? 11u : (a0) == 0x103226edu ? 12u : 0u), (struct o_10064440_0 *)(uintptr_t)(a1), (a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8))
+#define numeric_grouping_fix(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)numeric_grouping_fix(((a0) == 0x103226c2u ? 1u : (a0) == 0x103226c3u ? 2u : (a0) == 0x103226c7u ? 3u : (a0) == 0x103226cbu ? 4u : (a0) == 0x103226cfu ? 5u : (a0) == 0x103226d0u ? 6u : (a0) == 0x103226d6u ? 7u : (a0) == 0x103226d7u ? 8u : (a0) == 0x103226d8u ? 9u : (a0) == 0x103226dcu ? 10u : (a0) == 0x103226deu ? 11u : (a0) == 0x103226edu ? 12u : 0u), (struct o_10067de0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8)))

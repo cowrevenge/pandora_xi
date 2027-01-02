@@ -227,7 +227,7 @@ E_100b3d12:;
     return 0xffffffffu;
 L_100b3d18:;
 E_100b3d18:;
-    if ((((struct o_10087480_v148 *)ecx)->f_120 >> 7u) & 1u)
+    if ((((struct o_10084a80_v2 *)ecx)->f_120 >> 7u) & 1u)
     {
         goto L_100b3d2c;
     }
@@ -237,12 +237,12 @@ E_100b3d26:;
     return 0xffffffffu;
 L_100b3d2c:;
 E_100b3d2c:;
-    if ((((struct o_10087480_v148 *)eax)->f_120 >> 7u) & 1u)
+    if ((((struct o_10084a80_v2 *)eax)->f_120 >> 7u) & 1u)
     {
-        eax = ((struct o_10087480_v148 *)eax)->f_120 >> 7u;
+        eax = ((struct o_10084a80_v2 *)eax)->f_120 >> 7u;
         goto L_100b3d3f;
     }
-    eax = ((struct o_10087480_v148 *)eax)->f_120 >> 7u;
+    eax = ((struct o_10084a80_v2 *)eax)->f_120 >> 7u;
 E_100b3d39:;
     *out_esi = in_esi;
     *out_edi = in_edi;

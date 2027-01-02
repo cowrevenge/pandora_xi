@@ -24,7 +24,7 @@ void CApp_ctor(uint32_t pnx_entry, struct o_100013c0_1 *self, uint32_t in_ebx, u
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebp = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -278,7 +278,7 @@ void CApp_ctor(uint32_t pnx_entry, struct o_100013c0_1 *self, uint32_t in_ebx, u
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = ((XI_AT(-12) Camera_ReleaseAll(g_104568fc, reg_ebp, (*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        t1 = ((XI_AT(-12) Camera_ReleaseAll(g_104568fc, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     t2 = (*out_edx);
     if (g_104568fc == 0)
@@ -359,7 +359,7 @@ E_10001406:;
         edx = t17;
     }
 E_10001427:;
-    if (self->f_4 != 0u)
+    if (self->f_4 != 0)
     {
         eax = self->f_4;
     E_1000142f:;
@@ -371,7 +371,7 @@ E_10001427:;
         edx = t19;
     }
 E_1000143b:;
-    if (self->f_8 != 0u)
+    if (self->f_8 != 0)
     {
         eax = self->f_8;
     E_10001442:;
@@ -383,7 +383,7 @@ E_1000143b:;
         edx = t21;
     }
 E_1000144e:;
-    if (self->f_c == 0u)
+    if (self->f_c == 0)
     {
         eax = self->f_c;
     }
@@ -409,7 +409,7 @@ E_10001461:;
     E_1000146b:;
         *out_edx = (uintptr_t)(*((struct o_100013c0_v172 **)ecx));
         t24 = *((struct o_100013c0_v172 **)ecx);
-        XI_CALL_AT(-8, (uintptr_t)t24->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v172 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t24 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v172 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         g_104566e8 = 0u;

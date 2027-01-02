@@ -19,9 +19,9 @@ uintptr_t ReqEventInfo(uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -54,17 +54,17 @@ uintptr_t ReqEventInfo(uintptr_t *out_edx)
     else
     {
         eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
-        if (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u)
+        if (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u)
         {
-            if (((struct o_10077cf0_v12 *)eax)->f_a0 != 0)
+            if (((struct o_10077950_v12 *)eax)->f_a0 != 0)
             {
-                ecx = ((struct o_10077cf0_v12 *)eax)->f_a0;
+                ecx = ((struct o_10077950_v12 *)eax)->f_a0;
                 t1 = (uintptr_t)(&g_1035cee0.a_0[(int32_t)g_1048990c]);
                 reg_eax = eax;
                 *out_edx = t1;
-                t2 = ((struct o_10077cf0_v12 *)eax)->f_16c;
-                t3 = ((struct o_10077cf0_v12 *)eax)->f_170;
-                t4 = XiActor_IsLockedStatus((struct o_10056ef0_1 *)ecx, (*out_edx), out_edx);
+                t2 = ((struct o_10077950_v12 *)eax)->f_16c;
+                t3 = ((struct o_10077950_v12 *)eax)->f_170;
+                t4 = (uint32_t)XiActor_IsLockedStatus((struct o_10057010_2 *)ecx, (*out_edx), out_edx);
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;

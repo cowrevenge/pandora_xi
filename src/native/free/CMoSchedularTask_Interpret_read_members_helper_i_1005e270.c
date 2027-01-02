@@ -2,11 +2,13 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_read_members_helper_i_1005e270.h"
 
-void CMoSchedularTask_Interpret_read_members_helper_i(struct o_100057d0_v234 *param_1, struct o_100013c0_t3 *param_2)
+uintptr_t CMoSchedularTask_Interpret_read_members_helper_i(struct o_1005e230_0 *param_1, uintptr_t *param_2)
 {
-    param_2->f_0 = param_1->f_c;
-    return;
+    uintptr_t t1;
+    t1 = param_1->a_0[0].f_c_4;
+    *param_2 = t1;
+    return (uintptr_t)param_2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_read_members_helper_i(a0, a1) CMoSchedularTask_Interpret_read_members_helper_i((struct o_100057d0_v234 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))
+#define CMoSchedularTask_Interpret_read_members_helper_i(a0, a1) ((uint32_t)(uintptr_t)CMoSchedularTask_Interpret_read_members_helper_i((struct o_1005e230_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

@@ -16,10 +16,10 @@ uint32_t ChimeTask_OnMove(uint32_t pnx_entry, struct o_100381d0_1 *self, uintptr
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_4;
 #endif
     double d3;
     double d4;
@@ -29,7 +29,7 @@ uint32_t ChimeTask_OnMove(uint32_t pnx_entry, struct o_100381d0_1 *self, uintptr
     uint32_t edx;
     double loc_4_f;
     uintptr_t t1;
-    struct o_100013c0_v172 *t10;
+    struct o_10037730_v6 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
@@ -37,8 +37,8 @@ uint32_t ChimeTask_OnMove(uint32_t pnx_entry, struct o_100381d0_1 *self, uintptr
     uint32_t t15;
     uint32_t t2;
     uintptr_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
     switch (pnx_entry)
     {
@@ -139,7 +139,7 @@ E_100381f8:;
     *out_ecx = t6;
     *out_edx = edx;
     t7 = CYySoundElem_IsHandleInFrameList(t6, (*out_eax));
-    t8 = (uint32_t)(*out_ecx);
+    t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     if (((uint8_t)t7) == 0u)
     {
@@ -161,7 +161,7 @@ E_10038211:;
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t10 = self->f_0;
-    t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t11 = XI_CALL_AT(-8, (uintptr_t)t10->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;
@@ -182,9 +182,9 @@ E_1003821f:;
         eax = t13;
         edx = t14;
     E_1003822c:;
-        if (self->f_3c == 0u)
+        if (self->f_3c_1 == 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | self->f_3c;
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_3c_1;
         }
         else
         {

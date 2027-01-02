@@ -35,7 +35,6 @@ uintptr_t YkWndBazarMessage_MessEditCallBack(uint32_t pnx_entry, uint32_t arg1, 
         default:
             break;
     }
-E_101dd080:;
     if (arg1 == 0u)
     {
         goto L_101dd09d;
@@ -58,7 +57,7 @@ E_101dd08f:;
     *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
     t1 = *arg3;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)0u);
+    t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)6u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
@@ -67,7 +66,7 @@ E_101dd09d:;
     *out_eax = arg1;
     *out_edx = (uintptr_t)(*arg3);
     t4 = *arg3;
-    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)0u);
+    t5 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t4 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)0x11u, (uintptr_t)0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

@@ -3,20 +3,20 @@
 #include "CDispParams_ctor_10268a00.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uintptr_t CDispParams_ctor(uint32_t pnx_entry, struct o_10268a00_1 *self, struct o_100013c0_t3 *arg3, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uintptr_t machine_edi, struct o_10268a00_1 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDispParams_ctor(uint32_t pnx_entry, struct o_10268a00_1 *self, struct o_10004ed0_0 *arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_10268a00_1 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_10268a00_1 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_14;
-    struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_10268a00_1 *l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -32,7 +32,7 @@ uintptr_t CDispParams_ctor(uint32_t pnx_entry, struct o_10268a00_1 *self, struct
     uintptr_t *t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_1000be50_v51 **t14;
+    struct o_1000d400_0 **t14;
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
@@ -679,7 +679,7 @@ E_10268af5:;
                 arg3->f_0 = 0x8007000eu;
             }
         E_10268b71:;
-            t25 = *((uintptr_t *)ebp);
+            t25 = ((struct o_10005a40_v6146 *)ebp)->f_0;
             t26 = arg_0x8;
             ((struct o_10028cd0_v279 *)ebx)->f_8 = t25;
             edx = t25;
@@ -691,11 +691,11 @@ E_10268af5:;
             esi = (uint16_t)t18;
             edi = t18;
         E_10268b2b:;
-            ((struct o_10065320_v1675 *)eax)->f_0 = (uint16_t)((uint16_t)edi);
-            ((struct o_10028cd0_v279 *)ebx)->f_8 = (uintptr_t)(&((struct o_10065320_v1675 *)eax)->p_2);
-            t21 = *((uintptr_t *)ebp);
+            ((struct o_1002ce20_v823 *)eax)->f_0_2 = (uint16_t)((uint16_t)edi);
+            ((struct o_10028cd0_v279 *)ebx)->f_8 = (uintptr_t)(((unsigned char *)((struct o_1002ce20_v823 *)eax) + 2));
+            t21 = ((struct o_10005a40_v6146 *)ebp)->f_0;
             esi = t21;
-            edi = (uintptr_t)(&((struct o_10065320_v1675 *)eax)->p_2);
+            edi = (uintptr_t)(((unsigned char *)((struct o_1002ce20_v823 *)eax) + 2));
             ecx = ((uint32_t)esi * 2u) >> 2u;
             while ((uint32_t)ecx)
             {
@@ -712,7 +712,7 @@ E_10268af5:;
                 edi = (uint32_t)edi + (in_df ? (-1) : 1u);
                 ecx--;
             }
-            t22 = *((uintptr_t *)ebp);
+            t22 = ((struct o_10005a40_v6146 *)ebp)->f_0;
             t23 = arg_0x8;
             ((struct o_10028cd0_v279 *)ebx)->f_8 = t22;
             edx = t22;
@@ -725,7 +725,7 @@ E_10268af5:;
     E_10268afc:;
         t16 = arg_0x8;
         ((struct o_10028cd0_v279 *)ebx)->f_8 = eax;
-        t17 = *((uintptr_t *)ebp);
+        t17 = ((struct o_10005a40_v6146 *)ebp)->f_0;
         ((struct o_10028cd0_v279 *)ebx)->f_8 = t17;
         edx = t17;
         edi = t16;
@@ -733,7 +733,7 @@ E_10268af5:;
     goto L_10268b9b;
 L_10268b81:;
 E_10268b81:;
-    t14 = *((struct o_1000be50_v51 ***)ebp);
+    t14 = *((struct o_1000d400_0 ***)ebp);
     ((struct o_10028cd0_v279 *)ebx)->f_8 = (uintptr_t)t14;
     *out_edx = edx;
     XI_CALL_AT(-20, (uintptr_t)(*t14)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)(*t14), (uintptr_t)0u, 1u, (uintptr_t)t14);
@@ -746,7 +746,7 @@ E_10268b8f:;
     ((struct o_10028cd0_v279 *)ebx)->f_8 = (uintptr_t)t11;
     *out_edx = *t11;
     t12 = *t11;
-    XI_CALL_AT(-20, (uintptr_t)((struct o_1000be50_v51 *)t12)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t11);
+    XI_CALL_AT(-20, (uintptr_t)((struct o_1000d400_0 *)t12)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t11);
     t13 = (*out_edx);
     edx = t13;
     goto L_10268b9b;
@@ -769,4 +769,4 @@ E_10268bbe:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDispParams_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) CDispParams_ctor(((a0) == 0x10268a20u ? 1u : (a0) == 0x10268a32u ? 2u : (a0) == 0x10268a41u ? 3u : (a0) == 0x10268a4fu ? 4u : (a0) == 0x10268a5eu ? 5u : (a0) == 0x10268a72u ? 6u : (a0) == 0x10268a91u ? 7u : (a0) == 0x10268a98u ? 8u : (a0) == 0x10268aa3u ? 9u : (a0) == 0x10268aaeu ? 10u : (a0) == 0x10268abbu ? 11u : (a0) == 0x10268ac8u ? 12u : (a0) == 0x10268ad3u ? 13u : (a0) == 0x10268ae4u ? 14u : (a0) == 0x10268af5u ? 15u : (a0) == 0x10268afcu ? 16u : (a0) == 0x10268b0eu ? 17u : (a0) == 0x10268b2bu ? 18u : (a0) == 0x10268b58u ? 19u : (a0) == 0x10268b6bu ? 20u : (a0) == 0x10268b71u ? 21u : (a0) == 0x10268b81u ? 22u : (a0) == 0x10268b8fu ? 23u : (a0) == 0x10268b9bu ? 24u : (a0) == 0x10268bb2u ? 25u : (a0) == 0x10268bbcu ? 26u : (a0) == 0x10268bbeu ? 27u : 0u), (struct o_10268a00_1 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (struct o_10268a00_1 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define CDispParams_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) CDispParams_ctor(((a0) == 0x10268a20u ? 1u : (a0) == 0x10268a32u ? 2u : (a0) == 0x10268a41u ? 3u : (a0) == 0x10268a4fu ? 4u : (a0) == 0x10268a5eu ? 5u : (a0) == 0x10268a72u ? 6u : (a0) == 0x10268a91u ? 7u : (a0) == 0x10268a98u ? 8u : (a0) == 0x10268aa3u ? 9u : (a0) == 0x10268aaeu ? 10u : (a0) == 0x10268abbu ? 11u : (a0) == 0x10268ac8u ? 12u : (a0) == 0x10268ad3u ? 13u : (a0) == 0x10268ae4u ? 14u : (a0) == 0x10268af5u ? 15u : (a0) == 0x10268afcu ? 16u : (a0) == 0x10268b0eu ? 17u : (a0) == 0x10268b2bu ? 18u : (a0) == 0x10268b58u ? 19u : (a0) == 0x10268b6bu ? 20u : (a0) == 0x10268b71u ? 21u : (a0) == 0x10268b81u ? 22u : (a0) == 0x10268b8fu ? 23u : (a0) == 0x10268b9bu ? 24u : (a0) == 0x10268bb2u ? 25u : (a0) == 0x10268bbcu ? 26u : (a0) == 0x10268bbeu ? 27u : 0u), (struct o_10268a00_1 *)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10268a00_1 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

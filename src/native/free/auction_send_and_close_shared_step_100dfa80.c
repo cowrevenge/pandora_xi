@@ -17,8 +17,8 @@ L_100dfaa7:;
     if (g_104dfd98 != 0)
     {
         ecx = g_104dfd98;
-        t1 = ((struct o_10014220_v6 *)ecx)->f_2cc70 & (~eax);
-        ((struct o_10014220_v6 *)ecx)->f_2cc70 = t1;
+        t1 = ((struct o_10014220_v6 *)ecx)->f_2cc70_4 & (~eax);
+        ((struct o_10014220_v6 *)ecx)->f_2cc70_4 = t1;
         eax = ~eax;
     }
 L_100dfac1:;

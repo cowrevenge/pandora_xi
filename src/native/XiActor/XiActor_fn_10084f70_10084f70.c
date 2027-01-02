@@ -8,7 +8,7 @@ void XiActor_fn_10084f70(struct o_10084f70_0 *param_1, uintptr_t param_2, uintpt
 {
     XI_ENTER
     *out_esi = (*out_ecx);
-    param_1->f_0 = (uintptr_t)c_1032d400;
+    param_1->f_0 = (struct o_1000d080_v0 *)c_1032d400;
     param_1->f_34 = (uintptr_t)c_1032d3e4;
     *out_eax = ((XI_AT(-8) YmResource_dtor((struct o_1003b5c0_0 *)(*out_ecx), (*out_edx), out_edx)), 0u);
     *out_eax = (XI_AT(-8) CMoTask_Destructor(in_esi, (*out_eax), out_edx));

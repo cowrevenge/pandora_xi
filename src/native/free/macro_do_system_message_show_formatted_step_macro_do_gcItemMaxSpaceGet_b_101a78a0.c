@@ -3,18 +3,18 @@
 #include "macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.h"
 #include "macro_do_gcItemMaxSpaceGet_b_101a7810.h"
 
-uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, struct o_101a78a0_3 *arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_n18393 *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(struct o_n22357 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
@@ -24,14 +24,14 @@ uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
     struct o_100013c0_t3 l_28;
-    struct o_n18393 l_24;
+    struct o_n22357 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
@@ -45,7 +45,7 @@ uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t reg_ecx = 0u;
     uint32_t eax;
     uintptr_t edx;
@@ -82,7 +82,7 @@ L_101a78f4:;
         l_2c.f_0 = in_esi;
         l_28.f_0 = in_ebx;
         l_24.f_0_4 = 0u;
-        t2 = (XI_AT(-68) macro_do_gcItemMaxSpaceGet_b(0u, arg4, arg1, (struct o_101a7810_3 *)arg3, reg_eax, (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), (uint32_t)(*out_ebx), (*out_edi), (struct o_100c2d00_1 *)(*out_esi), t1, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t2 = (uint32_t)(XI_AT(-68) macro_do_gcItemMaxSpaceGet_b(0u, arg4, arg1, (uint8_t *)arg3, reg_eax, (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), (uint32_t)(*out_ebx), (*out_edi), (struct o_10005a40_v6162 *)(*out_esi), t1, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t3 = (*out_edx);
     if (((uint8_t)t2) == 1u)
@@ -105,7 +105,7 @@ L_101a791b:;
     t4 = l_24.a_0_4[(int32_t)esi];
     t5 = l_2c.f_0;
     t6 = l_30.f_0;
-    ((struct o_101a78a0_2 *)arg2)->f_0 = t4;
+    ((struct o_10004ed0_0 *)arg2)->f_0 = t4;
     *out_ebx = l_28.f_0;
     *out_esi = t5;
     *out_edi = t6;
@@ -131,4 +131,4 @@ L_101a791b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_101a78a0_3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

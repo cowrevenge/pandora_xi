@@ -3,7 +3,7 @@
 #include "menu_do_doKeydown_inner_step_b_10214660.h"
 #include "menu_do_C_a_102146f0.h"
 
-void menu_do_doKeydown_inner_step_b(struct o_10214660_0 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_edx)
+void menu_do_doKeydown_inner_step_b(struct o_10214660_0 *param_1, uint32_t param_2, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t reg_esi = 0u;
@@ -16,4 +16,4 @@ void menu_do_doKeydown_inner_step_b(struct o_10214660_0 *param_1, uint32_t param
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_doKeydown_inner_step_b(a0, a1, a2, a3, a4) (XI_SP(a3) menu_do_doKeydown_inner_step_b((struct o_10214660_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_do_doKeydown_inner_step_b(a0, a1, a2, a3, a4) (XI_SP(a3) menu_do_doKeydown_inner_step_b((struct o_10214660_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -5,20 +5,9 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
 #include "MenuPanels_SetPair_10234a90.h"
+#include "ShapeMng_FindShape_10120450.h"
 #include "menu_button_kind_is_clickable_10119870.h"
 
-/* not converted yet: ShapeMng_FindShape */
-#ifdef XI_JUDGE32
-#include "ShapeMng_FindShape_10120450.h"
-#ifdef XI_STACK
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t ShapeMng_FindShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ShapeMng_FindShape(sp, ...) (ShapeMng_FindShape)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -30,36 +19,36 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-40)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint8_t *)(uintptr_t)(xi_my + (-16)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    uintptr_t l_34;
-    struct o_10010020_4 l_30;
-    uintptr_t l_2c;
-    struct o_10014390_v713 l_28;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6146 l_2c;
+    float l_28;
     uint32_t l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     uint8_t l_10;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = (uint32_t)arg1;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg1;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -103,7 +92,7 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
     uintptr_t t22;
     uint32_t t23;
     uint32_t t24;
-    struct o_n18182 **t25;
+    struct o_n22161 **t25;
     uint32_t t27;
     uint32_t t28;
     uint32_t t29;
@@ -140,7 +129,7 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
     uint32_t t63;
     uint32_t t64;
     uint32_t t65;
-    struct o_n18182 **t7;
+    struct o_n22161 **t7;
     uint32_t t9;
     double x0;
     switch (pnx_entry)
@@ -153,11 +142,11 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
             *out_ebp = l_30.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_10119566;
         case 2:
             eax = (*out_eax);
@@ -166,13 +155,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_10119575;
         case 3:
             eax = (*out_eax);
@@ -181,13 +170,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_1011958d;
         case 4:
             eax = (*out_eax);
@@ -196,13 +185,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_101195da;
         case 5:
             eax = (*out_eax);
@@ -211,13 +200,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_10119602;
         case 6:
             eax = (*out_eax);
@@ -226,13 +215,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_10119606;
         case 7:
             eax = (*out_eax);
@@ -241,13 +230,13 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_38.f_0;
-            in_esi = l_34;
+            in_esi = l_34.f_0;
             in_ebp = l_30.f_0;
-            in_ebx = l_2c;
+            in_ebx = l_2c.f_0;
             *out_ebp = l_30.f_0;
-            *out_ebx = l_2c;
+            *out_ebx = l_2c.f_0;
             *out_edi = l_38.f_0;
-            *out_esi = l_34;
+            *out_esi = l_34.f_0;
             goto E_10119653;
         case 8:
             eax = (*out_eax);
@@ -257,9 +246,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011966c;
         case 9:
             eax = (*out_eax);
@@ -293,9 +282,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_101196df;
         case 13:
             eax = (*out_eax);
@@ -304,9 +293,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119707;
         case 14:
             eax = (*out_eax);
@@ -315,9 +304,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011970c;
         case 15:
             eax = (*out_eax);
@@ -354,9 +343,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119741;
         case 20:
             eax = (*out_eax);
@@ -365,9 +354,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119749;
         case 21:
             eax = (*out_eax);
@@ -376,9 +365,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011974c;
         case 22:
             eax = (*out_eax);
@@ -387,9 +376,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011974f;
         case 23:
             eax = (*out_eax);
@@ -399,9 +388,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119756;
         case 24:
             eax = (*out_eax);
@@ -410,9 +399,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebx = machine_ebx;
             self = machine_esi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011975f;
         case 25:
             eax = (*out_eax);
@@ -422,9 +411,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119764;
         case 26:
             eax = (*out_eax);
@@ -434,9 +423,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             goto E_10119773;
         case 27:
@@ -447,9 +436,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119785;
         case 28:
             eax = (*out_eax);
@@ -459,9 +448,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_1011978e;
         case 29:
             eax = (*out_eax);
@@ -471,9 +460,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             goto E_10119799;
         case 30:
             eax = (*out_eax);
@@ -483,9 +472,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_1011979c;
         case 31:
@@ -496,9 +485,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197a6;
         case 32:
@@ -509,9 +498,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197af;
         case 33:
@@ -521,9 +510,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197c4;
         case 34:
@@ -534,9 +523,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197c8;
         case 35:
@@ -547,9 +536,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197d3;
         case 36:
@@ -560,9 +549,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197d8;
         case 37:
@@ -573,9 +562,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_101197eb;
         case 38:
@@ -587,9 +576,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_10119819;
         case 39:
@@ -601,9 +590,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_1011982b;
         case 40:
@@ -615,9 +604,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_10119832;
         case 41:
@@ -628,9 +617,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             self = machine_esi;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_1011983f;
         case 42:
@@ -641,17 +630,17 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             ebp = machine_ebp;
             edi = machine_edi;
             loc_38 = l_38.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_30 = l_30.f_0;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_24 = l_24;
             goto E_1011985d;
         default:
             break;
     }
-    l_2c = in_ebx;
+    l_2c.f_0 = in_ebx;
     l_30.f_0 = in_ebp;
-    l_34 = in_esi;
+    l_34.f_0 = in_esi;
     l_38.f_0 = in_edi;
     if (self->f_30 == 0)
     {
@@ -686,9 +675,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
         {
         E_1011958d:;
             l_3c.f_0 = (uintptr_t)(&l_28);
-            l_40.f_0 = (uintptr_t)(&a_4);
-            *out_eax = (uintptr_t)(&a_4);
-            t5 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&a_4), pnx_st, pnx_top, pnx_fcw, out_edx);
+            l_40.f_0 = (uintptr_t)(&arg_at_4);
+            *out_eax = (uintptr_t)(&arg_at_4);
+            t5 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&arg_at_4), pnx_st, pnx_top, pnx_fcw, out_edx);
             t6 = (uint32_t)((int16_t)(*self->f_30)->f_a);
             l_24 = t6;
             *out_edx = t6;
@@ -703,7 +692,7 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             *out_ecx = t11;
             *out_edx = t10;
             t12 = (uintptr_t)(*t7);
-            d13 = xi_fr(pnx_fcw, ((double)((int32_t)t11)) * ((double)l_28.f_0));
+            d13 = xi_fr(pnx_fcw, ((double)((int32_t)t11)) * ((double)l_28));
             xi_fpush(pnx_st, pnx_top, d13);
             t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
             t15 = (uint32_t)(*out_ecx);
@@ -718,7 +707,7 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
         *out_eax = eax;
         {
             l_38.f_0 = in_edi;
-            l_34 = in_esi;
+            l_34.f_0 = in_esi;
             pnx_callee_eax = (*out_eax);
             *out_edx = edx;
             t17 = (XI_AT(-64) Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, out_ecx, out_edx));
@@ -749,9 +738,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
         eax = t20;
         ecx = t21;
         edx = t22;
-        loc_2c = l_2c;
+        loc_2c = l_2c.f_0;
         loc_30 = l_30.f_0;
-        loc_34 = l_34;
+        loc_34 = l_34.f_0;
         loc_38 = l_38.f_0;
     L_10119666:;
         if (((int16_t)self->f_26) <= 0)
@@ -762,22 +751,22 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             {
             E_101196df:;
                 l_3c.f_0 = (uintptr_t)(&l_28);
-                l_40.f_0 = (uintptr_t)(&a_4);
-                *out_eax = (uintptr_t)(&a_4);
+                l_40.f_0 = (uintptr_t)(&arg_at_4);
+                *out_eax = (uintptr_t)(&arg_at_4);
                 *out_edx = (uintptr_t)(&l_28);
-                t46 = CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&a_4), pnx_st, pnx_top, pnx_fcw, out_edx);
+                t46 = CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&arg_at_4), pnx_st, pnx_top, pnx_fcw, out_edx);
                 t47 = (*out_ecx);
                 t48 = (*out_edx);
                 d49 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg1)) * ((double)self->f_10));
                 self->f_10 = (float)((float)d49);
-                d50 = xi_fr(pnx_fcw, ((double)l_28.f_0) * ((double)self->f_14));
+                d50 = xi_fr(pnx_fcw, ((double)l_28) * ((double)self->f_14));
                 self->f_14 = (float)((float)d50);
                 eax = t46;
                 ecx = t47;
                 edx = t48;
-                loc_2c = l_2c;
+                loc_2c = l_2c.f_0;
                 loc_30 = l_30.f_0;
-                loc_34 = l_34;
+                loc_34 = l_34.f_0;
                 loc_38 = l_38.f_0;
             }
         E_10119707:;
@@ -796,9 +785,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
                 self->f_48 = t56;
                 if (((int32_t)t56) > 0)
                 {
-                    loc_2c = l_2c;
+                    loc_2c = l_2c.f_0;
                     loc_30 = l_30.f_0;
-                    loc_34 = l_34;
+                    loc_34 = l_34.f_0;
                     loc_38 = l_38.f_0;
                 }
                 else
@@ -809,9 +798,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
                     {
                     E_1011973d:;
                         self->f_44 = (uint8_t)1u;
-                        loc_2c = l_2c;
+                        loc_2c = l_2c.f_0;
                         loc_30 = l_30.f_0;
-                        loc_34 = l_34;
+                        loc_34 = l_34.f_0;
                         loc_38 = l_38.f_0;
                     }
                     else
@@ -820,18 +809,18 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
                     E_10119734:;
                         if (eax != 1u)
                         {
-                            loc_2c = l_2c;
+                            loc_2c = l_2c.f_0;
                             loc_30 = l_30.f_0;
-                            loc_34 = l_34;
+                            loc_34 = l_34.f_0;
                             loc_38 = l_38.f_0;
                         }
                         else
                         {
                         E_10119737:;
                             self->f_44 = (uint8_t)0u;
-                            loc_2c = l_2c;
+                            loc_2c = l_2c.f_0;
                             loc_30 = l_30.f_0;
-                            loc_34 = l_34;
+                            loc_34 = l_34.f_0;
                             loc_38 = l_38.f_0;
                         }
                     }
@@ -901,9 +890,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             d45 = (double)self->f_c;
             if ((xi_fsw(d45, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
             {
-                loc_2c = l_2c;
+                loc_2c = l_2c.f_0;
                 loc_30 = l_30.f_0;
-                loc_34 = l_34;
+                loc_34 = l_34.f_0;
                 loc_38 = l_38.f_0;
             }
             else
@@ -912,9 +901,9 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
                 *(uint32_t *)&self->f_c = 0x3f800000u;
                 *(uint32_t *)&self->f_14 = 0x3f800000u;
                 *(uint32_t *)&self->f_10 = 0x3f800000u;
-                loc_2c = l_2c;
+                loc_2c = l_2c.f_0;
                 loc_30 = l_30.f_0;
-                loc_34 = l_34;
+                loc_34 = l_34.f_0;
                 loc_38 = l_38.f_0;
             }
         }
@@ -951,11 +940,11 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             loc_24 = 0u;
         L_101197c8:;
         E_101197c8:;
-            if ((loc_24 + ((struct o_1000be50_v51 *)eax)->f_4) == 0u)
+            if ((loc_24 + ((struct o_1000d400_0 *)eax)->f_4) == 0u)
             {
                 goto L_1011983f;
             }
-            edi = loc_24 + ((struct o_1000be50_v51 *)eax)->f_4;
+            edi = loc_24 + ((struct o_1000d400_0 *)eax)->f_4;
         E_101197d3:;
             if ((*((uint16_t *)edi)) == 0u)
             {
@@ -972,16 +961,16 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             if (((uint32_t)((int16_t)(*((uint16_t *)edi)))) != t58)
             {
                 loc_24 = l_24;
-                loc_2c = l_2c;
+                loc_2c = l_2c.f_0;
                 loc_30 = l_30.f_0;
-                loc_34 = l_34;
+                loc_34 = l_34.f_0;
                 loc_38 = l_38.f_0;
                 goto L_1011983f;
             }
             loc_24 = l_24;
-            loc_2c = l_2c;
+            loc_2c = l_2c.f_0;
             loc_30 = l_30.f_0;
-            loc_34 = l_34;
+            loc_34 = l_34.f_0;
             loc_38 = l_38.f_0;
         L_101197eb:;
         E_101197eb:;
@@ -1007,21 +996,21 @@ uintptr_t NetCellFont_UpdateLayout(uint32_t pnx_entry, struct o_10119550_1 *self
             E_10119819:;
                 l_3c.f_0 = (uintptr_t)(&l_20);
                 *out_eax = eax;
-                t64 = ((uint32_t)ShapeMng_FindShape(-64, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)(&l_20), (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-                ((struct o_100013c0_v172 *)edi)->f_18 = t64;
+                t64 = (uint32_t)(XI_AT(-64) ShapeMng_FindShape((struct o_101203f0_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uintptr_t)(&l_20), (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                *(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)edi) + 24) = t64;
                 eax = t64;
                 loc_24 = l_24;
-                loc_2c = l_2c;
+                loc_2c = l_2c.f_0;
                 loc_30 = l_30.f_0;
-                loc_34 = l_34;
+                loc_34 = l_34.f_0;
                 loc_38 = l_38.f_0;
             }
         E_1011982b:;
-            if (((struct o_100013c0_v172 *)edi)->f_18 == 0u)
+            if ((*(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)edi) + 24)) == 0u)
             {
                 goto L_1011985d;
             }
-            edi = ((struct o_100013c0_v172 *)edi)->f_18;
+            edi = *(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)edi) + 24);
         E_10119832:;
             t65 = (*((uint32_t **)edi))[(int32_t)((uint32_t)((int16_t)ebp))];
             self->f_8 = t65;
@@ -1053,9 +1042,9 @@ E_10119602:;
     {
     E_10119606:;
         l_3c.f_0 = (uintptr_t)(&l_28);
-        l_40.f_0 = (uintptr_t)(&a_4);
-        *out_eax = (uintptr_t)(&a_4);
-        t23 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&a_4), pnx_st, pnx_top, pnx_fcw, out_edx);
+        l_40.f_0 = (uintptr_t)(&arg_at_4);
+        *out_eax = (uintptr_t)(&arg_at_4);
+        t23 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_28), (uintptr_t)(&arg_at_4), pnx_st, pnx_top, pnx_fcw, out_edx);
         t24 = (uint32_t)((int16_t)(*self->f_30)->f_a);
         l_24 = t24;
         *out_edx = t24;
@@ -1068,7 +1057,7 @@ E_10119602:;
         t29 = (uint32_t)((int16_t)(*t25)->f_c);
         l_24 = t29;
         t30 = (uintptr_t)(*t25);
-        d31 = xi_fr(pnx_fcw, ((double)((int32_t)t29)) * ((double)l_28.f_0));
+        d31 = xi_fr(pnx_fcw, ((double)((int32_t)t29)) * ((double)l_28));
         xi_fpush(pnx_st, pnx_top, d31);
         t32 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         self->f_24 = (uint16_t)((uint16_t)t32);
@@ -1076,10 +1065,10 @@ E_10119602:;
 E_10119653:;
     t33 = (uint32_t)((int16_t)self->f_22);
     t34 = self->f_4;
-    ((struct o_1001b4e0_0 *)t34)->f_0 = t33;
+    ((struct o_10119550_v414 *)t34)->f_0 = t33;
     t35 = (uint32_t)((int16_t)self->f_24);
     t36 = self->f_4;
-    ((struct o_1001b4e0_0 *)t36)->f_4 = t35;
+    ((struct o_10119550_v414 *)t36)->f_4 = t35;
     eax = t34;
     ecx = t35;
     edx = t36;
@@ -1107,9 +1096,8 @@ E_1011978e:;
     return 0u;
 }
 
-#undef ShapeMng_FindShape
 #undef free_ftol_10311c6c
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

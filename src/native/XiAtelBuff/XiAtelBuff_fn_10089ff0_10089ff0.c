@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10089ff0 */
 #define XI_TYPED
 #include "XiAtelBuff_fn_10089ff0_10089ff0.h"
-
-/* not converted yet: XiAtelBuff_fn_1008a080 */
-#ifdef XI_JUDGE32
 #include "XiAtelBuff_fn_1008a080_1008a080.h"
-#ifdef XI_STACK
-#define XiAtelBuff_fn_1008a080(sp, a0, a1) (XiAtelBuff_fn_1008a080)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define XiAtelBuff_fn_1008a080(sp, a0, a1) (XiAtelBuff_fn_1008a080)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void XiAtelBuff_fn_1008a080(uintptr_t, uintptr_t);
-#define XiAtelBuff_fn_1008a080(sp, ...) (XiAtelBuff_fn_1008a080)(__VA_ARGS__)
-#endif
-uintptr_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct o_10089ff0_1 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10089ff0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct o_10083260_v3 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10083260_v3 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -80,18 +69,18 @@ uintptr_t XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct o_10089ff0_1 *self, 
             eax = t1;
         E_1008a01f:;
             *out_edx = in_edx;
-            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 2u);
+            (XI_AT(-12) XiAtelBuff_fn_1008a080((struct o_1008a080_0 *)self, 2u));
             t2 = 0u;
             t3 = (*out_edx);
             *out_edx = t3;
-            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 5u);
+            (XI_AT(-12) XiAtelBuff_fn_1008a080((struct o_1008a080_0 *)self, 5u));
             t4 = 0u;
             t5 = (*out_edx);
             *out_edx = t5;
-            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 8u);
+            (XI_AT(-12) XiAtelBuff_fn_1008a080((struct o_1008a080_0 *)self, 8u));
             t6 = 0u;
             t7 = (*out_edx);
-            XiAtelBuff_fn_1008a080(-12, (uintptr_t)self, 0xbu);
+            (XI_AT(-12) XiAtelBuff_fn_1008a080((struct o_1008a080_0 *)self, 0xbu));
             t8 = (*out_ecx);
             t9 = (uint32_t)self->f_13c & 0xfffc0fffu;
             self->f_13c = t9;
@@ -109,8 +98,7 @@ E_1008a06f:;
     return reg_eax;
 }
 
-#undef XiAtelBuff_fn_1008a080
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_fn_10089ff0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) XiAtelBuff_fn_10089ff0(((a0) == 0x1008a001u ? 1u : (a0) == 0x1008a01fu ? 2u : (a0) == 0x1008a05fu ? 3u : (a0) == 0x1008a06fu ? 4u : 0u), (struct o_10089ff0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10089ff0_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define XiAtelBuff_fn_10089ff0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) XiAtelBuff_fn_10089ff0(((a0) == 0x1008a001u ? 1u : (a0) == 0x1008a01fu ? 2u : (a0) == 0x1008a05fu ? 3u : (a0) == 0x1008a06fu ? 4u : 0u), (struct o_10083260_v3 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10083260_v3 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

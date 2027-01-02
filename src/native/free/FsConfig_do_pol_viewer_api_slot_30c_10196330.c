@@ -4,7 +4,7 @@
 #include "FsConfig_do_pol_viewer_api_slot_e2c_10196470.h"
 #include "pol_viewer_api_slot_30c_103100a7.h"
 
-uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_10196330_1 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10196330_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_10196330_1 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10196330_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -136,11 +136,11 @@ uint32_t FsConfig_do_pol_viewer_api_slot_30c(uint32_t pnx_entry, struct o_101963
         }
     }
 E_1019634a:;
-    if (self->f_4 != 0u)
+    if (self->f_4_1 != 0u)
     {
         goto L_1019637c;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_4;
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_4_1;
 E_10196351:;
     if (arg1 == self->f_c)
     {
@@ -153,7 +153,7 @@ E_10196356:;
 E_10196366:;
     self->f_8 = eax;
     self->f_c = (uint32_t)arg1;
-    self->f_4 = (uint8_t)1u;
+    self->f_4_1 = (uint8_t)1u;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return 1u;
@@ -168,4 +168,4 @@ E_1019637c:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_do_pol_viewer_api_slot_30c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) FsConfig_do_pol_viewer_api_slot_30c(((a0) == 0x1019633du ? 1u : (a0) == 0x10196343u ? 2u : (a0) == 0x10196347u ? 3u : (a0) == 0x1019634au ? 4u : (a0) == 0x10196351u ? 5u : (a0) == 0x10196356u ? 6u : (a0) == 0x10196366u ? 7u : (a0) == 0x1019637cu ? 8u : 0u), (struct o_10196330_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_10196330_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define FsConfig_do_pol_viewer_api_slot_30c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) FsConfig_do_pol_viewer_api_slot_30c(((a0) == 0x1019633du ? 1u : (a0) == 0x10196343u ? 2u : (a0) == 0x10196347u ? 3u : (a0) == 0x1019634au ? 4u : (a0) == 0x10196351u ? 5u : (a0) == 0x10196356u ? 6u : (a0) == 0x10196366u ? 7u : (a0) == 0x1019637cu ? 8u : 0u), (struct o_10196330_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10196330_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -3,7 +3,7 @@
 #include "SqmdModel_LookupKind2_10279d70.h"
 #include "sqmdModelFindObjectByName_10279c10.h"
 
-void SqmdModel_LookupKind2(struct o_10279d30_0 *param_1, struct o_100da750_v752 *param_2, struct o_10004eb0_0 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmdModel_LookupKind2(struct o_10279d30_0 *param_1, struct o_100384b0_1 *param_2, struct x_XiDateTime *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -11,9 +11,9 @@ void SqmdModel_LookupKind2(struct o_10279d30_0 *param_1, struct o_100da750_v752 
     *out_eax = (uintptr_t)param_3;
     *out_ecx = (uintptr_t)param_2;
     *out_edx = (uintptr_t)param_1;
-    *out_eax = (uintptr_t)((struct o_102700e0_v177 *)(XI_AT(-20) sqmdModelFindObjectByName((void *)((struct o_100da750_v752 *)(*out_ecx)), (struct o_10004ed0_0 *)((struct o_10004eb0_0 *)(*out_eax)), (struct o_10279c10_2 *)((struct o_10279d30_0 *)(*out_edx)), ((struct o_100da750_v752 *)(*out_ecx)), 2u, 0u, (uintptr_t)((struct o_10279d30_0 *)(*out_edx)), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)));
+    *out_eax = (uintptr_t)((struct o_102700e0_v177 *)(XI_AT(-20) sqmdModelFindObjectByName((void *)((struct o_100384b0_1 *)(*out_ecx)), (struct o_10004ed0_0 *)((struct x_XiDateTime *)(*out_eax)), (struct o_10279c10_2 *)((struct o_10279d30_0 *)(*out_edx)), ((struct o_100384b0_1 *)(*out_ecx)), 2u, 0u, (uintptr_t)((struct o_10279d30_0 *)(*out_edx)), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdModel_LookupKind2(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) SqmdModel_LookupKind2((struct o_10279d30_0 *)(uintptr_t)(a0), (struct o_100da750_v752 *)(uintptr_t)(a1), (struct o_10004eb0_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define SqmdModel_LookupKind2(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) SqmdModel_LookupKind2((struct o_10279d30_0 *)(uintptr_t)(a0), (struct o_100384b0_1 *)(uintptr_t)(a1), (struct x_XiDateTime *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -7,7 +7,7 @@
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 
-uintptr_t ZoneSetUp_read_zone_file(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t ZoneSetUp_read_zone_file(uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -18,11 +18,11 @@ uintptr_t ZoneSetUp_read_zone_file(uint32_t arg1, uint32_t arg2, uint32_t in_eax
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_10001e70_v187 *t11;
+    struct o_10001520_v178 *t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t15;
     uintptr_t t16;
     uintptr_t t2;
     uintptr_t t3;
@@ -83,13 +83,13 @@ L_1008a7fd:;
     goto L_1008a835;
 L_1008a84d:;
     *out_eax = (uint32_t)edi + 0x5dcu;
-    t11 = ((struct o_10001e70_v187 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)edi + 0x5dcu), out_eax, out_ecx, out_edx)));
+    t11 = ((struct o_10001520_v178 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)edi + 0x5dcu), out_eax, out_ecx, out_edx)));
     t12 = (*out_edx);
     *out_ebx = (uintptr_t)t11;
     *out_edx = t12;
     t13 = g_10662dcc;
-    t14 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)t13, 0u, esi, (uintptr_t)t11, edi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
-    t15 = (*out_ecx);
+    t14 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)t13, 0u, esi, (uintptr_t)t11, edi, esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+    t15 = (uint32_t)(*out_ecx);
     t16 = (*out_edx);
     XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)t11, edi, t14, t16, out_eax);
     g_10487e88 = esi;
@@ -99,4 +99,4 @@ L_1008a84d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneSetUp_read_zone_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) ZoneSetUp_read_zone_file((a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define ZoneSetUp_read_zone_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) ZoneSetUp_read_zone_file((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

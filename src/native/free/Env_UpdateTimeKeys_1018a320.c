@@ -21,7 +21,7 @@ void Env_UpdateTimeKeys(struct x_YmCombineWeather *self, uintptr_t in_eax, uintp
     t1 = (uint32_t)(XI_AT(-8) YmCombineWeather_fn_1018a220((struct o_1018a220_0 *)self, &pnx_callee_ecx));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)((XI_AT(-8) YmCombineWeather_fn_1018a260(0u, (struct o_1018a260_1 *)self, (struct o_1018a260_1 *)in_eax, (*out_edx), in_esi, (struct o_1018a260_1 *)in_esi, out_edx, &pnx_callee_esi)), 0u));
+    t3 = (uint32_t)((uint32_t)((XI_AT(-8) YmCombineWeather_fn_1018a260(0u, (uintptr_t)self, in_eax, (*out_edx), in_esi, in_esi, out_edx, &pnx_callee_esi)), 0u));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = (uint32_t)((uint32_t)((XI_AT(-8) YmCombineWeather_fn_1018a2a0((struct o_1018a2a0_0 *)self, 0u, (uintptr_t)self, 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u));

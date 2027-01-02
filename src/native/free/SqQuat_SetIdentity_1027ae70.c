@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "SqQuat_SetIdentity_1027ae70.h"
 
-void SqQuat_SetIdentity(struct o_1027ae70_0 *param_1)
+uintptr_t SqQuat_SetIdentity(struct o_1001b990_1 *param_1)
 {
-    param_1->f_0 = 0;
-    param_1->f_4 = 0;
-    param_1->f_8 = 0;
-    param_1->f_c = 0x3f800000;
-    return;
+    param_1->f_0 = 0u;
+    param_1->f_4 = 0u;
+    param_1->f_8 = 0u;
+    param_1->f_c = 0x3f800000u;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_SetIdentity(a0) SqQuat_SetIdentity((struct o_1027ae70_0 *)(uintptr_t)(a0))
+#define SqQuat_SetIdentity(a0) ((uint32_t)(uintptr_t)SqQuat_SetIdentity((struct o_1001b990_1 *)(uintptr_t)(a0)))

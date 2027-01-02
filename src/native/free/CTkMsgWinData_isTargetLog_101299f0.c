@@ -24,9 +24,9 @@ uintptr_t CTkMsgWinData_isTargetLog(uintptr_t self, uint32_t arg1, uintptr_t arg
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
     uint32_t l_48;
     struct o_100013c0_t3 l_44;
@@ -44,10 +44,10 @@ uintptr_t CTkMsgWinData_isTargetLog(uintptr_t self, uint32_t arg1, uintptr_t arg
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg1;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg1;
 #endif
     uintptr_t reg_eax = in_eax;
     uintptr_t eax;
@@ -96,7 +96,7 @@ uintptr_t CTkMsgWinData_isTargetLog(uintptr_t self, uint32_t arg1, uintptr_t arg
     return 0;
 L_10129a08:;
     l_c.f_0 = 0u;
-    esi = (uintptr_t)(&a_4);
+    esi = (uintptr_t)(&arg_at_4);
     edi = (uintptr_t)(&l_48);
     ecx = 0xfu;
     while (ecx)
@@ -129,7 +129,7 @@ L_10129a08:;
     return t4;
 L_10129a26:;
     l_c.f_0 = 8u;
-    esi = (uintptr_t)(&a_4);
+    esi = (uintptr_t)(&arg_at_4);
     edi = (uintptr_t)(&l_48);
     ecx = 0xfu;
     while (ecx)
@@ -284,7 +284,7 @@ L_10129b07:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

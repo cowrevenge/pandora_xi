@@ -19,10 +19,10 @@ uint32_t matrix44_rotate_z(void *self, float arg_0x4, double *pnx_st, unsigned *
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100d59a0_1 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_44;
+    struct o_10005a40_v6732 l_44;
     struct o_100d59a0_1 l_40;
 #endif
     double d1;
@@ -33,13 +33,13 @@ uint32_t matrix44_rotate_z(void *self, float arg_0x4, double *pnx_st, unsigned *
     *out_edx = (uintptr_t)self;
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x4));
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x4));
-    (matrix44_set_identity((struct o_100279b0_0 *)(&l_40)), 0u);
+    (matrix44_set_identity((struct o_10003890_v407 *)(&l_40)), 0u);
     t3 = (*out_edx);
     l_40.f_0 = (float)((float)((double)((float)d1)));
-    ((struct o_10014390_v713 *)&l_40.f_4)->f_0 = (float)((float)((double)((float)d2)));
-    ((struct o_10014390_v713 *)&l_40.f_10)->f_0 = (float)((float)((double)((float)(-d2))));
+    ((struct o_10005a40_v6653 *)&l_40.f_4)->f_0 = (float)((float)((double)((float)d2)));
+    ((struct o_10005a40_v6653 *)&l_40.f_10)->f_0 = (float)((float)((double)((float)(-d2))));
     l_44.f_0 = (uintptr_t)(&l_40);
-    ((struct o_10014390_v713 *)&l_40.f_14)->f_0 = (float)((float)((double)((float)d1)));
+    ((struct o_10005a40_v6653 *)&l_40.f_14)->f_0 = (float)((float)((double)((float)d1)));
     *out_eax = (uintptr_t)(&l_40);
     *out_edx = t3;
     t4 = ((uint32_t)KzObject_fn_10027d10(-72, t3, (uintptr_t)(&l_40), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_edx));

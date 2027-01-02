@@ -1,42 +1,31 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f3660 */
 #define XI_TYPED
 #include "D3DXDecodeDXT5_102f3660.h"
-
-/* not converted yet: D3DXDecodeDXT1 */
-#ifdef XI_JUDGE32
 #include "D3DXDecodeDXT1_102f349f.h"
-#ifdef XI_STACK
-#define D3DXDecodeDXT1(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, ...) ((uintptr_t)(uint32_t)(D3DXDecodeDXT1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define D3DXDecodeDXT1(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, ...) ((uintptr_t)(uint32_t)(D3DXDecodeDXT1)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t D3DXDecodeDXT1(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, ...);
-#define D3DXDecodeDXT1(sp, ...) (D3DXDecodeDXT1)(__VA_ARGS__)
-#endif
+
 uintptr_t D3DXDecodeDXT5(uint32_t pnx_entry, struct o_102f35dd_1 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_10003710_t3 *machine_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 ((float *)(uintptr_t)(xi_my + (-36)))
 #define l_20 ((float *)(uintptr_t)(xi_my + (-32)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     float l_24[1];
     float l_20[5];
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     double d10;
     double d11;
@@ -352,7 +341,7 @@ uintptr_t D3DXDecodeDXT5(uint32_t pnx_entry, struct o_102f35dd_1 *arg1, uintptr_
     {
         l_2c.f_0 = in_edi;
         l_28.f_0 = in_esi;
-        t3 = D3DXDecodeDXT1(-56, (uintptr_t)arg1, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), in_edx, (uint32_t)(*out_esi), t1, pnx_st, pnx_top, pnx_fcw, out_edx, (uintptr_t)arg1, t1);
+        t3 = (XI_AT(-56) D3DXDecodeDXT1((struct o_10001520_v178 *)arg1, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), in_edx, (uint32_t)(*out_esi), t1, pnx_st, pnx_top, pnx_fcw, out_edx));
     }
     eax = t3;
     esi = (uintptr_t)t2;
@@ -368,11 +357,11 @@ E_102f3678:;
     else
     {
     E_102f3682:;
-        t4 = ((struct o_100eb1b0_v3 *)esi)->f_0;
+        t4 = ((struct o_1000de20_2 *)esi)->f_0;
         d5 = (double)g_10329e94;
         arg_0x8 = t4;
-        t6 = ((struct o_100eb1b0_v3 *)esi)->f_1;
-        t7 = ((struct o_100eb1b0_v3 *)esi)->f_1;
+        t6 = ((struct o_1000de20_2 *)esi)->f_1;
+        t7 = ((struct o_1000de20_2 *)esi)->f_1;
         t8 = (uint32_t)arg_0x8;
         arg_0x8 = t6;
         d9 = (double)((float)xi_fr(pnx_fcw, ((double)((int32_t)t8)) * d5));
@@ -535,7 +524,6 @@ E_102f3798:;
     return eax;
 }
 
-#undef D3DXDecodeDXT1
 #undef l_20
 #undef l_24
 #undef l_28

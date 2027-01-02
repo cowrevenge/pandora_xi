@@ -4,31 +4,9 @@
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "EquipSetMenu_get_set_entry_101a8960.h"
-
-/* not converted yet: NetCellFont_AddEntry */
-#ifdef XI_JUDGE32
 #include "NetCellFont_AddEntry_1011ae10.h"
-#ifdef XI_STACK
-#define NetCellFont_AddEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(NetCellFont_AddEntry)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define NetCellFont_AddEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(NetCellFont_AddEntry)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t NetCellFont_AddEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define NetCellFont_AddEntry(sp, ...) (NetCellFont_AddEntry)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -47,12 +25,12 @@ uintptr_t EquipSetMenu_OnDrawCalc(uint32_t pnx_entry, struct o_101a6d60_1 *self,
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -181,15 +159,15 @@ E_101a6d8c:;
 E_101a6d92:;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t3 = ((struct o_100a3f10_v110 *)EquipSetMenu_get_set_entry((struct o_1001b0f0_v31 *)self->f_14, edi));
+    t3 = ((struct o_100a3f10_v110 *)EquipSetMenu_get_set_entry((struct o_1001af60_v5 *)self->f_14, edi));
     t4 = (uint32_t)(*out_edx);
-    (XI_AT(-24) CTkTitle_SetMessageNoUpper((struct o_10150cd0_0 *)g_1057847c, g_1057847c, (struct o_1011d000_0 *)t3, 2u, (*out_edx)));
+    (XI_AT(-24) CTkTitle_SetMessageNoUpper((struct o_10150cd0_0 *)g_1057847c, g_1057847c, t3, 2u, (*out_edx)));
     t5 = (((uint32_t)((int16_t)edi)) + (self->f_24 * 0x14u)) + 1u;
     *out_eax = t5;
     *out_ecx = self->f_24 * 5u;
     *out_edx = (uint32_t)((int16_t)edi);
     t6 = self->f_24;
-    t7 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0x75u, (*out_edx), 0xau, 0x75u, &pnx_callee_eax, out_ecx, out_edx);
+    t7 = StringPageDestroyAll(((void *)(*out_ecx)), 0x75u, (*out_edx), 0xau, 0x75u, &pnx_callee_eax, out_ecx, out_edx);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_ebx = (uintptr_t)(&self->p_25);
@@ -204,7 +182,7 @@ E_101a6d92:;
     t11 = (uint32_t)(*out_edx);
     *out_edi = edi;
     *out_edx = t11;
-    t12 = ((uint32_t)NetCellFont_AddEntry(-20, (uintptr_t)self->f_8, (uintptr_t)(&self->p_25), 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, out_edx));
+    t12 = (uint32_t)(XI_AT(-20) NetCellFont_AddEntry((void *)self->f_8, (uintptr_t)(&self->p_25), 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, out_edx));
     t13 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -219,7 +197,7 @@ E_101a6de2:;
     t15 = (uint32_t)(*out_edx);
     *out_edi = edi;
     *out_edx = t15;
-    t16 = ((uint32_t)NetCellFont_AddEntry(-16, (uintptr_t)self->f_8, 0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, out_edx));
+    t16 = (uint32_t)(XI_AT(-16) NetCellFont_AddEntry((void *)self->f_8, 0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, out_edx));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -232,8 +210,6 @@ E_101a6dfb:;
     return eax;
 }
 
-#undef NetCellFont_AddEntry
-#undef StringPageDestroyAll
 #undef fn_10312031
 #undef l_10
 #undef l_4

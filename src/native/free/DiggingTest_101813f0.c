@@ -7,21 +7,21 @@ void DiggingTest(uintptr_t self, float *arg5, uintptr_t arg1, uintptr_t arg3, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_10014390_v669 *)(uintptr_t)(xi_my + (-36)))
 #define l_18 (*(struct o_10014390_v669 *)(uintptr_t)(xi_my + (-24)))
 #define l_c (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_10014390_v669 l_24;
     struct o_10014390_v669 l_18;
     struct x_YmMcb l_c;
@@ -51,10 +51,10 @@ void DiggingTest(uintptr_t self, float *arg5, uintptr_t arg1, uintptr_t arg3, ui
     d1 = (double)arg_0x8;
     *arg5 = (float)((float)d1);
     l_24.f_0 = arg1;
-    ((struct o_10002780_0 *)&l_18.a_4[1])->f_0 = arg3;
+    *(&l_18.a_4[1]) = arg3;
     d2 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x8) - ((double)g_10336788)));
     *((float *)&l_18.a_4[0]) = (float)((float)d2);
-    ((struct o_10002780_0 *)&l_24.a_4[1])->f_0 = arg3;
+    *(&l_24.a_4[1]) = arg3;
     l_30.f_0 = (uintptr_t)(&l_c);
     l_34.f_0 = (uintptr_t)(&l_24);
     l_38.f_0 = (uintptr_t)(&l_18);
@@ -62,7 +62,7 @@ void DiggingTest(uintptr_t self, float *arg5, uintptr_t arg1, uintptr_t arg3, ui
     *((float *)&l_24.a_4[0]) = (float)((float)d3);
     {
         l_30.f_0 = (uintptr_t)(&l_c);
-        t4 = (XI_AT(-60) KO_fn_1016a2d0(0u, (struct o_1016a2d0_1 *)(self + 0x178u), (struct o_101693b0_3 *)(&l_18), (struct o_101693b0_3 *)(&l_24), reg_eax, reg_ebp, reg_ebx, (*out_edi), reg_edx, (uint32_t)(*out_esi), 0u, (struct o_1016a2d0_1 *)reg_ebp, (*out_edi), (uint32_t)(*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-60) KO_fn_1016a2d0(0u, (struct o_1016a2d0_1 *)(self + 0x178u), (struct o_10052820_2 *)(&l_18), (struct o_10052820_2 *)(&l_24), reg_eax, reg_ebp, reg_ebx, (*out_edi), reg_edx, (uint32_t)(*out_esi), 0u, (struct o_1016a2d0_1 *)reg_ebp, (*out_edi), (uint32_t)(*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
     if (((uint8_t)t4) == 0u)
     {
@@ -81,7 +81,7 @@ L_10181463:;
     *((float *)&l_24.a_4[0]) = (float)((float)d7);
     {
         l_30.f_0 = (uintptr_t)(&l_c);
-        t8 = (XI_AT(-60) KO_fn_1016a2d0(0u, (struct o_1016a2d0_1 *)(self + 0x178u), (struct o_101693b0_3 *)(&l_18), (struct o_101693b0_3 *)(&l_24), reg_eax, reg_ebp, reg_ebx, (*out_edi), reg_edx, (uint32_t)(*out_esi), 0u, (struct o_1016a2d0_1 *)reg_ebp, (*out_edi), (uint32_t)(*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        t8 = (XI_AT(-60) KO_fn_1016a2d0(0u, (struct o_1016a2d0_1 *)(self + 0x178u), (struct o_10052820_2 *)(&l_18), (struct o_10052820_2 *)(&l_24), reg_eax, reg_ebp, reg_ebx, (*out_edi), reg_edx, (uint32_t)(*out_esi), 0u, (struct o_1016a2d0_1 *)reg_ebp, (*out_edi), (uint32_t)(*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
     if (((uint8_t)t8) != 0u)
     {

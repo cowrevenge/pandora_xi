@@ -15,34 +15,34 @@ void LobbyThread_Start(uintptr_t param_1, uintptr_t in_edi, uintptr_t in_esi, ui
     uintptr_t reg_esi = in_esi;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
-    struct o_100394d0_12 *eax;
+    uintptr_t eax;
     uint32_t edx;
-    struct o_100394d0_12 *t1;
+    struct o_10245620_t3 *t1;
     uint32_t t2;
-    struct o_100394d0_12 *t3;
+    struct o_10245620_t3 *t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = ((struct o_100394d0_12 *)(XI_AT(-8) Mem_AllocDefault(0x2cu, (*out_edx), out_ecx, out_edx)));
+    t1 = ((struct o_10245620_t3 *)(XI_AT(-8) Mem_AllocDefault(0x2cu, (*out_edx), out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
-    eax = t1;
+    eax = (uintptr_t)t1;
     edx = t2;
-    if (eax == 0)
+    if (((struct o_10245620_t3 *)eax) == 0)
     {
-        eax = 0;
+        eax = 0u;
     }
     else
     {
-        *out_eax = (uintptr_t)eax;
+        *out_eax = (uintptr_t)((struct o_10245620_t3 *)eax);
         *out_edx = edx;
-        t3 = (CYyObject_Init((struct o_10039440_0 *)eax, &pnx_callee_eax, out_ecx, out_edx), ((struct o_100394d0_12 *)pnx_callee_eax));
+        t3 = (CYyObject_Init((struct o_10039440_0 *)((struct o_10245620_t3 *)eax), &pnx_callee_eax, out_ecx, out_edx), ((struct o_10245620_t3 *)pnx_callee_eax));
         t4 = (uint32_t)(*out_edx);
-        eax = t3;
+        eax = (uintptr_t)t3;
         edx = t4;
     }
-    g_10669098 = (struct o_100108b0_v26 *)eax;
-    ((XI_AT(-16) sa_task_init(0u, (struct o_100394d0_1 *)eax, (uintptr_t)c_10245670, 0u, 0u, (*out_eax), reg_edi, (uint32_t)(*out_edx), reg_esi, (struct o_100394d0_1 *)reg_edi, (struct o_100394d0_10 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
-    g_106690a4 = 0u;
-    g_106690a8 = param_1;
+    *((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420) = (struct o_100108b0_v26 *)((struct o_100394d0_v35 *)eax);
+    ((XI_AT(-16) sa_task_init(0u, (struct o_100394d0_1 *)((struct o_100394d0_v35 *)eax), (uintptr_t)c_10245670, 0u, 0u, (*out_eax), reg_edi, (uint32_t)(*out_edx), reg_esi, (struct o_100394d0_1 *)reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    *((uintptr_t *)&g_10668c78.a_0[0].p_42c) = 0u;
+    *((uintptr_t *)&g_10668c78.a_0[0].p_430) = param_1;
     {
         *out_eax = 0u;
         return;

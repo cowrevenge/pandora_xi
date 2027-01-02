@@ -12,7 +12,7 @@ uint32_t YkSoldierSubA_OnCreate(struct o_101d71e0_0 *self, uint32_t value)
     {
         return value;
     }
-    self->f_14_2 = (uint16_t)((uint16_t)value);
+    self->a_0[0].f_14_2 = (uint16_t)((uint16_t)value);
     return value;
     return 0u;
 }

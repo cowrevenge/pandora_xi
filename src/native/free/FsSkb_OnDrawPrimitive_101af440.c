@@ -1,16 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101af440 */
 #define XI_TYPED
 #include "FsSkb_OnDrawPrimitive_101af440.h"
+#include "FsSkb__GetCurrentKeyTableData_101af630.h"
 #include "FsSkb_pasteShape_101af7f0.h"
 #include "FsSkb_pasteShapes_101af750.h"
 
-/* not converted yet: FsSkb__GetCurrentKeyTableData */
-#ifdef XI_JUDGE32
-#include "FsSkb__GetCurrentKeyTableData_101af630.h"
-#define FsSkb__GetCurrentKeyTableData(a0) ((uintptr_t)(uint32_t)(FsSkb__GetCurrentKeyTableData)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t FsSkb__GetCurrentKeyTableData(uintptr_t);
-#endif
 uintptr_t FsSkb_OnDrawPrimitive(struct o_101af440_0 *self, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -45,7 +39,7 @@ uintptr_t FsSkb_OnDrawPrimitive(struct o_101af440_0 *self, uint32_t in_edi, uint
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((struct o_101af440_v3 *)FsSkb__GetCurrentKeyTableData((uintptr_t)self));
+    t1 = ((struct o_101af440_v3 *)FsSkb__GetCurrentKeyTableData((struct o_101aebe0_0 *)self));
     t2 = (uint32_t)(*out_edx);
     if (self->f_14 == 0)
     {
@@ -138,8 +132,6 @@ uintptr_t FsSkb_OnDrawPrimitive(struct o_101af440_0 *self, uint32_t in_edi, uint
     *out_edx = edx;
     return eax;
 }
-
-#undef FsSkb__GetCurrentKeyTableData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsSkb_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) FsSkb_OnDrawPrimitive((struct o_101af440_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

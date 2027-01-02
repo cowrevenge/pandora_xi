@@ -1,26 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eb530.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eb530 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "gcItemLookStart_100eb530.h"
 #include "gcItemLookNext_100eb570.h"
 
-uint32_t gcItemLookStart(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+struct o_10005a40_v6162 *gcItemLookStart(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (g_104dfd98 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100eb53a;
     }
-    return (*out_eax);
-L_100eb53a: ;
-    xi_st32(XI_PTR(unsigned char *, eax + 0x19300u), (uint32_t)(0u));
-    t1 = param_1 * 0xdecu + (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x9868u;
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, t2 + 0x19304u), (uint32_t)(t1));
+    return (struct o_10005a40_v6162 *)(*out_eax);
+L_100eb53a:;
+    ((struct o_10014220_v6 *)eax)->f_19300 = 0u;
+    t1 = (uintptr_t)(((unsigned char *)g_104dfd98 + XI_BY(0x9868, 0x98a0) + ((int32_t)((uint32_t)param_1)) * XI_BY(3564, 3892)));
+    t2 = g_104dfd98;
+    ((struct o_10014220_v6 *)t2)->f_19304 = t1;
     *out_edx = t1;
-    *out_eax = gcItemLookNext();
-    return (*out_eax);
+    *out_eax = (uintptr_t)gcItemLookNext();
+    return ((struct o_10005a40_v6162 *)(*out_eax));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcItemLookStart(a0, a1, a2, a3) ((uint32_t)(uintptr_t)gcItemLookStart((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

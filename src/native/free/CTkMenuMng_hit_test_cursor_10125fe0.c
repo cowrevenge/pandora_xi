@@ -92,11 +92,11 @@ uint32_t CTkMenuMng_hit_test_cursor(uintptr_t self, uint32_t in_fswx, double *pn
     {
         goto L_101260ba;
     }
-    if (!(((uint32_t)((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_58 >> 2u) & 1u))
+    if (!(((uint32_t)((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_58 >> 2u) & 1u))
     {
         goto L_101260ba;
     }
-    eax = (uint32_t)((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_58 >> 2u;
+    eax = (uint32_t)((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_58 >> 2u;
     ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
     *out_eax = eax;
     t8 = CTkMouse_GetMoveH((struct o_10126100_0 *)ecx, in_fswx, pnx_st, pnx_top, pnx_fcw);

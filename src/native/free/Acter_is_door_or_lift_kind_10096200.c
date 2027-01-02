@@ -5,7 +5,7 @@
 uintptr_t Acter_is_door_or_lift_kind(uintptr_t param)
 {
     uintptr_t upper = (uint32_t)param & 0xFFFFFF00u;
-    uint8_t al = ((struct o_10087480_v153 *)param)->f_ee;
+    uint8_t al = ((struct o_10084400_v0 *)param)->f_ee;
     if (((al == 3u) || (al == 4u)) || (al == 5u))
     {
         return upper;

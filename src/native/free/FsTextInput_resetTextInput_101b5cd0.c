@@ -7,18 +7,18 @@ uintptr_t FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx,
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_101b5cd0_v4 *t1;
+    struct o_1016fcd0_v1074 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_101b5cd0_v4 *t4;
+    struct o_1016fcd0_v1074 *t4;
     uintptr_t t5;
     uintptr_t t6;
     if (self->f_f108 == 4u)
     {
-        eax = self->f_f108 - 4u;
+        eax = (uint32_t)self->f_f108 - 4u;
         goto L_101b5cf1;
     }
-    eax = self->f_f108 - 4u;
+    eax = (uint32_t)self->f_f108 - 4u;
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
@@ -29,7 +29,7 @@ uintptr_t FsTextInput_resetTextInput(struct o_101b5cd0_0 *self, uint32_t in_edx,
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = in_edx;
         t1 = self->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_34, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_34, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
@@ -41,7 +41,7 @@ L_101b5cf1:;
     t4 = self->f_0;
     self->f_f108 = 3u;
     *out_edx = (uintptr_t)t4;
-    XI_CALL_AT(0, (uintptr_t)t4->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(0, (uintptr_t)t4->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t5 = (*out_edx);
     t6 = g_1066268c;
     ((struct o_100d9ae0_v0 *)t6)->f_10d = (uint8_t)0u;

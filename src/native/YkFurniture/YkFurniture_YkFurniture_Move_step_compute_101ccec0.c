@@ -22,7 +22,7 @@ void YkFurniture_YkFurniture_Move_step_compute(uintptr_t self, uintptr_t *arg1, 
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    t1 = (uint32_t)((int8_t)((uintptr_t)((struct o_101ccec0_0 *)self)->f_6));
+    t1 = (uint32_t)((int8_t)((uintptr_t)((struct o_101ccec0_0 *)self)->a_0[0].f_6_1));
     *out_edx = in_edx;
     t2 = (YkFurniture_YkFurniture_compute(t1, &pnx_callee_eax), ((struct o_10067bf0_v13 *)pnx_callee_eax));
     t3 = (*out_edx);

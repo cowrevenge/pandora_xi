@@ -20,7 +20,7 @@ void CTkObList_AddHead(struct o_101264c0_0 *param_1, uintptr_t param_2, uintptr_
         param_1->f_0->f_4 = (uintptr_t)piVar1;
         piVar1->f_0 = (uintptr_t)param_1->f_0;
     }
-    param_1->f_0 = (struct o_10029f50_0 *)piVar1;
+    param_1->f_0 = (struct o_10005a40_v7412 *)piVar1;
     if (param_1->f_4 == 0)
     {
         param_1->f_4 = (uintptr_t)piVar1;

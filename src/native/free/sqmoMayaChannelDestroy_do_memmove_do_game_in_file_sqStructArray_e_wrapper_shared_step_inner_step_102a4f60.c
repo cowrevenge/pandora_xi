@@ -18,27 +18,27 @@ uint32_t sqmoMayaChannelDestroy_do_memmove_do_game_in_file_sqStructArray_e_wrapp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(double *)(uintptr_t)(xi_my + (-96)))
 #define l_58 (*(double *)(uintptr_t)(xi_my + (-88)))
 #define l_50 (*(double *)(uintptr_t)(xi_my + (-80)))
 #define l_48 (*(double *)(uintptr_t)(xi_my + (-72)))
-#define l_40 (*(struct o_n18807 *)(uintptr_t)(xi_my + (-64)))
-#define l_28 (*(struct o_n18808 *)(uintptr_t)(xi_my + (-40)))
+#define l_40 (*(struct o_n22752 *)(uintptr_t)(xi_my + (-64)))
+#define l_28 (*(struct o_n22753 *)(uintptr_t)(xi_my + (-40)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
     double l_60;
     double l_58;
     double l_50;
     double l_48;
-    struct o_n18807 l_40;
-    struct o_n18808 l_28;
+    struct o_n22752 l_40;
+    struct o_n22753 l_28;
     struct x_YmMcb l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -97,14 +97,14 @@ L_102a4f79:;
     ecx = 0u;
     edx = t9;
 L_102a4ffd:;
-    d10 = l_40.a_0[(int32_t)ecx];
+    d10 = l_40.a_0[(int32_t)ecx].f_0_8;
     if ((xi_fsw(d10, g_10340bb0, (*pnx_top), 0u, in_fswx) & 0x100u) != 0u)
     {
         eax = xi_fsw(d10, g_10340bb0, (*pnx_top), 0u, in_fswx) & 0x100u;
         goto L_102a5021;
     }
     eax = xi_fsw(d10, g_10340bb0, (*pnx_top), 0u, in_fswx) & 0x100u;
-    d11 = l_40.a_0[(int32_t)ecx];
+    d11 = l_40.a_0[(int32_t)ecx].f_0_8;
     if (d11 <= g_10340ba8)
     {
         goto L_102a5026;
@@ -121,9 +121,9 @@ L_102a5026:;
     d12 = l_60;
     d13 = l_58;
     d14 = l_50;
-    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_50 * g_10340b30) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 + d12) + xi_fr(pnx_fcw, l_58 * g_10340b30))) - l_48) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 + d13) + l_60) - xi_fr(pnx_fcw, d14 + d14)) + l_48) * l_40.a_0[(int32_t)ecx]));
+    d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_50 * g_10340b30) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 + d12) + xi_fr(pnx_fcw, l_58 * g_10340b30))) - l_48) + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 + d13) + l_60) - xi_fr(pnx_fcw, d14 + d14)) + l_48) * l_40.a_0[(int32_t)ecx].f_0_8));
     *out_ebp = l_4.f_0;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_40.a_0[(int32_t)ecx] * xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * l_40.a_0[(int32_t)ecx]) + l_60)) + l_58));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, l_40.a_0[(int32_t)ecx].f_0_8 * xi_fr(pnx_fcw, xi_fr(pnx_fcw, d15 * l_40.a_0[(int32_t)ecx].f_0_8) + l_60)) + l_58));
     return eax;
     return eax;
 }

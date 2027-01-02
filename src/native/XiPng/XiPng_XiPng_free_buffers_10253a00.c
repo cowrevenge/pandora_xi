@@ -7,13 +7,13 @@ void XiPng_XiPng_free_buffers(struct o_10253a00_0 *self, uint32_t in_edx, uintpt
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_100013c0_v172 **ecx;
+    struct o_10253a00_v9 *ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     t1 = self->f_204;
     self->f_0 = (uintptr_t)c_1033ce54;
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         edx = in_edx;
     }
@@ -28,7 +28,7 @@ void XiPng_XiPng_free_buffers(struct o_10253a00_0 *self, uint32_t in_edx, uintpt
     if (self->f_208 != 0)
     {
         ecx = self->f_208;
-        XI_CALL_AT(-4, (uintptr_t)(*ecx)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)(ecx->f_0) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         self->f_208 = 0;
     }
     return;

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10153b70 */
 #define XI_TYPED
 #include "TargetMenu_load_string_tables_group_10153b70.h"
-
-/* not converted yet: TargetMenu_LoadStringTable */
-#ifdef XI_JUDGE32
 #include "TargetMenu_LoadStringTable_10153ef0.h"
-#ifdef XI_STACK
-#define TargetMenu_LoadStringTable(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(TargetMenu_LoadStringTable)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define TargetMenu_LoadStringTable(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(TargetMenu_LoadStringTable)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t TargetMenu_LoadStringTable(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define TargetMenu_LoadStringTable(sp, ...) (TargetMenu_LoadStringTable)(__VA_ARGS__)
-#endif
+
 void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -21,7 +10,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     uint32_t eax;
@@ -48,7 +37,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
     uintptr_t t9;
     *out_ecx = param_1;
     *out_edx = in_edx;
-    t1 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_10669444), 0xd8c9u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(((struct o_10669444 *)&g_10668c78.a_0[0].p_7cc)), 0xd8c9u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -59,7 +48,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_10669454), 0xd8cau, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+        t4 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(((struct o_10669454 *)&g_10668c78.a_0[0].p_7dc)), 0xd8cau, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -70,7 +59,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t7 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_105785e8), 0xd8a9u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+            t7 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(&g_105785e8), 0xd8a9u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;
@@ -81,7 +70,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                t10 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_105785f8), 0xd8aau, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+                t10 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(&g_105785f8), 0xd8aau, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
                 t11 = (*out_ecx);
                 t12 = (*out_edx);
                 eax = t10;
@@ -92,7 +81,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    t13 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_105785d8), 0xd8afu, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+                    t13 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(&g_105785d8), 0xd8afu, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
                     t14 = (*out_ecx);
                     t15 = (*out_edx);
                     eax = t13;
@@ -105,7 +94,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t16 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_10578678), 0xd8b0u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    t16 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(&g_10578678), 0xd8b0u, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;
@@ -116,7 +105,7 @@ void TargetMenu_load_string_tables_group(uintptr_t param_1, uintptr_t *out_eax, 
         goto L_10153c09;
     }
     *out_eax = eax;
-    t19 = ((uint32_t)TargetMenu_LoadStringTable(-16, (uintptr_t)(&g_105785c8), 0xd8acu, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
+    t19 = (uint32_t)(XI_AT(-16) TargetMenu_LoadStringTable((struct o_100be760_v2041 *)(&g_105785c8), 0xd8acu, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
     eax = t19;
     if (((uint8_t)eax) != 0u)
     {
@@ -132,8 +121,6 @@ L_10153c0d:;
         return;
     }
 }
-
-#undef TargetMenu_LoadStringTable
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TargetMenu_load_string_tables_group(a0, a1, a2, a3, a4) (XI_SP(a1) TargetMenu_load_string_tables_group((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

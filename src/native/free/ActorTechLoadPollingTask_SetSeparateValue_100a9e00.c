@@ -22,9 +22,9 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_1009d9d0_v406 **t12;
+    struct o_10057fb0_v24128 **t12;
     uintptr_t t13;
-    struct o_1009d9d0_v406 *t14;
+    struct o_10057fb0_v24128 *t14;
     uintptr_t t15;
     uint32_t t16;
     uintptr_t t17;
@@ -53,7 +53,7 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx));
+    t3 = (XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_34), (*out_edx), out_edx));
     t4 = (*out_edx);
     if (t3 == 0)
     {
@@ -66,7 +66,7 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
         edx = t4;
         *out_eax = eax;
         *out_edx = edx;
-        t5 = (uintptr_t)(XI_AT(-12) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->a_34[0]), (*out_edx), out_edx));
+        t5 = (XI_AT(-12) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->p_34), (*out_edx), out_edx));
         t6 = (*out_edx);
         if (t5 == 0)
         {
@@ -81,14 +81,14 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
                 eax = self->f_7c;
                 *out_eax = (uint32_t)eax;
                 *out_edx = edx;
-                t12 = ((struct o_1009d9d0_v406 **)(XI_AT(-20) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx)));
+                t12 = ((struct o_10057fb0_v24128 **)(XI_AT(-20) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_34), (*out_edx), out_edx)));
                 t13 = (*out_edx);
                 t14 = *t12;
                 {
                     l_1c.f_0 = 0x6e69616du;
                     l_18.f_0 = 0u;
                     l_14.f_0 = 0u;
-                    t15 = (uintptr_t)(XI_AT(-32) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->a_34[0]), (*out_edx), out_edx));
+                    t15 = (XI_AT(-32) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->p_34), (*out_edx), out_edx));
                 }
                 t16 = self->f_74;
                 *out_edx = t16;
@@ -101,7 +101,7 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
             {
                 eax = self->f_7c;
                 *out_eax = (uint32_t)eax;
-                t7 = ((struct o_100a9e00_v46 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx)));
+                t7 = ((struct o_100a9e00_v46 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->p_34), (*out_edx), out_edx)));
                 t8 = self->f_7c;
                 *out_edx = (uintptr_t)(*t7);
                 t9 = *t7;
@@ -118,7 +118,7 @@ uint32_t ActorTechLoadPollingTask_SetSeparateValue(struct o_100a9e00_0 *self, ui
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = edx;
         t19 = self->f_0;
-        t20 = XI_CALL_AT(-4, (uintptr_t)t19->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t20 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t19 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t21 = (*out_edx);
         eax = t20;
         edx = t21;

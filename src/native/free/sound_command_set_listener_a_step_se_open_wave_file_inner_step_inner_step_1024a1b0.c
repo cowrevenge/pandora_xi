@@ -10,7 +10,7 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(u
     uint32_t uVar4;
     iVar1 = g_103889f0.a_0_4[(int32_t)((uint32_t)((uint32_t)param_2 & 0x7f))];
     uVar4 = 0;
-    uVar3 = g_106690c8;
+    uVar3 = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
     do
     {
         iVar2 = g_103889f4;
@@ -28,11 +28,11 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step_inner_step(u
                 ((struct o_10246180_v4 *)uVar3)->f_78 = 1;
             }
             ((struct o_10246180_v4 *)uVar3)->f_6c = 0x96;
-            ((struct o_10246180_v4 *)uVar3)->f_74 = (uint32_t)((((int32_t)((uint32_t)iVar2 * 0x1000u)) - ((int32_t)((struct o_10246180_v4 *)uVar3)->f_70)) / 0x96);
+            ((struct o_10246180_v4 *)uVar3)->f_74 = (uint32_t)((((uint32_t)iVar2 * 0x1000) - ((int32_t)((struct o_10246180_v4 *)uVar3)->f_70)) / 0x96);
         }
         uVar3 = (uintptr_t)((((struct o_10246180_v4 *)uVar3) + (1)));
     }
-    while ((uint32_t)uVar3 < (uint32_t)(g_106690c8 + 0x1310));
+    while ((uint32_t)uVar3 < (uint32_t)((*((uintptr_t *)&g_10668c78.a_0[0].p_450)) + 0x1310));
     *out_eax = uVar4;
     return;
 }

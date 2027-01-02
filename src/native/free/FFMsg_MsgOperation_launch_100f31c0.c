@@ -1,60 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f31c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f31c0 */
+#define XI_TYPED
 #include "FFMsg_MsgOperation_launch_100f31c0.h"
-#include "fn_10312fd6_10312fd6.h"
 #include "fn_10312eed_10312eed.h"
+#include "fn_10312fd6_10312fd6.h"
 
-uint32_t FFMsg_MsgOperation_launch(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FFMsg_MsgOperation_launch(struct o_100f31c0_0 *self, struct o_100f31c0_1 *arg1, uint32_t in_df, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi = in_esi;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi = in_esi;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    if (xi_ld32(self + (156)) == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_100f31c0_v20 *t5;
+    uintptr_t t6;
+    if (self->f_9c == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (156));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, in_ebx, edi, in_edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        eax = self->f_9c;
+        (XI_AT(-16) fn_10312eed((void *)self, eax, 0u, in_ebx, edi, in_edx, esi, 0, out_eax, out_ecx, out_edx));
         t1 = (*out_ecx);
-        t2 = (*out_edx);
-        xi_st32(self + (156), (uint32_t)(0u));
+        t2 = (uint32_t)(*out_edx);
+        self->f_9c = 0u;
         ecx = t1;
         edx = t2;
     }
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56)) + 0x50u;
-    xi_st32(self + (152), (uint32_t)(t3));
+    t3 = arg1->f_38 + 0x50u;
+    self->f_98 = t3;
     *out_eax = t3;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t4 = fn_10312fd6(t3, pnx_esp, &pnx_callee_ecx);
-    xi_st32(self + (156), (uint32_t)(t4));
-    if (t4 != 0u)
+    t4 = (XI_AT(0) fn_10312fd6(t3, &pnx_callee_ecx));
+    self->f_9c = t4;
+    if (t4 != 0)
     {
         eax = t4;
-        t5 = eax + 7u & 0xfffffff8u;
-        xi_st32(self + (160), (uint32_t)(t5));
-        xi_st32(self + (164), (uint32_t)(t5 + 0x48u));
-        esi = arg1;
-        edi = t5;
+        t5 = (struct o_100f31c0_v20 *)XI_NARROW(((uint32_t)eax + 7u) & 0xfffffff8u);
+        self->f_a0 = (struct o_n22102 *)t5;
+        self->f_a4 = (uintptr_t)(&t5->p_48);
+        esi = (uintptr_t)arg1;
+        edi = (uintptr_t)t5;
         ecx = 0x12u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (160))) + (56));
-        xi_st32(self + (188), (uint32_t)(t6));
+        while ((uint32_t)ecx)
+        {
+            ((struct o_10004ed0_0 *)edi)->f_0 = *((uintptr_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        t6 = self->f_a0->f_38;
+        self->f_bc = t6;
     }
-    return xi_ld32(self + (156));
+    return self->f_9c;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFMsg_MsgOperation_launch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) FFMsg_MsgOperation_launch((struct o_100f31c0_0 *)(uintptr_t)(a0), (struct o_100f31c0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

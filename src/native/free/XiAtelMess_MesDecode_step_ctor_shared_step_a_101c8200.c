@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelMess_MesDecode_step_ctor_shared_step_a_101c8200.h"
 
-uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_a(struct o_101c8200_0 *param_1, struct o_101c8200_0 *param_2)
+uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_a(struct o_1001b990_1 *param_1, struct o_10032c20_1 *param_2)
 {
     uintptr_t reg_edx = 0u;
     uintptr_t t1;
@@ -20,4 +20,4 @@ uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_a(struct o_101c8200_0 *para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_MesDecode_step_ctor_shared_step_a(a0, a1) ((uint32_t)(uintptr_t)XiAtelMess_MesDecode_step_ctor_shared_step_a((struct o_101c8200_0 *)(uintptr_t)(a0), (struct o_101c8200_0 *)(uintptr_t)(a1)))
+#define XiAtelMess_MesDecode_step_ctor_shared_step_a(a0, a1) ((uint32_t)(uintptr_t)XiAtelMess_MesDecode_step_ctor_shared_step_a((struct o_1001b990_1 *)(uintptr_t)(a0), (struct o_10032c20_1 *)(uintptr_t)(a1)))

@@ -2,42 +2,20 @@
 #define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_find_menu_by_name_alt_1015ebd0.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
-
-/* not converted yet: CTkMenuMng_GetMenuCtrlData */
-#ifdef XI_JUDGE32
 #include "CTkMenuMng_GetMenuCtrlData_1015dc10.h"
-#ifdef XI_STACK
-#define CTkMenuMng_GetMenuCtrlData(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkMenuMng_GetMenuCtrlData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkMenuMng_GetMenuCtrlData(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkMenuMng_GetMenuCtrlData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_GetMenuCtrlData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_GetMenuCtrlData(sp, ...) (CTkMenuMng_GetMenuCtrlData)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkMenuMng_make_menu_key */
-#ifdef XI_JUDGE32
 #include "CTkMenuMng_make_menu_key_10160760.h"
-#ifdef XI_STACK
-#define CTkMenuMng_make_menu_key(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_make_menu_key)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define CTkMenuMng_make_menu_key(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_make_menu_key)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_make_menu_key(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_make_menu_key(sp, ...) (CTkMenuMng_make_menu_key)(__VA_ARGS__)
-#endif
+
 uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name_alt(struct o_1015e910_0 *self, struct o_10004f10_18 *arg1, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_10023290_v4 *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_10023290_v4 l_20;
 #endif
@@ -55,10 +33,10 @@ uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name_alt(struct o_1015e910_0 *self,
     l_24.f_0 = (uint32_t)in_esi;
     l_28.f_0 = (uintptr_t)arg1;
     l_2c.f_0 = (uintptr_t)(&l_20);
-    (((uint32_t)CTkMenuMng_make_menu_key(-48, (uintptr_t)self, (uintptr_t)(&l_20), (uintptr_t)arg1, 0u, (uintptr_t)arg1, &pnx_callee_ecx, out_edx)), 0u);
+    (CTkMenuMng_make_menu_key((struct o_101606d0_0 *)self, (struct o_10160760_1 *)(&l_20), (struct o_10067de0_1 *)arg1, 0u, (uintptr_t)arg1, &pnx_callee_ecx, out_edx), 0u);
     l_28.f_0 = (uintptr_t)(&l_20);
     *out_edx = (uintptr_t)(&l_20);
-    t1 = CTkMenuMng_GetMenuCtrlData(-44, (uintptr_t)self, (uintptr_t)(&l_20), eax, 0u, 0u, edx, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = (uintptr_t)(XI_AT(-44) CTkMenuMng_GetMenuCtrlData((uintptr_t *)self, (uintptr_t)(&l_20), eax, 0u, 0u, edx, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -89,8 +67,6 @@ uintptr_t CTkMenuMng_CTkMenuMng_find_menu_by_name_alt(struct o_1015e910_0 *self,
     return eax;
 }
 
-#undef CTkMenuMng_GetMenuCtrlData
-#undef CTkMenuMng_make_menu_key
 #undef l_20
 #undef l_24
 #undef l_28

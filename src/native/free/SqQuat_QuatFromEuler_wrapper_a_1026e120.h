@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqQuat_QuatFromEuler_wrapper_a(uint32_t param_1, struct o_100c4c20_v7 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void SqQuat_QuatFromEuler_wrapper_a(uint32_t param_1, struct o_1003f8a0_v79 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqQuat_QuatFromEuler_wrapper_a(a0, a1, a2, a3, a4) SqQuat_QuatFromEuler_wrapper_a((a0), (struct o_100c4c20_v7 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define SqQuat_QuatFromEuler_wrapper_a(a0, a1, a2, a3, a4) SqQuat_QuatFromEuler_wrapper_a((a0), (struct o_1003f8a0_v79 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
 #endif

@@ -5,7 +5,7 @@
 uint32_t YkWndSearchMenuLv_global_state_small(uint32_t in_eax)
 {
     uint32_t t1;
-    struct o_1020dc40_v0 *t2;
+    struct o_1020bc80_v33 *t2;
     t1 = *((uint8_t *)((unsigned char *)&g_10485640.f_0_4 + 1));
     t2 = g_106644ac;
     t2->f_18 = (uint16_t)((uint16_t)t1);

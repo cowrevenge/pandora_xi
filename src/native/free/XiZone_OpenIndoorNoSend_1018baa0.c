@@ -10,11 +10,11 @@ void XiZone_OpenIndoorNoSend(uintptr_t param_1, uint32_t in_ebp, uintptr_t in_eb
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
-    uint32_t reg_edi = in_edi;
+    uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = in_esi;
-    (XI_AT(-12) KO_fn_10178900(0u, (struct o_10178900_1 *)g_10631f24, param_1, 1u, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, (struct o_10178900_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-12) KO_fn_10178900(0u, g_10631f24, param_1, 1u, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

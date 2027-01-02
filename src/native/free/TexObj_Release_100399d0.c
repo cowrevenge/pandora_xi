@@ -59,7 +59,7 @@ uint32_t TexObj_Release(struct o_100399d0_0 *self, uintptr_t *out_ecx, uintptr_t
             edx = t8;
         }
         self->f_38 = 0u;
-        XI_CALL_AT(-4, (uintptr_t)self->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)(self->f_0) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     }
     return reg_eax;
 }

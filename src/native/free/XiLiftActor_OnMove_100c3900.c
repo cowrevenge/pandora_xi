@@ -18,22 +18,22 @@ void XiLiftActor_OnMove(struct o_100c3900_0 *param_1, uint32_t in_esi, uintptr_t
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     *out_edx = in_edx;
     t1 = CXiAtelActor_CopyAndWrapAngles((struct o_10086e90_0 *)param_1, (*out_edx), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    *out_eax = (uintptr_t)(&param_1->p_c4);
+    *out_eax = (uintptr_t)(&param_1->a_0[49]);
     *out_edx = edx;
-    t3 = CXiControlActor_SetVec4((struct o_100a57c0_0 *)param_1, (uintptr_t)(&param_1->p_c4), out_edx);
-    t4 = (uint32_t)(*out_edx);
+    t3 = CXiControlActor_SetVec4((struct o_100a57c0_0 *)param_1, (uintptr_t)(&param_1->a_0[49]), out_edx);
+    t4 = (*out_edx);
     edx = t4;
     ebx = (in_ebx & 0xffffff00u) | ((uint8_t)((uint32_t)eax));
     eax = t3;
     reg_ebx = in_ebx;
     *out_esi = in_esi;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     {
         *out_eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
         return;

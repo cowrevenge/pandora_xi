@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaSample_release_allocator_102620a0.h"
 
-void CMediaSample_release_allocator(uint32_t pnx_entry, struct o_101de000_0 *self)
+void CMediaSample_release_allocator(uint32_t pnx_entry, struct o_10112000_v120 *self)
 {
     uintptr_t t1;
     switch (pnx_entry)
@@ -20,4 +20,4 @@ E_102620b2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaSample_release_allocator(a0, a1) CMediaSample_release_allocator(((a0) == 0x102620b2u ? 1u : 0u), (struct o_101de000_0 *)(uintptr_t)(a1))
+#define CMediaSample_release_allocator(a0, a1) CMediaSample_release_allocator(((a0) == 0x102620b2u ? 1u : 0u), (struct o_10112000_v120 *)(uintptr_t)(a1))

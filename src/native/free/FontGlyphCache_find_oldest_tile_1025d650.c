@@ -5,18 +5,18 @@
 uint32_t FontGlyphCache_find_oldest_tile(struct o_1025d650_0 *self)
 {
     uint32_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
     uint32_t esi;
-    if (((int32_t)(self->f_38 * self->f_38)) <= 0)
+    if (((int32_t)((uint32_t)self->f_38 * (uint32_t)self->f_38)) <= 0)
     {
         eax = 0xffffffffu;
     }
     else
     {
-        edx = self->f_38 * self->f_38;
+        edx = (uint32_t)self->f_38 * (uint32_t)self->f_38;
         ebx = self->f_4c;
         eax = 0xffffffffu;
         ecx = (uint32_t)self->f_44 + 0x1cu;

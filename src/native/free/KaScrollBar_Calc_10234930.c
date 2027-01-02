@@ -1,32 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10234930 */
 #define XI_TYPED
 #include "KaScrollBar_Calc_10234930.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_OnKeyDown_1015dd00.h"
 
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
 uint32_t KaScrollBar_Calc(uintptr_t self, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -68,7 +57,7 @@ uint32_t KaScrollBar_Calc(uintptr_t self, uintptr_t in_ebx, uintptr_t in_edx, ui
         l_c.f_0 = in_esi;
         l_8.f_0 = in_ebx;
         l_4.f_0 = loc_4;
-        t1 = CTkInputCtrl_fn_10123a70(-32, 1u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t1 = (XI_AT(-32) CTkInputCtrl_fn_10123a70(1u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -97,7 +86,7 @@ L_10234978:;
         l_c.f_0 = in_esi;
         l_8.f_0 = in_ebx;
         l_4.f_0 = loc_4;
-        t4 = ((uint32_t)CTkInputCtrl_fn_10123a70(-32, 0u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        t4 = (uint32_t)(XI_AT(-32) CTkInputCtrl_fn_10123a70(0u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t5 = (*out_edx);
     if (((uint8_t)t4) != 1u)
@@ -153,7 +142,7 @@ L_102349e8:;
         l_c.f_0 = in_esi;
         l_8.f_0 = in_ebx;
         l_4.f_0 = loc_4;
-        t7 = ((uint32_t)CTkInputCtrl_fn_10123a70(-32, 5u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        t7 = (uint32_t)(XI_AT(-32) CTkInputCtrl_fn_10123a70(5u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     if (((uint8_t)t7) != 1u)
     {
@@ -170,7 +159,6 @@ L_10234a06:;
     return reg_eax;
 }
 
-#undef CTkInputCtrl_fn_10123a70
 #undef l_1c
 #undef l_4
 #undef l_8

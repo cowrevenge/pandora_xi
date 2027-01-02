@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100151a0 */
 #define XI_TYPED
 #include "YmDB_SetCamera_P15YmCameraManager_100151a0.h"
-
-/* not converted yet: YmDB_SetCamera_PA4_f */
-#ifdef XI_JUDGE32
 #include "YmDB_SetCamera_PA4_f_10015120.h"
-#ifdef XI_STACK
-#define YmDB_SetCamera_PA4_f(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, ...) (YmDB_SetCamera_PA4_f)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#else
-#define YmDB_SetCamera_PA4_f(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, ...) (YmDB_SetCamera_PA4_f)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#endif
-#else
-extern void YmDB_SetCamera_PA4_f(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define YmDB_SetCamera_PA4_f(sp, ...) (YmDB_SetCamera_PA4_f)(__VA_ARGS__)
-#endif
+
 /* not converted yet: YmCameraManager_MakeMatrix */
 #ifdef XI_JUDGE32
 #include "YmCameraManager_MakeMatrix_10021c10.h"
@@ -86,15 +75,15 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
-    struct o_10001e70_v187 *t1;
-    uintptr_t t2;
+    struct o_10001520_v178 *t1;
+    uint32_t t2;
     l_4.f_0 = in_ebx;
     l_8.f_0 = in_ebp;
     l_c.f_0 = in_esi;
     l_10.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = ((struct o_10001e70_v187 *)YmCameraManager_MakeMatrix(-20, arg1, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    t2 = (*out_edx);
+    t1 = ((struct o_10001520_v178 *)YmCameraManager_MakeMatrix(-20, arg1, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(*out_edx);
     esi = (uintptr_t)t1;
     edi = (uintptr_t)(&l_50);
     ecx = 0x10u;
@@ -107,13 +96,12 @@ void YmDB_SetCamera_P15YmCameraManager(struct o_100151a0_0 *self, uintptr_t arg1
     }
     {
         pnx_callee_eax = reg_eax;
-        (YmDB_SetCamera_PA4_f(-84, (uintptr_t)self, l_50, l_4c.f_0, l_48.f_0, l_44.f_0, l_40.f_0, l_3c.f_0, l_38.f_0, l_34.f_0, l_30.f_0, l_2c.f_0, l_28.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, l_18.f_0, l_14.f_0, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi, (uintptr_t)self, l_50, l_4c.f_0, l_48.f_0, l_44.f_0, l_40.f_0, l_3c.f_0, l_38.f_0, l_34.f_0, l_30.f_0, l_2c.f_0, l_28.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, l_18.f_0, l_14.f_0), pnx_callee_eax);
+        ((XI_AT(-84) YmDB_SetCamera_PA4_f((struct o_10015120_0 *)self, l_50, l_4c.f_0, l_48.f_0, l_44.f_0, l_40.f_0, l_3c.f_0, l_38.f_0, l_34.f_0, l_30.f_0, l_2c.f_0, l_28.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, l_18.f_0, l_14.f_0, (uint32_t)reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     self->f_50 = arg1;
     return;
 }
 
-#undef YmDB_SetCamera_PA4_f
 #undef YmCameraManager_MakeMatrix
 #undef l_10
 #undef l_14

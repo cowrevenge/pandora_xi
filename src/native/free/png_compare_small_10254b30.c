@@ -11,7 +11,7 @@ uintptr_t png_compare_small(struct o_10254b30_0 *self, uint32_t arg1, uintptr_t 
         goto L_10254b47;
     }
     *out_edx = arg1;
-    return (uintptr_t)(&g_10669428);
+    return (uintptr_t)(((uint8_t *)&g_10668c78.a_0[0].p_7b0));
 L_10254b47:;
     *out_edx = (eax->f_4 * 8u) - eax->f_4;
     return (eax->f_4 * 0x1cu) + self->f_4;

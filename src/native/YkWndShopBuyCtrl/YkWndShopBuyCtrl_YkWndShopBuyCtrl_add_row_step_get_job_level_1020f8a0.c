@@ -4,25 +4,25 @@
 #include "YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step_100a3540.h"
 #include "get_job_level_100f0fb0.h"
 
-uintptr_t YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(uint32_t pnx_entry, uintptr_t *arg1, uintptr_t in_cf, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct o_10001e70_v187 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(uint32_t pnx_entry, uintptr_t *arg1, uint32_t in_cf, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, struct x_XiDateTime *machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_8;
-    a_8.f_0_4 = (uint32_t)arg_0x8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_8.f_0_4 = (uint32_t)arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t cf;
+    uint32_t cf;
     uintptr_t eax;
     uintptr_t edi;
     uintptr_t edx;
@@ -30,7 +30,7 @@ uintptr_t YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(uint32_t 
     uintptr_t loc_4;
     uintptr_t loc_8;
     int64_t q1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -208,10 +208,10 @@ E_1020f8af:;
         goto L_1020f909;
     }
 E_1020f8b4:;
-    q1 = (uint64_t)cow_mulu(0x51eb851fu, *((uint32_t *)arg_0x8));
+    q1 = (uint64_t)cow_mulu(0x51eb851fu, (uint32_t)(*((uintptr_t *)arg_0x8)));
     t2 = cow_qhi(q1) >> 5u;
     t3 = arg_0x8;
-    *((uint32_t *)t3) = t2;
+    *((uintptr_t *)t3) = t2;
     if ((cow_qhi(q1) >> 5u) <= 1u)
     {
         esi = 0u;
@@ -222,13 +222,13 @@ E_1020f8b4:;
     edx = t2;
     edi = t3;
 E_1020f8cd:;
-    l_c.f_0 = (uintptr_t)(&a_8);
+    l_c.f_0 = (uintptr_t)(&arg_at_8);
     l_10.f_0 = *arg1;
-    *out_eax = (uintptr_t)(&a_8);
+    *out_eax = (uintptr_t)(&arg_at_8);
     {
         l_8.f_0 = in_edi;
         l_4.f_0 = in_esi;
-        t4 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(*arg1, (uint32_t *)(&a_8), &pnx_callee_eax);
+        t4 = YkWndShopBuyCtrl_add_row_step_get_job_level_inner_step(*arg1, (uint32_t *)(&arg_at_8), &pnx_callee_eax);
     }
     eax = t4;
 E_1020f8df:;
@@ -242,7 +242,7 @@ E_1020f8e6:;
     return 0x80404040u;
 L_1020f8f2:;
 E_1020f8f2:;
-    if ((uint32_t)arg_0x8 >= (((struct o_100013c0_t3 *)edi)->f_0 - 1u))
+    if ((uint32_t)arg_0x8 >= ((uint32_t)((struct o_10004ed0_0 *)edi)->f_0 - 1u))
     {
         esi = 0x80808080u;
         loc_4 = l_4.f_0;
@@ -279,7 +279,7 @@ E_1020f91b:;
     t5 = get_job_level(eax, (*out_eax));
     eax = t5;
 E_1020f921:;
-    t6 = ((-(((uint8_t)eax) < (*((uint32_t *)arg_0x8)))) & 0xffbfbfc0u) - 0x7f7f7f80u;
+    t6 = ((-(((uint8_t)eax) < (uint32_t)(*((uintptr_t *)arg_0x8)))) & 0xffbfbfc0u) - 0x7f7f7f80u;
     *out_esi = l_4.f_0;
     *out_edi = l_8.f_0;
     return t6;
@@ -317,11 +317,11 @@ E_1020f954:;
     return esi;
 }
 
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(((a0) == 0x1020f8afu ? 1u : (a0) == 0x1020f8b4u ? 2u : (a0) == 0x1020f8cdu ? 3u : (a0) == 0x1020f8dfu ? 4u : (a0) == 0x1020f8e6u ? 5u : (a0) == 0x1020f8f2u ? 6u : (a0) == 0x1020f8fdu ? 7u : (a0) == 0x1020f909u ? 8u : (a0) == 0x1020f90eu ? 9u : (a0) == 0x1020f913u ? 10u : (a0) == 0x1020f91bu ? 11u : (a0) == 0x1020f921u ? 12u : (a0) == 0x1020f946u ? 13u : (a0) == 0x1020f94du ? 14u : (a0) == 0x1020f94fu ? 15u : (a0) == 0x1020f954u ? 16u : 0u), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct o_10001e70_v187 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(((a0) == 0x1020f8afu ? 1u : (a0) == 0x1020f8b4u ? 2u : (a0) == 0x1020f8cdu ? 3u : (a0) == 0x1020f8dfu ? 4u : (a0) == 0x1020f8e6u ? 5u : (a0) == 0x1020f8f2u ? 6u : (a0) == 0x1020f8fdu ? 7u : (a0) == 0x1020f909u ? 8u : (a0) == 0x1020f90eu ? 9u : (a0) == 0x1020f913u ? 10u : (a0) == 0x1020f91bu ? 11u : (a0) == 0x1020f921u ? 12u : (a0) == 0x1020f946u ? 13u : (a0) == 0x1020f94du ? 14u : (a0) == 0x1020f94fu ? 15u : (a0) == 0x1020f954u ? 16u : 0u), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct x_XiDateTime *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

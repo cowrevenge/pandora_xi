@@ -22,7 +22,7 @@ uintptr_t YmVtxRes_dtor(struct o_10071cb0_0 *self, uint32_t arg1, uint32_t in_ea
     }
     else
     {
-        ecx = (uintptr_t)(&self->p_30);
+        ecx = (uintptr_t)(&self->a_0[12]);
     }
     *out_eax = in_eax;
     t1 = (YmVtxRes_release_buffer(((struct o_10063b00_0 *)ecx), (uint32_t)eax, out_ecx, out_edx), 0u);

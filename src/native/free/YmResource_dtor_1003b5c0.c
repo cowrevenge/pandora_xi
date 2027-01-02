@@ -18,19 +18,19 @@ uintptr_t YmResource_dtor(struct o_1003b5c0_0 *self, uintptr_t in_edx, uintptr_t
     uintptr_t t4;
     self->f_0 = (uintptr_t)c_1032ab08;
     *out_edx = in_edx;
-    t1 = (XI_AT(-8) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)self, (*out_edx), out_edx));
+    t1 = (uint32_t)(XI_AT(-8) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)self, (*out_edx), out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
     reg_eax = eax;
     *out_edx = edx;
-    t3 = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_4[3].a_0[0].f_4));
+    t3 = (uint32_t)ActorHandle_Destructor((struct o_10004ed0_0 *)(&self->p_20));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
     reg_esi = in_esi;
     *out_edx = edx;
-    return ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_4[2]));
+    return ActorHandle_Destructor((struct o_10004ed0_0 *)(&self->p_14));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

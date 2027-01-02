@@ -56,7 +56,7 @@ E_1026429b:;
     return AmGetLastErrorToHResult();
 L_102642a1:;
 E_102642a1:;
-    self->f_25 = (uint8_t)1u;
+    self->a_0[1].f_5_1 = (uint8_t)1u;
     *out_esi = in_esi;
     return 0u;
 }

@@ -14,7 +14,7 @@ uintptr_t FsFileThreadManager_locked_handle_error(struct o_101a1390_0 *self, uin
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
-    Event_Wait((struct o_1001b0f0_v31 *)self->f_90, 0xffffffffu, &pnx_callee_eax, out_edx);
+    Event_Wait((struct o_1001af60_v5 *)self->f_90, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
     if (((int32_t)self->f_84) <= 0)
     {
@@ -37,10 +37,10 @@ uintptr_t FsFileThreadManager_locked_handle_error(struct o_101a1390_0 *self, uin
         self->f_88 = 0u;
     }
     self->f_84 = (uint32_t)(ecx - 1u);
-    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)self->f_90, 0u);
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)self->f_90, 0u);
     return edi;
 L_101a13e1:;
-    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)self->f_90, 0u);
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)self->f_90, 0u);
     return 0u;
     return 0u;
 }

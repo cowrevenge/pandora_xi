@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "fit_font_wrapper_load_1025cab0.h"
 
-uint32_t fit_font_wrapper_load(uint32_t pnx_entry, void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t fit_font_wrapper_load(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     switch (pnx_entry)
     {
@@ -37,19 +37,19 @@ uint32_t fit_font_wrapper_load(uint32_t pnx_entry, void *self, uint32_t in_edx, 
         default:
             break;
     }
-    if (g_10669468 != 0)
+    if ((*((uintptr_t *)&g_10668c78.a_0[0].p_7f0)) != 0)
     {
-        eax = g_10669468;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7f0);
         goto L_1025cadc;
     }
-    eax = g_10669468;
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7f0);
 E_1025cab9:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(0, (uintptr_t)g_10329134, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1038ad90));
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t1 != 0)
     {
         eax = t1;
@@ -64,7 +64,7 @@ L_1025cacb:;
 E_1025cacb:;
     *out_eax = eax;
     t4 = XI_CALL_AT(0, (uintptr_t)g_10329138, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)(&g_1038ad40));
-    g_1066946c = t4;
+    *((uintptr_t *)&g_10668c78.a_0[0].p_7f4) = t4;
     eax = t4;
 L_1025cadc:;
 E_1025cadc:;
@@ -72,4 +72,4 @@ E_1025cadc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fit_font_wrapper_load(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) fit_font_wrapper_load(((a0) == 0x1025cab9u ? 1u : (a0) == 0x1025cac8u ? 2u : (a0) == 0x1025cacbu ? 3u : (a0) == 0x1025cadcu ? 4u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define fit_font_wrapper_load(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) fit_font_wrapper_load(((a0) == 0x1025cab9u ? 1u : (a0) == 0x1025cac8u ? 2u : (a0) == 0x1025cacbu ? 3u : (a0) == 0x1025cadcu ? 4u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

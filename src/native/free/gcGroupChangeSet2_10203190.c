@@ -1,26 +1,57 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10203190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10203190 */
+#define XI_TYPED
 #include "gcGroupChangeSet2_10203190.h"
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 
-void gcGroupChangeSet2(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcGroupChangeSet2(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = YkWndPartyLeader1_fn_100e8b80(0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
-      while( 1 ) {
-        if (iVar1 == 0) {
-          *out_eax = (uint32_t)(0); return;
-        }
-        if ((xi_ld32(XI_PTR(unsigned char *, iVar1) + (52)) & 0x100) != 0) break;
-        iVar1 = NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_ecx = (*out_ecx);
+    uintptr_t self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edx;
+    struct o_1002d340_16 *t1;
+    uintptr_t t2;
+    struct o_1002d340_16 *t3;
+    uintptr_t t4;
+    *out_edx = in_edx;
+    t1 = ((struct o_1002d340_16 *)YkWndPartyLeader1_fn_100e8b80(0u, out_ecx, out_edx));
+    t2 = (*out_edx);
+    eax = (uintptr_t)t1;
+    edx = t2;
+    if (eax == 0)
+    {
+        goto L_102031af;
+    }
+L_1020319e:;
+    if ((((struct o_1008db40_v808 *)eax)->f_34 >> 8u) & 1u)
+    {
+        goto L_102031b1;
+    }
+    ecx = ((struct o_1008db40_v808 *)eax)->f_34;
+    *out_eax = (uintptr_t)((struct o_1008db40_v808 *)eax);
+    *out_edx = edx;
+    t3 = ((struct o_1002d340_16 *)(XI_AT(-64) NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, out_edx)));
+    t4 = (*out_edx);
+    eax = (uintptr_t)t3;
+    edx = t4;
+    if (eax != 0)
+    {
+        goto L_1020319e;
+    }
+L_102031af:;
+    eax = 0u;
+L_102031b1:;
+    {
+        *out_eax = (uintptr_t)((struct o_100031f0_4 *)eax);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcGroupChangeSet2(a0, a1, a2) gcGroupChangeSet2((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

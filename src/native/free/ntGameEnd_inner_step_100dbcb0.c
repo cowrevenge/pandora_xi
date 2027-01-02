@@ -13,8 +13,8 @@ uintptr_t ntGameEnd_inner_step(uintptr_t self, uintptr_t in_edx, uintptr_t *out_
     uint32_t esi;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     if (g_10492db4 != 0)
     {
         eax = g_10492db4;
@@ -37,13 +37,13 @@ L_100dbcbc:;
         esi = 0u;
         edi = g_103291c8;
     L_100dbce3:;
-        t1 = ((uint32_t *)eax)[(int32_t)esi];
+        t1 = (uint32_t)((uintptr_t *)eax)[(int32_t)esi];
         *out_eax = t1;
         t2 = XI_CALL_AT(-12, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0x1388u);
         t3 = ((struct o_100dbc70_v6 *)g_10492db4)->a_0[(int32_t)esi];
         *out_edx = t3;
         XI_CALL_AT(-12, (uintptr_t)ebx, 0x12u, (uintptr_t)0u, (uintptr_t)g_10492db4, (uintptr_t)0u, 1u, (uintptr_t)t3);
-        t4 = (uint32_t)(*out_edx);
+        t4 = (*out_edx);
         if (((int32_t)(esi + 1u)) < ((int32_t)((struct o_100dbc70_v6 *)g_10492db4)->f_2ee0))
         {
             eax = g_10492db4;

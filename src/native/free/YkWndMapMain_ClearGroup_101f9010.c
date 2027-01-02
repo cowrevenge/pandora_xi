@@ -1,48 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f9010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f9010 */
+#define XI_TYPED
 #include "YkWndMapMain_ClearGroup_101f9010.h"
 
-uint32_t YkWndMapMain_ClearGroup(unsigned char *self, uint32_t arg1)
+uint32_t YkWndMapMain_ClearGroup(struct o_101f9010_0 *self, uintptr_t arg1)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
-
-    eax = (uint32_t)(uintptr_t)(self) + 0x3f4u;
-    edx = (uint32_t)(uintptr_t)(self) + 0x8a0u;
+    eax = (uintptr_t)(&self->a_3f4[0]);
+    edx = (uintptr_t)(&self->p_8a0);
     edi = 2u;
-L_101f9026: ;
+L_101f9026:;
     esi = 0xau;
-L_101f902b: ;
-    xi_st16(XI_PTR(unsigned char *, eax), (uint16_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, edx), (uint8_t)(0u));
+L_101f902b:;
+    ((struct o_101f9010_v0 *)eax)->f_0_2 = (uint16_t)0u;
+    ((struct o_101f9010_v1 *)edx)->f_0 = (uint8_t)0u;
     if (esi != 1u)
     {
-        eax = eax + 0x20u;
-        edx = edx + 0x16u;
+        eax = (uintptr_t)((((struct o_101f9010_v0 *)eax) + (1)));
+        edx = (uintptr_t)((((struct o_101f9010_v1 *)edx) + (1)));
         esi = esi - 1u;
         goto L_101f902b;
     }
-    eax = eax + 0x20u;
-    edx = edx + 0x16u;
+    eax = (uintptr_t)((((struct o_101f9010_v0 *)eax) + (1)));
+    edx = (uintptr_t)((((struct o_101f9010_v1 *)edx) + (1)));
     if (edi != 1u)
     {
         edi = edi - 1u;
         goto L_101f9026;
     }
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10eu), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10fu), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xa48u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xa45u), (uint8_t)(0u));
-    if ((uint8_t)arg1 != 0u)
+    self->a_0[1].f_7a_1 = (uint8_t)0u;
+    self->a_0[1].f_7b_1 = (uint8_t)0u;
+    self->f_a48 = (uint8_t)0u;
+    self->f_a45 = (uint8_t)0u;
+    if (((uint8_t)arg1) != 0u)
     {
-        eax = (eax & 0xffffff00u) | (uint8_t)arg1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1);
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (uint8_t)arg1;
-        xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xa45u), (uint8_t)(1u));
+        eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1);
+        self->f_a45 = (uint8_t)1u;
     }
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_ClearGroup(a0, a1) YkWndMapMain_ClearGroup((struct o_101f9010_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

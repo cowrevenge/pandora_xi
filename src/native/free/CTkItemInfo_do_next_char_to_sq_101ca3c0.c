@@ -9,26 +9,26 @@ uint32_t CTkItemInfo_do_next_char_to_sq(void *self, uintptr_t arg4, uintptr_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10038720_2 **)(uintptr_t)(xi_my + (12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_c (*(struct o_10004f10_v370 **)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10038720_2 *a_c;
-    a_c = (struct o_10038720_2 *)arg_0xc;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10004f10_v370 *arg_at_c;
+    arg_at_c = (struct o_10004f10_v370 *)arg_0xc;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t ebx;
@@ -47,7 +47,7 @@ uint32_t CTkItemInfo_do_next_char_to_sq(void *self, uintptr_t arg4, uintptr_t ar
     arg_0xc = t1;
     l_8.f_0 = in_esi;
     l_c.f_0 = in_edi;
-    if (((struct o_101ca3c0_9 *)t1)->f_0_1 == 0u)
+    if ((*((uint8_t *)t1)) == 0u)
     {
         ebx = t1;
         esi = 0u;
@@ -58,14 +58,14 @@ uint32_t CTkItemInfo_do_next_char_to_sq(void *self, uintptr_t arg4, uintptr_t ar
     ebx = t1;
     esi = 0u;
 L_101ca3d3:;
-    l_10.f_0 = (uintptr_t)(&a_c);
-    *out_eax = (uintptr_t)(&a_c);
-    *out_ecx = (uintptr_t)((void *)ecx);
+    l_10.f_0 = (uintptr_t)(&arg_at_c);
+    *out_eax = (uintptr_t)(&arg_at_c);
+    *out_ecx = ecx;
     *out_edx = edx;
     {
         l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
-        t2 = menu_cnqframe_fn_1011ce80((uintptr_t)((void *)(*out_ecx)), &a_c, (*out_eax), (*out_edx), out_ecx, out_edx);
+        t2 = menu_cnqframe_fn_1011ce80((*out_ecx), &arg_at_c, (*out_eax), (*out_edx), out_ecx, out_edx);
     }
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -73,9 +73,9 @@ L_101ca3d3:;
     *out_edx = t4;
     t5 = (XI_AT(-24) font_char_advance_width(t2));
     t6 = (*out_edx);
-    if (((struct o_101ca3c0_9 *)a_c)->f_0_1 != 0u)
+    if ((*((uint8_t *)arg_0xc)) != 0u)
     {
-        ecx = (uintptr_t)a_c;
+        ecx = arg_0xc;
         edx = t6;
         esi = esi + (uint32_t)t5;
         goto L_101ca3d3;
@@ -90,12 +90,12 @@ L_101ca3f1:;
     l_20.f_0 = t7;
     {
         pnx_callee_eax = (*out_eax);
-        ((XI_AT(-36) mojishadow(t7, (uint32_t)((int16_t)arg2), ebx, 0u, arg4, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-36) mojishadow(t7, (uint32_t)((int16_t)arg2), ebx, 0u, arg4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     return esi + ((uint32_t)((int16_t)arg1));
 }
 
-#undef a_c
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18

@@ -9,22 +9,22 @@ uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_100c3cf0_v20 *)(uintptr_t)(xi_my + (4)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_100c3cf0_v20 a_4;
-    a_4.f_0 = arg1;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    uintptr_t arg_at_4;
+    arg_at_4 = arg1;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
@@ -37,13 +37,13 @@ uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintpt
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_100c3cf0_v20 *t5;
+    uintptr_t *t5;
     uintptr_t t6;
     uintptr_t t7;
     l_4.f_0 = in_esi;
-    if (self->f_5c4 == 0)
+    if (self->a_13c[72].f_8_4 == 0)
     {
-        eax = self->f_5c4;
+        eax = self->a_13c[72].f_8_4;
         edi = in_edi;
     }
     else
@@ -58,17 +58,17 @@ uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintpt
         t4 = (uint32_t)(*out_edx);
         l_c.f_0 = t3;
         l_10.f_0 = 7u;
-        l_14.f_0 = (uintptr_t)(&a_4);
+        l_14.f_0 = (uintptr_t)(&arg_at_4);
         *out_edx = t4;
-        t5 = ((struct o_100c3cf0_v20 *)(XI_AT(-24) SqsSePlay((void *)t4, (struct x_XiDateTime *)(&a_4), 7u, t3, reg_ebp, reg_ebx, (*out_edi), reg_esi, out_edx)));
+        t5 = ((uintptr_t *)(XI_AT(-24) SqsSePlay((void *)t4, (struct x_XiDateTime *)(&arg_at_4), 7u, t3, reg_ebp, reg_ebx, (*out_edi), reg_esi, out_edx)));
         t6 = (*out_edx);
-        if (t5->f_0 == 0)
+        if ((*t5) == 0)
         {
-            eax = t5->f_0;
+            eax = *t5;
         }
         else
         {
-            eax = t5->f_0;
+            eax = *t5;
             edx = t6;
             if ((*((uintptr_t *)eax)) == 0)
             {
@@ -81,7 +81,7 @@ uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintpt
                 l_10.f_0 = 0u;
                 l_14.f_0 = (uintptr_t)self;
                 l_18.f_0 = (uintptr_t)self;
-                t7 = (XI_AT(-28) Scheduler_Execute((struct o_10056b80_1 *)eax, 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
+                t7 = (XI_AT(-28) Scheduler_Execute((struct o_10056c70_0 *)eax, 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
                 eax = t7;
             }
         }
@@ -92,7 +92,7 @@ uintptr_t XiLiftActor_LiftMove(struct o_100c3cf0_0 *self, uintptr_t arg1, uintpt
     return eax;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

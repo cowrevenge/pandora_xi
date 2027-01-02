@@ -5,12 +5,12 @@
 void png_set_interlace_handling(struct o_102c3149_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    if (param_1->f_123 == '\0')
+    if (param_1->f_123_1 == '\0')
     {
         *out_eax = 1;
         return;
     }
-    param_1->f_70 = (uint32_t)(param_1->f_70 | 2);
+    param_1->f_70 = (uint32_t)((uint32_t)param_1->f_70 | 2);
     *out_eax = 7;
     return;
 }

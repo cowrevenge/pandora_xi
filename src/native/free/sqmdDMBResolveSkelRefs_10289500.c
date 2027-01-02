@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqmdDMBResolveSkelRefs(struct o_10289500_0 *arg1, struct o_10289500_1 *arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdDMBResolveSkelRefs(struct o_10289500_0 *arg1, struct o_10289010_v1756 *arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -35,10 +35,10 @@ void sqmdDMBResolveSkelRefs(struct o_10289500_0 *arg1, struct o_10289500_1 *arg2
     {
         edi = 0u;
     L_10289511:;
-        if ((arg1->f_54->a_0[(int32_t)edi].f_0 & 0x20u) == 0u)
+        if ((arg1->f_54->a_0[(int32_t)edi].f_0_1 & 0x20u) == 0u)
         {
             t1 = arg1->f_50[(int32_t)edi];
-            if ((t1 >> 0x10u) == arg3)
+            if (t1 >> 0x10u == arg3)
             {
                 ecx = (uintptr_t)arg1->f_50;
                 ebp = (uint16_t)t1;
@@ -76,4 +76,4 @@ void sqmdDMBResolveSkelRefs(struct o_10289500_0 *arg1, struct o_10289500_1 *arg2
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdDMBResolveSkelRefs(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) sqmdDMBResolveSkelRefs((struct o_10289500_0 *)(uintptr_t)(a0), (struct o_10289500_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define sqmdDMBResolveSkelRefs(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) sqmdDMBResolveSkelRefs((struct o_10289500_0 *)(uintptr_t)(a0), (struct o_10289010_v1756 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

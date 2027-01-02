@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NT_global_state_routine_100d9560.h"
 
-uintptr_t NT_global_state_routine(struct o_1003df90_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t NT_global_state_routine(struct o_1000c900_v111 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t ebx;
@@ -70,4 +70,4 @@ L_100d95c9:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_global_state_routine(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)NT_global_state_routine((struct o_1003df90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4)))
+#define NT_global_state_routine(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)NT_global_state_routine((struct o_1000c900_v111 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4)))

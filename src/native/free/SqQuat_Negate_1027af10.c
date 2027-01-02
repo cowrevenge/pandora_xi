@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_Negate_1027af10.h"
 
-uintptr_t SqQuat_Negate(struct o_1027a9f0_2 *param_1)
+uintptr_t SqQuat_Negate(struct o_1005ed30_2 *param_1)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ uintptr_t SqQuat_Negate(struct o_1027a9f0_2 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_Negate(a0) ((uint32_t)(uintptr_t)SqQuat_Negate((struct o_1027a9f0_2 *)(uintptr_t)(a0)))
+#define SqQuat_Negate(a0) ((uint32_t)(uintptr_t)SqQuat_Negate((struct o_1005ed30_2 *)(uintptr_t)(a0)))

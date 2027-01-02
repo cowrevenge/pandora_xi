@@ -8,10 +8,10 @@ void XiAtelBuff_fn_100956c0(struct o_100845f0_v0 *param_1, uintptr_t *out_eax, u
 {
     char cVar1;
     uint8_t uVar2;
-    cVar1 = (XiAtelBuff_fn_100956f0((struct o_10095680_0 *)param_1, 0xff, out_eax), (uint32_t)(*out_eax));
+    cVar1 = (XiAtelBuff_fn_100956f0((struct o_10084350_v0 *)param_1, 0xff, out_eax), (uint32_t)(*out_eax));
     if (cVar1 == '\0')
     {
-        uVar2 = XiAtelBuff_fn_10095750((struct o_10095680_0 *)((struct o_100845f0_v0 *)(*out_ecx)), 255u);
+        uVar2 = XiAtelBuff_fn_10095750((struct o_10084350_v0 *)(*out_ecx), 255u);
         *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)uVar2) & 0xffu));
         return;
     }

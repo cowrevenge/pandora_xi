@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10145ca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10145ca0 */
+#define XI_TYPED
 #include "CTkMyRoom2SubA_OnInitialUpdatePrimitive_10145ca0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "gcItemMaxSpaceGet_100eb940.h"
@@ -7,87 +7,87 @@
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
-uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(struct o_10145ca0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t loc_8;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t loc_8;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t23;
     uint32_t t24;
-    uint32_t t25;
-    uint32_t t26;
-    uint32_t t27;
-    uint32_t t28;
-    uint32_t t29;
-    uint32_t t3;
+    uintptr_t t25;
+    uintptr_t t26;
+    uintptr_t t27;
+    uintptr_t t28;
+    uintptr_t t29;
+    uintptr_t t3;
     uint32_t t30;
-    uint32_t t31;
-    uint32_t t32;
-    uint32_t t33;
-    uint32_t t34;
+    uintptr_t t31;
+    uintptr_t t32;
+    uintptr_t t33;
+    uintptr_t t34;
     uint32_t t35;
-    uint32_t t36;
-    uint32_t t37;
-    uint32_t t38;
-    uint32_t t39;
-    uint32_t t4;
-    uint32_t t40;
+    uintptr_t t36;
+    uintptr_t t37;
+    uintptr_t t38;
+    uintptr_t t39;
+    uintptr_t t4;
+    uintptr_t t40;
     uint32_t t41;
-    uint32_t t42;
-    uint32_t t43;
-    uint32_t t44;
-    uint32_t t45;
-    uint32_t t46;
+    uintptr_t t42;
+    uintptr_t t43;
+    uintptr_t t44;
+    uintptr_t t45;
+    uintptr_t t46;
     uint32_t t47;
-    uint32_t t48;
-    uint32_t t49;
-    uint32_t t5;
-    uint32_t t50;
-    uint32_t t51;
+    uintptr_t t48;
+    uintptr_t t49;
+    uintptr_t t5;
+    uintptr_t t50;
+    uintptr_t t51;
     uint32_t t52;
-    uint32_t t53;
-    uint32_t t54;
-    uint32_t t55;
-    uint32_t t56;
-    uint32_t t57;
+    uintptr_t t53;
+    uintptr_t t54;
+    uintptr_t t55;
+    uintptr_t t56;
+    uintptr_t t57;
     uint32_t t58;
-    uint32_t t59;
-    uint32_t t6;
-    uint32_t t60;
-    uint32_t t61;
-    uint32_t t62;
-    uint32_t t63;
+    uintptr_t t59;
+    uintptr_t t6;
+    uintptr_t t60;
+    uintptr_t t61;
+    uintptr_t t62;
+    uintptr_t t63;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t8;
+    uintptr_t t9;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = menu_itmstora_fn_100ec470();
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((uint8_t)t1 != 0u)
+    if (((uint8_t)t1) != 0u)
     {
         ecx = t2;
         edx = t3;
@@ -95,33 +95,33 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     else
     {
         edx = t3;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 4u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 5u;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
         edx = t5;
     }
-    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e44u))));
+    t6 = g_10666e44->f_0;
     *out_eax = t6;
     *out_ecx = ecx;
     *out_edx = edx;
-    t7 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t6, out_ecx);
+    t7 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t6, out_ecx);
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    if ((uint8_t)t7 != 0u)
+    if (((uint8_t)t7) != 0u)
     {
         ecx = t8;
         edx = t9;
@@ -129,36 +129,39 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     else
     {
         edx = t9;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 5u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 6u;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         ecx = t10;
         edx = t11;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+    if (self->a_0[0].f_14_4 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+        eax = self->a_0[0].f_14_4;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+        eax = self->a_0[0].f_14_4;
         *out_edx = edx;
-        { pnx_callee_eax = eax; t12 = (gm_debug_prefix_wrapper(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+        {
+            pnx_callee_eax = eax;
+            t12 = (gm_debug_prefix_wrapper(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        }
         t13 = (*out_edx);
-        if ((uint8_t)t12 != 0u)
+        if (((uint8_t)t12) != 0u)
         {
             eax = t12;
             edx = t13;
@@ -167,19 +170,22 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
         {
             eax = t12;
             edx = t13;
-            *out_eax = eax;
+            *out_eax = (uint32_t)eax;
             *out_edx = edx;
-            t14 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, 1u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t14 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 1u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t15 = (*out_edx);
             eax = t14;
             edx = t15;
         }
     }
     *out_eax = eax;
-    *out_ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    *out_ecx = g_104dfd98;
     *out_edx = edx;
-    t16 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    { pnx_callee_eax = (*out_eax); t17 = (menu_roomlist_fn_100f97a0(t16, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    t16 = g_104dfd98;
+    {
+        pnx_callee_eax = (*out_eax);
+        t17 = (uint32_t)(menu_roomlist_fn_100f97a0(t16, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 != 0u)
@@ -189,20 +195,20 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     else
     {
         edx = t19;
-        t20 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t20), 5u, 2u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t20 = self->a_0[0].f_8_4;
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t20, 5u, 2u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t21 = (*out_ecx);
         ecx = t21;
     }
-    t22 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e50u))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10666e50u));
+    t22 = ((struct o_10010370_v28 *)g_10666e50)->f_0;
+    *out_eax = g_10666e50;
     *out_ecx = ecx;
     *out_edx = t22;
-    t23 = (XI_GLOBAL(uint32_t, 0x10666e50u));
-    t24 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t22, out_ecx);
+    t23 = g_10666e50;
+    t24 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t22, out_ecx);
     t25 = (*out_ecx);
     t26 = (*out_edx);
-    if ((uint8_t)t24 != 0u)
+    if (((uint8_t)t24) != 0u)
     {
         ecx = t25;
         edx = t26;
@@ -210,94 +216,94 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     else
     {
         edx = t26;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 8u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 9u;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t27 = (*out_ecx);
         t28 = (*out_edx);
         ecx = t27;
         edx = t28;
     }
-    t29 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e54u))));
+    t29 = ((struct o_10010370_v28 *)g_10666e54)->f_0;
     *out_eax = t29;
     *out_edx = edx;
-    t30 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t29, out_ecx);
+    t30 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t29, out_ecx);
     t31 = (*out_edx);
-    if ((uint8_t)t30 != 0u)
+    if (((uint8_t)t30) != 0u)
     {
         edx = t31;
     }
     else
     {
         edx = t31;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 9u;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xau;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t32 = (*out_edx);
         edx = t32;
     }
-    t33 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e58u))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10666e58u));
+    t33 = g_10666e58->f_0;
+    *out_eax = (uintptr_t)g_10666e58;
     *out_ecx = t33;
     *out_edx = edx;
-    t34 = (XI_GLOBAL(uint32_t, 0x10666e58u));
-    t35 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t33, out_ecx);
+    t34 = (uintptr_t)g_10666e58;
+    t35 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t33, out_ecx);
     t36 = (*out_ecx);
     t37 = (*out_edx);
-    if ((uint8_t)t35 != 0u)
+    if (((uint8_t)t35) != 0u)
     {
         ecx = t36;
     }
     else
     {
         edx = t37;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xau;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xbu;
         }
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t38 = (*out_ecx);
         ecx = t38;
     }
-    t39 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e5cu))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10666e5cu));
+    t39 = ((struct o_10010370_v28 *)g_10666e5c)->f_0;
+    *out_eax = g_10666e5c;
     *out_ecx = ecx;
     *out_edx = t39;
-    t40 = (XI_GLOBAL(uint32_t, 0x10666e5cu));
-    t41 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t39, out_ecx);
+    t40 = g_10666e5c;
+    t41 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t39, out_ecx);
     t42 = (*out_ecx);
     t43 = (*out_edx);
-    if ((uint8_t)t41 != 0u)
+    if (((uint8_t)t41) != 0u)
     {
         ecx = t42;
         edx = t43;
@@ -305,120 +311,123 @@ uint32_t CTkMyRoom2SubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     else
     {
         edx = t43;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xbu;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xcu;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t44 = (*out_ecx);
         t45 = (*out_edx);
         ecx = t44;
         edx = t45;
     }
-    t46 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e60u))));
+    t46 = ((struct o_10010370_v28 *)g_10666e60)->f_0;
     *out_eax = t46;
     *out_edx = edx;
-    t47 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t46, out_ecx);
+    t47 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t46, out_ecx);
     t48 = (*out_edx);
-    if ((uint8_t)t47 != 0u)
+    if (((uint8_t)t47) != 0u)
     {
         edx = t48;
     }
     else
     {
         edx = t48;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xcu;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xdu;
         }
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t49 = (*out_edx);
         edx = t49;
     }
-    t50 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e64u))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10666e64u));
+    t50 = g_10666e64->f_0;
+    *out_eax = (uintptr_t)g_10666e64;
     *out_ecx = t50;
     *out_edx = edx;
-    t51 = (XI_GLOBAL(uint32_t, 0x10666e64u));
-    t52 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t50, out_ecx);
+    t51 = (uintptr_t)g_10666e64;
+    t52 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t50, out_ecx);
     t53 = (*out_ecx);
     t54 = (*out_edx);
-    if ((uint8_t)t52 != 0u)
+    if (((uint8_t)t52) != 0u)
     {
         ecx = t53;
     }
     else
     {
         edx = t54;
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+        if (self->a_0[0].f_14_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xdu;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+            eax = self->a_0[0].f_14_4;
+            ecx = self->a_0[0].f_8_4;
             loc_8 = 0xeu;
         }
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, loc_8, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, loc_8, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t55 = (*out_ecx);
         ecx = t55;
     }
-    t56 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e68u))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10666e68u));
+    t56 = ((struct o_10010370_v28 *)g_10666e68)->f_0;
+    *out_eax = g_10666e68;
     *out_edx = t56;
-    t57 = (XI_GLOBAL(uint32_t, 0x10666e68u));
-    t58 = gcItemMaxSpaceGet((pnx_sp0_src - 0xcu), t56, out_ecx);
+    t57 = g_10666e68;
+    t58 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t56, out_ecx);
     t59 = (*out_edx);
-    if ((uint8_t)t58 != 0u)
+    if (((uint8_t)t58) != 0u)
     {
         eax = t58;
         edx = t59;
         goto L_10145e60;
     }
     edx = t59;
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+    if (self->a_0[0].f_14_4 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+        eax = self->a_0[0].f_14_4;
+        ecx = self->a_0[0].f_8_4;
         goto L_10145e57;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-    ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    eax = self->a_0[0].f_14_4;
+    ecx = self->a_0[0].f_8_4;
     *out_eax = eax;
     *out_edx = edx;
-    t60 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, 0xfu, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t60 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 0xfu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t61 = (*out_edx);
     *out_edx = t61;
     return t60;
-L_10145e57: ;
+L_10145e57:;
     *out_eax = eax;
     *out_edx = edx;
-    t62 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), 5u, 0xeu, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t62 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)ecx, 5u, 0xeu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t63 = (*out_edx);
     eax = t62;
     edx = t63;
-L_10145e60: ;
+L_10145e60:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMyRoom2SubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkMyRoom2SubA_OnInitialUpdatePrimitive((struct o_10145ca0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

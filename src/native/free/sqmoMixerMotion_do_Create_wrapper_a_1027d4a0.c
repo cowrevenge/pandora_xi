@@ -20,13 +20,13 @@ uintptr_t sqmoMixerMotion_do_Create_wrapper_a(uint32_t pnx_entry, struct o_1027d
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    struct o_10001e70_v187 *t1;
+    struct o_10001520_v178 *t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     struct o_1027d4a0_5 *t5;
     uintptr_t t6;
-    struct o_10067b70_1 *t7;
+    struct o_10111a60_12 *t7;
     uint32_t t8;
     switch (pnx_entry)
     {

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DecodePremult_102f21fb.h"
 
-uint32_t DecodePremult(struct x_KzFQuat *self, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t DecodePremult(struct o_10003710_v59 *self, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -92,4 +92,4 @@ L_102f2217:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DecodePremult(a0, a1, a2, a3, a4, a5) DecodePremult((struct x_KzFQuat *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5))
+#define DecodePremult(a0, a1, a2, a3, a4, a5) DecodePremult((struct o_10003710_v59 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5))

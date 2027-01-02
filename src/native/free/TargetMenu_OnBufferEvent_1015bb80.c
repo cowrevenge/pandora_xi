@@ -10,7 +10,7 @@ uintptr_t TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     struct o_100013c0_v172 **ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uint32_t t10;
     uintptr_t t2;
@@ -19,7 +19,7 @@ uintptr_t TargetMenu_OnBufferEvent(uint32_t arg2, struct o_1015bb80_1 *arg3, uin
     uintptr_t t5;
     struct o_100013c0_v172 *t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     if (arg2 != 0x1400u)
     {
@@ -38,7 +38,7 @@ L_1015bbab:;
     if (arg3->f_150c == 0)
     {
         eax = arg2;
-        edx = (uint32_t)in_edx;
+        edx = in_edx;
     }
     else
     {
@@ -46,8 +46,8 @@ L_1015bbab:;
         *out_eax = (uintptr_t)(*ecx);
         *out_edx = in_edx;
         t6 = *ecx;
-        t7 = XI_CALL_AT(-4, (uintptr_t)t6->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
-        t8 = (uint32_t)(*out_edx);
+        t7 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t6 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }

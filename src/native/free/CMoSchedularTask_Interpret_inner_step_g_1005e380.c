@@ -1,23 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e380 */
+#define XI_TYPED
 #include "CMoSchedularTask_Interpret_inner_step_g_1005e380.h"
 
-void CMoSchedularTask_Interpret_inner_step_g(uint32_t *param_1)
+uintptr_t CMoSchedularTask_Interpret_inner_step_g(struct o_10057fb0_v31317 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)));
-      iVar2 = 0;
-      if (((int16_t)(0) < (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (28))))) {
-        do {
-          xi_st8(XI_PTR(unsigned char *, iVar1 + 0x24 + iVar2), (uint8_t)(1));
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)));
-          iVar2 = iVar2 + 1;
-        } while (((int16_t)(iVar2) < (int16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (28)))));
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    t1 = ((struct o_1015ee40_v31 *)param_1->f_c)->f_1c;
+    if (((int16_t)t1) <= 0)
+    {
+        eax = param_1->f_c;
+    }
+    else
+    {
+        eax = param_1->f_c;
+        edx = 0u;
+    L_1005e38c:;
+        *(uint8_t *)(eax + edx + 36) = (uint8_t)1u;
+        if (((int32_t)((uint32_t)edx + 1u)) < ((int16_t)((struct o_1015ee40_v31 *)param_1->f_c)->f_1c))
+        {
+            eax = param_1->f_c;
+            edx = (uint32_t)edx + 1u;
+            goto L_1005e38c;
+        }
+        eax = param_1->f_c;
+    }
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchedularTask_Interpret_inner_step_g(a0) ((uint32_t)(uintptr_t)CMoSchedularTask_Interpret_inner_step_g((struct o_10057fb0_v31317 *)(uintptr_t)(a0)))

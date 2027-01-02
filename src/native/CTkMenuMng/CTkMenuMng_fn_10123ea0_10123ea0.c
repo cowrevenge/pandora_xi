@@ -2,8 +2,9 @@
 #define XI_TYPED
 #include "CTkMenuMng_fn_10123ea0_10123ea0.h"
 
-void CTkMenuMng_fn_10123ea0(void)
+uint32_t CTkMenuMng_fn_10123ea0(void)
 {
-    ((struct o_104e1c3c *)&g_104e1958.a_0[0].p_2e4)->f_0_4 = 1;
-    return;
+    uint32_t in_eax = 0u;
+    ((struct o_104e1c3c *)&g_104e1958.a_0[0].p_2e4)->f_0_1 = (uint8_t)1u;
+    return in_eax;
 }

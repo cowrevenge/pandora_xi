@@ -1,32 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102530e0 */
 #define XI_TYPED
 #include "StTrigger_BuildFromFXT_102530e0.h"
+#include "sqMemFree_10276110.h"
+#include "sqopSystemActivate_102531d0.h"
 #include "sqopSystemBuild_10289940.h"
 
-/* not converted yet: sqopSystemActivate */
-#ifdef XI_JUDGE32
-#include "sqopSystemActivate_102531d0.h"
-#ifdef XI_STACK
-#define sqopSystemActivate(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(sqopSystemActivate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define sqopSystemActivate(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(sqopSystemActivate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t sqopSystemActivate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define sqopSystemActivate(sp, ...) (sqopSystemActivate)(__VA_ARGS__)
-#endif
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -43,12 +21,12 @@ uintptr_t StTrigger_BuildFromFXT(void *self, uintptr_t arg1, uint32_t arg2, stru
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -113,7 +91,7 @@ uintptr_t StTrigger_BuildFromFXT(void *self, uintptr_t arg1, uint32_t arg2, stru
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = ((uint32_t)sqMemFree(-48, arg1, (uintptr_t)(&g_10389ca0), 0x7du, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    t6 = (XI_AT(-48) sqMemFree(arg1, (uintptr_t)(&g_10389ca0), 0x7du, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return t6;
@@ -121,7 +99,7 @@ L_1025312c:;
     if (arg1 != 0)
     {
         *out_ecx = ecx;
-        t8 = ((uint32_t)sqMemFree(-32, arg1, (uintptr_t)(&g_10389ca0), 0x81u, in_df, &pnx_callee_eax, out_ecx, out_edx));
+        t8 = (uint32_t)(XI_AT(-32) sqMemFree(arg1, (uintptr_t)(&g_10389ca0), 0x81u, in_df, &pnx_callee_eax, out_ecx, out_edx));
         t9 = (*out_ecx);
         eax = t8;
         ecx = t9;
@@ -132,7 +110,7 @@ L_1025312c:;
     {
         l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
-        t11 = ((uint32_t)sqopSystemActivate(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg3, eax, (*out_edx), out_ecx, out_edx));
+        t11 = sqopSystemActivate(((void *)(*out_ecx)), (struct o_102531d0_1 *)arg3, eax, (*out_edx), out_ecx, out_edx);
     }
     t12 = (*out_edx);
     *out_edx = t12;
@@ -145,7 +123,7 @@ L_10253158:;
     else
     {
         *out_edx = in_edx;
-        ((uint32_t)sqMemFree(-32, arg1, (uintptr_t)(&g_10389ca0), 0x6du, in_df, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-32) sqMemFree(arg1, (uintptr_t)(&g_10389ca0), 0x6du, in_df, &pnx_callee_eax, out_ecx, out_edx));
         t13 = (uint32_t)(*out_edx);
         edx = t13;
     }
@@ -155,8 +133,6 @@ L_10253158:;
     return t14;
 }
 
-#undef sqopSystemActivate
-#undef sqMemFree
 #undef sq_debug_printf
 #undef l_10
 #undef l_1c

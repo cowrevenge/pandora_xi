@@ -13,10 +13,10 @@ void CD3DXSzStack_dtor(struct o_102f52f0_0 *self, uint32_t in_eax, uintptr_t in_
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t *t3;
-    if (self->f_0 != 0)
+    uintptr_t *t3;
+    if (self->a_0[0].f_0 != 0)
     {
-        if (self->f_4 == 0u)
+        if (self->a_0[0].f_4 == 0)
         {
             eax = in_eax;
             ecx = (uintptr_t)self;
@@ -27,28 +27,28 @@ void CD3DXSzStack_dtor(struct o_102f52f0_0 *self, uint32_t in_eax, uintptr_t in_
         edx = in_edx;
         edi = 0u;
     L_102f5300:;
-        if (self->f_0[(int32_t)edi] == 0u)
+        if (self->a_0[0].f_0[(int32_t)edi] == 0)
         {
-            eax = self->f_0[(int32_t)edi];
+            eax = self->a_0[0].f_0[(int32_t)edi];
         }
         else
         {
-            eax = self->f_0[(int32_t)edi];
+            eax = self->a_0[0].f_0[(int32_t)edi];
             *out_eax = eax;
             *out_edx = edx;
-            t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, &pnx_callee_ecx));
+            t1 = (uint32_t)(XI_AT(-16) operator_delete(eax, out_eax, &pnx_callee_ecx));
             t2 = (*out_edx);
             ecx = eax;
             eax = t1;
             edx = t2;
         }
-        if ((edi + 1u) < self->f_4)
+        if ((edi + 1u) < (uint32_t)self->a_0[0].f_4)
         {
             edi = edi + 1u;
             goto L_102f5300;
         }
     L_102f5316:;
-        t3 = self->f_0;
+        t3 = self->a_0[0].f_0;
         (XI_AT(-16) operator_delete((uintptr_t)t3, out_eax, &pnx_callee_ecx));
     }
     return;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_IsIdOutsideList_100ad7c0.h"
 
-uint32_t XiEvent_IsIdOutsideList(uint32_t in_eax)
+uintptr_t XiEvent_IsIdOutsideList(uint32_t in_eax)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -495,3 +495,6 @@ L_100ad7f9:;
 L_100ad7fc:;
     return (eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_IsIdOutsideList(a0) ((uint32_t)(uintptr_t)XiEvent_IsIdOutsideList((a0)))

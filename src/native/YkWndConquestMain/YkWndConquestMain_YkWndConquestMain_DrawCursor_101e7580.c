@@ -17,7 +17,7 @@ void YkWndConquestMain_YkWndConquestMain_DrawCursor(uintptr_t param_1, uintptr_t
     uintptr_t t2;
     *out_eax = param_1;
     *out_edx = in_edx;
-    t1 = (XI_AT(-8) menu_cnqframe_fn_101ca4e0((uintptr_t)self, (*out_edx), reg_esi, (struct o_101ca3c0_9 *)param_1, out_ecx, out_edx));
+    t1 = (XI_AT(-8) menu_cnqframe_fn_101ca4e0((uintptr_t)self, (*out_edx), reg_esi, (uint8_t *)param_1, out_ecx, out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

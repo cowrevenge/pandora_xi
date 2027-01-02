@@ -2,59 +2,31 @@
 #define XI_TYPED
 #include "CXiActor_ComputeDrawState_10083430.h"
 #include "Acter_IsBytes1FFBothIn89NotEqual_1008e8d0.h"
+#include "XiActorHandle_GetActor_10081550.h"
+#include "XiActor_CXiActor_IsModelMissingOrSuppressed_10084580.h"
 #include "XiActor_GetGameStatus_10084390.h"
 #include "XiActor_XiActor_GetRenderFlags0_Bit13_10084140.h"
 #include "XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState_1008e140.h"
 #include "YkCommon_ActorPairTest1FF_101cc220.h"
+#include "YkCommon_ActorTest1D0_101cc1d0.h"
 #include "config_get_value_10193850.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-/* not converted yet: XiActor_CXiActor_IsModelMissingOrSuppressed */
-#ifdef XI_JUDGE32
-#include "XiActor_CXiActor_IsModelMissingOrSuppressed_10084580.h"
-#define XiActor_CXiActor_IsModelMissingOrSuppressed(a0, a1) (XiActor_CXiActor_IsModelMissingOrSuppressed)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiActor_CXiActor_IsModelMissingOrSuppressed(uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkCommon_ActorTest1D0 */
-#ifdef XI_JUDGE32
-#include "YkCommon_ActorTest1D0_101cc1d0.h"
-#ifdef XI_STACK
-#define YkCommon_ActorTest1D0(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkCommon_ActorTest1D0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define YkCommon_ActorTest1D0(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkCommon_ActorTest1D0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t YkCommon_ActorTest1D0(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YkCommon_ActorTest1D0(sp, ...) (YkCommon_ActorTest1D0)(__VA_ARGS__)
-#endif
-uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, struct o_10083430_11 *machine_ebp, struct o_10083430_12 *machine_edi, struct o_10076ab0_v1962 *machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10083430_v291 **)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10083430_v291 *l_8;
+    struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -67,7 +39,7 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
     uintptr_t esi;
     uintptr_t loc_4;
     uintptr_t loc_8;
-    struct o_10083430_11 *t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -92,7 +64,7 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_10083430_v291 *t6;
+    uint32_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -102,9 +74,9 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
@@ -119,9 +91,9 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
@@ -136,14 +108,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -154,14 +126,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -172,14 +144,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -189,14 +161,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
         case 6:
             eax = (*out_eax);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -206,14 +178,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
         case 7:
             eax = (*out_eax);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -224,14 +196,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -242,14 +214,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -260,14 +232,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -278,14 +250,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -296,14 +268,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -314,14 +286,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -332,14 +304,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -350,14 +322,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -368,14 +340,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -386,14 +358,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -404,14 +376,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -422,14 +394,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -440,14 +412,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -458,14 +430,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -476,14 +448,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -494,14 +466,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -512,14 +484,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -530,14 +502,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -548,14 +520,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -566,14 +538,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -584,14 +556,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -602,14 +574,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -620,14 +592,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -638,14 +610,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -656,14 +628,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -674,14 +646,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -692,14 +664,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -710,14 +682,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -728,14 +700,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -746,14 +718,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -764,14 +736,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -782,14 +754,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -800,14 +772,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -818,14 +790,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -836,14 +808,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -854,14 +826,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -872,14 +844,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -890,14 +862,14 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            ebp = (uintptr_t)machine_ebp;
-            esi = (uintptr_t)machine_esi;
-            edi = (uintptr_t)machine_edi;
+            ebp = machine_ebp;
+            esi = machine_esi;
+            edi = machine_edi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = (uintptr_t)l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
@@ -908,7 +880,7 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
             break;
     }
     *out_edx = in_edx;
-    t1 = ((struct o_10083430_11 *)XiActorHandle_GetActor(-28, (uintptr_t)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
+    t1 = (XI_AT(-28) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
     t2 = (*out_edx);
     t3 = arg_0x4;
     *out_edx = t2;
@@ -922,29 +894,29 @@ uintptr_t CXiActor_ComputeDrawState(uint32_t pnx_entry, uintptr_t arg4, uintptr_
     {
         eax = t4;
         edx = t5;
-        ebp = (uintptr_t)t1;
+        ebp = t1;
         edi = t3;
-        loc_4 = (uintptr_t)t1;
+        loc_4 = t1;
     E_10083466:;
         loc_8 = 0u;
     }
     else
     {
         edx = t5;
-        ebp = (uintptr_t)t1;
+        ebp = t1;
         edi = t3;
-        loc_4 = (uintptr_t)t1;
+        loc_4 = t1;
     E_1008345d:;
-        t6 = ((struct o_10083430_v290 *)ebp)->f_70;
-        eax = (uintptr_t)t6;
-        loc_8 = (uintptr_t)t6;
+        t6 = ((struct o_1002c990_v205 *)ebp)->f_70;
+        eax = t6;
+        loc_8 = t6;
     }
 E_1008346e:;
-    if (((struct o_10083430_v293 *)edi)->f_70 == 0)
+    if (((struct o_1002c990_v205 *)edi)->f_70 == 0u)
     {
         goto L_10083582;
     }
-    esi = (uintptr_t)((struct o_10083430_v293 *)edi)->f_70;
+    esi = ((struct o_1002c990_v205 *)edi)->f_70;
 E_10083479:;
     if (((uint32_t)((struct o_10083430_v295 *)esi)->f_1d0 & (uint32_t)arg4) == 0u)
     {
@@ -971,7 +943,7 @@ E_10083499:;
     {
         l_18.f_0 = in_edi;
         l_14.f_0 = in_esi;
-        t7 = YkCommon_ActorTest1D0(-32, (uintptr_t)((struct o_10076ab0_v1962 *)esi), eax, (*out_edx), out_ecx, out_edx);
+        t7 = YkCommon_ActorTest1D0((struct o_101cc1d0_0 *)((struct o_10083430_v311 *)esi), eax, (*out_edx), out_ecx, out_edx);
     }
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -997,7 +969,7 @@ E_100834ab:;
     {
         l_18.f_0 = in_edi;
         l_14.f_0 = in_esi;
-        t10 = YkCommon_ActorPairTest1FF((struct o_101cc220_0 *)((struct o_10076ab0_v1962 *)esi), eax);
+        t10 = YkCommon_ActorPairTest1FF((struct o_101cc220_0 *)esi, eax);
     }
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -1044,9 +1016,9 @@ E_100834cb:;
     ecx = t14;
     edx = t15;
 E_100834dc:;
-    if (!(((uint32_t)((struct o_10083430_v295 *)esi)->f_1d0 >> 8u) & 1u))
+    if (!((((struct o_10083430_v361 *)esi)->f_1d0 >> 8u) & 1u))
     {
-        eax = ((struct o_10083430_v295 *)esi)->f_1d0;
+        eax = ((struct o_10083430_v361 *)esi)->f_1d0;
         goto L_10083525;
     }
 E_100834e7:;
@@ -1079,7 +1051,7 @@ E_10083508:;
     {
         l_18.f_0 = in_edi;
         l_14.f_0 = in_esi;
-        t17 = YkCommon_ActorPairTest1FF((struct o_101cc220_0 *)((struct o_10076ab0_v1962 *)esi), eax);
+        t17 = YkCommon_ActorPairTest1FF((struct o_101cc220_0 *)esi, eax);
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -1120,12 +1092,12 @@ E_10083525:;
     }
     edx = t21;
 E_10083536:;
-    if (!(((uint32_t)((struct o_10083430_v363 *)esi)->f_12c >> 0x16u) & 1u))
+    if (!((((struct o_10062900_v141 *)esi)->f_12c >> 0x16u) & 1u))
     {
-        eax = (uint32_t)((struct o_10083430_v363 *)esi)->f_12c >> 0x16u;
+        eax = ((struct o_10062900_v141 *)esi)->f_12c >> 0x16u;
         goto L_10083556;
     }
-    eax = (uint32_t)((struct o_10083430_v363 *)esi)->f_12c >> 0x16u;
+    eax = ((struct o_10062900_v141 *)esi)->f_12c >> 0x16u;
 E_10083543:;
     if ((((struct o_10083430_v411 *)esi)->f_1d0 & 0xcu) != 0u)
     {
@@ -1152,7 +1124,7 @@ E_10083556:;
         E_10083562:;
             *out_eax = eax;
             *out_edx = edx;
-            t22 = (XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((struct o_1008e140_0 *)((struct o_10083430_v425 *)esi), &pnx_callee_eax), pnx_callee_eax);
+            t22 = (XiActor_XiActor_test_member_for_CXiActor_ComputeDrawState((struct o_10062900_v174 *)((struct o_10015510_v188 *)esi), &pnx_callee_eax), pnx_callee_eax);
             t23 = (*out_edx);
             if (((uint8_t)t22) == 0u)
             {
@@ -1165,7 +1137,7 @@ E_10083556:;
                 edx = t23;
             E_1008356d:;
                 *out_edx = edx;
-                t24 = (uint32_t)Acter_IsBytes1FFBothIn89NotEqual(esi, (struct o_1008e8d0_1 *)((struct o_10083430_v291 *)loc_8), eax);
+                t24 = (uint32_t)Acter_IsBytes1FFBothIn89NotEqual(esi, (struct o_1008e8d0_1 *)((struct o_10083430_v436 *)loc_8), eax);
                 t25 = (*out_edx);
                 if (((uint8_t)t24) == 0u)
                 {
@@ -1238,7 +1210,7 @@ E_100835b1:;
     return (uint32_t)eax & 0xffffff00u;
 L_100835bb:;
 E_100835bb:;
-    if (((struct o_10082d70_v135 *)edi)->f_b2 == 0u)
+    if (((struct o_10082c80_v203 *)edi)->f_b2 == 0u)
     {
         goto L_100835cf;
     }
@@ -1265,7 +1237,7 @@ E_100835e2:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t29 = (XiActor_CXiActor_IsModelMissingOrSuppressed((uintptr_t)((struct o_10083430_v491 *)edi), &pnx_callee_eax), pnx_callee_eax);
+        t29 = (XiActor_CXiActor_IsModelMissingOrSuppressed((struct o_10084580_0 *)((struct o_10083430_v491 *)edi), &pnx_callee_eax), pnx_callee_eax);
     }
     if (t29 == 0)
     {
@@ -1281,7 +1253,7 @@ E_100835ed:;
     return (uint32_t)eax & 0xffffff00u;
 L_100835f7:;
 E_100835f7:;
-    d30 = (double)((struct o_100817f0_v147 *)edi)->f_8c;
+    d30 = (double)((struct o_10082c80_v177 *)edi)->f_8c;
     if (!(d30 < ((double)g_103295d8)))
     {
         eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d30, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
@@ -1303,9 +1275,6 @@ E_10083614:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef XiActorHandle_GetActor
-#undef XiActor_CXiActor_IsModelMissingOrSuppressed
-#undef YkCommon_ActorTest1D0
 #undef l_10
 #undef l_14
 #undef l_18
@@ -1314,4 +1283,4 @@ E_10083614:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiActor_ComputeDrawState(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a14) CXiActor_ComputeDrawState(((a0) == 0x1008345du ? 1u : (a0) == 0x10083466u ? 2u : (a0) == 0x1008346eu ? 3u : (a0) == 0x10083479u ? 4u : (a0) == 0x10083487u ? 5u : (a0) == 0x10083491u ? 6u : (a0) == 0x10083499u ? 7u : (a0) == 0x100834a6u ? 8u : (a0) == 0x100834abu ? 9u : (a0) == 0x100834b8u ? 10u : (a0) == 0x100834bdu ? 11u : (a0) == 0x100834c7u ? 12u : (a0) == 0x100834cbu ? 13u : (a0) == 0x100834dcu ? 14u : (a0) == 0x100834e7u ? 15u : (a0) == 0x100834f7u ? 16u : (a0) == 0x10083501u ? 17u : (a0) == 0x10083508u ? 18u : (a0) == 0x10083515u ? 19u : (a0) == 0x1008351bu ? 20u : (a0) == 0x10083525u ? 21u : (a0) == 0x10083536u ? 22u : (a0) == 0x10083543u ? 23u : (a0) == 0x1008354cu ? 24u : (a0) == 0x10083556u ? 25u : (a0) == 0x1008355eu ? 26u : (a0) == 0x10083562u ? 27u : (a0) == 0x1008356du ? 28u : (a0) == 0x1008357du ? 29u : (a0) == 0x10083582u ? 30u : (a0) == 0x10083591u ? 31u : (a0) == 0x10083596u ? 32u : (a0) == 0x1008359bu ? 33u : (a0) == 0x100835a5u ? 34u : (a0) == 0x100835adu ? 35u : (a0) == 0x100835b1u ? 36u : (a0) == 0x100835bbu ? 37u : (a0) == 0x100835c5u ? 38u : (a0) == 0x100835cfu ? 39u : (a0) == 0x100835d8u ? 40u : (a0) == 0x100835e2u ? 41u : (a0) == 0x100835edu ? 42u : (a0) == 0x100835f7u ? 43u : (a0) == 0x1008360au ? 44u : (a0) == 0x10083614u ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (struct o_10083430_11 *)(uintptr_t)(a11), (struct o_10083430_12 *)(uintptr_t)(a12), (struct o_10076ab0_v1962 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))
+#define CXiActor_ComputeDrawState(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a14) CXiActor_ComputeDrawState(((a0) == 0x1008345du ? 1u : (a0) == 0x10083466u ? 2u : (a0) == 0x1008346eu ? 3u : (a0) == 0x10083479u ? 4u : (a0) == 0x10083487u ? 5u : (a0) == 0x10083491u ? 6u : (a0) == 0x10083499u ? 7u : (a0) == 0x100834a6u ? 8u : (a0) == 0x100834abu ? 9u : (a0) == 0x100834b8u ? 10u : (a0) == 0x100834bdu ? 11u : (a0) == 0x100834c7u ? 12u : (a0) == 0x100834cbu ? 13u : (a0) == 0x100834dcu ? 14u : (a0) == 0x100834e7u ? 15u : (a0) == 0x100834f7u ? 16u : (a0) == 0x10083501u ? 17u : (a0) == 0x10083508u ? 18u : (a0) == 0x10083515u ? 19u : (a0) == 0x1008351bu ? 20u : (a0) == 0x10083525u ? 21u : (a0) == 0x10083536u ? 22u : (a0) == 0x10083543u ? 23u : (a0) == 0x1008354cu ? 24u : (a0) == 0x10083556u ? 25u : (a0) == 0x1008355eu ? 26u : (a0) == 0x10083562u ? 27u : (a0) == 0x1008356du ? 28u : (a0) == 0x1008357du ? 29u : (a0) == 0x10083582u ? 30u : (a0) == 0x10083591u ? 31u : (a0) == 0x10083596u ? 32u : (a0) == 0x1008359bu ? 33u : (a0) == 0x100835a5u ? 34u : (a0) == 0x100835adu ? 35u : (a0) == 0x100835b1u ? 36u : (a0) == 0x100835bbu ? 37u : (a0) == 0x100835c5u ? 38u : (a0) == 0x100835cfu ? 39u : (a0) == 0x100835d8u ? 40u : (a0) == 0x100835e2u ? 41u : (a0) == 0x100835edu ? 42u : (a0) == 0x100835f7u ? 43u : (a0) == 0x1008360au ? 44u : (a0) == 0x10083614u ? 45u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))

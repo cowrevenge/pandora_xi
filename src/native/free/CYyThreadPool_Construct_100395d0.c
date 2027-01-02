@@ -5,9 +5,9 @@
 uintptr_t CYyThreadPool_Construct(struct o_100395d0_0 *param_1)
 {
     param_1->f_0 = (uintptr_t)c_1032aa14;
-    param_1->f_4 = (uint8_t)1u;
-    param_1->f_5 = (uint8_t)0u;
-    param_1->f_6 = (uint8_t)0u;
+    param_1->f_4_1 = (uint8_t)1u;
+    param_1->f_5_1 = (uint8_t)0u;
+    param_1->f_6_1 = (uint8_t)0u;
     param_1->f_8 = 0u;
     param_1->f_c = 0u;
     return (uintptr_t)param_1;

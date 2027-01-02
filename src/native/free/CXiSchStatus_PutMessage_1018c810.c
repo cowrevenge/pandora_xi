@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c810 */
 #define XI_TYPED
 #include "CXiSchStatus_PutMessage_1018c810.h"
-
-/* not converted yet: CXiSchStatus_CXiSchStatus_build_message */
-#ifdef XI_JUDGE32
 #include "CXiSchStatus_CXiSchStatus_build_message_1009e090.h"
-#ifdef XI_STACK
-#define CXiSchStatus_CXiSchStatus_build_message(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(CXiSchStatus_CXiSchStatus_build_message)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define CXiSchStatus_CXiSchStatus_build_message(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(CXiSchStatus_CXiSchStatus_build_message)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t CXiSchStatus_CXiSchStatus_build_message(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define CXiSchStatus_CXiSchStatus_build_message(sp, ...) (CXiSchStatus_CXiSchStatus_build_message)(__VA_ARGS__)
-#endif
+
 uint32_t CXiSchStatus_PutMessage(struct o_1018c810_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -54,17 +43,17 @@ L_1018c831:;
     }
     return (uint32_t)eax & 0xffffff00u;
 L_1018c83b:;
-    if ((uint32_t)esi < ((uint32_t)((int16_t)ecx->f_1c)))
+    if ((uint32_t)esi < ((uint32_t)((int16_t)ecx->f_1c_2)))
     {
-        eax = (uint32_t)((int16_t)ecx->f_1c);
+        eax = (uint32_t)((int16_t)ecx->f_1c_2);
         goto L_1018c848;
     }
-    eax = (uint32_t)((int16_t)ecx->f_1c);
+    eax = (uint32_t)((int16_t)ecx->f_1c_2);
     return ((uint32_t)eax) & 0xffffff00u;
 L_1018c848:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = CXiSchStatus_CXiSchStatus_build_message(-24, (uintptr_t)self, 0u, 0u, 0u, 0u, (*out_edx), esi, esi, out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)self, esi, 0u);
+    t1 = (XI_AT(-24) CXiSchStatus_CXiSchStatus_build_message((struct o_10057fb0_v25925 *)self, 0u, 0u, 0u, 0u, (*out_edx), esi, esi, out_eax, &pnx_callee_ecx, out_edx));
     t2 = (*out_edx);
     t3 = self->f_8_2;
     t4 = self->f_c;
@@ -75,8 +64,6 @@ L_1018c848:;
     return (((((uint32_t)t1 & 0xffff0000u) | t3) + 1u) & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef CXiSchStatus_CXiSchStatus_build_message
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CXiSchStatus_PutMessage(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CXiSchStatus_PutMessage((struct o_1018c810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

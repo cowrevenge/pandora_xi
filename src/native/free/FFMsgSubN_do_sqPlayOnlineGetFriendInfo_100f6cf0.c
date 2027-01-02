@@ -4,7 +4,7 @@
 #include "sqPlayOnlineGetBlackInfo_1030ff89.h"
 #include "sqPlayOnlineGetFriendInfo_1030ff73.h"
 
-uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t self, struct o_10064440_0 *arg1, uint32_t arg2, struct o_100f6cf0_4 *arg3, uint32_t in_cf, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FFMsgSubN_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, uintptr_t self, struct o_10067de0_1 *arg1, uint32_t arg2, struct o_100f6cf0_4 *arg3, uint32_t in_cf, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -600,15 +600,15 @@ E_100f6d4e:;
         goto L_100f6d66;
     }
 E_100f6d52:;
-    if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+    if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
         goto L_100f6d6a;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
 E_100f6d5c:;
     if (((uint8_t)ecx) != 0u)
     {
@@ -682,17 +682,17 @@ E_100f6daf:;
         goto L_100f6dc9;
     }
 E_100f6db3:;
-    if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+    if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        ebx = (ebx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
-        cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        ebx = (ebx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
+        cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
         goto L_100f6dcd;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    ebx = (ebx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    ebx = (ebx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
 E_100f6dbf:;
     if (((uint8_t)ecx) != 0u)
     {
@@ -749,4 +749,4 @@ E_100f6de7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsgSubN_do_sqPlayOnlineGetFriendInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a15) FFMsgSubN_do_sqPlayOnlineGetFriendInfo(((a0) == 0x100f6d00u ? 1u : (a0) == 0x100f6d09u ? 2u : (a0) == 0x100f6d13u ? 3u : (a0) == 0x100f6d21u ? 4u : (a0) == 0x100f6d30u ? 5u : (a0) == 0x100f6d34u ? 6u : (a0) == 0x100f6d40u ? 7u : (a0) == 0x100f6d46u ? 8u : (a0) == 0x100f6d4eu ? 9u : (a0) == 0x100f6d52u ? 10u : (a0) == 0x100f6d5cu ? 11u : (a0) == 0x100f6d66u ? 12u : (a0) == 0x100f6d6au ? 13u : (a0) == 0x100f6d6fu ? 14u : (a0) == 0x100f6d73u ? 15u : (a0) == 0x100f6d77u ? 16u : (a0) == 0x100f6d80u ? 17u : (a0) == 0x100f6d82u ? 18u : (a0) == 0x100f6d90u ? 19u : (a0) == 0x100f6d9fu ? 20u : (a0) == 0x100f6da5u ? 21u : (a0) == 0x100f6dafu ? 22u : (a0) == 0x100f6db3u ? 23u : (a0) == 0x100f6dbfu ? 24u : (a0) == 0x100f6dc9u ? 25u : (a0) == 0x100f6dcdu ? 26u : (a0) == 0x100f6dd2u ? 27u : (a0) == 0x100f6dd6u ? 28u : (a0) == 0x100f6ddau ? 29u : (a0) == 0x100f6de0u ? 30u : (a0) == 0x100f6de7u ? 31u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10064440_0 *)(uintptr_t)(a2), (a3), (struct o_100f6cf0_4 *)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (struct o_10004f10_18 *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define FFMsgSubN_do_sqPlayOnlineGetFriendInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a15) FFMsgSubN_do_sqPlayOnlineGetFriendInfo(((a0) == 0x100f6d00u ? 1u : (a0) == 0x100f6d09u ? 2u : (a0) == 0x100f6d13u ? 3u : (a0) == 0x100f6d21u ? 4u : (a0) == 0x100f6d30u ? 5u : (a0) == 0x100f6d34u ? 6u : (a0) == 0x100f6d40u ? 7u : (a0) == 0x100f6d46u ? 8u : (a0) == 0x100f6d4eu ? 9u : (a0) == 0x100f6d52u ? 10u : (a0) == 0x100f6d5cu ? 11u : (a0) == 0x100f6d66u ? 12u : (a0) == 0x100f6d6au ? 13u : (a0) == 0x100f6d6fu ? 14u : (a0) == 0x100f6d73u ? 15u : (a0) == 0x100f6d77u ? 16u : (a0) == 0x100f6d80u ? 17u : (a0) == 0x100f6d82u ? 18u : (a0) == 0x100f6d90u ? 19u : (a0) == 0x100f6d9fu ? 20u : (a0) == 0x100f6da5u ? 21u : (a0) == 0x100f6dafu ? 22u : (a0) == 0x100f6db3u ? 23u : (a0) == 0x100f6dbfu ? 24u : (a0) == 0x100f6dc9u ? 25u : (a0) == 0x100f6dcdu ? 26u : (a0) == 0x100f6dd2u ? 27u : (a0) == 0x100f6dd6u ? 28u : (a0) == 0x100f6ddau ? 29u : (a0) == 0x100f6de0u ? 30u : (a0) == 0x100f6de7u ? 31u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10067de0_1 *)(uintptr_t)(a2), (a3), (struct o_100f6cf0_4 *)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (struct o_10004f10_18 *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

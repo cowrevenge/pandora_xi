@@ -54,7 +54,7 @@ L_1015678d:;
     *out_edx = edx;
     {
         reg_ecx = arg1;
-        t4 = ((XI_AT(-16) TextInputFiles_Append((struct o_10154bf0_v69 *)t3, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+        t4 = ((XI_AT(-16) TextInputFiles_Append(t3, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     t5 = (*out_edx);
     *out_edx = t5;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "VCalibrate2_fn_1017ad90_1017ad90.h"
 
-struct o_100c3a60_v11 *VCalibrate2_fn_1017ad90(struct o_1017ad90_0 *self, uintptr_t arg1)
+uintptr_t VCalibrate2_fn_1017ad90(struct o_100426f0_1 *self, uintptr_t arg1)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -43,9 +43,9 @@ L_1017adc0:;
     }
     eax = 0u;
 L_1017adcb:;
-    return ((struct o_100c3a60_v11 *)eax);
-    return ((struct o_100c3a60_v11 *)eax);
+    return eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_1017ad90(a0, a1) ((uint32_t)(uintptr_t)VCalibrate2_fn_1017ad90((struct o_1017ad90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define VCalibrate2_fn_1017ad90(a0, a1) ((uint32_t)(uintptr_t)VCalibrate2_fn_1017ad90((struct o_100426f0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

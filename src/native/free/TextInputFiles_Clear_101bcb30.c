@@ -7,7 +7,7 @@ uintptr_t TextInputFiles_Clear(struct o_101bcb30_0 *param_1, uintptr_t in_eax)
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    struct o_10001e70_v187 *t1;
+    struct x_XiDateTime *t1;
     uintptr_t t2;
     t1 = param_1->f_0;
     param_1->f_8 = 0u;
@@ -23,14 +23,14 @@ uintptr_t TextInputFiles_Clear(struct o_101bcb30_0 *param_1, uintptr_t in_eax)
         ecx = (uint32_t)t2 >> 2u;
         while (ecx)
         {
-            ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+            ((struct o_10004ed0_0 *)edi)->f_0 = eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }
         ecx = (uint32_t)t2 & 3u;
         while (ecx)
         {
-            *((uint8_t *)edi) = (uint8_t)((uint8_t)((uint8_t)eax));
+            ((struct o_100091b0_v1021 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
             edi = (uint32_t)edi + (0u ? (-1) : 1u);
             ecx--;
         }

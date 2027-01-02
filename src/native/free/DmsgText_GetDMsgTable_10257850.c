@@ -4,8 +4,8 @@
 
 void DmsgText_GetDMsgTable(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)(&g_1033ce74);
-    *out_eax = (uintptr_t)(&g_1033ce74);
+    *out_eax = (uintptr_t)(((struct o_1033ce74 *)&g_1033ce70.a_0[1]));
+    *out_eax = (uintptr_t)(((struct o_1033ce74 *)&g_1033ce70.a_0[1]));
     return;
 }
 

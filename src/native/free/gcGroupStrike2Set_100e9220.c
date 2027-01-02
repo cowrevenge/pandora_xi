@@ -2,21 +2,9 @@
 #define XI_TYPED
 #include "gcGroupStrike2Set_100e9220.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
-#include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+#include "gcZoneSendQueSearch_100fc3c0.h"
+
 uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
@@ -51,7 +39,7 @@ uintptr_t gcGroupStrike2Set(void *self, uint32_t arg1, uintptr_t arg2, uint32_t 
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x71u, &pnx_callee_eax, out_ecx, out_edx, 0x71u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0x71u, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -104,16 +92,13 @@ L_100e9273:;
 L_100e9278:;
     *out_ecx = esi + 0xcu;
     *out_edx = edx;
-    t4 = fn_10312090(esi + 0xcu, arg2, 0xfu, eax, (*out_edx), out_edx);
+    t4 = fn_10312090((struct o_10001520_v178 *)(esi + 0xcu), arg2, 0xfu, eax, (*out_edx), out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     t7 = enQueSet((struct o_100ddd20_0 *)esi, 0x1cu, 0u, &pnx_callee_edx);
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
     return eax;
 }
-
-#undef gcZoneSendQueSearch
-#undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcGroupStrike2Set(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)gcGroupStrike2Set((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

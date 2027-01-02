@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e0d30 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "menu_tskill2_fn_101e0d30_101e0d30.h"
 
@@ -13,18 +14,18 @@ void menu_tskill2_fn_101e0d30(struct o_101e0d30_0 *self, uint32_t arg1, uint32_t
         if (((int32_t)edi) < 10)
         {
             eax = 0u;
-            esi = (uintptr_t)(&self->a_22[0]);
+            esi = (uintptr_t)(((unsigned char *)&self->f_20 + 2));
         L_101e0d53:;
             if ((*((uint16_t *)esi)) != ((uint16_t)arg2))
             {
                 goto L_101e0d6d;
             }
-            if (self->a_15[(int32_t)eax] != ((uint8_t)arg1))
+            if ((*(uint8_t *)((unsigned char *)self + XI_BY(0x15, 0x29) + ((int32_t)eax))) != ((uint8_t)arg1))
             {
                 goto L_101e0d6d;
             }
             *((uint16_t *)esi) = (uint16_t)0u;
-            self->a_15[(int32_t)eax] = (uint8_t)0u;
+            *(uint8_t *)((unsigned char *)self + XI_BY(0x15, 0x29) + ((int32_t)eax)) = (uint8_t)0u;
             self->a_36[(int32_t)eax] = (uint8_t)0u;
             if (eax == edi)
             {
@@ -37,8 +38,8 @@ void menu_tskill2_fn_101e0d30(struct o_101e0d30_0 *self, uint32_t arg1, uint32_t
                 esi = (uintptr_t)(((uint16_t *)esi) + (1));
                 goto L_101e0d53;
             }
-            self->a_22[(int32_t)edi] = (uint16_t)((uint16_t)arg2);
-            self->a_15[(int32_t)edi] = (uint8_t)((uint8_t)arg1);
+            *(uint16_t *)((unsigned char *)self + XI_BY(0x22, 0x42) + ((int32_t)edi) * 2) = (uint16_t)((uint16_t)arg2);
+            *(uint8_t *)((unsigned char *)self + XI_BY(0x15, 0x29) + ((int32_t)edi)) = (uint8_t)((uint8_t)arg1);
             self->a_36[(int32_t)edi] = (uint8_t)((uint8_t)arg3);
         }
     }

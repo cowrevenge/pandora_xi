@@ -1,29 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a73f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a73f0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "macro_copy_name_checked_101a73f0.h"
 
-uint32_t macro_copy_name_checked(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t *out_edx)
+uint32_t macro_copy_name_checked(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t *out_edx)
 {
     uint32_t reg_eax = 0u;
-    unsigned af;
-    unsigned cf;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
-    unsigned zf;
-
-    if (arg1 == 0u)
+    uint32_t zf;
+    if (arg1 == 0)
     {
         edx = arg1;
     }
     else
     {
-        if (arg2 == 0u)
+        if (arg2 == 0)
         {
             edx = arg1;
         }
@@ -38,32 +38,54 @@ uint32_t macro_copy_name_checked(uint32_t arg1, uint32_t arg2, uint32_t in_df, u
             zf = 1u;
             sf = 0u;
             of = 0u;
-            while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-            if (~ecx - 1u > 0xfu)
+            while ((uint32_t)ecx)
+            {
+                {
+                    uint8_t a = (uint8_t)eax;
+                    uint8_t b = ((struct o_100dde40_v19 *)edi)->f_0_1;
+                    uint8_t r = (uint8_t)(a - b);
+                    cf = a < b;
+                    of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+                    af = (((a ^ b) ^ r) >> 4) & 1u;
+                    zf = r == 0;
+                    sf = (r >> 7) & 1u;
+                    pf = PARITY(r);
+                }
+                edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+                ecx--;
+                if (zf)
+                {
+                    break;
+                }
+            }
+            if (((~((uint32_t)ecx)) - 1u) > 0xfu)
             {
                 edx = arg1;
             }
             else
             {
-                xi_st32(XI_PTR(unsigned char *, arg1), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1 + 4u), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1 + 8u), (uint32_t)(eax));
-                xi_st32(XI_PTR(unsigned char *, arg1 + 0xcu), (uint32_t)(eax));
+                ((struct o_101a73f0_0 *)arg1)->f_0 = eax;
+                ((struct o_101a73f0_0 *)arg1)->f_4 = eax;
+                ((struct o_101a73f0_0 *)arg1)->f_8 = eax;
+                ((struct o_101a73f0_0 *)arg1)->f_c = eax;
                 eax = arg2;
                 ecx = arg1;
-L_101a7425: ;
-                t1 = xi_ld8(XI_PTR(unsigned char *, eax));
-                xi_st8(XI_PTR(unsigned char *, arg1 + eax - arg2), (uint8_t)((uint8_t)t1));
-                if ((uint8_t)t1 != 0u)
+            L_101a7425:;
+                t1 = *(uint8_t *)((unsigned char *)((struct o_101a1940_v11 *)eax));
+                *(uint8_t *)(arg1 + (uintptr_t)((struct o_101a1940_v11 *)eax) - arg2) = (uint8_t)((uint8_t)t1);
+                if (((uint8_t)t1) != 0u)
                 {
-                    eax = eax + 1u;
-                    ecx = (ecx & 0xffffff00u) | t1;
+                    eax = (uintptr_t)(((unsigned char *)((struct o_101a1940_v11 *)eax) + XI_BY(0x1, 0x5)));
+                    ecx = ((uint32_t)ecx & 0xffffff00u) | t1;
                     goto L_101a7425;
                 }
-                edx = arg1 - arg2;
+                edx = (uint32_t)arg1 - (uint32_t)arg2;
             }
         }
     }
     *out_edx = edx;
     return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define macro_copy_name_checked(a0, a1, a2, a3) macro_copy_name_checked((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

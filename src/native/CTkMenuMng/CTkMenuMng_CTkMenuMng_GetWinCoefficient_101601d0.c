@@ -12,11 +12,11 @@ uintptr_t CTkMenuMng_CTkMenuMng_GetWinCoefficient(struct o_101601d0_0 *self, uin
     t1 = (uint32_t)((int16_t)self->f_80_2);
     t2 = arg_0x4;
     d3 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_10329cf0));
-    ((struct o_10014390_v713 *)t2)->f_0 = (float)((float)d3);
+    ((struct o_10005a40_v6653 *)t2)->f_0 = (float)((float)d3);
     t4 = (uint32_t)((int16_t)self->f_82_2);
     arg_0x4 = t4;
     d5 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_1033530c));
-    ((struct o_10014390_v713 *)arg2)->f_0 = (float)((float)d5);
+    *((float *)arg2) = (float)((float)d5);
     *out_edx = t2;
     return t4;
 }

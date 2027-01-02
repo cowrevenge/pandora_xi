@@ -19,7 +19,7 @@ void BlueMagicSetListMenu_open_list(struct o_101ebf10_0 *self, uint32_t arg4, ui
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1013e590_t3 *esi;
+    struct o_10134250_v558 *esi;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t *t11;
@@ -27,7 +27,7 @@ void BlueMagicSetListMenu_open_list(struct o_101ebf10_0 *self, uint32_t arg4, ui
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    struct o_n18252 **t16;
+    struct o_n22232 **t16;
     uint32_t t17;
     uintptr_t t18;
     uintptr_t t2;
@@ -46,25 +46,25 @@ void BlueMagicSetListMenu_open_list(struct o_101ebf10_0 *self, uint32_t arg4, ui
         t1 = (uint32_t)YkWndList_SetLine((struct o_101f6700_0 *)self, 0xau, arg2);
         *out_edx = *self->f_58;
         t2 = *self->f_58;
-        t3 = XI_CALL_AT(-8, (uintptr_t)((struct o_101ebf10_v7 *)t2)->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_58, (uintptr_t)0u, 0u);
+        t3 = XI_CALL_AT(-8, (uintptr_t)((struct o_101df590_v35 *)t2)->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_58, (uintptr_t)0u, 0u);
         t4 = (*out_edx);
         *out_eax = *self->f_58;
         t5 = *self->f_58;
-        t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_101ebf10_v7 *)t5)->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_58, (uintptr_t)0u, 0u);
+        t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_101df590_v35 *)t5)->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_58, (uintptr_t)0u, 0u);
         t7 = self->f_58;
         self->f_16 = (uint16_t)((uint16_t)t6);
         self->f_30 = t3;
         self->f_26 = (uint16_t)0x12u;
         *out_edx = *t7;
         t8 = *t7;
-        t9 = XI_CALL_AT(-8, (uintptr_t)((struct o_101ebf10_v7 *)t8)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t7, (uintptr_t)0u, 0u);
+        t9 = XI_CALL_AT(-8, (uintptr_t)((struct o_101df590_v35 *)t8)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)t7, (uintptr_t)0u, 0u);
         t10 = (*out_edx);
         t11 = self->f_58;
         self->f_40 = t9;
         *out_eax = *t11;
         *out_edx = t10;
         t12 = *t11;
-        t13 = XI_CALL_AT(-8, (uintptr_t)((struct o_101ebf10_v7 *)t12)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t11, (uintptr_t)0u, 0u);
+        t13 = XI_CALL_AT(-8, (uintptr_t)((struct o_101df590_v35 *)t12)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t11, (uintptr_t)0u, 0u);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         if (((uint8_t)t13) == 0u)
@@ -75,7 +75,7 @@ void BlueMagicSetListMenu_open_list(struct o_101ebf10_0 *self, uint32_t arg4, ui
         {
             ecx = t14;
             edx = t15;
-            t16 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n18252 **)pnx_callee_eax));
+            t16 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n22232 **)pnx_callee_eax));
             t17 = (*t16)->f_6b0;
             self->f_49 = (uint8_t)1u;
             self->f_34 = t17;

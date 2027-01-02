@@ -4,28 +4,28 @@
 #include "CBaseFilter_NotifyEvent_10261a00.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     uint32_t l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -39,7 +39,7 @@ uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
@@ -143,11 +143,11 @@ uintptr_t CBaseRenderer_SendRepaint(uint32_t pnx_entry, uintptr_t self, uint32_t
     l_c.f_0 = in_fs_base->f_0;
     t1 = in_fs_base->f_0;
     in_fs_base->f_0 = (uintptr_t)(&l_c);
-    l_10 = self;
+    l_10.f_0 = self;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
     l_1c = (uint32_t)(self + 0x94u);
-    l_10 = self + 0x94u;
+    l_10.f_0 = self + 0x94u;
     *out_ecx = self;
     *out_edx = in_edx;
     XI_CALL_AT(-24, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
@@ -247,4 +247,4 @@ E_1025f7ce:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10010020_4 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define CBaseRenderer_SendRepaint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_SendRepaint(((a0) == 0x1025f78au ? 1u : (a0) == 0x1025f794u ? 2u : (a0) == 0x1025f79eu ? 3u : (a0) == 0x1025f7a5u ? 4u : (a0) == 0x1025f7aeu ? 5u : (a0) == 0x1025f7b2u ? 6u : (a0) == 0x1025f7b7u ? 7u : (a0) == 0x1025f7b9u ? 8u : (a0) == 0x1025f7ceu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10005a40_v6732 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

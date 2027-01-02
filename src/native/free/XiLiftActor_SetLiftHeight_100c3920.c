@@ -10,17 +10,17 @@ void XiLiftActor_SetLiftHeight(struct o_100c3920_0 *self, uintptr_t arg1, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct x_YmKeyFrame *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_100aca30_v26 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
-    struct x_YmKeyFrame l_40;
+    struct o_100aca30_v26 l_40;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
@@ -53,8 +53,8 @@ L_100c3932:;
     l_4c.f_0 = (uintptr_t)(&l_40);
     l_50.f_0 = esi;
     *out_eax = (uintptr_t)(&l_40);
-    t3 = XiLiftActor_GetLiftMatrix((struct o_100c3c00_0 *)self, (struct x_YmKeyFrame *)(*out_eax), &reg_ecx, out_edx);
-    ((struct o_100013c0_t3 *)&l_40.p_34)->f_0 = (uint32_t)arg1;
+    t3 = XiLiftActor_GetLiftMatrix((struct o_100c3c00_0 *)self, (*out_eax), &reg_ecx, out_edx, esi, &l_40);
+    *(&l_40.f_34) = arg1;
     l_4c.f_0 = (uintptr_t)(&l_40);
     l_50.f_0 = esi;
     *out_edx = (uintptr_t)(&l_40);
@@ -78,8 +78,8 @@ L_100c3960:;
     l_4c.f_0 = arg1;
     t8 = self->f_5f0;
     l_50.f_0 = t8;
-    VCalibrate2_fn_1017ad10(t8, (uint32_t)arg1);
-    self->f_5ec = (uint32_t)arg1;
+    VCalibrate2_fn_1017ad10(t8, arg1);
+    self->f_5ec = arg1;
     return;
 }
 

@@ -185,7 +185,7 @@ E_10108921:;
 L_10108927:;
 E_10108927:;
     t4 = self->f_4;
-    ((struct o_1001b0f0_v31 *)eax)->f_4 = t4;
+    ((struct o_1001af60_v5 *)eax)->f_4 = t4;
     if (self->f_4 != 0)
     {
         eax = self->f_4;

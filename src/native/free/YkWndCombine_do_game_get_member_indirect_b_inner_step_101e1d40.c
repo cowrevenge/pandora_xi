@@ -4,7 +4,7 @@
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a_101e1f20.h"
 #include "YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step_101e1cd0.h"
 
-struct o_101e1d40_v3 *YkWndCombine_do_game_get_member_indirect_b_inner_step(struct o_101e1d40_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+struct o_101e1d40_v3 *YkWndCombine_do_game_get_member_indirect_b_inner_step(struct o_101e1b10_v1 **self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
@@ -29,7 +29,7 @@ struct o_101e1d40_v3 *YkWndCombine_do_game_get_member_indirect_b_inner_step(stru
     ecx = t2;
     edx = t3;
 L_101e1d4c:;
-    if ((((struct o_101e1d40_v6 *)eax)->f_8_2 >> 0xfu) == 0u)
+    if ((((struct o_101e1d40_v6 *)eax)->a_4[0].f_4_2 >> 0xfu) == 0u)
     {
         goto L_101e1d66;
     }
@@ -54,4 +54,4 @@ L_101e1d66:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_do_game_get_member_indirect_b_inner_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkWndCombine_do_game_get_member_indirect_b_inner_step((struct o_101e1d40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define YkWndCombine_do_game_get_member_indirect_b_inner_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkWndCombine_do_game_get_member_indirect_b_inner_step((struct o_101e1b10_v1 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

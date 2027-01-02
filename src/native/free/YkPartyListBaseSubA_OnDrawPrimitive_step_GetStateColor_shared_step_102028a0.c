@@ -3,25 +3,25 @@
 #include "YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step_102028a0.h"
 #include "YkWndListItem_do_Draw_101ca6c0.h"
 
-uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_edi)
+uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_edi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_n18535 *)(uintptr_t)(xi_my + (-72)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_n22482 *)(uintptr_t)(xi_my + (-72)))
 #else
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
     struct o_100013c0_t3 l_54;
     struct o_100013c0_t3 l_50;
-    struct o_100013c0_t3 l_4c;
-    struct o_n18535 l_48;
+    struct o_10005a40_v6732 l_4c;
+    struct o_n22482 l_48;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -56,4 +56,4 @@ uint32_t YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(uint
 #undef l_60
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(a0, a1, a2, a3, a4) (XI_SP(a4) YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3)))
+#define YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step(a0, a1, a2, a3, a4) (XI_SP(a4) YkPartyListBaseSubA_OnDrawPrimitive_step_GetStateColor_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3)))

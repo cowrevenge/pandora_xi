@@ -17,7 +17,7 @@ uintptr_t TextInputFiles_LogLineBack(struct o_1018ec50_0 *self, uintptr_t *out_e
     uintptr_t reg_ebx = 0u;
     uintptr_t reg_edi = 0u;
     uintptr_t reg_esi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
@@ -47,9 +47,9 @@ L_1018ec65:;
     self->f_10 = 0u;
     return 0u;
 L_1018ec79:;
-    self->f_10 = (uint32_t)(eax - 1u);
-    t1 = xi_divs(eax - 1u, 0x32u);
-    t2 = xi_mods(eax - 1u, 0x32u);
+    self->f_10 = (uint32_t)((uint32_t)eax - 1u);
+    t1 = xi_divs((uint32_t)eax - 1u, 0x32u);
+    t2 = xi_mods((uint32_t)eax - 1u, 0x32u);
     if (((int32_t)t1) >= ((int32_t)((struct o_1018ec50_v4 *)ecx)->f_54))
     {
         edx = t2;
@@ -61,7 +61,7 @@ L_1018ec79:;
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t3 = (FsBufferedLog_pager_is_loaded((struct o_1018e7f0_0 *)((struct o_1018ec50_v4 *)ecx), esi, &pnx_callee_eax), pnx_callee_eax);
+        t3 = (FsBufferedLog_pager_is_loaded((struct o_1018e7d0_0 *)((struct o_1018ec50_v4 *)ecx), esi, &pnx_callee_eax), pnx_callee_eax);
     }
     t4 = ((struct o_10003710_t3 *)(*out_ecx));
     t5 = (*out_edx);
@@ -74,15 +74,15 @@ L_1018ec79:;
             *out_edx = edx;
             {
                 pnx_callee_eax = reg_eax;
-                ((XI_AT(-20) FsBufferedLog_pager_unload((struct o_100ff110_2 *)((struct o_10003710_t3 *)ecx), esi + 2u, reg_ebx, reg_edi, (struct o_1018e780_v6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
+                ((XI_AT(-20) FsBufferedLog_pager_unload((struct o_100e0d50_v580 *)((struct o_10003710_t3 *)ecx), esi + 2u, reg_ebx, reg_edi, (struct o_1018e780_v6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
             }
             t6 = (*out_edx);
             edx = t6;
         }
         (XI_AT(-20) FsBufferedLog_load_page_from_file((struct o_1018e800_0 *)self->f_c, esi, 0u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
-    t7 = xi_divs(self->f_10, 0x32u);
-    t8 = xi_mods(self->f_10, 0x32u);
+    t7 = xi_divs((uint32_t)self->f_10, 0x32u);
+    t8 = xi_mods((uint32_t)self->f_10, 0x32u);
     t9 = FsBufferedLog_pager_get_line((struct o_1018e7d0_0 *)self->f_c, esi, t8, out_edx);
     return t9;
 L_1018eccc:;

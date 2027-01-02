@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMat44_float_math_routine_102805c0.h"
 
-void SqMat44_float_math_routine(struct o_10028170_0 *param_1, struct o_10028170_0 *param_2, float param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
+void SqMat44_float_math_routine(struct o_10027e90_1 *param_1, struct o_10027e90_1 *param_2, float param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     double d1;
     double d10;
@@ -56,4 +56,4 @@ void SqMat44_float_math_routine(struct o_10028170_0 *param_1, struct o_10028170_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMat44_float_math_routine(a0, a1, a2, a3, a4) SqMat44_float_math_routine((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define SqMat44_float_math_routine(a0, a1, a2, a3, a4) SqMat44_float_math_routine((struct o_10027e90_1 *)(uintptr_t)(a0), (struct o_10027e90_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -17,10 +17,7 @@ uint32_t gcFriendPibFileOpenCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
 #endif
-    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t reg_edi = 0u;
-    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -37,14 +34,14 @@ uint32_t gcFriendPibFileOpenCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t
     uintptr_t t17;
     uint32_t t18;
     uintptr_t t19;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t20;
     void *t3;
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -122,6 +119,7 @@ uint32_t gcFriendPibFileOpenCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t
         default:
             break;
     }
+E_100e7cf0:;
     if (((int32_t)arg1) >= 0)
     {
         eax = g_104df770;
@@ -133,7 +131,7 @@ E_100e7cfd:;
     *out_eax = (uintptr_t)((struct o_100e7cf0_v40 *)eax);
     *out_ecx = (uintptr_t)t1;
     *out_edx = in_edx;
-    t2 = pol_viewer_api_slot_e6c(((void *)(*out_ecx)), (*out_edx));
+    t2 = (pol_viewer_api_slot_e6c(((void *)(*out_ecx)), edx), 0u);
     t3 = ((void *)(*out_ecx));
     t4 = (uint32_t)(*out_edx);
     eax = t2;
@@ -141,11 +139,7 @@ E_100e7cfd:;
     edx = t4;
 E_100e7d09:;
     *out_eax = eax;
-    {
-        *out_edx = (uint32_t)edx;
-        (XI_AT(-4) gcFriendPolDbTableRelease((*out_eax), out_ecx, out_edx));
-        t5 = 0u;
-    }
+    t5 = ((XI_AT(-4) gcFriendPolDbTableRelease((*out_eax), out_ecx, out_edx, 0u)), 0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -154,18 +148,18 @@ E_100e7d11:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e7d14:;
 E_100e7d14:;
-    if (((struct o_100e7cf0_v60 *)eax)->f_5ec == 0)
+    if (((struct o_100e7cf0_v59 *)eax)->f_5ec == 0)
     {
-        ecx = (uintptr_t)((struct o_100e7cf0_v60 *)eax)->f_5ec;
+        ecx = (uintptr_t)((struct o_100e7cf0_v59 *)eax)->f_5ec;
         goto L_100e7d35;
     }
-    ecx = (uintptr_t)((struct o_100e7cf0_v60 *)eax)->f_5ec;
+    ecx = (uintptr_t)((struct o_100e7cf0_v59 *)eax)->f_5ec;
 E_100e7d1e:;
-    t7 = ((struct o_100e7cf0_v63 *)eax)->f_5d8;
-    *out_eax = (uintptr_t)((struct o_100e7cf0_v63 *)eax);
+    t7 = ((struct o_100e7cf0_v62 *)eax)->f_5d8;
+    *out_eax = (uintptr_t)((struct o_100e7cf0_v62 *)eax);
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = t7;
-    t8 = pol_viewer_api_slot_e6c(((void *)(*out_ecx)), (*out_edx));
+    t8 = (pol_viewer_api_slot_e6c(((void *)(*out_ecx)), edx), 0u);
     t9 = (uintptr_t)((void *)(*out_ecx));
     t10 = (*out_edx);
     eax = t8;
@@ -173,11 +167,7 @@ E_100e7d1e:;
     edx = t10;
 E_100e7d2a:;
     *out_eax = eax;
-    {
-        *out_edx = edx;
-        (XI_AT(-4) gcFriendPolDbTableRelease((*out_eax), out_ecx, out_edx));
-        t11 = 0u;
-    }
+    t11 = ((XI_AT(-4) gcFriendPolDbTableRelease((*out_eax), out_ecx, out_edx, 0u)), 0u);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -186,7 +176,7 @@ E_100e7d32:;
     return (uint32_t)eax & 0xffffff00u;
 L_100e7d35:;
 E_100e7d35:;
-    t13 = ((struct o_100e7cf0_v84 *)eax)->f_5e0;
+    t13 = ((struct o_100e7cf0_v82 *)eax)->f_5e0;
     *out_eax = t13;
     t14 = (uint32_t)(XI_AT(-8) fn_10312fd6(t13, out_ecx));
     t15 = (uint32_t)(*out_edx);
@@ -206,11 +196,7 @@ E_100e7d41:;
         *out_eax = (uint32_t)eax + 0x5d8u;
         *out_ecx = ecx;
         *out_edx = (uint32_t)eax + 0x5e4u;
-        {
-            pnx_callee_eax = (uint32_t)(*out_eax);
-            pnx_callee_edi = reg_edi;
-            t16 = (NetCellFont_AcquireIfFree(0xau, (uintptr_t)c_100f19d0, (uintptr_t)c_100f19f0, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx), ((struct o_100e7a20_v7 *)pnx_callee_eax));
-        }
+        t16 = (NetCellFont_AcquireIfFree(0xau, (uintptr_t)c_100f19d0, (uintptr_t)c_100f19f0, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx), (struct o_100e7a20_v7 *)0);
         t17 = (*out_ecx);
         t18 = (uint32_t)(*out_edx);
         ecx = t17;
@@ -221,7 +207,7 @@ E_100e7d41:;
     E_100e7d82:;
         *out_eax = (uintptr_t)((struct o_100e7a20_v7 *)eax);
         *out_edx = (uint32_t)edx;
-        t19 = (NetCellFont_InitEntry((struct o_100f1340_0 *)((struct o_100e7a20_v7 *)eax), loc_c, loc_8, (uintptr_t)c_100e7da0, &pnx_callee_eax), pnx_callee_eax);
+        t19 = (NetCellFont_InitEntry((struct o_100f1340_0 *)((struct o_100e7a20_v7 *)eax), loc_c, loc_8, (uintptr_t)c_100e7da0, out_eax), (*out_eax));
         t20 = (uint32_t)(*out_edx);
         eax = t19;
         edx = t20;
@@ -230,6 +216,7 @@ E_100e7d41:;
 E_100e7d8e:;
     *out_edx = (uint32_t)edx;
     return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
 
 #undef l_8

@@ -12,21 +12,21 @@ uintptr_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, void *self, uint3
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
 #define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
 #define l_78 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-120)))
 #define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct x_FsWordEntry *)(uintptr_t)(xi_my + (-104)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_100031f0_4 *)(uintptr_t)(xi_my + (-104)))
 #else
-    struct o_10010020_4 l_80;
+    struct o_10005a40_v6732 l_80;
     struct o_100013c0_t3 l_7c;
     struct o_100013c0_t3 l_78;
     struct o_100013c0_t3 l_74;
-    struct o_10010020_4 l_70;
-    struct o_10010020_4 l_6c;
-    struct x_FsWordEntry l_68;
+    struct o_10005a40_v6732 l_70;
+    struct o_10005a40_v6732 l_6c;
+    struct o_100031f0_4 l_68;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -189,7 +189,7 @@ E_100f183a:;
     *out_edx = edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t12 = (pol_do_STATUS_ActiveCharIndexGet_inner_step((struct o_1005e000_0 *)(&l_68), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t12 = (pol_do_STATUS_ActiveCharIndexGet_inner_step((struct o_10064230_v99 *)(&l_68), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t13 = (*out_ecx);
     t14 = (*out_edx);

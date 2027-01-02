@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1c40 */
 #define XI_TYPED
 #include "FFPMsg_Ctrl_DoTerm_100f1c40.h"
+#include "FFMsg_MsgOperation_DoStep_100f2c80.h"
 #include "FFMsg_MsgOperation_dtor_100f2a40.h"
 #include "FFPMsg_Ctrl_DoPause_100f1e70.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: FFMsg_MsgOperation_DoStep */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_DoStep_100f2c80.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_DoStep(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_DoStep)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define FFMsg_MsgOperation_DoStep(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_DoStep)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t FFMsg_MsgOperation_DoStep(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FFMsg_MsgOperation_DoStep(sp, ...) (FFMsg_MsgOperation_DoStep)(__VA_ARGS__)
-#endif
 uintptr_t FFPMsg_Ctrl_DoTerm(uint32_t pnx_entry, struct o_100f1c40_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_100f1c40_8 *machine_edi, struct o_100f1c40_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -266,7 +255,7 @@ E_100f1c63:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = FFMsg_MsgOperation_DoStep(-16, 0x0u, (uintptr_t)((struct o_100f1c40_13 *)ecx), 1u, reg_ebp, (uint32_t)(*out_ebx), (*out_edi), edx, (*out_esi), (uint32_t)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t4 = (XI_AT(-16) FFMsg_MsgOperation_DoStep(0u, (struct o_100f2c80_1 *)((struct o_100f1c40_13 *)ecx), 1u, reg_ebp, (uint32_t)(*out_ebx), (*out_edi), edx, (*out_esi), (uint32_t)(*out_ebx), (*out_edi), (struct o_100f2c80_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t5 = (*out_edx);
     if (((uint8_t)t4) != 0u)
@@ -368,7 +357,6 @@ E_100f1cf0:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef FFMsg_MsgOperation_DoStep
 #undef l_4
 #undef l_8
 #undef l_c

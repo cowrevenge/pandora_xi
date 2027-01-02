@@ -5,14 +5,14 @@
 void XiFileManager_dtor(struct o_101c4570_0 *self)
 {
     XI_ENTER
-    struct o_1006bba0_0 **ecx;
-    struct o_1006bba0_0 **t1;
+    struct o_101c4570_v0 *ecx;
+    struct o_101c4570_v0 *t1;
     t1 = self->f_4;
     self->f_0 = (uintptr_t)c_10337c88;
     if (t1 != 0)
     {
         ecx = t1;
-        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)ecx->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         self->f_4 = 0;
     }
     return;

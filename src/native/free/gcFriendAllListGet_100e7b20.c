@@ -105,7 +105,7 @@ E_100e7b49:;
     {
         esi = eax;
     E_100e7b52:;
-        ((XI_AT(-12) XiErrDispose(esi, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-12) XiErrDispose(esi, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
 E_100e7b5b:;
     *out_esi = in_esi;

@@ -13,10 +13,10 @@ void CMoGeneratorClone_InitDefaultParams(struct o_10053e00_0 *param_1, uintptr_t
     uint32_t in0_esi = (uint32_t)(*out_esi);
     uint32_t in_esi = in0_esi;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     if (param_1->f_a4 != 0)
     {
         edx = in_edx;
@@ -34,12 +34,12 @@ void CMoGeneratorClone_InitDefaultParams(struct o_10053e00_0 *param_1, uintptr_t
         eax = t1;
         edx = t2;
         param_1->f_a4 = eax;
-        *out_edx = edx;
+        *out_edx = (uint32_t)edx;
         {
             *out_ecx = eax;
             BeginEffectOffscreenPass_shared_step((*out_eax), out_ecx, out_edx);
         }
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         edx = t3;
         param_1->f_78 = 0x3f800000u;
         param_1->f_7c = 0x3f800000u;

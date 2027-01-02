@@ -15,7 +15,7 @@ uint32_t atrac3_dec_get_bits(struct o_102cf2c0_0 *param_1, uint32_t param_2, uin
     uint32_t eax;
     uint32_t edi;
     uint32_t t1;
-    struct o_10001e70_v187 *t2;
+    struct o_10001520_v178 *t2;
     uint32_t t3;
     t1 = param_1->f_40;
     t2 = param_1->f_3c;

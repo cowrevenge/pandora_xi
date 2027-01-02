@@ -5,7 +5,7 @@
 uint32_t game_compute_indirect_c(uintptr_t param)
 {
     uintptr_t eax = param;
-    eax = ((uint32_t)eax & 0xFFFF0000u) | ((uint32_t)((struct o_100e71b0_0 *)param)->f_cc);
+    eax = ((uint32_t)eax & 0xFFFF0000u) | ((uint32_t)((struct o_100e79c0_0 *)param)->f_cc);
     return (uint32_t)eax;
     return (uint32_t)eax;
 }

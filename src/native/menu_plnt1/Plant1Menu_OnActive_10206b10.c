@@ -7,13 +7,12 @@ void Plant1Menu_OnActive(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax,
 {
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-    plant_menu_set_active_flag(param_2);
-    t1 = 0u;
+    t1 = plant_menu_set_active_flag(param_2);
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

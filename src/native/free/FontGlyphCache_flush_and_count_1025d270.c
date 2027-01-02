@@ -6,15 +6,15 @@
 uint32_t FontGlyphCache_flush_and_count(struct o_1025d270_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     *out_edx = in_edx;
     (FontGlyphCache_reset_dirty_count((struct o_1025c8b0_0 *)self), 0u);
     t1 = (uint32_t)(*out_edx);
     t2 = self->f_4c;
     self->f_40 = (uint8_t)0u;
-    self->f_4c = (uint32_t)(t2 + 1u);
+    self->f_4c = (uint32_t)((uint32_t)t2 + 1u);
     *out_edx = t1;
-    return (uint32_t)(t2 + 1u);
+    return (uint32_t)((uint32_t)t2 + 1u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

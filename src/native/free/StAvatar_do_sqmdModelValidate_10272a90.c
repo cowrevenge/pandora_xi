@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10272a90 */
 #define XI_TYPED
 #include "StAvatar_do_sqmdModelValidate_10272a90.h"
+#include "SqsnScene_GetEntryAddr_1028f450.h"
 #include "sqmdModelValidate_10277a70.h"
 
 /* not converted yet: sq_debug_printf */
@@ -15,20 +16,13 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: SqsnScene_GetEntryAddr */
-#ifdef XI_JUDGE32
-#include "SqsnScene_GetEntryAddr_1028f450.h"
-#define SqsnScene_GetEntryAddr(a0, a1, a2, a3) (SqsnScene_GetEntryAddr)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void SqsnScene_GetEntryAddr(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 uintptr_t StAvatar_do_sqmdModelValidate(void *self, uint32_t in_ebp, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -150,7 +144,7 @@ L_10278ce1:;
         t9 = edi->f_9c[(int32_t)esi];
         *out_edx = edx;
         t10 = (uintptr_t)edi->f_9c;
-        t11 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t9, &pnx_callee_eax, out_ecx), ((struct o_100f8ee0_v86 *)pnx_callee_eax));
+        t11 = (SqsnScene_GetEntryAddr((struct o_10278c10_5 *)ebp, t9, &pnx_callee_eax, out_ecx), ((struct o_100f8ee0_v86 *)pnx_callee_eax));
         t12 = (*out_edx);
         t11->f_1d = (uint8_t)0xffu;
         if (((int32_t)(esi + 1u)) < ((int32_t)edi->f_a4))
@@ -177,7 +171,7 @@ L_10278df1:;
         t20 = edi->f_9c[(int32_t)esi];
         *out_edx = edx;
         t21 = (uintptr_t)edi->f_9c;
-        t22 = (SqsnScene_GetEntryAddr((uintptr_t)ebp, t20, &pnx_callee_eax, out_ecx), ((struct o_100f8ee0_v86 *)pnx_callee_eax));
+        t22 = (SqsnScene_GetEntryAddr((struct o_10278c10_5 *)ebp, t20, &pnx_callee_eax, out_ecx), ((struct o_100f8ee0_v86 *)pnx_callee_eax));
         t23 = (*out_edx);
         t22->f_1d = (uint8_t)0u;
         if (((int32_t)(esi + 1u)) < ((int32_t)edi->f_a4))
@@ -194,7 +188,6 @@ L_10278df1:;
 }
 
 #undef sq_debug_printf
-#undef SqsnScene_GetEntryAddr
 #undef l_10
 
 /* the judge's shim includes this file and calls it with 32-bit words */

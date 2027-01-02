@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_inflate_set_dictionary_10308da1.h"
 
-void D3DX_inflate_set_dictionary(struct o_10308da1_0 *arg1, struct o_10001e70_v187 *arg2, uint32_t arg3, uint32_t in_df)
+void D3DX_inflate_set_dictionary(struct o_10308da1_0 *arg1, struct o_10001520_v178 *arg2, uint32_t arg3, uint32_t in_df)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -28,11 +28,11 @@ void D3DX_inflate_set_dictionary(struct o_10308da1_0 *arg1, struct o_10001e70_v1
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
     }
-    t2 = (uintptr_t)t1 + arg3;
+    t2 = (uintptr_t)(&arg1->f_28->a_0[(int32_t)arg3]);
     arg1->f_34 = t2;
     arg1->f_30 = t2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflate_set_dictionary(a0, a1, a2, a3) D3DX_inflate_set_dictionary((struct o_10308da1_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a3))
+#define D3DX_inflate_set_dictionary(a0, a1, a2, a3) D3DX_inflate_set_dictionary((struct o_10308da1_0 *)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2), (a3))

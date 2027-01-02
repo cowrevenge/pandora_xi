@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqmoMixerMotionAddInputMotion_inner_step_102a3c10.h"
 
-void sqmoMixerMotionAddInputMotion_inner_step(struct o_102a3c10_0 *param_1, struct o_1007dd40_10 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmoMixerMotionAddInputMotion_inner_step(struct o_102a3c10_0 *param_1, struct x_CEnv *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t reg_esi = 0u;
     uint32_t in_esi = 0u;
@@ -26,4 +26,4 @@ void sqmoMixerMotionAddInputMotion_inner_step(struct o_102a3c10_0 *param_1, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMixerMotionAddInputMotion_inner_step(a0, a1, a2, a3, a4) sqmoMixerMotionAddInputMotion_inner_step((struct o_102a3c10_0 *)(uintptr_t)(a0), (struct o_1007dd40_10 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define sqmoMixerMotionAddInputMotion_inner_step(a0, a1, a2, a3, a4) sqmoMixerMotionAddInputMotion_inner_step((struct o_102a3c10_0 *)(uintptr_t)(a0), (struct x_CEnv *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -94,7 +94,7 @@ void screenshot_write_jpeg(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t9 = (YkJpeg_YkJpeg_ctor((struct o_101d08c0_0 *)eax, &pnx_callee_eax, out_edx), pnx_callee_eax);
+            t9 = (YkJpeg_YkJpeg_ctor((struct o_10030c60_0 *)eax, &pnx_callee_eax, out_edx), pnx_callee_eax);
         }
         t10 = ((void *)(*out_ecx));
         t11 = (*out_edx);
@@ -135,7 +135,7 @@ void screenshot_write_jpeg(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out
             }
             *out_eax = (uint32_t)eax;
             *out_edx = edx;
-            t17 = (XI_AT(-20) YkJpeg_YkJpeg_ctor_alt((struct o_10004ed0_0 *)ebp, (*out_eax), out_ecx, out_edx));
+            t17 = (XI_AT(-20) YkJpeg_YkJpeg_ctor_alt((struct o_10030c60_0 *)ebp, (*out_eax), out_ecx, out_edx));
             t18 = (*out_ecx);
             t19 = (*out_edx);
             eax = t17;

@@ -48,14 +48,14 @@ uintptr_t YkZip_fn_10244ec0(uint32_t arg1, uint32_t arg2, uintptr_t in_ebx, uint
         goto L_10244f2d;
     }
 L_10244ed3:;
-    t1 = ((struct o_10164b80_v91 *)g_10669080)->f_8;
-    *out_eax = g_10669080;
-    t2 = g_10669080;
+    t1 = ((struct o_10164b80_v91 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_408)))->f_8;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_408);
+    t2 = *((uintptr_t *)&g_10668c78.a_0[0].p_408);
     t3 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, in_edx, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     t6 = (XI_AT(-8) YmSePlayWindowSelect((void **)t4, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
-    t7 = g_10669078;
+    t7 = *((uintptr_t *)&g_10668c78.a_0[0].p_400);
     ((struct o_10164b80_v187 *)t7)->f_2c = 0x11u;
     *out_edx = t7;
     return t6;
@@ -81,7 +81,7 @@ L_10244f0e:;
     }
     t9 = (*out_edx);
     *out_edx = t9;
-    t10 = YkZipSubB_OnKeyDown_set_member_helper((struct o_100531d0_v182 *)g_10669088, esi);
+    t10 = YkZipSubB_OnKeyDown_set_member_helper((struct o_10245050_0 *)(*((struct o_10164b80_v107 **)&g_10668c78.a_0[0].p_410)), esi);
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

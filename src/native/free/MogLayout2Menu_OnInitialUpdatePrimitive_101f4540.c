@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f4540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f4540 */
+#define XI_TYPED
 #include "MogLayout2Menu_OnInitialUpdatePrimitive_101f4540.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "MogLayout2Menu_wraps_CanBePut_101ce130.h"
@@ -8,46 +8,52 @@
 #include "menu_phase_mode_set_101236e0.h"
 #include "mog_locker_get_lease_word_100eb960.h"
 
-uint32_t MogLayout2Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t MogLayout2Menu_OnInitialUpdatePrimitive(struct o_10145ca0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(0x42u));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    self->a_0[0].f_14_4 = 0x42u;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     menu_phase_mode_set(0x3eu);
     t1 = (*out_ecx);
-    t2 = (*out_edx);
+    t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
-    { pnx_callee_eax = (*out_eax); t3 = (mog_locker_get_lease_word(2u, &pnx_callee_eax), pnx_callee_eax); }
-    t4 = (*out_edx);
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t3 = (mog_locker_get_lease_word(2u, &pnx_callee_eax), pnx_callee_eax);
+    }
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    { pnx_callee_eax = t3; t5 = (YkMyroom_SetFurnitureInitedFlag((XI_GLOBAL(uint32_t, 0x106631d4u)), &pnx_callee_eax), pnx_callee_eax); }
-    t6 = (*out_edx);
+    {
+        pnx_callee_eax = t3;
+        t5 = (YkMyroom_SetFurnitureInitedFlag((struct o_101d30f0_0 *)g_106631d4, &pnx_callee_eax), pnx_callee_eax);
+    }
+    t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    t7 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, (XI_GLOBAL(uint32_t, 0x106631d4u))), t5, (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
-    t8 = (*out_edx);
-    if (t7 == 0u)
+    t7 = (uintptr_t)YkMyroom_YkMyroom_find_furniture_by_actor((struct o_101d3e70_0 *)g_106631d4, t5, (*out_edx), out_edx);
+    t8 = (uint32_t)(*out_edx);
+    if (t7 == 0)
     {
         ebx = 1u;
         esi = (uint16_t)t3;
@@ -57,29 +63,29 @@ uint32_t MogLayout2Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
         eax = t7;
         edx = t8;
         esi = (uint16_t)t3;
-        t9 = MogLayout2Menu_wraps_CanBePut(XI_CAST(unsigned char *, eax), (*out_edx), (pnx_sp0_src - 0x10u), out_edx);
+        t9 = MogLayout2Menu_wraps_CanBePut((struct o_101ce130_0 *)eax, (uint32_t)(*out_edx), out_edx);
         ebx = t9;
     }
-    if ((int32_t)(esi - xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + 0xcu)) + 0x18u))) >= (int32_t)ebx)
+    if (((int32_t)(esi - ((struct o_10010370_v12 *)g_10666e34)->a_18[(int32_t)((uint32_t)((struct o_10010370_v12 *)g_10666e34)->f_c)])) >= ((int32_t)ebx))
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10666e34u));
-        edx = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + 0xcu)) + 0x18u));
+        eax = g_10666e34;
+        edx = ((struct o_10010370_v12 *)g_10666e34)->a_18[(int32_t)((uint32_t)((struct o_10010370_v12 *)g_10666e34)->f_c)];
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10666e34u));
-        edx = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e34u)) + 0xcu)) + 0x18u));
+        eax = g_10666e34;
+        edx = ((struct o_10010370_v12 *)g_10666e34)->a_18[(int32_t)((uint32_t)((struct o_10010370_v12 *)g_10666e34)->f_c)];
         *out_edx = edx;
-        CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, 2u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-24) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 2u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t10 = (*out_edx);
-        eax = (XI_GLOBAL(uint32_t, 0x10666e34u));
+        eax = g_10666e34;
         edx = t10;
     }
-    if (xi_ld8(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, eax + 0xcu)) + 0x18u)) > 1u)
+    if (((struct o_101e2040_11 *)eax)->a_18[(int32_t)((uint32_t)((struct o_101e2040_11 *)eax)->f_c)] > 1u)
     {
-        *out_eax = eax;
+        *out_eax = (uintptr_t)((struct o_101e2040_11 *)eax);
         *out_edx = edx;
-        t11 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 5u, 4u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t11 = (XI_AT(-24) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 4u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -87,3 +93,6 @@ uint32_t MogLayout2Menu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t i
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout2Menu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) MogLayout2Menu_OnInitialUpdatePrimitive((struct o_10145ca0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

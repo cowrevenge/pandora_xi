@@ -1,47 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10112200 */
+#define XI_TYPED
 #include "FDtSubSlot_wraps_free_10112200.h"
 #include "GNHeap_free_filled_10108600.h"
-#include "FDtSubSlot_wraps_free_10112200.h"
 
-uint32_t FDtSubSlot_wraps_free(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FDtSubSlot_wraps_free(struct o_1010bba0_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self))) == 0u)
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (self->f_0 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx));
+        ecx = (uintptr_t)self->f_0;
+        *out_eax = ((struct o_1010afc0_v24 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, ecx));
-        t2 = pnx_gcall_at((pnx_sp0_src - 0x4u), xi_ld32(XI_PTR(unsigned char *, t1)), 0x12u, 0u, ecx, 0u, 1u, 1u);
+        t1 = ((struct o_1010afc0_v24 *)ecx)->f_0;
+        t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1010afc0_v24 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
     }
-    t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0xefefefefu));
+    t4 = self->f_8;
+    self->f_0 = (struct o_1010afc0_v24 *)(uintptr_t)0xefefefefu;
     if (t4 == 0u)
     {
         ecx = t4;
@@ -49,7 +48,7 @@ uint32_t FDtSubSlot_wraps_free(unsigned char *self, uint32_t arg1, uint32_t in_e
     else
     {
         ecx = t4;
-        t5 = FDtSubSlot_wraps_free(XI_CAST(unsigned char *, ecx), 1u, eax, edx, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
+        t5 = (XI_AT(-12) FDtSubSlot_wraps_free((struct o_1010bba0_0 *)ecx, 1u, eax, edx, &pnx_callee_eax, out_ecx, out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -58,7 +57,13 @@ uint32_t FDtSubSlot_wraps_free(unsigned char *self, uint32_t arg1, uint32_t in_e
     }
     if (arg1 & 1u)
     {
-        { pnx_callee_eax = (*out_eax); GNHeap_free_filled(0u, (uint32_t)(uintptr_t)(self), 0u, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+        {
+            pnx_callee_eax = (*out_eax);
+            (XI_AT(-12) GNHeap_free_filled(0u, (uintptr_t)self, 0u, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
     }
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtSubSlot_wraps_free(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtSubSlot_wraps_free((struct o_1010bba0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

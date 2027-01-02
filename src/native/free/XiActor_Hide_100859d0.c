@@ -10,13 +10,13 @@ void XiActor_Hide(struct o_100859d0_0 *self, uint32_t arg1, uintptr_t in_eax, ui
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax = in_eax;
-    struct o_10055780_v86 *t1;
+    struct o_1002dc10_v2383 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    if ((self->f_b2 & 8u) == 0u)
+    if ((self->f_b2_1 & 8u) == 0u)
     {
         goto L_100859e4;
     }
@@ -36,7 +36,7 @@ L_100859e4:;
     t6 = (XI_AT(-4) XiActor_XiActor_SuspendAllGenerater((struct o_10085620_0 *)self, eax, t5, out_eax, out_edx));
     eax = t6;
 L_100859f9:;
-    self->f_b2 = (uint8_t)(self->f_b2 | 8u);
+    self->f_b2_1 = (uint8_t)(self->f_b2_1 | 8u);
     return;
 }
 

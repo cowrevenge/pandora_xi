@@ -1,28 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f8480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8480 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d_100f8480.h"
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a_100f81e0.h"
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b_100f80f0.h"
 #include "delivery_request_set_item_and_flag_100f8240.h"
 
-void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t in_ebx)
+void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d(uintptr_t param_1, struct o_100f8080_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebx = in_ebx;
     uint32_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
-    uint32_t in0_eax = (*out_eax);
+    uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
-    uint32_t in0_edx = (*out_edx);
+    uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
     uint32_t in_esi = 0u;
     uint32_t in_edi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -30,37 +31,48 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d(uint32_t p
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    if (xi_ld8(XI_PTR(unsigned char *, param_2 + 0xcu)) == 1u) goto L_100f8498;
-    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, param_2 + 0xcu));
-    if ((uint8_t)eax != 2u)
+    if (param_2->f_c == 1u)
+    {
+        goto L_100f8498;
+    }
+    eax = (in_eax & 0xffffff00u) | param_2->f_c;
+    if (((uint8_t)((uint32_t)eax)) != 2u)
     {
         edx = in_edx;
         ebx = in_ebx & 0xffffff00u;
         goto L_100f84cc;
     }
-L_100f8498: ;
-    t1 = param_1 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 6u)) * 0x48u + 0x2ca24u;
-    t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 6u));
-    t3 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 5u));
+L_100f8498:;
+    t1 = (uintptr_t)(((unsigned char *)param_1 + XI_BY(0x2ca24, 0x2ca44) + ((int32_t)((uint32_t)((int8_t)param_2->f_6))) * 72));
+    t2 = (uint32_t)((int8_t)param_2->f_6);
+    t3 = (uint32_t)((int8_t)param_2->f_5);
     *out_eax = t3;
-    t4 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(t1, param_2 + 0x10u, param_1, t3, t2, 0u);
+    t4 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((struct o_100f80f0_0 *)t1, (struct o_100f80f0_1 *)(&param_2->p_10), param_1, t3, t2, 0u);
     eax = t4;
-    t5 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 0xdu));
-    t6 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 5u));
+    t5 = (uint32_t)((int8_t)param_2->f_d);
+    t6 = (uint32_t)((int8_t)param_2->f_5);
     *out_edx = t6;
-    (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, param_1), t6, t5, &pnx_callee_eax), pnx_callee_eax);
-    t7 = (*out_edx);
+    (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a((struct o_100f81e0_0 *)param_1, t6, t5, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t7 = (uint32_t)(*out_edx);
     edx = t7;
-    ebx = (in_ebx & 0xffffff00u) | (uint8_t)eax;
-L_100f84cc: ;
-    t8 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + 0xcu));
-    t9 = xi_ld8(XI_PTR(unsigned char *, param_2 + 4u));
+    ebx = (in_ebx & 0xffffff00u) | ((uint8_t)((uint32_t)eax));
+L_100f84cc:;
+    t8 = (uint32_t)((int8_t)param_2->f_c);
+    t9 = param_2->f_4;
     *out_eax = t8;
-    { pnx_callee_eax = (*out_eax); t10 = (delivery_request_set_item_and_flag(param_1, t9, t8, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t10 = (delivery_request_set_item_and_flag((struct o_100f8240_0 *)param_1, t9, t8, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    }
     eax = t10;
     reg_ebx = in_ebx;
     reg_esi = in_esi;
     reg_edi = in_edi;
-    { *out_eax = (eax & 0xffffff00u) | (uint8_t)ebx; return; }
+    {
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d(a0, a1, a2, a3, a4, a5) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_d((uintptr_t)(uintptr_t)(a0), (struct o_100f8080_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (a5))

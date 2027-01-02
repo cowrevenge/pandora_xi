@@ -4,7 +4,7 @@
 
 void CTkMenuCtrlData_read_members_indirect(struct o_1011aa30_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(((((uint32_t)((short)(((uint32_t)((int32_t)param_1->f_4)) >> 0x10))) & 0xffffu) << 16) | (((uint32_t)(*((struct o_n18184 *)param_1->f_4)->f_8)->f_4) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)(((uint32_t)((int32_t)param_1->f_4)) >> 0x10))) & 0xffffu) << 16) | (((uint32_t)(*((struct o_n22164 *)param_1->f_4)->f_8)->f_4) & 0xffffu));
     return;
 }
 

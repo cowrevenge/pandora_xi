@@ -1,17 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102738c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102738c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SceneRecord_ClearCurrentField4_102738c0.h"
 
-void SceneRecord_ClearCurrentField4()
+void SceneRecord_ClearCurrentField4(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (XI_GLOBAL(uint32_t, 0x1099b100u)) * 0x30 + (XI_GLOBAL(uint32_t, 0x1099b17cu));
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)) != 0) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(0));
-      }
-      return;
-/* COW_LIFTED END */
+    struct o_102738c0_v0 *eax;
+    if ((*(uintptr_t *)((unsigned char *)(*((struct o_10272a30_v6 **)&g_1099b13c.f_40)) + XI_BY(0x8, 0x10) + ((int32_t)((uint32_t)g_1099b100)) * XI_BY(48, 60))) != 0)
+    {
+        eax = (struct o_102738c0_v0 *)(((unsigned char *)(*((struct o_10272a30_v6 **)&g_1099b13c.f_40)) + ((int32_t)((uint32_t)g_1099b100)) * XI_BY(48, 60)));
+        eax->f_4 = 0u;
+    }
+    return;
 }

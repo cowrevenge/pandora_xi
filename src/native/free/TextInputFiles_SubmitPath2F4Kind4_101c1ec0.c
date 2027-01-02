@@ -1,68 +1,105 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c1ec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c1ec0 */
+#define XI_TYPED
 #include "TextInputFiles_SubmitPath2F4Kind4_101c1ec0.h"
 #include "TextInputFiles_FormatPathByKind_101c3e90.h"
+#include "TextInputFiles_WaitThenHandleFileEvent_1019f960.h"
 #include "XiFileImpl__getTempFileName_101c3db0.h"
 
-uint32_t TextInputFiles_SubmitPath2F4Kind4(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t TextInputFiles_SubmitPath2F4Kind4(struct o_101bedd0_0 *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x23cu;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_23c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-572)))
+#define l_238 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-568)))
+#define l_234 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-564)))
+#define l_230 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-560)))
+#define l_22c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-556)))
+#define l_228 (*(struct o_101beca0_0 *)(uintptr_t)(xi_my + (-552)))
+#define l_104 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-260)))
+#else
+    struct o_10005a40_v6732 l_23c;
+    struct o_10005a40_v6732 l_238;
+    struct o_10005a40_v6732 l_234;
+    struct o_100013c0_t3 l_230;
+    struct o_100013c0_t3 l_22c;
+    struct o_101beca0_0 l_228;
+    struct x_menu_conf1 l_104;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx = (*out_edx);
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-556), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-560), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-552), (uint32_t)(0x10337200u));
-    xi_st32(pnx_sp0 + (-548), (uint32_t)(0u));
-    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-544));
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    l_22c.f_0 = in_esi;
+    l_230.f_0 = in_edi;
+    l_228.a_0[0].f_0 = (uintptr_t)c_10337200;
+    ((struct o_100013c0_t3 *)&l_228.a_0[0].f_4)->f_0 = 0u;
+    edi = (uintptr_t)(((struct o_10001520_v178 *)&l_228.a_0[0].p_8));
     eax = 0u;
     ecx = 0x40u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(pnx_sp0 + (-564), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))));
-    xi_st32(pnx_sp0 + (-568), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-288), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-284), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-280), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-272), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-268), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-264), (uint32_t)(0u));
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    l_234.f_0 = (uintptr_t)(&l_104);
+    l_238.f_0 = arg1;
+    *(&l_228.a_0[0].f_108) = 0u;
+    *(&l_228.a_0[0].f_10c) = 0u;
+    *(&l_228.a_0[0].f_110) = 0u;
+    *(&l_228.a_0[0].f_114) = 0u;
+    *(&l_228.a_0[0].f_118) = 0u;
+    *(&l_228.a_0[0].f_11c) = 0u;
+    *(&l_228.a_0[0].f_120) = 0u;
     *out_edx = 0u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x240u);
-    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getTempFileName((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-260)), in_ebp, in_esi, (pnx_sp0_src - 0x23cu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
+    t1 = ((XI_AT(-572) XiFileImpl__getTempFileName((uintptr_t)self, arg1, (uintptr_t)(&l_104), (uint32_t)reg_ebp, (uint32_t)reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
-    if ((int32_t)t1 >= 0) goto L_101c1f3f;
+    if (((int32_t)t1) >= 0)
+    {
+        goto L_101c1f3f;
+    }
     eax = t1;
     edx = t2;
     *out_edx = edx;
     return 0xffffffffu;
-L_101c1f3f: ;
-    xi_st32(pnx_sp0 + (-564), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))));
-    xi_st32(pnx_sp0 + (-568), (uint32_t)(0x100u));
-    xi_st32(pnx_sp0 + (-572), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-544))));
-    xi_st32(pnx_sp0 + (-548), (uint32_t)(4u));
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-260));
-    pnx_esp = pnx_sp0_src - 0x230u;
-    TextInputFiles_FormatPathByKind(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-544)), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-260)), in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+L_101c1f3f:;
+    l_234.f_0 = (uintptr_t)(&l_104);
+    l_238.f_0 = 0x100u;
+    l_23c.f_0 = (uintptr_t)(((struct o_10001520_v178 *)&l_228.a_0[0].p_8));
+    ((struct o_100013c0_t3 *)&l_228.a_0[0].f_4)->f_0 = 4u;
+    *out_edx = (uintptr_t)(&l_104);
+    (XI_AT(-576) TextInputFiles_FormatPathByKind(0u, (uintptr_t)self, (uintptr_t)(((struct o_10001520_v178 *)&l_228.a_0[0].p_8)), 0x100u, &l_104, in_af, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-564), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-552))));
+    l_234.f_0 = (uintptr_t)(&l_228);
     *out_edx = t3;
-    t4 = pnx_gcall_at(pnx_esp, 0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (496))), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-552))));
+    t4 = (XI_AT(-568) TextInputFiles_WaitThenHandleFileEvent_1019f960((struct o_100030c0_v5 *)self->f_1f0, (*out_edx), reg_ebx, reg_esi, reg_edi, (struct o_1019f960_5 *)(&l_228), in_df, &reg_ecx, out_edx, &pnx_callee_ebx, &pnx_callee_esi, &pnx_callee_edi));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
-    return eax;
 }
+
+#undef l_104
+#undef l_228
+#undef l_22c
+#undef l_230
+#undef l_234
+#undef l_238
+#undef l_23c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_SubmitPath2F4Kind4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a13) TextInputFiles_SubmitPath2F4Kind4((struct o_101bedd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14))))

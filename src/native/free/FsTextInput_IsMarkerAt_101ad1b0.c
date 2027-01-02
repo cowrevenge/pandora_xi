@@ -1,14 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ad1b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ad1b0 */
+#define XI_TYPED
 #include "FsTextInput_IsMarkerAt_101ad1b0.h"
 
-uint32_t FsTextInput_IsMarkerAt(uint32_t first, uint32_t second)
+uintptr_t FsTextInput_IsMarkerAt(uintptr_t first, uintptr_t second)
 {
     uint32_t t1;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, first + second));
-    if ((uint8_t)t1 == 0xfdu) goto L_101ad1c3;
-    return second & 0xffffff00u;
-L_101ad1c3: ;
-    return (second & 0xffffff00u) | 1u;
+    t1 = *(uint8_t *)(first + second);
+    if (((uint8_t)t1) == 0xfdu)
+    {
+        goto L_101ad1c3;
+    }
+    return (uint32_t)second & 0xffffff00u;
+L_101ad1c3:;
+    return ((uint32_t)second & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_IsMarkerAt(a0, a1) ((uint32_t)(uintptr_t)FsTextInput_IsMarkerAt((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

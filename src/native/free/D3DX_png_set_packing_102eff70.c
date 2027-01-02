@@ -7,7 +7,7 @@ void D3DX_png_set_packing(struct o_102eff70_0 *param_1, uintptr_t *out_eax)
     *out_eax = (uintptr_t)param_1;
     if (param_1->f_117 < 8)
     {
-        param_1->f_60 = (uint32_t)(param_1->f_60 | 4);
+        param_1->f_60 = (uint32_t)((uint32_t)param_1->f_60 | 4);
         param_1->f_118 = (uint8_t)8;
     }
     return;

@@ -1,45 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10157e20 */
 #define XI_TYPED
 #include "CTkInputCtrl_InputModeCtrl_10157e20.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
 #include "CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 #include "CTkMenuMng_SetCurMCD_1015e850.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkMenuMng_fn_10123ea0_10123ea0.h"
+#include "Menu_IsFocusNotInList_10157d20.h"
 #include "TargetMenu_MenuForwardItem8_1015dbb0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
-/* not converted yet: Menu_IsFocusNotInList */
-#ifdef XI_JUDGE32
-#include "Menu_IsFocusNotInList_10157d20.h"
-#define Menu_IsFocusNotInList() ((uintptr_t)(uint32_t)(Menu_IsFocusNotInList)())
-#else
-extern uintptr_t Menu_IsFocusNotInList(void);
-#endif
-/* not converted yet: CTkMenuMng_CTkMenuMng_IsPropertyWindow */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CTkMenuMng_IsPropertyWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, ...) (CTkMenuMng_CTkMenuMng_IsPropertyWindow)(__VA_ARGS__)
-#endif
 void CTkInputCtrl_InputModeCtrl(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -305,7 +277,7 @@ E_10157e3b:;
 E_10157e42:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = ((uint32_t)CTkMenuMng_CTkMenuMng_IsPropertyWindow(-12, (uintptr_t)(&g_10621838), 0x20000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(XI_AT(-12) CTkMenuMng_CTkMenuMng_IsPropertyWindow((void *)(&g_10621838), 0x20000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -316,7 +288,7 @@ E_10157e42:;
 E_10157e59:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(-12, (uintptr_t)(&g_10621838), 0x20000000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    t3 = (XI_AT(-12) CTkMenuMng_CTkMenuMng_IsPropertyWindow((void *)(&g_10621838), 0x20000000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((uint8_t)t3) != 0u)
@@ -335,7 +307,7 @@ L_10157e77:;
 E_10157e77:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((uint32_t)Menu_IsFocusNotInList());
+    t6 = Menu_IsFocusNotInList();
     t7 = (*out_edx);
     if (((uint8_t)t6) != 0u)
     {
@@ -366,7 +338,7 @@ E_10157e96:;
     *out_edx = edx;
     {
         l_14.f_0 = 0x3eu;
-        t11 = CTkInputCtrl_fn_10123a70(-24, 1u, eax, reg_ebx, (*out_edx), 0xfu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t11 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), 0xfu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t12 = ((void *)(*out_ecx));
     t13 = (*out_edx);
@@ -394,19 +366,19 @@ E_10157eae:;
     ecx = t15;
     edx = t16;
 E_10157ec0:;
-    if (((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e == 0u)
+    if (((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e == 0u)
     {
         eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e;
         goto L_10157ee7;
     }
     eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4e;
 E_10157ecc:;
     *out_edx = edx;
     {
         l_14.f_0 = 0x3eu;
-        t17 = ((uint32_t)CTkInputCtrl_fn_10123a70(-24, 1u, eax, reg_ebx, (*out_edx), 0x8cu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        t17 = (uint32_t)(XI_AT(-24) CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), 0x8cu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -435,7 +407,7 @@ E_10157f00:;
     *out_edx = edx;
     {
         l_14.f_0 = 0x3eu;
-        t20 = ((uint32_t)CTkInputCtrl_fn_10123a70(-24, 0u, eax, reg_ebx, (*out_edx), 0x78u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        t20 = (uint32_t)(XI_AT(-24) CTkInputCtrl_fn_10123a70(0u, eax, reg_ebx, (*out_edx), 0x78u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t21 = (*out_ecx);
     t22 = (*out_edx);
@@ -511,9 +483,6 @@ E_10157f91:;
     return;
 }
 
-#undef CTkInputCtrl_fn_10123a70
-#undef Menu_IsFocusNotInList
-#undef CTkMenuMng_CTkMenuMng_IsPropertyWindow
 #undef l_14
 #undef l_4
 #undef l_8

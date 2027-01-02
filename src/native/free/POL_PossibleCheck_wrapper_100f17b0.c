@@ -29,7 +29,7 @@ uintptr_t POL_PossibleCheck_wrapper(void *self, uint32_t in_edx, uintptr_t *out_
     return 0xffffffffu;
 L_100f17c2:;
     *out_edx = edx;
-    return XI_CALL_AT(0, (uintptr_t)g_10456a2c->f_2e8, 0x17u, (uintptr_t)g_10456a2c, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)g_10456a2c.f_0->f_2e8, 0x17u, (uintptr_t)g_10456a2c.f_0, (uintptr_t)ecx, (uintptr_t)edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

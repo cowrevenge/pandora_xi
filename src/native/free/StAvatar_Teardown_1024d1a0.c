@@ -2,66 +2,33 @@
 #define XI_TYPED
 #include "StAvatar_Teardown_1024d1a0.h"
 #include "StAvatar_RegisterTriggers_1024d490.h"
+#include "StAvatar_ReleaseResources_1024d2e0.h"
+#include "StAvatar_Reset_1024d420.h"
 #include "StAvatar_SetChannel_1024d560.h"
 #include "StAvatar_SetPending_1024d5e0.h"
 #include "StAvatar_SetStopped_102506e0.h"
 #include "StAvatar_SetTableValues_1024d4c0.h"
 #include "StAvatar_StopAndFreeBuffers_1024d7b0.h"
 #include "StModelItem_ReadStart_10252630.h"
-
-/* not converted yet: YmMusicLoadTask_ctor */
-#ifdef XI_JUDGE32
 #include "YmMusicLoadTask_ctor_10037960.h"
-#ifdef XI_STACK
-#define YmMusicLoadTask_ctor(sp, a0, a1, a3, a4, a5) (YmMusicLoadTask_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define YmMusicLoadTask_ctor(sp, a0, a1, a3, a4, a5) (YmMusicLoadTask_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void YmMusicLoadTask_ctor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmMusicLoadTask_ctor(sp, ...) (YmMusicLoadTask_ctor)(__VA_ARGS__)
-#endif
-/* not converted yet: StAvatar_ReleaseResources */
-#ifdef XI_JUDGE32
-#include "StAvatar_ReleaseResources_1024d2e0.h"
-#ifdef XI_STACK
-#define StAvatar_ReleaseResources(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(StAvatar_ReleaseResources)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define StAvatar_ReleaseResources(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(StAvatar_ReleaseResources)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t StAvatar_ReleaseResources(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StAvatar_ReleaseResources(sp, ...) (StAvatar_ReleaseResources)(__VA_ARGS__)
-#endif
-/* not converted yet: StAvatar_Reset */
-#ifdef XI_JUDGE32
-#include "StAvatar_Reset_1024d420.h"
-#ifdef XI_STACK
-#define StAvatar_Reset(sp, a0, a2, a3, a4) (StAvatar_Reset)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define StAvatar_Reset(sp, a0, a2, a3, a4) (StAvatar_Reset)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void StAvatar_Reset(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StAvatar_Reset(sp, ...) (StAvatar_Reset)(__VA_ARGS__)
-#endif
+
 uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    uintptr_t l_c;
-    struct o_10010020_4 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -133,8 +100,8 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1b7;
         case 4:
             eax = (*out_eax);
@@ -142,8 +109,8 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1c1;
         case 5:
             eax = (*out_eax);
@@ -151,16 +118,16 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1c6;
         case 6:
             eax = (*out_eax);
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1d1;
         case 7:
             eax = (*out_eax);
@@ -168,8 +135,8 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1df;
         case 8:
             eax = (*out_eax);
@@ -177,8 +144,8 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1e4;
         case 9:
             eax = (*out_eax);
@@ -186,8 +153,8 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             goto E_1024d1f9;
         case 10:
             eax = (*out_eax);
@@ -203,11 +170,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d20d;
         case 12:
@@ -216,11 +183,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d213;
         case 13:
@@ -229,11 +196,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d216;
         case 14:
@@ -242,11 +209,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d21e;
         case 15:
@@ -256,11 +223,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             esi = machine_esi;
             edi = machine_edi;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d224;
         case 16:
@@ -272,11 +239,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d22c;
         case 17:
@@ -288,11 +255,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d237;
         case 18:
@@ -304,11 +271,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d240;
         case 19:
@@ -320,11 +287,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d247;
         case 20:
@@ -336,11 +303,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d250;
         case 21:
@@ -352,11 +319,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d255;
         case 22:
@@ -368,11 +335,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d25f;
         case 23:
@@ -384,11 +351,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d281;
         case 24:
@@ -400,11 +367,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d284;
         case 25:
@@ -416,11 +383,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d291;
         case 26:
@@ -431,11 +398,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             edi = machine_edi;
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d299;
         case 27:
@@ -447,11 +414,11 @@ uintptr_t StAvatar_Teardown(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_ebx
             loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1024d2b1;
         default:
@@ -496,7 +463,7 @@ E_1024d1d1:;
     ((struct o_1024d1a0_v151 *)eax)->f_0 = t1;
     *out_eax = (uintptr_t)((struct o_1024d1a0_v151 *)eax);
     {
-        l_4 = in_ebx;
+        l_4.f_0 = in_ebx;
         t2 = (XI_AT(-16) StAvatar_SetPending(((void *)(*out_ecx)), (struct o_1024d5e0_1 *)((struct o_1024d1a0_v151 *)eax), arg3, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     eax = t2;
@@ -513,21 +480,21 @@ E_1024d1e4:;
     t4 = (t3 & 0xffffff00u) | (t3 & 0x7fu);
     *((uint32_t *)eax) = t4;
 E_1024d200:;
-    if (((struct o_10028cd0_v170 *)arg_0x4)->f_4 != 1u)
+    if (((struct o_10005a40_v6916 *)arg_0x4)->f_4 != 1u)
     {
-        esi = (uintptr_t)((struct o_10028cd0_v170 *)arg_0x4);
+        esi = (uintptr_t)((struct o_10005a40_v6916 *)arg_0x4);
     }
     else
     {
-        esi = (uintptr_t)((struct o_10028cd0_v170 *)arg_0x4);
+        esi = (uintptr_t)((struct o_10005a40_v6916 *)arg_0x4);
     E_1024d20d:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
         {
-            l_c = in_edi;
+            l_c.f_0 = in_edi;
             l_8.f_0 = in_esi;
-            t5 = (XI_AT(-20) StAvatar_StopAndFreeBuffers(0u, (struct o_1024d7b0_1 *)((struct o_1024d1a0_v186 *)esi), 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, (*out_ebx), (*out_edi), (struct o_1024d7b0_17 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t5 = (XI_AT(-20) StAvatar_StopAndFreeBuffers(0u, (struct o_1024d7b0_1 *)((struct o_1024d1a0_v186 *)esi), 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, (*out_ebx), (*out_edi), (struct o_1024d7b0_16 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t6 = (*out_ecx);
         t7 = (*out_edx);
@@ -539,8 +506,8 @@ E_1024d200:;
 E_1024d216:;
     *out_ecx = (uintptr_t)((void *)ecx);
     {
-        l_c = in_edi;
-        t8 = (XI_AT(-24) StAvatar_SetStopped(((void *)(*out_ecx)), (struct o_102506e0_1 *)((struct o_1024d1a0_v210 *)esi), 0u, eax, (*out_edi), edx, &pnx_callee_eax, out_ecx, out_edx));
+        l_c.f_0 = in_edi;
+        t8 = (uint32_t)(XI_AT(-24) StAvatar_SetStopped(((void *)(*out_ecx)), (struct o_102506e0_1 *)((struct o_1024d1a0_v210 *)esi), 0u, eax, (*out_edi), edx, &pnx_callee_eax, out_ecx, out_edx));
     }
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -553,7 +520,7 @@ E_1024d21e:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t11 = (StAvatar_Reset(-28, (uintptr_t)((struct o_1024d1a0_v226 *)esi), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        t11 = ((XI_AT(-28) StAvatar_Reset((struct o_1024d420_0 *)((struct o_1024d1a0_v226 *)esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -567,7 +534,7 @@ E_1024d224:;
     *out_edx = edx;
     {
         l_18.f_0 = loc_18;
-        t14 = ((uint32_t)StAvatar_ReleaseResources(-36, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_1024d1a0_v242 *)esi), 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        t14 = (XI_AT(-36) StAvatar_ReleaseResources(((void *)(*out_ecx)), (struct o_1024d2e0_1 *)((struct o_1024d1a0_v242 *)esi), 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
     t15 = (*out_ecx);
     t16 = (*out_edx);
@@ -602,7 +569,7 @@ E_1024d250:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t22 = (YmMusicLoadTask_ctor(-20, 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t22 = ((XI_AT(-20) YmMusicLoadTask_ctor(0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;
@@ -612,7 +579,7 @@ E_1024d255:;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         (XI_AT(-24) StAvatar_SetTableValues(((void *)(*out_ecx)), (struct o_1024d4c0_1 *)((struct o_1024d1a0_v293 *)esi), edi, out_ecx, out_edx));
     }
     t25 = (*out_ecx);
@@ -639,9 +606,9 @@ E_1024d284:;
     *out_ecx = (uint32_t)esi + 0xa8u;
     *out_edx = edx;
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
-        l_4 = in_ebx;
+        l_4.f_0 = in_ebx;
         pnx_callee_eax = (*out_eax);
         t28 = (XI_AT(-24) StModelItem_ReadStart(0u, (void *)(*out_ecx), (uint32_t)esi + 0xa8u, eax, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
@@ -684,9 +651,6 @@ E_1024d1f9:;
     return arg3;
 }
 
-#undef YmMusicLoadTask_ctor
-#undef StAvatar_ReleaseResources
-#undef StAvatar_Reset
 #undef l_18
 #undef l_1c
 #undef l_20

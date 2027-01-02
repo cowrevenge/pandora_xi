@@ -1,57 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126a90 */
 #define XI_TYPED
 #include "CTkEventCtrl_EndOneEventMenber_10126a90.h"
-#include "CTkMsgWinData_RemoveEventFlg_10129290.h"
-
-/* not converted yet: CTkEventCtrl_RemoveData */
-#ifdef XI_JUDGE32
 #include "CTkEventCtrl_RemoveData_10126970.h"
-#ifdef XI_STACK
-#define CTkEventCtrl_RemoveData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) (CTkEventCtrl_RemoveData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
-#else
-#define CTkEventCtrl_RemoveData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12) (CTkEventCtrl_RemoveData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
-#endif
-#else
-extern void CTkEventCtrl_RemoveData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEventCtrl_RemoveData(sp, ...) (CTkEventCtrl_RemoveData)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkEventMenber_GetNextEventMsg */
-#ifdef XI_JUDGE32
 #include "CTkEventMenber_GetNextEventMsg_10126c60.h"
-#ifdef XI_STACK
-#define CTkEventMenber_GetNextEventMsg(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24) ((uintptr_t)(uint32_t)(CTkEventMenber_GetNextEventMsg)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24)))
-#else
-#define CTkEventMenber_GetNextEventMsg(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24) ((uintptr_t)(uint32_t)(CTkEventMenber_GetNextEventMsg)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24)))
-#endif
-#else
-extern uintptr_t CTkEventMenber_GetNextEventMsg(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEventMenber_GetNextEventMsg(sp, ...) (CTkEventMenber_GetNextEventMsg)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkSpoolMsgBase_SpoolMsg */
-#ifdef XI_JUDGE32
+#include "CTkMsgWinData_RemoveEventFlg_10129290.h"
 #include "CTkSpoolMsgBase_SpoolMsg_10136670.h"
-#ifdef XI_STACK
-#define CTkSpoolMsgBase_SpoolMsg(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CTkSpoolMsgBase_SpoolMsg)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define CTkSpoolMsgBase_SpoolMsg(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CTkSpoolMsgBase_SpoolMsg)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t CTkSpoolMsgBase_SpoolMsg(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkSpoolMsgBase_SpoolMsg(sp, ...) (CTkSpoolMsgBase_SpoolMsg)(__VA_ARGS__)
-#endif
-/* not converted yet: menu_rem4line_fn_10136800 */
-#ifdef XI_JUDGE32
 #include "menu_rem4line_fn_10136800_10136800.h"
-#ifdef XI_STACK
-#define menu_rem4line_fn_10136800(sp, a0, a1, a2, a3, a4, a6, a7, a8) (menu_rem4line_fn_10136800)((struct menu_rem4line *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define menu_rem4line_fn_10136800(sp, a0, a1, a2, a3, a4, a6, a7, a8) (menu_rem4line_fn_10136800)((struct menu_rem4line *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void menu_rem4line_fn_10136800(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define menu_rem4line_fn_10136800(sp, ...) (menu_rem4line_fn_10136800)(__VA_ARGS__)
-#endif
-void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, uintptr_t self, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, uintptr_t self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -262,7 +218,7 @@ void CTkEventCtrl_EndOneEventMenber(uint32_t pnx_entry, uintptr_t self, uintptr_
     }
     eax = ((struct o_10126a90_1 *)self)->f_1c;
 E_10126aa0:;
-    t1 = ((struct o_10062900_v301 *)eax)->f_10;
+    t1 = ((struct o_10062900_v318 *)eax)->f_10;
     *out_edx = (uintptr_t)((struct o_10126a90_1 *)self)->f_30->f_64;
     t2 = ((struct o_10126a90_1 *)self)->f_30->f_64;
     (XI_AT(-20) CTkMsgWinData_RemoveEventFlg(t2->f_18, t1, t1, reg_edi, (*out_edx), (*out_esi), &pnx_callee_edi, out_edx));
@@ -272,7 +228,7 @@ E_10126aa0:;
         eax = ((struct o_10126a90_1 *)self)->f_20_4;
         edx = t3;
     E_10126aba:;
-        (menu_rem4line_fn_10136800(-16, (uintptr_t)((struct o_10126a90_1 *)self)->f_30, (*out_ebx), reg_edi, (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        ((XI_AT(-16) menu_rem4line_fn_10136800((struct o_10136800_0 *)((struct o_10126a90_1 *)self)->f_30, (uint32_t)(*out_ebx), reg_edi, (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
 E_10126ac2:;
     t4 = ((struct o_10126a90_1 *)self)->f_1c + 0x82cu;
@@ -281,7 +237,7 @@ E_10126ac2:;
     t6 = ((struct o_10126a90_1 *)self)->f_1c;
     {
         pnx_callee_eax = (*out_eax);
-        t7 = CTkEventMenber_GetNextEventMsg(-24, 0x0u, t6, t5, t4, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t7 = (uintptr_t)(XI_AT(-24) CTkEventMenber_GetNextEventMsg(0u, (struct o_10126c60_1 *)t6, t5, (struct o_10126c60_3 *)t4, in_df, reg_ebp, (uint32_t)(*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (struct o_10126c60_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t8 = (*out_ecx);
     if (t7 == 0)
@@ -319,7 +275,7 @@ E_10126af3:;
     }
 E_10126aff:;
     t9 = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10126a90_1 *)self)->f_34;
-    CTkSpoolMsgBase_SpoolMsg(-28, (uintptr_t)((struct o_10126a90_1 *)self)->f_30, (uintptr_t)((struct o_100b3ff0_v102 *)eax), t9, (uint32_t)loc_4, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    (XI_AT(-28) CTkSpoolMsgBase_SpoolMsg((uintptr_t)((struct o_10126a90_1 *)self)->f_30, (uintptr_t)((struct o_10126a90_v86 *)eax), t9, (uint32_t)loc_4, 0u, 0u, in_df, reg_ebp, (uint32_t)(*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 L_10126b1e:;
 E_10126b1e:;
     if ((((struct o_10126a90_1 *)self)->f_20_4 - 0x31u) > 7u)
@@ -353,7 +309,7 @@ E_10126b29:;
 L_10126b13:;
 E_10126b13:;
     t10 = ((struct o_10126a90_1 *)self)->f_1c;
-    (CTkEventCtrl_RemoveData(-20, self, t10, reg_ebp, reg_edi, (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-20) CTkEventCtrl_RemoveData((struct o_10126970_0 *)self, t10, reg_ebp, reg_edi, (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     loc_4 = self;
     goto L_10126b1e;
 L_10126b38:;
@@ -377,13 +333,9 @@ E_10126b4c:;
     return;
 }
 
-#undef CTkEventCtrl_RemoveData
-#undef CTkEventMenber_GetNextEventMsg
-#undef CTkSpoolMsgBase_SpoolMsg
-#undef menu_rem4line_fn_10136800
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEventCtrl_EndOneEventMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a13) CTkEventCtrl_EndOneEventMenber(((a0) == 0x10126aa0u ? 1u : (a0) == 0x10126abau ? 2u : (a0) == 0x10126ac2u ? 3u : (a0) == 0x10126adeu ? 4u : (a0) == 0x10126ae3u ? 5u : (a0) == 0x10126aefu ? 6u : (a0) == 0x10126af3u ? 7u : (a0) == 0x10126afcu ? 8u : (a0) == 0x10126affu ? 9u : (a0) == 0x10126b13u ? 10u : (a0) == 0x10126b1eu ? 11u : (a0) == 0x10126b29u ? 12u : (a0) == 0x10126b38u ? 13u : (a0) == 0x10126b41u ? 14u : (a0) == 0x10126b48u ? 15u : (a0) == 0x10126b4cu ? 16u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define CTkEventCtrl_EndOneEventMenber(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a13) CTkEventCtrl_EndOneEventMenber(((a0) == 0x10126aa0u ? 1u : (a0) == 0x10126abau ? 2u : (a0) == 0x10126ac2u ? 3u : (a0) == 0x10126adeu ? 4u : (a0) == 0x10126ae3u ? 5u : (a0) == 0x10126aefu ? 6u : (a0) == 0x10126af3u ? 7u : (a0) == 0x10126afcu ? 8u : (a0) == 0x10126affu ? 9u : (a0) == 0x10126b13u ? 10u : (a0) == 0x10126b1eu ? 11u : (a0) == 0x10126b29u ? 12u : (a0) == 0x10126b38u ? 13u : (a0) == 0x10126b41u ? 14u : (a0) == 0x10126b48u ? 15u : (a0) == 0x10126b4cu ? 16u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

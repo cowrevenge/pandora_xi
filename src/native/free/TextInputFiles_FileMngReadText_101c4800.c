@@ -1,34 +1,29 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4800 */
 #define XI_TYPED
 #include "TextInputFiles_FileMngReadText_101c4800.h"
-
-/* not converted yet: TextInputFiles_ReadTextOrNoData */
-#ifdef XI_JUDGE32
 #include "TextInputFiles_ReadTextOrNoData_101bf7f0.h"
-#ifdef XI_STACK
-#define TextInputFiles_ReadTextOrNoData(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(TextInputFiles_ReadTextOrNoData)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define TextInputFiles_ReadTextOrNoData(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(TextInputFiles_ReadTextOrNoData)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t TextInputFiles_ReadTextOrNoData(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define TextInputFiles_ReadTextOrNoData(sp, ...) (TextInputFiles_ReadTextOrNoData)(__VA_ARGS__)
-#endif
-void TextInputFiles_FileMngReadText(uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_sf, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uintptr_t TextInputFiles_FileMngReadText(struct x_menu_conf1 *in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_sf, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx, void *arg_0xc, uintptr_t arg_0x10)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    ((uint32_t)TextInputFiles_ReadTextOrNoData(0, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), (*out_edx), in_eax, arg_0x4, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    return;
-    return;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    struct o_101c4710_0 *in0_ecx = ((struct o_101c4710_0 *)(*out_ecx));
+    struct o_101c4710_0 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    {
+        pnx_callee_eax = (uintptr_t)in_eax;
+        return (XI_AT(0) TextInputFiles_ReadTextOrNoData(0u, (uintptr_t)self->f_4, arg_0x10, arg_0x4, arg_0x8, (uintptr_t)arg_0xc, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, in_sf, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
 }
 
-#undef TextInputFiles_ReadTextOrNoData
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_FileMngReadText(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) TextInputFiles_FileMngReadText((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define TextInputFiles_FileMngReadText(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) TextInputFiles_FileMngReadText((struct x_menu_conf1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (void *)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12))))

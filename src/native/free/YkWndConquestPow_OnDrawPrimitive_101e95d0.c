@@ -22,17 +22,17 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_102ee482_v484 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10239720_v5356 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_1010afc0_v24 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_10096c90_v947 **)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_101359c0_v40 *)(uintptr_t)(xi_my + (-16)))
@@ -40,17 +40,17 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
 #define l_a (*(uint16_t *)(uintptr_t)(xi_my + (-10)))
 #define l_8 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
-    struct o_10010020_4 l_24;
-    struct o_102ee482_v484 l_20;
-    uintptr_t l_1c;
+    struct o_10005a40_v6732 l_24;
+    struct o_10239720_v5356 l_20;
+    struct o_1010afc0_v24 l_1c;
     uintptr_t l_18;
     struct o_10096c90_v947 *l_14;
     struct o_101359c0_v40 l_10;
@@ -124,16 +124,16 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
         l_34.f_0 = (uintptr_t)(&l_10);
         t3 = ((struct o_101e95d0_0 *)self)->f_8;
         l_10.f_0_2 = (uint16_t)0u;
-        ((struct o_10015cb0_v964 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
+        ((struct o_10008020_v122 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
         l_c = (uint16_t)0u;
         l_a = (uint16_t)0u;
         (XI_AT(-56) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)t3, (*out_edi), reg_esi, (uintptr_t)(&l_10), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         t4 = l_10.f_0_4;
-        t5 = ((struct o_10015cb0_v964 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_4;
+        t5 = ((struct o_10008020_v122 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_4;
         l_20.a_0_1[0] = (uint8_t)0u;
         (&l_20.a_0_1[1])[0] = (uint8_t)0u;
         *(&l_20.a_0_1[2]) = (uint8_t)0u;
-        l_1c = self + 0x18u;
+        l_1c.f_0 = self + 0x18u;
         ecx = t4;
         edx = t5;
         ebx = 0u;
@@ -146,14 +146,14 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
         of = (((uint32_t)self ^ (uint32_t)(self + 0x18u)) & ((uint32_t)(self + 0x18u) ^ 0x18u)) >> 0x1fu;
         loc_1c = (uint32_t)(self + 0x18u);
     L_101e9636:;
-        if (((int32_t)(((uint32_t)(((int32_t)((uint32_t)((int8_t)((struct o_100eb1b0_v3 *)l_18)->f_0))) >> (((ebx & 0x1fu) < 0x20u) ? (ebx & 0x1fu) : 0x1fu))) & 3u)) < 1)
+        if (((int32_t)(((uint32_t)(((int32_t)((uint32_t)((int8_t)((struct o_1000de20_2 *)l_18)->f_0))) >> (((ebx & 0x1fu) < 0x20u) ? (ebx & 0x1fu) : 0x1fu))) & 3u)) < 1)
         {
             eax = l_18;
             ecx = ((uint32_t)ecx & 0xffffff00u) | ((uint8_t)ebx);
         }
         else
         {
-            esi = ((uint32_t)(((int32_t)((uint32_t)((int8_t)((struct o_100eb1b0_v3 *)l_18)->f_0))) >> (((ebx & 0x1fu) < 0x20u) ? (ebx & 0x1fu) : 0x1fu))) & 3u;
+            esi = ((uint32_t)(((int32_t)((uint32_t)((int8_t)((struct o_1000de20_2 *)l_18)->f_0))) >> (((ebx & 0x1fu) < 0x20u) ? (ebx & 0x1fu) : 0x1fu))) & 3u;
             l_34.f_0 = esi;
             l_38.f_0 = (uintptr_t)(&g_10381f70);
             l_3c.f_0 = (uintptr_t)(&l_8);
@@ -211,9 +211,9 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
             l_40.f_0 = t10;
             t11 = ((uint32_t)((int16_t)edi)) + 0x10u;
             l_44.f_0 = t11;
-            *out_eax = l_1c;
-            t12 = l_1c;
-            t13 = ((struct o_100013c0_t3 *)l_1c)->f_0;
+            *out_eax = l_1c.f_0;
+            t12 = l_1c.f_0;
+            t13 = ((struct o_100013c0_t3 *)l_1c.f_0)->f_0;
             {
                 pnx_callee_eax = (*out_eax);
                 t14 = (XI_AT(-72) YmMenuShape_Draw(0u, t13, 0u, t11, t10, 0x80808080u, (*out_ebp), reg_ebx, (*out_edi), (*out_edx), reg_esi, in_fswx, (*out_ebp), reg_ebx, (*out_edi), reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -222,7 +222,7 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
             eax = t14;
             ecx = t15;
         }
-        l_1c = (uint32_t)(loc_1c + 4u);
+        l_1c.f_0 = (uint32_t)(loc_1c + 4u);
         if (((int32_t)(ebx + 2u)) < 6)
         {
             edx = loc_1c + 4u;
@@ -236,9 +236,9 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
             goto L_101e9636;
         }
         edx = loc_1c + 4u;
-        if (((struct o_100eb1b0_v3 *)l_18)->f_1 == 0u)
+        if (((struct o_1000de20_2 *)l_18)->f_1 == 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100eb1b0_v3 *)l_18)->f_1;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1000de20_2 *)l_18)->f_1;
             ebp = l_2c.f_0;
             edi = l_30.f_0;
         }
@@ -249,7 +249,7 @@ uintptr_t YkWndConquestPow_OnDrawPrimitive(uintptr_t self, uint32_t in_ebp, uint
             l_2c.f_0 = 0u;
             l_30.f_0 = 0u;
             l_34.f_0 = 0x80808080u;
-            t16 = ((uint32_t)((int16_t)((struct o_10015cb0_v964 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_2)) + 0x24u;
+            t16 = ((uint32_t)((int16_t)((struct o_10008020_v122 *)((unsigned char *)&l_10.f_0_4 + 2))->f_0_2)) + 0x24u;
             l_38.f_0 = t16;
             t17 = ((uint32_t)((int16_t)l_10.f_0_2)) + 0x55u;
             l_3c.f_0 = t17;

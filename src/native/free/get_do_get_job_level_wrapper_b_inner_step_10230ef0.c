@@ -3,7 +3,7 @@
 #include "get_do_get_job_level_wrapper_b_inner_step_10230ef0.h"
 #include "get_do_get_job_level_wrapper_b_inner_step_inner_step_10230a60.h"
 
-uint32_t get_do_get_job_level_wrapper_b_inner_step(void *self, uintptr_t arg_0x4)
+uintptr_t get_do_get_job_level_wrapper_b_inner_step(void *self, uintptr_t arg_0x4)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
@@ -28,7 +28,7 @@ L_10230efb:;
         goto L_10230f06;
     }
     eax = ((uint32_t)eax & 0xffffff00u) | t1;
-    return (uint32_t)eax;
+    return eax;
 L_10230f06:;
     t2 = (uint32_t)arg_0x4;
     {
@@ -40,4 +40,4 @@ L_10230f06:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define get_do_get_job_level_wrapper_b_inner_step(a0, a1, a2) get_do_get_job_level_wrapper_b_inner_step((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2))
+#define get_do_get_job_level_wrapper_b_inner_step(a0, a1, a2) ((uint32_t)(uintptr_t)get_do_get_job_level_wrapper_b_inner_step((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))

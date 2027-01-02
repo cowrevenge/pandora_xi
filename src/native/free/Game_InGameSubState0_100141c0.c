@@ -26,7 +26,7 @@ uint32_t Game_InGameSubState0(struct o_100141c0_0 *self, uintptr_t in_edx, uintp
     *out_edx = in_edx;
     t1 = KO_MapLocation_fn_1000ae40((struct o_1000ae40_0 *)((struct o_100141c0_v2 *)ecx), 1u, 0u, xi_as_f32(0u), xi_as_f32(0u), pnx_callee_st, &pnx_callee_top, 0x27fu);
     t2 = (*out_edx);
-    t3 = (uint32_t)App_AdvanceSeqStep((struct o_10010d00_0 *)self);
+    t3 = (uint32_t)App_AdvanceSeqStep((struct o_10010ce0_0 *)self);
     return (t3 & 0xffffff00u) | 1u;
 }
 

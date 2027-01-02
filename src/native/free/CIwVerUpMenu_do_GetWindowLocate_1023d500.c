@@ -20,32 +20,32 @@ uint32_t CIwVerUpMenu_do_GetWindowLocate(struct o_1023d500_0 *self, uintptr_t in
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_12c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-288)))
-#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
-#define l_118 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-280)))
+#define l_12c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-300)))
+#define l_128 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-288)))
+#define l_11c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-284)))
+#define l_118 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-280)))
 #define l_114 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-276)))
 #define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(struct o_10015cb0_v964 *)(uintptr_t)(xi_my + (-268)))
+#define l_10c (*(struct o_10008020_v122 *)(uintptr_t)(xi_my + (-268)))
 #define l_108 (*(uint16_t *)(uintptr_t)(xi_my + (-264)))
 #define l_106 (*(uint16_t *)(uintptr_t)(xi_my + (-262)))
-#define l_104 (*(uintptr_t *)(uintptr_t)(xi_my + (-260)))
+#define l_104 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_12c;
-    struct o_10010020_4 l_128;
-    struct o_10010020_4 l_124;
-    struct o_10010020_4 l_120;
-    struct o_10010020_4 l_11c;
-    struct o_10010020_4 l_118;
+    struct o_10005a40_v6732 l_12c;
+    struct o_10005a40_v6732 l_128;
+    struct o_10005a40_v6732 l_124;
+    struct o_10005a40_v6732 l_120;
+    struct o_10005a40_v6732 l_11c;
+    struct o_10005a40_v6732 l_118;
     struct o_100013c0_t3 l_114;
     struct o_100013c0_t3 l_110;
-    struct o_10015cb0_v964 l_10c;
+    struct o_10008020_v122 l_10c;
     uint16_t l_108;
     uint16_t l_106;
-    uintptr_t l_104;
+    struct o_10005a40_v6146 l_104;
     struct o_10002f00_r l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -88,7 +88,7 @@ uint32_t CIwVerUpMenu_do_GetWindowLocate(struct o_1023d500_0 *self, uintptr_t in
     (XI_AT(-288) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)t1, reg_edi, reg_esi, (uintptr_t)(&l_10c), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
     t2 = (*out_edx);
     t3 = (uint32_t)((int16_t)l_10c.f_0_2);
-    l_104 = t3;
+    l_104.f_0 = t3;
     if (((int32_t)self->f_a5bc) <= 0)
     {
         eax = self->f_a5bc;
@@ -126,7 +126,7 @@ uint32_t CIwVerUpMenu_do_GetWindowLocate(struct o_1023d500_0 *self, uintptr_t in
             l_120.f_0 = 0x80808080u;
             l_124.f_0 = (uintptr_t)(&l_100);
             l_128.f_0 = esi;
-            t7 = l_104;
+            t7 = l_104.f_0;
             l_12c.f_0 = t7;
             eax = t7;
             edx = (uintptr_t)(&l_100);
@@ -140,7 +140,7 @@ uint32_t CIwVerUpMenu_do_GetWindowLocate(struct o_1023d500_0 *self, uintptr_t in
             l_120.f_0 = 0x807f7f00u;
             l_124.f_0 = (uintptr_t)(&l_100);
             l_128.f_0 = esi;
-            t6 = l_104;
+            t6 = l_104.f_0;
             l_12c.f_0 = t6;
             eax = (uintptr_t)(&l_100);
             ecx = t6;
@@ -167,7 +167,7 @@ uint32_t CIwVerUpMenu_do_GetWindowLocate(struct o_1023d500_0 *self, uintptr_t in
             ecx = t8;
             ebx = (uint32_t)ebx + 1u;
             ebp = (uint32_t)ebp + 0xd4u;
-            esi = (uint32_t)esi + 0xcu;
+            esi = esi + 0xcu;
             goto L_1023d54d;
         }
         eax = self->f_a5bc;

@@ -9,10 +9,10 @@ uintptr_t YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -173,14 +173,14 @@ uintptr_t YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr
         default:
             break;
     }
-    if (((*((struct o_10044970_v306 **)arg1))->f_18 & 0x7fffu) != 0u)
+    if (((*((struct o_100446a0_v238 **)arg1))->f_18 & 0x7fffu) != 0u)
     {
         eax = arg1;
         edx = 0x7fffu;
     }
     else
     {
-        ecx = (uintptr_t)(*((struct o_10044970_v306 **)arg1));
+        ecx = (uintptr_t)(*((struct o_100446a0_v238 **)arg1));
     E_10073b32:;
         if ((((struct o_100446a0_v232 *)ecx)->f_1a >> 2u) & 1u)
         {
@@ -197,7 +197,7 @@ uintptr_t YmResourceFile_fn_10073b20(uint32_t pnx_entry, uintptr_t arg1, uintptr
             t1 = (YmResource_YmResource_GetRootParent(0, &pnx_callee_eax), pnx_callee_eax);
         }
         t2 = (*out_edx);
-        if ((((struct o_10044970_v306 *)t1)->f_18 & ((uint16_t)t2)) != 0u)
+        if ((((struct o_100446a0_v238 *)t1)->f_18 & ((uint16_t)t2)) != 0u)
         {
             eax = t1;
             edx = t2;

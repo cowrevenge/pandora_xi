@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MenuPanels_do_ConstructWithBase_inner_step_b(struct o_100013c0_v109 **self, uint32_t arg1);
+void MenuPanels_do_ConstructWithBase_inner_step_b(struct o_1021de50_v0 **self, uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MenuPanels_do_ConstructWithBase_inner_step_b(a0, a1) MenuPanels_do_ConstructWithBase_inner_step_b((struct o_100013c0_v109 **)(uintptr_t)(a0), (a1))
+#define MenuPanels_do_ConstructWithBase_inner_step_b(a0, a1) MenuPanels_do_ConstructWithBase_inner_step_b((struct o_1021de50_v0 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

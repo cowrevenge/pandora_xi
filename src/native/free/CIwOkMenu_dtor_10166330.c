@@ -11,9 +11,9 @@ void CIwOkMenu_dtor(struct o_10166330_0 *param_1, uint32_t param_2, uintptr_t in
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
-    param_1->f_0 = (uintptr_t)c_10336148;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10336148;
     *out_eax = ((XI_AT(-8) XiString_dtor((*out_ecx), (*out_eax), &pnx_callee_ecx, out_edx, &pnx_callee_esi)), 0u);
-    param_1->f_0 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_eax = (CTkObject_dtor(), 0u);
     if ((param_2 & 1) != 0)
     {

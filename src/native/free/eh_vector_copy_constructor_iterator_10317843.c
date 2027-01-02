@@ -3,31 +3,31 @@
 #include "eh_vector_copy_constructor_iterator_10317843.h"
 #include "free_EH_prolog_fragment_d_103178ad_103178ad.h"
 
-uint32_t eh_vector_copy_constructor_iterator(void *self, uintptr_t arg4, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t eh_vector_copy_constructor_iterator(void *self, uintptr_t arg4, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
@@ -75,7 +75,7 @@ L_10317871:;
     XI_CALL_AT(-48, (uintptr_t)arg4, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    arg_0x4 = arg2 + (uint32_t)t2;
+    arg_0x4 = (uint32_t)arg2 + (uint32_t)t2;
     t5 = l_20.f_0 + 1u;
     l_20.f_0 = t5;
     ecx = t3;
@@ -110,4 +110,4 @@ L_1031788c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define eh_vector_copy_constructor_iterator(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) eh_vector_copy_constructor_iterator((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10010020_4 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define eh_vector_copy_constructor_iterator(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) eh_vector_copy_constructor_iterator((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10005a40_v6732 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

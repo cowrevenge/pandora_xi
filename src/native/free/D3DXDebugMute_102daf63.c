@@ -50,7 +50,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
     switch (pnx_entry)
     {
         case 1:
-            in_eax = (uint32_t)(*out_eax);
+            in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -59,7 +59,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102daf6c;
         case 2:
-            in_eax = (uint32_t)(*out_eax);
+            in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -68,7 +68,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102daf75;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -84,7 +84,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102daf87;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -100,7 +100,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102daf97;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -116,7 +116,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102daf9a;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -132,7 +132,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102daf9e;
         case 7:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -148,7 +148,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafa6;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -164,7 +164,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafab;
         case 9:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -180,7 +180,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafb3;
         case 10:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -196,7 +196,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafb7;
         case 11:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -212,7 +212,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafba;
         case 12:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -228,7 +228,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafbe;
         case 13:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -244,7 +244,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafc6;
         case 14:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -260,7 +260,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             *out_esi = l_c.f_0;
             goto E_102dafcb;
         case 15:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -269,7 +269,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102dafd8;
         case 16:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -278,7 +278,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102dafe2;
         case 17:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -287,7 +287,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102dafe3;
         case 18:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;
@@ -296,7 +296,7 @@ void D3DXDebugMute(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_e
             in_edi = machine_edi;
             goto E_102dafec;
         case 19:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_ebx = machine_ebx;

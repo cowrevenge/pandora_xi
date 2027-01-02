@@ -5,13 +5,13 @@
 uint32_t CD3DXSprite_OnLostDevice(struct o_102e7a78_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_102e7a78_v8 **eax;
+    struct o_10009120_t3 **eax;
     uint32_t ecx;
     uintptr_t edx;
-    struct o_102e7a78_v8 *t1;
+    struct o_10009120_t3 *t1;
     uintptr_t t2;
-    struct o_102e7a78_v8 **t3;
-    struct o_102e7a78_v8 *t4;
+    struct o_10009120_t3 **t3;
+    struct o_10009120_t3 *t4;
     uintptr_t t5;
     if (arg1->f_8 == 0)
     {

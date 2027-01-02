@@ -10,7 +10,7 @@ void CTkInputCtrl_HaveTarget(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t iVar1;
-    iVar1 = (CTkInputCtrl_CheckValidTarget((struct o_10049560_v1 *)((struct o_100492f0_v12 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    iVar1 = (CTkInputCtrl_CheckValidTarget((struct o_10049560_v1 *)((struct o_1002c990_v226 *)(*out_ecx)), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     *out_eax = (uint32_t)(iVar1 != 0);
     return;
 }

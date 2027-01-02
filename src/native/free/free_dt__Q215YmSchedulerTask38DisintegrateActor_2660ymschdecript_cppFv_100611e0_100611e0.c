@@ -3,20 +3,9 @@
 #include "free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0_100611e0.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
-
-/* not converted yet: YmSchedulerTask_GetCaster_a */
-#ifdef XI_JUDGE32
 #include "YmSchedulerTask_GetCaster_a_100611d0.h"
-#ifdef XI_STACK
-#define YmSchedulerTask_GetCaster_a(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(YmSchedulerTask_GetCaster_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define YmSchedulerTask_GetCaster_a(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(YmSchedulerTask_GetCaster_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t YmSchedulerTask_GetCaster_a(uintptr_t, uintptr_t *, uintptr_t *);
-#define YmSchedulerTask_GetCaster_a(sp, ...) (YmSchedulerTask_GetCaster_a)(__VA_ARGS__)
-#endif
-void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(uint32_t pnx_entry, struct o_100611e0_1 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_100611e0_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(uint32_t pnx_entry, struct o_100611e0_1 *self, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, struct o_100611e0_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,7 +27,7 @@ void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_1006
     uintptr_t t14;
     uintptr_t t2;
     uintptr_t *t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -80,7 +69,7 @@ void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_1006
     *out_edx = in_edx;
     {
         reg_ecx = (uintptr_t)self;
-        t1 = YmSchedulerTask_GetCaster_a(-12, (*out_eax), &reg_ecx, out_edx);
+        t1 = (uintptr_t)(XI_AT(-12) YmSchedulerTask_GetCaster_a((*out_eax), &reg_ecx, out_edx));
     }
     t2 = (*out_edx);
     if (t1 == 0)
@@ -96,12 +85,12 @@ void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_1006
         *out_eax = eax;
         {
             reg_ecx = (uintptr_t)self;
-            t3 = ((uintptr_t *)YmSchedulerTask_GetCaster_a(-12, (*out_eax), &reg_ecx, out_edx));
+            t3 = ((uintptr_t *)(XI_AT(-12) YmSchedulerTask_GetCaster_a((*out_eax), &reg_ecx, out_edx)));
         }
         t4 = *(uint32_t *)&self->f_7c;
         *out_edx = *t3;
         t5 = *t3;
-        t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_100611e0_v23 *)t5)->f_5c, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)t4);
+        t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_10057fb0_v25993 *)t5)->f_5c, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)t4);
         t7 = (*out_edx);
         d8 = (double)self->f_7c;
         if (d8 != ((double)g_103295d8))
@@ -114,14 +103,14 @@ void free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_1006
             eax = ((uint32_t)t6 & 0xffff0000u) | ((uint16_t)xi_fsw(d8, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
             edx = t7;
         E_1006121e:;
-            *out_eax = (uint32_t)eax;
+            *out_eax = eax;
             {
                 reg_ecx = (uintptr_t)self;
-                t9 = ((uintptr_t *)YmSchedulerTask_GetCaster_a(-12, (*out_eax), &reg_ecx, out_edx));
+                t9 = ((uintptr_t *)(XI_AT(-12) YmSchedulerTask_GetCaster_a((*out_eax), &reg_ecx, out_edx)));
             }
             *out_edx = *t9;
             t10 = *t9;
-            t11 = XI_CALL_AT(-8, (uintptr_t)((struct o_10055780_v100 *)t10)->f_50, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)2u);
+            t11 = XI_CALL_AT(-8, (uintptr_t)((struct o_1002dc10_v2433 *)t10)->f_50, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)2u);
             t12 = (*out_edx);
             eax = t11;
             edx = t12;
@@ -142,9 +131,8 @@ E_1006122e:;
     return;
 }
 
-#undef YmSchedulerTask_GetCaster_a
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a7) free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(((a0) == 0x100611fcu ? 1u : (a0) == 0x1006121eu ? 2u : (a0) == 0x1006122eu ? 3u : 0u), (struct o_100611e0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_100611e0_1 *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a7) free_dt__Q215YmSchedulerTask38DisintegrateActor_2660ymschdecript_cppFv_100611e0(((a0) == 0x100611fcu ? 1u : (a0) == 0x1006121eu ? 2u : (a0) == 0x1006122eu ? 3u : 0u), (struct o_100611e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct o_100611e0_1 *)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

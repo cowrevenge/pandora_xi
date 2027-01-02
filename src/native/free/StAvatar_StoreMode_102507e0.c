@@ -16,7 +16,7 @@ void StAvatar_StoreMode(struct o_102507e0_0 *param_1, uintptr_t param_2, uintptr
         {
             t2 = param_1->f_c;
             param_1->f_0 = (uint32_t)(ecx | 4u);
-            d3 = (double)((struct o_n18644 *)&g_10389338.a_0[(int32_t)(param_1->f_8)])->a_0[(int32_t)t2];
+            d3 = (double)((struct o_n22582 *)&g_10389338.a_0[(int32_t)(param_1->f_8)])->a_0[(int32_t)t2];
             param_1->f_68 = 0u;
             param_1->f_64 = (float)((float)d3);
             param_1->f_60 = (float)((float)d3);

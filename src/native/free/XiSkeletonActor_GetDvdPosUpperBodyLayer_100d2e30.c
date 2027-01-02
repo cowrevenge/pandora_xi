@@ -3,23 +3,23 @@
 #include "XiSkeletonActor_GetDvdPosUpperBodyLayer_100d2e30.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-void XiSkeletonActor_GetDvdPosUpperBodyLayer(struct o_100d2e30_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiSkeletonActor_GetDvdPosUpperBodyLayer(struct o_100d2e30_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t in0_eax = (uint32_t)(*out_eax);
-    uint32_t in_eax = in0_eax;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t in0_esi = (uint32_t)(*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uint32_t in_edi = 0u;
     uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     if (((int32_t)param_2) < 9)
     {
         edi = param_2;
@@ -31,10 +31,10 @@ void XiSkeletonActor_GetDvdPosUpperBodyLayer(struct o_100d2e30_0 *param_1, uint3
     *out_eax = in_eax;
     *out_edx = in_edx;
     {
-        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_eax = (*out_eax);
         t1 = (XiActor_GetGameStatus((struct o_10084390_0 *)param_1, &pnx_callee_eax), pnx_callee_eax);
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
     if (eax != 1u)
@@ -78,7 +78,7 @@ L_100d2e76:;
     reg_edi = in_edi;
     *out_edx = edx;
     {
-        *out_eax = ecx + g_1035d754[(int32_t)edi];
+        *out_eax = ecx + g_1035d754[(int32_t)((uint32_t)edi)];
         return;
     }
 L_100d2e8d:;
@@ -86,7 +86,7 @@ L_100d2e8d:;
     reg_edi = in_edi;
     *out_edx = edx;
     {
-        *out_eax = ecx + g_1035d78c[(int32_t)edi];
+        *out_eax = ecx + g_1035d78c[(int32_t)((uint32_t)edi)];
         return;
     }
 L_100d2e9e:;
@@ -94,7 +94,7 @@ L_100d2e9e:;
     reg_edi = in_edi;
     *out_edx = edx;
     {
-        *out_eax = ecx + g_1035d7c4[(int32_t)edi];
+        *out_eax = ecx + g_1035d7c4[(int32_t)((uint32_t)edi)];
         return;
     }
 L_100d2eaf:;
@@ -102,10 +102,10 @@ L_100d2eaf:;
     reg_edi = in_edi;
     *out_edx = edx;
     {
-        *out_eax = (((uint32_t)((int8_t)param_1->f_87d)) + g_1035f410[(int32_t)edi]) + 1u;
+        *out_eax = (((uint32_t)((int8_t)param_1->f_87d)) + g_1035f410[(int32_t)((uint32_t)edi)]) + 1u;
         return;
     }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_GetDvdPosUpperBodyLayer(a0, a1, a2, a3, a4, a5, a6) XiSkeletonActor_GetDvdPosUpperBodyLayer((struct o_100d2e30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define XiSkeletonActor_GetDvdPosUpperBodyLayer(a0, a1, a2, a3, a4, a5, a6) XiSkeletonActor_GetDvdPosUpperBodyLayer((struct o_100d2e30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

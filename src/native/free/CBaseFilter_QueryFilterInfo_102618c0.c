@@ -36,7 +36,7 @@ L_102618d2:;
     {
         eax = (uintptr_t)arg1->f_34;
         *out_edx = edx;
-        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1000be50_v51 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000be50_v51 **)eax)), (uintptr_t)((struct o_1000be50_v51 **)eax));
+        XI_CALL_AT(-8, (uintptr_t)(*((struct o_1000d400_0 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000d400_0 **)eax)), (uintptr_t)((struct o_1000d400_0 **)eax));
         t3 = (uint32_t)(*out_edx);
         edx = t3;
     }

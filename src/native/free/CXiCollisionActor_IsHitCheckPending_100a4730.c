@@ -4,7 +4,7 @@
 
 void CXiCollisionActor_IsHitCheckPending(struct o_100a4720_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_5ec) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_5ec_1) & 0xffu))));
     return;
 }
 

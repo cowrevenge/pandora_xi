@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXCodecDXT_QuantizeColorKey_102e60ef.h"
 
-uintptr_t CD3DXCodecDXT_QuantizeColorKey(struct o_102e60ef_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CD3DXCodecDXT_QuantizeColorKey(struct o_102e60ef_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -13,7 +13,7 @@ uintptr_t CD3DXCodecDXT_QuantizeColorKey(struct o_102e60ef_0 *self, double *pnx_
     double d7;
     double d8;
     double d9;
-    uintptr_t eax = 0u;
+    uint32_t eax = 0u;
     double x0;
     if (self->f_4 == 0x32545844u)
     {
@@ -41,11 +41,11 @@ L_102e6117:;
     d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_106c) * ((double)self->f_28)) + ((double)g_10329a08)));
     d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)xi_fist32(pnx_fcw, d8)))) * ((double)self->f_1070));
     self->f_28 = (float)((float)d9);
-    return (uintptr_t)self;
+    return eax;
 L_102e6111:;
     x0 = (double)g_1033678c;
     goto L_102e6117;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXCodecDXT_QuantizeColorKey(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CD3DXCodecDXT_QuantizeColorKey((struct o_102e60ef_0 *)(uintptr_t)(a0), (a1), (a2), (a3)))
+#define CD3DXCodecDXT_QuantizeColorKey(a0, a1, a2, a3) CD3DXCodecDXT_QuantizeColorKey((struct o_102e60ef_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

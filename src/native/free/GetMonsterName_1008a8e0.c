@@ -9,12 +9,12 @@ void GetMonsterName(uintptr_t param_1, uintptr_t *out_eax)
     iVar1 = 0;
     if (0 < g_10480ae8)
     {
-        puVar2 = (uint32_t)(g_10487e60 + 0x1c);
+        puVar2 = (uint32_t)((uint32_t)g_10487e60 + 0x1c);
         do
         {
             if ((((struct o_1008a8e0_v1 *)puVar2)->f_0 & 0x3ff) == ((uint32_t)param_1 & 0x3ff))
             {
-                *out_eax = (uint32_t)((iVar1 * 0x20) + g_10487e60);
+                *out_eax = (uint32_t)((iVar1 * 0x20) + (uint32_t)g_10487e60);
                 return;
             }
             iVar1 = iVar1 + 1;

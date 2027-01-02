@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t sound_thread_proc(uint32_t pnx_entry, struct o_10245c40_1 *arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi);
+uint32_t sound_thread_proc(uint32_t pnx_entry, struct o_100030c0_v5 *arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sound_thread_proc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) sound_thread_proc(((a0) == 0x10245c4cu ? 1u : (a0) == 0x10245c53u ? 2u : (a0) == 0x10245c60u ? 3u : (a0) == 0x10245c64u ? 4u : (a0) == 0x10245c6bu ? 5u : (a0) == 0x10245c6cu ? 6u : 0u), (struct o_10245c40_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define sound_thread_proc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) sound_thread_proc(((a0) == 0x10245c4cu ? 1u : (a0) == 0x10245c53u ? 2u : (a0) == 0x10245c60u ? 3u : (a0) == 0x10245c64u ? 4u : (a0) == 0x10245c6bu ? 5u : (a0) == 0x10245c6cu ? 6u : 0u), (struct o_100030c0_v5 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
 #endif

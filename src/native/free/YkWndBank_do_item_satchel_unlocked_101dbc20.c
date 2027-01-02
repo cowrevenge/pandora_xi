@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dbc20 */
 #define XI_TYPED
 #include "YkWndBank_do_item_satchel_unlocked_101dbc20.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 #include "mog_locker_lease_valid_101cc470.h"
 
-/* not converted yet: gcItemMaxSpaceGet */
-#ifdef XI_JUDGE32
-#include "gcItemMaxSpaceGet_100eb940.h"
-#ifdef XI_STACK
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
-#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
-#endif
 uintptr_t YkWndBank_do_item_satchel_unlocked(uint32_t pnx_entry, uintptr_t *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -527,7 +516,7 @@ E_101dbcb5:;
 L_101dbd18:;
 E_101dbd18:;
     *out_eax = eax;
-    t22 = gcItemMaxSpaceGet(-16, (uintptr_t)((struct o_10077ed0_15 *)loc_c), out_ecx);
+    t22 = gcItemMaxSpaceGet((struct o_100eb940_1 *)((struct o_10077ed0_15 *)loc_c), out_ecx);
     eax = t22;
 L_101dbd1d:;
 E_101dbd1d:;
@@ -601,7 +590,6 @@ E_101dbd2b:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef gcItemMaxSpaceGet
 #undef l_4
 #undef l_8
 #undef l_c

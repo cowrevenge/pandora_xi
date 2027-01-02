@@ -16,8 +16,8 @@ void XiAtelMess_MesDecode_step_ctor_step_AppendNode(uint32_t pnx_entry, struct o
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10259340_7 *t1;
-    uint32_t t2;
+    struct o_100bf3e0_v1377 *t1;
+    uintptr_t t2;
     uintptr_t t3;
     struct o_1018a760_0 *t4;
     uintptr_t t5;
@@ -25,21 +25,21 @@ void XiAtelMess_MesDecode_step_ctor_step_AppendNode(uint32_t pnx_entry, struct o
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10259340_7 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100bf3e0_v1377 *)(*out_eax));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_1025b3c1;
         case 2:
-            eax = (uintptr_t)((struct o_10259340_7 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100bf3e0_v1377 *)(*out_eax));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_1025b3de;
         case 3:
-            eax = (uintptr_t)((struct o_10259340_7 *)(*out_eax));
+            eax = (uintptr_t)((struct o_100bf3e0_v1377 *)(*out_eax));
             edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -49,11 +49,11 @@ void XiAtelMess_MesDecode_step_ctor_step_AppendNode(uint32_t pnx_entry, struct o
             break;
     }
     {
-        pnx_callee_eax = (uintptr_t)((struct o_10259340_7 *)(*out_eax));
+        pnx_callee_eax = (uintptr_t)((struct o_100bf3e0_v1377 *)(*out_eax));
         *out_edx = in_edx;
-        t1 = ((struct o_10259340_7 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, out_ecx, out_edx)));
+        t1 = ((struct o_100bf3e0_v1377 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, out_ecx, out_edx)));
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         edx = t2;

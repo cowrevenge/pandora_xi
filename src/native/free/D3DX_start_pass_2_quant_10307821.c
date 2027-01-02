@@ -13,20 +13,20 @@ uintptr_t D3DX_start_pass_2_quant(void *self, uint32_t arg2, uint32_t in_ebx, ui
     uintptr_t edi;
     uint32_t edx;
     uintptr_t esi;
-    struct o_10001e70_v187 **t1;
+    struct o_10001520_v178 **t1;
     uint32_t t10;
-    struct o_1000be50_v51 *t11;
-    struct o_10001e70_v187 *t12;
+    struct o_1000d400_0 *t11;
+    struct o_10001520_v178 *t12;
     uint32_t t13;
     uint32_t t14;
-    struct o_10001e70_v187 *t15;
+    struct o_10001520_v178 *t15;
     uint32_t t16;
     uint32_t t17;
     uint32_t t18;
     uint32_t t19;
     struct o_10307821_6 *t2;
     uint32_t t20;
-    struct o_10001e70_v187 *t21;
+    struct o_10001520_v178 *t21;
     uintptr_t t22;
     uint32_t t23;
     uint32_t t24;
@@ -115,7 +115,7 @@ uintptr_t D3DX_start_pass_2_quant(void *self, uint32_t arg2, uint32_t in_ebx, ui
                 *out_eax = (uintptr_t)((struct o_10307821_v12 *)esi)->f_4;
                 *out_edx = edx;
                 t11 = ((struct o_10307821_v12 *)esi)->f_4;
-                t12 = (struct o_10001e70_v187 *)((struct o_10001e70_v187 *)(XI_CALL_AT(-16, (uintptr_t)t11->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10307821_v12 *)esi), (uintptr_t)1u, (uintptr_t)ebx)));
+                t12 = (struct o_10001520_v178 *)XI_CALL_AT(-16, (uintptr_t)t11->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)((struct o_10307821_v12 *)esi), (uintptr_t)1u, (uintptr_t)ebx);
                 t13 = (uint32_t)(*out_ecx);
                 t14 = (uint32_t)(*out_edx);
                 ((struct o_10307821_v13 *)edi)->f_20 = t12;
@@ -164,10 +164,10 @@ uintptr_t D3DX_start_pass_2_quant(void *self, uint32_t arg2, uint32_t in_ebx, ui
     {
         esi = 0u;
     L_10307903:;
-        t21 = ((struct o_10001e70_v187 **)arg_0x4)[(int32_t)((uint32_t)esi)];
-        *out_eax = (uintptr_t)((struct o_10001e70_v187 **)arg_0x4);
+        t21 = ((struct o_10001520_v178 **)arg_0x4)[(int32_t)((uint32_t)esi)];
+        *out_eax = (uintptr_t)((struct o_10001520_v178 **)arg_0x4);
         *out_edx = edx;
-        t22 = (uintptr_t)((struct o_10001e70_v187 **)arg_0x4);
+        t22 = (uintptr_t)((struct o_10001520_v178 **)arg_0x4);
         t23 = D3DX_jzero_far(t21, 0x1000u);
         t24 = (uint32_t)(*out_edx);
         if (((int32_t)(((uint32_t)esi) + 1u)) < 32)

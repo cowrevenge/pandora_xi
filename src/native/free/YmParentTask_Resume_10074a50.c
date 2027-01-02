@@ -19,13 +19,13 @@ uintptr_t YmParentTask_Resume(struct o_10074a50_0 *self, uintptr_t in_eax, uintp
     edx = in_edx;
     esi = (uintptr_t)self->f_24;
 L_10074a5b:;
-    t1 = YmParentTask_Resume((struct o_10074a50_0 *)((struct o_10074a30_v1 *)esi), eax, edx, out_edx);
+    t1 = YmParentTask_Resume((struct o_10074a50_0 *)((struct o_10074a50_v5 *)esi), eax, edx, out_edx);
     t2 = (*out_edx);
-    if (((struct o_10074a30_v1 *)esi)->f_28 != 0)
+    if (((struct o_10074a50_v5 *)esi)->f_28 != 0)
     {
         eax = t1;
         edx = t2;
-        esi = (uintptr_t)((struct o_10074a30_v1 *)esi)->f_28;
+        esi = (uintptr_t)((struct o_10074a50_v5 *)esi)->f_28;
         goto L_10074a5b;
     }
     eax = t1;

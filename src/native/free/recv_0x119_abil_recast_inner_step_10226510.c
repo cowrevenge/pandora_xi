@@ -9,7 +9,7 @@ uint32_t recv_0x119_abil_recast_inner_step(struct o_10003710_t3 *param_1, uint32
     uint32_t eax;
     uint32_t t1;
     reg_eax = (uintptr_t)param_1;
-    t1 = recv_0x119_abil_recast_inner_step_inner_step((struct o_1000d950_0 *)(&g_10667044), (struct o_100037d0_3 *)param_1);
+    t1 = recv_0x119_abil_recast_inner_step_inner_step((struct o_1000d950_0 *)(&g_10667044), (struct o_10005a40_v7900 *)param_1);
     eax = t1;
     return eax;
 }

@@ -3,7 +3,7 @@
 #include "XiFileManager_XiFileManager_free_request_101c58c0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t XiFileManager_XiFileManager_free_request(void *self, struct o_10001e70_v187 *arg1, uint32_t arg2, struct o_10001e70_v187 *arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t XiFileManager_XiFileManager_free_request(void *self, struct o_10001520_v178 *arg1, uint32_t arg2, struct o_10001520_v178 *arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -55,4 +55,4 @@ L_101c58d7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_free_request(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) XiFileManager_XiFileManager_free_request((void *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (struct o_10001e70_v187 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define XiFileManager_XiFileManager_free_request(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) XiFileManager_XiFileManager_free_request((void *)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

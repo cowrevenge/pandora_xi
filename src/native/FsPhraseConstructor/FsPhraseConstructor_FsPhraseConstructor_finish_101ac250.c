@@ -23,24 +23,24 @@ uint32_t FsPhraseConstructor_FsPhraseConstructor_finish(uintptr_t param_1, uintp
     ecx = 0x70u;
     while (ecx)
     {
-        ((struct o_10015cb0_v974 *)edi)->f_0_4 = eax;
+        ((struct o_10008020_v206 *)edi)->f_0_4 = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v974 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
-    ((struct o_10015cb0_v974 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((struct o_10008020_v206 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    ((struct o_10008020_v206 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
     ((struct o_101ac250_0 *)param_1)->f_888 = 0u;
     edi = param_1 + 0x88cu;
     eax = 0u;
     ecx = 0x70u;
     while (ecx)
     {
-        ((struct o_10015cb0_v974 *)edi)->f_0_4 = eax;
+        ((struct o_10008020_v206 *)edi)->f_0_4 = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v974 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
-    ((struct o_10015cb0_v974 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
+    ((struct o_10008020_v206 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    ((struct o_10008020_v206 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)eax));
     ((struct o_101ac250_0 *)param_1)->f_a50 = 0u;
     ((struct o_101ac250_0 *)param_1)->f_a58 = 0u;
     ((struct o_101ac250_0 *)param_1)->f_c24 = (uint8_t)1u;

@@ -2,32 +2,21 @@
 #define XI_TYPED
 #include "CTkPersonaMainSubB_OnCalc_step_SetItem_10149490.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_101491a0.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit */
-#ifdef XI_JUDGE32
-#include "CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_101491a0.h"
-#ifdef XI_STACK
-#define CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24, a25) (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25))
-#else
-#define CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24, a25) (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25))
-#endif
-#else
-extern void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(sp, ...) (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit)(__VA_ARGS__)
-#endif
 void CTkPersonaMainSubB_OnCalc_step_SetItem(struct o_10149490_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -43,7 +32,7 @@ void CTkPersonaMainSubB_OnCalc_step_SetItem(struct o_10149490_0 *self, uintptr_t
     uintptr_t edi;
     uintptr_t edx;
     uint32_t loc_10;
-    uint32_t loc_14;
+    uintptr_t loc_14;
     uintptr_t loc_c;
     uintptr_t t1;
     uintptr_t t10;
@@ -163,20 +152,20 @@ void CTkPersonaMainSubB_OnCalc_step_SetItem(struct o_10149490_0 *self, uintptr_t
     ecx = (uint32_t)((int8_t)eax);
     edi = ((uint32_t)((int8_t)eax)) + 0x1au;
     *out_edx = edx;
-    t12 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(-24, 0x0u, (uintptr_t)self, (uint32_t)ecx, 0u, eax, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, reg_ebp, reg_ebx, (*out_edi), (*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t12 = ((XI_AT(-24) CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(0u, (uintptr_t)self, ecx, 0u, eax, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(-24, 0x0u, (uintptr_t)self, (uint32_t)edi, 1u, t12, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, reg_ebp, reg_ebx, (*out_edi), (*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t14 = ((XI_AT(-24) CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(0u, (uintptr_t)self, edi, 1u, t12, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
     loc_c = 1u;
     loc_10 = 2u;
-    loc_14 = ((uint32_t)edi) + 0x20u;
-    edi = ((uint32_t)edi) + 0x20u;
+    loc_14 = (uint32_t)edi + 0x20u;
+    edi = (uint32_t)edi + 0x20u;
 L_10149539:;
     *out_edx = edx;
-    t16 = (CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(-24, 0x0u, (uintptr_t)self, loc_14, loc_10, eax, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, reg_ebp, reg_ebx, (*out_edi), (*out_esi), loc_c, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t16 = ((XI_AT(-24) CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(0u, (uintptr_t)self, loc_14, loc_10, eax, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_pf, in_sf, in_zf, (uint32_t)reg_ebp, reg_ebx, (*out_edi), (*out_esi), loc_c, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if (self->f_51 == 0u)
@@ -217,7 +206,6 @@ L_10149531:;
     return;
 }
 
-#undef CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit
 #undef l_8
 #undef l_c
 

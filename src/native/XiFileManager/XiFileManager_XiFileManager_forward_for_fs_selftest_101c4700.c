@@ -14,7 +14,7 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct o_101c4700_0
     uint32_t in_eax = 0u;
     {
         reg_edx = in_edx;
-        return (XI_AT(0) XiFileImpl_XiFileImpl_request_temp_file_copy(self->f_4, a4, a1, a2, a3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &reg_edx));
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_temp_file_copy((struct o_101bedd0_0 *)self->f_4, a4, a1, a2, a3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &reg_edx));
     }
 }
 

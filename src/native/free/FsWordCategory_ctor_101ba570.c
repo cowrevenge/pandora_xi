@@ -5,7 +5,7 @@
 
 void FsWordCategory_ctor(struct o_101ba570_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     *out_ecx = 112u;
     uint32_t iVar1;
     uintptr_t puVar2;

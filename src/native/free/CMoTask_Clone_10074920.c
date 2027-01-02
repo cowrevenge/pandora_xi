@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "CMoTask_Clone_10074920.h"
 #include "CMoTask_Clone_shared_step_10074850.h"
+#include "CMoTask_Constructor_10074740.h"
 #include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100749f0_100749f0.h"
 
-/* not converted yet: CMoTask_Constructor */
-#ifdef XI_JUDGE32
-#include "CMoTask_Constructor_10074740.h"
-#ifdef XI_STACK
-#define CMoTask_Constructor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(CMoTask_Constructor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CMoTask_Constructor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(CMoTask_Constructor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CMoTask_Constructor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CMoTask_Constructor(sp, ...) (CMoTask_Constructor)(__VA_ARGS__)
-#endif
 uintptr_t CMoTask_Clone(uint32_t pnx_entry, struct o_10074920_1 *self, uintptr_t arg1, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_10074920_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -135,7 +124,7 @@ uintptr_t CMoTask_Clone(uint32_t pnx_entry, struct o_10074920_1 *self, uintptr_t
         eax = t1;
         edx = t2;
     E_10074948:;
-        t3 = CMoTask_Constructor(-16, eax, eax, edx, &pnx_callee_eax, out_edx);
+        t3 = (XI_AT(-16) CMoTask_Constructor((struct o_10074740_0 *)eax, eax, edx, &pnx_callee_eax, out_edx));
         t4 = (*out_edx);
         edx = t4;
         ebp = t3;
@@ -175,7 +164,7 @@ E_10074955:;
     E_1007498a:;
         *out_eax = 0u;
         *out_edx = edx;
-        t5 = CMoTask_Clone_shared_step((struct o_10074850_0 *)((struct o_100439c0_3 *)ecx), (struct o_100747f0_v28 *)ebp);
+        t5 = CMoTask_Clone_shared_step((struct o_10074850_0 *)((struct o_10074790_1 *)ecx), (struct o_100747f0_v28 *)ebp);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -194,7 +183,6 @@ E_10074990:;
     return ebp;
 }
 
-#undef CMoTask_Constructor
 #undef l_4
 #undef l_8
 #undef l_c

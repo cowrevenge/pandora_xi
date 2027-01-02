@@ -8,11 +8,11 @@ void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t par
     uintptr_t pcVar2;
     uint32_t uVar3;
     char cVar4;
-    pcVar1 = (uintptr_t)((struct o_100a3fe0_3 *)param_2);
+    pcVar1 = (uintptr_t)((struct o_10325bcb_1 *)param_2);
     if (param_4 != 0)
     {
-        ((struct o_100a3fe0_3 *)param_2)->f_0 = (uint8_t)'-';
-        param_2 = (uintptr_t)(&((struct o_100a3fe0_3 *)param_2)->p_1);
+        ((struct o_10325bcb_1 *)param_2)->f_0 = (uint8_t)'-';
+        param_2 = (uintptr_t)(&((struct o_10325bcb_1 *)param_2)->p_1);
         param_1 = -(uint32_t)param_1;
         pcVar1 = (uintptr_t)((struct o_10004f10_18 *)param_2);
     }

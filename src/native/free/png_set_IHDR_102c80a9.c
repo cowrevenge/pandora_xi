@@ -1,43 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c80a9 */
 #define XI_TYPED
 #include "png_set_IHDR_102c80a9.h"
-
-/* not converted yet: png_error */
-#ifdef XI_JUDGE32
 #include "png_error_102bc97e.h"
-#ifdef XI_STACK
-#define png_error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18) (png_error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#else
-#define png_error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18) (png_error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#endif
-#else
-extern void png_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define png_error(sp, ...) (png_error)(__VA_ARGS__)
-#endif
-/* not converted yet: png_warning */
-#ifdef XI_JUDGE32
 #include "png_warning_102bca0a.h"
-#ifdef XI_STACK
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
-#endif
-void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, struct o_102c80a9_8 *arg1, struct o_102c80a9_9 *arg2, uintptr_t arg3, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, struct o_102c80a9_8 *arg1, struct o_102c80a9_9 *arg2, uintptr_t arg3, uint32_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -73,7 +51,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -983,7 +961,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 l_c.f_0 = in_edi;
                 l_8.f_0 = in_esi;
                 pnx_callee_eax = (*out_eax);
-                (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), in_edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c98a8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                ((XI_AT(-24) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), in_edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c98a8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
             }
             t1 = (*out_edx);
             edx = t1;
@@ -1006,7 +984,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 l_c.f_0 = in_edi;
                 l_8.f_0 = in_esi;
                 pnx_callee_eax = (*out_eax);
-                (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c988c), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                ((XI_AT(-24) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c988c), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
             }
             t2 = (*out_edx);
             edx = t2;
@@ -1054,7 +1032,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                                     l_c.f_0 = in_edi;
                                     l_8.f_0 = in_esi;
                                     pnx_callee_eax = (*out_eax);
-                                    t3 = (png_error(-24, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9870), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                                    t3 = ((XI_AT(-24) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c9870), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
                                 }
                                 t4 = (*out_edx);
                                 eax = t3;
@@ -1093,7 +1071,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 l_10.f_0 = in_ebx;
                 l_c.f_0 = in_edi;
                 pnx_callee_eax = (*out_eax);
-                t5 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9854), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                t5 = ((XI_AT(-28) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c9854), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
             }
             t6 = (*out_edx);
             eax = t5;
@@ -1140,7 +1118,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 l_10.f_0 = in_ebx;
                 l_c.f_0 = in_edi;
                 pnx_callee_eax = (*out_eax);
-                t7 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9820), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                t7 = ((XI_AT(-28) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c9820), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
             }
             t8 = (*out_edx);
             eax = t7;
@@ -1157,7 +1135,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                     l_10.f_0 = in_ebx;
                     l_c.f_0 = in_edi;
                     pnx_callee_eax = (*out_eax);
-                    t9 = (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c97fc), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                    t9 = ((XI_AT(-28) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c97fc), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
                 }
                 t10 = (*out_edx);
                 eax = t9;
@@ -1173,7 +1151,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                     l_10.f_0 = in_ebx;
                     l_c.f_0 = in_edi;
                     pnx_callee_eax = (*out_eax);
-                    (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c97d8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                    ((XI_AT(-28) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c97d8), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
                 }
                 t11 = (*out_edx);
                 edx = t11;
@@ -1190,7 +1168,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 {
                 E_102c81af:;
                     *out_edx = edx;
-                    png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c97a4), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
+                    (XI_AT(-28) png_warning(0u, (uintptr_t)arg1, (struct o_102bc97e_v108 *)(&g_103c97a4), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
                     t14 = (*out_edx);
                     edx = t14;
                 E_102c81ba:;
@@ -1233,7 +1211,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                     l_10.f_0 = in_ebx;
                     l_c.f_0 = in_edi;
                     pnx_callee_eax = (*out_eax);
-                    (png_error(-28, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)arg1, (uintptr_t)(&g_103c9784), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                    ((XI_AT(-28) png_error(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_102bc97e_7 *)(*out_ebx), (*out_edi), (struct o_102bc97e_9 *)(*out_esi), (struct o_102bc97e_11 *)arg1, (struct o_102bc97e_9 *)(&g_103c9784), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
                 }
                 t17 = (*out_edx);
                 edx = t17;
@@ -1245,7 +1223,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 if (((uint32_t)t18 & 0x1000u) != 0u)
                 {
                 E_102c81f8:;
-                    png_warning(-28, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9764), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
+                    (XI_AT(-28) png_warning(0u, (uintptr_t)arg1, (struct o_102bc97e_v108 *)(&g_103c9764), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
                 E_102c8203:;
                     ecx = (uintptr_t)(&g_103c9764);
                 }
@@ -1307,7 +1285,7 @@ void png_set_IHDR(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t 
                 eax = t21 - 0x40u;
                 edx = t22;
             E_102c8269:;
-                png_warning(-24, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c9724), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
+                (XI_AT(-24) png_warning(0u, (uintptr_t)arg1, (struct o_102bc97e_v108 *)(&g_103c9724), (*out_eax), (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
             E_102c8276:;
                 t23 = arg2->f_c;
                 arg2->f_c = 0u;
@@ -1327,12 +1305,10 @@ E_102c823b:;
     return;
 }
 
-#undef png_error
-#undef png_warning
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a19) png_set_IHDR(((a0) == 0x102c80b9u ? 1u : (a0) == 0x102c80c4u ? 2u : (a0) == 0x102c80cau ? 3u : (a0) == 0x102c80d0u ? 4u : (a0) == 0x102c80dbu ? 5u : (a0) == 0x102c80ddu ? 6u : (a0) == 0x102c80e7u ? 7u : (a0) == 0x102c80ecu ? 8u : (a0) == 0x102c80f7u ? 9u : (a0) == 0x102c80f9u ? 10u : (a0) == 0x102c8101u ? 11u : (a0) == 0x102c8106u ? 12u : (a0) == 0x102c810bu ? 13u : (a0) == 0x102c8110u ? 14u : (a0) == 0x102c8115u ? 15u : (a0) == 0x102c8120u ? 16u : (a0) == 0x102c8122u ? 17u : (a0) == 0x102c812au ? 18u : (a0) == 0x102c812fu ? 19u : (a0) == 0x102c8134u ? 20u : (a0) == 0x102c8139u ? 21u : (a0) == 0x102c8144u ? 22u : (a0) == 0x102c8146u ? 23u : (a0) == 0x102c814bu ? 24u : (a0) == 0x102c8151u ? 25u : (a0) == 0x102c8156u ? 26u : (a0) == 0x102c815bu ? 27u : (a0) == 0x102c8160u ? 28u : (a0) == 0x102c8166u ? 29u : (a0) == 0x102c8171u ? 30u : (a0) == 0x102c8173u ? 31u : (a0) == 0x102c8179u ? 32u : (a0) == 0x102c8184u ? 33u : (a0) == 0x102c8186u ? 34u : (a0) == 0x102c818cu ? 35u : (a0) == 0x102c8197u ? 36u : (a0) == 0x102c8199u ? 37u : (a0) == 0x102c81a6u ? 38u : (a0) == 0x102c81afu ? 39u : (a0) == 0x102c81bau ? 40u : (a0) == 0x102c81bfu ? 41u : (a0) == 0x102c81c5u ? 42u : (a0) == 0x102c81ceu ? 43u : (a0) == 0x102c81d4u ? 44u : (a0) == 0x102c81d9u ? 45u : (a0) == 0x102c81deu ? 46u : (a0) == 0x102c81e3u ? 47u : (a0) == 0x102c81eeu ? 48u : (a0) == 0x102c81f3u ? 49u : (a0) == 0x102c81f8u ? 50u : (a0) == 0x102c8203u ? 51u : (a0) == 0x102c8205u ? 52u : (a0) == 0x102c8230u ? 53u : (a0) == 0x102c8235u ? 54u : (a0) == 0x102c823bu ? 55u : (a0) == 0x102c823fu ? 56u : (a0) == 0x102c8244u ? 57u : (a0) == 0x102c8247u ? 58u : (a0) == 0x102c8269u ? 59u : (a0) == 0x102c8276u ? 60u : (a0) == 0x102c827eu ? 61u : (a0) == 0x102c828au ? 62u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_102c80a9_8 *)(uintptr_t)(a8), (struct o_102c80a9_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))
+#define png_set_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XI_SP(a19) png_set_IHDR(((a0) == 0x102c80b9u ? 1u : (a0) == 0x102c80c4u ? 2u : (a0) == 0x102c80cau ? 3u : (a0) == 0x102c80d0u ? 4u : (a0) == 0x102c80dbu ? 5u : (a0) == 0x102c80ddu ? 6u : (a0) == 0x102c80e7u ? 7u : (a0) == 0x102c80ecu ? 8u : (a0) == 0x102c80f7u ? 9u : (a0) == 0x102c80f9u ? 10u : (a0) == 0x102c8101u ? 11u : (a0) == 0x102c8106u ? 12u : (a0) == 0x102c810bu ? 13u : (a0) == 0x102c8110u ? 14u : (a0) == 0x102c8115u ? 15u : (a0) == 0x102c8120u ? 16u : (a0) == 0x102c8122u ? 17u : (a0) == 0x102c812au ? 18u : (a0) == 0x102c812fu ? 19u : (a0) == 0x102c8134u ? 20u : (a0) == 0x102c8139u ? 21u : (a0) == 0x102c8144u ? 22u : (a0) == 0x102c8146u ? 23u : (a0) == 0x102c814bu ? 24u : (a0) == 0x102c8151u ? 25u : (a0) == 0x102c8156u ? 26u : (a0) == 0x102c815bu ? 27u : (a0) == 0x102c8160u ? 28u : (a0) == 0x102c8166u ? 29u : (a0) == 0x102c8171u ? 30u : (a0) == 0x102c8173u ? 31u : (a0) == 0x102c8179u ? 32u : (a0) == 0x102c8184u ? 33u : (a0) == 0x102c8186u ? 34u : (a0) == 0x102c818cu ? 35u : (a0) == 0x102c8197u ? 36u : (a0) == 0x102c8199u ? 37u : (a0) == 0x102c81a6u ? 38u : (a0) == 0x102c81afu ? 39u : (a0) == 0x102c81bau ? 40u : (a0) == 0x102c81bfu ? 41u : (a0) == 0x102c81c5u ? 42u : (a0) == 0x102c81ceu ? 43u : (a0) == 0x102c81d4u ? 44u : (a0) == 0x102c81d9u ? 45u : (a0) == 0x102c81deu ? 46u : (a0) == 0x102c81e3u ? 47u : (a0) == 0x102c81eeu ? 48u : (a0) == 0x102c81f3u ? 49u : (a0) == 0x102c81f8u ? 50u : (a0) == 0x102c8203u ? 51u : (a0) == 0x102c8205u ? 52u : (a0) == 0x102c8230u ? 53u : (a0) == 0x102c8235u ? 54u : (a0) == 0x102c823bu ? 55u : (a0) == 0x102c823fu ? 56u : (a0) == 0x102c8244u ? 57u : (a0) == 0x102c8247u ? 58u : (a0) == 0x102c8269u ? 59u : (a0) == 0x102c8276u ? 60u : (a0) == 0x102c827eu ? 61u : (a0) == 0x102c828au ? 62u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_102c80a9_8 *)(uintptr_t)(a8), (struct o_102c80a9_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26)))

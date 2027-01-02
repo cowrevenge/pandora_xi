@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqimTM2LoadFile_inner_step_102a63e0.h"
 
-uintptr_t sqimTM2LoadFile_inner_step(struct o_102a63e0_0 *arg1, struct o_10004ed0_0 *arg2)
+uintptr_t sqimTM2LoadFile_inner_step(struct o_102a5ff0_0 *arg1, struct o_10004ed0_0 *arg2)
 {
     uint32_t eax;
     uint32_t edx;
@@ -60,4 +60,4 @@ L_102a6433:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimTM2LoadFile_inner_step(a0, a1) ((uint32_t)(uintptr_t)sqimTM2LoadFile_inner_step((struct o_102a63e0_0 *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1)))
+#define sqimTM2LoadFile_inner_step(a0, a1) ((uint32_t)(uintptr_t)sqimTM2LoadFile_inner_step((struct o_102a5ff0_0 *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1)))

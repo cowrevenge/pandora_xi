@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, struct o_10001e70_v187 *arg2, uint32_t in_df);
+uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, struct o_10001520_v178 *arg2, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define friend_do_ClearBit0Slot_inner_step(a0, a1, a2) friend_do_ClearBit0Slot_inner_step((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2))
+#define friend_do_ClearBit0Slot_inner_step(a0, a1, a2) friend_do_ClearBit0Slot_inner_step((a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2))
 #endif

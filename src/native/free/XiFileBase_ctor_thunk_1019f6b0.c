@@ -7,7 +7,7 @@ uintptr_t XiFileBase_ctor_thunk(uint32_t in_eax, uintptr_t *out_edx)
 {
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
-    return XiFileBase_ctor((struct o_10002780_0 *)(&g_1066278c));
+    return XiFileBase_ctor((uintptr_t *)(&g_1066278c));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

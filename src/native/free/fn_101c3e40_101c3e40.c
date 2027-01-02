@@ -15,26 +15,26 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t fn_101c3e40(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx)
+uintptr_t fn_101c3e40(uint32_t pnx_entry, uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_220 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-544)))
-#define l_21c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-540)))
-#define l_218 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-524)))
+#define l_220 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-544)))
+#define l_21c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-540)))
+#define l_218 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-536)))
+#define l_214 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-524)))
 #define l_208 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-520)))
 #define l_204 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-512)))
 #else
-    struct o_10010020_4 l_220;
-    struct o_10010020_4 l_21c;
-    struct o_10010020_4 l_218;
-    struct o_10010020_4 l_214;
-    struct o_10010020_4 l_210;
-    struct o_10010020_4 l_20c;
+    struct o_10005a40_v6732 l_220;
+    struct o_10005a40_v6732 l_21c;
+    struct o_10005a40_v6732 l_218;
+    struct o_10005a40_v6732 l_214;
+    struct o_10005a40_v6732 l_210;
+    struct o_10005a40_v6732 l_20c;
     struct o_100013c0_t3 l_208;
     struct o_100013c0_t3 l_204;
     struct x_YmMcb l_200;
@@ -88,4 +88,4 @@ E_101c3e7e:;
 #undef l_220
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_101c3e40(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) fn_101c3e40(((a0) == 0x101c3e5fu ? 1u : (a0) == 0x101c3e7eu ? 2u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9)))
+#define fn_101c3e40(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a8) fn_101c3e40(((a0) == 0x101c3e5fu ? 1u : (a0) == 0x101c3e7eu ? 2u : 0u), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9))))

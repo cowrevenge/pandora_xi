@@ -3,7 +3,7 @@
 #include "YmResource_YmResource_add_root_ref_10071f50.h"
 #include "YmResource_YmResource_GetRootParent_10072240.h"
 
-uintptr_t *YmResource_YmResource_add_root_ref(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YmResource_YmResource_add_root_ref(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
@@ -19,7 +19,7 @@ uintptr_t *YmResource_YmResource_add_root_ref(uintptr_t in_eax, uintptr_t *out_e
     eax = t1;
     t2 = eax->f_1c + 1u;
     eax->f_1c = t2;
-    return &eax->f_4;
+    return (uintptr_t)(&eax->p_4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

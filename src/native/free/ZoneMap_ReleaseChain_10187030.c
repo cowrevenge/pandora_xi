@@ -33,7 +33,7 @@ uintptr_t ZoneMap_ReleaseChain(struct o_10187030_0 *self, uint32_t in_eax, uintp
     }
     *out_esi = (uintptr_t)self;
     t3 = (XI_AT(-8) XiZone_DestroyChildList((uintptr_t)self, eax, reg_ebx, reg_edi, edx, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, out_edx));
-    self->f_148 = (uint8_t)0u;
+    self->f_148_1 = (uint8_t)0u;
     *out_esi = in_esi;
     return t3;
 }

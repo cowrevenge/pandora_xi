@@ -11,16 +11,16 @@ uint32_t YkZip_ctor_alt(struct o_10244870_0 *arg1, uintptr_t in_edx, uintptr_t *
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -37,7 +37,7 @@ uint32_t YkZip_ctor_alt(struct o_10244870_0 *arg1, uintptr_t in_edx, uintptr_t *
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_102441e0_v10 *t6;
+    struct o_10010d20_v1456 *t6;
     uint32_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -86,7 +86,7 @@ L_10244895:;
         eax = (uintptr_t)arg1->f_c;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = ((struct o_102441e0_v10 *)(XI_AT(-16) Mem_AllocDefault(0x18u, (*out_edx), out_ecx, out_edx)));
+        t6 = ((struct o_10010d20_v1456 *)(XI_AT(-16) Mem_AllocDefault(0x18u, (*out_edx), out_ecx, out_edx)));
         t7 = (uint32_t)(*out_edx);
         if (t6 == 0)
         {
@@ -100,10 +100,10 @@ L_10244895:;
             edi = (uintptr_t)t6;
             t8 = arg1->f_4;
             t9 = arg1->f_10;
-            ((struct o_102441e0_v10 *)edi)->f_0 = (uintptr_t)c_1033cb80;
+            ((struct o_10010d20_v1456 *)edi)->f_0 = (uintptr_t)c_1033cb80;
             *out_eax = t8;
             *out_edx = (uint32_t)edx;
-            t10 = YkZip_ctor_alt_shared_step((struct o_102117b0_0 *)((struct o_102441e0_v10 *)edi), t9, t8, 0u);
+            t10 = YkZip_ctor_alt_shared_step((struct o_102117b0_0 *)((struct o_10010d20_v1456 *)edi), t9, t8, 0u);
             t11 = (uint32_t)(*out_edx);
             eax = t10;
             edx = t11;

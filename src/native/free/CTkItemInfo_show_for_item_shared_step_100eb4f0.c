@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 
-void CTkItemInfo_show_for_item_shared_step(struct o_1005e2a0_0 *param_1, uintptr_t *out_eax)
+void CTkItemInfo_show_for_item_shared_step(struct o_1003ebf0_v275 *param_1, uintptr_t *out_eax)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -39,4 +39,4 @@ L_100eb52e:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemInfo_show_for_item_shared_step(a0, a1) CTkItemInfo_show_for_item_shared_step((struct o_1005e2a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CTkItemInfo_show_for_item_shared_step(a0, a1) CTkItemInfo_show_for_item_shared_step((struct o_1003ebf0_v275 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

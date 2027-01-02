@@ -30,7 +30,7 @@ L_1020e7e4:;
     }
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1020e7f0:;
-    return ((uint32_t)eax & 0xffffff00u) | (((uint8_t)((uint32_t)ecx)) <= ((struct o_1005e2a0_0 *)eax)->f_2);
+    return ((uint32_t)eax & 0xffffff00u) | (((uint8_t)((uint32_t)ecx)) <= ((struct o_1003ebf0_v275 *)eax)->f_2);
     return eax;
 }
 

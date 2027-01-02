@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10291330 */
 #define XI_TYPED
 #include "sqMemPoolAlloc_wrapper_10291330.h"
-
-/* not converted yet: sqMemPoolAlloc */
-#ifdef XI_JUDGE32
 #include "sqMemPoolAlloc_10275da0.h"
-#ifdef XI_STACK
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
-#endif
-void *sqMemPoolAlloc_wrapper(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_edx)
+
+struct x_menu_conf1 *sqMemPoolAlloc_wrapper(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -56,7 +45,7 @@ L_1029133d:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100384b0_v27 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -73,7 +62,7 @@ L_1029133d:;
         }
     }
     *out_edx = in_edx;
-    t1 = sqMemPoolAlloc(-32, 0x0u, arg3, ~((uint32_t)ecx), 1u, arg2, in_df, in_ebp, in_ebx, edi, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = (XI_AT(-32) sqMemPoolAlloc(0u, arg3, ~((uint32_t)ecx), 1u, arg2, in_df, in_ebp, in_ebx, edi, esi, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     eax = t1;
     ecx = arg1;
@@ -88,11 +77,9 @@ L_10291365:;
         edx = ((uint32_t)edx & 0xffffff00u) | t3;
         goto L_10291365;
     }
-    return (void *)eax;
-    return ((void *)eax);
+    return (struct x_menu_conf1 *)eax;
+    return ((struct x_menu_conf1 *)eax);
 }
-
-#undef sqMemPoolAlloc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqMemPoolAlloc_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) sqMemPoolAlloc_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))))

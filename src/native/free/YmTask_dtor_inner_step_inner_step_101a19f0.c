@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmTask_dtor_inner_step_inner_step_101a19f0.h"
 
-void YmTask_dtor_inner_step_inner_step(struct o_100108b0_v278 *arg1)
+void YmTask_dtor_inner_step_inner_step(struct o_100108b0_v517 *arg1)
 {
     XI_ENTER
     if (arg1 != 0)
@@ -17,4 +17,4 @@ void YmTask_dtor_inner_step_inner_step(struct o_100108b0_v278 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_dtor_inner_step_inner_step(a0, a1) (XI_SP(a1) YmTask_dtor_inner_step_inner_step((struct o_100108b0_v278 *)(uintptr_t)(a0)))
+#define YmTask_dtor_inner_step_inner_step(a0, a1) (XI_SP(a1) YmTask_dtor_inner_step_inner_step((struct o_100108b0_v517 *)(uintptr_t)(a0)))

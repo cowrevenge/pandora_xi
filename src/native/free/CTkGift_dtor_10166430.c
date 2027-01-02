@@ -12,7 +12,7 @@ void CTkGift_dtor(struct o_1012ac00_0 *param_1, uint32_t param_2, uintptr_t in_e
     uintptr_t pnx_callee_edi = 0u;
     *out_esi = (*out_ecx);
     *out_eax = ((XI_AT(-8) CTkObList_dtor((struct o_10126370_0 *)(*out_ecx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx)), (uint32_t)(*out_eax));
-    param_1->f_0 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_eax = (CTkObject_dtor(), 0u);
     if ((param_2 & 1) != 0)
     {

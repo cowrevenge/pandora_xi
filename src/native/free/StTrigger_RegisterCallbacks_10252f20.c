@@ -52,11 +52,11 @@ E_10252f20:;
     ((struct o_10252f20_1 *)arg1)->f_10 = arg2;
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)g_10662dcc, arg3, arg3, 0u, 0u, arg1, (uintptr_t)c_10253040, (uintptr_t)c_10252f90));
+    t1 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)g_10662dcc, arg3, arg3, 0u, 0u, arg1, (uintptr_t)c_10253040, (uintptr_t)c_10252f90));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = g_10662dcc;
-    t4 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t3, arg2, arg2, 0u, 0u, arg1, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90));
+    t4 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t3, arg2, arg2, 0u, 0u, arg1, (uintptr_t)c_102530e0, (uintptr_t)c_10252f90));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((int32_t)t4) >= 0)

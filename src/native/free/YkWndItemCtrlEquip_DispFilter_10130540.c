@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "YkWndItemCtrlEquip_DispFilter_10130540.h"
 #include "CTkEquip_CanEquipment_10132050.h"
-
-/* not converted yet: CTkEquip_IsEquipment */
-#ifdef XI_JUDGE32
 #include "CTkEquip_IsEquipment_10131f10.h"
-#ifdef XI_STACK
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
-#endif
-uint32_t YkWndItemCtrlEquip_DispFilter(uint32_t pnx_entry, struct o_10130540_1 *self, struct o_1005e2a0_0 *arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10130540_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t YkWndItemCtrlEquip_DispFilter(uint32_t pnx_entry, struct o_10130540_1 *self, struct o_1003ebf0_v275 *arg1, uintptr_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10130540_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -410,7 +399,7 @@ E_10130579:;
     *out_eax = self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 != 0xbu)
     {
@@ -435,7 +424,7 @@ E_101305a2:;
     *out_eax = self->f_0;
     *out_edx = edx;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t4)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t5 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t4)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t6 = (*out_edx);
     if (t5 != 0xcu)
     {
@@ -460,7 +449,7 @@ E_101305cd:;
     *out_eax = self->f_0;
     *out_edx = edx;
     t7 = self->f_0;
-    t8 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t7)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t8 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t7)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t9 = (*out_edx);
     if (t8 != 0xdu)
     {
@@ -485,7 +474,7 @@ E_101305f8:;
     *out_eax = self->f_0;
     *out_edx = edx;
     t10 = self->f_0;
-    t11 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t10)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t11 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t10)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t12 = (*out_edx);
     if (t11 != 0xeu)
     {
@@ -510,7 +499,7 @@ E_10130623:;
     *out_eax = self->f_0;
     *out_edx = edx;
     t13 = self->f_0;
-    t14 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t13)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t14 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t13)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t15 = (*out_edx);
     if (t14 != 0xfu)
     {
@@ -535,7 +524,7 @@ E_1013064e:;
     *out_eax = self->f_0;
     *out_edx = edx;
     t16 = self->f_0;
-    t17 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t16)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t17 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t16)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t18 = (uintptr_t)((struct o_10130540_1 *)(*out_ecx));
     t19 = (*out_edx);
     if (t17 != 0x10u)
@@ -585,12 +574,12 @@ E_10130699:;
     *out_eax = eax;
     *out_edx = self->f_0;
     t20 = self->f_0;
-    t21 = XI_CALL_AT(-12, (uintptr_t)((struct o_10055780_v108 *)t20)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t21 = XI_CALL_AT(-12, (uintptr_t)((struct o_1002dc10_v2434 *)t20)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t22 = (*out_edx);
     t23 = ((uint32_t)t21 & 0xffffff00u) | arg1->f_2;
     *out_ebx = arg2;
     *out_eax = t23;
-    t24 = ((uint32_t)CTkEquip_IsEquipment(-24, g_105781a8, t23, t21, (*out_ebx), t22, &pnx_callee_ebx, out_ecx, out_edx));
+    t24 = (uint32_t)CTkEquip_IsEquipment(g_105781a8, t23, t21, (*out_ebx), t22, &pnx_callee_ebx, out_ecx, out_edx);
     t25 = (*out_edx);
     if (((uint8_t)t24) == 0u)
     {
@@ -625,10 +614,9 @@ E_101306df:;
     return 0u;
 }
 
-#undef CTkEquip_IsEquipment
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlEquip_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) YkWndItemCtrlEquip_DispFilter(((a0) == 0x10130557u ? 1u : (a0) == 0x10130561u ? 2u : (a0) == 0x1013056fu ? 3u : (a0) == 0x10130579u ? 4u : (a0) == 0x10130583u ? 5u : (a0) == 0x10130597u ? 6u : (a0) == 0x101305a2u ? 7u : (a0) == 0x101305aeu ? 8u : (a0) == 0x101305c2u ? 9u : (a0) == 0x101305cdu ? 10u : (a0) == 0x101305d9u ? 11u : (a0) == 0x101305edu ? 12u : (a0) == 0x101305f8u ? 13u : (a0) == 0x10130604u ? 14u : (a0) == 0x10130618u ? 15u : (a0) == 0x10130623u ? 16u : (a0) == 0x1013062fu ? 17u : (a0) == 0x10130643u ? 18u : (a0) == 0x1013064eu ? 19u : (a0) == 0x1013065au ? 20u : (a0) == 0x1013066eu ? 21u : (a0) == 0x10130679u ? 22u : (a0) == 0x10130684u ? 23u : (a0) == 0x1013068eu ? 24u : (a0) == 0x10130699u ? 25u : (a0) == 0x101306b4u ? 26u : (a0) == 0x101306bfu ? 27u : (a0) == 0x101306dfu ? 28u : 0u), (struct o_10130540_1 *)(uintptr_t)(a1), (struct o_1005e2a0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10130540_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define YkWndItemCtrlEquip_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) YkWndItemCtrlEquip_DispFilter(((a0) == 0x10130557u ? 1u : (a0) == 0x10130561u ? 2u : (a0) == 0x1013056fu ? 3u : (a0) == 0x10130579u ? 4u : (a0) == 0x10130583u ? 5u : (a0) == 0x10130597u ? 6u : (a0) == 0x101305a2u ? 7u : (a0) == 0x101305aeu ? 8u : (a0) == 0x101305c2u ? 9u : (a0) == 0x101305cdu ? 10u : (a0) == 0x101305d9u ? 11u : (a0) == 0x101305edu ? 12u : (a0) == 0x101305f8u ? 13u : (a0) == 0x10130604u ? 14u : (a0) == 0x10130618u ? 15u : (a0) == 0x10130623u ? 16u : (a0) == 0x1013062fu ? 17u : (a0) == 0x10130643u ? 18u : (a0) == 0x1013064eu ? 19u : (a0) == 0x1013065au ? 20u : (a0) == 0x1013066eu ? 21u : (a0) == 0x10130679u ? 22u : (a0) == 0x10130684u ? 23u : (a0) == 0x1013068eu ? 24u : (a0) == 0x10130699u ? 25u : (a0) == 0x101306b4u ? 26u : (a0) == 0x101306bfu ? 27u : (a0) == 0x101306dfu ? 28u : 0u), (struct o_10130540_1 *)(uintptr_t)(a1), (struct o_1003ebf0_v275 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (struct o_10130540_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

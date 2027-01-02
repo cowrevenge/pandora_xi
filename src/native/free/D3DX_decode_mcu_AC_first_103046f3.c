@@ -3,58 +3,47 @@
 #include "D3DX_decode_mcu_AC_first_103046f3.h"
 #include "D3DX_jdphuff_process_restart_1030449b.h"
 #include "D3DX_jpeg_fill_bit_buffer_10303d33.h"
-
-/* not converted yet: D3DX_jpeg_huff_decode */
-#ifdef XI_JUDGE32
 #include "D3DX_jpeg_huff_decode_10303e1d.h"
-#ifdef XI_STACK
-#define D3DX_jpeg_huff_decode(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_jpeg_huff_decode)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define D3DX_jpeg_huff_decode(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_jpeg_huff_decode)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t D3DX_jpeg_huff_decode(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define D3DX_jpeg_huff_decode(sp, ...) (D3DX_jpeg_huff_decode)(__VA_ARGS__)
-#endif
+
 uintptr_t D3DX_decode_mcu_AC_first(uintptr_t *arg2, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_103046f3_v95 *)(uintptr_t)(xi_my + (-76)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10303f65_v851 *)(uintptr_t)(xi_my + (-76)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_6c;
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
     struct o_100013c0_t3 l_54;
-    struct o_10010020_4 l_50;
-    struct o_103046f3_v95 l_4c;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_50;
+    struct o_10303f65_v851 l_4c;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6146 l_c;
     uint32_t l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -161,7 +150,7 @@ uintptr_t D3DX_decode_mcu_AC_first(uintptr_t *arg2, uint32_t in_ebp, uintptr_t i
 L_10304732:;
     l_58.f_0 = in_ebx;
     t5 = ((struct o_103046f3_v32 *)esi)->f_20;
-    l_c = t5;
+    l_c.f_0 = t5;
     if (((struct o_103046f3_v32 *)esi)->f_20 == 0)
     {
         loc_c = t5;
@@ -179,14 +168,14 @@ L_10304918:;
     *out_edx = edx;
     return eax;
 L_10304743:;
-    ((struct o_10002780_0 *)&l_4c.f_1c)->f_0 = (uintptr_t)((struct o_103046f3_v46 *)edi);
+    *((uintptr_t *)&l_4c.f_1c) = (uintptr_t)((struct o_103046f3_v46 *)edi);
     t6 = ((struct o_103046f3_v46 *)edi)->f_14->f_0;
     l_4c.f_0 = t6;
     t7 = ((struct o_103046f3_v46 *)edi)->f_14->f_4;
-    ((struct o_10002780_0 *)&l_4c.a_4[0])->f_0 = t7;
+    *(&l_4c.a_4[0]) = t7;
     t8 = ((struct o_103046f3_v46 *)edi)->f_178;
-    ((struct o_10002780_0 *)&l_4c.a_4[1])->f_0 = t8;
-    ((struct o_10002780_0 *)&l_4c.f_20)->f_0 = (uintptr_t)(&((struct o_103046f3_v32 *)esi)->p_18);
+    *(&l_4c.a_4[1]) = t8;
+    *((uintptr_t *)&l_4c.f_20) = (uintptr_t)(&((struct o_103046f3_v32 *)esi)->p_18);
     l_24.f_0 = *arg2;
     t9 = ((struct o_103046f3_v32 *)esi)->f_48;
     l_18.f_0 = (uintptr_t)t9;
@@ -274,7 +263,7 @@ L_103047e8:;
         l_54.f_0 = loc_54;
         pnx_callee_eax = (*out_eax);
         *out_ecx = ecx;
-        t16 = D3DX_jpeg_huff_decode(-112, 0x0u, (uintptr_t)loc_18, (uintptr_t)(&l_4c), ebx, reg_ebx, (*out_edi), edx, reg_esi, reg_ebx, reg_esi, eax, ecx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t16 = (XI_AT(-112) D3DX_jpeg_huff_decode(0u, (struct o_10303e1d_1 *)loc_18, (struct o_10303e1d_2 *)(&l_4c), ebx, reg_ebx, (*out_edi), edx, reg_esi, reg_ebx, reg_esi, eax, ecx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t17 = (*out_edx);
     arg_0x4 = t16;
@@ -355,7 +344,7 @@ L_10304843:;
         sf = ((int32_t)(((uint32_t)edx) + (*(uint32_t *)&g_10349350[(int32_t)((uint32_t)ecx)]))) < 0;
         of = (((*(uint32_t *)&g_10349350[(int32_t)((uint32_t)ecx)]) ^ (((uint32_t)edx) + (*(uint32_t *)&g_10349350[(int32_t)((uint32_t)ecx)]))) & (((uint32_t)edx) ^ (((uint32_t)edx) + (*(uint32_t *)&g_10349350[(int32_t)((uint32_t)ecx)])))) >> 0x1fu;
     }
-    ((struct o_10040220_v766 *)loc_24)->a_0[(int32_t)(g_10348738[(int32_t)loc_8])] = (uint16_t)((uint16_t)(((uint32_t)ebx) << (loc_20 & 0x1fu)));
+    ((uint16_t *)loc_24)[(int32_t)(g_10348738[(int32_t)loc_8])] = (uint16_t)((uint16_t)(((uint32_t)ebx) << (loc_20 & 0x1fu)));
     edx = loc_24;
     ebx = loc_10;
 L_10304891:;
@@ -397,7 +386,7 @@ L_103048a2:;
 L_103048a6:;
     t25 = 1u << (((uint32_t)ecx) & 0x1fu);
     arg_0x4 = t25;
-    l_c = t25;
+    l_c.f_0 = t25;
     if (loc_14 == 0)
     {
         loc_c = t25;
@@ -429,17 +418,16 @@ L_103048a6:;
     ebx = *(&l_4c.a_4[2]);
 L_103048d7:;
     t28 = (uint32_t)loc_c + (((uint32_t)(((int32_t)ebx) >> (((((uint32_t)eax - (uint32_t)loc_14) & 0x1fu) < 0x20u) ? (((uint32_t)eax - (uint32_t)loc_14) & 0x1fu) : 0x1fu))) & ((uint32_t)arg_0x4 - 1u));
-    l_c = t28;
+    l_c.f_0 = t28;
     eax = (uint32_t)eax - (uint32_t)loc_14;
     loc_c = t28;
 L_103048e9:;
-    l_c = (uint32_t)((uint32_t)loc_c - 1u);
+    l_c.f_0 = (uint32_t)((uint32_t)loc_c - 1u);
     loc_c = (uint32_t)loc_c - 1u;
     goto L_103048ec;
     return 0u;
 }
 
-#undef D3DX_jpeg_huff_decode
 #undef l_10
 #undef l_14
 #undef l_18

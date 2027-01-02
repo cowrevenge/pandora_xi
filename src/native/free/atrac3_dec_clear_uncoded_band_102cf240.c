@@ -1,24 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102cf240.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102cf240 */
+#define XI_TYPED
 #include "atrac3_dec_clear_uncoded_band_102cf240.h"
 
-void atrac3_dec_clear_uncoded_band(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void atrac3_dec_clear_uncoded_band(struct o_102cf240_0 *param_1, uint32_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-
-    edi = param_1 + (param_2 << 9u) + 0x1240u;
+    uintptr_t edi;
+    edi = (uintptr_t)(&param_1->a_1240[(int32_t)param_2]);
     eax = 0u;
     ecx = 0x80u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
-    eax = param_2 * 4u + 0x228u;
-L_102cf268: ;
-    xi_st32(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, param_1 + 8u))), (uint32_t)(0u));
-    if ((int32_t)(eax + 0x10u) < 4648)
+    while (ecx)
     {
-        eax = eax + 0x10u;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    eax = (param_2 * 4u) + 0x228u;
+L_102cf268:;
+    *(uint32_t *)(eax + param_1->f_8) = 0u;
+    if (((int32_t)((uint32_t)eax + 0x10u)) < 4648)
+    {
+        eax = (uint32_t)eax + 0x10u;
         goto L_102cf268;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define atrac3_dec_clear_uncoded_band(a0, a1, a2, a3, a4, a5, a6) atrac3_dec_clear_uncoded_band((struct o_102cf240_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

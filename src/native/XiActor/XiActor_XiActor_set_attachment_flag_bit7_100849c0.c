@@ -5,7 +5,7 @@
 void XiActor_XiActor_set_attachment_flag_bit7(struct o_10081fb0_0 *param_1, uint32_t param_2, uintptr_t *out_edx)
 {
     *out_edx = param_2;
-    param_1->f_88 = (uint32_t)((uint32_t)((((param_2 << 7) ^ (uint32_t)param_1->f_88) & 0x80) ^ (uint32_t)param_1->f_88));
+    param_1->f_88 = (uint32_t)((uint32_t)((((param_2 << 7) ^ param_1->f_88) & 0x80) ^ param_1->f_88));
     return;
 }
 

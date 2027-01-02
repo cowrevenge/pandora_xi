@@ -2,34 +2,34 @@
 #define XI_TYPED
 #include "enQueSearch2_100dda60.h"
 
-uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ecx, struct o_100dda60_5 *in_edi, uint32_t in_edx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10001520_v178 *enQueSearch2(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ecx, struct o_100dda60_5 *in_edi, uintptr_t in_edx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
-    uint32_t ebp;
-    uint32_t ecx;
+    uintptr_t ebp;
+    uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
     uintptr_t t11;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
             eax = in_eax;
             ecx = in_ecx;
-            in_edx = (uint32_t)(*out_edx);
+            in_edx = (*out_edx);
             ebp = in_ebp;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
@@ -39,7 +39,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 2:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
@@ -49,7 +49,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 3:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
@@ -59,7 +59,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 4:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -70,7 +70,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 5:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -81,7 +81,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 6:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -92,7 +92,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 7:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -103,7 +103,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 8:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -114,7 +114,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 9:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -125,7 +125,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 10:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -146,7 +146,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 12:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -157,7 +157,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 13:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -168,7 +168,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 14:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -179,7 +179,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 15:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -190,7 +190,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 16:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -201,7 +201,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 17:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -212,7 +212,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 18:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -223,7 +223,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 19:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -234,7 +234,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 20:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -245,7 +245,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 21:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -256,7 +256,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 22:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -267,7 +267,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 23:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -278,7 +278,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 24:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -289,7 +289,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 25:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -300,7 +300,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 26:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -311,7 +311,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 27:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -322,7 +322,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 28:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -333,7 +333,7 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         case 29:
             eax = in_eax;
             ecx = in_ecx;
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebp = in_ebp;
             edi = (uintptr_t)in_edi;
             *out_ebp = l_8.f_0;
@@ -350,22 +350,22 @@ uintptr_t enQueSearch2(uint32_t pnx_entry, uint32_t arg4, struct o_100dda60_2 *a
         goto L_100ddb9c;
     }
 E_100dda72:;
-    if (arg1->f_4 == 0u)
+    if (((struct o_100dda60_2 *)arg1)->f_4 == 0)
     {
         edx = in_edx;
         goto L_100ddb9c;
     }
-    ebp = arg1->f_4;
+    ebp = ((struct o_100dda60_2 *)arg1)->f_4;
 E_100dda7d:;
-    if (arg3 == 0u)
+    if (arg3 == 0)
     {
         goto L_100ddaef;
     }
 E_100dda89:;
-    t1 = arg1->f_c;
-    t2 = xi_divs(t1, ebp);
-    t3 = xi_mods(t1, ebp);
-    if (t3 == arg1->f_8)
+    t1 = ((struct o_100dda60_2 *)arg1)->f_c;
+    t2 = xi_divs((uint32_t)t1, (uint32_t)ebp);
+    t3 = xi_mods((uint32_t)t1, (uint32_t)ebp);
+    if (t3 == ((struct o_100dda60_2 *)arg1)->f_8)
     {
         goto L_100ddaef;
     }
@@ -373,15 +373,15 @@ E_100dda89:;
     edi = 0u;
 L_100dda96:;
 E_100dda96:;
-    if ((((struct o_100ddbb0_v14 *)arg1->f_0)->a_0[(int32_t)ecx].f_0 & 0x1ffu) != 0u)
+    if ((((struct o_n22088 *)((struct o_100dda60_2 *)arg1)->f_0)->a_0[(int32_t)((uint32_t)ecx)].f_0 & 0x1ffu) != 0u)
     {
-        eax = (uintptr_t)(&((struct o_100ddbb0_v14 *)arg1->f_0)->a_0[(int32_t)ecx]);
-        edx = ((uint32_t)arg1->f_0 & 0xffff0000u) | ((struct o_100ddbb0_v14 *)arg1->f_0)->a_0[(int32_t)ecx].f_0;
+        eax = (uintptr_t)(&((struct o_n22088 *)((struct o_100dda60_2 *)arg1)->f_0)->a_0[(int32_t)((uint32_t)ecx)]);
+        edx = ((uint32_t)((struct o_100dda60_2 *)arg1)->f_0 & 0xffff0000u) | ((struct o_n22088 *)((struct o_100dda60_2 *)arg1)->f_0)->a_0[(int32_t)((uint32_t)ecx)].f_0;
     }
     else
     {
-        eax = (uintptr_t)(&((struct o_100ddbb0_v14 *)arg1->f_0)->a_0[(int32_t)ecx]);
-        edx = ((uint32_t)arg1->f_0 & 0xffff0000u) | ((struct o_100ddbb0_v14 *)arg1->f_0)->a_0[(int32_t)ecx].f_0;
+        eax = (uintptr_t)(&((struct o_n22088 *)((struct o_100dda60_2 *)arg1)->f_0)->a_0[(int32_t)((uint32_t)ecx)]);
+        edx = ((uint32_t)((struct o_100dda60_2 *)arg1)->f_0 & 0xffff0000u) | ((struct o_n22088 *)((struct o_100dda60_2 *)arg1)->f_0)->a_0[(int32_t)((uint32_t)ecx)].f_0;
     E_100ddaaf:;
         if (edi == 0)
         {
@@ -390,7 +390,7 @@ E_100dda96:;
         }
     }
 E_100ddab5:;
-    if ((edx & 0x1ffu) != arg2)
+    if (((uint32_t)edx & 0x1ffu) != arg2)
     {
         goto L_100ddacb;
     }
@@ -401,11 +401,11 @@ E_100ddabf:;
     }
 L_100ddacb:;
 E_100ddacb:;
-    t4 = xi_divs(ecx + 1u, ebp);
-    t5 = xi_mods(ecx + 1u, ebp);
-    t6 = xi_divs(t5, ebp);
-    t7 = xi_mods(t5, ebp);
-    if (t7 != arg1->f_8)
+    t4 = xi_divs((uint32_t)ecx + 1u, (uint32_t)ebp);
+    t5 = xi_mods((uint32_t)ecx + 1u, (uint32_t)ebp);
+    t6 = xi_divs((uint32_t)t5, (uint32_t)ebp);
+    t7 = xi_mods((uint32_t)t5, (uint32_t)ebp);
+    if (t7 != ((struct o_100dda60_2 *)arg1)->f_8)
     {
         ecx = t5;
         goto L_100dda96;
@@ -420,81 +420,81 @@ E_100ddae7:;
     }
 L_100ddaef:;
 E_100ddaef:;
-    t8 = arg1->f_c;
-    if (((int32_t)arg1->f_8) < ((int32_t)t8))
+    t8 = ((struct o_100dda60_2 *)arg1)->f_c;
+    if (((int32_t)((struct o_100dda60_2 *)arg1)->f_8) < ((int32_t)t8))
     {
-        eax = t8 - arg1->f_8;
-        ecx = arg1->f_8;
+        eax = (uint32_t)t8 - (uint32_t)((struct o_100dda60_2 *)arg1)->f_8;
+        ecx = ((struct o_100dda60_2 *)arg1)->f_8;
         edi = t8;
     }
     else
     {
-        eax = t8 - arg1->f_8;
-        ecx = arg1->f_8;
+        eax = (uint32_t)t8 - (uint32_t)((struct o_100dda60_2 *)arg1)->f_8;
+        ecx = ((struct o_100dda60_2 *)arg1)->f_8;
         edi = t8;
     E_100ddafd:;
-        eax = (uint32_t)eax + ebp;
+        eax = (uint32_t)eax + (uint32_t)ebp;
     }
 E_100ddaff:;
-    if (((int32_t)arg1->f_14) <= ((int32_t)eax))
+    if (((int32_t)((struct o_100dda60_2 *)arg1)->f_14) <= ((int32_t)eax))
     {
         goto L_100ddb68;
     }
 E_100ddb04:;
-    if (arg1->f_18 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_18 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb0e:;
-    if (arg1->f_1a == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_1a == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb18:;
-    if (arg1->f_1c == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_1c == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb22:;
-    if (arg1->f_1e == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_1e == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb2c:;
-    if (arg1->f_20 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_20 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb36:;
-    if (arg1->f_22 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_22 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb40:;
-    if (arg1->f_24 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_24 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb4a:;
-    if (arg1->f_26 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_26 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb54:;
-    if (arg1->f_28 == arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_28 == arg2)
     {
         goto L_100ddb68;
     }
 E_100ddb5e:;
-    if (arg1->f_2a != arg2)
+    if (((struct o_100dda60_2 *)arg1)->f_2a != arg2)
     {
-        edx = arg1->f_2a;
+        edx = ((struct o_100dda60_2 *)arg1)->f_2a;
         goto L_100ddb9c;
     }
 L_100ddb68:;
 E_100ddb68:;
-    t9 = xi_divs(ecx + 1u, ebp);
-    t10 = xi_mods(ecx + 1u, ebp);
+    t9 = xi_divs((uint32_t)ecx + 1u, (uint32_t)ebp);
+    t10 = xi_mods((uint32_t)ecx + 1u, (uint32_t)ebp);
     if (edi == t10)
     {
         edx = t10;
@@ -502,30 +502,30 @@ E_100ddb68:;
     }
     edx = t10;
 E_100ddb72:;
-    t11 = arg1->f_0;
-    arg1->f_8 = edx;
-    if (((ecx * 0x110u) + (uint32_t)t11) == 0u)
+    t11 = ((struct o_100dda60_2 *)arg1)->f_0;
+    ((struct o_100dda60_2 *)arg1)->f_8 = edx;
+    if ((((uint32_t)ecx * 0x110u) + (uint32_t)t11) == 0u)
     {
         goto L_100ddb9c;
     }
-    edi = (ecx * 0x110u) + (uint32_t)t11;
+    edi = ((uint32_t)ecx * 0x110u) + (uint32_t)t11;
 L_100ddb85:;
 E_100ddb85:;
-    ((struct o_100dda60_v236 *)edi)->f_10c = (uintptr_t)arg1;
+    ((struct o_100dda60_v236 *)edi)->f_10c = arg1;
     ((struct o_100dda60_v236 *)edi)->f_104 = arg4;
     *out_edx = edx;
-    return (uintptr_t)((struct o_100dda60_v236 *)edi);
+    return (struct o_10001520_v178 *)((struct o_100dda60_v236 *)edi);
 L_100ddadf:;
 E_100ddadf:;
-    arg1->f_2c = (uint16_t)1u;
+    ((struct o_100dda60_2 *)arg1)->f_2c = (uint16_t)1u;
     edx = arg3;
     edi = (uintptr_t)((struct o_100dda60_5 *)eax);
     goto L_100ddae7;
 L_100ddb9c:;
 E_100ddb9c:;
     *out_edx = edx;
-    return 0u;
+    return 0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define enQueSearch2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)enQueSearch2(((a0) == 0x100dda72u ? 1u : (a0) == 0x100dda7du ? 2u : (a0) == 0x100dda89u ? 3u : (a0) == 0x100dda96u ? 4u : (a0) == 0x100ddaafu ? 5u : (a0) == 0x100ddab3u ? 6u : (a0) == 0x100ddab5u ? 7u : (a0) == 0x100ddabfu ? 8u : (a0) == 0x100ddacbu ? 9u : (a0) == 0x100ddaddu ? 10u : (a0) == 0x100ddadfu ? 11u : (a0) == 0x100ddae7u ? 12u : (a0) == 0x100ddaefu ? 13u : (a0) == 0x100ddafdu ? 14u : (a0) == 0x100ddaffu ? 15u : (a0) == 0x100ddb04u ? 16u : (a0) == 0x100ddb0eu ? 17u : (a0) == 0x100ddb18u ? 18u : (a0) == 0x100ddb22u ? 19u : (a0) == 0x100ddb2cu ? 20u : (a0) == 0x100ddb36u ? 21u : (a0) == 0x100ddb40u ? 22u : (a0) == 0x100ddb4au ? 23u : (a0) == 0x100ddb54u ? 24u : (a0) == 0x100ddb5eu ? 25u : (a0) == 0x100ddb68u ? 26u : (a0) == 0x100ddb72u ? 27u : (a0) == 0x100ddb85u ? 28u : (a0) == 0x100ddb9cu ? 29u : 0u), (a1), (struct o_100dda60_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_100dda60_5 *)(uintptr_t)(a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define enQueSearch2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)enQueSearch2(((a0) == 0x100dda72u ? 1u : (a0) == 0x100dda7du ? 2u : (a0) == 0x100dda89u ? 3u : (a0) == 0x100dda96u ? 4u : (a0) == 0x100ddaafu ? 5u : (a0) == 0x100ddab3u ? 6u : (a0) == 0x100ddab5u ? 7u : (a0) == 0x100ddabfu ? 8u : (a0) == 0x100ddacbu ? 9u : (a0) == 0x100ddaddu ? 10u : (a0) == 0x100ddadfu ? 11u : (a0) == 0x100ddae7u ? 12u : (a0) == 0x100ddaefu ? 13u : (a0) == 0x100ddafdu ? 14u : (a0) == 0x100ddaffu ? 15u : (a0) == 0x100ddb04u ? 16u : (a0) == 0x100ddb0eu ? 17u : (a0) == 0x100ddb18u ? 18u : (a0) == 0x100ddb22u ? 19u : (a0) == 0x100ddb2cu ? 20u : (a0) == 0x100ddb36u ? 21u : (a0) == 0x100ddb40u ? 22u : (a0) == 0x100ddb4au ? 23u : (a0) == 0x100ddb54u ? 24u : (a0) == 0x100ddb5eu ? 25u : (a0) == 0x100ddb68u ? 26u : (a0) == 0x100ddb72u ? 27u : (a0) == 0x100ddb85u ? 28u : (a0) == 0x100ddb9cu ? 29u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_100dda60_5 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

@@ -12,7 +12,7 @@ void CD3DXText_Release(struct o_102f4b40_0 *param_1, uintptr_t in_eax, uintptr_t
     param_1->f_0 = (uint32_t)(param_1->f_0 + (-1));
     if (param_1->f_0 == 0)
     {
-        ((XI_AT(-8) CD3DXText_scalar_deleting_dtor((struct o_102e7750_v24 *)param_1, 1u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        ((XI_AT(-8) CD3DXText_scalar_deleting_dtor((struct o_102e7750_v38 *)param_1, 1u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     return;
 }

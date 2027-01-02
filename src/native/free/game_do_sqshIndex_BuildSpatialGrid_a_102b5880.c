@@ -1,53 +1,31 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b5880 */
 #define XI_TYPED
 #include "game_do_sqshIndex_BuildSpatialGrid_a_102b5880.h"
-
-/* not converted yet: sqshIndex_BuildSpatialGrid */
-#ifdef XI_JUDGE32
-#include "sqshIndex_BuildSpatialGrid_102ba520.h"
-#ifdef XI_STACK
-#define sqshIndex_BuildSpatialGrid(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(sqshIndex_BuildSpatialGrid)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define sqshIndex_BuildSpatialGrid(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(sqshIndex_BuildSpatialGrid)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t sqshIndex_BuildSpatialGrid(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define sqshIndex_BuildSpatialGrid(sp, ...) (sqshIndex_BuildSpatialGrid)(__VA_ARGS__)
-#endif
-/* not converted yet: game_do_sqshIndex_BuildSpatialGrid_shared_step */
-#ifdef XI_JUDGE32
 #include "game_do_sqshIndex_BuildSpatialGrid_shared_step_102ba9d0.h"
-#ifdef XI_STACK
-#define game_do_sqshIndex_BuildSpatialGrid_shared_step(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (game_do_sqshIndex_BuildSpatialGrid_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define game_do_sqshIndex_BuildSpatialGrid_shared_step(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (game_do_sqshIndex_BuildSpatialGrid_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void game_do_sqshIndex_BuildSpatialGrid_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define game_do_sqshIndex_BuildSpatialGrid_shared_step(sp, ...) (game_do_sqshIndex_BuildSpatialGrid_shared_step)(__VA_ARGS__)
-#endif
+#include "sqshIndex_BuildSpatialGrid_102ba520.h"
+
 uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b5880_1 *arg1, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102b5880_10 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6146 l_24;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6146 l_18;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -147,11 +125,11 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
+            in_ebp = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_10;
+            *out_ebp = l_10.f_0;
             *out_ebx = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
@@ -164,11 +142,11 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            in_ebp = l_10;
+            in_ebp = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_10;
+            *out_ebp = l_10.f_0;
             *out_ebx = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
@@ -240,7 +218,7 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
     *out_eax = (uintptr_t)(&arg1->p_14);
     *out_ecx = (uintptr_t)t1;
     *out_edx = in_edx;
-    t2 = ((struct o_102b5880_10 *)sqshIndex_BuildSpatialGrid(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t1, (uintptr_t)(&arg1->p_14), (uint32_t)(*out_edx), (uint32_t)(*out_esi), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
+    t2 = (XI_AT(-24) sqshIndex_BuildSpatialGrid(((void *)(*out_ecx)), (uintptr_t)t1, (struct o_100cfc10_v179 *)(&arg1->p_14), (uint32_t)(*out_edx), (uint32_t)(*out_esi), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (arg1->f_34 == 0)
@@ -257,10 +235,10 @@ uintptr_t game_do_sqshIndex_BuildSpatialGrid_a(uint32_t pnx_entry, struct o_102b
         edx = t4;
         esi = (uintptr_t)t2;
     E_102b58a0:;
-        eax = ((struct o_10055780_v108 *)eax)->f_54;
+        eax = ((struct o_1002dc10_v2434 *)eax)->f_54;
     }
 E_102b58a3:;
-    ((struct o_10259280_v15 *)esi)->f_c = eax;
+    ((struct o_101e0190_0 *)esi)->f_c = eax;
     if (arg1->f_4c == 0u)
     {
         eax = arg1->f_44;
@@ -282,22 +260,22 @@ E_102b58bf:;
     t5 = ((uintptr_t *)edi)[-2];
     *out_eax = (uint32_t)ebx - 2u;
     {
-        l_10 = in_ebp;
+        l_10.f_0 = in_ebp;
         l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         l_4.f_0 = in_ebx;
-        game_do_sqshIndex_BuildSpatialGrid_shared_step(-32, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)ebx - 2u, t5, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+        game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), (uint32_t)ebx - 2u, t5, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
         t6 = 0u;
     }
     t7 = ((uintptr_t *)edi)[-1];
     *out_ecx = t7;
     *out_edx = (uint32_t)ebx - 1u;
     {
-        l_1c = (uintptr_t)((struct o_102b5880_10 *)esi);
-        l_18 = (uint32_t)((uint32_t)ebx - 2u);
-        l_14 = t5;
-        l_10 = in_ebp;
-        game_do_sqshIndex_BuildSpatialGrid_shared_step(-44, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)ebx - 1u, t7, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+        l_1c.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
+        l_18.f_0 = (uint32_t)((uint32_t)ebx - 2u);
+        l_14.f_0 = t5;
+        l_10.f_0 = in_ebp;
+        game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), (uint32_t)ebx - 1u, t7, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     }
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
@@ -305,10 +283,10 @@ E_102b58bf:;
     *out_edx = t9;
     {
         l_28.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
-        l_24 = (uint32_t)((uint32_t)ebx - 1u);
-        l_20 = t7;
-        l_1c = (uintptr_t)((struct o_102b5880_10 *)esi);
-        game_do_sqshIndex_BuildSpatialGrid_shared_step(-56, (uintptr_t)((struct o_102b5880_10 *)esi), ebx, *((uintptr_t *)edi), (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+        l_24.f_0 = (uint32_t)((uint32_t)ebx - 1u);
+        l_20.f_0 = t7;
+        l_1c.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
+        game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), ebx, *((uintptr_t *)edi), (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     }
     t10 = (*out_ecx);
     t11 = (uint32_t)(*out_edx);
@@ -339,18 +317,18 @@ E_102b58f8:;
     E_102b5903:;
         *out_ecx = ecx;
         *out_edx = edx;
-        game_do_sqshIndex_BuildSpatialGrid_shared_step(-28, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)edi - 2u, (uint32_t)edi - 2u, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+        game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), (uint32_t)edi - 2u, (uint32_t)edi - 2u, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
         t12 = (*out_ecx);
         t13 = (uint32_t)(*out_edx);
         *out_eax = (uint32_t)edi - 1u;
         *out_ecx = t12;
         *out_edx = t13;
         {
-            l_18 = (uintptr_t)((struct o_102b5880_10 *)esi);
-            l_14 = (uint32_t)((uint32_t)edi - 2u);
-            l_10 = (uint32_t)((uint32_t)edi - 2u);
+            l_18.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
+            l_14.f_0 = (uint32_t)((uint32_t)edi - 2u);
+            l_10.f_0 = (uint32_t)((uint32_t)edi - 2u);
             l_c.f_0 = in_edi;
-            game_do_sqshIndex_BuildSpatialGrid_shared_step(-40, (uintptr_t)((struct o_102b5880_10 *)esi), (uint32_t)edi - 1u, (uint32_t)edi - 1u, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+            game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), (uint32_t)edi - 1u, (uint32_t)edi - 1u, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
             t14 = 0u;
         }
         t15 = (*out_ecx);
@@ -358,11 +336,11 @@ E_102b58f8:;
         *out_ecx = t15;
         *out_edx = t16;
         {
-            l_24 = (uintptr_t)((struct o_102b5880_10 *)esi);
-            l_20 = (uint32_t)((uint32_t)edi - 1u);
-            l_1c = (uint32_t)((uint32_t)edi - 1u);
-            l_18 = (uintptr_t)((struct o_102b5880_10 *)esi);
-            game_do_sqshIndex_BuildSpatialGrid_shared_step(-52, (uintptr_t)((struct o_102b5880_10 *)esi), edi, edi, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+            l_24.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
+            l_20.f_0 = (uint32_t)((uint32_t)edi - 1u);
+            l_1c.f_0 = (uint32_t)((uint32_t)edi - 1u);
+            l_18.f_0 = (uintptr_t)((struct o_102b5880_10 *)esi);
+            game_do_sqshIndex_BuildSpatialGrid_shared_step((struct o_102ba9d0_0 *)((struct o_102b5880_10 *)esi), edi, edi, (uint32_t)(*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
         }
         t17 = (*out_ecx);
         t18 = (uint32_t)(*out_edx);
@@ -386,8 +364,6 @@ E_102b592a:;
     return esi;
 }
 
-#undef sqshIndex_BuildSpatialGrid
-#undef game_do_sqshIndex_BuildSpatialGrid_shared_step
 #undef l_10
 #undef l_14
 #undef l_18

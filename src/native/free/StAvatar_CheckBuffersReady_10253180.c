@@ -6,11 +6,6 @@
 uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#else
-    struct o_10010020_4 l_8;
-#endif
     uintptr_t reg_ecx = 0u;
     uintptr_t eax;
     uintptr_t edx;
@@ -31,10 +26,8 @@ uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uintptr_t in_edx,
             *out_eax = t1;
             *out_edx = in_edx;
             {
-                l_8.f_0 = t1;
                 reg_ecx = g_10662dcc;
-                (XI_AT(-12) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx));
-                t2 = 0u;
+                t2 = (XI_AT(-12) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx, t1));
             }
             t3 = (*out_edx);
             if (((uint8_t)t2) == 0u)
@@ -52,10 +45,8 @@ uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uintptr_t in_edx,
             t5 = arg1->f_10;
             *out_eax = eax;
             {
-                l_8.f_0 = t5;
                 reg_ecx = g_10662dcc;
-                (XI_AT(-12) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx));
-                t6 = 0u;
+                t6 = (XI_AT(-12) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx, t5));
             }
             if (((uint8_t)t6) != 0u)
             {
@@ -66,8 +57,6 @@ uint32_t StAvatar_CheckBuffersReady(struct o_10253180_0 *arg1, uintptr_t in_edx,
     }
     return 0u;
 }
-
-#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define StAvatar_CheckBuffersReady(a0, a1, a2, a3, a4) (XI_SP(a2) StAvatar_CheckBuffersReady((struct o_10253180_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

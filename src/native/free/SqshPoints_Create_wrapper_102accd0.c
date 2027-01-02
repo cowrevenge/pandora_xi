@@ -10,8 +10,8 @@ void SqshPoints_Create_wrapper(uintptr_t param_1, void *param_2, uint32_t in_esi
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_102accd0_v3 *iVar1;
-    iVar1 = ((XI_AT(-8) SqshPoints_Create(out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102accd0_v3 *)(*out_eax)));
+    struct o_102acb80_v14 *iVar1;
+    iVar1 = ((XI_AT(-8) SqshPoints_Create(out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102acb80_v14 *)(*out_eax)));
     if (iVar1 != 0)
     {
         ((XI_AT(-20) SqshPoints_Create_wrapper_step_Create(0u, (struct o_102acd00_1 *)iVar1, param_1, param_2, (uintptr_t)param_2, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "gcGuildGetList_do_gcGuildGetList_shared_step_100eaee0.h"
 #include "game_do_ntTimeGetSec_100eaf00.h"
-
-/* not converted yet: gcGuildGetList_shared_step */
-#ifdef XI_JUDGE32
 #include "gcGuildGetList_shared_step_100eaeb0.h"
-#define gcGuildGetList_shared_step(a0, a1) ((uintptr_t)(uint32_t)(gcGuildGetList_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1)))
-#else
-extern uintptr_t gcGuildGetList_shared_step(uintptr_t, uintptr_t *);
-#endif
+
 uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, struct o_100eaee0_2 *arg3, uint32_t eax, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edi = 0u;
@@ -44,8 +38,6 @@ uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t ar
     *out_edx = v_edx;
     return ((uint32_t)v_eax & 0xffffff00u) | 1u;
 }
-
-#undef gcGuildGetList_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcGuildGetList_do_gcGuildGetList_shared_step(a0, a1, a2, a3, a4, a5, a6) gcGuildGetList_do_gcGuildGetList_shared_step((a0), (a1), (struct o_100eaee0_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -18,7 +18,7 @@ uintptr_t CBaseList_Prev(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4,
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)t1 - 4u;
 E_10267b10:;
-    t2 = ((struct o_101a5690_v1083 *)arg_0x4)->f_c;
+    t2 = ((struct o_10118f30_0 *)arg_0x4)->f_c;
     arg_0x4 = (uintptr_t)t2;
     return XI_CALL_AT(0, (uintptr_t)(*t2)->f_8, 0x17u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }

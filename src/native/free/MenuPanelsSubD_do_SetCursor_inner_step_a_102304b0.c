@@ -1,21 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102304b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102304b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "MenuPanelsSubD_do_SetCursor_inner_step_a_102304b0.h"
 
-void MenuPanelsSubD_do_SetCursor_inner_step_a(uint32_t param_1, uint32_t *out_eax)
+void MenuPanelsSubD_do_SetCursor_inner_step_a(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    short sVar1;
-    sVar1 = xi_ld16(XI_PTR(unsigned char *, param_1) + (8));
-      if (sVar1 == 0) {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)(0) & 0xffffu)); return;
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1 + 0xc + (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (27)) * 2), (uint16_t)(sVar1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (8), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(0));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)((((uint32_t)((char)((uint16_t)sVar1 >> 8)) & 0xffu) << 8 | ((uint32_t)(1) & 0xffu))) & 0xffffu)); return;
-/* COW_LIFTED END */
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
+    uint32_t eax;
+    if (((struct o_102304b0_0 *)param_1)->f_8_2 != 0u)
+    {
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((struct o_102304b0_0 *)param_1)->f_8_2;
+        goto L_102304bc;
+    }
+    eax = ((uint32_t)in_eax & 0xffff0000u) | ((struct o_102304b0_0 *)param_1)->f_8_2;
+    {
+        *out_eax = eax & 0xffffff00u;
+        return;
+    }
+L_102304bc:;
+    *(uint16_t *)((unsigned char *)param_1 + XI_BY(0xc, 0x18) + (((struct o_102304b0_0 *)param_1)->f_1b_1) * XI_BY(2, 6)) = (uint16_t)((uint16_t)eax);
+    ((struct o_102304b0_0 *)param_1)->f_4 = 0u;
+    ((struct o_102304b0_0 *)param_1)->f_8_2 = (uint16_t)0u;
+    ((struct o_102304b0_0 *)param_1)->f_a_2 = (uint16_t)0u;
+    {
+        *out_eax = (eax & 0xffffff00u) | 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanelsSubD_do_SetCursor_inner_step_a(a0, a1) MenuPanelsSubD_do_SetCursor_inner_step_a((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

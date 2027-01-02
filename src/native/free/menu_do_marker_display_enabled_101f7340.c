@@ -4,21 +4,10 @@
 #include "Acter_TestFlagBit_10097e80.h"
 #include "CheckFloorNumber_101811d0.h"
 #include "KaMenuEvitem_fn_10087650_10087650.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "YkWindows_GetEntryCode_101f7480.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 uintptr_t menu_do_marker_display_enabled(void *self, uintptr_t arg1, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -30,7 +19,7 @@ uintptr_t menu_do_marker_display_enabled(void *self, uintptr_t arg1, uint32_t ar
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    struct o_100213e0_2 *t10;
+    struct o_10005a40_v7208 *t10;
     uintptr_t t11;
     struct o_100030c0_v5 *t12;
     uintptr_t t13;
@@ -78,7 +67,7 @@ L_101f7352:;
         goto L_101f73d6;
     }
     *out_edx = edx;
-    t5 = XiActorHandle_GetActor(-24, (uintptr_t)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
+    t5 = (XI_AT(-24) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     t6 = (*out_edx);
     if (t5 != 0)
     {
@@ -91,14 +80,14 @@ L_101f7352:;
 L_101f7380:;
     *out_eax = (uintptr_t)(*((struct o_10014390_v530 **)esi));
     t7 = *((struct o_10014390_v530 **)esi);
-    t8 = (struct o_100013c0_t3 *)((struct o_100013c0_t3 *)(XI_CALL_AT(-20, (uintptr_t)t7->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u)));
+    t8 = (struct o_100013c0_t3 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)t7 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
     t9 = t8->f_0;
-    t10 = (struct o_100213e0_2 *)((struct o_100213e0_2 *)(XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u)));
+    t10 = (struct o_10005a40_v7208 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
     t11 = t10->f_4;
     *out_eax = t11;
-    t12 = (struct o_100030c0_v5 *)((struct o_100030c0_v5 *)(XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u)));
+    t12 = (struct o_100030c0_v5 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
     t13 = t12->f_8;
-    XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
+    XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)esi, (uintptr_t)0u, 0u);
     t14 = (XI_AT(-36) CheckFloorNumber((struct o_101811d0_0 *)g_10631f24, t9, t11, t13, reg_esi, &pnx_callee_eax, out_edx));
     eax = t14;
 L_101f73d6:;
@@ -142,8 +131,6 @@ L_101f73f4:;
 L_101f7419:;
     return ((uint32_t)eax & 0xffffff00u) | (((uint8_t)arg3) == 0u);
 }
-
-#undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_do_marker_display_enabled(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) menu_do_marker_display_enabled((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

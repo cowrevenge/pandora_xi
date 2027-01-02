@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "M4fTranspose_1027f090.h"
 
-uint32_t M4fTranspose(struct o_100279b0_0 *param_1, struct o_100279b0_0 *param_2)
+uint32_t M4fTranspose(struct o_10003890_v407 *param_1, struct o_10003890_v407 *param_2)
 {
     uint32_t t1;
     uint32_t t10;
@@ -54,4 +54,4 @@ uint32_t M4fTranspose(struct o_100279b0_0 *param_1, struct o_100279b0_0 *param_2
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define M4fTranspose(a0, a1) M4fTranspose((struct o_100279b0_0 *)(uintptr_t)(a0), (struct o_100279b0_0 *)(uintptr_t)(a1))
+#define M4fTranspose(a0, a1) M4fTranspose((struct o_10003890_v407 *)(uintptr_t)(a0), (struct o_10003890_v407 *)(uintptr_t)(a1))

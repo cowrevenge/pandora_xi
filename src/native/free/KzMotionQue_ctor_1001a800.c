@@ -6,8 +6,8 @@
 void KzMotionQue_ctor(struct o_1001a800_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t in0_esi = (uint32_t)(*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     {
         pnx_callee_eax = (*out_eax);
         (KzQue_ctor((struct o_1001b4e0_0 *)param_1, (uintptr_t)param_1, &pnx_callee_eax), pnx_callee_eax);

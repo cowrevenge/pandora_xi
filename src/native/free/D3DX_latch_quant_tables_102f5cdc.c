@@ -15,9 +15,9 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
     uint32_t loc_c;
     uint32_t t1;
     struct o_100013c0_t3 *t2;
-    struct o_10001e70_v187 *t3;
+    struct o_10001520_v178 *t3;
     uint32_t t4;
-    struct o_102f5cdc_v29 *t5;
+    struct o_102b6de0_v4 *t5;
     if (((int32_t)in_ebx->f_120) > 0)
     {
         ecx = (uintptr_t)self;
@@ -55,7 +55,7 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
             *out_eax = (uintptr_t)in_ebx->f_4;
             *out_edx = edx;
             t2 = in_ebx->f_4;
-            t3 = (struct o_10001e70_v187 *)((struct o_10001e70_v187 *)(XI_CALL_AT(-36, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u)));
+            t3 = (struct o_10001520_v178 *)XI_CALL_AT(-36, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 0u);
             t4 = (uint32_t)(*out_edx);
             t5 = in_ebx->a_90[(int32_t)((uint32_t)esi)].f_0;
             esi = (uintptr_t)t5;
@@ -63,12 +63,12 @@ void D3DX_latch_quant_tables(void *self, uint32_t in_df, struct o_102f5cdc_2 *in
             ecx = 0x20u;
             while ((uint32_t)ecx)
             {
-                ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+                ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                 ecx--;
             }
-            ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+            ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
             loc_10->f_4c = (uintptr_t)t3;
             ecx = (uintptr_t)loc_10;
             edx = t4;

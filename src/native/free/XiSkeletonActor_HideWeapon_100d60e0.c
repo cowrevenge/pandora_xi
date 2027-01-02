@@ -7,7 +7,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_part_is_shown_100d6180.h"
 #include "XiSkeletonActor_set_weapon_visible_1002c730.h"
 
-void XiSkeletonActor_HideWeapon(struct o_100cf200_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiSkeletonActor_HideWeapon(struct o_100cb390_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -44,7 +44,7 @@ L_100d60f8:;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t2 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)(&self->p_674), &pnx_callee_eax), ((struct o_1026a120_v3 **)pnx_callee_eax));
+        t2 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)(&self->a_0[413]), &pnx_callee_eax), ((struct o_1026a120_v3 **)pnx_callee_eax));
     }
     t3 = (*out_edx);
     if ((*t2) == 0)
@@ -74,7 +74,7 @@ L_100d611c:;
     edi = (uintptr_t)(*t4);
 L_100d612b:;
     *out_edx = edx;
-    t6 = KzObject_fn_1002c710((uintptr_t)(&self->p_674), (*out_eax), (*out_edx), esi, out_edx);
+    t6 = KzObject_fn_1002c710((uintptr_t)(&self->a_0[413]), (*out_eax), (*out_edx), esi, out_edx);
     t7 = (*out_edx);
     if (t6 != loc_8)
     {
@@ -86,7 +86,7 @@ L_100d612b:;
         edx = t7;
         *out_eax = arg2;
         *out_edx = edx;
-        t8 = (XI_AT(-40) XiSkeletonActor_set_weapon_visible((*out_edx), (uintptr_t)(&self->p_674), esi, 1u, arg2, &pnx_callee_eax, &reg_ecx, out_edx));
+        t8 = XiSkeletonActor_set_weapon_visible((*out_edx), (uintptr_t)(&self->a_0[413]), esi, 1u, arg2, &pnx_callee_eax, &reg_ecx, out_edx);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
@@ -119,4 +119,4 @@ L_100d6169:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_HideWeapon(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) XiSkeletonActor_HideWeapon((struct o_100cf200_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define XiSkeletonActor_HideWeapon(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) XiSkeletonActor_HideWeapon((struct o_100cb390_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

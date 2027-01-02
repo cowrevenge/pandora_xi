@@ -4,7 +4,7 @@
 
 void CMoSchedularTask_Interpret_get_member_helper_i(struct o_1005e2d0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_e) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)param_1->f_e) & 0xffu))));
     return;
 }
 

@@ -2,43 +2,10 @@
 #define XI_TYPED
 #include "SqmdModel_FreeBuffers_10277b90.h"
 #include "SqgxTexture_ClearPaletteUsed_102819e0.h"
-
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_FreeItems */
-#ifdef XI_JUDGE32
-#include "SqmdModel_FreeItems_1027a270.h"
-#ifdef XI_STACK
-#define SqmdModel_FreeItems(sp, a0, a1, a3, ...) ((uintptr_t)(uint32_t)(SqmdModel_FreeItems)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a3)))
-#else
-#define SqmdModel_FreeItems(sp, a0, a1, a3, ...) ((uintptr_t)(uint32_t)(SqmdModel_FreeItems)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t SqmdModel_FreeItems(uintptr_t, uintptr_t, uintptr_t, ...);
-#define SqmdModel_FreeItems(sp, ...) (SqmdModel_FreeItems)(__VA_ARGS__)
-#endif
-/* not converted yet: SqgxTexture_FreeSlot */
-#ifdef XI_JUDGE32
 #include "SqgxTexture_FreeSlot_10281a90.h"
-#ifdef XI_STACK
-#define SqgxTexture_FreeSlot(sp, a0, a1, a3, a4) (SqgxTexture_FreeSlot)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define SqgxTexture_FreeSlot(sp, a0, a1, a3, a4) (SqgxTexture_FreeSlot)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void SqgxTexture_FreeSlot(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqgxTexture_FreeSlot(sp, ...) (SqgxTexture_FreeSlot)(__VA_ARGS__)
-#endif
+#include "SqmdModel_FreeItems_1027a270.h"
+#include "sqMemFree_10276110.h"
+
 void SqmdModel_FreeBuffers(uint32_t pnx_entry, void *self, struct o_10277b90_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -1301,7 +1268,7 @@ void SqmdModel_FreeBuffers(uint32_t pnx_entry, void *self, struct o_10277b90_2 *
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    ((uint32_t)SqmdModel_FreeItems(-20, (uint32_t)(*out_edi), (uint32_t)(*out_esi), (uintptr_t)arg1, (uintptr_t)arg1));
+    (XI_AT(-20) SqmdModel_FreeItems((uint32_t)(*out_edi), (uint32_t)(*out_esi), (uintptr_t)arg1));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (arg1->f_24 != 0)
@@ -1345,7 +1312,7 @@ E_10277bc8:;
         ebx = (uintptr_t)arg1->f_1c[(int32_t)((uint32_t)ebp)];
     E_10277bd5:;
         *out_eax = eax;
-        t3 = (SqgxTexture_FreeSlot(-24, (uintptr_t)((void *)ecx), eax, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+        t3 = ((XI_AT(-24) SqgxTexture_FreeSlot(((void *)ecx), eax, &pnx_callee_eax, out_ecx)), pnx_callee_eax);
         t4 = ((void *)(*out_ecx));
         t5 = (*out_edx);
         eax = t3;
@@ -1396,7 +1363,7 @@ E_10277c56:;
         E_10277c65:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xe6u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xe6u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t12 = (*out_ecx);
             t13 = (*out_edx);
             arg1->f_2c = 0u;
@@ -1410,7 +1377,7 @@ E_10277c56:;
         E_10277c82:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xe7u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xe7u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t14 = (*out_ecx);
             t15 = (*out_edx);
             arg1->f_30 = 0u;
@@ -1465,7 +1432,7 @@ E_10277cae:;
             E_10277cd3:;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xf1u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+                (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xf1u, 0u, &pnx_callee_eax, out_ecx, out_edx));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 arg1->f_50[(int32_t)((uint32_t)ebx)] = 0u;
@@ -1487,7 +1454,7 @@ E_10277cae:;
         E_10277cfb:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xf4u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xf4u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t18 = (*out_ecx);
             t19 = (*out_edx);
             arg1->f_4c = 0u;
@@ -1501,7 +1468,7 @@ E_10277cae:;
         E_10277d18:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xf5u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xf5u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t20 = (*out_ecx);
             t21 = (*out_edx);
             arg1->f_50 = 0;
@@ -1515,7 +1482,7 @@ E_10277cae:;
         E_10277d35:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xf6u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xf6u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t22 = (*out_ecx);
             t23 = (*out_edx);
             arg1->f_54 = 0;
@@ -1549,7 +1516,7 @@ E_10277d60:;
         E_10277d6f:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xfeu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xfeu, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t24 = (*out_ecx);
             t25 = (*out_edx);
             arg1->f_3c = 0u;
@@ -1563,7 +1530,7 @@ E_10277d60:;
         E_10277d8c:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0xffu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xffu, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t26 = (*out_ecx);
             t27 = (*out_edx);
             arg1->f_40 = 0u;
@@ -1596,7 +1563,7 @@ E_10277db2:;
         E_10277dc1:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x107u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x107u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t28 = (*out_ecx);
             t29 = (*out_edx);
             arg1->f_60 = 0;
@@ -1610,7 +1577,7 @@ E_10277db2:;
         E_10277dde:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x108u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x108u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t30 = (*out_ecx);
             t31 = (*out_edx);
             arg1->f_64 = 0;
@@ -1656,7 +1623,7 @@ E_10277e0d:;
             ecx = (uintptr_t)arg1->f_70;
         E_10277e29:;
             *out_ecx = ecx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x111u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x111u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t32 = (*out_ecx);
             t33 = arg1->f_70;
             t33[(int32_t)((uint32_t)ebx)] = 0u;
@@ -1677,7 +1644,7 @@ E_10277e0d:;
         E_10277e51:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x113u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x113u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t34 = (*out_ecx);
             t35 = (*out_edx);
             arg1->f_70 = 0;
@@ -1691,7 +1658,7 @@ E_10277e0d:;
         E_10277e6e:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x114u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x114u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t36 = (*out_ecx);
             t37 = (*out_edx);
             arg1->f_74 = 0u;
@@ -1705,7 +1672,7 @@ E_10277e0d:;
         E_10277e8b:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x115u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x115u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t38 = (*out_ecx);
             t39 = (*out_edx);
             arg1->f_78 = 0u;
@@ -1747,7 +1714,7 @@ E_10277ec5:;
             eax = arg1->f_84[(int32_t)((uint32_t)ebx)];
         E_10277ee4:;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x11eu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x11eu, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t40 = (*out_edx);
             t41 = arg1->f_84;
             t41[(int32_t)((uint32_t)ebx)] = 0u;
@@ -1768,7 +1735,7 @@ E_10277ec5:;
         E_10277f15:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x120u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x120u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t42 = (*out_ecx);
             t43 = (*out_edx);
             arg1->f_84 = 0;
@@ -1782,7 +1749,7 @@ E_10277ec5:;
         E_10277f38:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x121u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x121u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t44 = (*out_ecx);
             t45 = (*out_edx);
             arg1->f_88 = 0u;
@@ -1796,7 +1763,7 @@ E_10277ec5:;
         E_10277f5b:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x122u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x122u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t46 = (*out_ecx);
             t47 = (*out_edx);
             arg1->f_8c = 0u;
@@ -1819,7 +1786,7 @@ E_10277f85:;
         E_10277f97:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x129u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x129u, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t48 = (*out_ecx);
             t49 = (*out_edx);
             arg1->f_98 = 0u;
@@ -1833,7 +1800,7 @@ E_10277f85:;
         E_10277fba:;
             *out_ecx = ecx;
             *out_edx = edx;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x12au, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x12au, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t50 = (*out_ecx);
             t51 = (*out_edx);
             arg1->f_9c = 0u;
@@ -1845,7 +1812,7 @@ E_10277f85:;
         {
             eax = arg1->f_a0;
         E_10277fdd:;
-            ((uint32_t)sqMemFree(-28, eax, (uintptr_t)(&g_103b37ec), 0x12bu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            (XI_AT(-28) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0x12bu, 0u, &pnx_callee_eax, out_ecx, out_edx));
             arg1->f_a0 = 0u;
         }
     }
@@ -1866,7 +1833,7 @@ E_10277c04:;
     E_10277c0b:;
         *out_ecx = ecx;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-32, eax, (uintptr_t)(&g_103b37ec), 0xddu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-32) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xddu, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         arg1->f_1c = 0;
@@ -1880,7 +1847,7 @@ E_10277c21:;
     E_10277c28:;
         *out_ecx = ecx;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-32, eax, (uintptr_t)(&g_103b37ec), 0xdeu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-32) sqMemFree(eax, (uintptr_t)(&g_103b37ec), 0xdeu, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         arg1->f_20 = 0u;
@@ -1898,9 +1865,6 @@ E_10277c47:;
     return;
 }
 
-#undef sqMemFree
-#undef SqmdModel_FreeItems
-#undef SqgxTexture_FreeSlot
 #undef l_10
 #undef l_4
 #undef l_8

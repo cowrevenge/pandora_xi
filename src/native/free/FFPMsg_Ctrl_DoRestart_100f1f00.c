@@ -15,22 +15,22 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_1007eb60_v100 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_1007eb60_v100 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -476,7 +476,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    t24 = gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)eax);
+                    t24 = gcFriendSttsFlgMsgClear((struct o_100aa8b0_0 *)eax);
                     t25 = (*out_ecx);
                     t26 = (*out_edx);
                     eax = t24;
@@ -511,7 +511,7 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                 l_20.f_0 = 0xffffffffu;
                 l_24.f_0 = (uintptr_t)(&l_8);
                 l_8.f_0 = 0u;
-                ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0u;
+                *(&l_8.f_4) = 0u;
                 *out_eax = (uintptr_t)(&l_8);
                 *out_edx = edx;
                 t27 = ((struct o_100f1f00_1 *)self)->f_6;
@@ -556,12 +556,12 @@ uintptr_t FFPMsg_Ctrl_DoRestart(uint32_t pnx_entry, uintptr_t self, uint32_t arg
                     l_1c.f_0 = 0xffffffffu;
                     l_20.f_0 = (uintptr_t)(&l_8);
                     *out_eax = eax;
-                    t30 = (XI_AT(-36) FFPMsg_Ctrl_ScanReadMessage_BG((struct o_100f2690_0 *)self, self, (struct o_100f25f0_2 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi), &pnx_callee_eax));
+                    t30 = (XI_AT(-36) FFPMsg_Ctrl_ScanReadMessage_BG((struct o_100f2690_0 *)self, self, (struct o_10004020_0 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi), &pnx_callee_eax));
                     l_14.f_0 = self;
                     l_18.f_0 = 0u;
                     l_1c.f_0 = 0xffffffffu;
                     l_20.f_0 = (uintptr_t)(&l_8);
-                    t31 = (XI_AT(-36) FFPMsg_Ctrl_ScanSendMessage_BG((struct o_100f2690_0 *)self, self, (struct o_100f25f0_2 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi)));
+                    t31 = (XI_AT(-36) FFPMsg_Ctrl_ScanSendMessage_BG((struct o_100f2690_0 *)self, self, (struct o_10004020_0 *)(&l_8), 0xffffffffu, 0u, (*out_edx), (*out_esi)));
                     eax = t31;
                     loc_c = l_c.f_0;
                     loc_10 = l_10.f_0;

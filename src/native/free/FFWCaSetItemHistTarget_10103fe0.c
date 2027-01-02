@@ -5,7 +5,7 @@
 void FFWCaSetItemHistTarget(struct o_10103fc0_0 *obj, uintptr_t value)
 {
     uint32_t cl;
-    obj->f_2 = (uint16_t)((uint16_t)value);
+    obj->f_2_2 = (uint16_t)((uint16_t)value);
     cl = (uint32_t)((uintptr_t)obj->f_5);
     cl = (cl + 1u) & 0xFFu;
     obj->f_6 = (uint16_t)((uint16_t)0u);

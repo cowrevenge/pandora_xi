@@ -409,8 +409,8 @@ E_102eeb2f:;
     }
 E_102eeb77:;
     ((struct o_102eeab2_2 *)arg1)->f_178 = ecx;
-    ((struct o_1001b4e0_0 *)esi)->f_0 = edi;
-    ((struct o_1001b4e0_0 *)esi)->f_4 = ebx;
+    ((struct o_10119550_v414 *)esi)->f_0 = edi;
+    ((struct o_10119550_v414 *)esi)->f_4 = ebx;
     eax = ((uint32_t)arg1 & 0xffffff00u) | 1u;
     goto L_102eeb84;
     return 0u;

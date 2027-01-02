@@ -13,7 +13,7 @@ void XiEvent_CodeShowHud(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t 
     t2 = (uint32_t)CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t1->f_30, 0u, 0u, 0u);
     t3 = (*out_edx);
     CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)((struct o_10014ad0_v56 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_7fc)))->f_30, 0u, 0u, 0u);
-    g_10487fc9 = (uint8_t)0u;
+    *((uint8_t *)((unsigned char *)&g_10487f58.a_4[27] + 1)) = (uint8_t)0u;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
     return;
 }

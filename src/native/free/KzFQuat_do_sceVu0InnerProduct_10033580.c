@@ -8,27 +8,27 @@ uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     double d4;
@@ -47,7 +47,7 @@ uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, s
     l_20.f_0 = (uintptr_t)arg2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    sceVu0InnerProduct((struct o_1001e6d0_1 *)arg2, (struct o_1001e6d0_1 *)t1, pnx_st, pnx_top, pnx_fcw);
+    sceVu0InnerProduct((struct o_10003890_v392 *)arg2, (struct o_10003890_v392 *)t1, pnx_st, pnx_top, pnx_fcw);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -56,7 +56,7 @@ uintptr_t KzFQuat_do_sceVu0InnerProduct(void *self, struct o_10033580_1 *arg1, s
     l_28.f_0 = (uintptr_t)arg2;
     l_2c.f_0 = (uintptr_t)(&l_10);
     *out_edx = t3;
-    (XI_AT(-48) sceVu0OuterProduct((uintptr_t)(&l_10), (struct o_1001e6d0_1 *)arg2, (struct o_1001e6d0_1 *)t1, (*out_edx), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_edx));
+    (XI_AT(-48) sceVu0OuterProduct((uintptr_t)(&l_10), (struct o_10003890_v392 *)arg2, (struct o_10003890_v392 *)t1, (*out_edx), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_edx));
     t5 = (uint32_t)(*out_edx);
     d6 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)t1->f_c)) + xi_fr(pnx_fcw, ((double)t1->f_8) * ((double)arg2->f_c))) + ((double)l_8.f_0)));
     l_8.f_0 = (float)((float)d6);

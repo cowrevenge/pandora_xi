@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013a910.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013a910 */
+#define XI_TYPED
 #include "CTkItemCtrl_CTkItemCtrl_DestroyMenu_1013a910.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-uint32_t CTkItemCtrl_CTkItemCtrl_DestroyMenu(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t in_ecx)
+uintptr_t CTkItemCtrl_CTkItemCtrl_DestroyMenu(uintptr_t in_eax, uintptr_t *out_edx, struct o_100030c0_v5 *in_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_ecx + 8u));
-    t2 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = in_ecx->f_8;
+    t2 = (XI_AT(-12) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t1, 1u, t1, (*out_edx), &pnx_callee_eax, out_edx));
     eax = t2;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemCtrl_CTkItemCtrl_DestroyMenu(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkItemCtrl_CTkItemCtrl_DestroyMenu((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (struct o_100030c0_v5 *)(uintptr_t)(a3))))

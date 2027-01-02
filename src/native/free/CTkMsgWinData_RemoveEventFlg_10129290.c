@@ -8,18 +8,18 @@ uintptr_t CTkMsgWinData_RemoveEventFlg(struct o_10129290_0 *self, uintptr_t arg1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1012b2d0_v12 *)(uintptr_t)(xi_my + (-8)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_1012b2d0_v11 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_10129290_v20 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_1012b2d0_v12 l_8;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_1012b2d0_v11 l_8;
     struct o_10129290_v20 *l_4;
 #endif
     uintptr_t pnx_callee_edx = 0u;
@@ -51,7 +51,7 @@ uintptr_t CTkMsgWinData_RemoveEventFlg(struct o_10129290_0 *self, uintptr_t arg1
         l_14.f_0 = (uintptr_t)(&l_4);
         l_18.f_0 = (uintptr_t)(&l_8);
         *out_edx = edx;
-        (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)self, (struct o_101284f0_v13 *)(&l_8), (struct o_10004ed0_0 *)(&l_4), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+        (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)self, (struct o_100af180_3 *)(&l_8), (struct o_10004ed0_0 *)(&l_4), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         t3 = (*out_edx);
         if (((int32_t)arg1) > ((int32_t)l_4->f_c))
         {

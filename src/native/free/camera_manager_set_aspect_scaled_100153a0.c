@@ -14,7 +14,7 @@ uintptr_t camera_manager_set_aspect_scaled(float arg_0x4, float arg_0x8, double 
     {
         eax = g_104568fc;
         d1 = xi_fr(pnx_fcw, ((double)arg_0x8) / xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_10329ce4)) * ((double)g_10329d38)));
-        ((struct o_10014cf0_v5 *)eax)->f_2f0 = (float)((float)d1);
+        ((struct o_10001520_v99 *)eax)->f_2f0 = (float)((float)d1);
     }
     return eax;
 }

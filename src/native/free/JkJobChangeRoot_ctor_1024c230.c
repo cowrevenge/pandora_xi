@@ -1,56 +1,86 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024c230.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024c230 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "JkJobChangeRoot_ctor_1024c230.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "LobbyThread_ConstructQueue_1024c950.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t JkJobChangeRoot_ctor(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t JkJobChangeRoot_ctor(struct o_1024c230_0 *self, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    struct o_101e3f50_t3 *t2;
     uint32_t t3;
-    uint32_t t4;
-
+    struct o_101e3f50_t3 *t4;
     *out_edx = in_edx;
-    NetCellFont_ClearWords(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 4u));
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->p_4));
     t1 = (*out_edx);
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xeu), (uint16_t)(0xffffu));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), (uint8_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x1033cca8u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x28u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x30u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x74u), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)(self) + 0x34u;
+    self->f_e = (uint16_t)0xffffu;
+    self->f_8 = 0;
+    self->f_c = (uint8_t)1u;
+    self->f_0 = (void *)c_1033cca8;
+    self->f_14 = 0u;
+    self->f_18 = 0u;
+    self->f_1c = 0u;
+    self->f_20 = 0u;
+    self->f_24 = 0u;
+    self->f_28 = 0u;
+    self->f_2c = 0u;
+    self->f_30 = 0u;
+    *(struct o_10004ed0_0 **)((unsigned char *)self + XI_BY(0x74, 0xe8)) = 0;
+    edi = (uintptr_t)(&self->a_34[0]);
     eax = 0u;
     ecx = 0x10u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    if ((XI_GLOBAL(uint32_t, 0x10669144u)) != 0u) goto L_1024c2a7;
+    while (ecx)
+    {
+        ((uintptr_t *)edi)[0] = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    if ((*((struct o_101450c0_v17 **)&g_10668c78.a_0[0].p_4cc)) != 0)
+    {
+        goto L_1024c2a7;
+    }
     edx = t1;
-    { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); *out_edx = edx; t2 = Allocator_Generic(0x14u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, &reg_ecx, out_edx); }
-    t3 = (*out_edx);
-    if (t2 == 0u) goto L_1024c2a1;
-    eax = t2;
+    {
+        l_c.f_0 = in_edi;
+        l_8.f_0 = in_esi;
+        pnx_callee_eax = (*out_eax);
+        *out_edx = edx;
+        t2 = ((struct o_101e3f50_t3 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x14u), &pnx_callee_eax, &reg_ecx, out_edx)));
+    }
+    t3 = (uint32_t)(*out_edx);
+    if (t2 == 0)
+    {
+        goto L_1024c2a1;
+    }
+    eax = (uintptr_t)t2;
     edx = t3;
-    t4 = (LobbyThread_ConstructQueue(eax, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
-    XI_GLOBAL(uint32_t, 0x10669144u) = (uint32_t)(t4);
-    return (uint32_t)(uintptr_t)(self);
-L_1024c2a1: ;
-    XI_GLOBAL(uint32_t, 0x10669144u) = (uint32_t)(0u);
-L_1024c2a7: ;
-    return (uint32_t)(uintptr_t)(self);
+    t4 = (LobbyThread_ConstructQueue((struct o_1013a930_0 *)((struct o_101e3f50_t3 *)eax), &pnx_callee_eax, &reg_ecx, out_edx), ((struct o_101e3f50_t3 *)pnx_callee_eax));
+    *((struct o_101450c0_v17 **)&g_10668c78.a_0[0].p_4cc) = (struct o_101450c0_v17 *)t4;
+    return (uintptr_t)self;
+L_1024c2a1:;
+    *((struct o_101450c0_v17 **)&g_10668c78.a_0[0].p_4cc) = 0;
+L_1024c2a7:;
+    return (uintptr_t)self;
 }
+
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define JkJobChangeRoot_ctor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) JkJobChangeRoot_ctor((struct o_1024c230_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

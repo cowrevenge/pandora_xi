@@ -12,7 +12,7 @@ uintptr_t player_set_last_target_index(uint32_t arg1)
     else
     {
         eax = g_104dfd98;
-        ((struct o_10014220_v6 *)eax)->f_40daa_2 = (uint16_t)((uint16_t)arg1);
+        ((struct o_10014220_v6 *)eax)->f_40daa = (uint16_t)((uint16_t)arg1);
     }
     return eax;
 }

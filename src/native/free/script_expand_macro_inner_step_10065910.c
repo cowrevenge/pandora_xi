@@ -19,10 +19,10 @@ uintptr_t script_expand_macro_inner_step(struct o_10065910_0 *self, struct o_100
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(script_dump_defines_reset_member_helper((struct o_10039410_0 *)(&self->p_100)), 0u));
+    t1 = (uint32_t)((uint32_t)(script_dump_defines_reset_member_helper((struct o_10039410_0 *)(&self->f_100)), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (script_expand_macro_inner_step_inner_step((struct o_1006bb20_0 *)(&self->p_100), out_eax), (*out_eax));
+    t3 = (script_expand_macro_inner_step_inner_step((struct o_1006bb20_0 *)(&self->f_100), out_eax), (*out_eax));
     t4 = (*out_edx);
     if (t3 == 0)
     {
@@ -72,7 +72,7 @@ L_1006595f:;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t5 = (script_expand_macro_inner_step_inner_step((struct o_1006bb20_0 *)(&self->p_100), out_eax), (*out_eax));
+    t5 = (script_expand_macro_inner_step_inner_step((struct o_1006bb20_0 *)(&self->f_100), out_eax), (*out_eax));
     t6 = (*out_edx);
     if (t5 != 0)
     {

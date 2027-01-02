@@ -6,7 +6,7 @@
 void YmGenerater_fn_1006c0f0(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     uint32_t eax;
     uint32_t edx;

@@ -23,17 +23,17 @@ uintptr_t CTkInputCtrl_fn_10159cc0(uint32_t pnx_entry, struct o_10159cc0_1 *self
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_100277c0_0 *t10;
+    struct o_10020ba0_v534 *t10;
     uintptr_t t11;
-    struct o_10014390_v530 *t13;
+    struct o_10083b40_v242 *t13;
     uintptr_t t14;
     struct o_10159cc0_12 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_10014390_v530 *t6;
-    struct o_10014390_v713 *t7;
-    struct o_10014390_v530 *t9;
+    struct o_10083b40_v242 *t6;
+    struct o_10005a40_v6653 *t7;
+    struct o_10083b40_v242 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -119,19 +119,19 @@ L_10159cf8:;
 E_10159cf8:;
     *out_eax = (uintptr_t)((struct o_10083b40_1 *)edi)->f_0;
     t6 = ((struct o_10083b40_1 *)edi)->f_0;
-    t7 = (struct o_10014390_v713 *)((struct o_10014390_v713 *)(XI_CALL_AT(-8, (uintptr_t)t6->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10083b40_1 *)edi), (uintptr_t)0u, 0u)));
+    t7 = (struct o_10005a40_v6653 *)XI_CALL_AT(-8, (uintptr_t)t6->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10083b40_1 *)edi), (uintptr_t)0u, 0u);
     d8 = xi_fr(pnx_fcw, ((double)arg1->f_0) - ((double)t7->f_0));
     arg1->f_0 = (float)((float)d8);
     *out_edx = (uintptr_t)((struct o_10083b40_1 *)edi)->f_0;
     t9 = ((struct o_10083b40_1 *)edi)->f_0;
-    t10 = (struct o_100277c0_0 *)((struct o_100277c0_0 *)(XI_CALL_AT(-8, (uintptr_t)t9->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10083b40_1 *)edi), (uintptr_t)0u, 0u)));
+    t10 = (struct o_10020ba0_v534 *)XI_CALL_AT(-8, (uintptr_t)t9->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10083b40_1 *)edi), (uintptr_t)0u, 0u);
     t11 = (*out_edx);
     d12 = xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)t10->f_4));
     arg1->f_4 = (float)((float)d12);
     *out_eax = (uintptr_t)((struct o_10083b40_1 *)edi)->f_0;
     t13 = ((struct o_10083b40_1 *)edi)->f_0;
     t14 = XI_CALL_AT(-8, (uintptr_t)t13->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10083b40_1 *)edi), (uintptr_t)0u, 0u);
-    d15 = xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1000be50_v31 *)t14)->f_8));
+    d15 = xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_10036c70_v370 *)t14)->f_8));
     arg1->f_8 = (float)((float)d15);
     *out_esi = in_esi;
     *out_edi = in_edi;

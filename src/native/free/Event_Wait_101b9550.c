@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Event_Wait_101b9550.h"
 
-uintptr_t Event_Wait(struct o_1001b0f0_v31 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t Event_Wait(struct o_1001af60_v5 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t t1;
     uintptr_t t2;
@@ -16,4 +16,4 @@ uintptr_t Event_Wait(struct o_1001b0f0_v31 *self, uint32_t arg1, uintptr_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Event_Wait(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Event_Wait((struct o_1001b0f0_v31 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define Event_Wait(a0, a1, a2, a3) ((uint32_t)(uintptr_t)Event_Wait((struct o_1001af60_v5 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

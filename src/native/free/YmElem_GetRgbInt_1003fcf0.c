@@ -14,7 +14,7 @@ void YmElem_GetRgbInt(struct o_1003fcf0_0 *param_1, uintptr_t param_2, uintptr_t
         if (bVar1 < 7)
         {
             iVar2 = (YmScheduler_fn_1003fce0((uintptr_t)param_1, out_eax), (uint32_t)(*out_eax));
-            uVar3 = ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_35) + ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_34);
+            uVar3 = ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_35_1) + ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_34_1);
             if ((uVar3 & 3) == 0)
             {
                 *out_eax = (uint32_t)(iVar2 + (uVar3 * 2));
@@ -26,12 +26,12 @@ void YmElem_GetRgbInt(struct o_1003fcf0_0 *param_1, uintptr_t param_2, uintptr_t
         if (bVar1 == 7)
         {
             iVar2 = (YmScheduler_fn_1003fce0((uintptr_t)((struct o_1003fcf0_3 *)(*out_ecx)), out_eax), (uint32_t)(*out_eax));
-            if (((struct o_1003fcf0_3 *)(*out_ecx))->f_34 == 0)
+            if (((struct o_1003fcf0_3 *)(*out_ecx))->f_34_1 == 0)
             {
                 *out_eax = iVar2;
                 return;
             }
-            uVar3 = ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_35) + ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_34);
+            uVar3 = ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_35_1) + ((uint32_t)((struct o_1003fcf0_3 *)(*out_ecx))->f_34_1);
             if ((uVar3 & 3) == 0)
             {
                 *out_eax = (uint32_t)(iVar2 + (uVar3 * 2));
@@ -41,7 +41,7 @@ void YmElem_GetRgbInt(struct o_1003fcf0_0 *param_1, uintptr_t param_2, uintptr_t
             return;
         }
     }
-    *out_eax = (uintptr_t)(&param_1->p_40);
+    *out_eax = (uintptr_t)(&param_1->a_34[3]);
     return;
 }
 

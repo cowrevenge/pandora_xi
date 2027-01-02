@@ -52,7 +52,7 @@ L_1008562c:;
     *out_eax = ((struct o_1005f6c0_v27 *)esi)->f_0;
     *out_edx = edx;
     t1 = ((struct o_1005f6c0_v27 *)esi)->f_0;
-    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t1)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u);
+    t2 = XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 == 0)
     {
@@ -65,7 +65,7 @@ L_1008562c:;
         *out_eax = eax;
         *out_edx = ((struct o_1005f6c0_v27 *)esi)->f_0;
         t4 = ((struct o_1005f6c0_v27 *)esi)->f_0;
-        t5 = XI_CALL_AT(-16, (uintptr_t)((struct o_100013c0_v172 *)t4)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u);
+        t5 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t4 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u);
         t6 = (*out_edx);
         t7 = CYyObject_IsKindOf((uintptr_t *)t5, (uintptr_t)(&g_1032b108), t6, &pnx_callee_eax, out_edx);
         t8 = (*out_edx);
@@ -80,10 +80,10 @@ L_1008562c:;
             *out_eax = ((struct o_1005f6c0_v27 *)esi)->f_0;
             *out_edx = edx;
             t9 = ((struct o_1005f6c0_v27 *)esi)->f_0;
-            t10 = (struct o_10085620_v33 *)((struct o_10085620_v33 *)(XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t9)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u)));
+            t10 = (struct o_10085620_v33 *)XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t9 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)esi), (uintptr_t)0u, 0u);
             t11 = (*out_edx);
             *out_edx = t11;
-            t12 = YmGenerater_IsNever((struct o_100539e0_0 *)t10, (*out_edx), out_edx);
+            t12 = YmGenerater_IsNever((struct o_10044ae0_v155 *)t10, (*out_edx), out_edx);
             t13 = (*out_edx);
             if (((uint8_t)t12) == 0u)
             {
@@ -125,7 +125,7 @@ L_1008568c:;
     *out_eax = eax;
     *out_edx = ((struct o_10085620_v57 *)esi)->f_0;
     t16 = ((struct o_10085620_v57 *)esi)->f_0;
-    t17 = XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t16)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u);
+    t17 = XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t16 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u);
     t18 = (*out_edx);
     if (t17 == 0)
     {
@@ -137,7 +137,7 @@ L_1008568c:;
         *out_eax = ((struct o_10085620_v57 *)esi)->f_0;
         *out_edx = edx;
         t19 = ((struct o_10085620_v57 *)esi)->f_0;
-        t20 = XI_CALL_AT(-16, (uintptr_t)((struct o_100013c0_v172 *)t19)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u);
+        t20 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t19 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u);
         t21 = (*out_edx);
         t22 = CYyObject_IsKindOf((uintptr_t *)t20, (uintptr_t)(&g_1032b108), t21, &pnx_callee_eax, out_edx);
         if (((uint8_t)t22) == 0u)
@@ -150,10 +150,10 @@ L_1008568c:;
             *out_eax = eax;
             *out_edx = ((struct o_10085620_v57 *)esi)->f_0;
             t23 = ((struct o_10085620_v57 *)esi)->f_0;
-            t24 = (struct o_10085620_v33 *)((struct o_10085620_v33 *)(XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t23)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u)));
+            t24 = (struct o_10085620_v33 *)XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t23 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10085620_v57 *)esi), (uintptr_t)0u, 0u);
             t25 = (*out_edx);
             *out_edx = t25;
-            t26 = YmGenerater_IsNever((struct o_100539e0_0 *)t24, (*out_edx), out_edx);
+            t26 = YmGenerater_IsNever((struct o_10044ae0_v155 *)t24, (*out_edx), out_edx);
             t27 = (*out_edx);
             if (((uint8_t)t26) == 0u)
             {

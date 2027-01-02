@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10233e30 */
+#define XI_TYPED
 #include "KaListBoxSubA_OnKeyDown_10233e30.h"
 #include "KaListBoxSubA_do_ClearHelpMes_wrapper_10234080.h"
 #include "KaListBoxSubA_menu_guide_01_10233ba0.h"
@@ -7,60 +7,69 @@
 #include "KaListBox_DisableDraw_10221c30.h"
 #include "KaListBox_OnKeyDown_10222150.h"
 
-uint32_t KaListBoxSubA_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t KaListBoxSubA_OnKeyDown(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = self;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    if ((uint32_t)(int16_t)arg1 == 5u) goto L_10233e5e;
-    if ((uint32_t)(int16_t)arg1 == 6u) goto L_10233e53;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((uint32_t)((int16_t)arg1)) == 5u)
+    {
+        goto L_10233e5e;
+    }
+    if (((uint32_t)((int16_t)arg1)) == 6u)
+    {
+        goto L_10233e53;
+    }
     *out_eax = arg2;
     *out_edx = in_edx;
-    t1 = (KaListBox_OnKeyDown(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, arg2, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    t1 = ((XI_AT(-16) KaListBox_OnKeyDown(self, arg1, arg2, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-L_10233e53: ;
-    *out_eax = (uint32_t)(int16_t)arg1 - 6u;
+L_10233e53:;
+    *out_eax = ((uint32_t)((int16_t)arg1)) - 6u;
     *out_edx = in_edx;
-    t3 = (KaListBoxSubA_do_ClearHelpMes_wrapper(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t3 = ((XI_AT(-8) KaListBoxSubA_do_ClearHelpMes_wrapper((struct o_102041d0_v600 *)self, (*out_eax), (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
-L_10233e5e: ;
-    if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x88u)) != 0u)
+L_10233e5e:;
+    if (((struct o_10233e30_0 *)self)->f_88 != 0u)
     {
-        eax = ((uint32_t)(int16_t)arg1 - 5u & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x88u));
+        eax = ((((uint32_t)((int16_t)arg1)) - 5u) & 0xffffff00u) | ((struct o_10233e30_0 *)self)->f_88;
         edx = in_edx;
     }
     else
     {
-        eax = ((uint32_t)(int16_t)arg1 - 5u & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x88u));
-        *out_eax = eax;
+        eax = ((((uint32_t)((int16_t)arg1)) - 5u) & 0xffffff00u) | ((struct o_10233e30_0 *)self)->f_88;
+        *out_eax = (uint32_t)eax;
         *out_edx = in_edx;
-        t5 = (KaListBox_DisableDraw(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t5 = ((XI_AT(-8) KaListBox_DisableDraw((struct o_10221c30_0 *)self, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
         t6 = (*out_edx);
         *out_edx = t6;
-        t7 = KaListBox_DisableDrawScroll(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), (*out_eax), (pnx_sp0_src - 0x8u), &reg_ecx, out_edx);
+        t7 = KaListBox_DisableDrawScroll((struct o_10221c50_0 *)self, (*out_eax), &reg_ecx, out_edx);
         t8 = (*out_edx);
         *out_edx = t8;
-        { pnx_callee_eax = (*out_eax); t9 = (KaListBoxSubA_menu_guide_01(arg2 - 1u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax); }
+        {
+            pnx_callee_eax = (*out_eax);
+            t9 = ((XI_AT(-12) KaListBoxSubA_menu_guide_01((uint32_t)arg2 - 1u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+        }
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -68,3 +77,6 @@ L_10233e5e: ;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBoxSubA_OnKeyDown(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) KaListBoxSubA_OnKeyDown((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d7330 */
 #define XI_TYPED
 #include "PriceYnCallBack_step_gcItemIndex_101d7330.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "PriceYnCallBack_step_gcItemIndex_inner_step_101d72f0.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t PriceYnCallBack_step_gcItemIndex(void *self, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -62,8 +56,6 @@ L_101d735e:;
     return ((uint32_t)t6 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef CTkInspect_fn_100eb490
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define PriceYnCallBack_step_gcItemIndex(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) PriceYnCallBack_step_gcItemIndex((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

@@ -1,37 +1,67 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326ffe.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10326ffe */
+#define XI_TYPED
 #include "std_length_error_dtor_10326ffe.h"
 #include "exception_dtor_10327511.h"
 #include "std_string_Tidy_10255380.h"
 
-void std_length_error_dtor(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void std_length_error_dtor(struct o_10326f48_0 *self, uint32_t in_ebp, uintptr_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0x103285fcu));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10327008u));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)(self)));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)(self)));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x1034b48cu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
-    t2 = std_string_Tidy(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), 1u, 0x10327008u, in_edx, (pnx_sp0_src - 0x20u));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    l_8.f_0 = 0xffffffffu;
+    l_c.f_0 = (uintptr_t)c_103285fc;
+    l_10.f_0 = in_fs_base->f_0;
+    t1 = in_fs_base->f_0;
+    in_fs_base->f_0 = (uintptr_t)(&l_10);
+    l_4.f_0 = in_ebp;
+    l_14.f_0 = 0x10327008u;
+    l_14.f_0 = (uintptr_t)self;
+    l_18.f_0 = in_esi;
+    l_14.f_0 = (uintptr_t)self;
+    self->f_0 = (uintptr_t)c_1034b48c;
+    l_8.f_0 = 0u;
+    l_1c.f_0 = 1u;
+    t2 = (XI_AT(-32) std_string_Tidy((uintptr_t)(&self->a_c[0]), 1u, 0x10327008u, in_edx));
     t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
-    { *out_edx = t3; exception_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, &reg_ecx, out_edx); }
-    t4 = xi_ld32(pnx_sp0 + (-16));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base), (uint32_t)(t4));
+    l_8.f_0 = 0xffffffffu;
+    {
+        *out_edx = t3;
+        (XI_AT(-28) exception_dtor((struct o_100c31f0_0 *)self, (uintptr_t)self, &pnx_callee_eax, &reg_ecx, out_edx));
+    }
+    t4 = l_10.f_0;
+    in_fs_base->f_0 = t4;
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define std_length_error_dtor(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) std_length_error_dtor((struct o_10326f48_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10005a40_v6732 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

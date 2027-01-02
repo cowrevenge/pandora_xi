@@ -12,10 +12,10 @@ uint32_t menu_miss00_fn_1022b260(void)
     ecx = 0x200u;
     while (ecx)
     {
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = eax;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
     return eax;
 }

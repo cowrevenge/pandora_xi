@@ -5,7 +5,7 @@
 
 void CCmdQueue_dtor_eh_unwind_3(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp)
 {
-    CAMEvent_dtor((struct o_10002780_0 *)((struct o_10002760_0 *)(*out_ecx)));
+    CAMEvent_dtor((uintptr_t *)((struct o_10002760_0 *)(*out_ecx)));
     return;
     return;
 }

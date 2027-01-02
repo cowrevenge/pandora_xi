@@ -5,7 +5,7 @@
 #include "CTkObList_ctor_10126350.h"
 #include "Scene_GetTableValue_1025b580.h"
 
-uintptr_t TargetMenu_FillSceneTable(struct o_101201a0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t TargetMenu_FillSceneTable(struct o_1015b720_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebx = 0u;
@@ -77,79 +77,79 @@ uintptr_t TargetMenu_FillSceneTable(struct o_101201a0_0 *self, uintptr_t in_edx,
     t5 = Scene_GetTableValue(0x28u, t4, out_edx);
     t6 = (*out_edx);
     t7 = g_1062180c;
-    t7->f_0 = t5;
+    t7->a_0[0].f_0 = t5;
     *out_ecx = (uintptr_t)t7;
     t8 = Scene_GetTableValue(0x29u, t6, out_edx);
     t9 = (*out_ecx);
     t10 = g_1062180c;
-    t10->f_14 = t8;
+    t10->a_0[1].f_0 = t8;
     t11 = Scene_GetTableValue(0x2bu, (uintptr_t)t10, out_edx);
     t12 = (*out_edx);
     t13 = g_1062180c;
-    t13->f_28 = t11;
+    t13->a_0[2].f_0 = t11;
     *out_ecx = (uintptr_t)t13;
     t14 = Scene_GetTableValue(0x37u, t12, out_edx);
     t15 = (*out_ecx);
     t16 = g_1062180c;
-    t16->f_3c = t14;
+    t16->a_0[3].f_0 = t14;
     t17 = Scene_GetTableValue(0x35u, (uintptr_t)t16, out_edx);
     t18 = (*out_edx);
     t19 = g_1062180c;
-    t19->f_50 = t17;
+    t19->a_0[4].f_0 = t17;
     *out_ecx = (uintptr_t)t19;
     t20 = Scene_GetTableValue(0x36u, t18, out_edx);
     t21 = (*out_ecx);
     t22 = g_1062180c;
-    t22->f_64 = t20;
+    t22->a_0[5].f_0 = t20;
     t23 = Scene_GetTableValue(0x2cu, (uintptr_t)t22, out_edx);
     t24 = (*out_edx);
     t25 = g_1062180c;
-    t25->f_78 = t23;
+    t25->a_0[6].f_0 = t23;
     *out_ecx = (uintptr_t)t25;
     t26 = Scene_GetTableValue(0x2du, t24, out_edx);
     t27 = (*out_ecx);
     t28 = g_1062180c;
-    t28->f_8c = t26;
+    t28->a_0[7].f_0 = t26;
     t29 = Scene_GetTableValue(0x2eu, (uintptr_t)t28, out_edx);
     t30 = (*out_edx);
     t31 = g_1062180c;
-    t31->f_a0 = t29;
+    t31->a_0[8].f_0 = t29;
     *out_ecx = (uintptr_t)t31;
     t32 = Scene_GetTableValue(0x2au, t30, out_edx);
     t33 = (*out_ecx);
     t34 = g_1062180c;
-    t34->f_b4 = t32;
+    t34->a_0[9].f_0 = t32;
     t35 = Scene_GetTableValue(0x30u, (uintptr_t)t34, out_edx);
     t36 = (*out_edx);
     t37 = g_1062180c;
-    t37->f_c8 = t35;
+    t37->a_0[10].f_0 = t35;
     *out_ecx = (uintptr_t)t37;
     t38 = Scene_GetTableValue(0x2fu, t36, out_edx);
     t39 = (*out_ecx);
     t40 = g_1062180c;
-    t40->f_dc = t38;
+    t40->a_0[11].f_0 = t38;
     t41 = Scene_GetTableValue(0x3cu, (uintptr_t)t40, out_edx);
     t42 = (*out_edx);
     t43 = g_1062180c;
-    t43->f_f0 = t41;
+    t43->a_0[12].f_0 = t41;
     *out_ecx = (uintptr_t)t43;
     t44 = Scene_GetTableValue(0x31u, t42, out_edx);
     t45 = (*out_ecx);
     t46 = g_1062180c;
-    t46->f_104 = t44;
+    t46->a_0[13].f_0 = t44;
     t47 = Scene_GetTableValue(0x34u, (uintptr_t)t46, out_edx);
     t48 = (*out_edx);
     t49 = g_1062180c;
-    t49->f_118 = t47;
+    t49->a_0[14].f_0 = t47;
     *out_ecx = (uintptr_t)t49;
     t50 = Scene_GetTableValue(0x33u, t48, out_edx);
     t51 = (*out_ecx);
     t52 = g_1062180c;
-    t52->f_12c = t50;
+    t52->a_0[15].f_0 = t50;
     t53 = Scene_GetTableValue(0x32u, (uintptr_t)t52, out_edx);
     t54 = (*out_edx);
     t55 = g_1062180c;
-    t55->f_140 = t53;
+    t55->a_0[16].f_0 = t53;
     t56 = Scene_GetTableValue(0x27u, t54, out_edx);
     g_1062180c->f_154 = t56;
     return (uintptr_t)self;
@@ -157,4 +157,4 @@ uintptr_t TargetMenu_FillSceneTable(struct o_101201a0_0 *self, uintptr_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_FillSceneTable(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) TargetMenu_FillSceneTable((struct o_101201a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define TargetMenu_FillSceneTable(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) TargetMenu_FillSceneTable((struct o_1015b720_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

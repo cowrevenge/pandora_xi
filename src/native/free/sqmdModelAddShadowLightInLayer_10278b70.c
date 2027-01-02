@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "sqmdModelAddShadowLightInLayer_10278b70.h"
 #include "sqmdModelValidate_10277a70.h"
+#include "sqsnSceneAddShadowLight_1028f370.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -15,27 +16,15 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqsnSceneAddShadowLight */
-#ifdef XI_JUDGE32
-#include "sqsnSceneAddShadowLight_1028f370.h"
-#ifdef XI_STACK
-#define sqsnSceneAddShadowLight(sp, a0, a1, a2, a4, a5, a6) (sqsnSceneAddShadowLight)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define sqsnSceneAddShadowLight(sp, a0, a1, a2, a4, a5, a6) (sqsnSceneAddShadowLight)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void sqsnSceneAddShadowLight(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqsnSceneAddShadowLight(sp, ...) (sqsnSceneAddShadowLight)(__VA_ARGS__)
-#endif
-void sqmdModelAddShadowLightInLayer(void *self, uint32_t arg4, uint32_t arg5, struct o_102789b0_2 *arg1, struct o_102789b0_3 *arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdModelAddShadowLightInLayer(void *self, uintptr_t arg4, uint32_t arg5, struct o_102789b0_2 *arg1, struct o_102789b0_3 *arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -98,7 +87,7 @@ L_10278bac:;
         {
             eax = t7;
             ecx = (uint32_t)(((int32_t)t7) >> 0x10u);
-            (sqsnSceneAddShadowLight(-32, (uintptr_t)arg2, eax, arg4, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+            ((XI_AT(-32) sqsnSceneAddShadowLight(arg2, eax, arg4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
     L_10278bfd:;
         if (((int32_t)(edi + 1u)) < ((int32_t)arg1->f_a4))
@@ -112,9 +101,8 @@ L_10278bac:;
 }
 
 #undef sq_debug_printf
-#undef sqsnSceneAddShadowLight
 #undef l_10
 #undef l_18
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdModelAddShadowLightInLayer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) sqmdModelAddShadowLightInLayer((void *)(uintptr_t)(a0), (a1), (a2), (struct o_102789b0_2 *)(uintptr_t)(a3), (struct o_102789b0_3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define sqmdModelAddShadowLightInLayer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) sqmdModelAddShadowLightInLayer((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_102789b0_2 *)(uintptr_t)(a3), (struct o_102789b0_3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

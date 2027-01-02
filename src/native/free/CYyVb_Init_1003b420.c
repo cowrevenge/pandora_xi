@@ -4,7 +4,7 @@
 
 uintptr_t CYyVb_Init(struct o_1003b420_0 *param_1)
 {
-    param_1->f_0 = (struct o_n17859 *)c_1032aae0;
+    param_1->f_0 = (uintptr_t)c_1032aae0;
     param_1->f_8 = 0u;
     return (uintptr_t)param_1;
 }

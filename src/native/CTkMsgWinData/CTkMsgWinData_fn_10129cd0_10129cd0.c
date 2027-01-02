@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "CTkMsgWinData_fn_10129cd0_10129cd0.h"
 
-struct o_10004eb0_0 *CTkMsgWinData_fn_10129cd0(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+struct x_XiDateTime *CTkMsgWinData_fn_10129cd0(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    if (((uint16_t)g_1036e888.a_0[0].f_0) == 0u)
+    if (((uint16_t)g_1036e888.a_0[0].tick_count) == 0u)
     {
         edx = in_edx;
         goto L_10129cf4;
     }
-    eax = g_1036e888.a_0[0].f_0;
+    eax = g_1036e888.a_0[0].tick_count;
     ecx = 0u;
 L_10129ce1:;
     if (((uint16_t)eax) == ((uint16_t)arg1))

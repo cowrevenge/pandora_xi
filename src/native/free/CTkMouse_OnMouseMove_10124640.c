@@ -12,7 +12,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void CTkMouse_OnMouseMove(struct o_10124640_0 *self, struct o_10124640_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkMouse_OnMouseMove(struct o_10124640_0 *self, struct o_100ad950_2 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,7 +31,7 @@ void CTkMouse_OnMouseMove(struct o_10124640_0 *self, struct o_10124640_1 *arg1, 
     uint32_t t14;
     uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
@@ -44,7 +44,7 @@ void CTkMouse_OnMouseMove(struct o_10124640_0 *self, struct o_10124640_1 *arg1, 
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     self->f_50 = (uint16_t)((uint16_t)arg2);
     *out_edx = in_edx;
     {
@@ -64,7 +64,7 @@ void CTkMouse_OnMouseMove(struct o_10124640_0 *self, struct o_10124640_1 *arg1, 
         eax = t1;
         ecx = t2;
         edx = t3;
-        if (arg1->f_0 != 0u)
+        if (arg1->f_0 != 0)
         {
             goto L_1012466b;
         }
@@ -150,4 +150,4 @@ L_1012468c:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMouse_OnMouseMove(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) CTkMouse_OnMouseMove((struct o_10124640_0 *)(uintptr_t)(a0), (struct o_10124640_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CTkMouse_OnMouseMove(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) CTkMouse_OnMouseMove((struct o_10124640_0 *)(uintptr_t)(a0), (struct o_100ad950_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

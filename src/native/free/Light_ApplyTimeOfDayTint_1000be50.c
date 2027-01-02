@@ -7,21 +7,21 @@ uint32_t Light_ApplyTimeOfDayTint(uint32_t pnx_entry, struct o_1000be50_1 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     double d2;
     double d3;
@@ -108,7 +108,7 @@ E_1000be60:;
     l_18.f_0 = (uintptr_t)(&l_8);
     l_1c.f_0 = (uintptr_t)(&l_c);
     *out_eax = (uintptr_t)(&l_c);
-    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->p_1f4), &l_8, &l_4, (uintptr_t)(&l_c), pnx_st, pnx_top, pnx_fcw);
+    t1 = GammaRamp_GetChannelSamples((struct o_10017100_0 *)(&self->a_1f4[0]), &l_8, &l_4, (uintptr_t)(&l_c), pnx_st, pnx_top, pnx_fcw);
     eax = t1;
 E_1000be7a:;
     d2 = (double)((struct o_1000be50_4 *)arg_0x4)->f_4;
@@ -168,7 +168,7 @@ E_1000bef7:;
     {
         eax = xi_fsw(x0, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     E_1000bf06:;
-        ((struct o_100030c0_v5 *)ecx)->f_8 = 0x3f800000u;
+        ((struct o_1000be50_v55 *)ecx)->f_8 = 0x3f800000u;
     }
 E_1000bf09:;
     if ((xi_fsw(loc_10_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u) != 0u)
@@ -179,7 +179,7 @@ E_1000bf09:;
     {
         eax = xi_fsw(loc_10_f, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     E_1000bf1c:;
-        ((struct o_100057d0_v234 *)ecx)->f_c = 0x3f800000u;
+        ((struct o_1000be50_v59 *)ecx)->f_c = 0x3f800000u;
     }
 E_1000bf1f:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;

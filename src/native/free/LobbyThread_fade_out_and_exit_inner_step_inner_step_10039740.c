@@ -4,9 +4,9 @@
 
 void LobbyThread_fade_out_and_exit_inner_step_inner_step(struct o_10039740_0 *param_1)
 {
-    if ((param_1->f_8 != 0) && (param_1->f_5 == '\x01'))
+    if ((param_1->f_8 != 0) && (param_1->f_5_1 == '\x01'))
     {
-        param_1->f_5 = (uint8_t)0;
+        param_1->f_5_1 = (uint8_t)0;
     }
     return;
 }

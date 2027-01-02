@@ -10,7 +10,7 @@ void FsConfig_fn_101958c0(uintptr_t param_1, uintptr_t *out_eax)
     _Bool bVar4;
     iVar1 = 9;
     bVar4 = 1;
-    pcVar2 = (uintptr_t)((struct x_menu_conf1 *)param_1);
+    pcVar2 = (uintptr_t)((struct o_100fee40_2 *)param_1);
     pcVar3 = (uintptr_t)(&g_1037997c);
     do
     {

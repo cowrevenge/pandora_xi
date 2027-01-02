@@ -1,32 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dbdb0 */
 #define XI_TYPED
 #include "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter_101dbdb0.h"
+#include "CTkEquip_IsEquipment_10131f10.h"
+#include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
 #include "YkMyroom_fn_100f1080_100f1080.h"
 
-/* not converted yet: CTkEquip_IsEquipment */
-#ifdef XI_JUDGE32
-#include "CTkEquip_IsEquipment_10131f10.h"
-#ifdef XI_STACK
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkInspect_CTkInspect_do_GetSlotForEntry */
-#ifdef XI_JUDGE32
-#include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
-#ifdef XI_STACK
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CTkInspect_CTkInspect_do_GetSlotForEntry)((a0), (struct CTkInspect *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CTkInspect_CTkInspect_do_GetSlotForEntry)((a0), (struct CTkInspect *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t CTkInspect_CTkInspect_do_GetSlotForEntry(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, ...) (CTkInspect_CTkInspect_do_GetSlotForEntry)(__VA_ARGS__)
-#endif
 uint32_t YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter(struct o_101dbdb0_0 *self, struct o_101dbdb0_1 *arg1, struct o_101dbdb0_2 *arg2, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -113,7 +91,7 @@ L_101dbdd3:;
     return 0;
 L_101dbdea:;
     t2 = ((uint32_t)in_edx & 0xffffff00u) | arg1->f_2;
-    t3 = ((uint32_t)CTkEquip_IsEquipment(-20, g_105781a8, t2, eax, in_ebx, t2, &pnx_callee_ebx, out_ecx, out_edx));
+    t3 = (uint32_t)CTkEquip_IsEquipment(g_105781a8, t2, eax, in_ebx, t2, &pnx_callee_ebx, out_ecx, out_edx);
     t4 = (*out_edx);
     if (((uint8_t)t3) == 0u)
     {
@@ -132,7 +110,7 @@ L_101dbe08:;
     t5 = (((uint32_t)eax) & 0xffffff00u) | arg1->f_2;
     *out_edx = edx;
     t6 = g_105781b8;
-    t7 = ((uint32_t)CTkInspect_CTkInspect_do_GetSlotForEntry(-24, 0x0u, t6, t5, 0xffffffffu, 1u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, in_edi, esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t7 = (XI_AT(-24) CTkInspect_CTkInspect_do_GetSlotForEntry(0u, (void *)t6, t5, 0xffffffffu, 1u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, (struct o_10005a40_v6162 *)in_edi, (struct o_101334c0_13 *)esi, 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (((uint8_t)t7) == 0u)
@@ -148,7 +126,7 @@ L_101dbe08:;
 L_101dbe31:;
     t10 = ((uint32_t)ecx & 0xffffff00u) | arg1->f_2;
     *out_edx = edx;
-    t11 = ((uint32_t)CTkInspect_CTkInspect_do_GetSlotForEntry(-24, 0x0u, g_105781b8, t10, 0xffffffffu, 9u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, in_edi, esi, 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = (XI_AT(-24) CTkInspect_CTkInspect_do_GetSlotForEntry(0u, (void *)g_105781b8, t10, 0xffffffffu, 9u, in_ebp, in_ebx, in_edi, (*out_edx), esi, in_ebp, in_ebx, (struct o_10005a40_v6162 *)in_edi, (struct o_101334c0_13 *)esi, 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_edx);
     if (((uint8_t)t11) == 0u)
     {
@@ -202,9 +180,6 @@ L_101dbea1:;
     return 0x80808080u;
     return (uint32_t)eax;
 }
-
-#undef CTkEquip_IsEquipment
-#undef CTkInspect_CTkInspect_do_GetSlotForEntry
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_DispFilter((struct o_101dbdb0_0 *)(uintptr_t)(a0), (struct o_101dbdb0_1 *)(uintptr_t)(a1), (struct o_101dbdb0_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

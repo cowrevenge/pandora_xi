@@ -4,45 +4,12 @@
 #include "FFWCaInitQueryGroupInfo_10103f60.h"
 #include "FFWCaSetAllianceID_10107650.h"
 #include "FFWCaSetPartyID_10107640.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 
-/* not converted yet: TargetMenu_SetText */
-#ifdef XI_JUDGE32
-#include "TargetMenu_SetText_10150ce0.h"
-#ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: YkWndSearchList_OpenSearch */
-#ifdef XI_JUDGE32
-#include "YkWndSearchList_OpenSearch_1020a9d0.h"
-#ifdef XI_STACK
-#define YkWndSearchList_OpenSearch(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(YkWndSearchList_OpenSearch)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define YkWndSearchList_OpenSearch(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(YkWndSearchList_OpenSearch)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t YkWndSearchList_OpenSearch(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndSearchList_OpenSearch(sp, ...) (YkWndSearchList_OpenSearch)(__VA_ARGS__)
-#endif
-uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -165,7 +132,7 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t4 = FFWCaInitQueryGroupInfo((struct o_10030c20_0 *)esi);
+            t4 = FFWCaInitQueryGroupInfo((struct o_10103f60_0 *)esi);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if (((uint8_t)arg1) != 5u)
@@ -175,7 +142,7 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
             E_10204d03:;
                 *out_eax = eax;
                 *out_edx = edx;
-                t9 = FFWCaSetPartyID((struct o_10004ed0_0 *)((struct o_10004eb0_0 *)esi), arg2);
+                t9 = FFWCaSetPartyID((struct o_10004ed0_0 *)((struct x_XiDateTime *)esi), arg2);
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;
@@ -189,7 +156,7 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
                 *out_edx = edx;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t7 = (FFWCaSetAllianceID((struct o_1001b0f0_v31 *)((struct o_100141c0_0 *)esi), arg2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+                    t7 = (FFWCaSetAllianceID((struct o_1002c7e0_v5 *)((struct o_1002c800_v1 *)esi), arg2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
                 }
                 t8 = (*out_edx);
                 eax = t7;
@@ -198,14 +165,14 @@ uintptr_t YkWndParty_InfoCallBack(uint32_t pnx_entry, void *self, uint32_t arg1,
         E_10204d0e:;
             *out_edx = edx;
             t11 = g_10664494;
-            t12 = YkWndSearchList_OpenSearch(-32, 0x0u, t11, 0u, 0u, 0u, 3u, esi, 0u, in_df, eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t12 = (XI_AT(-32) YkWndSearchList_OpenSearch(0u, t11, 0u, 0u, 0u, 3u, esi, 0u, in_df, eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t13 = (uintptr_t)((void *)(*out_ecx));
             t14 = (*out_edx);
             *out_edx = t14;
-            t15 = StringPageDestroyAll(-20, (uintptr_t)((void *)(*out_ecx)), 0x13u, (*out_edx), 0xdu, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
+            t15 = StringPageDestroyAll(((void *)(*out_ecx)), 0x13u, (*out_edx), 0xdu, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
             t16 = (*out_edx);
             *out_edx = t16;
-            t17 = ((uint32_t)TargetMenu_SetText(-16, g_1057847c, t15, 2u, (*out_eax), (*out_edx), (*out_esi), out_edx));
+            t17 = (uint32_t)(XI_AT(-16) TargetMenu_SetText((struct o_10150cd0_0 *)g_1057847c, t15, 2u, (*out_eax), (*out_edx), (*out_esi), out_edx));
             t18 = (*out_edx);
             eax = t17;
             edx = t18;
@@ -217,10 +184,7 @@ E_10204d41:;
     return eax;
 }
 
-#undef TargetMenu_SetText
-#undef StringPageDestroyAll
-#undef YkWndSearchList_OpenSearch
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndParty_InfoCallBack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a11) YkWndParty_InfoCallBack(((a0) == 0x10204cdau ? 1u : (a0) == 0x10204ce5u ? 2u : (a0) == 0x10204cf6u ? 3u : (a0) == 0x10204d03u ? 4u : (a0) == 0x10204d0eu ? 5u : (a0) == 0x10204d41u ? 6u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define YkWndParty_InfoCallBack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a11) YkWndParty_InfoCallBack(((a0) == 0x10204cdau ? 1u : (a0) == 0x10204ce5u ? 2u : (a0) == 0x10204cf6u ? 3u : (a0) == 0x10204d03u ? 4u : (a0) == 0x10204d0eu ? 5u : (a0) == 0x10204d41u ? 6u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

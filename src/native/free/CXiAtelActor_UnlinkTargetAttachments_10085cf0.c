@@ -3,7 +3,7 @@
 #include "CXiAtelActor_UnlinkTargetAttachments_10085cf0.h"
 #include "YmAttachments_YmAttachments_OnDeleteTarget_1003b780.h"
 
-uintptr_t CXiAtelActor_UnlinkTargetAttachments(uint32_t pnx_entry, struct o_10085cf0_1 *self, struct o_10085cf0_2 *arg1, struct o_10085cf0_3 *in_eax, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CXiAtelActor_UnlinkTargetAttachments(uint32_t pnx_entry, struct o_10085cf0_1 *self, struct o_10085cf0_2 *arg1, uint32_t in_eax, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -11,63 +11,63 @@ uintptr_t CXiAtelActor_UnlinkTargetAttachments(uint32_t pnx_entry, struct o_1008
 #else
     struct o_100013c0_t3 l_4;
 #endif
-    uintptr_t reg_eax = (uintptr_t)in_eax;
+    uint32_t reg_eax = in_eax;
     uintptr_t eax;
     uintptr_t edx;
-    uintptr_t t1;
-    struct o_10085cf0_v41 *t2;
+    uint32_t t1;
+    uintptr_t t2;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)in_eax;
+            eax = in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085cf9;
         case 2:
-            eax = (uintptr_t)in_eax;
+            eax = in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d02;
         case 3:
-            eax = (uintptr_t)in_eax;
+            eax = in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d06;
         case 4:
-            eax = (uintptr_t)in_eax;
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            eax = in_eax;
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d0f;
         case 5:
-            eax = (uintptr_t)in_eax;
+            eax = in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d13;
         case 6:
-            eax = (uintptr_t)in_eax;
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            eax = in_eax;
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d17;
         case 7:
-            eax = (uintptr_t)in_eax;
+            eax = in_eax;
             self = ((struct o_10085cf0_1 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d31;
         case 8:
-            eax = (uintptr_t)in_eax;
-            edx = (uintptr_t)((struct o_10085cf0_7 *)(*out_edx));
+            eax = in_eax;
+            edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10085d47;
@@ -83,7 +83,7 @@ E_10085cf9:;
     {
         goto L_10085d47;
     }
-    eax = (uintptr_t)self->f_6c;
+    eax = self->f_6c;
     edx = 0u;
 L_10085d02:;
 E_10085d02:;
@@ -92,10 +92,10 @@ E_10085d02:;
         goto L_10085d13;
     }
 E_10085d06:;
-    if (((struct o_10085cf0_3 *)eax)->f_30 != 0)
+    if (((struct o_1001ad00_v432 *)eax)->f_30 != 0u)
     {
-        edx = (uintptr_t)((struct o_10085cf0_3 *)eax);
-        eax = (uintptr_t)((struct o_10085cf0_3 *)eax)->f_30;
+        edx = (uintptr_t)((struct o_1001ad00_v432 *)eax);
+        eax = ((struct o_1001ad00_v432 *)eax)->f_30;
         goto L_10085d02;
     }
 E_10085d0f:;
@@ -108,18 +108,18 @@ E_10085d13:;
         goto L_10085d31;
     }
 E_10085d17:;
-    t1 = ((struct o_10085cf0_v31 *)eax)->f_30;
-    ((struct o_10085cf0_v31 *)edx)->f_30 = t1;
+    t1 = ((struct o_1001ad00_v432 *)eax)->f_30;
+    ((struct o_1001ad00_v432 *)edx)->f_30 = t1;
     arg1->f_30 = 0u;
-    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx));
+    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (*out_edx), out_edx));
     *out_esi = in_esi;
     return reg_eax;
 L_10085d31:;
 E_10085d31:;
-    t2 = ((struct o_10085cf0_v40 *)eax)->f_30;
-    self->f_6c = (struct o_n17757 *)t2;
+    t2 = ((struct o_1001ad00_v432 *)eax)->f_30;
+    self->f_6c = t2;
     arg1->f_30 = 0u;
-    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (uintptr_t)((struct o_10085cf0_7 *)(*out_edx)), out_edx));
+    (XI_AT(-12) YmAttachments_YmAttachments_OnDeleteTarget((struct o_1003b780_0 *)arg1, 0u, (*out_edx), out_edx));
 L_10085d47:;
 E_10085d47:;
     *out_esi = in_esi;
@@ -129,4 +129,4 @@ E_10085d47:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiAtelActor_UnlinkTargetAttachments(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CXiAtelActor_UnlinkTargetAttachments(((a0) == 0x10085cf9u ? 1u : (a0) == 0x10085d02u ? 2u : (a0) == 0x10085d06u ? 3u : (a0) == 0x10085d0fu ? 4u : (a0) == 0x10085d13u ? 5u : (a0) == 0x10085d17u ? 6u : (a0) == 0x10085d31u ? 7u : (a0) == 0x10085d47u ? 8u : 0u), (struct o_10085cf0_1 *)(uintptr_t)(a1), (struct o_10085cf0_2 *)(uintptr_t)(a2), (struct o_10085cf0_3 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define CXiAtelActor_UnlinkTargetAttachments(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CXiAtelActor_UnlinkTargetAttachments(((a0) == 0x10085cf9u ? 1u : (a0) == 0x10085d02u ? 2u : (a0) == 0x10085d06u ? 3u : (a0) == 0x10085d0fu ? 4u : (a0) == 0x10085d13u ? 5u : (a0) == 0x10085d17u ? 6u : (a0) == 0x10085d31u ? 7u : (a0) == 0x10085d47u ? 8u : 0u), (struct o_10085cf0_1 *)(uintptr_t)(a1), (struct o_10085cf0_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

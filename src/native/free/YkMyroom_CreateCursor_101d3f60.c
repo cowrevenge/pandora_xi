@@ -6,12 +6,12 @@
 void YkMyroom_CreateCursor(struct o_101d3f60_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_n18462 **eax;
+    struct o_n22417 **eax;
     uint32_t ecx;
     uint32_t edx;
     uintptr_t esi;
-    struct o_n18462 **t1;
-    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n18462 **)pnx_callee_eax));
+    struct o_n22417 **t1;
+    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n22417 **)pnx_callee_eax));
     if ((*t1)->f_0 == 0u)
     {
         edx = 0u;

@@ -4,7 +4,7 @@
 
 void XiAtelBuff_XiAtelBuff_read_members_for_ObjectNew(struct o_1009aca0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_1db != '\0')) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_1db_1 != '\0')) & 0xffu))));
     return;
 }
 

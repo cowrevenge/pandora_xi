@@ -16,8 +16,8 @@ uintptr_t FsCandidateMenu_init_items(struct o_101b4710_0 *self, uintptr_t in_df,
     edi = 0x3cu;
 L_101b471c:;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_101b4710_v2 *)edx);
-    t1 = (FsCandidateItem_ctor((struct o_101b45e0_0 *)((struct o_101b4710_v2 *)edx)), 0u);
+    *out_edx = edx;
+    t1 = (FsCandidateItem_ctor((struct o_101b45e0_0 *)edx), 0u);
     t2 = (*out_edx);
     if (((uint32_t)edi) != 1u)
     {
@@ -33,11 +33,11 @@ L_101b471c:;
     ecx = 0x780u;
     while (ecx)
     {
-        ((struct o_10078260_v172 *)edi)->f_0_4 = (uint32_t)eax;
+        ((struct o_10008020_v134 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10078260_v172 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    ((struct o_10008020_v134 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     self->f_21cc = 0u;
     self->f_21e0 = (uint8_t)0u;

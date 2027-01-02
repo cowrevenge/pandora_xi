@@ -1,18 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10035330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "Skel_MarkChain_10035330.h"
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10035330 */
+#define XI_TYPED
 #include "Skel_MarkChain_10035330.h"
 
-void Skel_MarkChain(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
+void Skel_MarkChain(struct o_10035330_0 *self, struct o_10035330_1 *arg1, uint32_t arg2, uintptr_t arg3)
 {
-    uint32_t eax;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + arg3 * 0x1eu + 0x34u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-    xi_st8(XI_PTR(unsigned char *, t1 + t2), (uint8_t)(0x80u));
+    uintptr_t eax;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = arg1->a_34[(int32_t)((uint32_t)arg3)].f_0;
+    t2 = self->f_14;
+    *(uint8_t *)(t1 + t2) = (uint8_t)0x80u;
     if (t1 == arg3)
     {
         esi = t1;
@@ -21,8 +19,11 @@ void Skel_MarkChain(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t 
     {
         eax = t2;
         esi = t1;
-        Skel_MarkChain(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, arg2, esi, (pnx_sp0_src - 0x1cu));
+        Skel_MarkChain(self, arg1, arg2, esi);
     }
-    xi_st8(XI_PTR(unsigned char *, 0x10462438u + esi), (uint8_t)(0x80u));
+    g_10462438[(int32_t)((uint32_t)esi)] = (uint8_t)0x80u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Skel_MarkChain(a0, a1, a2, a3, a4) Skel_MarkChain((struct o_10035330_0 *)(uintptr_t)(a0), (struct o_10035330_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

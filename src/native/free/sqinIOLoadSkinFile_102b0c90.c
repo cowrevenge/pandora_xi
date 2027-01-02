@@ -2,8 +2,10 @@
 #define XI_TYPED
 #include "sqinIOLoadSkinFile_102b0c90.h"
 #include "fn_10311f70_10311f70.h"
+#include "mdlview_printf_to_output_10291220.h"
 #include "sqIOReadItems_10292420.h"
 #include "sqSQOReadHeader_1029cb00.h"
+#include "sqinIOLoadSkinFile_step_sqIOReadItems_102b19d0.h"
 #include "sqinIOReadSkinBinary_102b1710.h"
 #include "sqinSkinNew_1029a000.h"
 
@@ -19,57 +21,33 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
-/* not converted yet: sqinIOLoadSkinFile_step_sqIOReadItems */
-#ifdef XI_JUDGE32
-#include "sqinIOLoadSkinFile_step_sqIOReadItems_102b19d0.h"
-#ifdef XI_STACK
-#define sqinIOLoadSkinFile_step_sqIOReadItems(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(sqinIOLoadSkinFile_step_sqIOReadItems)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define sqinIOLoadSkinFile_step_sqIOReadItems(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(sqinIOLoadSkinFile_step_sqIOReadItems)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t sqinIOLoadSkinFile_step_sqIOReadItems(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqinIOLoadSkinFile_step_sqIOReadItems(sp, ...) (sqinIOLoadSkinFile_step_sqIOReadItems)(__VA_ARGS__)
-#endif
-uintptr_t sqinIOLoadSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, struct o_1027b630_v4 *machine_ebx, uintptr_t machine_edi, struct o_102b0c90_16 *machine_esi, struct o_1027b630_v4 *arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqinIOLoadSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, struct o_10289010_v1382 *machine_ebx, uintptr_t machine_edi, void *machine_esi, struct o_10289010_v1382 *arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6146 l_24;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -83,7 +61,7 @@ uintptr_t sqinIOLoadSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg2, uin
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_102b0c90_16 *t1;
+    void *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -368,37 +346,37 @@ E_102b0c98:;
     return eax;
 L_102b0c99:;
 E_102b0c99:;
-    arg_0x4 = ((struct o_1027b630_v4 *)eax);
+    arg_0x4 = ((struct o_10289010_v1382 *)eax);
 E_102b0cc0:;
     l_c.f_0 = in_ebx;
     l_10.f_0 = in_esi;
     l_14.f_0 = in_edi;
     l_18.f_0 = (uintptr_t)(&g_1036bf68);
-    l_1c = arg2;
+    l_1c.f_0 = arg2;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = ((struct o_102b0c90_16 *)mdlview_printf_to_output(-32, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1036bf68), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
+    t1 = ((void *)(XI_AT(-32) mdlview_printf_to_output(0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1036bf68), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi)));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = (uintptr_t)t1;
     ecx = (uintptr_t)t2;
     edx = t3;
 E_102b0cd7:;
-    if (((struct o_102b0c90_16 *)eax) != 0)
+    if (((void *)eax) != 0)
     {
-        esi = (uintptr_t)((struct o_102b0c90_16 *)eax);
+        esi = (uintptr_t)((void *)eax);
         goto L_102b0d08;
     }
 E_102b0ce0:;
     l_18.f_0 = 0x60u;
-    l_1c = (uintptr_t)(&g_103bf904);
-    l_20 = (uintptr_t)(&g_103b379c);
+    l_1c.f_0 = (uintptr_t)(&g_103bf904);
+    l_20.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = arg2;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_1c = (uintptr_t)(&g_103bf904);
+        l_1c.f_0 = (uintptr_t)(&g_103bf904);
         t4 = sq_debug_printf(-36, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t5 = (*out_ecx);
@@ -407,11 +385,11 @@ E_102b0ce0:;
     ecx = t5;
     edx = t6;
 E_102b0cf1:;
-    l_24 = arg2;
+    l_24.f_0 = arg2;
     l_28.f_0 = (uintptr_t)(&g_103bf8a0);
     *out_ebx = arg2;
     {
-        l_24 = arg2;
+        l_24.f_0 = arg2;
         sq_debug_printf(-44, (uintptr_t)(&g_103bf8a0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf8a0));
     }
 E_102b0cfc:;
@@ -429,14 +407,14 @@ E_102b0d08:;
     ebx = (uintptr_t)arg_0x4;
 E_102b0d10:;
     l_18.f_0 = 0x64u;
-    l_1c = (uintptr_t)(&g_103bf904);
-    l_20 = (uintptr_t)(&g_103b379c);
+    l_1c.f_0 = (uintptr_t)(&g_103bf904);
+    l_20.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_1c = (uintptr_t)(&g_103bf904);
+        l_1c.f_0 = (uintptr_t)(&g_103bf904);
         t7 = sq_debug_printf(-36, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t8 = (*out_ecx);
@@ -445,10 +423,10 @@ E_102b0d10:;
     ecx = t8;
     edx = t9;
 E_102b0d21:;
-    l_24 = (uintptr_t)(&g_103bf8f4);
+    l_24.f_0 = (uintptr_t)(&g_103bf8f4);
     *out_ebx = ebx;
     {
-        l_20 = (uintptr_t)(&g_103b379c);
+        l_20.f_0 = (uintptr_t)(&g_103b379c);
         sq_debug_printf(-40, (uintptr_t)(&g_103bf8f4), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf8f4));
     }
 E_102b0d2b:;
@@ -459,7 +437,7 @@ E_102b0d2b:;
 L_102b0d37:;
 E_102b0d37:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    l_1c = esi;
+    l_1c.f_0 = esi;
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = edx;
     {
@@ -480,27 +458,27 @@ E_102b0d42:;
     }
 E_102b0d49:;
     l_18.f_0 = 0x68u;
-    l_1c = (uintptr_t)(&g_103bf904);
-    l_20 = (uintptr_t)(&g_103b379c);
+    l_1c.f_0 = (uintptr_t)(&g_103bf904);
+    l_20.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = ebx;
     *out_eax = eax;
     *out_edx = edx;
     {
-        l_1c = (uintptr_t)(&g_103bf904);
+        l_1c.f_0 = (uintptr_t)(&g_103bf904);
         t13 = sq_debug_printf(-36, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
 E_102b0d5a:;
-    l_24 = arg2;
+    l_24.f_0 = arg2;
     l_28.f_0 = (uintptr_t)(&g_103bf88c);
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = arg2;
     *out_edx = edx;
     {
-        l_24 = arg2;
+        l_24.f_0 = arg2;
         t15 = sq_debug_printf(-44, (uintptr_t)(&g_103bf88c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf88c));
     }
     t16 = (*out_ecx);
@@ -513,7 +491,7 @@ E_102b0d69:;
     *out_edi = 0u;
     {
         l_28.f_0 = (uintptr_t)(&g_103bf88c);
-        l_24 = arg2;
+        l_24.f_0 = arg2;
         (XI_AT(-48) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     }
 E_102b0d6f:;
@@ -540,29 +518,29 @@ E_102b0d85:;
     ecx = (uintptr_t)t20;
 E_102b0d8a:;
     l_18.f_0 = esi;
-    l_1c = 1u;
-    l_20 = 4u;
-    l_24 = (uintptr_t)(&l_4);
-    ((struct o_1029a000_v26 *)eax)->f_1c = ((struct o_1027b630_v4 *)ebx);
+    l_1c.f_0 = 1u;
+    l_20.f_0 = 4u;
+    l_24.f_0 = (uintptr_t)(&l_4);
+    ((struct o_1029a000_v26 *)eax)->f_1c = ((struct o_10289010_v1382 *)ebx);
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = (uintptr_t)(&l_4);
-    (XI_AT(-40) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)l_18.f_0, l_24, l_20, l_1c, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-40) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)l_18.f_0, l_24.f_0, l_20.f_0, l_1c.f_0, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     t21 = ((void *)(*out_ecx));
     t22 = (*out_edx);
     ecx = (uintptr_t)t21;
     edx = t22;
     edi = eax;
 E_102b0d9e:;
-    if (((uint32_t)l_4 & 0x10000u) == 0u)
+    if (((uint32_t)l_4.f_0 & 0x10000u) == 0u)
     {
-        eax = l_4;
+        eax = l_4.f_0;
         goto L_102b0dce;
     }
-    eax = l_4;
+    eax = l_4.f_0;
 E_102b0dac:;
     l_18.f_0 = (uint32_t)((uint32_t)eax & 0xfffeffffu);
-    l_1c = esi;
-    l_20 = edi;
+    l_1c.f_0 = esi;
+    l_20.f_0 = edi;
     *out_eax = (uint32_t)eax & 0xfffeffffu;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
@@ -588,13 +566,13 @@ E_102b0dc2:;
 L_102b0dce:;
 E_102b0dce:;
     l_18.f_0 = eax;
-    l_1c = esi;
-    l_20 = edi;
+    l_1c.f_0 = esi;
+    l_20.f_0 = edi;
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t26 = sqinIOLoadSkinFile_step_sqIOReadItems(-36, 0x0u, (uintptr_t)((void *)(*out_ecx)), in_df, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_esi), edi, esi, eax, out_ecx, out_edx, &pnx_callee_esi);
+    t26 = (XI_AT(-36) sqinIOLoadSkinFile_step_sqIOReadItems(0u, ((void *)(*out_ecx)), in_df, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, (uint32_t)in_zf, (*out_esi), (struct o_102b0c90_15 *)edi, esi, eax, out_ecx, out_edx, &pnx_callee_esi));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     eax = t26;
@@ -616,13 +594,13 @@ E_102b0ddf:;
 L_102b0deb:;
 E_102b0deb:;
     l_18.f_0 = 0x75u;
-    l_1c = (uintptr_t)(&g_103bf904);
-    l_20 = (uintptr_t)(&g_103b379c);
+    l_1c.f_0 = (uintptr_t)(&g_103bf904);
+    l_20.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = ebx;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_1c = (uintptr_t)(&g_103bf904);
+        l_1c.f_0 = (uintptr_t)(&g_103bf904);
         sq_debug_printf(-36, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t29 = (*out_ecx);
@@ -631,14 +609,14 @@ E_102b0deb:;
     edx = t30;
 E_102b0dfc:;
     t31 = l_8;
-    l_24 = t31;
+    l_24.f_0 = t31;
     l_28.f_0 = (uintptr_t)(&g_103bf8dc);
     *out_ebx = ebx;
     *out_eax = t31;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_24 = t31;
+        l_24.f_0 = t31;
         t32 = sq_debug_printf(-44, (uintptr_t)(&g_103bf8dc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf8dc));
     }
     t33 = (*out_ecx);
@@ -662,8 +640,6 @@ E_102b0e14:;
 }
 
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
-#undef sqinIOLoadSkinFile_step_sqIOReadItems
 #undef l_10
 #undef l_14
 #undef l_18
@@ -677,4 +653,4 @@ E_102b0e14:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinIOLoadSkinFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a17) sqinIOLoadSkinFile(((a0) == 0x102b0c98u ? 1u : (a0) == 0x102b0c99u ? 2u : (a0) == 0x102b0cc0u ? 3u : (a0) == 0x102b0cd7u ? 4u : (a0) == 0x102b0ce0u ? 5u : (a0) == 0x102b0cf1u ? 6u : (a0) == 0x102b0cfcu ? 7u : (a0) == 0x102b0d08u ? 8u : (a0) == 0x102b0d10u ? 9u : (a0) == 0x102b0d21u ? 10u : (a0) == 0x102b0d2bu ? 11u : (a0) == 0x102b0d37u ? 12u : (a0) == 0x102b0d42u ? 13u : (a0) == 0x102b0d49u ? 14u : (a0) == 0x102b0d5au ? 15u : (a0) == 0x102b0d69u ? 16u : (a0) == 0x102b0d6fu ? 17u : (a0) == 0x102b0d7bu ? 18u : (a0) == 0x102b0d85u ? 19u : (a0) == 0x102b0d8au ? 20u : (a0) == 0x102b0d9eu ? 21u : (a0) == 0x102b0dacu ? 22u : (a0) == 0x102b0db9u ? 23u : (a0) == 0x102b0dc2u ? 24u : (a0) == 0x102b0dceu ? 25u : (a0) == 0x102b0dd6u ? 26u : (a0) == 0x102b0ddfu ? 27u : (a0) == 0x102b0debu ? 28u : (a0) == 0x102b0dfcu ? 29u : (a0) == 0x102b0e0bu ? 30u : (a0) == 0x102b0e14u ? 31u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (struct o_1027b630_v4 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_102b0c90_16 *)(uintptr_t)(a16), (struct o_1027b630_v4 *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define sqinIOLoadSkinFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a17) sqinIOLoadSkinFile(((a0) == 0x102b0c98u ? 1u : (a0) == 0x102b0c99u ? 2u : (a0) == 0x102b0cc0u ? 3u : (a0) == 0x102b0cd7u ? 4u : (a0) == 0x102b0ce0u ? 5u : (a0) == 0x102b0cf1u ? 6u : (a0) == 0x102b0cfcu ? 7u : (a0) == 0x102b0d08u ? 8u : (a0) == 0x102b0d10u ? 9u : (a0) == 0x102b0d21u ? 10u : (a0) == 0x102b0d2bu ? 11u : (a0) == 0x102b0d37u ? 12u : (a0) == 0x102b0d42u ? 13u : (a0) == 0x102b0d49u ? 14u : (a0) == 0x102b0d5au ? 15u : (a0) == 0x102b0d69u ? 16u : (a0) == 0x102b0d6fu ? 17u : (a0) == 0x102b0d7bu ? 18u : (a0) == 0x102b0d85u ? 19u : (a0) == 0x102b0d8au ? 20u : (a0) == 0x102b0d9eu ? 21u : (a0) == 0x102b0dacu ? 22u : (a0) == 0x102b0db9u ? 23u : (a0) == 0x102b0dc2u ? 24u : (a0) == 0x102b0dceu ? 25u : (a0) == 0x102b0dd6u ? 26u : (a0) == 0x102b0ddfu ? 27u : (a0) == 0x102b0debu ? 28u : (a0) == 0x102b0dfcu ? 29u : (a0) == 0x102b0e0bu ? 30u : (a0) == 0x102b0e14u ? 31u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (struct o_10289010_v1382 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (void *)(uintptr_t)(a16), (struct o_10289010_v1382 *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

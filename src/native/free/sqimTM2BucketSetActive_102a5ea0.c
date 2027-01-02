@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a5ea0 */
 #define XI_TYPED
 #include "sqimTM2BucketSetActive_102a5ea0.h"
+#include "sqMemFree_10276110.h"
 #include "sqimTM2BucketNew_in_file_sqimImageTM2_102a5f00.h"
 
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -106,7 +95,7 @@ L_102a5ee8:;
         ((struct o_102a5e20_v149 *)eax)->f_104 = 0;
         *out_ecx = ecx;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-24, (uintptr_t)((struct o_102a5e20_v149 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-24) sqMemFree((uintptr_t)((struct o_102a5e20_v149 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
         if (t3 != 0)
@@ -124,7 +113,6 @@ L_102a5ee8:;
     return eax;
 }
 
-#undef sqMemFree
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */

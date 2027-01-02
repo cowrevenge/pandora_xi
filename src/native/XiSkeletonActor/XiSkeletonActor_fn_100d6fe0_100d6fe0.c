@@ -1,23 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d6fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d6fe0 */
+#define XI_TYPED
 #include "XiSkeletonActor_fn_100d6fe0_100d6fe0.h"
 #include "CMoTask_Constructor_10074740.h"
 
-void XiSkeletonActor_fn_100d6fe0(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void XiSkeletonActor_fn_100d6fe0(struct o_100d6fe0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CMoTask_Constructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103313acu));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    (XI_AT(-8) CMoTask_Constructor((struct o_10074740_0 *)param_1, (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_edx));
+    param_1->f_0 = (struct o_100d70a0_v12 *)c_103313ac;
+    param_1->f_34 = 0;
+    param_1->f_38 = 0;
+    param_1->f_3c = 0;
+    param_1->f_40 = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_fn_100d6fe0(a0, a1, a2, a3) (XI_SP(a1) XiSkeletonActor_fn_100d6fe0((struct o_100d6fe0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

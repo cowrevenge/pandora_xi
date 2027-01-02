@@ -15,7 +15,7 @@ uintptr_t gcZoneCharID(uintptr_t *out_edx)
     eax = g_104dfd98;
     return eax;
 L_100fc51a:;
-    t1 = ((struct o_10014220_v6 *)eax)->f_40da8_2;
+    t1 = ((struct o_10014220_v6 *)eax)->f_40da8;
     g_104df928 = t1;
     t2 = ((struct o_10014220_v6 *)eax)->f_3c390;
     g_104df92c = t2;

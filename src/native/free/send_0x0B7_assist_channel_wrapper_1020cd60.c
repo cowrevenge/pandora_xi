@@ -3,7 +3,7 @@
 #include "send_0x0B7_assist_channel_wrapper_1020cd60.h"
 #include "send_0x0B7_assist_channel_100e3650.h"
 
-uintptr_t send_0x0B7_assist_channel_wrapper(struct o_10001e70_v187 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t send_0x0B7_assist_channel_wrapper(struct o_10001520_v178 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -19,7 +19,7 @@ uintptr_t send_0x0B7_assist_channel_wrapper(struct o_10001e70_v187 *arg1, uint32
         goto L_1020cd91;
     }
     *out_edx = in_edx;
-    t1 = send_0x0B7_assist_channel((struct o_10067bf0_v13 *)(&g_1034f2b8), (struct o_10067bf0_v13 *)arg1, 0x27u, 0u, 0u, (uintptr_t)arg1, &pnx_callee_eax, out_ecx);
+    t1 = send_0x0B7_assist_channel((struct o_100e3650_0 *)(&g_1034f2b8), (struct o_10067bf0_v13 *)arg1, 0x27u, 0u, 0u, (uintptr_t)arg1, &pnx_callee_eax, out_ecx);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -42,4 +42,4 @@ L_1020cd91:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0B7_assist_channel_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) send_0x0B7_assist_channel_wrapper((struct o_10001e70_v187 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define send_0x0B7_assist_channel_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) send_0x0B7_assist_channel_wrapper((struct o_10001520_v178 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -5,8 +5,8 @@
 uint32_t FsTextInput_decrementSelector(struct o_101b70d0_0 *param_1)
 {
     uintptr_t eax;
-    uintptr_t t1;
-    t1 = (uint32_t)param_1->f_ec30 + 1u;
+    uint32_t t1;
+    t1 = param_1->f_ec30 + 1u;
     param_1->f_ec30 = t1;
     if (param_1->f_8c84 != 0)
     {

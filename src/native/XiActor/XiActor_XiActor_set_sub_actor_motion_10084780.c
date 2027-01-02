@@ -6,7 +6,7 @@ uintptr_t XiActor_XiActor_set_sub_actor_motion(struct o_10084780_0 *self, uintpt
 {
     uintptr_t eax;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     if (self->f_70 == 0)
     {
         goto L_100847b4;
@@ -18,12 +18,12 @@ uintptr_t XiActor_XiActor_set_sub_actor_motion(struct o_10084780_0 *self, uintpt
         goto L_100847bd;
     }
     ((struct o_10084780_v0 *)eax)->f_ef = (uint8_t)((uint8_t)arg1);
-    t1 = (uint32_t)((struct o_10084780_v0 *)eax)->f_120 | 1u;
+    t1 = ((struct o_10084780_v0 *)eax)->f_120 | 1u;
     ((struct o_10084780_v0 *)eax)->f_120 = t1;
     *out_edx = (uint32_t)((int8_t)arg1);
     return (uintptr_t)((struct o_10084780_v0 *)eax);
 L_100847b4:;
-    g_1047d614 = arg1;
+    *(&g_1047d600.f_14) = arg1;
     eax = arg1;
     edx = in_edx;
 L_100847bd:;

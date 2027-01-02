@@ -9,7 +9,7 @@ void YmSoundElem_SetEffectVolume(uintptr_t in_eax, uintptr_t in_edx, uintptr_t a
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uintptr_t *ecx;
+    struct o_10035a00_v15 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
@@ -23,10 +23,10 @@ void YmSoundElem_SetEffectVolume(uintptr_t in_eax, uintptr_t in_edx, uintptr_t a
     else
     {
         ecx = g_10463928;
-        *out_eax = *ecx;
+        *out_eax = ecx->f_0;
         *out_edx = in_edx;
-        t1 = *ecx;
-        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_v172 *)t1)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t1 = ecx->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10035f00_v12 *)t1)->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (*out_edx);
         g_10463928 = 0;
         eax = t2;

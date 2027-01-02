@@ -5,10 +5,9 @@
 
 void CMoBpRes_wraps_FindByName(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
     *out_edx = param_1;
-    (TexMgr_FindByName((uint8_t *)(*out_edx), (*out_eax), 1u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    (TexMgr_FindByName((uint8_t *)(*out_edx), (*out_eax), 1u, out_eax, out_ecx, out_edx), (*out_eax));
     return;
 }
 

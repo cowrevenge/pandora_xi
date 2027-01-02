@@ -1,36 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10142830 */
 #define XI_TYPED
 #include "SynthFavoriteToggleMenuSubA_update_cursor_help_10142830.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "SynthFavoriteToggleMenuSubA_update_cursor_help_step_GetCurPos_101427a0.h"
 #include "SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber_10142770.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
-#include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 uint32_t SynthFavoriteToggleMenuSubA_update_cursor_help(struct o_10142830_0 *self, struct o_10142830_1 *arg1, uint32_t arg2, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -93,13 +71,13 @@ uint32_t SynthFavoriteToggleMenuSubA_update_cursor_help(struct o_10142830_0 *sel
         esi = t1;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = StringPageDestroyAll(-24, (uintptr_t)((void *)(*out_ecx)), 0x2c3u, (*out_edx), 0xeu, 0x2c3u, &pnx_callee_eax, out_ecx, out_edx);
+        t4 = StringPageDestroyAll(((void *)(*out_ecx)), 0x2c3u, (*out_edx), 0xeu, 0x2c3u, &pnx_callee_eax, out_ecx, out_edx);
         t5 = (*out_edx);
         *out_edx = t5;
         t6 = g_105781f8;
         {
             *out_ecx = t6;
-            t7 = ((uint32_t)CTkHelp_SetHelpString(-24, (*out_eax), t4, 1u, out_ecx, out_edx));
+            t7 = (uint32_t)(XI_AT(-24) CTkHelp_SetHelpString((*out_eax), t4, 1u, out_ecx, out_edx));
         }
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -132,14 +110,14 @@ uint32_t SynthFavoriteToggleMenuSubA_update_cursor_help(struct o_10142830_0 *sel
                         goto L_101428af;
                     }
                     ecx = g_10578204;
-                    if (((struct o_100ae3f0_v552 *)ecx)->f_8 == 0)
+                    if (((struct o_100b9d90_v220 *)ecx)->f_8 == 0)
                     {
                         goto L_101428b8;
                     }
-                    eax = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+                    eax = ((struct o_100b9d90_v220 *)ecx)->f_8;
                 L_101428af:;
                     *out_edx = edx;
-                    CTkItemInfo_CTkItemInfo_show_for_item((uintptr_t)((struct o_10142830_v70 *)ecx), 0, 0u, eax, (*out_edx), out_ecx, out_edx);
+                    CTkItemInfo_CTkItemInfo_show_for_item(ecx, 0, 0u, eax, (*out_edx), out_ecx, out_edx);
                     t13 = (*out_ecx);
                     t14 = (*out_edx);
                     ecx = t13;
@@ -182,9 +160,6 @@ uint32_t SynthFavoriteToggleMenuSubA_update_cursor_help(struct o_10142830_0 *sel
     *out_edx = edx;
     return (uint32_t)eax;
 }
-
-#undef CTkHelp_SetHelpString
-#undef StringPageDestroyAll
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define SynthFavoriteToggleMenuSubA_update_cursor_help(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) SynthFavoriteToggleMenuSubA_update_cursor_help((struct o_10142830_0 *)(uintptr_t)(a0), (struct o_10142830_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

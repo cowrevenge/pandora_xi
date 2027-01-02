@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "FDtHist_link_node_after_1010e790.h"
 
-void FDtHist_link_node_after(struct o_1010e790_0 *param_1, struct o_1010b4a0_v146 *param_2, uintptr_t *out_eax)
+void FDtHist_link_node_after(struct o_1010e790_0 *param_1, struct o_1010e790_1 *param_2, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_2;
     struct o_10028cd0_v279 *iVar1;
     iVar1 = param_2->f_4;
-    param_1->f_8 = (struct o_100720b0_v34 *)param_2;
+    param_1->f_8 = (struct o_1001af60_v5 *)param_2;
     param_1->f_4 = (uintptr_t)iVar1;
     if (iVar1 != 0)
     {
@@ -21,4 +21,4 @@ void FDtHist_link_node_after(struct o_1010e790_0 *param_1, struct o_1010b4a0_v14
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_link_node_after(a0, a1, a2) FDtHist_link_node_after((struct o_1010e790_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v146 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define FDtHist_link_node_after(a0, a1, a2) FDtHist_link_node_after((struct o_1010e790_0 *)(uintptr_t)(a0), (struct o_1010e790_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

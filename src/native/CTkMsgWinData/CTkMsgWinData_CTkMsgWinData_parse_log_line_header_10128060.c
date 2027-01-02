@@ -15,37 +15,37 @@
 extern uintptr_t fn_10313683(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define fn_10313683(sp, ...) (fn_10313683)(__VA_ARGS__)
 #endif
-uintptr_t CTkMsgWinData_CTkMsgWinData_parse_log_line_header(uint32_t pnx_entry, struct o_10128060_1 *arg1, struct o_100179e0_v36 *arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct x_menu_conf1 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMsgWinData_CTkMsgWinData_parse_log_line_header(uint32_t pnx_entry, struct o_10128060_1 *arg1, struct o_100091b0_v1021 *arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct x_menu_conf1 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
-#define l_b8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-156)))
-#define l_98 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-152)))
-#define l_94 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-148)))
-#define l_90 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-144)))
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
+#define l_bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-188)))
+#define l_b8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-184)))
+#define l_b4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-172)))
+#define l_a8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-152)))
+#define l_94 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-144)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(uint8_t *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uint8_t *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
@@ -66,35 +66,35 @@ uintptr_t CTkMsgWinData_CTkMsgWinData_parse_log_line_header(uint32_t pnx_entry, 
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (12)))
+#define arg_at_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_bc;
-    struct o_10010020_4 l_b8;
-    struct o_10010020_4 l_b4;
-    struct o_10010020_4 l_b0;
-    struct o_10010020_4 l_ac;
-    struct o_10010020_4 l_a8;
-    struct o_10010020_4 l_a4;
-    struct o_10010020_4 l_a0;
-    struct o_10010020_4 l_9c;
-    struct o_10010020_4 l_98;
-    struct o_10010020_4 l_94;
-    struct o_10010020_4 l_90;
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    struct o_10010020_4 l_78;
-    struct o_10010020_4 l_74;
-    struct o_10010020_4 l_70;
-    struct o_10010020_4 l_6c;
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    uintptr_t l_5c;
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
+    struct o_10005a40_v6732 l_bc;
+    struct o_10005a40_v6732 l_b8;
+    struct o_10005a40_v6732 l_b4;
+    struct o_10005a40_v6732 l_b0;
+    struct o_10005a40_v6732 l_ac;
+    struct o_10005a40_v6732 l_a8;
+    struct o_10005a40_v6732 l_a4;
+    struct o_10005a40_v6732 l_a0;
+    struct o_10005a40_v6732 l_9c;
+    struct o_10005a40_v6732 l_98;
+    struct o_10005a40_v6732 l_94;
+    struct o_10005a40_v6732 l_90;
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6732 l_78;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6732 l_70;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
     uint8_t l_50;
     uint8_t l_4c;
     struct o_100013c0_t3 l_48;
@@ -115,8 +115,8 @@ uintptr_t CTkMsgWinData_CTkMsgWinData_parse_log_line_header(uint32_t pnx_entry, 
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
-    struct o_10001e70_v187 a_c;
-    a_c.f_0_4 = (uint32_t)arg_0xc;
+    struct o_10001520_v178 arg_at_c;
+    arg_at_c.f_0_4 = (uint32_t)arg_0xc;
 #endif
     uint32_t af;
     uint32_t cf;
@@ -325,7 +325,7 @@ E_10128071:;
         goto L_101281e1;
     }
 E_10128086:;
-    l_5c = in_ebx;
+    l_5c.f_0 = in_ebx;
     l_60.f_0 = in_esi;
     l_64.f_0 = (uintptr_t)(&l_28);
     l_68.f_0 = (uintptr_t)(&l_2c);
@@ -347,14 +347,14 @@ E_10128086:;
     l_a8.f_0 = (uintptr_t)(&l_48);
     l_ac.f_0 = (uintptr_t)(&l_4c);
     l_b0.f_0 = (uintptr_t)(&l_50);
-    l_b4.f_0 = (uintptr_t)(&a_c);
+    l_b4.f_0 = (uintptr_t)(&arg_at_c);
     l_b8.f_0 = (uintptr_t)(&g_1036f128);
     l_bc.f_0 = ebp;
     *out_eax = (uintptr_t)(&l_4c);
     *out_ecx = (uintptr_t)(&l_50);
-    *out_edx = (uintptr_t)(&a_c);
+    *out_edx = (uintptr_t)(&arg_at_c);
     {
-        l_b4.f_0 = (uintptr_t)(&a_c);
+        l_b4.f_0 = (uintptr_t)(&arg_at_c);
         t1 = ((uint32_t)fn_10313683(-192, (*out_ecx), ebp, (uintptr_t)(&g_1036f128), (*out_ebp), (*out_edx), out_ecx, out_edx, ebp, (uintptr_t)(&g_1036f128)));
     }
     t2 = (*out_ecx);
@@ -429,7 +429,7 @@ E_101280ff:;
         }
     }
 E_101281d3:;
-    *out_ebx = l_5c;
+    *out_ebx = l_5c.f_0;
     *out_esi = l_60.f_0;
     *out_edi = l_58.f_0;
     *out_ebp = l_54.f_0;
@@ -445,7 +445,7 @@ E_101281e1:;
 }
 
 #undef fn_10313683
-#undef a_c
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18
@@ -495,4 +495,4 @@ E_101281e1:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_CTkMsgWinData_parse_log_line_header(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a18) CTkMsgWinData_CTkMsgWinData_parse_log_line_header(((a0) == 0x10128071u ? 1u : (a0) == 0x10128086u ? 2u : (a0) == 0x101280ffu ? 3u : (a0) == 0x101281b8u ? 4u : (a0) == 0x101281c9u ? 5u : (a0) == 0x101281cdu ? 6u : (a0) == 0x101281d3u ? 7u : (a0) == 0x101281e1u ? 8u : 0u), (struct o_10128060_1 *)(uintptr_t)(a1), (struct o_100179e0_v36 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (struct x_menu_conf1 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))
+#define CTkMsgWinData_CTkMsgWinData_parse_log_line_header(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a18) CTkMsgWinData_CTkMsgWinData_parse_log_line_header(((a0) == 0x10128071u ? 1u : (a0) == 0x10128086u ? 2u : (a0) == 0x101280ffu ? 3u : (a0) == 0x101281b8u ? 4u : (a0) == 0x101281c9u ? 5u : (a0) == 0x101281cdu ? 6u : (a0) == 0x101281d3u ? 7u : (a0) == 0x101281e1u ? 8u : 0u), (struct o_10128060_1 *)(uintptr_t)(a1), (struct o_100091b0_v1021 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (struct x_menu_conf1 *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))

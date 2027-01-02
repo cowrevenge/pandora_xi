@@ -32,13 +32,13 @@ uintptr_t KaHelpMes_next_char_to_sq(uintptr_t self, uintptr_t *arg1, uintptr_t i
     }
     eax = t2;
     t5 = (*arg1) + 1u;
-    t6 = ((struct o_10114750_2 *)(*arg1))->f_0_1;
+    t6 = ((struct o_100384b0_v27 *)(*arg1))->f_0_1;
     *arg1 = t5;
     return ((((uint32_t)eax) & 0xffff0000u) | t6) - 0x20u;
 L_1011d072:;
     t7 = *arg1;
-    t8 = Sjis_ToJisIndex(0u, (struct o_1011c940_1 *)t7, eax, ecx, out_edx);
-    *arg1 = t7 + 2u;
+    t8 = Sjis_ToJisIndex(0u, (struct o_1000de20_2 *)t7, eax, ecx, out_edx);
+    *arg1 = (uint32_t)((uint32_t)t7 + 2u);
     return t8;
     return eax;
 }

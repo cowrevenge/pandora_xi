@@ -2,126 +2,58 @@
 #define XI_TYPED
 #include "FaqWndMainW__InputCB_102176d0.h"
 #include "BuildReportAttrLine_do__copyData_1010c4d0.h"
+#include "FDtHistIter_IsDone_1010f510.h"
 #include "FDtHistIter_Next_1010f540.h"
+#include "FDtHistIter_dtor_1010f340.h"
+#include "FDtHist_SetAttrValue_1010d5e0.h"
 #include "FDtNodeSlotIter_Slot_101124b0.h"
 #include "FaqWndMainW_GetCurrentNode_1010f350.h"
 #include "FaqWndMainW__InputCB_shared_step_10109540.h"
+#include "GNString_ctor_PCUc_10109120.h"
+#include "GNString_ctor_RC8GNString_101091b0.h"
+#include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "TextInputFiles_CloseTextInput_101c68a0.h"
+#include "XiTextInputContext_getString_101c5e50.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "char_equals_nonzero_1010e680.h"
-
-/* not converted yet: GNString_fn_10109110 */
-#ifdef XI_JUDGE32
-#include "GNString_fn_10109110_10109110.h"
-#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: GNString_ctor_PCUc */
-#ifdef XI_JUDGE32
-#include "GNString_ctor_PCUc_10109120.h"
-#ifdef XI_STACK
-#define GNString_ctor_PCUc(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_PCUc)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define GNString_ctor_PCUc(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_PCUc)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void GNString_ctor_PCUc(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString_ctor_PCUc(sp, ...) (GNString_ctor_PCUc)(__VA_ARGS__)
-#endif
-/* not converted yet: GNString_ctor_RC8GNString */
-#ifdef XI_JUDGE32
-#include "GNString_ctor_RC8GNString_101091b0.h"
-#ifdef XI_STACK
-#define GNString_ctor_RC8GNString(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_RC8GNString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define GNString_ctor_RC8GNString(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_RC8GNString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void GNString_ctor_RC8GNString(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString_ctor_RC8GNString(sp, ...) (GNString_ctor_RC8GNString)(__VA_ARGS__)
-#endif
-/* not converted yet: FDtHist_SetAttrValue */
-#ifdef XI_JUDGE32
-#include "FDtHist_SetAttrValue_1010d5e0.h"
-#ifdef XI_STACK
-#define FDtHist_SetAttrValue(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (FDtHist_SetAttrValue)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define FDtHist_SetAttrValue(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (FDtHist_SetAttrValue)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void FDtHist_SetAttrValue(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FDtHist_SetAttrValue(sp, ...) (FDtHist_SetAttrValue)(__VA_ARGS__)
-#endif
-/* not converted yet: FDtHistIter_dtor */
-#ifdef XI_JUDGE32
-#include "FDtHistIter_dtor_1010f340.h"
-#define FDtHistIter_dtor(a0, a1, a2) ((uintptr_t)(uint32_t)(FDtHistIter_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t FDtHistIter_dtor(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: FDtHistIter_IsDone */
-#ifdef XI_JUDGE32
-#include "FDtHistIter_IsDone_1010f510.h"
-#define FDtHistIter_IsDone(a0, a1, a2) ((uintptr_t)(uint32_t)(FDtHistIter_IsDone)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t FDtHistIter_IsDone(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: XiTextInputContext_getString */
-#ifdef XI_JUDGE32
-#include "XiTextInputContext_getString_101c5e50.h"
-#ifdef XI_STACK
-#define XiTextInputContext_getString(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(XiTextInputContext_getString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define XiTextInputContext_getString(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(XiTextInputContext_getString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t XiTextInputContext_getString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiTextInputContext_getString(sp, ...) (XiTextInputContext_getString)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t FaqWndMainW__InputCB(uint32_t pnx_entry, struct o_102176d0_1 *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_102176d0_v568 **)(uintptr_t)(xi_my + (-84)))
+#define l_54 (*(struct o_1010ea10_v1358 **)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_10109540_0 *)(uintptr_t)(xi_my + (-80)))
-#define l_48 (*(struct o_10109430_1 *)(uintptr_t)(xi_my + (-72)))
-#define l_40 (*(struct o_1010fc50_v48 *)(uintptr_t)(xi_my + (-64)))
-#define l_38 (*(struct o_1010fc50_v48 *)(uintptr_t)(xi_my + (-56)))
+#define l_48 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-72)))
+#define l_40 (*(struct o_1010d5e0_1 *)(uintptr_t)(xi_my + (-64)))
+#define l_38 (*(struct o_1010d5e0_1 *)(uintptr_t)(xi_my + (-56)))
 #define l_30 (*(struct o_10109430_1 *)(uintptr_t)(xi_my + (-48)))
-#define l_28 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-40)))
-#define l_1c (*(struct o_n18155 *)(uintptr_t)(xi_my + (-28)))
+#define l_28 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (-40)))
+#define l_1c (*(struct o_1010f140_v26 *)(uintptr_t)(xi_my + (-28)))
 #else
-    struct o_10010020_4 l_70;
-    struct o_10010020_4 l_6c;
-    uintptr_t l_68;
+    struct o_10005a40_v6732 l_70;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6146 l_68;
     struct o_100013c0_t3 l_64;
     struct o_100013c0_t3 l_60;
     struct o_100013c0_t3 l_5c;
     struct o_100013c0_t3 l_58;
-    struct o_102176d0_v568 *l_54;
+    struct o_1010ea10_v1358 *l_54;
     struct o_10109540_0 l_50;
-    struct o_10109430_1 l_48;
-    struct o_1010fc50_v48 l_40;
-    struct o_1010fc50_v48 l_38;
+    struct x_YmMcb l_48;
+    struct o_1010d5e0_1 l_40;
+    struct o_1010d5e0_1 l_38;
     struct o_10109430_1 l_30;
-    struct o_10001e70_v187 l_28;
-    struct o_n18155 l_1c;
+    struct o_10002760_0 l_28;
+    struct o_1010f140_v26 l_1c;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -151,7 +83,7 @@ uintptr_t FaqWndMainW__InputCB(uint32_t pnx_entry, struct o_102176d0_1 *arg3, ui
     uintptr_t t24;
     uintptr_t t25;
     uintptr_t t26;
-    struct o_102176d0_v568 *t27;
+    struct o_1010ea10_v1358 *t27;
     uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
@@ -184,8 +116,8 @@ uintptr_t FaqWndMainW__InputCB(uint32_t pnx_entry, struct o_102176d0_1 *arg3, ui
     uintptr_t t54;
     uintptr_t t55;
     uintptr_t t56;
-    uint32_t t57;
-    uint32_t t58;
+    uintptr_t t57;
+    uintptr_t t58;
     uintptr_t t59;
     uintptr_t t6;
     uintptr_t t60;
@@ -821,11 +753,11 @@ E_102176ed:;
         }
         else
         {
-            edi = (uintptr_t)g_104e170c;
+            edi = g_104e170c;
         E_1021771f:;
             l_60.f_0 = in_ebx;
             l_64.f_0 = 0u;
-            l_68 = 1u;
+            l_68.f_0 = 1u;
             l_6c.f_0 = 2u;
             t5 = ((struct o_102176d0_v456 *)edi)->f_8f0;
             l_70.f_0 = (uintptr_t)t5;
@@ -885,7 +817,7 @@ E_102176ed:;
         *out_eax = eax;
         *out_edx = (uintptr_t)arg3->f_0;
         t68 = arg3->f_0;
-        t69 = XI_CALL_AT(-92, (uintptr_t)t68->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)1u, (uintptr_t)0u);
+        t69 = XI_CALL_AT(-92, (uintptr_t)(*(uint32_t *)((unsigned char *)t68 + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)1u, (uintptr_t)0u);
         t70 = (*out_edx);
         eax = t69;
         edx = t70;
@@ -902,31 +834,31 @@ L_10217778:;
 E_10217778:;
     l_64.f_0 = in_esi;
     *out_edx = edx;
-    t14 = (FDtNodeSlotIter_Slot((struct o_101124b0_0 *)(((struct o_n18997 *)&l_1c.f_4)), out_eax), (*out_eax));
+    t14 = (FDtNodeSlotIter_Slot((struct o_101124b0_0 *)(((struct o_n22952 *)&l_1c.f_4)), out_eax), (*out_eax));
     t15 = (*out_edx);
-    l_68 = (uint32_t)((uint32_t)t14 + 0x1cu);
+    l_68.f_0 = (uint32_t)((uint32_t)t14 + 0x1cu);
     *out_edx = t15;
-    (GNString_ctor_RC8GNString(-108, (uintptr_t)(&l_50), (uint32_t)t14 + 0x1cu, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-108) GNString_ctor_RC8GNString((uintptr_t)(&l_50), (uint32_t)t14 + 0x1cu, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
     t16 = (*out_edx);
-    l_68 = 1u;
+    l_68.f_0 = 1u;
     *out_edx = t16;
-    t17 = XiTextInputContext_getString(-108, arg3->a_2c4[(uint16_t)ebx], 1u, 0u, (uint16_t)ebx, (*out_edx), out_eax, out_edx);
+    t17 = (XI_AT(-108) XiTextInputContext_getString((struct o_101c5e50_0 *)arg3->a_2c4[(uint16_t)ebx], 1u, 0u, (uint16_t)ebx, (*out_edx), out_eax, out_edx));
     t18 = (*out_edx);
-    l_68 = t17;
+    l_68.f_0 = t17;
     *out_edx = t18;
-    t19 = (GNString_ctor_PCUc(-108, (uintptr_t)(&l_30), t17, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    t19 = ((XI_AT(-108) GNString_ctor_PCUc((struct o_10109120_0 *)(&l_30), t17, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t20 = (*out_edx);
-    l_68 = 0x14au;
+    l_68.f_0 = 0x14au;
     l_6c.f_0 = 0u;
     *out_edx = t20;
     t21 = arg3->a_2c4[(uint16_t)ebx];
-    t22 = XiTextInputContext_getString(-112, t21, 0u, 0u, t19, (*out_edx), out_eax, out_edx);
+    t22 = (XI_AT(-112) XiTextInputContext_getString((struct o_101c5e50_0 *)t21, 0u, 0u, t19, (*out_edx), out_eax, out_edx));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     l_6c.f_0 = t22;
     l_70.f_0 = (uintptr_t)(&g_10664550);
     *out_edx = t24;
-    t25 = fn_10312090((uintptr_t)(&g_10664550), t22, 0x14au, t22, (*out_edx), out_edx);
+    t25 = fn_10312090((struct o_10001520_v178 *)(&g_10664550), t22, 0x14au, t22, (*out_edx), out_edx);
     t26 = (*out_edx);
     g_1066469a = (uint8_t)0u;
     g_1066469b = (uint8_t)((uint8_t)ebx);
@@ -959,7 +891,7 @@ E_10217778:;
             {
                 eax = *((uintptr_t *)&l_50.f_4);
             E_1021780a:;
-                esi = ((struct o_1000be50_v51 *)eax)->f_4;
+                esi = ((struct o_1000d400_0 *)eax)->f_4;
             }
         E_10217811:;
             if (esi != 0)
@@ -989,14 +921,14 @@ E_10217778:;
                         goto L_10217834;
                     }
                 E_1021782a:;
-                    if (((struct o_10076ab0_v1470 *)esi)->f_1 != 0u)
+                    if (((struct o_10038520_v118 *)esi)->f_1 != 0u)
                     {
-                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
-                        esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
+                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10038520_v118 *)esi)->f_1;
+                        esi = (uintptr_t)(&((struct o_10038520_v118 *)esi)->f_1);
                         goto L_10217826;
                     }
-                    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
-                    esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
+                    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10038520_v118 *)esi)->f_1;
+                    esi = (uintptr_t)(&((struct o_10038520_v118 *)esi)->f_1);
                 E_10217832:;
                 L_1021783a:;
                 E_1021783a:;
@@ -1023,7 +955,7 @@ E_10217778:;
                 {
                     eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                 E_1021785d:;
-                    l_68 = 0x2eu;
+                    l_68.f_0 = 0x2eu;
                     l_6c.f_0 = eax;
                     *out_edx = edx;
                     t30 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
@@ -1039,8 +971,8 @@ E_10217778:;
                         ebx = 5u;
                     L_10217872:;
                     E_10217872:;
-                        t32 = (uint32_t)(*((uintptr_t *)edi)) << 6u;
-                        *((uintptr_t *)edi) = t32;
+                        t32 = (uint32_t)((struct o_10005a40_v6146 *)edi)->f_0 << 6u;
+                        ((struct o_10005a40_v6146 *)edi)->f_0 = t32;
                         if ((*((uint8_t *)esi)) == 0u)
                         {
                             eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
@@ -1051,7 +983,7 @@ E_10217778:;
                             eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                             edx = t32;
                         E_1021787f:;
-                            l_68 = 0x2eu;
+                            l_68.f_0 = 0x2eu;
                             l_6c.f_0 = eax;
                             *out_edx = edx;
                             t33 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
@@ -1079,8 +1011,8 @@ E_10217778:;
                                     eax = ((uint8_t)eax) - 0x40u;
                                 }
                             E_102178a7:;
-                                t35 = (uint32_t)(*((uintptr_t *)edi)) | ((uint32_t)eax & 0x3fu);
-                                *((uintptr_t *)edi) = t35;
+                                t35 = (uint32_t)((struct o_10005a40_v6146 *)edi)->f_0 | ((uint32_t)eax & 0x3fu);
+                                ((struct o_10005a40_v6146 *)edi)->f_0 = t35;
                                 eax = (uint32_t)eax & 0x3fu;
                                 esi = (uint32_t)esi + 1u;
                             }
@@ -1111,11 +1043,11 @@ E_10217778:;
             *out_edx = edx;
             t38 = (GNString_fn_10109110((uintptr_t)(&l_48), out_eax, out_ecx, out_edx), (*out_eax));
             t39 = (*out_edx);
-            l_68 = (uintptr_t)(&l_48);
+            l_68.f_0 = (uintptr_t)(&l_48);
             t40 = (XI_AT(-108) BuildReportAttrLine_do__copyData((uint32_t *)(&l_28), (uintptr_t)(&l_48), ebx, edi, esi, out_edx));
-            l_68 = (uintptr_t)(&l_48);
+            l_68.f_0 = (uintptr_t)(&l_48);
             *out_edx = (uintptr_t)(&l_48);
-            t41 = (GNString_ctor_RC8GNString(-108, (uintptr_t)(&l_38), (uintptr_t)(&l_48), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+            t41 = ((XI_AT(-108) GNString_ctor_RC8GNString((uintptr_t)(&l_38), (uintptr_t)(&l_48), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t42 = (*out_edx);
             *out_edx = t42;
             (XI_AT(-104) NetCellFont_Release((struct o_101090a0_0 *)(&l_48), edx, out_eax, out_ecx, out_edx));
@@ -1132,7 +1064,7 @@ E_10217778:;
                 eax = *((uintptr_t *)&l_50.f_4);
                 edx = t43;
             E_102178fc:;
-                esi = ((struct o_1000be50_v51 *)eax)->f_4;
+                esi = ((struct o_1000d400_0 *)eax)->f_4;
             }
         E_10217903:;
             if (esi != 0)
@@ -1162,14 +1094,14 @@ E_10217778:;
                         goto L_10217927;
                     }
                 E_1021791d:;
-                    if (((struct o_10076ab0_v1470 *)esi)->f_1 != 0u)
+                    if (((struct o_10038520_v118 *)esi)->f_1 != 0u)
                     {
-                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
-                        esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
+                        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10038520_v118 *)esi)->f_1;
+                        esi = (uintptr_t)(&((struct o_10038520_v118 *)esi)->f_1);
                         goto L_10217919;
                     }
-                    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
-                    esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
+                    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10038520_v118 *)esi)->f_1;
+                    esi = (uintptr_t)(&((struct o_10038520_v118 *)esi)->f_1);
                 E_10217925:;
                 L_1021792d:;
                 E_1021792d:;
@@ -1196,7 +1128,7 @@ E_10217778:;
                 {
                     eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                 E_10217950:;
-                    l_68 = 0x2eu;
+                    l_68.f_0 = 0x2eu;
                     l_6c.f_0 = eax;
                     *out_edx = edx;
                     t44 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
@@ -1212,8 +1144,8 @@ E_10217778:;
                         ebx = 5u;
                     L_10217965:;
                     E_10217965:;
-                        t46 = (uint32_t)(*((uintptr_t *)edi)) << 6u;
-                        *((uintptr_t *)edi) = t46;
+                        t46 = (uint32_t)((struct o_10005a40_v6146 *)edi)->f_0 << 6u;
+                        ((struct o_10005a40_v6146 *)edi)->f_0 = t46;
                         if ((*((uint8_t *)esi)) == 0u)
                         {
                             eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
@@ -1224,7 +1156,7 @@ E_10217778:;
                             eax = ((uint32_t)eax & 0xffffff00u) | (*((uint8_t *)esi));
                             edx = t46;
                         E_10217972:;
-                            l_68 = 0x2eu;
+                            l_68.f_0 = 0x2eu;
                             l_6c.f_0 = eax;
                             *out_edx = edx;
                             t47 = char_equals_nonzero(eax, (uint32_t)((uint8_t)0x2eu));
@@ -1252,8 +1184,8 @@ E_10217778:;
                                     eax = ((uint8_t)eax) - 0x40u;
                                 }
                             E_1021799a:;
-                                t49 = (uint32_t)(*((uintptr_t *)edi)) | ((uint32_t)eax & 0x3fu);
-                                *((uintptr_t *)edi) = t49;
+                                t49 = (uint32_t)((struct o_10005a40_v6146 *)edi)->f_0 | ((uint32_t)eax & 0x3fu);
+                                ((struct o_10005a40_v6146 *)edi)->f_0 = t49;
                                 eax = (uint32_t)eax & 0x3fu;
                                 esi = (uint32_t)esi + 1u;
                             }
@@ -1283,23 +1215,23 @@ E_10217778:;
             *out_edx = edx;
             (GNString_fn_10109110((uintptr_t)(&l_48), out_eax, out_ecx, out_edx), 0u);
             t52 = (*out_edx);
-            l_68 = (uintptr_t)(&l_48);
+            l_68.f_0 = (uintptr_t)(&l_48);
             *out_eax = (uintptr_t)(&l_48);
             *out_edx = t52;
             t53 = (XI_AT(-108) BuildReportAttrLine_do__copyData((uint32_t *)(&l_28), (uintptr_t)(&l_48), ebx, edi, esi, out_edx));
             t54 = (*out_edx);
-            l_68 = (uintptr_t)(&l_48);
+            l_68.f_0 = (uintptr_t)(&l_48);
             *out_edx = t54;
-            t55 = (GNString_ctor_RC8GNString(-108, (uintptr_t)(&l_40), (uintptr_t)(&l_48), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+            t55 = ((XI_AT(-108) GNString_ctor_RC8GNString((uintptr_t)(&l_40), (uintptr_t)(&l_48), out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t56 = (*out_edx);
             (XI_AT(-104) NetCellFont_Release((struct o_101090a0_0 *)(&l_48), edx, out_eax, out_ecx, out_edx));
-            l_68 = (uintptr_t)(&l_30);
+            l_68.f_0 = (uintptr_t)(&l_30);
             l_6c.f_0 = (uintptr_t)(&l_40);
             l_70.f_0 = (uintptr_t)(&l_38);
             *out_eax = (uintptr_t)(&l_40);
             *out_edx = (uintptr_t)(&l_30);
-            t57 = (uint32_t)(FDtHist_SetAttrValue(-116, (uintptr_t)l_54, (uintptr_t)(&l_38), (uintptr_t)(&l_40), (uintptr_t)(&l_30), 0u, ebx, edi, esi, out_eax, out_ecx, out_edx), (*out_eax));
-            t58 = (uint32_t)(*out_edx);
+            t57 = ((XI_AT(-116) FDtHist_SetAttrValue((struct o_1010d5e0_0 *)l_54, &l_38, &l_40, (uintptr_t)(&l_30), 0u, ebx, edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+            t58 = (*out_edx);
             *out_edx = t58;
             t59 = (XI_AT(-104) NetCellFont_Release((struct o_101090a0_0 *)(&l_40), edx, out_eax, out_ecx, out_edx));
             t60 = (*out_edx);
@@ -1340,14 +1272,6 @@ E_10217927:;
     goto L_1021792d;
 }
 
-#undef GNString_fn_10109110
-#undef GNString_ctor_PCUc
-#undef GNString_ctor_RC8GNString
-#undef FDtHist_SetAttrValue
-#undef FDtHistIter_dtor
-#undef FDtHistIter_IsDone
-#undef XiTextInputContext_getString
-#undef fn_10312090
 #undef l_1c
 #undef l_28
 #undef l_30

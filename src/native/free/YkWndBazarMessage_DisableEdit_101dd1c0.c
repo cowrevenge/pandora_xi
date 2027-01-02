@@ -1,5 +1,6 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dd1c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dd1c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndBazarMessage_DisableEdit_101dd1c0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
@@ -7,86 +8,92 @@
 #include "cmd_chat_prepare_text_1018fb30.h"
 #include "fn_10312090_10312090.h"
 
-void YkWndBazarMessage_DisableEdit(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndBazarMessage_DisableEdit(struct o_101dd1c0_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    struct o_100057d0_t3 *ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    struct o_101443a0_v2 *t12;
+    uintptr_t t2;
+    struct o_101dd1c0_t3 *t3;
+    struct o_101dd1c0_t3 *t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    if ((uint8_t)arg1 == 0u)
+    struct o_100057d0_v234 *t9;
+    if (((uint8_t)arg1) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg1);
         edx = in_edx;
     }
     else
     {
-        if ((int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) < 0)
+        if (((int8_t)self->f_14_1) < 0)
         {
-            eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+            eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_14_1;
             edx = in_edx;
         }
         else
         {
-            eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-            if ((int8_t)eax >= 3)
+            eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_14_1;
+            if (((int8_t)eax) >= 3)
             {
                 edx = in_edx;
             }
             else
             {
-                t1 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x378u))), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
-                t2 = (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) * 0x29u + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 0x7bu + 0x1au;
-                fn_10312090(t2, t1, 0x28u, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 3u, (*out_edx), out_edx);
-                xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) * 0x29u + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 0x7bu + 0x42u), (uint8_t)(0u));
-                t3 = (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) * 0x29u + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 0x7bu + 0x1au;
-                { *out_ecx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)); cmd_chat_prepare_text(t3, 0u, (*out_edx), (pnx_sp0_src - 0x1cu), t3, out_ecx, out_edx); }
-                t4 = (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) * 0x29u + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 0x7bu + 0x1au;
-                *out_eax = (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 3u;
-                *out_edx = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) * 5u + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u)) * 0xfu;
-                t5 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-                t6 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x16u));
-                t7 = chat_text_truncate_display(0u, (*out_edx), (pnx_sp0_src - 0x20u), t4, out_edx);
-                t8 = (*out_edx);
+                t1 = (XI_AT(-16) XiTextInputContext_getString((struct o_101c5e50_0 *)self->f_378, 0u, 0u, eax, (*out_edx), &pnx_callee_eax, out_edx));
+                t2 = (uintptr_t)(((unsigned char *)self + XI_BY(0x1a, 0x32) + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(41, 81) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(123, 247)));
+                fn_10312090((struct o_10001520_v178 *)t2, t1, 0x28u, (uintptr_t)(((unsigned char *)self + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(1, 5) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(3, 7))), (*out_edx), out_edx);
+                *(uint8_t *)((unsigned char *)self + XI_BY(0x42, 0x82) + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(41, 81) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(123, 247)) = (uint8_t)0u;
+                t3 = (struct o_101dd1c0_t3 *)(((unsigned char *)self + XI_BY(0x1a, 0x32) + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(41, 81) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(123, 247)));
+                {
+                    *out_ecx = (uint32_t)((int8_t)self->f_14_1);
+                    cmd_chat_prepare_text((uintptr_t)t3, 0u, (*out_edx), (uintptr_t)t3, out_ecx, out_edx);
+                }
+                t4 = (struct o_101dd1c0_t3 *)(((unsigned char *)self + XI_BY(0x1a, 0x32) + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(41, 81) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(123, 247)));
+                *out_eax = (uintptr_t)(((unsigned char *)self + ((int32_t)((uint32_t)((int8_t)self->f_14_1))) * XI_BY(1, 5) + ((int32_t)((uint32_t)((int8_t)self->f_16_1))) * XI_BY(3, 7)));
+                *out_edx = (((uint32_t)((int8_t)self->f_14_1)) * 5u) + (((uint32_t)((int8_t)self->f_16_1)) * 0xfu);
+                t5 = self->f_14_1;
+                t6 = self->f_16_1;
+                t7 = (uint32_t)chat_text_truncate_display(0u, (*out_edx), (uintptr_t)t4, out_edx);
+                t8 = (uint32_t)(*out_edx);
                 eax = t7;
                 edx = t8;
             }
         }
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x378u)) != 0u)
+    if (self->f_378 != 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x378u));
+        ecx = self->f_378;
         *out_eax = eax;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx));
-        t9 = xi_ld32(XI_PTR(unsigned char *, ecx));
-        t10 = pnx_gcall_at((pnx_sp0_src - 0x4u), xi_ld32(XI_PTR(unsigned char *, t9 + 0xcu)), 0x12u, 0u, ecx, 0u, 1u, 1u);
+        *out_edx = (uintptr_t)ecx->f_0;
+        t9 = ecx->f_0;
+        t10 = XI_CALL_AT(-4, (uintptr_t)t9->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t11 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x378u), (uint32_t)(0u));
+        self->f_378 = 0;
         eax = t10;
         edx = t11;
     }
-    (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), 0u, reg_edi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-    t12 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u), (uint8_t)(0xffu));
-    if (t12 != 0u)
+    ((XI_AT(-12) XiTextInputManager_textInputManagerOn((struct o_101c6870_0 *)g_10662da0, 0, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    t12 = self->f_8;
+    self->f_14_1 = (uint8_t)0xffu;
+    if (t12 != 0)
     {
-        eax = t12;
-        xi_st8(XI_PTR(unsigned char *, eax + 0x61u), (uint8_t)(1u));
-        xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) + 0x62u), (uint8_t)(1u));
+        eax = (uintptr_t)t12;
+        ((struct o_101443a0_v2 *)eax)->f_61 = (uint8_t)1u;
+        self->f_8->f_62 = (uint8_t)1u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarMessage_DisableEdit(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YkWndBazarMessage_DisableEdit((struct o_101dd1c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

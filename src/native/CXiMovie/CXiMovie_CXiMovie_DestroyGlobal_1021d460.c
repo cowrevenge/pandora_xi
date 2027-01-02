@@ -12,7 +12,7 @@ void CXiMovie_CXiMovie_DestroyGlobal(uintptr_t *out_eax, uintptr_t *out_ecx, uin
         *out_eax = (MenuPanels_ReleaseReturnTrue(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
         if (g_10666e7c != 0)
         {
-            XI_CALL((uintptr_t)g_10666e7c->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+            XI_CALL((uintptr_t)g_10666e7c->f_0->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
             g_10666e7c = 0;
         }
     }

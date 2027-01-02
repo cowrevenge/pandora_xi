@@ -6,8 +6,8 @@ uint32_t D3DX_get_app14(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t i
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
@@ -27,8 +27,8 @@ uint32_t D3DX_get_app14(void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t i
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;

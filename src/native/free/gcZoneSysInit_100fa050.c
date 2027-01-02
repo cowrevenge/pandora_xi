@@ -5,6 +5,7 @@
 #include "gcBazaarInit_100e0040.h"
 #include "gcChatInit_100e33c0.h"
 #include "gcConfInit_100e4300.h"
+#include "gcEquipInit_100e5190.h"
 #include "gcGmInit_100e8440.h"
 #include "gcGroupInit_100e8930.h"
 #include "gcInitBlack_100e0560.h"
@@ -22,27 +23,16 @@
 #include "gcZoneSysInit_step_gcZoneRecvCallBack2_100e5f70.h"
 #include "gcZoneSysInit_step_gcZoneRecvCallBack2_a_100e4340.h"
 
-/* not converted yet: gcEquipInit */
-#ifdef XI_JUDGE32
-#include "gcEquipInit_100e5190.h"
-#ifdef XI_STACK
-#define gcEquipInit(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(gcEquipInit)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define gcEquipInit(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(gcEquipInit)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t gcEquipInit(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define gcEquipInit(sp, ...) (gcEquipInit)(__VA_ARGS__)
-#endif
-uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t gcZoneSysInit_100fa050(void *self, uintptr_t in_edx, struct o_100f9eb0_v298 *arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -107,7 +97,7 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    g_104dfd98 = (uintptr_t)arg1;
+    g_104dfd98 = (uintptr_t)arg_0x4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = gcItemInit(((void *)(*out_ecx)), 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
@@ -121,10 +111,10 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t1;
     ecx = (uintptr_t)t2;
     edx = t3;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t4 = gcEquipInit(-8, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    t4 = gcEquipInit(((void *)(*out_ecx)), 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (((uint8_t)t4) != 1u)
@@ -135,7 +125,7 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t4;
     ecx = t5;
     edx = t6;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     t7 = gcGroupInit(0u, &pnx_callee_eax, out_ecx, out_edx);
@@ -149,11 +139,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t7;
     ecx = t8;
     edx = t9;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t10 = (gcShopInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t11 = (uint32_t)(*out_ecx);
@@ -166,9 +156,9 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t10;
     ecx = t11;
     edx = t12;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_edx = edx;
-    t13 = (gcInitBlack((*out_eax), (uint32_t)ecx, (*out_edx), &pnx_callee_eax), pnx_callee_eax);
+    t13 = (gcInitBlack(reg_eax, (uint32_t)ecx, (*out_edx), &pnx_callee_eax), pnx_callee_eax);
     t14 = (uint32_t)(*out_ecx);
     t15 = (*out_edx);
     if (((uint8_t)t13) != 1u)
@@ -179,7 +169,7 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t13;
     ecx = t14;
     edx = t15;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     t16 = gcInitGuild(0u, out_ecx, out_edx);
@@ -193,11 +183,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t16;
     ecx = t17;
     edx = t18;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t19 = (gcInitMyroom(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t20 = (uint32_t)(*out_ecx);
@@ -210,11 +200,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t19;
     ecx = t20;
     edx = t21;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t22 = (gcInitMap(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t23 = (uint32_t)(*out_ecx);
@@ -227,11 +217,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t22;
     ecx = t23;
     edx = t24;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t25 = (gcInitCombine(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t26 = (uint32_t)(*out_ecx);
@@ -244,11 +234,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t25;
     ecx = t26;
     edx = t27;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t28 = (gcPreferenceInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t29 = (uint32_t)(*out_ecx);
@@ -261,11 +251,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t28;
     ecx = t29;
     edx = t30;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t31 = (gcChatInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t32 = (uint32_t)(*out_ecx);
@@ -278,7 +268,7 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t31;
     ecx = t32;
     edx = t33;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
@@ -295,11 +285,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t34;
     ecx = t35;
     edx = t36;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t37 = (gcConfInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t38 = (uint32_t)(*out_ecx);
@@ -312,11 +302,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t37;
     ecx = t38;
     edx = t39;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t40 = (gcZoneSysInit_step_gcZoneRecvCallBack2(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t41 = (uint32_t)(*out_ecx);
@@ -329,11 +319,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t40;
     ecx = t41;
     edx = t42;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t43 = (gcZoneRecvCallBack2_wrapper_a(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t44 = (uint32_t)(*out_ecx);
@@ -346,11 +336,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t43;
     ecx = t44;
     edx = t45;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t46 = (gcZoneRecvCallBack2_wrapper(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t47 = (uint32_t)(*out_ecx);
@@ -363,11 +353,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t46;
     ecx = t47;
     edx = t48;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t49 = (gcTrackingInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t50 = (uint32_t)(*out_ecx);
@@ -380,11 +370,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t49;
     ecx = t50;
     edx = t51;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t52 = (gcBazaarInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t53 = (uint32_t)(*out_ecx);
@@ -397,11 +387,11 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t52;
     ecx = t53;
     edx = t54;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = reg_eax;
         t55 = (gcSwitchInit(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t56 = (uint32_t)(*out_ecx);
@@ -414,12 +404,12 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t55;
     ecx = t56;
     edx = t57;
-    *out_eax = eax;
+    reg_eax = eax;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
     {
-        pnx_callee_eax = (*out_eax);
-        t58 = (gcZoneSysInit_step_gcZoneRecvCallBack2_a((struct o_100e4340_0 *)arg1, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        pnx_callee_eax = reg_eax;
+        t58 = (gcZoneSysInit_step_gcZoneRecvCallBack2_a((struct o_100e4340_0 *)arg_0x4, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t59 = (uint32_t)(*out_ecx);
     t60 = (*out_edx);
@@ -431,7 +421,7 @@ uintptr_t gcZoneSysInit(void *self, struct o_100f9eb0_v297 *arg1, uintptr_t in_e
     eax = t58;
     ecx = t59;
     edx = t60;
-    *out_eax = eax;
+    reg_eax = eax;
     t61 = FDtXiGmParamInit(0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
     if (((uint8_t)t61) == 1u)
     {
@@ -445,8 +435,7 @@ L_100fa148:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef gcEquipInit
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneSysInit(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) gcZoneSysInit((void *)(uintptr_t)(a0), (struct o_100f9eb0_v297 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define gcZoneSysInit_100fa050(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) gcZoneSysInit_100fa050((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100f9eb0_v298 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -1,23 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102577e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102577e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "DmsgText_GetDataOrDefault_102577e0.h"
 
-uint32_t DmsgText_GetDataOrDefault(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uintptr_t DmsgText_GetDataOrDefault(uint32_t arg4, struct o_102577e0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
-    uint32_t edx;
-
-    if (arg1 != 0u) goto L_102577ee;
-    return (XI_GLOBAL(uint32_t, 0x10389dacu));
-L_102577ee: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1 + arg3 * 8u + (uint16_t)arg4 * arg2 * 8u + 4u)) != 0u)
+    uintptr_t edx;
+    if (arg1 != 0)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1 + arg3 * 8u + (uint16_t)arg4 * arg2 * 8u + 4u));
+        goto L_102577ee;
+    }
+    return g_10389dac;
+L_102577ee:;
+    if ((*(uintptr_t *)((unsigned char *)arg1 + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)(((uint16_t)arg4) * (uint32_t)arg2)) * XI_BY(8, 16))) != 0)
+    {
+        edx = *(uintptr_t *)((unsigned char *)arg1 + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)(((uint16_t)arg4) * (uint32_t)arg2)) * XI_BY(8, 16));
         goto L_10257813;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1 + arg3 * 8u + (uint16_t)arg4 * arg2 * 8u + 4u));
+    edx = *(uintptr_t *)((unsigned char *)arg1 + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)(((uint16_t)arg4) * (uint32_t)arg2)) * XI_BY(8, 16));
     *out_edx = edx;
-    return (XI_GLOBAL(uint32_t, 0x10389dacu));
-L_10257813: ;
+    return g_10389dac;
+L_10257813:;
     *out_edx = edx;
-    return arg1 + xi_ld32(XI_PTR(unsigned char *, arg1 + arg3 * 8u + (uint16_t)arg4 * arg2 * 8u));
+    return (uintptr_t)(((unsigned char *)arg1 + ((int32_t)((uint32_t)(*(uintptr_t *)((unsigned char *)arg1 + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)(((uint16_t)arg4) * (uint32_t)arg2)) * XI_BY(8, 16))))) * XI_BY(1, 5)));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_GetDataOrDefault(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DmsgText_GetDataOrDefault((a0), (struct o_102577e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

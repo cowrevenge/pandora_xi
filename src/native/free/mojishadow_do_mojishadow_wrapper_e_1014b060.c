@@ -13,7 +13,7 @@ uint32_t mojishadow_do_mojishadow_wrapper_e(uint32_t arg4, uintptr_t arg5, uint3
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     if (g_1057842c != 0)
     {
         ecx = g_1057842c;
@@ -40,7 +40,7 @@ L_1014b081:;
 L_1014b0a0:;
     *out_edx = arg1;
     t3 = (XI_AT(-24) mojishadow_wrapper_f(0u, arg5, arg1, arg2, arg3, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx));
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     return t3;
     return eax;

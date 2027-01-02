@@ -10,9 +10,9 @@ void advance_touch_globals_indirect_a_wrapper(uintptr_t param_1, uintptr_t *out_
     if (param_1 != 0)
     {
         uVar1 = (advance_touch_globals_indirect(out_eax), (uint32_t)(*out_eax));
-        ((struct o_1000da80_t3 *)param_1)->f_0 = uVar1;
+        ((struct o_100033c0_v18 *)param_1)->f_0 = uVar1;
         uVar1 = (advance_touch_globals_indirect_a(out_eax), (uint32_t)(*out_eax));
-        ((struct o_1000da80_t3 *)param_1)->f_4 = uVar1;
+        ((struct o_100033c0_v18 *)param_1)->f_4 = uVar1;
     }
     *out_eax = param_1;
     return;

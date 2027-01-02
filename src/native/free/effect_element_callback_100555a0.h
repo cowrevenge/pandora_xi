@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t effect_element_callback(struct o_1005e0e0_0 **arg1, uint32_t in_edx);
+uintptr_t effect_element_callback(struct o_10005a40_v6471 **arg1, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define effect_element_callback(a0, a1) ((uint32_t)(uintptr_t)effect_element_callback((struct o_1005e0e0_0 **)(uintptr_t)(a0), (a1)))
+#define effect_element_callback(a0, a1) ((uint32_t)(uintptr_t)effect_element_callback((struct o_10005a40_v6471 **)(uintptr_t)(a0), (a1)))
 #endif

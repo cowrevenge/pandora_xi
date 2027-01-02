@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "mog_house_is_layout_allowed_100f96e0.h"
 
-uintptr_t mog_house_is_layout_allowed(struct o_100f96e0_0 *arg1)
+uintptr_t mog_house_is_layout_allowed(uintptr_t arg1)
 {
     uintptr_t eax;
     if (arg1 != 0)
     {
-        eax = (uintptr_t)arg1;
+        eax = arg1;
         goto L_100f96f1;
     }
     if (g_104dfd98 == 0)
@@ -23,4 +23,4 @@ L_100f9701:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define mog_house_is_layout_allowed(a0) ((uint32_t)(uintptr_t)mog_house_is_layout_allowed((struct o_100f96e0_0 *)(uintptr_t)(a0)))
+#define mog_house_is_layout_allowed(a0) ((uint32_t)(uintptr_t)mog_house_is_layout_allowed((uintptr_t)(uintptr_t)(a0)))

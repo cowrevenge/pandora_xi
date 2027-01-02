@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GNString_do_tolower_b_10109600.h"
 
-uint32_t GNString_do_tolower_b(uint32_t pnx_entry, uintptr_t self, struct o_10064440_0 *arg1, uint32_t in_cf, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_10004f10_18 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t GNString_do_tolower_b(uint32_t pnx_entry, uintptr_t self, struct o_10067de0_1 *arg1, uint32_t in_cf, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_10004f10_18 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -445,9 +445,9 @@ E_1010961d:;
     }
 L_10109621:;
 E_10109621:;
-    if (((struct o_10063b80_v85 *)eax)->f_4 != 0)
+    if (((struct o_1004e8d0_v14007 *)eax)->f_4 != 0)
     {
-        ecx = ((struct o_10063b80_v85 *)eax)->f_4;
+        ecx = ((struct o_1004e8d0_v14007 *)eax)->f_4;
         goto L_1010963e;
     }
 E_10109628:;
@@ -526,21 +526,21 @@ E_1010966c:;
         goto L_101096b9;
     }
 E_10109670:;
-    if (((struct o_1003e640_0 *)edi)->f_1 == 0u)
+    if (((struct o_1005e290_0 *)edi)->f_1 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003e640_0 *)edi)->f_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e290_0 *)edi)->f_1;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003e640_0 *)edi)->f_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e290_0 *)edi)->f_1;
     E_10109677:;
-        if (((struct o_1003e640_0 *)esi)->f_1 == 0u)
+        if (((struct o_1005e290_0 *)esi)->f_1 == 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
         }
         else
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
         E_1010967e:;
             esi = (uint32_t)esi + 1u;
             edi = (uint32_t)edi + 1u;
@@ -629,4 +629,4 @@ E_101096cb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_do_tolower_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) GNString_do_tolower_b(((a0) == 0x1010960eu ? 1u : (a0) == 0x10109612u ? 2u : (a0) == 0x1010961du ? 3u : (a0) == 0x10109621u ? 4u : (a0) == 0x10109628u ? 5u : (a0) == 0x10109630u ? 6u : (a0) == 0x10109635u ? 7u : (a0) == 0x1010963eu ? 8u : (a0) == 0x10109642u ? 9u : (a0) == 0x1010964du ? 10u : (a0) == 0x10109651u ? 11u : (a0) == 0x10109656u ? 12u : (a0) == 0x10109658u ? 13u : (a0) == 0x1010965eu ? 14u : (a0) == 0x10109664u ? 15u : (a0) == 0x10109668u ? 16u : (a0) == 0x1010966cu ? 17u : (a0) == 0x10109670u ? 18u : (a0) == 0x10109677u ? 19u : (a0) == 0x1010967eu ? 20u : (a0) == 0x10109682u ? 21u : (a0) == 0x101096a0u ? 22u : (a0) == 0x101096a9u ? 23u : (a0) == 0x101096b1u ? 24u : (a0) == 0x101096b9u ? 25u : (a0) == 0x101096bfu ? 26u : (a0) == 0x101096cbu ? 27u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10064440_0 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (struct o_10004f10_18 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define GNString_do_tolower_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) GNString_do_tolower_b(((a0) == 0x1010960eu ? 1u : (a0) == 0x10109612u ? 2u : (a0) == 0x1010961du ? 3u : (a0) == 0x10109621u ? 4u : (a0) == 0x10109628u ? 5u : (a0) == 0x10109630u ? 6u : (a0) == 0x10109635u ? 7u : (a0) == 0x1010963eu ? 8u : (a0) == 0x10109642u ? 9u : (a0) == 0x1010964du ? 10u : (a0) == 0x10109651u ? 11u : (a0) == 0x10109656u ? 12u : (a0) == 0x10109658u ? 13u : (a0) == 0x1010965eu ? 14u : (a0) == 0x10109664u ? 15u : (a0) == 0x10109668u ? 16u : (a0) == 0x1010966cu ? 17u : (a0) == 0x10109670u ? 18u : (a0) == 0x10109677u ? 19u : (a0) == 0x1010967eu ? 20u : (a0) == 0x10109682u ? 21u : (a0) == 0x101096a0u ? 22u : (a0) == 0x101096a9u ? 23u : (a0) == 0x101096b1u ? 24u : (a0) == 0x101096b9u ? 25u : (a0) == 0x101096bfu ? 26u : (a0) == 0x101096cbu ? 27u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10067de0_1 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (struct o_10004f10_18 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

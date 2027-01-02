@@ -36,7 +36,7 @@ uint32_t party_list_draw_pet_line(struct o_10202960_0 *self, uintptr_t arg2, uin
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    uintptr_t t21;
+    uint32_t t21;
     uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
@@ -156,9 +156,9 @@ L_1020299d:;
         eax = *((uintptr_t *)&g_104e1958.a_0[0].p_244);
         esi = esi + 0x214u;
     }
-    t21 = (XI_AT(-36) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), esi, ebx, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_eax), 0x66u, ebx, arg2, esi, eax, out_ecx, out_edx));
+    t21 = (uint32_t)(XI_AT(-36) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), esi, ebx, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_eax), 0x66u, ebx, arg2, esi, eax, out_ecx, out_edx));
     *out_ebx = in_ebx;
-    return ((uint32_t)t21 & 0xffffff00u) | 1u;
+    return (t21 & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

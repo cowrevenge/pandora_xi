@@ -7,7 +7,7 @@ uintptr_t CBasePin_DisconnectInternal(uintptr_t arg1, uint32_t in_edx, uintptr_t
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_1005e0e0_0 *t1;
+    struct o_10005a40_v6471 *t1;
     uintptr_t t2;
     uint32_t t3;
     struct o_100030c0_v5 **t4;

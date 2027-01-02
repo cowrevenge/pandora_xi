@@ -1,67 +1,74 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10152580 */
 #define XI_TYPED
 #include "CTkTrade_TkRecvItemTradeReq_10152580.h"
+#include "CTkTrade_recvTradeRequest_10152150.h"
 
-uint32_t CTkTrade_TkRecvItemTradeReq(uint32_t pnx_entry, struct o_10099ae0_v251 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkTrade_TkRecvItemTradeReq(uint32_t pnx_entry, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_ebx = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t10;
     uint32_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uintptr_t t4;
     uint32_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             goto E_10152595;
         case 2:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             goto E_1015259f;
         case 3:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             goto E_101525b6;
         case 4:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             goto E_101525b9;
         case 5:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             goto E_101525cd;
         case 6:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             goto E_101525d0;
         case 7:
-            eax = (*out_eax);
+            eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             goto E_101525e3;
         default:
             break;
     }
-E_10152580:;
-    if (g_10480af0.a_0[arg3->f_8] == 0)
+    if (g_10480af0.a_0[((struct o_10152580_1 *)arg3)->f_8] == 0)
     {
-        eax = arg3->f_8;
+        eax = ((struct o_10152580_1 *)arg3)->f_8;
         goto L_101525d0;
     }
-    eax = arg3->f_8;
-    ecx = g_10480af0.a_0[arg3->f_8];
+    eax = ((struct o_10152580_1 *)arg3)->f_8;
+    ecx = g_10480af0.a_0[((struct o_10152580_1 *)arg3)->f_8];
 E_10152595:;
     t1 = ((struct o_10076ff0_v1707 *)ecx)->f_210;
     if (((uint16_t)t1) == 0u)
@@ -69,42 +76,50 @@ E_10152595:;
         goto L_101525b9;
     }
 E_1015259f:;
-    t2 = arg3->f_4;
+    t2 = ((struct o_10152580_1 *)arg3)->f_4;
     *out_eax = t2;
-    *out_edx = (uintptr_t)arg3;
-    t3 = XI_CALL_AT(0, (uintptr_t)c_10152150, 0x2u, (uintptr_t)0u, (uintptr_t)g_10578484, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)eax, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)ecx + 0x214u))));
+    *out_edx = arg3;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t3 = ((XI_AT(-16) CTkTrade_recvTradeRequest_10152150((struct o_10152150_0 *)g_10578484, (*out_edx), reg_ebx, reg_esi, reg_edi, t2, eax, (uint32_t)ecx + 0x214u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_ebx, &pnx_callee_esi, &pnx_callee_edi)), (uint32_t)pnx_callee_eax);
+    }
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
 E_101525b6:;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (eax & 0xffffff00u) | 1u;
 L_101525b9:;
 E_101525b9:;
-    t5 = arg3->f_4;
+    t5 = ((struct o_10152580_1 *)arg3)->f_4;
     *out_eax = t5;
-    *out_edx = (uintptr_t)arg3;
-    t6 = XI_CALL_AT(0, (uintptr_t)c_10152150, 0x2u, (uintptr_t)0u, (uintptr_t)g_10578484, (uintptr_t)0u, 3u, (uintptr_t)t5, (uintptr_t)eax, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)ecx + 0x7cu))));
+    *out_edx = arg3;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t6 = ((XI_AT(-16) CTkTrade_recvTradeRequest_10152150((struct o_10152150_0 *)g_10578484, (*out_edx), reg_ebx, reg_esi, reg_edi, t5, eax, (uint32_t)ecx + 0x7cu, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_ebx, &pnx_callee_esi, &pnx_callee_edi)), (uint32_t)pnx_callee_eax);
+    }
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
 E_101525cd:;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (eax & 0xffffff00u) | 1u;
 L_101525d0:;
 E_101525d0:;
-    t8 = arg3->f_4;
+    t8 = ((struct o_10152580_1 *)arg3)->f_4;
     *out_eax = t8;
-    *out_edx = (uintptr_t)arg3;
-    t9 = XI_CALL_AT(0, (uintptr_t)c_10152150, 0x2u, (uintptr_t)0u, (uintptr_t)g_10578484, (uintptr_t)0u, 3u, (uintptr_t)t8, (uintptr_t)eax, (uintptr_t)0u);
+    *out_edx = arg3;
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t9 = ((XI_AT(-16) CTkTrade_recvTradeRequest_10152150((struct o_10152150_0 *)g_10578484, (*out_edx), reg_ebx, reg_esi, reg_edi, t8, eax, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_ebx, &pnx_callee_esi, &pnx_callee_edi)), (uint32_t)pnx_callee_eax);
+    }
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
 E_101525e3:;
     *out_edx = edx;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return (eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkTrade_TkRecvItemTradeReq(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkTrade_TkRecvItemTradeReq(((a0) == 0x10152595u ? 1u : (a0) == 0x1015259fu ? 2u : (a0) == 0x101525b6u ? 3u : (a0) == 0x101525b9u ? 4u : (a0) == 0x101525cdu ? 5u : (a0) == 0x101525d0u ? 6u : (a0) == 0x101525e3u ? 7u : 0u), (struct o_10099ae0_v251 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkTrade_TkRecvItemTradeReq(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkTrade_TkRecvItemTradeReq(((a0) == 0x10152595u ? 1u : (a0) == 0x1015259fu ? 2u : (a0) == 0x101525b6u ? 3u : (a0) == 0x101525b9u ? 4u : (a0) == 0x101525cdu ? 5u : (a0) == 0x101525d0u ? 6u : (a0) == 0x101525e3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

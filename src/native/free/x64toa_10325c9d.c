@@ -23,16 +23,16 @@ void x64toa(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uint
     uint32_t t9;
     if (arg_0x14 == 0)
     {
-        esi = (uintptr_t)((struct o_1010c590_v74 *)arg_0xc);
+        esi = (uintptr_t)((struct o_10108b50_v680 *)arg_0xc);
         ebx = arg1;
         edi = arg2;
     }
     else
     {
-        esi = (uintptr_t)((struct o_1010c590_v74 *)arg_0xc);
-        ((struct o_1010c590_v74 *)esi)->f_0 = (uint8_t)0x2du;
+        esi = (uintptr_t)((struct o_10108b50_v680 *)arg_0xc);
+        ((struct o_10108b50_v680 *)esi)->f_0 = (uint8_t)0x2du;
         ebx = -(uint32_t)arg1;
-        esi = (uintptr_t)(&((struct o_1010c590_v74 *)esi)->p_1);
+        esi = (uintptr_t)(&((struct o_10108b50_v680 *)esi)->p_1);
         edi = -((uint32_t)arg2 + (arg1 != 0));
     }
     arg_0xc = (uintptr_t)((struct x_menu_conf1 *)esi);

@@ -3,9 +3,8 @@
 #include "recv_0x052_eventucoff_100a2050.h"
 #include "EventTargetCancel_100875c0.h"
 
-uint32_t recv_0x052_eventucoff(struct o_10028cd0_v170 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t recv_0x052_eventucoff(struct o_10005a40_v6916 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    XI_ENTER
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edx;
@@ -50,7 +49,7 @@ L_100a206a:;
     g_10485a70.f_0_1 = (uint8_t)1u;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (XI_AT(-4) EventTargetCancel((uint32_t)(*out_eax), out_edx));
+    t3 = EventTargetCancel((*out_eax), out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
@@ -88,4 +87,4 @@ L_100a20dc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x052_eventucoff(a0, a1, a2, a3, a4) (XI_SP(a2) recv_0x052_eventucoff((struct o_10028cd0_v170 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define recv_0x052_eventucoff(a0, a1, a2, a3, a4) recv_0x052_eventucoff((struct o_10005a40_v6916 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

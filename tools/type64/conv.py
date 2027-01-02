@@ -212,7 +212,7 @@ def load(entries,paths,root):
         except Exception as x: bad[e]='parse: '+str(x)[-50:]; continue
         fn=[x for x in ast.ext if isinstance(x,c_ast.FuncDef)]
         if len(fn)!=1 or [x for x in ast.ext if not isinstance(x,(c_ast.FuncDef,c_ast.Typedef))]: bad[e]='shape'; continue
-        u.fn=fn[0]; u.name=u.fn.decl.name; u.dt={}; u.ut={}; u.ph={}; u.fro={}; u.fown={}; u.home={}; u.ast=u.fn
+        u.fn=fn[0]; u.name=u.fn.decl.name; u.fro={}; u.ast=u.fn
         u.entries=sorted(set(int(x,16) for m in re.findall(r'switch\s*\(\s*pnx_entry\s*\)\s*\{(.*?)\n\s*default',T.code(raw),re.S) for x in re.findall(r'case\s+(0x[0-9a-fA-F]+)',m)))
         u.vars={}; u.params=[]
         a=u.fn.decl.type.args
@@ -407,7 +407,9 @@ class An:
         if r.k!='u32': NOP.add(id(dst)); return
         if r.k2=='code': f(dst).cp=1; NOP.add(id(dst)); return
         if r.c is not None and not isimg(r.c): NOP.add(id(dst)); return
-        if r.lin and (r.lin[1] or r.lin[2]) and not fixed(r.lin[0]) and (f(r.lin[0]).obj is None or f(r.lin[0]).num): num(V(dst)); NOP.add(id(dst)); return
+        if r.lin and (r.lin[1] or r.lin[2]) and not fixed(r.lin[0]) and (f(r.lin[0]).obj is None or f(r.lin[0]).num):
+            num(V(dst))
+            NOP.add(id(dst)); return
         t=s.tvof(r)
         if t is not None: (EDGE if ed is None else ed)[site]=(t,dst)
         else: NOP.add(id(dst))
@@ -482,14 +484,25 @@ class An:
             v2=V(v.tv,v.c,v.lin,'u32'); v2.n=v.n; v2.k2=v.k2; return v2
         if v.k=='u32': num(v)
         return V(k=k,w=w,c=v.c if k in('n','q') else None)
-    def addr(s,v):
+    def far(s,v,n):
+        """the last round still does not say what this address starts from: it is a place of its own, and everything it is made of is kept as wide as an address"""
+        for t in s.terms(n):
+            if s.scale(t) is not None: continue
+            x=s.ev(t)
+            if x.k=='u32' and x.tv is not None and x.c is None and f(x.tv).obj is None and not f(x.tv).cp: f(x.tv).cp=1; CH[0]+=1
+        while isinstance(n,c_ast.Cast) or isinstance(n,c_ast.FuncCall) and isinstance(n.name,c_ast.ID) and n.name.name in('__p','__g'): n=n.expr if isinstance(n,c_ast.Cast) else n.args.exprs[0]
+        FAR.add(id(n)); t=once(n,TV); pobj(t); return t
+    def addr(s,v,n=None):
         if v.k!='u32': raise No('address of kind '+v.k)
         if v.lin is None:
-            if v.c is not None: raise No('constant address')
+            if v.c is not None:
+                if PASSNO[0]>=LATE and n is not None: return (s.far(v,n),0,[])
+                raise No('constant address')
             if v.tv is not None: return (v.tv,0,[])
             if v.n is not None and s.pick(v.n):
                 v=s.ev(v.n)
                 if v.lin is not None: return v.lin
+            if PASSNO[0]>=LATE and n is not None: return (s.far(v,n),0,[])
             raise No('computed address')
         return v.lin
     def outcell(s,a):
@@ -503,10 +516,10 @@ class An:
         args=n.args.exprs if n.args else []
         if nm in('__p','__g'): return s.ev(args[0])
         if nm in LD:
-            w,k=LD[nm]; l=s.addr(s.ev(args[0])); t=cell(l,w,k,s.u)
+            w,k=LD[nm]; l=s.addr(s.ev(args[0]),args[0]); t=cell(l,w,k,s.u)
             return V(t,lin=(t,0,[])) if k=='u32' else V(k=k,w=w)
         if nm in ST:
-            w,k=ST[nm]; l=s.addr(s.ev(args[0])); t=cell(l,w,k,s.u); la=s.u.last; r=s.ev(args[1]); LASTO[('s',id(n))]=la
+            w,k=ST[nm]; l=s.addr(s.ev(args[0]),args[0]); t=cell(l,w,k,s.u); la=s.u.last; r=s.ev(args[1]); LASTO[('s',id(n))]=la
             if r.k=='s': raise No('old stack address stored')
             if k=='u32': s.asg(V(t),r,('s',id(n)))
             return V(k='v')
@@ -519,7 +532,9 @@ class An:
                 if v.k in('s','e','x','v'): raise No('old stack address passed as a value')
                 if v.k2=='code' or v.c is not None and not v.lin: continue
                 if v.k!='u32': continue
-                if v.lin and v.lin[0]=='F': raise No('a local handed to a call whose target is not known')
+                if v.lin and v.lin[0]=='F':                          # who is called is not known, so how far it looks is not either: all up to the next one
+                    if v.lin[2]: raise No('a local handed to a call whose target is not known')
+                    frame(s.u,v.lin[1]); s.u.gh.add(v.lin[1]); continue
                 t=s.tvof(v)
             t=once(n,TV); f(t).cp=1
             return V(t,lin=(t,0,[]))
@@ -572,8 +587,10 @@ class An:
                     p=c.vars[pn]
                     if '*' in pt:
                         if v.c is not None and not v.lin and v.k2!='code': continue
+                        if PASSNO[0] and v.lin and v.lin[1] and not v.lin[2] and not fixed(v.lin[0]) and f(v.lin[0]).obj is None and not f(v.lin[0]).num and abs(v.lin[1])<0x10000: pobj(v.lin[0])   # so many bytes into something: that is where the pointer comes from
                         tv=s.tvof(v)
                         if tv is None and v.n is not None and s.pick(v.n): v=s.ev(v.n); tv=s.tvof(v)
+                        if tv is None and PASSNO[0]>=LATE: tv=s.far(v,args[i_])
                         if tv is None: raise No('computed address passed')
                         pobj(p[1]); VED[('a',id(n),i_)]=(tv,p[1])
                     else: s.flow(p[1],v,('a',id(n),i_),VED)
@@ -602,7 +619,7 @@ class An:
         if n.op=='*' and s.u.flow.cell(n): t=utv(s.u,n); return V(t,lin=(t,0,[]))
         if n.op=='*' and pnxp(s.u,n.expr): return V(k=pnxp(s.u,n.expr))
         if n.op=='*':
-            l=s.addr(s.ev(n.expr)); ty=s.ptype(n.expr); w,k=width_of(ty); t=cell(l,w,k,s.u)
+            l=s.addr(s.ev(n.expr),n.expr); ty=s.ptype(n.expr); w,k=width_of(ty); t=cell(l,w,k,s.u)
             return V(t,lin=(t,0,[])) if k=='u32' else V(k=k,w=w)
         if n.op=='&':
             if isinstance(n.expr,c_ast.ID):
@@ -684,7 +701,11 @@ class An:
             if v.k!='u32' or v.k2 or v.c is not None or v.tv is None: continue
             if any(f(v.tv) is f(x) for x in c): return False
             c.append(v.tv)
-        c=[x for x in c if not f(x).num]
+        c0=c; c=[x for x in c if not f(x).num]
+        if len(c)>1 and PASSNO[0] and PREFARG:                                # two that nobody told apart: what was handed in is the object, a register counts
+            q=[v.tv for t in s.terms(n) if isinstance(t,c_ast.ID) and re.match(r'^(self$|arg|param_|p\d)',t.name) for v in [s.ev(t)] if v.tv is not None]
+            q=[x for x in c if any(f(x) is f(y) for y in q)]
+            if len(q)==1: c=q
         if len(c)!=1: return False
         if f(c[0]).obj is None: pobj(c[0]); return True
         return False
@@ -750,7 +771,18 @@ class An:
             if len(cand)==1:
                 x,y,yn=cand[0]; sc=s.scale(yn) or (yn,1)
                 num(s.ev(sc[0])); return V(None,lin=(x.lin[0],x.lin[1],x.lin[2]+[(sc[0],sc[1]*(pw if x is a else 1))]))
-            if len(cand)==2: raise No('sum of two pointers')
+            if len(cand)==2:
+                def worth(x,yn):
+                    b_=x.lin[0]; m=a_n(yn)
+                    if fixed(b_): return (3,0)
+                    o=fo(f(b_).obj); return (2 if m and re.match(r'^(self$|arg|param_)',m) else 1,len(o.cells)+4*len(o.idx))
+                def a_n(z):
+                    while isinstance(z,(c_ast.Cast,)) or isinstance(z,c_ast.BinaryOp): z=z.expr if isinstance(z,c_ast.Cast) else z.left
+                    return z.name if isinstance(z,c_ast.ID) else None
+                wa,wb=worth(a,n.left),worth(b,n.right)
+                if wa==wb or a.lin[2] and b.lin[2]: raise No('sum of two pointers')
+                i_=0 if wa>wb else 1; s.u.b2[id(n)]=i_; x,y,yn=cand[i_]          # one of them only counts: its variable was used for a pointer somewhere else
+                return V(None,lin=(x.lin[0],x.lin[1],x.lin[2]+[(yn,pw if x is a else 1)]))
             r=V(None,lin=None); r.n=n; return r
         if op=='-':
             if a.tv is not None and b.tv is not None and (f(a.tv).obj or f(b.tv).obj): return V()
@@ -760,7 +792,7 @@ def reset():
     del ALLO[:]; IMGO.clear(); CLSO.clear(); KEEP.clear(); OWN.clear(); EDGE.clear(); VED.clear(); LASTO.clear(); VTS.clear(); LINK.clear(); SIG.clear(); KV.clear(); SHR.clear(); TU.clear(); RAWT.clear(); NOSTEP.clear(); CVED.clear(); NW[0]=0; ELM.clear()
     for u in UN.values():
         u.dt={}; u.ut={}; u.ph={}
-        u.fro={}; u.fown={}; u.home={}
+        u.fro={}; u.fown={}; u.home={}; u.gh=set(); u.b2={}
         for v in u.vars.values(): v[1]=TV(); del v[3:]
         for k in [k for k,v in u.vars.items() if v[2]=='local']: del u.vars[k]
         u.rtv=TV()
@@ -924,6 +956,7 @@ def masks():
     for s_,d,v,_tg in REL:
         s_,v=fo(s_),fo(v)
         if s_ is v or s_.bad or v.bad: continue
+        if s_.step<0: continue
         if s_.step: d%=s_.step
         if d&3 or s_.step&3 or (id(s_),d,id(v)) in done: continue
         done.add((id(s_),d,id(v)))
@@ -977,6 +1010,19 @@ def masks():
         if m:
             for (a,w),t in o.cells.items():
                 if w==4 and a>=0 and m>>a&1 and not wide(t): f(t).cp=1; CH[0]+=1
+def handed(u):
+    """a local whose address goes to an unknown function: it ends where the next such local, or a pointer, begins"""
+    ks=sorted(u.fro)
+    for off in u.gh:
+        if off>=0: continue
+        o=fo(u.fro[off]); end=0
+        if (0,4) in o.cells and wide(o.cells[(0,4)]): end=off+4
+        else:
+            for k in ks:
+                if k<=off: continue
+                x=fo(u.fro[k]); c=x.cells.get((0,4))
+                if k>=0 or k in u.gh or c is not None and wide(c): end=min(k,0); break
+        o.siz=max(getattr(o,'ext',0) or 0,max([a+w for a,w in o.cells if a>=0]+[0]),end-off); EXT.pop(id(o),None)
 def nest(space):
     """variables of one address space, by address: one that starts inside another is a part of it"""
     own={}; run=None
@@ -1085,7 +1131,9 @@ def solve(live,most=40):
             elif (a.obj is not None or a.cp) and not b.cp: b.cp=1; CH[0]+=1; NW[0]+=1
             elif b.cp and not a.cp and a.obj is None: a.cp=1; CH[0]+=1; NW[0]+=1
         OWN.clear(); OWN.update(nest(IMGO))
-        for e in live: UN[e].fown=nest(UN[e].fro)
+        for e in live:
+            if UN[e].gh: handed(UN[e])
+            UN[e].fown=nest(UN[e].fro)
         for x,y in ELM.values(): REL.append((x,0,y,'element')); REL.append((y,0,x,'element'))
         for site,((o,d),c) in VTS.items(): REL.append((o,d,KV.setdefault(c,Obj()),('table',c,site[1])))
         for c,k in KV.items():
@@ -1272,6 +1320,7 @@ ALLO=[]
 # ------------------------------------------------------------------------------------------------ values, not variables
 from flow import Flow,strip
 LOCAL=[0]; PASS=[]
+PASSNO=[1]; PREFARG=False; FAR=set()
 POLY={}          # (function, parameter) -> what it reads there: plain numbers without a gap, or nothing at all
 RETP={}          # function -> 'new' (memory nobody has typed yet) or the index of the parameter it hands back
 ALLOC=re.compile(r'(?i)(^|_)(malloc|operator_new|Allocator_Generic|Mem_Alloc\w*|sqMemRealloc|SqMem_AllocZeroed|sqMemPoolAlloc|sqMemAlloc\w*|calloc|realloc|alloc_small|alloc_large)$')
@@ -1553,6 +1602,7 @@ def seed():
             if not n.startswith('pnx_') and '*' not in ty and width_of(ty)[1]=='u32': f(dtv(UN[k[1]],('p',n)) if n in UN[k[1]].track else UN[k[1]].vars[n][1]).cp=1
         elif k[0]=='G':
             o=img(int(k[1],16)); f(o.cells.setdefault((0,4),TV())).cp=1
+LATE=2
 def analyse(entries):
     """to a fixed point; units that cannot be read are dropped and reported"""
     no={}
@@ -1563,17 +1613,24 @@ def analyse(entries):
     if not POLY: generic(live); reset()
     if CUTF and os.path.exists(CUTF): CUTS.update(tuple(x) for x in json.load(open(CUTF)))
     for q in range(CUTR[0]):
-        seed(); last=-1
+        seed(); last=-1; late={}; nl=None                             # what an address starts from may only be known after a round
         for r in range(8):
-            c0=CH[0]
+            c0=CH[0]; PASSNO[0]=r
             for e in list(live):
                 u=UN[e]; u.callees=set()
                 try: An(u).run()
-                except No as x: no[e]=str(x); live.remove(e)
+                except No as x:
+                    if r<LATE and str(x) in('computed address','computed address passed','address with no base','constant address'): late[e]=str(x); continue
+                    no[e]=str(x); live.remove(e)
                 except RecursionError: no[e]='deep'; live.remove(e)
+                else: late.pop(e,None)
             m=solve(live,4 if r==0 else 5 if q<CUTR[0]-1 else 9)
             if VERB: print('    round %d pass %d: %d changes, %d units readable, %d rounds of solving, %.0f s'%(q,r,CH[0]-c0,len(live),m,time.time()-T0),flush=True)
-            if r>=1: break
+            if VERB: print('      %d units wait for what an address starts from'%len(late),flush=True)
+            if r>=LATE or r>=1 and (not late or nl==len(late)): break
+            nl=len(late)
+        for e in late:
+            if e in live: no[e]=late[e]; live.remove(e)
         n,k,new=conflicts() if q<CUTR[0]-1 else (0,0,[])          # the last round has nobody left to cut for
         if VERB: print('    %d fields in conflict, %d of them for no function; cut: %s'%(n,k,[(c,x[0],UN[x[1]].name if x[1] in UN else x[1])+x[2:] for c,x in new][:40]),flush=True)
         if DIAG: DIAG[0](('round',q))

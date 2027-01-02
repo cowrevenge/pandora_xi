@@ -3,21 +3,21 @@
 #include "sceVu0OuterProduct_10027550.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-uintptr_t sceVu0OuterProduct(uintptr_t arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t sceVu0OuterProduct(uintptr_t arg1, struct o_10003890_v392 *arg2, struct o_10003890_v392 *arg3, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     double d1;
@@ -48,4 +48,4 @@ uintptr_t sceVu0OuterProduct(uintptr_t arg1, struct o_1001e6d0_1 *arg2, struct o
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sceVu0OuterProduct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) sceVu0OuterProduct((uintptr_t)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define sceVu0OuterProduct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a4) sceVu0OuterProduct((uintptr_t)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

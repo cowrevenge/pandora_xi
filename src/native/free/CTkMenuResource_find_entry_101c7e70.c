@@ -34,7 +34,7 @@ L_101c7e9c:;
     if (((int32_t)(ebx + 1u)) < ((int32_t)self->f_8))
     {
         ebx = ebx + 1u;
-        edi = (uint32_t)edi + (uint32_t)self->f_4;
+        edi = (uint32_t)edi + self->f_4;
         goto L_101c7e86;
     }
 L_101c7ea9:;

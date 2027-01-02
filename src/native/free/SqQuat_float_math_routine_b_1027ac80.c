@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_float_math_routine_b_1027ac80.h"
 
-uintptr_t SqQuat_float_math_routine_b(struct o_10026ef0_0 *arg1, struct o_1001e6d0_1 *arg2, struct o_10014390_v713 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t SqQuat_float_math_routine_b(struct o_10026ef0_0 *arg1, struct o_10003890_v392 *arg2, struct o_10005a40_v6653 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -41,4 +41,4 @@ L_1027ace1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqQuat_float_math_routine_b((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_10014390_v713 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6)))
+#define SqQuat_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqQuat_float_math_routine_b((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10005a40_v6653 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6)))

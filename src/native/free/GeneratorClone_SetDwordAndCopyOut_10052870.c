@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorClone_SetDwordAndCopyOut_10052870.h"
 
-uintptr_t GeneratorClone_SetDwordAndCopyOut(struct o_10010020_4 *param_1, struct o_10010020_4 *param_2, uintptr_t param_3)
+uintptr_t GeneratorClone_SetDwordAndCopyOut(struct o_10005a40_v6732 *param_1, struct o_10005a40_v6732 *param_2, uintptr_t param_3)
 {
     uintptr_t reg_edx = 0u;
     param_1->f_0 = param_3;
@@ -12,4 +12,4 @@ uintptr_t GeneratorClone_SetDwordAndCopyOut(struct o_10010020_4 *param_1, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_SetDwordAndCopyOut(a0, a1, a2) ((uint32_t)(uintptr_t)GeneratorClone_SetDwordAndCopyOut((struct o_10010020_4 *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))
+#define GeneratorClone_SetDwordAndCopyOut(a0, a1, a2) ((uint32_t)(uintptr_t)GeneratorClone_SetDwordAndCopyOut((struct o_10005a40_v6732 *)(uintptr_t)(a0), (struct o_10005a40_v6732 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

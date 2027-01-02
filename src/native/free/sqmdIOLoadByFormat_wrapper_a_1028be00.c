@@ -4,7 +4,7 @@
 #include "Texture_set_global_indirect_10298eb0.h"
 #include "sqmdIOLoadByFormat_1028bd30.h"
 
-void sqmdIOLoadByFormat_wrapper_a(struct o_100da750_v752 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmdIOLoadByFormat_wrapper_a(struct o_1026ea20_2 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -17,4 +17,4 @@ void sqmdIOLoadByFormat_wrapper_a(struct o_100da750_v752 *param_1, uintptr_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdIOLoadByFormat_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a1) sqmdIOLoadByFormat_wrapper_a((struct o_100da750_v752 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define sqmdIOLoadByFormat_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a1) sqmdIOLoadByFormat_wrapper_a((struct o_1026ea20_2 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

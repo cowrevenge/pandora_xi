@@ -1,20 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10071ae0 */
 #define XI_TYPED
 #include "YmScheduler_fn_10071ae0_10071ae0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
 uintptr_t YmScheduler_fn_10071ae0(void *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-8) YmScheduler_dtor((struct o_10071de0_0 *)self, in_eax, (*out_edx), out_edx)), 0u);
+    t1 = (XI_AT(-8) YmScheduler_dtor((struct o_10071de0_0 *)self, in_eax, (*out_edx), out_edx));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))
@@ -27,13 +28,12 @@ uintptr_t YmScheduler_fn_10071ae0(void *self, uint32_t arg1, uintptr_t in_eax, u
         ecx = t2;
         edx = t3;
         *out_edx = edx;
-        XI_CALL_AT(-4, (uintptr_t)c_10028710, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)self, out_edx);
         t4 = (*out_edx);
         edx = t4;
     }
     *out_edx = edx;
     return (uintptr_t)self;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

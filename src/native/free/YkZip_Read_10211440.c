@@ -1,43 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10211440.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10211440 */
+#define XI_TYPED
 #include "YkZip_Read_10211440.h"
 
-void YkZip_Read(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void YkZip_Read(struct o_10211440_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t *out_eax)
 {
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + param_3) < (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu)))
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (((int32_t)((uint32_t)param_1->f_8 + (uint32_t)param_3)) < ((int32_t)param_1->f_c))
     {
         esi = param_3;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu));
-        edx = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-        esi = eax - edx;
+        eax = param_1->f_c;
+        edx = param_1->f_8;
+        esi = (uint32_t)eax - (uint32_t)edx;
     }
-    if ((int32_t)esi > 0)
+    if (((int32_t)esi) > 0)
     {
         edx = 0u;
-L_10211462: ;
-        t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 4u));
-        t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    L_10211462:;
+        t1 = param_1->f_4;
+        t2 = param_1->f_8;
         param_3 = edx;
-        xi_st8(XI_PTR(unsigned char *, t1 + t2), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_2 + edx))));
-        t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 1u;
+        *(uint8_t *)(t1 + t2) = (uint8_t)(*(uint8_t *)(param_2 + edx));
+        t3 = (uint32_t)param_1->f_8 + 1u;
         t4 = param_3;
-        xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(t3));
-        if ((int32_t)(t4 + 1u) < (int32_t)esi)
+        param_1->f_8 = t3;
+        if (((int32_t)((uint32_t)t4 + 1u)) < ((int32_t)esi))
         {
-            edx = t4 + 1u;
+            edx = (uint32_t)t4 + 1u;
             goto L_10211462;
         }
     }
-    { *out_eax = esi; return; }
+    {
+        *out_eax = esi;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkZip_Read(a0, a1, a2, a3) YkZip_Read((struct o_10211440_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

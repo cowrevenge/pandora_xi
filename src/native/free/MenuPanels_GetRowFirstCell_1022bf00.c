@@ -8,7 +8,7 @@ void MenuPanels_GetRowFirstCell(uintptr_t param_1, uintptr_t in_esi, uintptr_t *
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    *out_eax = (uintptr_t)((struct o_10078260_15 *)DmsgText_GetCell(0u, ((struct o_10076ff0_v2238 *)(*out_ecx)), (*out_eax), 0u, 0u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)((struct o_100873b0_v102 *)DmsgText_GetCell(0u, ((struct o_10076ff0_v2238 *)(*out_ecx)), (*out_eax), 0u, 0u, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return;
 }
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiActor_AddLock_100833b0.h"
 
-void CXiActor_AddLock(struct o_100833b0_0 *param_1)
+void CXiActor_AddLock(struct o_1002c990_v205 *param_1)
 {
     uintptr_t psVar1;
     if (((int32_t)param_1->f_70) != 0)
@@ -14,4 +14,4 @@ void CXiActor_AddLock(struct o_100833b0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiActor_AddLock(a0) CXiActor_AddLock((struct o_100833b0_0 *)(uintptr_t)(a0))
+#define CXiActor_AddLock(a0) CXiActor_AddLock((struct o_1002c990_v205 *)(uintptr_t)(a0))

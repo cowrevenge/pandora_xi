@@ -5,7 +5,7 @@
 void TargetMenu_GetEntryPtr(struct o_10153090_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     uintptr_t reg_edx = 0u;
-    uint32_t ecx;
+    uintptr_t ecx;
     if (((int32_t)param_2) < 0)
     {
         goto L_101530af;
@@ -17,7 +17,7 @@ void TargetMenu_GetEntryPtr(struct o_10153090_0 *param_1, uintptr_t param_2, uin
     ecx = param_1->f_24;
     reg_edx = (uint32_t)((int16_t)param_1->a_38[(int32_t)((uint32_t)param_2)].f_0_2);
     {
-        *out_eax = (uintptr_t)(&((struct o_n18273 *)&param_1->a_38[(int32_t)ecx])->a_0_1[(int32_t)((uint32_t)((int16_t)param_1->a_38[(int32_t)((uint32_t)param_2)].f_0_2))]);
+        *out_eax = (uintptr_t)(&((struct o_n22246 *)&param_1->a_38[(int32_t)((uint32_t)ecx)])->a_0_1[(int32_t)((uint32_t)((int16_t)param_1->a_38[(int32_t)((uint32_t)param_2)].f_0_2))]);
         return;
     }
 L_101530af:;

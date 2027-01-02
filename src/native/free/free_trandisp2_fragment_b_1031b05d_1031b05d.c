@@ -7,5 +7,4 @@ uint32_t free_trandisp2_fragment_b_1031b05d(uint32_t in_eax, double *pnx_st, uns
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, 1.0);
     return in_eax;
-    return 0u;
 }

@@ -8,8 +8,8 @@ uint32_t call_sqsnShadowVolumeSetPass_stub(void *param_1, uintptr_t in_eax, uint
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_ecx = (uintptr_t)param_1;
     uint32_t reg_edi = in_edi;
     uintptr_t reg_esi = in_esi;

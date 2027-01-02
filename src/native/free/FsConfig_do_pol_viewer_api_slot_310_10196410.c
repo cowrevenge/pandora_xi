@@ -123,7 +123,7 @@ E_1019643b:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t8 = (XI_AT(-12) FsConfig_do_pol_viewer_api_slot_e2c(0u, (void *)((struct o_10196410_1 *)(*out_ecx)), eax, reg_edi, (*out_edx), (uint32_t)(*out_esi), reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t8 = (uint32_t)(XI_AT(-12) FsConfig_do_pol_viewer_api_slot_e2c(0u, (void *)((struct o_10196410_1 *)(*out_ecx)), eax, reg_edi, (*out_edx), (uint32_t)(*out_esi), reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t9 = (*out_edx);
         if (((int32_t)t8) < 0)

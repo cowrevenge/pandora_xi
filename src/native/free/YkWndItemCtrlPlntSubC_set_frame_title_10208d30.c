@@ -14,8 +14,8 @@ void YkWndItemCtrlPlntSubC_set_frame_title(uintptr_t in_eax, struct o_10208d30_1
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (*out_ecx);
-    struct o_1001b2b0_v6 *iVar1;
-    iVar1 = ((struct o_1001b2b0_v6 *)(XI_AT(-8) CTkMenuCtrlData_GetDrawCtrlFrame((struct o_101181d0_0 *)(*out_ecx), in_eax, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi)));
+    struct o_100224d0_v1165 *iVar1;
+    iVar1 = ((struct o_100224d0_v1165 *)(XI_AT(-8) CTkMenuCtrlData_GetDrawCtrlFrame((struct o_101181d0_0 *)(*out_ecx), in_eax, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi)));
     iVar1->f_40 = 0;
     ((XI_AT(-8) YkWndItemCtrlPlntSubC_build_plant_title_shared_step((struct o_10208d50_0 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     return;

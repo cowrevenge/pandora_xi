@@ -16,7 +16,7 @@ void XiActor_fn_10085310(uintptr_t in_edx, uintptr_t *out_edx)
     esi = (uintptr_t)g_1047d578;
 L_1008531b:;
     *out_edx = edx;
-    XI_CALL_AT(0, (uintptr_t)((struct o_100817f0_v154 *)((struct o_100852d0_v8 *)esi)->f_0)->f_190, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
+    XI_CALL_AT(0, (uintptr_t)((struct o_100852d0_v8 *)esi)->f_0->f_190, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
     t1 = (*out_edx);
     if (((struct o_100852d0_v8 *)esi)->f_54 != 0)
     {

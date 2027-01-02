@@ -4,7 +4,7 @@
 #include "CYyObject_CYyObject_GetResFile_inner_step_10039610.h"
 #include "operator_delete_10311bf0.h"
 
-void CYyObject_GetResFile(struct o_100394d0_12 *param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CYyObject_GetResFile(struct o_100394d0_v35 *param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -23,4 +23,4 @@ void CYyObject_GetResFile(struct o_100394d0_12 *param_1, uint32_t param_2, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyObject_GetResFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CYyObject_GetResFile((struct o_100394d0_12 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CYyObject_GetResFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CYyObject_GetResFile((struct o_100394d0_v35 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

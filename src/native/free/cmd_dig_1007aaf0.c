@@ -3,7 +3,9 @@
 #include "cmd_dig_1007aaf0.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddErrMsg_10129d90.h"
 #include "NetCellFont_IsId50To99Or88Or89_100fd3a0.h"
+#include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
+#include "cmd_dig_send_action_1009fa70.h"
 #include "gcConfGmLevelGet_101cc350.h"
 #include "gcZoneCharID_100fc510.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
@@ -13,26 +15,7 @@
 #include "player_is_on_mount_101cbe60.h"
 #include "zone_map_get_ground_kind_under_target_10177750.h"
 
-/* not converted yet: XiAtelBuff_XiAtelBuff_can_dig */
-#ifdef XI_JUDGE32
-#include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
-#define XiAtelBuff_XiAtelBuff_can_dig(a0, a1, a2, a3) (XiAtelBuff_XiAtelBuff_can_dig)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void XiAtelBuff_XiAtelBuff_can_dig(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: cmd_dig_send_action */
-#ifdef XI_JUDGE32
-#include "cmd_dig_send_action_1009fa70.h"
-#ifdef XI_STACK
-#define cmd_dig_send_action(sp, a1, a2, a3) (cmd_dig_send_action)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define cmd_dig_send_action(sp, a1, a2, a3) (cmd_dig_send_action)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void cmd_dig_send_action(uintptr_t *, uintptr_t *, uintptr_t *);
-#define cmd_dig_send_action(sp, ...) (cmd_dig_send_action)(__VA_ARGS__)
-#endif
-uint32_t cmd_dig(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t cmd_dig(void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -62,7 +45,7 @@ uint32_t cmd_dig(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, ui
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    struct o_1007aaf0_v118 *t23;
+    struct o_1004e8d0_v12689 *t23;
     uintptr_t t24;
     uintptr_t t25;
     uintptr_t t26;
@@ -180,14 +163,14 @@ uint32_t cmd_dig(void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, ui
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (struct o_100a31d0_v56 *)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, (struct o_100a31d0_v56 *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (uintptr_t)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t22 = (*out_edx);
     *out_edx = t22;
     return arg3;
 L_1007ab68:;
     *out_edx = edx;
-    t23 = ((struct o_1007aaf0_v118 *)menu_fulllog_fn_101cc4f0());
+    t23 = ((struct o_1004e8d0_v12689 *)menu_fulllog_fn_101cc4f0());
     t24 = (*out_edx);
     t25 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c350_4;
     *out_ecx = t25;
@@ -212,7 +195,7 @@ L_1007ab68:;
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t30 = (XiAtelBuff_XiAtelBuff_can_dig(esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        t30 = (XiAtelBuff_XiAtelBuff_can_dig((struct o_10084370_v0 *)esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
     t31 = (*out_ecx);
     t32 = (*out_edx);
@@ -227,7 +210,7 @@ L_1007ab96:;
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (struct o_100a31d0_v56 *)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, (struct o_100a31d0_v56 *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (uintptr_t)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t33 = (*out_edx);
     *out_edx = t33;
@@ -237,16 +220,16 @@ L_1007aba9:;
     {
         goto L_1007abce;
     }
-    if ((((struct o_1007aaf0_v156 *)esi)->f_123 & 7u) != 4u)
+    if ((((struct o_1007aaf0_v156 *)esi)->f_123_1 & 7u) != 4u)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123 & 7u);
+        edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123_1 & 7u);
         goto L_1007abce;
     }
-    edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123 & 7u);
+    edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123_1 & 7u);
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (struct o_100a31d0_v56 *)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, (struct o_100a31d0_v56 *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddErrMsg(0u, (uintptr_t)g_10578158, 8u, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t34 = (*out_edx);
     *out_edx = t34;
@@ -271,7 +254,7 @@ L_1007abdf:;
     *out_edx = edx;
     {
         pnx_callee_eax = eax;
-        (cmd_dig_send_action(-8, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        (cmd_dig_send_action(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t38 = (*out_edx);
     edx = t38;
@@ -280,8 +263,5 @@ L_1007abe4:;
     return arg3;
 }
 
-#undef XiAtelBuff_XiAtelBuff_can_dig
-#undef cmd_dig_send_action
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_dig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) cmd_dig((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define cmd_dig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) cmd_dig((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

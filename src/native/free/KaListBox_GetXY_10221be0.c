@@ -7,13 +7,13 @@ uint32_t KaListBox_GetXY(struct o_1021f360_v22 *self, struct o_10004ed0_0 *arg1,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint16_t *)(uintptr_t)(xi_my + (-8)))
 #define l_6 (*(uint16_t *)(uintptr_t)(xi_my + (-6)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     uint16_t l_8;
     uint16_t l_6;
     uint16_t l_4;

@@ -8,7 +8,7 @@ void XiAtelBuff_ObjectDeleteSub_step_config_flag_get_shared_step(struct o_1008e1
     uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    if (!(((uint32_t)param_1->f_1d0 >> 8u) & 1u))
+    if (!((param_1->f_1d0 >> 8u) & 1u))
     {
         goto L_1008e219;
     }

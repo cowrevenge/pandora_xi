@@ -8,7 +8,7 @@ void SqshTriStrip_in_file_sqshTriStrip_inner_step(struct o_100013c0_t3 *param_1,
     *out_ecx = g_109aeca4;
     *out_edx = (uintptr_t)param_2;
     param_1->f_0 = g_109aeca4;
-    param_2->f_0 = g_109aeca8;
+    param_2->f_0 = (uintptr_t)g_109aeca8;
     return;
 }
 

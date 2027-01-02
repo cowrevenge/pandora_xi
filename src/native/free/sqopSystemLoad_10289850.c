@@ -4,6 +4,7 @@
 #include "SqopTrack_Reset_10289b60.h"
 #include "fn_10311f70_10311f70.h"
 #include "fn_103121bf_103121bf.h"
+#include "mdlview_printf_to_output_10291220.h"
 #include "sqopSystemLoad_step_sqop_read_u32_10289d10.h"
 #include "sqopSystemPreallocate_102897e0.h"
 #include "sqop_read_u32_10289580.h"
@@ -20,54 +21,42 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
 uint32_t sqopSystemLoad(uint32_t pnx_entry, void *self, struct o_10289850_2 *arg1, uintptr_t arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, struct o_10289850_18 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_40 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-16)))
 #define l_8 (*(uint8_t *)(uintptr_t)(xi_my + (-8)))
-#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_8 (*(struct o_102895d0_v12 *)(uintptr_t)(xi_my + (8)))
 #else
-    uintptr_t l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    uintptr_t l_30;
-    struct o_10010020_4 l_2c;
-    uintptr_t l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6146 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6146 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6146 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct x_menu_conf1 l_10;
     uint8_t l_8;
-    struct o_10002760_0 a_8;
-    a_8.f_0 = (uint32_t)arg2;
+    struct o_102895d0_v12 arg_at_8;
+    arg_at_8.f_0 = (uint32_t)arg2;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -235,7 +224,7 @@ uint32_t sqopSystemLoad(uint32_t pnx_entry, void *self, struct o_10289850_2 *arg
     l_24.f_0 = arg2;
     *out_eax = arg2;
     *out_edx = in_edx;
-    t1 = mdlview_printf_to_output(-40, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1036bf68), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi);
+    t1 = (XI_AT(-40) mdlview_printf_to_output(0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1036bf68), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
@@ -257,7 +246,7 @@ L_10289878:;
 E_10289878:;
     l_20.f_0 = ebx;
     l_24.f_0 = 1u;
-    l_28 = 8u;
+    l_28.f_0 = 8u;
     l_2c.f_0 = (uintptr_t)(&l_10);
     *out_eax = eax;
     {
@@ -324,7 +313,7 @@ L_102898bf:;
 E_102898bf:;
     l_20.f_0 = in_ebp;
     l_24.f_0 = ebx;
-    l_28 = (uintptr_t)(&arg1->a_0[5]);
+    l_28.f_0 = (uintptr_t)(&arg1->a_0[5]);
     *out_eax = eax;
     *out_ecx = (uintptr_t)(&arg1->a_0[5]);
     {
@@ -335,10 +324,10 @@ E_102898bf:;
     }
     t7 = (*out_ecx);
     l_2c.f_0 = ebx;
-    l_30 = (uintptr_t)(&arg1->a_0[6]);
+    l_30.f_0 = (uintptr_t)(&arg1->a_0[6]);
     *out_ecx = t7;
     {
-        l_28 = (uintptr_t)(&arg1->a_0[5]);
+        l_28.f_0 = (uintptr_t)(&arg1->a_0[5]);
         pnx_callee_eax = (*out_eax);
         *out_edx = (uintptr_t)(&arg1->a_0[6]);
         ((XI_AT(-52) sqop_read_u32((uintptr_t)(&arg1->a_0[6]), ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
@@ -346,22 +335,22 @@ E_102898bf:;
     t8 = (*out_ecx);
     t9 = (*out_edx);
     l_34.f_0 = ebx;
-    l_38.f_0 = (uintptr_t)(&a_8);
-    *out_eax = (uintptr_t)(&a_8);
+    l_38.f_0 = (uintptr_t)(&arg_at_8);
+    *out_eax = (uintptr_t)(&arg_at_8);
     *out_ecx = t8;
     {
-        l_30 = (uintptr_t)(&arg1->a_0[6]);
+        l_30.f_0 = (uintptr_t)(&arg1->a_0[6]);
         pnx_callee_eax = (*out_eax);
         *out_edx = t9;
-        t10 = ((XI_AT(-60) sqop_read_u32((uintptr_t)(&a_8), ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t10 = ((XI_AT(-60) sqop_read_u32((uintptr_t)(&arg_at_8), ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t11 = (*out_ecx);
     t12 = (*out_edx);
     l_3c.f_0 = ebx;
-    l_40 = (uintptr_t)(&arg1->f_20);
+    l_40.f_0 = (uintptr_t)(&arg1->f_20);
     *out_ecx = t11;
     {
-        l_38.f_0 = (uintptr_t)(&a_8);
+        l_38.f_0 = (uintptr_t)(&arg_at_8);
         pnx_callee_eax = (*out_eax);
         *out_edx = t12;
         ((XI_AT(-68) sqop_read_u32((uintptr_t)(&arg1->f_20), ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
@@ -382,7 +371,7 @@ E_102898bf:;
         edx = t14;
     E_102898f6:;
         l_24.f_0 = eax;
-        l_28 = (uintptr_t)arg1;
+        l_28.f_0 = (uintptr_t)arg1;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
         {
@@ -421,7 +410,7 @@ E_102898bf:;
         }
         t19 = ((void *)(*out_ecx));
         t20 = (*out_edx);
-        l_28 = ebx;
+        l_28.f_0 = ebx;
         l_2c.f_0 = (uintptr_t)((struct o_10289850_v242 *)edi);
         *out_ecx = (uintptr_t)t19;
         *out_edx = t20;
@@ -469,8 +458,7 @@ E_1028992b:;
 }
 
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

@@ -28,21 +28,21 @@ uint32_t sqmdParseItemCount(uint32_t pnx_entry, void *self, struct o_1029d140_2 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100384b0_1 **)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_100da750_v752 *l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_100384b0_1 *l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebx = 0u;
@@ -61,53 +61,53 @@ uint32_t sqmdParseItemCount(uint32_t pnx_entry, void *self, struct o_1029d140_2 
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_100da750_v752 *t17;
+    struct o_100384b0_1 *t17;
     uint32_t t18;
     void *t19;
     uintptr_t t2;
     uint32_t t20;
-    struct o_100da750_v752 *t21;
+    struct o_100384b0_1 *t21;
     uint32_t t22;
     uint32_t t23;
-    struct o_100da750_v752 *t24;
+    struct o_100384b0_1 *t24;
     uint32_t t25;
     void *t26;
-    struct o_100da750_v752 *t27;
+    struct o_100384b0_1 *t27;
     uint32_t t28;
     void *t29;
     uint32_t t3;
     uint32_t t30;
-    struct o_100da750_v752 *t31;
+    struct o_100384b0_1 *t31;
     uint32_t t32;
     uint32_t t33;
-    struct o_100da750_v752 *t34;
+    struct o_100384b0_1 *t34;
     uint32_t t35;
     void *t36;
     uint32_t t37;
-    struct o_100da750_v752 *t38;
+    struct o_100384b0_1 *t38;
     uint32_t t39;
     uintptr_t t4;
     void *t40;
     uint32_t t41;
-    struct o_100da750_v752 *t42;
+    struct o_100384b0_1 *t42;
     uint32_t t43;
     uint32_t t44;
-    struct o_100da750_v752 *t45;
+    struct o_100384b0_1 *t45;
     uint32_t t46;
     void *t47;
-    struct o_100da750_v752 *t48;
+    struct o_100384b0_1 *t48;
     uint32_t t49;
     uintptr_t t5;
     void *t50;
     uint32_t t51;
-    struct o_100da750_v752 *t52;
+    struct o_100384b0_1 *t52;
     uint32_t t53;
     uint32_t t54;
-    struct o_100da750_v752 *t55;
+    struct o_100384b0_1 *t55;
     uint32_t t56;
     void *t57;
     uint32_t t58;
-    struct o_100da750_v752 *t59;
+    struct o_100384b0_1 *t59;
     uintptr_t t6;
     uint32_t t60;
     uintptr_t t61;
@@ -349,7 +349,7 @@ E_1029d1bd:;
     t17 = l_8;
     l_10.f_0 = (uintptr_t)t17;
     *out_eax = eax;
-    t18 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103b3ee4), (*out_eax), reg_ebx, (uintptr_t)t17, (uintptr_t)t17, out_ecx, out_edx));
+    t18 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103b3ee4), (*out_eax), reg_ebx, (uintptr_t)t17, (uintptr_t)t17, out_ecx, out_edx));
     t19 = ((void *)(*out_ecx));
     t20 = (uint32_t)(*out_edx);
     if (t18 == 0u)
@@ -364,7 +364,7 @@ E_1029d1d7:;
     t21 = l_8;
     l_10.f_0 = (uintptr_t)t21;
     *out_eax = (uintptr_t)t21;
-    t22 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bca20), (*out_eax), reg_ebx, edx, (uintptr_t)t21, out_ecx, out_edx));
+    t22 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bca20), (*out_eax), reg_ebx, edx, (uintptr_t)t21, out_ecx, out_edx));
     t23 = (uint32_t)(*out_edx);
     if (t22 == 0u)
     {
@@ -378,7 +378,7 @@ E_1029d1f1:;
     t24 = l_8;
     l_10.f_0 = (uintptr_t)t24;
     *out_eax = (uint32_t)eax;
-    t25 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t24, (struct o_1010c590_v74 *)(&g_103b3edc), (*out_eax), reg_ebx, edx, (uintptr_t)t24, out_ecx, out_edx));
+    t25 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t24, (struct o_10108b50_v680 *)(&g_103b3edc), (*out_eax), reg_ebx, edx, (uintptr_t)t24, out_ecx, out_edx));
     t26 = ((void *)(*out_ecx));
     if (t25 == 0u)
     {
@@ -392,7 +392,7 @@ E_1029d20b:;
     t27 = l_8;
     l_10.f_0 = (uintptr_t)t27;
     *out_eax = (uint32_t)eax;
-    t28 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bca18), (*out_eax), reg_ebx, (uintptr_t)t27, (uintptr_t)t27, out_ecx, out_edx));
+    t28 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bca18), (*out_eax), reg_ebx, (uintptr_t)t27, (uintptr_t)t27, out_ecx, out_edx));
     t29 = ((void *)(*out_ecx));
     t30 = (uint32_t)(*out_edx);
     if (t28 == 0u)
@@ -407,7 +407,7 @@ E_1029d225:;
     t31 = l_8;
     l_10.f_0 = (uintptr_t)t31;
     *out_eax = (uintptr_t)t31;
-    t32 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103b3ecc), (*out_eax), reg_ebx, edx, (uintptr_t)t31, out_ecx, out_edx));
+    t32 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103b3ecc), (*out_eax), reg_ebx, edx, (uintptr_t)t31, out_ecx, out_edx));
     t33 = (uint32_t)(*out_edx);
     if (t32 == 0u)
     {
@@ -421,7 +421,7 @@ E_1029d23f:;
     t34 = l_8;
     l_10.f_0 = (uintptr_t)t34;
     *out_eax = (uint32_t)eax;
-    t35 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t34, (struct o_1010c590_v74 *)(&g_103bca10), (*out_eax), reg_ebx, edx, (uintptr_t)t34, out_ecx, out_edx));
+    t35 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t34, (struct o_10108b50_v680 *)(&g_103bca10), (*out_eax), reg_ebx, edx, (uintptr_t)t34, out_ecx, out_edx));
     t36 = ((void *)(*out_ecx));
     t37 = (uint32_t)(*out_edx);
     if (t35 == 0u)
@@ -436,7 +436,7 @@ E_1029d259:;
     t38 = l_8;
     l_10.f_0 = (uintptr_t)t38;
     *out_eax = (uint32_t)eax;
-    t39 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103b3ed4), (*out_eax), reg_ebx, (uintptr_t)t38, (uintptr_t)t38, out_ecx, out_edx));
+    t39 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103b3ed4), (*out_eax), reg_ebx, (uintptr_t)t38, (uintptr_t)t38, out_ecx, out_edx));
     t40 = ((void *)(*out_ecx));
     t41 = (uint32_t)(*out_edx);
     if (t39 == 0u)
@@ -451,7 +451,7 @@ E_1029d273:;
     t42 = l_8;
     l_10.f_0 = (uintptr_t)t42;
     *out_eax = (uintptr_t)t42;
-    t43 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bca04), (*out_eax), reg_ebx, edx, (uintptr_t)t42, out_ecx, out_edx));
+    t43 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bca04), (*out_eax), reg_ebx, edx, (uintptr_t)t42, out_ecx, out_edx));
     t44 = (uint32_t)(*out_edx);
     if (t43 == 0u)
     {
@@ -465,7 +465,7 @@ E_1029d28d:;
     t45 = l_8;
     l_10.f_0 = (uintptr_t)t45;
     *out_eax = (uint32_t)eax;
-    t46 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t45, (struct o_1010c590_v74 *)(&g_103bca00), (*out_eax), reg_ebx, edx, (uintptr_t)t45, out_ecx, out_edx));
+    t46 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t45, (struct o_10108b50_v680 *)(&g_103bca00), (*out_eax), reg_ebx, edx, (uintptr_t)t45, out_ecx, out_edx));
     t47 = ((void *)(*out_ecx));
     if (t46 == 0u)
     {
@@ -479,7 +479,7 @@ E_1029d2a7:;
     t48 = l_8;
     l_10.f_0 = (uintptr_t)t48;
     *out_eax = (uint32_t)eax;
-    t49 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bc9f8), (*out_eax), reg_ebx, (uintptr_t)t48, (uintptr_t)t48, out_ecx, out_edx));
+    t49 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bc9f8), (*out_eax), reg_ebx, (uintptr_t)t48, (uintptr_t)t48, out_ecx, out_edx));
     t50 = ((void *)(*out_ecx));
     t51 = (uint32_t)(*out_edx);
     if (t49 == 0u)
@@ -494,7 +494,7 @@ E_1029d2c1:;
     t52 = l_8;
     l_10.f_0 = (uintptr_t)t52;
     *out_eax = (uintptr_t)t52;
-    t53 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103905fc), (*out_eax), reg_ebx, edx, (uintptr_t)t52, out_ecx, out_edx));
+    t53 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103905fc), (*out_eax), reg_ebx, edx, (uintptr_t)t52, out_ecx, out_edx));
     t54 = (uint32_t)(*out_edx);
     if (t53 == 0u)
     {
@@ -508,7 +508,7 @@ E_1029d2d7:;
     t55 = l_8;
     l_10.f_0 = (uintptr_t)t55;
     *out_eax = (uint32_t)eax;
-    t56 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t55, (struct o_1010c590_v74 *)(&g_103bc9f0), (*out_eax), reg_ebx, edx, (uintptr_t)t55, out_ecx, out_edx));
+    t56 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)t55, (struct o_10108b50_v680 *)(&g_103bc9f0), (*out_eax), reg_ebx, edx, (uintptr_t)t55, out_ecx, out_edx));
     t57 = ((void *)(*out_ecx));
     t58 = (uint32_t)(*out_edx);
     if (t56 == 0u)
@@ -523,7 +523,7 @@ E_1029d2ed:;
     t59 = l_8;
     l_10.f_0 = (uintptr_t)t59;
     *out_eax = (uint32_t)eax;
-    t60 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_1038a350), (*out_eax), reg_ebx, (uintptr_t)t59, (uintptr_t)t59, out_ecx, out_edx));
+    t60 = (uint32_t)(XI_AT(-20) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_1038a350), (*out_eax), reg_ebx, (uintptr_t)t59, (uintptr_t)t59, out_ecx, out_edx));
     t61 = (*out_ecx);
     t62 = (uint32_t)(*out_edx);
     if (t60 != 0u)
@@ -535,7 +535,7 @@ E_1029d2ed:;
     }
     edx = t62;
 E_1029d303:;
-    t63 = l_4;
+    t63 = l_4.f_0;
     l_c.f_0 = t63;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = t63;
@@ -569,7 +569,7 @@ E_1029d31b:;
     return (uint32_t)t69 & 0xffffff00u;
 L_1029d347:;
 E_1029d347:;
-    t71 = l_4;
+    t71 = l_4.f_0;
     l_c.f_0 = t71;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = t71;
@@ -580,7 +580,7 @@ E_1029d347:;
     return (t72 & 0xffffff00u) | ((uint8_t)(t72 | 0xffu));
 L_1029d35f:;
 E_1029d35f:;
-    t74 = l_4;
+    t74 = l_4.f_0;
     l_c.f_0 = t74;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)arg1;
@@ -591,7 +591,7 @@ E_1029d35f:;
     return (t75 & 0xffffff00u) | ((uint8_t)(t75 | 0xffu));
 L_1029d377:;
 E_1029d377:;
-    t77 = l_4;
+    t77 = l_4.f_0;
     l_c.f_0 = t77;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = (uint32_t)eax;
@@ -605,7 +605,7 @@ E_1029d377:;
     return ((uint32_t)t78 & 0xffffff00u) | ((uint8_t)((uint32_t)t78 | 0xffu));
 L_1029d38f:;
 E_1029d38f:;
-    t80 = l_4;
+    t80 = l_4.f_0;
     l_c.f_0 = t80;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = t80;
@@ -616,7 +616,7 @@ E_1029d38f:;
     return (t81 & 0xffffff00u) | ((uint8_t)(t81 | 0xffu));
 L_1029d3a7:;
 E_1029d3a7:;
-    t83 = l_4;
+    t83 = l_4.f_0;
     l_c.f_0 = t83;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = (uintptr_t)arg1;
@@ -627,7 +627,7 @@ E_1029d3a7:;
     return (t84 & 0xffffff00u) | ((uint8_t)(t84 | 0xffu));
 L_1029d3bf:;
 E_1029d3bf:;
-    t86 = l_4;
+    t86 = l_4.f_0;
     l_c.f_0 = t86;
     l_10.f_0 = (uintptr_t)arg1;
     *out_eax = (uint32_t)eax;

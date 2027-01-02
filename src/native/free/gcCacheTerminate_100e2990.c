@@ -7,9 +7,9 @@ void gcCacheTerminate(struct o_100e1b90_3 *param_1, uintptr_t param_2, uint32_t 
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
     (XI_AT(-28) ntCacheDeleteObject((uintptr_t)param_4, param_5, 0x14u, param_1, param_2, param_3, 0u, reg_ebp, reg_ebx, reg_edi, &pnx_callee_eax, out_ecx, out_edx));
     return;
 }

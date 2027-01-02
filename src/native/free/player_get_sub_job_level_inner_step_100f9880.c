@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "player_get_sub_job_level_inner_step_100f9880.h"
 
-uint32_t player_get_sub_job_level_inner_step(struct o_100f9880_0 *arg1)
+uint32_t player_get_sub_job_level_inner_step(uintptr_t arg1)
 {
     uintptr_t ecx;
     if (arg1 != 0)
     {
-        ecx = (uintptr_t)arg1;
+        ecx = arg1;
         goto L_100f9892;
     }
     if (g_104dfd98 == 0)
@@ -22,4 +22,4 @@ L_100f989b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define player_get_sub_job_level_inner_step(a0) player_get_sub_job_level_inner_step((struct o_100f9880_0 *)(uintptr_t)(a0))
+#define player_get_sub_job_level_inner_step(a0) player_get_sub_job_level_inner_step((uintptr_t)(uintptr_t)(a0))

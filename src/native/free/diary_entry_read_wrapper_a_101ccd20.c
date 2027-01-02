@@ -3,7 +3,7 @@
 #include "diary_entry_read_wrapper_a_101ccd20.h"
 #include "diary_entry_read_101cc720.h"
 
-uint32_t diary_entry_read_wrapper_a(struct o_101ccc90_1 *self, uintptr_t arg0, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t arg_0x0, uint32_t arg_0x4, struct o_10001e70_v187 *arg_0x8, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t diary_entry_read_wrapper_a(struct o_101ccc90_1 *self, uintptr_t arg0, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t arg_0x0, uint32_t arg_0x4, struct o_10001520_v178 *arg_0x8, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ uint32_t diary_entry_read_wrapper_a(struct o_101ccc90_1 *self, uintptr_t arg0, u
     }
     esi = (uintptr_t)(&self->a_c[99].p_4);
     arg_0x4 = old_edi;
-    edi = (uintptr_t)((struct o_10001e70_v187 *)esi);
+    edi = (uintptr_t)((struct o_10001520_v178 *)esi);
     uint32_t ecx = 0xFFFFFFFFu;
     uint8_t al = (uint8_t)((uint32_t)eax);
     while (ecx != 0u)
@@ -68,4 +68,4 @@ uint32_t diary_entry_read_wrapper_a(struct o_101ccc90_1 *self, uintptr_t arg0, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define diary_entry_read_wrapper_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) diary_entry_read_wrapper_a((struct o_101ccc90_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (struct o_10001e70_v187 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define diary_entry_read_wrapper_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) diary_entry_read_wrapper_a((struct o_101ccc90_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a9), (a10), (struct o_10001520_v178 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_compute_indirect_af_10292b90.h"
 
-void game_compute_indirect_af(struct o_10055780_v93 *param_1, uintptr_t *out_eax)
+void game_compute_indirect_af(struct o_10005a40_v6773 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
     *out_eax = param_1->f_4c;
@@ -10,4 +10,4 @@ void game_compute_indirect_af(struct o_10055780_v93 *param_1, uintptr_t *out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_compute_indirect_af(a0, a1) game_compute_indirect_af((struct o_10055780_v93 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define game_compute_indirect_af(a0, a1) game_compute_indirect_af((struct o_10005a40_v6773 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

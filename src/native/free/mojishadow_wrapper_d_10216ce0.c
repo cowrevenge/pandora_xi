@@ -9,7 +9,7 @@ uintptr_t mojishadow_wrapper_d(struct o_10214470_v13 *arg4, uintptr_t arg5, uint
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t eax;
-    uint32_t t1;
+    uintptr_t t1;
     if (((int32_t)arg2) < ((int16_t)arg4->f_2))
     {
         eax = (uint32_t)((int16_t)arg4->f_2);
@@ -22,8 +22,8 @@ uintptr_t mojishadow_wrapper_d(struct o_10214470_v13 *arg4, uintptr_t arg5, uint
         goto L_10216d20;
     }
     *out_eax = arg3;
-    t1 = ((XI_AT(-24) mojishadow(arg1, arg2, arg3, 0u, arg5, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)(*out_eax));
-    return (t1 & 0xffffff00u) | 1u;
+    t1 = ((XI_AT(-24) mojishadow(arg1, arg2, arg3, 0u, arg5, out_eax, &pnx_callee_ecx, &pnx_callee_edx)), (*out_eax));
+    return ((uint32_t)t1 & 0xffffff00u) | 1u;
 L_10216d20:;
     return eax & 0xffffff00u;
     return eax;

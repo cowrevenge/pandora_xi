@@ -8,10 +8,10 @@ uintptr_t XiAtelMess_MesDecode_step_ctor_shared_step_b(struct o_100be680_0 *dst,
     uint8_t c = (uint8_t)value;
     *out_ecx = ((uint32_t)(*out_ecx) & 0xFFFFFF00u) | ((uint32_t)c);
     *out_eax = (uintptr_t)dst;
-    dst->a_0[0].f_0_1 = (uint8_t)0x1Eu;
-    *out_eax = (uintptr_t)(&dst->f_1);
-    dst->f_1 = (uint8_t)c;
-    return (uintptr_t)(&dst->p_2);
+    dst->f_0_1 = (uint8_t)0x1Eu;
+    *out_eax = (uintptr_t)(((unsigned char *)&dst->f_0_4 + 1));
+    dst->f_1_1 = (uint8_t)c;
+    return (uintptr_t)(((unsigned char *)&dst->f_0_4 + 2));
     return 0u;
 }
 

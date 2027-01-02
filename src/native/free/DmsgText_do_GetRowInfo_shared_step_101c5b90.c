@@ -1,21 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c5b90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c5b90 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "DmsgText_do_GetRowInfo_shared_step_101c5b90.h"
 
-uint32_t DmsgText_do_GetRowInfo_shared_step(unsigned char *self, uint32_t index, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t DmsgText_do_GetRowInfo_shared_step(struct o_n21813 **self, uint32_t index, uintptr_t ecx, uintptr_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* The original never writes edx, so leave it unchanged. */
-    *out_edx = (*out_edx);
-
-    if ((int32_t)index < 0)
+    if (((int32_t)index) >= 0)
     {
-        return 0u;
+        goto L_101c5b9d;
     }
-
-    const uint32_t base = xi_ld32(self + (0));
-    *out_ecx = base; /* original: mov ecx, dword ptr [ecx] */
-
-    const uint32_t offset = index << 4;
-    return xi_ld32(XI_PTR(unsigned char *, base + offset));
     return 0u;
+L_101c5b9d:;
+    return (uintptr_t)(*(struct o_1000d080_v0 **)((unsigned char *)(*self) + ((int32_t)index) * XI_BY(16, 32)));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_do_GetRowInfo_shared_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_do_GetRowInfo_shared_step((struct o_n21813 **)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -4,7 +4,7 @@
 
 void StAvatar_touch_globals_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(((struct o_1099b168 *)&g_1099b13c.p_2c)->f_0_4 & 0xff);
+    *out_eax = (uint32_t)((uint32_t)((struct o_1099b168 *)&g_1099b13c.a_2c[0])->f_0_4 & 0xff);
     return;
 }
 

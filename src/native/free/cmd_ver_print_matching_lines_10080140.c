@@ -28,7 +28,7 @@ uint32_t cmd_ver_print_matching_lines(uint32_t arg4, struct o_10077ad0_0 *arg1, 
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebp = 0u;
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
@@ -83,7 +83,7 @@ L_1008017a:;
     t2 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t1->f_64044, 1u);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = g_1057815c->f_64044;
+    t4 = ((struct o_10127c00_v518 *)g_1057815c)->f_64044;
     t5 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t4, 1u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -157,7 +157,7 @@ L_1008017a:;
     t15 = g_10578158;
     t16 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t15->f_64044, 0u);
     t17 = (*out_edx);
-    FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)g_1057815c->f_64044, 0u);
+    FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)((struct o_10127c00_v518 *)g_1057815c)->f_64044, 0u);
     *out_ebx = in_ebx;
     return ebp;
 }

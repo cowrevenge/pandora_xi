@@ -6,7 +6,7 @@ void D3DX_png_set_swap(struct o_102eff5e_0 *param_1)
 {
     if (param_1->f_117 == '\x10')
     {
-        param_1->f_60 = (uint32_t)((uint32_t)(param_1->f_60 | 0x10));
+        param_1->f_60 = (uint32_t)((uint32_t)((uint32_t)param_1->f_60 | 0x10));
     }
     return;
 }

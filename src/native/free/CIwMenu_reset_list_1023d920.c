@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023d920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023d920 */
+#define XI_TYPED
 #include "CIwMenu_reset_list_1023d920.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "YkWndList_SetItem_101f7020.h"
 
-void CIwMenu_reset_list(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CIwMenu_reset_list(struct o_1023d920_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x52u), (uint8_t)(0u));
-    *out_esi = param_1;
-    YkWndList_SetItem(XI_CAST(unsigned char *, param_1), 0u, 0u, 1u, in_edx, (*out_esi), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    param_1->f_52 = (uint8_t)0u;
+    *out_esi = (uintptr_t)param_1;
+    (XI_AT(-20) YkWndList_SetItem((struct o_101f7020_0 *)param_1, 0u, 0u, 1u, in_edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     t1 = (*out_edx);
     edx = t1;
-    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t2, 1u, t2, edx, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
+    t2 = param_1->f_8;
+    (XI_AT(-16) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t2, 1u, t2, edx, &pnx_callee_eax, out_edx));
     *out_esi = in_esi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwMenu_reset_list(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CIwMenu_reset_list((struct o_1023d920_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

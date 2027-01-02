@@ -5,41 +5,35 @@
 #include "XiAtelBuff_IsInvis_10097730.h"
 #include "XiAtelBuff_fn_10097500_10097500.h"
 #include "XiAtelBuff_fn_100977f0_100977f0.h"
-
-/* not converted yet: fn_10313560 */
-#ifdef XI_JUDGE32
 #include "fn_10313560_10313560.h"
-#define fn_10313560(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10313560)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10313560(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 struct x_menu_conf1 *XiAtelBuff_GetGameStatusName(uint32_t pnx_entry, struct o_10097840_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10097840_1 *machine_ebp, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 ((uint8_t *)(uintptr_t)(xi_my + (-8)))
 #define l_7 (*(uint8_t *)(uintptr_t)(xi_my + (-7)))
 #define l_6 ((uint8_t *)(uintptr_t)(xi_my + (-6)))
 #define l_5 (*(uint8_t *)(uintptr_t)(xi_my + (-5)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     uint8_t l_8[1];
     uint8_t l_7;
     uint8_t l_6[1];
     uint8_t l_5;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -124,7 +118,7 @@ struct x_menu_conf1 *XiAtelBuff_GetGameStatusName(uint32_t pnx_entry, struct o_1
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10097892;
         case 6:
             eax = (*out_eax);
@@ -373,7 +367,7 @@ E_1009786c:;
 E_10097886:;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
-    l_4 = 0u;
+    l_4.f_0 = 0u;
     esi = 0u;
     edi = (uintptr_t)(l_8);
     loc_c = in_ebx;
@@ -410,12 +404,12 @@ E_100978a6:;
         loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
-        loc_4 = l_4;
+        loc_4 = l_4.f_0;
         goto L_10097892;
     }
 E_100978ac:;
     edx = 0u;
-    edi = l_4;
+    edi = l_4.f_0;
 L_100978b2:;
 E_100978b2:;
     l_1c.f_0 = edx;
@@ -527,7 +521,7 @@ E_10097908:;
     }
 E_1009792e:;
     g_104855b0[(int32_t)esi] = (uint8_t)0u;
-    if (self->f_210 != 0u)
+    if (self->f_210_2 != 0u)
     {
         eax = (uintptr_t)(&self->p_214);
         esi = l_14.f_0;
@@ -574,7 +568,6 @@ E_10097996:;
     return (struct x_menu_conf1 *)(g_104855b0);
 }
 
-#undef fn_10313560
 #undef l_10
 #undef l_14
 #undef l_18

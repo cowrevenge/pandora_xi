@@ -10,7 +10,7 @@ void CXiGeomActor_dtor(struct o_100ab270_0 *param_1, uint32_t param_2, uintptr_t
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) XiDancerActor_dtor_thunk_100ab290((struct o_100ab290_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-8) XiDancerActor_dtor_thunk_100ab290(param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);

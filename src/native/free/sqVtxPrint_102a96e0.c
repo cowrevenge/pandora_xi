@@ -23,7 +23,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
@@ -31,7 +31,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
-    uintptr_t l_18;
+    struct o_10005a40_v6146 l_18;
     struct o_100013c0_t3 l_14;
     struct x_YmMcb l_8;
     struct o_100013c0_t3 l_4;
@@ -267,7 +267,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -284,7 +284,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -300,7 +300,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -316,7 +316,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -332,7 +332,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -349,7 +349,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -366,7 +366,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -384,7 +384,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -402,7 +402,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -420,7 +420,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -438,7 +438,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -456,7 +456,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -474,7 +474,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -492,7 +492,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -510,7 +510,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -528,7 +528,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -546,7 +546,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -563,7 +563,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
@@ -581,7 +581,7 @@ void sqVtxPrint(uint32_t pnx_entry, void *self, struct o_102a96e0_2 *arg1, uintp
             in_edi = l_28.f_0;
             in_esi = l_24.f_0;
             in_ebx = l_20.f_0;
-            al_m10 = l_18;
+            al_m10 = l_18.f_0;
             al_mc = l_14.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;

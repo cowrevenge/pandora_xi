@@ -24,7 +24,7 @@ void SqsnScene_Init(uintptr_t in_edx, uintptr_t arg_0x4)
     t1->f_44 = 0u;
     t1->f_48 = 0u;
     t1->f_30 = 0x100u;
-    t1->f_2c = (uint8_t)1u;
+    t1->f_2c_1 = (uint8_t)1u;
     arg_0x4 = (uintptr_t)(&t1->p_4c);
     SqrdTexture_Init((struct o_10298bb0_0 *)((struct o_1028e370_v20 *)arg_0x4));
     return;

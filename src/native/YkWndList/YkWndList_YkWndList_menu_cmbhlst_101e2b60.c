@@ -10,10 +10,10 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -29,8 +29,8 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_n18252 **t14;
-    uint32_t t15;
+    struct o_n22232 **t14;
+    uintptr_t t15;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -48,9 +48,9 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             in_ebp = machine_ebp;
             self = machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101e2b70;
         case 2:
             eax = (*out_eax);
@@ -59,9 +59,9 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             in_ebp = machine_ebp;
             self = machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101e2bbe;
         case 3:
             eax = (*out_eax);
@@ -70,9 +70,9 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             in_ebp = machine_ebp;
             self = machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101e2bdf;
         case 4:
             eax = (*out_eax);
@@ -81,9 +81,9 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             in_ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101e2c05;
         case 5:
             eax = (*out_eax);
@@ -92,9 +92,9 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             in_ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101e2c0b;
         default:
             break;
@@ -113,7 +113,7 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
         *out_eax = *arg1;
         t5 = *arg1;
         t6 = XI_CALL_AT(-12, (uintptr_t)((struct o_100fca00_0 *)t5)->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 0u);
-        self->f_16 = (uint16_t)((uint16_t)t6);
+        self->f_16_2 = (uint16_t)((uint16_t)t6);
         self->f_30 = t3;
         self->f_26 = (uint16_t)0x12u;
         *out_edx = *arg1;
@@ -139,7 +139,7 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
             edx = t13;
         E_101e2bbe:;
             *out_eax = eax;
-            t14 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n18252 **)pnx_callee_eax));
+            t14 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n22232 **)pnx_callee_eax));
             t15 = (*t14)->f_6b0;
             self->f_49 = (uint8_t)1u;
             self->f_34 = t15;
@@ -160,7 +160,7 @@ void YkWndList_YkWndList_menu_cmbhlst(uint32_t pnx_entry, struct o_101e2b60_1 *s
         {
             esi = self->f_8;
         E_101e2c05:;
-            ((struct o_101424e0_v57 *)esi)->f_38 = (uint16_t)0x81u;
+            ((struct o_10134250_v558 *)esi)->f_38 = (uint16_t)0x81u;
         }
     }
 E_101e2c0b:;

@@ -1,44 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011db10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011db10 */
+#define XI_TYPED
 #include "SjisFontCharNumGetStrWidth_PCcs_1011db10.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uint32_t SjisFontCharNumGetStrWidth_PCcs(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SjisFontCharNumGetStrWidth_PCcs(void *self, uint8_t *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1)) == 0u)
+    uintptr_t t3;
+    if ((*arg1) == 0u)
     {
-        edx = arg1;
+        edx = (uintptr_t)arg1;
         esi = 0u;
         goto L_1011db2d;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
-    edx = arg1;
+    ecx = (uintptr_t)self;
+    edx = (uintptr_t)arg1;
     esi = 0u;
-L_1011db1c: ;
+L_1011db1c:;
     *out_ecx = ecx;
     *out_edx = edx;
-    { pnx_callee_eax = reg_eax; t1 = (char_is_double_byte_lead(edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-    t2 = (*out_ecx);
+    {
+        pnx_callee_eax = reg_eax;
+        t1 = (char_is_double_byte_lead(edx, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    if (xi_ld8(XI_PTR(unsigned char *, t1 + t3)) != 0u)
+    if ((*(uint8_t *)(t1 + t3)) != 0u)
     {
         ecx = t2;
-        edx = t1 + t3;
+        edx = (uint32_t)t1 + (uint32_t)t3;
         esi = esi + 1u;
         goto L_1011db1c;
     }
-    edx = t1 + t3;
+    edx = (uint32_t)t1 + (uint32_t)t3;
     esi = esi + 1u;
-L_1011db2d: ;
+L_1011db2d:;
     *out_edx = edx;
     return esi;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SjisFontCharNumGetStrWidth_PCcs(a0, a1, a2, a3, a4) SjisFontCharNumGetStrWidth_PCcs((void *)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

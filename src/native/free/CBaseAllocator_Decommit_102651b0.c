@@ -3,24 +3,24 @@
 #include "CBaseAllocator_Decommit_102651b0.h"
 #include "CBaseAllocator_NotifySample_102650d0.h"
 
-uint32_t CBaseAllocator_Decommit(void *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseAllocator_Decommit(void *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
@@ -42,7 +42,7 @@ uint32_t CBaseAllocator_Decommit(void *self, uint32_t in_ebx, uint32_t in_edi, u
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_1000c050_v5 *t6;
+    struct o_100083d0_v160 *t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -105,11 +105,11 @@ L_10265206:;
     if (((int32_t)t4) >= ((int32_t)t5))
     {
         eax = t4;
-        t6 = ((struct o_n18701 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))->f_0;
+        t6 = ((struct o_n22626 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))->f_0;
         ((struct o_102651b0_v20 *)esi)->f_48 = 0u;
         *out_eax = (uint32_t)eax;
         *out_edx = (uintptr_t)t6;
-        t7 = XI_CALL_AT(-24, (uintptr_t)t6->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n18701 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))), (uintptr_t)0u, 0u);
+        t7 = XI_CALL_AT(-24, (uintptr_t)t6->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n22626 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16)))), (uintptr_t)0u, 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -122,7 +122,7 @@ L_10265206:;
         ebx = 0u;
     }
     *out_eax = eax;
-    t9 = (XI_AT(-28) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(((struct o_n18701 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16))))));
+    t9 = (XI_AT(-28) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(((struct o_n22626 *)((unsigned char *)((struct o_102651b0_v20 *)esi) - XI_BY(12, 16))))));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     l_1c.f_0 = edi;
@@ -151,4 +151,4 @@ L_10265206:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_Decommit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a6) CBaseAllocator_Decommit((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10010020_4 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CBaseAllocator_Decommit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a6) CBaseAllocator_Decommit((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10005a40_v6732 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

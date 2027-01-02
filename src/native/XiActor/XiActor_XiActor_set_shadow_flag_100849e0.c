@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_set_shadow_flag_100849e0.h"
 
-uint32_t XiActor_XiActor_set_shadow_flag(struct o_10083360_0 *self, uint32_t arg1, uint32_t in_eax)
+uint32_t XiActor_XiActor_set_shadow_flag(struct o_10083340_0 *self, uint32_t arg1, uint32_t in_eax)
 {
     uint32_t eax;
     struct o_10083360_v2 *ecx;
@@ -24,4 +24,4 @@ uint32_t XiActor_XiActor_set_shadow_flag(struct o_10083360_0 *self, uint32_t arg
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_set_shadow_flag(a0, a1, a2) XiActor_XiActor_set_shadow_flag((struct o_10083360_0 *)(uintptr_t)(a0), (a1), (a2))
+#define XiActor_XiActor_set_shadow_flag(a0, a1, a2) XiActor_XiActor_set_shadow_flag((struct o_10083340_0 *)(uintptr_t)(a0), (a1), (a2))

@@ -337,7 +337,7 @@ L_100851aa: ;
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0x10358288u));
     *out_eax = eax;
     *out_edx = edx;
-    t21 = ErrorReport_NoOpVarargsA();
+    ErrorReport_NoOpVarargsA(); t21 = 0u;
     t22 = (*out_edx);
     eax = t21;
     edx = t22;

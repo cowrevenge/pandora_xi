@@ -13,7 +13,7 @@ uintptr_t StDancer_SetVisible_wrapper(uintptr_t in_eax, uintptr_t *out_ecx, uint
     {
         pnx_callee_eax = reg_eax;
         pnx_callee_esi = reg_esi;
-        ((XI_AT(-20) StAvatar_SetActive((struct o_10251640_0 *)(*(&g_10669158.f_2a4)), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-20) StAvatar_SetActive((struct o_10251640_0 *)(*((struct o_10014c10_v18 **)&g_10668c78.a_0[0].p_784)), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     return reg_eax;
 }

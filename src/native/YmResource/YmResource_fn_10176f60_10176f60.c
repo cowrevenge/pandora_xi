@@ -7,9 +7,9 @@ void YmResource_fn_10176f60(struct o_10176f60_0 *param_1, uintptr_t *out_eax, ui
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     (CMoResource_ConstructBase((struct o_10071d80_0 *)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-    param_1->f_0 = (struct o_100721f0_v22 *)c_103366c4;
+    param_1->f_0 = (uintptr_t)c_103366c4;
     *out_eax = (uintptr_t)param_1;
     return;
 }

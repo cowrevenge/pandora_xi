@@ -1,99 +1,27 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a0970 */
 #define XI_TYPED
 #include "sqmdParseSkinShapeTag_102a0970.h"
+#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 #include "SqinSkin_InitShapeData_1029a180.h"
 #include "SqinSkin_PropagateValue38_1029a250.h"
 #include "SqinSkin_ReleaseIfHasData_1029a710.h"
+#include "SqmdModel_AppendPair44_10279550.h"
+#include "SqmdModel_AppendPairFlagged_1027a240.h"
 #include "SqmdModel_ItemKindName_1027a1e0.h"
 #include "SqmdModel_LookupKind2_10279d70.h"
+#include "SqmdModel_in_file_sqmdModel_b_102795c0.h"
+#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
+#include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 #include "sqinIOLoadSkinFile_102b0c90.h"
 #include "sqmdModelFindShapeByName_10279d50.h"
+#include "sqmdModel_ptr_list_append_102799e0.h"
 #include "sqmdModel_ptr_list_find_10279a80.h"
 #include "sqmdParseShapeTag_do_mdlview_printf_to_output_1028a280.h"
 #include "sqmdParseShapeTag_return_constant_helper_102afdf0.h"
 #include "sqshIOLoadByFormat_102b0630.h"
 
-/* not converted yet: SqmdModel_AppendPair44 */
-#ifdef XI_JUDGE32
-#include "SqmdModel_AppendPair44_10279550.h"
-#ifdef XI_STACK
-#define SqmdModel_AppendPair44(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqmdModel_AppendPair44)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define SqmdModel_AppendPair44(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(SqmdModel_AppendPair44)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t SqmdModel_AppendPair44(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define SqmdModel_AppendPair44(sp, ...) (SqmdModel_AppendPair44)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_in_file_sqmdModel_b */
-#ifdef XI_JUDGE32
-#include "SqmdModel_in_file_sqmdModel_b_102795c0.h"
-#ifdef XI_STACK
-#define SqmdModel_in_file_sqmdModel_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define SqmdModel_in_file_sqmdModel_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t SqmdModel_in_file_sqmdModel_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqmdModel_in_file_sqmdModel_b(sp, ...) (SqmdModel_in_file_sqmdModel_b)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_in_file_sqmdModel_c */
-#ifdef XI_JUDGE32
-#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
-#ifdef XI_STACK
-#define SqmdModel_in_file_sqmdModel_c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define SqmdModel_in_file_sqmdModel_c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t SqmdModel_in_file_sqmdModel_c(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqmdModel_in_file_sqmdModel_c(sp, ...) (SqmdModel_in_file_sqmdModel_c)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdModel_ptr_list_append */
-#ifdef XI_JUDGE32
-#include "sqmdModel_ptr_list_append_102799e0.h"
-#ifdef XI_STACK
-#define sqmdModel_ptr_list_append(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (sqmdModel_ptr_list_append)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define sqmdModel_ptr_list_append(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (sqmdModel_ptr_list_append)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void sqmdModel_ptr_list_append(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdModel_ptr_list_append(sp, ...) (sqmdModel_ptr_list_append)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_AppendPairFlagged */
-#ifdef XI_JUDGE32
-#include "SqmdModel_AppendPairFlagged_1027a240.h"
-#ifdef XI_STACK
-#define SqmdModel_AppendPairFlagged(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(SqmdModel_AppendPairFlagged)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define SqmdModel_AppendPairFlagged(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(SqmdModel_AppendPairFlagged)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t SqmdModel_AppendPairFlagged(uintptr_t, uintptr_t, uintptr_t);
-#define SqmdModel_AppendPairFlagged(sp, ...) (SqmdModel_AppendPairFlagged)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_in_file_sqmdModel_d */
-#ifdef XI_JUDGE32
-#include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
-#ifdef XI_STACK
-#define SqmdModel_in_file_sqmdModel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define SqmdModel_in_file_sqmdModel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t SqmdModel_in_file_sqmdModel_d(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqmdModel_in_file_sqmdModel_d(sp, ...) (SqmdModel_in_file_sqmdModel_d)(__VA_ARGS__)
-#endif
-/* not converted yet: SqMatrixConnect_SetIdentity */
-#ifdef XI_JUDGE32
-#include "SqMatrixConnect_SetIdentity_1027ebf0.h"
-#define SqMatrixConnect_SetIdentity(a0, a1, a2, a3) (SqMatrixConnect_SetIdentity)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void SqMatrixConnect_SetIdentity(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -106,77 +34,77 @@ extern void SqMatrixConnect_SetIdentity(uintptr_t, uintptr_t *, uintptr_t *, uin
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-700)))
-#define l_2b8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-696)))
+#define l_2bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-700)))
+#define l_2b8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-696)))
 #define l_2b4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-692)))
-#define l_2b0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-688)))
-#define l_2ac (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-684)))
-#define l_2a8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-680)))
+#define l_2b0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-688)))
+#define l_2ac (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-684)))
+#define l_2a8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-680)))
 #define l_2a4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-676)))
-#define l_2a0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-672)))
-#define l_29c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-668)))
-#define l_298 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-664)))
-#define l_294 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-660)))
-#define l_290 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-656)))
-#define l_28c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-652)))
-#define l_288 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-648)))
-#define l_284 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-644)))
-#define l_280 (*(uintptr_t *)(uintptr_t)(xi_my + (-640)))
-#define l_27c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-636)))
+#define l_2a0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-672)))
+#define l_29c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-668)))
+#define l_298 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-664)))
+#define l_294 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-660)))
+#define l_290 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-656)))
+#define l_28c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-652)))
+#define l_288 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-648)))
+#define l_284 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-644)))
+#define l_280 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-640)))
+#define l_27c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-636)))
 #define l_278 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-632)))
 #define l_274 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-628)))
-#define l_270 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-624)))
-#define l_26c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-620)))
+#define l_270 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-624)))
+#define l_26c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-620)))
 #define l_268 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-616)))
-#define l_264 (*(struct o_10078260_v172 *)(uintptr_t)(xi_my + (-612)))
-#define l_260 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-608)))
-#define l_25c (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-604)))
-#define l_258 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-600)))
+#define l_264 (*(struct o_10008020_v134 *)(uintptr_t)(xi_my + (-612)))
+#define l_260 (*(struct o_100384b0_1 **)(uintptr_t)(xi_my + (-608)))
+#define l_25c (*(uintptr_t *)(uintptr_t)(xi_my + (-604)))
+#define l_258 (*(struct o_100384b0_1 **)(uintptr_t)(xi_my + (-600)))
 #define l_254 (*(uintptr_t *)(uintptr_t)(xi_my + (-596)))
-#define l_250 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-592)))
-#define l_24c (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-588)))
+#define l_250 (*(struct o_1026ea20_2 **)(uintptr_t)(xi_my + (-592)))
+#define l_24c (*(uintptr_t *)(uintptr_t)(xi_my + (-588)))
 #define l_248 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-584)))
-#define l_244 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (-580)))
-#define l_240 (*(struct o_10278810_v151 *)(uintptr_t)(xi_my + (-576)))
-#define l_200 (*(struct o_100da750_v752 *)(uintptr_t)(xi_my + (-512)))
+#define l_244 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-580)))
+#define l_240 (*(struct o_1024f920_v109 *)(uintptr_t)(xi_my + (-576)))
+#define l_200 (*(struct o_1026ea20_2 *)(uintptr_t)(xi_my + (-512)))
 #else
-    struct o_10010020_4 l_2bc;
-    struct o_10010020_4 l_2b8;
+    struct o_10005a40_v6732 l_2bc;
+    struct o_10005a40_v6732 l_2b8;
     struct o_100013c0_t3 l_2b4;
-    struct o_10010020_4 l_2b0;
-    struct o_10010020_4 l_2ac;
-    struct o_10010020_4 l_2a8;
+    struct o_10005a40_v6732 l_2b0;
+    struct o_10005a40_v6732 l_2ac;
+    struct o_10005a40_v6732 l_2a8;
     struct o_100013c0_t3 l_2a4;
-    struct o_10010020_4 l_2a0;
-    struct o_10010020_4 l_29c;
-    struct o_10010020_4 l_298;
-    struct o_10010020_4 l_294;
-    struct o_10010020_4 l_290;
-    struct o_10010020_4 l_28c;
-    struct o_10010020_4 l_288;
-    struct o_10010020_4 l_284;
-    uintptr_t l_280;
-    struct o_10010020_4 l_27c;
+    struct o_10005a40_v6732 l_2a0;
+    struct o_10005a40_v6732 l_29c;
+    struct o_10005a40_v6732 l_298;
+    struct o_10005a40_v6732 l_294;
+    struct o_10005a40_v6732 l_290;
+    struct o_10005a40_v6732 l_28c;
+    struct o_10005a40_v6732 l_288;
+    struct o_10005a40_v6732 l_284;
+    struct o_10005a40_v6146 l_280;
+    struct o_10005a40_v6146 l_27c;
     struct o_100013c0_t3 l_278;
     struct o_100013c0_t3 l_274;
-    struct o_100013c0_t3 l_270;
-    struct o_10010020_4 l_26c;
+    struct o_10005a40_v6146 l_270;
+    struct o_10005a40_v6732 l_26c;
     struct o_100013c0_t3 l_268;
-    struct o_10078260_v172 l_264;
-    struct o_100da750_v752 *l_260;
-    struct o_100da750_v752 *l_25c;
-    struct o_100da750_v752 *l_258;
+    struct o_10008020_v134 l_264;
+    struct o_100384b0_1 *l_260;
+    uintptr_t l_25c;
+    struct o_100384b0_1 *l_258;
     uintptr_t l_254;
-    struct o_100da750_v752 *l_250;
-    struct o_100da750_v752 *l_24c;
+    struct o_1026ea20_2 *l_250;
+    uintptr_t l_24c;
     struct o_10004ed0_0 l_248;
-    struct o_10004eb0_0 l_244;
-    struct o_10278810_v151 l_240;
-    struct o_100da750_v752 l_200;
+    struct x_XiDateTime l_244;
+    struct o_1024f920_v109 l_240;
+    struct o_1026ea20_2 l_200;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -207,18 +135,18 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t110;
     uintptr_t t111;
     uintptr_t t112;
-    struct o_100da750_v752 *t113;
+    uintptr_t t113;
     uintptr_t t114;
-    struct o_100da750_v752 *t115;
+    uintptr_t t115;
     uintptr_t t116;
-    struct o_100da750_v752 *t117;
+    uintptr_t t117;
     uintptr_t t118;
-    uintptr_t t119;
+    uint32_t t119;
     uintptr_t t12;
     uintptr_t t120;
-    struct o_100da750_v752 *t121;
-    struct o_100da750_v752 *t122;
-    struct o_100da750_v752 *t123;
+    struct o_100384b0_1 *t121;
+    struct o_1026ea20_2 *t122;
+    struct o_100384b0_1 *t123;
     uintptr_t t124;
     uintptr_t t125;
     uintptr_t t126;
@@ -228,13 +156,13 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t13;
     uintptr_t t130;
     uintptr_t t131;
-    uintptr_t t132;
+    uint32_t t132;
     void *t133;
     uintptr_t t134;
-    struct o_100da750_v752 *t135;
+    struct o_1026ea20_2 *t135;
     void *t136;
     uintptr_t t137;
-    uintptr_t t138;
+    uint32_t t138;
     uintptr_t t139;
     uintptr_t t14;
     uintptr_t t140;
@@ -254,10 +182,10 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t153;
     uintptr_t t154;
     uintptr_t t155;
-    struct o_100da750_v752 *t156;
+    struct o_1026ea20_2 *t156;
     uintptr_t t157;
     void *t158;
-    struct o_100da750_v752 *t159;
+    struct o_100384b0_1 *t159;
     uintptr_t t16;
     uint32_t t160;
     uintptr_t t161;
@@ -303,7 +231,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_100da750_v752 *t24;
+    uintptr_t t24;
     uintptr_t t25;
     uintptr_t t26;
     uintptr_t t27;
@@ -317,7 +245,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
-    struct o_100da750_v752 *t37;
+    uintptr_t t37;
     uintptr_t t38;
     uintptr_t t39;
     uintptr_t t4;
@@ -346,46 +274,46 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     uintptr_t t60;
     uintptr_t t61;
     uintptr_t t62;
-    struct o_100da750_v752 *t63;
+    struct o_100384b0_1 *t63;
     uint32_t t64;
     uintptr_t t65;
     uintptr_t t66;
-    struct o_100da750_v752 *t67;
+    struct o_100384b0_1 *t67;
     uint32_t t68;
     uintptr_t t69;
     uintptr_t t7;
     uintptr_t t70;
-    struct o_100da750_v752 *t71;
+    struct o_100384b0_1 *t71;
     uint32_t t72;
     uintptr_t t73;
-    struct o_100da750_v752 *t74;
+    struct o_100384b0_1 *t74;
     uint32_t t75;
     uintptr_t t76;
     uintptr_t t77;
-    struct o_100da750_v752 *t78;
+    struct o_100384b0_1 *t78;
     uint32_t t79;
     uintptr_t t8;
     uintptr_t t80;
     uintptr_t t81;
-    struct o_100da750_v752 *t82;
+    struct o_100384b0_1 *t82;
     uint32_t t83;
     uintptr_t t84;
-    struct o_100da750_v752 *t85;
+    struct o_100384b0_1 *t85;
     uint32_t t86;
     uintptr_t t87;
     uintptr_t t88;
     uintptr_t t89;
-    struct o_100da750_v752 *t9;
+    struct o_1026ea20_2 *t9;
     uintptr_t t90;
     uintptr_t t91;
-    struct o_100da750_v752 *t92;
+    struct o_100384b0_1 *t92;
     uint32_t t93;
     uintptr_t t94;
     uintptr_t t95;
     uintptr_t t96;
     uintptr_t t97;
     uintptr_t t98;
-    struct o_100da750_v752 *t99;
+    struct o_100384b0_1 *t99;
     switch (pnx_entry)
     {
         case 1:
@@ -495,7 +423,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             in_ebx = machine_ebx;
             ebp = machine_ebp;
             edi = machine_edi;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0af7;
         case 13:
             eax = (*out_eax);
@@ -690,7 +618,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             edi = machine_edi;
             loc_28c = l_28c.f_0;
             loc_288 = l_288.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0cfb;
         case 37:
             eax = (*out_eax);
@@ -820,7 +748,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0eb3;
         case 53:
             eax = (*out_eax);
@@ -830,7 +758,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0ec1;
         case 54:
             eax = (*out_eax);
@@ -840,7 +768,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0ec9;
         case 55:
             eax = (*out_eax);
@@ -850,7 +778,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0ed7;
         case 56:
             eax = (*out_eax);
@@ -860,7 +788,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0edf;
         case 57:
             eax = (*out_eax);
@@ -870,7 +798,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0eed;
         case 58:
             eax = (*out_eax);
@@ -880,7 +808,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0ef5;
         case 59:
             eax = (*out_eax);
@@ -890,7 +818,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f03;
         case 60:
             eax = (*out_eax);
@@ -900,7 +828,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f0b;
         case 61:
             eax = (*out_eax);
@@ -910,7 +838,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f19;
         case 62:
             eax = (*out_eax);
@@ -920,7 +848,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f21;
         case 63:
             eax = (*out_eax);
@@ -930,7 +858,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             ebp = machine_ebp;
             edi = machine_edi;
             loc_28c = l_28c.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f2f;
         case 64:
             eax = (*out_eax);
@@ -957,7 +885,7 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
             edi = machine_edi;
             loc_28c = l_28c.f_0;
             loc_288 = l_288.f_0;
-            loc_280 = l_280;
+            loc_280 = l_280.f_0;
             goto E_102a0f92;
         default:
             break;
@@ -977,10 +905,10 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (uint32_t)(SqMatrixConnect_SetIdentity((uintptr_t)(&l_240), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t1 = (uint32_t)(SqMatrixConnect_SetIdentity((struct o_1027ebf0_0 *)(&l_240), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t2 = (*out_edx);
-    l_280 = (uintptr_t)(&l_250);
+    l_280.f_0 = (uintptr_t)(&l_250);
     t3 = (XI_AT(-644) sqParserIsDelimiter((struct o_10004ed0_0 *)(&l_250), (*out_eax), &pnx_callee_eax, out_ecx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -995,13 +923,13 @@ uint32_t sqmdParseSkinShapeTag(uint32_t pnx_entry, struct o_102a0970_1 *arg1, ui
     edx = t5;
 E_102a09b3:;
     l_27c.f_0 = 0x3f8u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t6 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t7 = (*out_ecx);
@@ -1034,7 +962,7 @@ L_102a09d6:;
 E_102a09d6:;
     l_27c.f_0 = 3u;
     t9 = l_250;
-    l_280 = (uintptr_t)t9;
+    l_280.f_0 = (uintptr_t)t9;
     l_284.f_0 = (uintptr_t)arg1;
     *out_eax = eax;
     *out_ecx = ecx;
@@ -1048,7 +976,7 @@ E_102a09d6:;
         l_264.f_0_4 = l_264.f_0_4;
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = (*out_esi);
-        t10 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, t9, 3u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t10 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, (struct o_100384b0_1 *)t9, 3u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -1063,12 +991,12 @@ E_102a09d6:;
     edx = t12;
 E_102a09f1:;
     l_27c.f_0 = 0x3f8u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t13 = (*out_ecx);
@@ -1108,13 +1036,13 @@ E_102a0a29:;
     edx = t20;
 E_102a0a3a:;
     l_27c.f_0 = 0x3f9u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t21 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t22 = (*out_ecx);
@@ -1132,11 +1060,11 @@ L_102a0a5d:;
 E_102a0a5d:;
     l_27c.f_0 = 1u;
     t24 = l_25c;
-    l_280 = (uintptr_t)t24;
+    l_280.f_0 = t24;
     l_284.f_0 = (uintptr_t)arg1;
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = (uintptr_t)t24;
+    *out_edx = t24;
     {
         l_278.f_0 = l_278.f_0;
         l_274.f_0 = l_274.f_0;
@@ -1146,7 +1074,7 @@ E_102a0a5d:;
         l_264.f_0_4 = l_264.f_0_4;
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = (*out_esi);
-        t25 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, t24, 1u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t25 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, (struct o_100384b0_1 *)t24, 1u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t26 = (*out_ecx);
     t27 = (*out_edx);
@@ -1161,19 +1089,19 @@ E_102a0a5d:;
     edx = t27;
 E_102a0a71:;
     l_27c.f_0 = 0x3f9u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t28 = (*out_ecx);
     t29 = (*out_edx);
-    t30 = (uintptr_t)l_25c;
+    t30 = l_25c;
     l_27c.f_0 = t30;
-    l_280 = 1u;
+    l_280.f_0 = 1u;
     eax = t30;
     ecx = t28;
     edx = t29;
@@ -1189,11 +1117,11 @@ E_102a0af7:;
     }
     t45 = (*out_ecx);
     t46 = (*out_edx);
-    l_280 = t44;
+    l_280.f_0 = t44;
     l_284.f_0 = (uintptr_t)(&g_103bcbe8);
     *out_edx = t46;
     {
-        l_280 = t44;
+        l_280.f_0 = t44;
         t47 = sq_debug_printf(-648, (uintptr_t)(&g_103bcbe8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bcbe8));
     }
     t48 = (*out_edx);
@@ -1221,13 +1149,13 @@ E_102a0a91:;
     edx = t33;
 E_102a0aa2:;
     l_27c.f_0 = 0x3fau;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t34 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t35 = (*out_ecx);
@@ -1245,11 +1173,11 @@ L_102a0ac5:;
 E_102a0ac5:;
     l_27c.f_0 = 2u;
     t37 = l_24c;
-    l_280 = (uintptr_t)t37;
+    l_280.f_0 = t37;
     l_284.f_0 = (uintptr_t)arg1;
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = (uintptr_t)t37;
+    *out_edx = t37;
     {
         l_278.f_0 = l_278.f_0;
         l_274.f_0 = l_274.f_0;
@@ -1259,7 +1187,7 @@ E_102a0ac5:;
         l_264.f_0_4 = l_264.f_0_4;
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = (*out_esi);
-        t38 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, t37, 2u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t38 = ((XI_AT(-648) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, (struct o_100384b0_1 *)t37, 2u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t39 = (*out_ecx);
     t40 = (*out_edx);
@@ -1274,19 +1202,19 @@ E_102a0ac5:;
     edx = t40;
 E_102a0ad9:;
     l_27c.f_0 = 0x3fau;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t41 = (*out_ecx);
     t42 = (*out_edx);
-    t43 = (uintptr_t)l_24c;
+    t43 = l_24c;
     l_27c.f_0 = t43;
-    l_280 = 2u;
+    l_280.f_0 = 2u;
     eax = t43;
     ecx = t41;
     edx = t42;
@@ -1310,13 +1238,13 @@ E_102a0b1a:;
     edx = t51;
 E_102a0b2b:;
     l_27c.f_0 = 0x3fbu;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t52 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t53 = (*out_ecx);
@@ -1348,13 +1276,13 @@ E_102a0b4e:;
     edx = t57;
 E_102a0b5f:;
     l_27c.f_0 = 0x3fcu;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t58 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t59 = (*out_ecx);
@@ -1385,7 +1313,7 @@ L_102a0b97:;
 E_102a0b97:;
     l_27c.f_0 = (uintptr_t)(&g_103bcfbc);
     t63 = l_260;
-    l_280 = (uintptr_t)t63;
+    l_280.f_0 = (uintptr_t)t63;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1393,7 +1321,7 @@ E_102a0b97:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t64 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t63, (struct o_1010c590_v74 *)(&g_103bcfbc), (*out_eax), (*out_ebx), edx, (uintptr_t)t63, out_ecx, out_edx));
+        t64 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t63, (struct o_10108b50_v680 *)(&g_103bcfbc), (*out_eax), (*out_ebx), edx, (uintptr_t)t63, out_ecx, out_edx));
     }
     t65 = (*out_ecx);
     t66 = (*out_edx);
@@ -1424,39 +1352,39 @@ L_102a0d1d:;
 E_102a0d1d:;
     l_27c.f_0 = (uintptr_t)(&l_248);
     t113 = l_25c;
-    l_280 = (uintptr_t)t113;
+    l_280.f_0 = t113;
     l_284.f_0 = (uintptr_t)arg1;
-    *out_ecx = (uintptr_t)t113;
-    ((XI_AT(-648) sqmdModelFindShapeByName((struct o_10279d30_0 *)arg1, t113, (struct o_10004eb0_0 *)(&l_248), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    *out_ecx = t113;
+    ((XI_AT(-648) sqmdModelFindShapeByName((struct o_10279d30_0 *)arg1, (struct o_100384b0_1 *)t113, (struct x_XiDateTime *)(&l_248), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t114 = (*out_ecx);
     l_288.f_0 = (uintptr_t)(&l_244);
     t115 = l_24c;
-    l_28c.f_0 = (uintptr_t)t115;
+    l_28c.f_0 = t115;
     l_290.f_0 = (uintptr_t)arg1;
-    *out_eax = (uintptr_t)t115;
+    *out_eax = t115;
     *out_ecx = t114;
     *out_edx = (uintptr_t)(&l_244);
-    t116 = ((XI_AT(-660) SqmdModel_LookupKind2((struct o_10279d30_0 *)arg1, t115, &l_244, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-    t117 = ((struct o_100da750_v752 *)(*out_ecx));
+    t116 = ((XI_AT(-660) SqmdModel_LookupKind2((struct o_10279d30_0 *)arg1, (struct o_100384b0_1 *)t115, &l_244, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t117 = (*out_ecx);
     t118 = (*out_edx);
     l_294.f_0 = 0u;
     l_298.f_0 = 0u;
     l_29c.f_0 = 0u;
     *out_edx = t118;
-    t119 = SqmdModel_in_file_sqmdModel_d(-672, (uintptr_t)t117, 0u, 0u, 0u, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    t119 = (XI_AT(-672) SqmdModel_in_file_sqmdModel_d((void *)t117, 0, 0, 0u, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t120 = (*out_edx);
     t121 = l_258;
     l_27c.f_0 = (uintptr_t)t121;
     *out_ecx = (uintptr_t)t121;
     {
         pnx_callee_eax = (*out_eax);
-        t122 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_100da750_v752 *)pnx_callee_eax));
+        t122 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_1026ea20_2 *)pnx_callee_eax));
     }
-    t123 = ((struct o_100da750_v752 *)(*out_ecx));
-    l_280 = (uintptr_t)t122;
+    t123 = ((struct o_100384b0_1 *)(*out_ecx));
+    l_280.f_0 = (uintptr_t)t122;
     l_284.f_0 = (uintptr_t)(&l_200);
     *out_edx = (uintptr_t)(&l_200);
-    SqmdModel_in_file_sqmdModel_d(-648, (uintptr_t)t123, (uintptr_t)(&l_200), (uintptr_t)t122, l_27c.f_0, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    (XI_AT(-648) SqmdModel_in_file_sqmdModel_d((void *)t123, (struct o_1027a310_1 *)(&l_200), t122, l_27c.f_0, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t124 = (*out_ecx);
     t125 = (*out_edx);
     l_288.f_0 = (uintptr_t)(&l_200);
@@ -1508,10 +1436,10 @@ E_102a0d7a:;
     ebx = t129;
 E_102a0d91:;
     l_27c.f_0 = 0u;
-    l_280 = 0u;
+    l_280.f_0 = 0u;
     l_284.f_0 = 0u;
     *out_eax = eax;
-    t132 = SqmdModel_in_file_sqmdModel_d(-648, (uintptr_t)((void *)ecx), 0u, 0u, 0u, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    t132 = (XI_AT(-648) SqmdModel_in_file_sqmdModel_d(((void *)ecx), 0, 0, 0u, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t133 = ((void *)(*out_ecx));
     t134 = l_254;
     l_27c.f_0 = t134;
@@ -1519,15 +1447,15 @@ E_102a0d91:;
     *out_edx = t134;
     {
         pnx_callee_eax = (*out_eax);
-        t135 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_100da750_v752 *)pnx_callee_eax));
+        t135 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_1026ea20_2 *)pnx_callee_eax));
     }
     t136 = ((void *)(*out_ecx));
     t137 = (*out_edx);
-    l_280 = (uintptr_t)t135;
+    l_280.f_0 = (uintptr_t)t135;
     l_284.f_0 = (uintptr_t)(&l_200);
     *out_eax = (uintptr_t)(&l_200);
     *out_edx = t137;
-    t138 = SqmdModel_in_file_sqmdModel_d(-648, (uintptr_t)t136, (uintptr_t)(&l_200), (uintptr_t)t135, l_27c.f_0, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    t138 = (XI_AT(-648) SqmdModel_in_file_sqmdModel_d(t136, (struct o_1027a310_1 *)(&l_200), t135, l_27c.f_0, 0u, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t139 = (*out_edx);
     l_288.f_0 = (uintptr_t)(&l_200);
     *out_edi = edi;
@@ -1550,12 +1478,12 @@ E_102a0d91:;
     ecx = t141;
 E_102a0dcf:;
     l_27c.f_0 = (uintptr_t)(&l_200);
-    l_280 = edi;
-    *out_eax = (uintptr_t)((struct o_102a0970_v869 *)eax);
+    l_280.f_0 = edi;
+    *out_eax = (uintptr_t)((struct o_1029a000_v26 *)eax);
     *out_edx = (uintptr_t)(&l_200);
     {
-        pnx_callee_eax = (uintptr_t)((struct o_102a0970_v869 *)(*out_eax));
-        t143 = (XI_AT(-644) sqinIOLoadSkinFile(0u, ((void *)ecx), (uintptr_t)(&l_200), 0u, in_cf, in_df, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (struct o_1027b630_v4 *)(*out_ebx), (*out_edi), (struct o_102b0c90_16 *)(*out_esi), (struct o_1027b630_v4 *)edi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        pnx_callee_eax = (uintptr_t)((struct o_1029a000_v26 *)(*out_eax));
+        t143 = (XI_AT(-644) sqinIOLoadSkinFile(0u, ((void *)ecx), (uintptr_t)(&l_200), 0u, in_cf, in_df, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (struct o_10289010_v1382 *)(*out_ebx), (*out_edi), (void *)(*out_esi), (struct o_10289010_v1382 *)edi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t144 = (*out_ecx);
     t145 = (*out_edx);
@@ -1571,10 +1499,10 @@ E_102a0dcf:;
 E_102a0de7:;
     if ((*((uint8_t *)((unsigned char *)&l_268.f_0 + 2))) == 0u)
     {
-        edi = ((struct o_1004e3a0_0 *)ebx)->f_34;
+        edi = ((struct o_1002a3b0_v535 *)ebx)->f_34;
         goto L_102a0e19;
     }
-    edi = ((struct o_1004e3a0_0 *)ebx)->f_34;
+    edi = ((struct o_1002a3b0_v535 *)ebx)->f_34;
 E_102a0df2:;
     ecx = 0u;
 L_102a0e26:;
@@ -1582,7 +1510,7 @@ E_102a0e26:;
     if (edi != 0)
     {
     E_102a0e2e:;
-        eax = ((struct o_10055780_v108 *)edi)->f_54;
+        eax = ((struct o_1002dc10_v2434 *)edi)->f_54;
     }
     else
     {
@@ -1592,16 +1520,16 @@ E_102a0e26:;
 L_102a0e31:;
 E_102a0e31:;
     l_27c.f_0 = 0xffffffe0u;
-    l_280 = (uintptr_t)(&l_240);
-    l_284.f_0 = (uintptr_t)((struct o_10001e70_v187 *)ecx);
-    l_288.f_0 = (uintptr_t)((struct o_10001e70_v187 *)eax);
+    l_280.f_0 = (uintptr_t)(&l_240);
+    l_284.f_0 = (uintptr_t)((struct o_10001520_v178 *)ecx);
+    l_288.f_0 = (uintptr_t)((struct o_10001520_v178 *)eax);
     t146 = ((struct o_100446a0_v234 *)edi)->f_14;
     l_28c.f_0 = t146;
     l_290.f_0 = (uintptr_t)((struct o_102a0970_v908 *)ebp);
     *out_eax = t146;
-    *out_ecx = (uintptr_t)((struct o_10001e70_v187 *)ecx);
+    *out_ecx = (uintptr_t)((struct o_10001520_v178 *)ecx);
     *out_edx = (uintptr_t)(&l_240);
-    t147 = (XI_AT(-660) SqinSkin_InitShapeData(((struct o_10001e70_v187 *)ecx), (uintptr_t)(&l_240), 0xffffffe0u, (struct o_1029a180_3 *)((struct o_102a0970_v908 *)ebp), t146, ((struct o_10001e70_v187 *)eax), in_df, (*out_ebp), (*out_ebx), out_ecx, (*out_eax)));
+    t147 = (XI_AT(-660) SqinSkin_InitShapeData(((struct o_10001520_v178 *)ecx), (uintptr_t)(&l_240), 0xffffffe0u, (struct o_1029a180_3 *)((struct o_102a0970_v908 *)ebp), t146, ((struct o_10001520_v178 *)eax), in_df, (*out_ebp), (*out_ebx), out_ecx, (*out_eax)));
     t148 = (*out_ecx);
     t149 = (*out_edx);
     l_294.f_0 = (uintptr_t)((struct o_102a0970_v908 *)ebp);
@@ -1609,7 +1537,7 @@ E_102a0e31:;
     {
         pnx_callee_eax = (*out_eax);
         *out_edx = t149;
-        t150 = (XI_AT(-664) SqinSkin_ReleaseIfHasData((struct o_1029a710_0 *)((struct o_102a0970_v908 *)ebp), in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_of, in_pf, in_sf, (uint32_t)in_zf, &pnx_callee_eax, out_ecx, out_edx));
+        t150 = (XI_AT(-664) SqinSkin_ReleaseIfHasData((struct o_10289010_v1507 *)((struct o_102a0970_v908 *)ebp), in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_of, in_pf, in_sf, (uint32_t)in_zf, &pnx_callee_eax, out_ecx, out_edx));
     }
     t151 = (*out_ecx);
     t152 = (*out_edx);
@@ -1624,7 +1552,7 @@ E_102a0e31:;
     t156 = l_250;
     l_2a8.f_0 = (uintptr_t)t156;
     l_2ac.f_0 = (uintptr_t)arg1;
-    t157 = (sqmdModel_ptr_list_append(-688, (uintptr_t)t156, t155, (uintptr_t)arg1, (uintptr_t)t156, 3u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t157 = ((XI_AT(-688) sqmdModel_ptr_list_append((void *)t156, t155, (struct o_102799e0_2 *)arg1, (uintptr_t)t156, 3u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t158 = ((void *)(*out_ecx));
     l_2b0.f_0 = t155;
     l_2b4.f_0 = 3u;
@@ -1632,15 +1560,15 @@ E_102a0e31:;
     l_2b8.f_0 = (uintptr_t)t159;
     l_2bc.f_0 = (uintptr_t)arg1;
     *out_edx = (uintptr_t)t159;
-    ((uint32_t)SqmdModel_in_file_sqmdModel_c(-704, (uintptr_t)t158, t155, (uintptr_t)arg1, (uintptr_t)t159, 3u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), out_ecx, out_edx));
+    (XI_AT(-704) SqmdModel_in_file_sqmdModel_c(t158, t155, (struct o_10279910_2 *)arg1, (uintptr_t)t159, 3u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), out_ecx, out_edx));
     t160 = (uint32_t)(*out_edx);
     t161 = arg1->f_44;
     l_27c.f_0 = t161;
-    l_280 = 2u;
+    l_280.f_0 = 2u;
     t162 = l_254;
     l_284.f_0 = t162;
     l_288.f_0 = (uintptr_t)arg1;
-    ((uint32_t)SqmdModel_in_file_sqmdModel_c(-652, t162, t161, (uintptr_t)arg1, t162, 2u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), out_ecx, out_edx));
+    (XI_AT(-652) SqmdModel_in_file_sqmdModel_c((void *)t162, t161, (struct o_10279910_2 *)arg1, t162, 2u, (*out_eax), (*out_ebp), (*out_ebx), (*out_edx), (*out_esi), out_ecx, out_edx));
     t163 = ((void *)(*out_ecx));
     l_28c.f_0 = 0xffu;
     t164 = l_248.f_0;
@@ -1649,7 +1577,7 @@ E_102a0e31:;
     l_298.f_0 = ebx;
     l_29c.f_0 = (uintptr_t)arg1;
     *out_edx = t164;
-    ((uint32_t)SqmdModel_in_file_sqmdModel_b(-672, (uintptr_t)t163, t164, 0xffu, (uintptr_t)arg1, ebx, (uintptr_t)(&l_240), (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), out_ecx, out_edx));
+    (XI_AT(-672) SqmdModel_in_file_sqmdModel_b(t163, t164, 0xffu, (struct o_102795c0_3 *)arg1, ebx, (uintptr_t)(&l_240), (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), out_ecx, out_edx));
     t165 = (uint32_t)(*out_edx);
     t166 = ((uint32_t)arg1->f_54[(int32_t)((uint32_t)t155)] & 0xffff00ffu) | (((uint32_t)((uint8_t)(((uint32_t)arg1->f_54[(int32_t)((uint32_t)t155)] >> 8u) | 4u))) << 8u);
     t167 = arg1->f_54;
@@ -1745,14 +1673,14 @@ E_102a0f19:;
     }
 E_102a0f2f:;
     l_27c.f_0 = ebp;
-    l_280 = (uintptr_t)arg1;
+    l_280.f_0 = (uintptr_t)arg1;
     *out_eax = eax;
     *out_edx = edx;
     {
         l_278.f_0 = l_278.f_0;
         l_274.f_0 = l_274.f_0;
         l_270.f_0 = l_270.f_0;
-        t180 = ((uint32_t)SqmdModel_AppendPair44(-644, (uintptr_t)((void *)ecx), (uintptr_t)arg1, ebp, (*out_eax), (*out_ebp), (*out_edi), (*out_edx), (*out_esi), out_edx));
+        t180 = (uint32_t)(XI_AT(-644) SqmdModel_AppendPair44(((void *)ecx), (struct o_10279550_1 *)arg1, ebp, (*out_eax), (*out_ebp), (*out_edi), (*out_edx), (*out_esi), out_edx));
     }
     t181 = ((void *)(*out_ecx));
     t182 = (*out_edx);
@@ -1760,8 +1688,8 @@ E_102a0f2f:;
     l_288.f_0 = (uintptr_t)arg1;
     *out_edx = t182;
     {
-        l_280 = (uintptr_t)arg1;
-        t183 = SqmdModel_AppendPairFlagged(-652, (uintptr_t)t181, (uintptr_t)arg1, ebx);
+        l_280.f_0 = (uintptr_t)arg1;
+        t183 = (XI_AT(-652) SqmdModel_AppendPairFlagged(t181, (struct o_1027a240_1 *)arg1, ebx));
     }
     t184 = ((void *)(*out_ecx));
     t185 = (*out_edx);
@@ -1770,7 +1698,7 @@ E_102a0f2f:;
     *out_edx = t185;
     {
         l_288.f_0 = (uintptr_t)arg1;
-        t186 = SqmdModel_AppendPairFlagged(-660, (uintptr_t)t184, (uintptr_t)arg1, ebp);
+        t186 = (XI_AT(-660) SqmdModel_AppendPairFlagged(t184, (struct o_1027a240_1 *)arg1, ebp));
     }
     t187 = (*out_edx);
     *out_ebx = l_26c.f_0;
@@ -1783,7 +1711,7 @@ L_102a0bb7:;
 E_102a0bb7:;
     l_27c.f_0 = (uintptr_t)(&g_103bcfb0);
     t67 = l_260;
-    l_280 = (uintptr_t)t67;
+    l_280.f_0 = (uintptr_t)t67;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1791,7 +1719,7 @@ E_102a0bb7:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t68 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcfb0), (*out_eax), (*out_ebx), (uintptr_t)t67, (uintptr_t)t67, out_ecx, out_edx));
+        t68 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcfb0), (*out_eax), (*out_ebx), (uintptr_t)t67, (uintptr_t)t67, out_ecx, out_edx));
     }
     t69 = (*out_ecx);
     t70 = (*out_edx);
@@ -1810,7 +1738,7 @@ L_102a0bd7:;
 E_102a0bd7:;
     l_27c.f_0 = (uintptr_t)(&g_103bcfa8);
     t71 = l_260;
-    l_280 = (uintptr_t)t71;
+    l_280.f_0 = (uintptr_t)t71;
     *out_eax = (uintptr_t)t71;
     {
         l_278.f_0 = l_278.f_0;
@@ -1818,7 +1746,7 @@ E_102a0bd7:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t72 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcfa8), (*out_eax), (*out_ebx), edx, (uintptr_t)t71, out_ecx, out_edx));
+        t72 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcfa8), (*out_eax), (*out_ebx), edx, (uintptr_t)t71, out_ecx, out_edx));
     }
     t73 = (*out_edx);
     if (t72 != 0u)
@@ -1836,7 +1764,7 @@ L_102a0bf7:;
 E_102a0bf7:;
     l_27c.f_0 = (uintptr_t)(&g_103bcfa0);
     t74 = l_260;
-    l_280 = (uintptr_t)t74;
+    l_280.f_0 = (uintptr_t)t74;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1844,7 +1772,7 @@ E_102a0bf7:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t75 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t74, (struct o_1010c590_v74 *)(&g_103bcfa0), (*out_eax), (*out_ebx), edx, (uintptr_t)t74, out_ecx, out_edx));
+        t75 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t74, (struct o_10108b50_v680 *)(&g_103bcfa0), (*out_eax), (*out_ebx), edx, (uintptr_t)t74, out_ecx, out_edx));
     }
     t76 = (*out_ecx);
     t77 = (*out_edx);
@@ -1863,7 +1791,7 @@ L_102a0c17:;
 E_102a0c17:;
     l_27c.f_0 = (uintptr_t)(&g_103bcf94);
     t78 = l_260;
-    l_280 = (uintptr_t)t78;
+    l_280.f_0 = (uintptr_t)t78;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1871,7 +1799,7 @@ E_102a0c17:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t79 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcf94), (*out_eax), (*out_ebx), (uintptr_t)t78, (uintptr_t)t78, out_ecx, out_edx));
+        t79 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcf94), (*out_eax), (*out_ebx), (uintptr_t)t78, (uintptr_t)t78, out_ecx, out_edx));
     }
     t80 = (*out_ecx);
     t81 = (*out_edx);
@@ -1890,7 +1818,7 @@ L_102a0c37:;
 E_102a0c37:;
     l_27c.f_0 = (uintptr_t)(&g_103bcf88);
     t82 = l_260;
-    l_280 = (uintptr_t)t82;
+    l_280.f_0 = (uintptr_t)t82;
     *out_eax = (uintptr_t)t82;
     {
         l_278.f_0 = l_278.f_0;
@@ -1898,7 +1826,7 @@ E_102a0c37:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t83 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcf88), (*out_eax), (*out_ebx), edx, (uintptr_t)t82, out_ecx, out_edx));
+        t83 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcf88), (*out_eax), (*out_ebx), edx, (uintptr_t)t82, out_ecx, out_edx));
     }
     t84 = (*out_edx);
     if (t83 != 0u)
@@ -1916,7 +1844,7 @@ L_102a0c57:;
 E_102a0c57:;
     l_27c.f_0 = (uintptr_t)(&g_103bcf80);
     t85 = l_260;
-    l_280 = (uintptr_t)t85;
+    l_280.f_0 = (uintptr_t)t85;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1924,7 +1852,7 @@ E_102a0c57:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t86 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t85, (struct o_1010c590_v74 *)(&g_103bcf80), (*out_eax), (*out_ebx), edx, (uintptr_t)t85, out_ecx, out_edx));
+        t86 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)t85, (struct o_10108b50_v680 *)(&g_103bcf80), (*out_eax), (*out_ebx), edx, (uintptr_t)t85, out_ecx, out_edx));
     }
     t87 = (*out_ecx);
     t88 = (*out_edx);
@@ -1939,13 +1867,13 @@ E_102a0c57:;
     edx = t88;
 E_102a0c6d:;
     l_27c.f_0 = 0x404u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b27fc);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t89 = sq_debug_printf(-648, (uintptr_t)(&g_103b27fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     }
     t90 = (*out_ecx);
@@ -1973,7 +1901,7 @@ L_102a0c8d:;
 E_102a0c8d:;
     l_27c.f_0 = (uintptr_t)(&g_103bcf78);
     t92 = l_260;
-    l_280 = (uintptr_t)t92;
+    l_280.f_0 = (uintptr_t)t92;
     *out_eax = eax;
     {
         l_278.f_0 = l_278.f_0;
@@ -1981,7 +1909,7 @@ E_102a0c8d:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t93 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcf78), (*out_eax), (*out_ebx), (uintptr_t)t92, (uintptr_t)t92, out_ecx, out_edx));
+        t93 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcf78), (*out_eax), (*out_ebx), (uintptr_t)t92, (uintptr_t)t92, out_ecx, out_edx));
     }
     t94 = (*out_ecx);
     t95 = (*out_edx);
@@ -1996,13 +1924,13 @@ E_102a0c8d:;
     edx = t95;
 E_102a0ca3:;
     l_27c.f_0 = 0x405u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b27fc);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t96 = sq_debug_printf(-648, (uintptr_t)(&g_103b27fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     }
     t97 = (*out_ecx);
@@ -2018,7 +1946,7 @@ L_102a0cc3:;
 E_102a0cc3:;
     l_27c.f_0 = (uintptr_t)(&g_103bcf6c);
     t99 = l_260;
-    l_280 = (uintptr_t)t99;
+    l_280.f_0 = (uintptr_t)t99;
     *out_eax = (uintptr_t)t99;
     {
         l_278.f_0 = l_278.f_0;
@@ -2026,7 +1954,7 @@ E_102a0cc3:;
         l_270.f_0 = l_270.f_0;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
-        t100 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcf6c), (*out_eax), (*out_ebx), edx, (uintptr_t)t99, out_ecx, out_edx));
+        t100 = (uint32_t)(XI_AT(-644) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcf6c), (*out_eax), (*out_ebx), edx, (uintptr_t)t99, out_ecx, out_edx));
     }
     t101 = (*out_ecx);
     t102 = (*out_edx);
@@ -2042,13 +1970,13 @@ E_102a0cc3:;
     edx = t102;
 E_102a0cdd:;
     l_27c.f_0 = 0x406u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b27fc);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t103 = sq_debug_printf(-648, (uintptr_t)(&g_103b27fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     }
     t104 = (*out_ecx);
@@ -2063,12 +1991,12 @@ E_102a0cdd:;
 L_102a0df6:;
 E_102a0df6:;
     l_27c.f_0 = 0x408u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_eax = eax;
     *out_ecx = ecx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t110 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t111 = (*out_ecx);
@@ -2099,13 +2027,13 @@ E_102a0e23:;
 L_102a0f54:;
 E_102a0f54:;
     l_27c.f_0 = 0x41fu;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = ebx;
     *out_eax = eax;
     *out_ecx = ecx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         t188 = sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t189 = (*out_ecx);
@@ -2121,13 +2049,13 @@ E_102a0f54:;
 L_102a0f74:;
 E_102a0f74:;
     l_27c.f_0 = 0x416u;
-    l_280 = (uintptr_t)(&g_103bc974);
+    l_280.f_0 = (uintptr_t)(&g_103bc974);
     l_284.f_0 = (uintptr_t)(&g_103b379c);
     *out_ebx = ebx;
     *out_ecx = ecx;
     *out_edx = edx;
     {
-        l_280 = (uintptr_t)(&g_103bc974);
+        l_280.f_0 = (uintptr_t)(&g_103bc974);
         sq_debug_printf(-648, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t191 = (*out_ecx);
@@ -2144,13 +2072,6 @@ E_102a0f74:;
     return 0u;
 }
 
-#undef SqmdModel_AppendPair44
-#undef SqmdModel_in_file_sqmdModel_b
-#undef SqmdModel_in_file_sqmdModel_c
-#undef sqmdModel_ptr_list_append
-#undef SqmdModel_AppendPairFlagged
-#undef SqmdModel_in_file_sqmdModel_d
-#undef SqMatrixConnect_SetIdentity
 #undef sq_debug_printf
 #undef l_200
 #undef l_240
@@ -2187,4 +2108,4 @@ E_102a0f74:;
 #undef l_2bc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdParseSkinShapeTag(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a16) sqmdParseSkinShapeTag(((a0) == 0x102a09b3u ? 1u : (a0) == 0x102a09d6u ? 2u : (a0) == 0x102a09f1u ? 3u : (a0) == 0x102a0a29u ? 4u : (a0) == 0x102a0a3au ? 5u : (a0) == 0x102a0a5du ? 6u : (a0) == 0x102a0a71u ? 7u : (a0) == 0x102a0a91u ? 8u : (a0) == 0x102a0aa2u ? 9u : (a0) == 0x102a0ac5u ? 10u : (a0) == 0x102a0ad9u ? 11u : (a0) == 0x102a0af7u ? 12u : (a0) == 0x102a0b1au ? 13u : (a0) == 0x102a0b2bu ? 14u : (a0) == 0x102a0b4eu ? 15u : (a0) == 0x102a0b5fu ? 16u : (a0) == 0x102a0b82u ? 17u : (a0) == 0x102a0b97u ? 18u : (a0) == 0x102a0badu ? 19u : (a0) == 0x102a0bb7u ? 20u : (a0) == 0x102a0bcdu ? 21u : (a0) == 0x102a0bd7u ? 22u : (a0) == 0x102a0bedu ? 23u : (a0) == 0x102a0bf7u ? 24u : (a0) == 0x102a0c0du ? 25u : (a0) == 0x102a0c17u ? 26u : (a0) == 0x102a0c2du ? 27u : (a0) == 0x102a0c37u ? 28u : (a0) == 0x102a0c4du ? 29u : (a0) == 0x102a0c57u ? 30u : (a0) == 0x102a0c6du ? 31u : (a0) == 0x102a0c8du ? 32u : (a0) == 0x102a0ca3u ? 33u : (a0) == 0x102a0cc3u ? 34u : (a0) == 0x102a0cddu ? 35u : (a0) == 0x102a0cfbu ? 36u : (a0) == 0x102a0d08u ? 37u : (a0) == 0x102a0d1du ? 38u : (a0) == 0x102a0d7au ? 39u : (a0) == 0x102a0d91u ? 40u : (a0) == 0x102a0dcfu ? 41u : (a0) == 0x102a0de7u ? 42u : (a0) == 0x102a0df2u ? 43u : (a0) == 0x102a0df6u ? 44u : (a0) == 0x102a0e19u ? 45u : (a0) == 0x102a0e1du ? 46u : (a0) == 0x102a0e23u ? 47u : (a0) == 0x102a0e26u ? 48u : (a0) == 0x102a0e2au ? 49u : (a0) == 0x102a0e2eu ? 50u : (a0) == 0x102a0e31u ? 51u : (a0) == 0x102a0eb3u ? 52u : (a0) == 0x102a0ec1u ? 53u : (a0) == 0x102a0ec9u ? 54u : (a0) == 0x102a0ed7u ? 55u : (a0) == 0x102a0edfu ? 56u : (a0) == 0x102a0eedu ? 57u : (a0) == 0x102a0ef5u ? 58u : (a0) == 0x102a0f03u ? 59u : (a0) == 0x102a0f0bu ? 60u : (a0) == 0x102a0f19u ? 61u : (a0) == 0x102a0f21u ? 62u : (a0) == 0x102a0f2fu ? 63u : (a0) == 0x102a0f54u ? 64u : (a0) == 0x102a0f74u ? 65u : (a0) == 0x102a0f92u ? 66u : 0u), (struct o_102a0970_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define sqmdParseSkinShapeTag(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a16) sqmdParseSkinShapeTag(((a0) == 0x102a09b3u ? 1u : (a0) == 0x102a09d6u ? 2u : (a0) == 0x102a09f1u ? 3u : (a0) == 0x102a0a29u ? 4u : (a0) == 0x102a0a3au ? 5u : (a0) == 0x102a0a5du ? 6u : (a0) == 0x102a0a71u ? 7u : (a0) == 0x102a0a91u ? 8u : (a0) == 0x102a0aa2u ? 9u : (a0) == 0x102a0ac5u ? 10u : (a0) == 0x102a0ad9u ? 11u : (a0) == 0x102a0af7u ? 12u : (a0) == 0x102a0b1au ? 13u : (a0) == 0x102a0b2bu ? 14u : (a0) == 0x102a0b4eu ? 15u : (a0) == 0x102a0b5fu ? 16u : (a0) == 0x102a0b82u ? 17u : (a0) == 0x102a0b97u ? 18u : (a0) == 0x102a0badu ? 19u : (a0) == 0x102a0bb7u ? 20u : (a0) == 0x102a0bcdu ? 21u : (a0) == 0x102a0bd7u ? 22u : (a0) == 0x102a0bedu ? 23u : (a0) == 0x102a0bf7u ? 24u : (a0) == 0x102a0c0du ? 25u : (a0) == 0x102a0c17u ? 26u : (a0) == 0x102a0c2du ? 27u : (a0) == 0x102a0c37u ? 28u : (a0) == 0x102a0c4du ? 29u : (a0) == 0x102a0c57u ? 30u : (a0) == 0x102a0c6du ? 31u : (a0) == 0x102a0c8du ? 32u : (a0) == 0x102a0ca3u ? 33u : (a0) == 0x102a0cc3u ? 34u : (a0) == 0x102a0cddu ? 35u : (a0) == 0x102a0cfbu ? 36u : (a0) == 0x102a0d08u ? 37u : (a0) == 0x102a0d1du ? 38u : (a0) == 0x102a0d7au ? 39u : (a0) == 0x102a0d91u ? 40u : (a0) == 0x102a0dcfu ? 41u : (a0) == 0x102a0de7u ? 42u : (a0) == 0x102a0df2u ? 43u : (a0) == 0x102a0df6u ? 44u : (a0) == 0x102a0e19u ? 45u : (a0) == 0x102a0e1du ? 46u : (a0) == 0x102a0e23u ? 47u : (a0) == 0x102a0e26u ? 48u : (a0) == 0x102a0e2au ? 49u : (a0) == 0x102a0e2eu ? 50u : (a0) == 0x102a0e31u ? 51u : (a0) == 0x102a0eb3u ? 52u : (a0) == 0x102a0ec1u ? 53u : (a0) == 0x102a0ec9u ? 54u : (a0) == 0x102a0ed7u ? 55u : (a0) == 0x102a0edfu ? 56u : (a0) == 0x102a0eedu ? 57u : (a0) == 0x102a0ef5u ? 58u : (a0) == 0x102a0f03u ? 59u : (a0) == 0x102a0f0bu ? 60u : (a0) == 0x102a0f19u ? 61u : (a0) == 0x102a0f21u ? 62u : (a0) == 0x102a0f2fu ? 63u : (a0) == 0x102a0f54u ? 64u : (a0) == 0x102a0f74u ? 65u : (a0) == 0x102a0f92u ? 66u : 0u), (struct o_102a0970_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

@@ -113,7 +113,7 @@ L_100f9e1d:;
     else
     {
         eax = param_1->f_0;
-        t1 = ((struct o_1005e2b0_0 *)eax)->f_4;
+        t1 = ((struct o_10005a40_v6148 *)eax)->f_4;
         if (((uint8_t)t1) != 2u)
         {
             ecx = self;

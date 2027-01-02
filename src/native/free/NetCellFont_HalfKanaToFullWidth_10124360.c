@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_HalfKanaToFullWidth_10124360.h"
 
-void NetCellFont_HalfKanaToFullWidth(struct o_100eb1b0_v3 *arg1, uint32_t arg2, uint32_t in_eax)
+void NetCellFont_HalfKanaToFullWidth(struct o_1000de20_2 *arg1, uint32_t arg2, uint32_t in_eax)
 {
     if (((uint8_t)arg2) > 0xa0u)
     {
@@ -16,4 +16,4 @@ void NetCellFont_HalfKanaToFullWidth(struct o_100eb1b0_v3 *arg1, uint32_t arg2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_HalfKanaToFullWidth(a0, a1, a2) NetCellFont_HalfKanaToFullWidth((struct o_100eb1b0_v3 *)(uintptr_t)(a0), (a1), (a2))
+#define NetCellFont_HalfKanaToFullWidth(a0, a1, a2) NetCellFont_HalfKanaToFullWidth((struct o_1000de20_2 *)(uintptr_t)(a0), (a1), (a2))

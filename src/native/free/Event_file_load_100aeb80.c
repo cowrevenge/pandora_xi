@@ -15,8 +15,8 @@ uintptr_t Event_file_load(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, 
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    g_10487fc8 = (uint8_t)0u;
-    ((struct o_104897e8 *)&g_10489108.a_5e0[64])->f_0_2 = (uint16_t)((uint16_t)arg1);
+    ((struct o_10487fc8 *)&g_10487f58.a_4[27])->f_0_1 = (uint8_t)0u;
+    g_104897e8 = (uint16_t)((uint16_t)arg1);
     if (((uint16_t)arg1) < 0x7d0u)
     {
         if (((uint16_t)arg1) < 0x3e8u)
@@ -42,7 +42,7 @@ uintptr_t Event_file_load(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, 
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = g_10662dcc;
-    t2 = (XI_AT(-64) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t1, eax, eax, 0u, 0u, (uintptr_t)(&g_10487fc8), (uintptr_t)c_100aec20, 0u));
+    t2 = (XI_AT(-64) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t1, eax, eax, 0u, 0u, (uintptr_t)(((struct o_10487fc8 *)&g_10487f58.a_4[27])), (uintptr_t)c_100aec20, 0u));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) >= 0)
@@ -56,7 +56,7 @@ uintptr_t Event_file_load(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_eax, 
         edx = t4;
         *out_eax = eax;
         t5 = (ErrorReport_NoOpVarargsA(), 0u);
-        g_10487fc8 = (uint8_t)0xffu;
+        ((struct o_10487fc8 *)&g_10487f58.a_4[27])->f_0_1 = (uint8_t)0xffu;
         eax = t5;
     }
     return eax;

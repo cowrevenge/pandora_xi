@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef7a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ef7a0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "NT_global_state_small_b_100ef7a0.h"
 
-void NT_global_state_small_b(uint32_t param_1, uint32_t *out_eax)
+void NT_global_state_small_b(uint32_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x104df770u)) + 0x13850 + param_1 * 0x8c); return;
-/* COW_LIFTED END */
+    {
+        *out_eax = (uintptr_t)(((unsigned char *)g_104df770 + XI_BY(0x13850, 0x1ea6c) + ((int32_t)param_1) * XI_BY(140, 144)));
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_global_state_small_b(a0, a1) NT_global_state_small_b((a0), (uintptr_t *)(uintptr_t)(a1))

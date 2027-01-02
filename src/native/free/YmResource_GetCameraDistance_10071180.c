@@ -22,14 +22,14 @@ uintptr_t YmResource_GetCameraDistance(struct o_10071180_0 *self, uintptr_t arg1
     }
     else
     {
-        ecx = (uintptr_t)(&self->p_44);
+        ecx = (uintptr_t)(&self->a_4[16]);
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
     t1 = (uint32_t)(XI_AT(-8) YmResource_dtor((struct o_1003b5c0_0 *)ecx, (*out_edx), out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
-    (XI_AT(-8) YmTask_dtor_thunk((struct o_10070f60_0 *)self, (uint32_t)(*out_eax), out_ecx, out_edx));
+    (XI_AT(-8) YmTask_dtor_thunk((struct o_10070f80_0 *)self, (uint32_t)(*out_eax), out_ecx, out_edx));
     t3 = 0u;
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);

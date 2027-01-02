@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t fulllog_menu_tell_or_target_selected_inner_step(uintptr_t self, uint32_t in_ebx);
+uintptr_t fulllog_menu_tell_or_target_selected_inner_step(uintptr_t self, uintptr_t in_ebx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define fulllog_menu_tell_or_target_selected_inner_step(a0, a1) fulllog_menu_tell_or_target_selected_inner_step((uintptr_t)(uintptr_t)(a0), (a1))
+#define fulllog_menu_tell_or_target_selected_inner_step(a0, a1) ((uint32_t)(uintptr_t)fulllog_menu_tell_or_target_selected_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
 #endif

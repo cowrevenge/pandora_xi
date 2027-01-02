@@ -1,41 +1,24 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021c4c0 */
 #define XI_TYPED
 #include "FaqHelp_Update_1021c4c0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "FaqHelp_ReturnTrue_1021bcb0.h"
 #include "FaqHelp_SyncSlots_1021c380.h"
+#include "KmItem_KmItem_check_zone_flag_1021c160.h"
 #include "KmItem_fn_1021c1b0_1021c1b0.h"
 #include "KmItem_fn_1021c7c0_1021c7c0.h"
 #include "gcItemSpaceNumGet_100eb8d0.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: KmItem_KmItem_check_zone_flag */
-#ifdef XI_JUDGE32
-#include "KmItem_KmItem_check_zone_flag_1021c160.h"
-#ifdef XI_STACK
-#define KmItem_KmItem_check_zone_flag(sp, a0, a1, a3, a4, a5, a6) (KmItem_KmItem_check_zone_flag)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define KmItem_KmItem_check_zone_flag(sp, a0, a1, a3, a4, a5, a6) (KmItem_KmItem_check_zone_flag)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void KmItem_KmItem_check_zone_flag(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KmItem_KmItem_check_zone_flag(sp, ...) (KmItem_KmItem_check_zone_flag)(__VA_ARGS__)
-#endif
-uint32_t FaqHelp_Update(uintptr_t self, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t FaqHelp_Update(uintptr_t self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -86,7 +69,7 @@ uint32_t FaqHelp_Update(uintptr_t self, uint32_t in_ebp, uintptr_t in_ebx, uint3
     *out_edx = in_edx;
     {
         pnx_callee_eax = reg_eax;
-        t1 = (KmItem_KmItem_check_zone_flag(-12, self, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t1 = ((XI_AT(-12) KmItem_KmItem_check_zone_flag((struct o_1021c160_0 *)self, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_edx);
     if (((uint8_t)t1) != 1u)
@@ -179,7 +162,7 @@ L_1021c519:;
     {
         l_10.f_0 = in_edi;
         l_c.f_0 = in_ebx;
-        t17 = (XI_AT(-24) gcItemSpaceNumGet((void *)((struct o_1021c4c0_0 *)self)->f_0, ((struct o_1021c4c0_0 *)self)->f_0, (*out_ebx), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
+        t17 = gcItemSpaceNumGet((void *)((struct o_1021c4c0_0 *)self)->f_0, ((struct o_1021c4c0_0 *)self)->f_0, (*out_ebx), (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
     }
     if (((struct o_1021c4c0_0 *)self)->f_5 == 0u)
     {
@@ -219,10 +202,8 @@ L_1021c5a1:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef CTkInspect_fn_100eb490
-#undef KmItem_KmItem_check_zone_flag
 #undef l_10
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqHelp_Update(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FaqHelp_Update((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FaqHelp_Update(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FaqHelp_Update((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -1,47 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159eb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159eb0 */
+#define XI_TYPED
 #include "TargetMenu_FindRange_10159eb0.h"
 
-uint32_t TargetMenu_FindRange(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+struct o_10159eb0_r *TargetMenu_FindRange(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    struct o_10159eb0_v1 *edi;
+    uintptr_t edx;
     uint32_t esi;
-
-    if ((XI_GLOBAL(uint32_t, 0x1062180cu)) == 0u)
+    if (g_1062180c == 0)
     {
         edx = in_edx;
         goto L_10159ee6;
     }
-    edi = (XI_GLOBAL(uint32_t, 0x1062180cu));
-    if (xi_ld32(XI_PTR(unsigned char *, edi + 4u)) == 0xffffffffu)
+    edi = g_1062180c;
+    if (edi->a_0[0].f_4 == 0xffffffffu)
     {
         edx = in_edx;
         goto L_10159ee6;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, edi + 4u));
-    eax = edi;
-    edx = edi;
+    ecx = edi->a_0[0].f_4;
+    eax = (uintptr_t)edi;
+    edx = (uintptr_t)edi;
     esi = 0u;
-L_10159ecf: ;
-    if (arg1 < ecx) goto L_10159ed8;
-    if (arg1 < xi_ld32(XI_PTR(unsigned char *, edx + 8u))) goto L_10159eec;
-L_10159ed8: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x18u)) != 0xffffffffu)
+L_10159ecf:;
+    if ((uint32_t)arg1 < ecx)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax + 0x18u));
-        edx = eax + 0x14u;
-        eax = eax + 0x14u;
+        goto L_10159ed8;
+    }
+    if ((uint32_t)arg1 < ((struct o_10159eb0_v9 *)edx)->a_0[0].f_8)
+    {
+        goto L_10159eec;
+    }
+L_10159ed8:;
+    if (((struct o_10159eb0_v10 *)eax)[1].f_4 != 0xffffffffu)
+    {
+        ecx = ((struct o_10159eb0_v10 *)eax)[1].f_4;
+        edx = (uintptr_t)((((struct o_10159eb0_v10 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10159eb0_v10 *)eax) + (1)));
         esi = esi + 1u;
         goto L_10159ecf;
     }
-    edx = eax + 0x14u;
-L_10159ee6: ;
+    edx = (uintptr_t)((((struct o_10159eb0_v10 *)eax) + (1)));
+L_10159ee6:;
     *out_edx = edx;
-    return 0u;
-L_10159eec: ;
+    return 0;
+L_10159eec:;
     *out_edx = edx;
-    return edi + esi * 0x14u;
+    return (struct o_10159eb0_r *)(&edi->a_0[(int32_t)esi]);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_FindRange(a0, a1, a2) ((uint32_t)(uintptr_t)TargetMenu_FindRange((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

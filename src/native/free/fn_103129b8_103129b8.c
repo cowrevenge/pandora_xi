@@ -1,36 +1,25 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103129b8 */
 #define XI_TYPED
 #include "fn_103129b8_103129b8.h"
-
-/* not converted yet: free_getptd_1031a04d */
-#ifdef XI_JUDGE32
 #include "free_getptd_1031a04d_1031a04d.h"
-#ifdef XI_STACK
-#define free_getptd_1031a04d(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(free_getptd_1031a04d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define free_getptd_1031a04d(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(free_getptd_1031a04d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t free_getptd_1031a04d(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_getptd_1031a04d(sp, ...) (free_getptd_1031a04d)(__VA_ARGS__)
-#endif
+
 uintptr_t fn_103129b8(void *self, struct x_menu_conf1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_10109000_v5 *)(uintptr_t)(xi_my + (-36)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_10109000_v5 l_24;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -49,7 +38,7 @@ uintptr_t fn_103129b8(void *self, struct x_menu_conf1 *arg1, uintptr_t in_df, ui
     l_2c.f_0 = in_esi;
     l_30.f_0 = in_edi;
     t1 = ((struct x_menu_conf1 *)arg_0x8);
-    t2 = free_getptd_1031a04d(-52, (uintptr_t)self, in_ebp, ebx, edi, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    t2 = (XI_AT(-52) free_getptd_1031a04d(self, in_ebp, ebx, edi, in_edx, esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     l_34.f_0 = 8u;
     arg_0x8 = t2;
@@ -125,7 +114,6 @@ L_10312a47:;
     return eax;
 }
 
-#undef free_getptd_1031a04d
 #undef l_24
 #undef l_28
 #undef l_2c

@@ -9,8 +9,8 @@ void CMediaType_ctor_copy_from_am_type(struct o_10262a10_4 *param_1, struct o_10
     uintptr_t pnx_callee_eax = 0u;
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
-    uint32_t in0_esi = (uint32_t)(*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uint32_t eax;
     uint32_t t1;
     uint32_t in_cf = 0u;

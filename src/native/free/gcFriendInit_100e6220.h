@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx);
+uintptr_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcFriendInit(a0, a1) gcFriendInit((a0), (uintptr_t *)(uintptr_t)(a1))
+#define gcFriendInit(a0, a1) ((uint32_t)(uintptr_t)gcFriendInit((a0), (uintptr_t *)(uintptr_t)(a1)))
 #endif

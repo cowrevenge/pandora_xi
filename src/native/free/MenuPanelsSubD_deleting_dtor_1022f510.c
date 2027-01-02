@@ -11,7 +11,7 @@ void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uintptr_t 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uintptr_t)((struct o_10002760_0 *)(*out_ecx));
-    *out_eax = (MenuPanelsSubD_deleting_dtor_reset_member_helper((struct o_10002780_0 *)((struct o_10002760_0 *)(*out_ecx))), 0u);
+    *out_eax = (MenuPanelsSubD_deleting_dtor_reset_member_helper((uintptr_t *)((struct o_10002760_0 *)(*out_ecx))), 0u);
     *out_eax = ((XI_AT(-8) KaMenuMagicSel_dtor((struct o_102218c0_0 *)in_esi, 0u, &pnx_callee_ecx, &pnx_callee_esi)), 0u);
     if ((param_2 & 1) != 0)
     {

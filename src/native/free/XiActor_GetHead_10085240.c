@@ -37,7 +37,7 @@ L_1008524b:;
     }
     if (((struct o_10085240_v10 *)esi)->f_54 != 0)
     {
-        esi = (uintptr_t)((struct o_10085240_v10 *)esi)->f_54;
+        esi = ((struct o_10085240_v10 *)esi)->f_54;
         goto L_1008524b;
     }
 L_10085262:;

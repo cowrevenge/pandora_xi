@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_FromAxisAngle_1027ac50.h"
 
-void SqQuat_FromAxisAngle(struct o_1027a9f0_2 *arg1, struct o_1006d3b0_0 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqQuat_FromAxisAngle(struct o_1005ed30_2 *arg1, struct o_10035170_1 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ void SqQuat_FromAxisAngle(struct o_1027a9f0_2 *arg1, struct o_1006d3b0_0 *arg2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_FromAxisAngle(a0, a1, a2, a3, a4, a5, a6) SqQuat_FromAxisAngle((struct o_1027a9f0_2 *)(uintptr_t)(a0), (struct o_1006d3b0_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define SqQuat_FromAxisAngle(a0, a1, a2, a3, a4, a5, a6) SqQuat_FromAxisAngle((struct o_1005ed30_2 *)(uintptr_t)(a0), (struct o_10035170_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

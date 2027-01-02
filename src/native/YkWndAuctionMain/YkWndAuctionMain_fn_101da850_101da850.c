@@ -3,19 +3,8 @@
 #include "YkWndAuctionMain_fn_101da850_101da850.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
-
-/* not converted yet: YkWndAuctionMain_fn_101da6a0 */
-#ifdef XI_JUDGE32
 #include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
-#ifdef XI_STACK
-#define YkWndAuctionMain_fn_101da6a0(sp, a0, a1, a3, a4, a5) (YkWndAuctionMain_fn_101da6a0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define YkWndAuctionMain_fn_101da6a0(sp, a0, a1, a3, a4, a5) (YkWndAuctionMain_fn_101da6a0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void YkWndAuctionMain_fn_101da6a0(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndAuctionMain_fn_101da6a0(sp, ...) (YkWndAuctionMain_fn_101da6a0)(__VA_ARGS__)
-#endif
+
 uintptr_t YkWndAuctionMain_fn_101da850(uint32_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -51,7 +40,7 @@ L_101da871:;
     t3 = ((uint8_t *)((unsigned char *)&g_1037edd4.f_0 + 3))[(int32_t)((uint32_t)((int16_t)arg1))];
     *out_eax = (uint32_t)((int16_t)arg1);
     *out_edx = t3;
-    t4 = (YkWndAuctionMain_fn_101da6a0(-8, t3, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx), ((struct o_101d8140_12 *)pnx_callee_eax));
+    t4 = ((XI_AT(-8) YkWndAuctionMain_fn_101da6a0(t3, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx)), ((struct o_101d8140_12 *)pnx_callee_eax));
     t5 = (*out_edx);
     *out_edx = t5;
     {
@@ -62,8 +51,6 @@ L_101da871:;
     *out_edx = t7;
     return t6;
 }
-
-#undef YkWndAuctionMain_fn_101da6a0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndAuctionMain_fn_101da850(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) YkWndAuctionMain_fn_101da850((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

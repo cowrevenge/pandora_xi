@@ -3,21 +3,10 @@
 #include "App_DispatchSubState_10014170.h"
 #include "App_SubStateAdvance_100142a0.h"
 #include "App_SubStateInitCamera_10014200.h"
+#include "CAtelIdleTask_ctor_100142b0.h"
 #include "Game_InGameSubState0_100141c0.h"
 #include "WinMain_RunStepThenLoadAll_10014350.h"
 
-/* not converted yet: CAtelIdleTask_ctor */
-#ifdef XI_JUDGE32
-#include "CAtelIdleTask_ctor_100142b0.h"
-#ifdef XI_STACK
-#define CAtelIdleTask_ctor(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CAtelIdleTask_ctor)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CAtelIdleTask_ctor(sp, a0, a1, a2, a3, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(CAtelIdleTask_ctor)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CAtelIdleTask_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CAtelIdleTask_ctor(sp, ...) (CAtelIdleTask_ctor)(__VA_ARGS__)
-#endif
 uint32_t App_DispatchSubState(struct o_10014170_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -67,7 +56,7 @@ L_10014190:;
     return t4 & 0xffffff00u;
 L_10014198:;
     *out_eax = eax;
-    t3 = ((uint32_t)CAtelIdleTask_ctor(-4, 0x0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
+    t3 = (XI_AT(-4) CAtelIdleTask_ctor(0u, (*out_edx), 0u, 0, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi));
     return t3 & 0xffffff00u;
 L_100141a0:;
     *out_eax = eax;
@@ -81,8 +70,6 @@ L_100141a0:;
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef CAtelIdleTask_ctor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define App_DispatchSubState(a0, a1, a2, a3) (XI_SP(a1) App_DispatchSubState((struct o_10014170_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

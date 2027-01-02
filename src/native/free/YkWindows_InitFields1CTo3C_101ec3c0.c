@@ -4,11 +4,11 @@
 
 uintptr_t YkWindows_InitFields1CTo3C(struct o_101ec3c0_0 *param_1)
 {
-    param_1->f_1c_2 = (uint16_t)0xffffu;
-    param_1->f_1e_2 = (uint16_t)0xffffu;
+    param_1->f_1c = (uint16_t)0xffffu;
+    param_1->f_1e = (uint16_t)0xffffu;
     param_1->f_20 = 0u;
     param_1->f_2c = (uint16_t)0u;
-    param_1->f_2a_2 = (uint16_t)0u;
+    param_1->f_2a = (uint16_t)0u;
     param_1->f_30 = 0u;
     param_1->f_38 = 0u;
     param_1->f_34 = 0u;

@@ -4,6 +4,6 @@
 
 void recv_0x111_roe_activelog_inner_step(uint32_t param_1)
 {
-    g_104807ec.f_0_4 = (uint32_t)(g_104807ec.f_0_4 ^ (((param_1 * 8) ^ g_104807ec.f_0_4) & 8));
+    g_104807ec.f_0_4 = (uint32_t)((uint32_t)g_104807ec.f_0_4 ^ (((param_1 * 8) ^ (uint32_t)g_104807ec.f_0_4) & 8));
     return;
 }

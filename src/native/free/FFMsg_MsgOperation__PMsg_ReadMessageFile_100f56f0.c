@@ -88,11 +88,11 @@ uint32_t FFMsg_MsgOperation__PMsg_ReadMessageFile(uint32_t pnx_entry, struct o_1
     E_100f5726:;
     }
 E_100f5729:;
-    *out_eax = (uintptr_t)(&arg1->a_0[2]);
+    *out_eax = (uintptr_t)(((unsigned char *)arg1 + 8));
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = (XI_AT(-20) FFMsg_MsgOperation_fileRead(0u, (struct o_100f40c0_1 *)arg1, arg2, (struct o_10002780_0 *)(&arg1->a_0[2]), (*out_edx), (*out_esi), in_sf, (struct o_100f40c0_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-20) FFMsg_MsgOperation_fileRead(0u, (struct o_100f40c0_1 *)arg1, arg2, (uintptr_t *)(((unsigned char *)arg1 + 8)), (*out_edx), (*out_esi), in_sf, (struct o_100f40c0_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t5 = (*out_edx);
     eax = t4;

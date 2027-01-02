@@ -67,7 +67,7 @@ uintptr_t CTkItemInfo_CTkItemInfo_show_for_item(uintptr_t self, struct o_1013e2f
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t4 = (CTkItemInfo_show_for_item_shared_step((struct o_1005e2a0_0 *)arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t4 = (CTkItemInfo_show_for_item_shared_step((struct o_1003ebf0_v275 *)arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t5 = (*out_edx);
     eax = t4;
@@ -90,7 +90,7 @@ L_1013e352:;
     ((struct o_1013e2f0_0 *)self)->f_348 = (uintptr_t)(&arg1->p_10);
     {
         pnx_callee_eax = reg_eax;
-        t10 = (CTkItemInfo_show_for_item_shared_step((struct o_1005e2a0_0 *)arg1, &pnx_callee_eax), pnx_callee_eax);
+        t10 = (CTkItemInfo_show_for_item_shared_step((struct o_1003ebf0_v275 *)arg1, &pnx_callee_eax), pnx_callee_eax);
     }
     ((struct o_1013e2f0_0 *)self)->f_340 = t10;
     if (t10 == 0x12u)

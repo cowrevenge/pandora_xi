@@ -79,7 +79,7 @@ L_101d625b:;
     t7 = g_104dfd98;
     {
         pnx_callee_eax = reg_eax;
-        t8 = (menu_roomlist_fn_100f9760((struct o_100f9760_0 *)t7, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t8 = (menu_roomlist_fn_100f9760(t7, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t9 = (uint32_t)(*out_ecx);
     t10 = (uint32_t)(*out_edx);

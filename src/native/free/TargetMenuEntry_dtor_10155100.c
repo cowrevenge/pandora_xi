@@ -5,7 +5,7 @@
 #include "Entry_ReleaseField4Zero_10155140.h"
 #include "forward_to_DmsgTextSubD_reset_member_indirect_stub_10154f30.h"
 
-uint32_t TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -23,7 +23,7 @@ uint32_t TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintp
     {
         *out_edx = in_edx;
         pnx_callee_esi = reg_esi;
-        t1 = (XI_AT(-8) Entry_ReleaseField4Zero((struct o_1003b210_v268 *)self, reg_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+        t1 = (XI_AT(-8) Entry_ReleaseField4Zero((struct o_1000be50_v51 *)self, reg_eax, &reg_ecx, out_edx, &pnx_callee_esi));
     }
     t2 = (*out_edx);
     eax = t1;
@@ -36,8 +36,11 @@ uint32_t TargetMenuEntry_dtor(struct o_10155100_0 *self, uintptr_t in_edx, uintp
     edx = t4;
     reg_esi = in_esi;
     *out_edx = edx;
-    return CTkMenuPrimitive_set_base_vtable((struct o_10002780_0 *)self);
+    {
+        CTkMenuPrimitive_set_base_vtable((struct o_10004ed0_0 *)self);
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuEntry_dtor(a0, a1, a2, a3) (XI_SP(a2) TargetMenuEntry_dtor((struct o_10155100_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define TargetMenuEntry_dtor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) TargetMenuEntry_dtor((struct o_10155100_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10317f16 */
 #define XI_TYPED
 #include "free_lc_lctostr_10317f16_10317f16.h"
-
-/* not converted yet: fn_10317500 */
-#ifdef XI_JUDGE32
 #include "fn_10317500_10317500.h"
-#ifdef XI_STACK
-#define fn_10317500(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(fn_10317500)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define fn_10317500(sp, a0, a1, a2, a3, a4, a6) ((uintptr_t)(uint32_t)(fn_10317500)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t fn_10317500(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define fn_10317500(sp, ...) (fn_10317500)(__VA_ARGS__)
-#endif
+
 /* not converted yet: free_strcats_10317e25 */
 #ifdef XI_JUDGE32
 #include "free_strcats_10317e25_10317e25.h"
@@ -30,13 +19,13 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -52,7 +41,7 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uintptr
     {
         l_8.f_0 = (uintptr_t)arg2;
         l_4.f_0 = in_esi;
-        ((uint32_t)fn_10317500(-16, (*out_ecx), arg1, reg_eax, reg_edi, (*out_edx), &pnx_callee_edi));
+        (XI_AT(-16) fn_10317500((void *)(*out_ecx), arg1, reg_eax, reg_edi, (*out_edx), &pnx_callee_edi));
     }
     t1 = (*out_edx);
     if (arg2->f_40 == 0u)
@@ -85,7 +74,6 @@ void free_lc_lctostr_10317f16(uintptr_t arg1, struct o_10317f16_1 *arg2, uintptr
     return;
 }
 
-#undef fn_10317500
 #undef free_strcats_10317e25
 #undef l_4
 #undef l_8

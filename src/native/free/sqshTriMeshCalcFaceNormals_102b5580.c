@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "sqshTriMeshCalcFaceNormals_102b5580.h"
 #include "SqMem_AllocZeroed_10275d60.h"
+#include "sqshUtilMakeNormal_102b4250.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -15,33 +16,21 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqshUtilMakeNormal */
-#ifdef XI_JUDGE32
-#include "sqshUtilMakeNormal_102b4250.h"
-#ifdef XI_STACK
-#define sqshUtilMakeNormal(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) (sqshUtilMakeNormal)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#else
-#define sqshUtilMakeNormal(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) (sqshUtilMakeNormal)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#endif
-#else
-extern void sqshUtilMakeNormal(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqshUtilMakeNormal(sp, ...) (sqshUtilMakeNormal)(__VA_ARGS__)
-#endif
 void sqshTriMeshCalcFaceNormals(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102b5580_10 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -305,7 +294,7 @@ E_102b55ce:;
     {
         eax = (uintptr_t)((struct o_102b5580_v111 *)esi)->f_34;
     E_102b55d9:;
-        edi = ((struct o_10055780_v108 *)eax)->f_54;
+        edi = ((struct o_1002dc10_v2434 *)eax)->f_54;
     }
     else
     {
@@ -326,7 +315,7 @@ E_102b55ed:;
     t4 = (uint32_t)edi + (((struct o_102b5580_v119 *)esi)->f_4 * 0xcu);
     t5 = (uint32_t)edi + (((struct o_102b5580_v119 *)esi)->f_0 * 0xcu);
     t6 = (uint32_t)edi + (((struct o_102b5580_v119 *)esi)[-1].f_8 * 0xcu);
-    (sqshUtilMakeNormal(-36, (uintptr_t)((void *)(*out_ecx)), t4, ebx, t6, t5, (*out_eax), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-36) sqshUtilMakeNormal(((void *)(*out_ecx)), t4, ebx, t6, t5, (*out_eax), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     if (ebp != 1u)
     {
         ebx = (uint32_t)ebx + 0xcu;
@@ -365,7 +354,6 @@ E_102b5649:;
 }
 
 #undef sq_debug_printf
-#undef sqshUtilMakeNormal
 #undef l_10
 #undef l_14
 #undef l_1c

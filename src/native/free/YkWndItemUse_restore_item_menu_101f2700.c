@@ -34,7 +34,7 @@ uintptr_t YkWndItemUse_restore_item_menu(uintptr_t in_ebp, uintptr_t in_ebx, uin
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    t1 = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+    t1 = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
     CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), g_10578204, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1);
     t2 = ((struct o_10130a80_v322 *)g_10663740)->f_8;
     t3 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), t2, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t2);

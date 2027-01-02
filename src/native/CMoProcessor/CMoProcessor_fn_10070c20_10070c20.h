@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct o_10001e70_v187 *arg1, uint32_t in_df, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t CMoProcessor_fn_10070c20(struct o_1006fb80_0 *self, struct x_XiDateTime *arg1, uint32_t in_df, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMoProcessor_fn_10070c20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoProcessor_fn_10070c20((struct o_1006fb80_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7)))
+#define CMoProcessor_fn_10070c20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoProcessor_fn_10070c20((struct o_1006fb80_0 *)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7)))
 #endif

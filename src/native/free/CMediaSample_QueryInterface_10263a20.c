@@ -3,7 +3,7 @@
 #include "CMediaSample_QueryInterface_10263a20.h"
 #include "GetInterface_10265b00.h"
 
-void CMediaSample_QueryInterface(struct o_1000be50_v51 **param_1, struct o_10001e70_v187 *param_2, struct o_10004eb0_0 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMediaSample_QueryInterface(struct o_1000d400_0 **param_1, struct o_10001520_v178 *param_2, struct x_XiDateTime *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uint32_t in0_esi = (uint32_t)(*out_esi);
@@ -151,4 +151,4 @@ L_10263a66:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaSample_QueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) CMediaSample_QueryInterface((struct o_1000be50_v51 **)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (struct o_10004eb0_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CMediaSample_QueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) CMediaSample_QueryInterface((struct o_1000d400_0 **)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (struct x_XiDateTime *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

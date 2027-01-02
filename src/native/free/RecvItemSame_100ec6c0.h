@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t RecvItemSame(void *self, struct o_100ec6c0_1 *arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t RecvItemSame(void *self, struct o_100669d0_v1810 *arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define RecvItemSame(a0, a1, a2, a3, a4, a5) (XI_SP(a3) RecvItemSame((void *)(uintptr_t)(a0), (struct o_100ec6c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define RecvItemSame(a0, a1, a2, a3, a4, a5) (XI_SP(a3) RecvItemSame((void *)(uintptr_t)(a0), (struct o_100669d0_v1810 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

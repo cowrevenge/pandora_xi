@@ -1,20 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7280 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "MacroBookOptionsMenu_wraps_ClearWords_101a7280.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void MacroBookOptionsMenu_wraps_ClearWords(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void MacroBookOptionsMenu_wraps_ClearWords(struct o_101a7280_0 *param_1, struct o_101a7280_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10337538u));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uint32_t reg_esi = 0u;
+    uint32_t in_esi = 0u;
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->a_0[0].f_4_4));
+    param_1->a_0[0].f_e_2 = (uint16_t)0xffffu;
+    *(struct o_101a8190_v39 **)((unsigned char *)param_1 + XI_BY(0x14, 0x28)) = (struct o_101a8190_v39 *)param_2;
+    *(struct o_1012bf60_v5 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)) = 0;
+    param_1->a_0[0].f_c_1 = (uint8_t)1u;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10337538;
+    reg_esi = in_esi;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MacroBookOptionsMenu_wraps_ClearWords(a0, a1, a2, a3, a4) MacroBookOptionsMenu_wraps_ClearWords((struct o_101a7280_0 *)(uintptr_t)(a0), (struct o_101a7280_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

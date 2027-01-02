@@ -5,7 +5,7 @@
 void FFWCaSetAuctionMarket(uintptr_t param_1, uint32_t param_2, uintptr_t *out_ecx)
 {
     *out_ecx = param_1;
-    ((struct o_1005e2b0_0 *)param_1)->f_4 = (uint8_t)param_2;
+    ((struct o_10103f90_0 *)param_1)->f_4 = (uint8_t)param_2;
     return;
 }
 

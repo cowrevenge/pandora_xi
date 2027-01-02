@@ -28,13 +28,16 @@ uint32_t TargetMenuSubE_wraps_FreeStrings(struct o_10155500_0 *self, uintptr_t i
     edx = t2;
     reg_eax = eax;
     *out_edx = edx;
-    t3 = forward_to_DmsgTextSubH_reset_member_indirect_stub((struct o_10156bb0_0 *)(&self->a_4[1]), (uint32_t)reg_eax, &reg_ecx, out_edx);
+    t3 = forward_to_DmsgTextSubH_reset_member_indirect_stub((struct o_100be060_v844 *)(&self->a_4[1]), (uint32_t)reg_eax, &reg_ecx, out_edx);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
     reg_esi = in_esi;
     *out_edx = edx;
-    return CTkMenuPrimitive_set_base_vtable((struct o_10002780_0 *)self);
+    {
+        CTkMenuPrimitive_set_base_vtable((struct o_10004ed0_0 *)self);
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f0720 */
 #define XI_TYPED
 #include "gcInitMyroom_100f0720.h"
-
-/* not converted yet: packet_handler_register_impl */
-#ifdef XI_JUDGE32
 #include "packet_handler_register_impl_100fc340.h"
-#define packet_handler_register_impl(a0, a1, a2) ((uintptr_t)(uint32_t)(packet_handler_register_impl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
-#else
-extern uintptr_t packet_handler_register_impl(uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 void gcInitMyroom(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t in0_ecx = (uint32_t)(*out_ecx);
@@ -236,8 +230,6 @@ L_100f0806:;
         return;
     }
 }
-
-#undef packet_handler_register_impl
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcInitMyroom(a0, a1, a2, a3) gcInitMyroom((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

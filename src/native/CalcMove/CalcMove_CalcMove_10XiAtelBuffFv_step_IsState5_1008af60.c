@@ -40,16 +40,16 @@ uint32_t CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct o_1008af60_0 *sel
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    if ((((uint32_t)self->f_120 >> 8u) & 2u) == 0u)
+    if ((((uint32_t)self->a_0[2].f_30_4 >> 8u) & 2u) == 0u)
     {
         goto L_1008b04c;
     }
-    if (((uint32_t)self->f_124 >> 0x11u) & 1u)
+    if (((uint32_t)self->a_0[2].f_34_4 >> 0x11u) & 1u)
     {
         goto L_1008b04c;
     }
     *out_edx = in_edx;
-    t1 = (uint32_t)CalcMove_fn_10095680((struct o_10095680_0 *)self, 0xffu);
+    t1 = (uint32_t)CalcMove_fn_10095680((struct o_10084350_v0 *)self, 0xffu);
     t2 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -57,7 +57,7 @@ uint32_t CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct o_1008af60_0 *sel
     }
     edx = t2;
     *out_edx = edx;
-    t3 = (uint32_t)CalcMove_fn_100956a0((struct o_10095680_0 *)self, 0xffu);
+    t3 = (uint32_t)CalcMove_fn_100956a0((struct o_10084350_v0 *)self, 0xffu);
     t4 = (*out_edx);
     if (((uint8_t)t3) != 0u)
     {
@@ -65,11 +65,11 @@ uint32_t CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct o_1008af60_0 *sel
     }
     eax = t3;
     edx = t4;
-    if (self->f_1bd != 0u)
+    if (self->f_1bd_1 != 0u)
     {
         goto L_1008b04c;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | self->f_1bd;
+    eax = (((uint32_t)eax) & 0xffffff00u) | self->f_1bd_1;
     *out_ecx = arg1;
     *out_edx = edx;
     t5 = (uint32_t)enDirCli(eax, 0u, xi_as_f32((uint32_t)arg1), pnx_st, pnx_top, pnx_fcw);
@@ -104,14 +104,14 @@ uint32_t CalcMove_CalcMove_10XiAtelBuffFv_step_IsState5(struct o_1008af60_0 *sel
     {
         goto L_1008b04c;
     }
-    t19 = self->f_a0;
+    t19 = self->a_0[1].f_28_4;
     XI_CALL_AT(-8, (uintptr_t)t19->f_0->f_298, 0x12u, (uintptr_t)0u, (uintptr_t)t19, (uintptr_t)0u, 3u, (uintptr_t)0x306c7440u, (uintptr_t)t19, (uintptr_t)0u);
     return reg_eax;
 L_1008b028:;
     if (((int32_t)((((uint32_t)eax) - (uint32_t)esi) & 0xfffu)) > 512)
     {
         eax = (((uint32_t)eax) - (uint32_t)esi) & 0xfffu;
-        t20 = self->f_a0;
+        t20 = self->a_0[1].f_28_4;
         XI_CALL_AT(-8, (uintptr_t)t20->f_0->f_298, 0x12u, (uintptr_t)0u, (uintptr_t)t20, (uintptr_t)0u, 3u, (uintptr_t)0x30727440u, (uintptr_t)t20, (uintptr_t)0u);
     }
 L_1008b04c:;

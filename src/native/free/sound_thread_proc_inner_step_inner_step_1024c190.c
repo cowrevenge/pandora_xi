@@ -5,55 +5,55 @@
 void sound_thread_proc_inner_step_inner_step(uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
-    if (g_106690c4 == g_106690f0)
+    if (*((uintptr_t *)&g_10668c78.a_0[0].p_44c) == *((uintptr_t *)&g_10668c78.a_0[0].p_478))
     {
-        esi = g_106690f0;
+        esi = *((uintptr_t *)&g_10668c78.a_0[0].p_478);
     }
     else
     {
-        esi = g_106690f0;
-        edi = g_106690c4;
-        ecx = g_106690e8;
+        esi = *((uintptr_t *)&g_10668c78.a_0[0].p_478);
+        edi = *((uintptr_t *)&g_10668c78.a_0[0].p_44c);
+        ecx = *((uintptr_t *)&g_10668c78.a_0[0].p_470);
         edx = in_edx;
     L_1024c1a8:;
-        if (((int32_t)((struct o_1024b850_v18 *)esi)->f_0) < 14)
+        if (((int32_t)((struct o_1024c190_v1 *)esi)->f_0) < 14)
         {
-            eax = ((struct o_1024b850_v18 *)esi)->f_0;
+            eax = ((struct o_1024c190_v1 *)esi)->f_0;
             *out_edx = edx;
-            XI_CALL_AT(-8, (uintptr_t)g_10388c18[(int32_t)((uint32_t)eax)], 0x12u, (uintptr_t)0u, (uintptr_t)(&((struct o_1024b850_v18 *)esi)->f_4), (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_1024b850_v18 *)esi)->f_4));
+            XI_CALL_AT(-8, (uintptr_t)g_10388c18[(int32_t)eax], 0x12u, (uintptr_t)0u, (uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_4), (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_4));
             t1 = (*out_edx);
-            ecx = g_106690e8;
+            ecx = *((uintptr_t *)&g_10668c78.a_0[0].p_470);
             edx = t1;
         }
-        if (((struct o_1024b850_v18 *)esi)->f_0 == 7u)
+        if (((struct o_1024c190_v1 *)esi)->f_0 == 7u)
         {
-            if ((uintptr_t)((((struct o_1024b850_v18 *)esi) + (9))) < (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000))
+            if ((uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_120) < ((uint32_t)ecx + 0x2000u))
             {
-                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (9)));
+                esi = (uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_120);
             }
             else
             {
-                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (9)));
+                esi = (uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_120);
                 esi = (uint32_t)esi - 0x2000u;
             }
         }
         else
         {
-            if ((uintptr_t)((((struct o_1024b850_v18 *)esi) + (1))) < (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000))
+            if ((uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_20) < ((uint32_t)ecx + 0x2000u))
             {
-                edx = (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000);
-                esi = (uintptr_t)((((struct o_1024b850_v18 *)esi) + (1)));
+                edx = (uint32_t)ecx + 0x2000u;
+                esi = (uintptr_t)(&((struct o_1024c190_v1 *)esi)->p_20);
             }
             else
             {
-                edx = (uintptr_t)(&((struct o_1024c190_v11 *)ecx)->p_2000);
-                esi = (uintptr_t)((struct o_1024c190_v11 *)ecx);
+                edx = (uint32_t)ecx + 0x2000u;
+                esi = ecx;
             }
         }
         if (edi != esi)
@@ -61,7 +61,7 @@ void sound_thread_proc_inner_step_inner_step(uintptr_t in_edx, uintptr_t *out_ed
             goto L_1024c1a8;
         }
     }
-    g_106690f0 = esi;
+    *((uintptr_t *)&g_10668c78.a_0[0].p_478) = esi;
     return;
 }
 

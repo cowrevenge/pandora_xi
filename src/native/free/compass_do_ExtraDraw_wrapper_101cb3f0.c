@@ -3,7 +3,7 @@
 #include "compass_do_ExtraDraw_wrapper_101cb3f0.h"
 #include "compass_do_ExtraDraw_101cb280.h"
 
-void compass_do_ExtraDraw_wrapper(uintptr_t param_1, uint32_t param_2, struct o_1003f440_13 *param_3, uintptr_t param_4, uintptr_t param_5, void *param_6, uint32_t param_7, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void compass_do_ExtraDraw_wrapper(uintptr_t param_1, uint32_t param_2, struct o_10008020_16 *param_3, uintptr_t param_4, uintptr_t param_5, void *param_6, uint32_t param_7, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -21,4 +21,4 @@ void compass_do_ExtraDraw_wrapper(uintptr_t param_1, uint32_t param_2, struct o_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define compass_do_ExtraDraw_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) compass_do_ExtraDraw_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (struct o_1003f440_13 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (void *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define compass_do_ExtraDraw_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) compass_do_ExtraDraw_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (struct o_10008020_16 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (void *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

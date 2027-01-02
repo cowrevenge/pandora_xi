@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10017d90 */
 #define XI_TYPED
 #include "XiErrMsgGetErrCode_10017d90.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "sqPlayOnlineGetFixedFormResourceString_103118b7.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 uintptr_t XiErrMsgGetErrCode(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -317,7 +306,7 @@ E_10017e02:;
     t3 = ((struct o_10350990 *)&g_10350988.a_0[0].a_8[0])->a_0[(int32_t)((uint32_t)edx)].f_0;
     *out_eax = t2;
     *out_edx = (uint32_t)edx << 4u;
-    t4 = StringPageDestroyAll(-16, (uintptr_t)((struct o_10017d90_16 *)(*out_ecx)), t2, (*out_edx), t3, t2, &pnx_callee_eax, out_ecx, out_edx);
+    t4 = StringPageDestroyAll((void *)((struct o_10017d90_16 *)(*out_ecx)), t2, (*out_edx), t3, t2, &pnx_callee_eax, out_ecx, out_edx);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -334,7 +323,6 @@ E_10017e1d:;
     return (uintptr_t)(&g_10456c18);
 }
 
-#undef StringPageDestroyAll
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

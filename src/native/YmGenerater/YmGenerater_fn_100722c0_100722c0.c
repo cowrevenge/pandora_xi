@@ -3,7 +3,7 @@
 #include "YmGenerater_fn_100722c0_100722c0.h"
 #include "YmResourceFile_FindFile_10072270.h"
 
-uintptr_t YmGenerater_fn_100722c0(uint32_t pnx_entry, struct o_100722c0_1 *self, uint32_t arg4, struct o_10037ef0_v12 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_100722c0_1 *machine_ebp, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmGenerater_fn_100722c0(uint32_t pnx_entry, struct o_100722c0_1 *self, uint32_t arg4, struct o_10004ed0_0 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_100722c0_1 *machine_ebp, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -739,14 +739,14 @@ E_10072304:;
         goto L_1007231d;
     }
 E_10072308:;
-    if (((struct o_100446a0_v233 *)edx)->f_28 == 0u)
+    if (((struct o_10005a40_v7194 *)edx)->f_28 == 0u)
     {
     E_10072313:;
         eax = 0u;
     }
     else
     {
-        eax = ((struct o_100446a0_v233 *)edx)->f_28;
+        eax = ((struct o_10005a40_v7194 *)edx)->f_28;
     E_1007230f:;
         eax = ((struct o_100013c0_t3 *)eax)->f_0;
     }
@@ -805,7 +805,7 @@ E_1007239f:;
     {
         ecx = t9;
     E_100723a9:;
-        edx = *((uintptr_t *)ecx);
+        edx = ((struct o_10005a40_v6146 *)ecx)->f_0;
     }
 E_100723af:;
     if (eax == edx)
@@ -821,7 +821,7 @@ E_100723b7:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        (XI_AT(-40) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)((struct o_10010020_4 *)ecx)->f_0, arg4, arg1, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (struct o_100722c0_1 *)(*out_ebp), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-40) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)((struct o_10005a40_v6732 *)ecx)->f_0, arg4, arg1, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (struct o_100722c0_1 *)(*out_ebp), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t10 = (*out_edx);
     edx = t10;
@@ -837,7 +837,7 @@ E_1007231d:;
     if ((((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu) == 1u)
     {
     E_10072328:;
-        t3 = ((struct o_1001b230_v8 *)eax)->f_38;
+        t3 = ((struct o_1000b460_v72 *)eax)->f_38;
         if (t3 == arg4)
         {
         E_1007232d:;
@@ -860,7 +860,7 @@ E_1007233a:;
         goto L_10072354;
     }
 E_1007233e:;
-    t4 = ((struct o_1000fe50_1 *)eax)->f_20;
+    t4 = ((struct o_10005a40_v6463 *)eax)->f_20;
     if (t4 != arg3)
     {
         goto L_10072367;
@@ -887,7 +887,7 @@ E_1007235e:;
         goto L_10072343;
     }
 E_10072362:;
-    t5 = ((struct o_1000fe50_1 *)eax)->f_20;
+    t5 = ((struct o_10005a40_v6463 *)eax)->f_20;
     if (t5 == arg3)
     {
         goto L_10072387;
@@ -921,16 +921,16 @@ E_100723df:;
     return (uintptr_t)arg1;
 L_100723e9:;
 E_100723e9:;
-    if ((uintptr_t)g_1047d128->f_40008 == self->f_14)
+    if ((uintptr_t)((struct o_100108b0_v467 *)g_1047d128)->f_40008 == self->f_14)
     {
         goto L_10072414;
     }
-    eax = (uintptr_t)g_1047d128->f_40008;
+    eax = (uintptr_t)((struct o_100108b0_v467 *)g_1047d128)->f_40008;
 E_100723fb:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        (XI_AT(-40) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)((struct o_10010020_4 *)eax)->f_0, arg4, arg1, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (struct o_100722c0_1 *)(*out_ebp), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-40) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)((struct o_10005a40_v6732 *)eax)->f_0, arg4, arg1, arg2, arg3, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (struct o_100722c0_1 *)(*out_ebp), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t12 = (*out_edx);
     edx = t12;
@@ -959,4 +959,4 @@ E_10072414:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_fn_100722c0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a11) YmGenerater_fn_100722c0(((a0) == 0x100722d6u ? 1u : (a0) == 0x100722dau ? 2u : (a0) == 0x100722e1u ? 3u : (a0) == 0x100722f7u ? 4u : (a0) == 0x100722feu ? 5u : (a0) == 0x10072302u ? 6u : (a0) == 0x10072304u ? 7u : (a0) == 0x10072308u ? 8u : (a0) == 0x1007230fu ? 9u : (a0) == 0x10072313u ? 10u : (a0) == 0x10072315u ? 11u : (a0) == 0x10072319u ? 12u : (a0) == 0x1007231du ? 13u : (a0) == 0x10072328u ? 14u : (a0) == 0x1007232du ? 15u : (a0) == 0x10072334u ? 16u : (a0) == 0x10072338u ? 17u : (a0) == 0x1007233au ? 18u : (a0) == 0x1007233eu ? 19u : (a0) == 0x10072343u ? 20u : (a0) == 0x10072354u ? 21u : (a0) == 0x1007235eu ? 22u : (a0) == 0x10072362u ? 23u : (a0) == 0x10072367u ? 24u : (a0) == 0x1007236eu ? 25u : (a0) == 0x10072372u ? 26u : (a0) == 0x10072374u ? 27u : (a0) == 0x1007237cu ? 28u : (a0) == 0x10072383u ? 29u : (a0) == 0x10072387u ? 30u : (a0) == 0x10072398u ? 31u : (a0) == 0x1007239fu ? 32u : (a0) == 0x100723a9u ? 33u : (a0) == 0x100723adu ? 34u : (a0) == 0x100723afu ? 35u : (a0) == 0x100723b3u ? 36u : (a0) == 0x100723b7u ? 37u : (a0) == 0x100723c6u ? 38u : (a0) == 0x100723d0u ? 39u : (a0) == 0x100723dfu ? 40u : (a0) == 0x100723e9u ? 41u : (a0) == 0x100723fbu ? 42u : (a0) == 0x1007240au ? 43u : (a0) == 0x10072414u ? 44u : 0u), (struct o_100722c0_1 *)(uintptr_t)(a1), (a2), (struct o_10037ef0_v12 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_100722c0_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))
+#define YmGenerater_fn_100722c0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a11) YmGenerater_fn_100722c0(((a0) == 0x100722d6u ? 1u : (a0) == 0x100722dau ? 2u : (a0) == 0x100722e1u ? 3u : (a0) == 0x100722f7u ? 4u : (a0) == 0x100722feu ? 5u : (a0) == 0x10072302u ? 6u : (a0) == 0x10072304u ? 7u : (a0) == 0x10072308u ? 8u : (a0) == 0x1007230fu ? 9u : (a0) == 0x10072313u ? 10u : (a0) == 0x10072315u ? 11u : (a0) == 0x10072319u ? 12u : (a0) == 0x1007231du ? 13u : (a0) == 0x10072328u ? 14u : (a0) == 0x1007232du ? 15u : (a0) == 0x10072334u ? 16u : (a0) == 0x10072338u ? 17u : (a0) == 0x1007233au ? 18u : (a0) == 0x1007233eu ? 19u : (a0) == 0x10072343u ? 20u : (a0) == 0x10072354u ? 21u : (a0) == 0x1007235eu ? 22u : (a0) == 0x10072362u ? 23u : (a0) == 0x10072367u ? 24u : (a0) == 0x1007236eu ? 25u : (a0) == 0x10072372u ? 26u : (a0) == 0x10072374u ? 27u : (a0) == 0x1007237cu ? 28u : (a0) == 0x10072383u ? 29u : (a0) == 0x10072387u ? 30u : (a0) == 0x10072398u ? 31u : (a0) == 0x1007239fu ? 32u : (a0) == 0x100723a9u ? 33u : (a0) == 0x100723adu ? 34u : (a0) == 0x100723afu ? 35u : (a0) == 0x100723b3u ? 36u : (a0) == 0x100723b7u ? 37u : (a0) == 0x100723c6u ? 38u : (a0) == 0x100723d0u ? 39u : (a0) == 0x100723dfu ? 40u : (a0) == 0x100723e9u ? 41u : (a0) == 0x100723fbu ? 42u : (a0) == 0x1007240au ? 43u : (a0) == 0x10072414u ? 44u : 0u), (struct o_100722c0_1 *)(uintptr_t)(a1), (a2), (struct o_10004ed0_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_100722c0_1 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_shl_12_10325ec0_10325ec0.h"
 
-void free_shl_12_10325ec0(struct o_100c4c20_v7 *param_1, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx)
+void free_shl_12_10325ec0(struct o_1003f8a0_v79 *param_1, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = in_esi;
@@ -18,4 +18,4 @@ void free_shl_12_10325ec0(struct o_100c4c20_v7 *param_1, uintptr_t in_esi, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_shl_12_10325ec0(a0, a1, a2, a3) free_shl_12_10325ec0((struct o_100c4c20_v7 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define free_shl_12_10325ec0(a0, a1, a2, a3) free_shl_12_10325ec0((struct o_1003f8a0_v79 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

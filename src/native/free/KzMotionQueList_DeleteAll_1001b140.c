@@ -12,39 +12,39 @@ uintptr_t KzMotionQueList_DeleteAll(struct o_1001b140_0 *param_1, struct o_10014
     uintptr_t reg_esi = in_esi;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
-    uint32_t in0_edi = (uint32_t)(*out_edi);
-    uint32_t in_edi = in0_edi;
+    uintptr_t in0_edi = (*out_edi);
+    uintptr_t in_edi = in0_edi;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_1001b0f0_v14 *esi;
-    struct o_1001b0f0_v14 *t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uintptr_t t2;
-    if (param_1->a_0[1] == 0)
+    if (param_1->f_4 == 0)
     {
-        eax = (uintptr_t)param_1->a_0[1];
+        eax = param_1->f_4;
     }
     else
     {
-        eax = (uintptr_t)param_1->a_0[1];
+        eax = param_1->f_4;
         edx = in_edx;
     L_1001b14b:;
         *out_edx = edx;
-        t1 = ((struct o_1001b140_v11 *)eax)->f_4;
+        t1 = (uintptr_t)((struct o_1001b0f0_2 *)eax)->f_4;
         {
             pnx_callee_eax = (uintptr_t)reg_eax;
-            ((XI_AT(-16) KzMotionQueList_KzMotionQueList_GetPrev(0u, (struct o_1001b0f0_1 *)param_1, (struct o_1001b0f0_2 *)((struct o_1001b140_v11 *)eax), (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            ((XI_AT(-16) KzMotionQueList_KzMotionQueList_GetPrev(0u, (struct o_1001b0f0_1 *)param_1, ((struct o_1001b0f0_2 *)eax), (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t2 = (*out_edx);
         edx = t2;
         esi = t1;
         if (esi != 0)
         {
-            eax = (uintptr_t)esi;
+            eax = esi;
             goto L_1001b14b;
         }
-        eax = (uintptr_t)esi;
+        eax = esi;
     }
-    param_1->a_0[1] = 0;
+    param_1->f_4 = 0u;
     reg_esi = in_esi;
     *out_edi = in_edi;
     return eax;

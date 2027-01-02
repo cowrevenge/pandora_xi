@@ -14,7 +14,7 @@ void perror_fragment_wrapper_n(void *self, uintptr_t arg1, uint32_t in_ebp, uint
     uint32_t l_8;
     struct o_100013c0_t3 l_4;
 #endif
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     l_4.f_0 = in_ebp;

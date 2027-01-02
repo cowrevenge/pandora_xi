@@ -11,8 +11,8 @@ uintptr_t DmsgText_BindSource(uintptr_t param_1, uintptr_t param_2, uintptr_t in
     uintptr_t eax;
     uint32_t t1;
     uint32_t t2;
-    ((struct o_1010b4a0_v234 *)param_1)->f_4 = param_2;
-    t1 = ((struct o_10257bc0_1 *)param_2)->f_8;
+    ((struct o_1000be50_v51 *)param_1)->f_4 = param_2;
+    t1 = ((struct o_10257bc0_1 *)param_2)->f_8_2;
     if (((uint16_t)t1) == 1u)
     {
         eax = param_2;

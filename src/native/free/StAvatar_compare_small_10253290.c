@@ -33,7 +33,7 @@ uint32_t StAvatar_compare_small(uint32_t arg2, uint32_t in_eax, uintptr_t arg_0x
         ecx = (uintptr_t)((struct o_10253290_v10 *)arg_0x4);
         eax = ((struct o_10253290_v10 *)ecx)->f_1c - 1u;
     }
-    ((struct o_100013c0_v172 *)ecx)->f_18 = eax;
+    *(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)ecx) + 24) = eax;
     return eax;
 L_102532ae:;
     return 0xffffffffu;

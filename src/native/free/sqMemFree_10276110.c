@@ -1,119 +1,170 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10276110.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10276110 */
+#define XI_TYPED
 #include "sqMemFree_10276110.h"
 #include "SqMem_ClassifyBlock_10275310.h"
 #include "SqMem_FindArena_10275690.h"
 #include "SqMem_GetPayloadEnd_10275340.h"
 #include "SqMem_HexDump_102755e0.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t sqMemFree(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+uintptr_t sqMemFree(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ebx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    struct o_10276110_v66 *ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t2;
+    struct o_10003710_v59 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    if (arg1 != 0u) goto L_10276134;
-    { xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2)); sq_debug_printf(0x103b2e24u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx); }
-    return 0u;
-L_10276134: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1 - 0x10u)) != 0xabbadabau)
+    struct o_10276110_v66 *t9;
+    if (arg1 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1 - 0x10u));
+        goto L_10276134;
+    }
+    {
+        l_c.f_0 = arg2;
+        sq_debug_printf(-20, (uintptr_t)(&g_103b2e24), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2e24));
+    }
+    return 0u;
+L_10276134:;
+    if (((uint32_t *)arg1)[-4] != 0xabbadabau)
+    {
+        eax = ((uint32_t *)arg1)[-4];
         goto L_1027615c;
     }
-    { xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2)); sq_debug_printf(0x103b2df8u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx); }
+    {
+        l_c.f_0 = arg2;
+        sq_debug_printf(-20, (uintptr_t)(&g_103b2df8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2df8));
+    }
     return 0u;
-L_1027615c: ;
-    if (eax != 0xdeadbeefu) goto L_1027617e;
-    { xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2)); sq_debug_printf(0x103b2dc8u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx); }
+L_1027615c:;
+    if (((uint32_t)eax) != 0xdeadbeefu)
+    {
+        goto L_1027617e;
+    }
+    {
+        l_c.f_0 = arg2;
+        sq_debug_printf(-20, (uintptr_t)(&g_103b2dc8), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2dc8));
+    }
     return 0u;
-L_1027617e: ;
-    *out_eax = eax;
+L_1027617e:;
+    *out_eax = (uint32_t)eax;
     *out_edx = arg1;
-    { pnx_callee_eax = (*out_eax); t1 = (SqMem_ClassifyBlock(arg1, &pnx_callee_eax), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t1 = (SqMem_ClassifyBlock(arg1, &pnx_callee_eax), pnx_callee_eax);
+    }
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         edx = t2;
         goto L_102761ba;
     }
     eax = t1;
-    t3 = 0x103b2850u + eax * 0x10u;
-    *out_eax = t3;
+    t3 = &g_103b2850.a_0[(int32_t)((uint32_t)eax)];
+    *out_eax = (uintptr_t)t3;
     *out_ecx = arg3;
     *out_edx = arg2;
-    { xi_st32(pnx_sp0 + (-16), (uint32_t)(t3)); t4 = sq_debug_printf(0x103b2d8cu, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx); }
+    {
+        l_10.f_0 = (uintptr_t)t3;
+        t4 = sq_debug_printf(-24, (uintptr_t)(&g_103b2d8c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b2d8c));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    (SqMem_HexDump(arg1 - 0x10u, 0x100u, reg_ebx, reg_edi, t6, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-32) SqMem_HexDump(arg1 - 0x10u, 0x100u, reg_ebx, reg_edi, t6, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
     return 0u;
-L_102761ba: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1 - 0xcu));
+L_102761ba:;
+    t7 = ((uint32_t *)arg1)[-3];
     edi = edx;
     eax = 0xeeeeeeeeu;
     ecx = t7 >> 2u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     ecx = t7 & 3u;
-    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-    t8 = (XI_GLOBAL(uint32_t, 0x103b2848u));
-    xi_st32(XI_PTR(unsigned char *, arg1 - 0x10u), (uint32_t)(t8));
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+    }
+    t8 = g_103b2848;
+    ((uint32_t *)arg1)[-4] = t8;
     *out_eax = t8;
     *out_ecx = ecx;
-    t9 = SqMem_FindArena(edx);
-    t10 = (*out_ecx);
-    if (t9 != 0u)
+    t9 = ((struct o_10276110_v66 *)SqMem_FindArena(edx));
+    t10 = (uint32_t)(*out_ecx);
+    if (t9 != 0)
     {
         ecx = t10;
         ebx = t9;
-        if (xi_ld32(XI_PTR(unsigned char *, ebx + 0x54u)) < xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u)))
+        if ((uint32_t)ebx->a_0[0].f_54 < (uint32_t)ebx->a_0[0].f_58)
         {
-            edx = xi_ld32(XI_PTR(unsigned char *, ebx + 0x54u));
-            esi = xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u));
-L_102761f9: ;
-            if (xi_ld32(XI_PTR(unsigned char *, edx)) == 0xabbadabau)
+            edx = ebx->a_0[0].f_54;
+            esi = ebx->a_0[0].f_58;
+        L_102761f9:;
+            if (((struct o_10276110_v73 *)edx)->f_0 == 0xabbadabau)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, edx));
+                eax = ((struct o_10276110_v73 *)edx)->f_0;
                 goto L_10276209;
             }
-            eax = xi_ld32(XI_PTR(unsigned char *, edx));
-            if (eax != 0xdeadbeefu) goto L_1027625b;
-L_10276209: ;
-            *out_eax = eax;
+            eax = ((struct o_10276110_v73 *)edx)->f_0;
+            if (((uint32_t)eax) != 0xdeadbeefu)
+            {
+                goto L_1027625b;
+            }
+        L_10276209:;
+            *out_eax = (uint32_t)eax;
             *out_ecx = ecx;
             *out_edx = edx;
             t11 = (SqMem_GetPayloadEnd(edx, &pnx_callee_eax), pnx_callee_eax);
-            t12 = (*out_ecx);
+            t12 = (uint32_t)(*out_ecx);
             t13 = (*out_edx);
-            if (t11 >= esi)
+            if ((uint32_t)t11 >= (uint32_t)esi)
             {
                 eax = t11;
                 ecx = t12;
@@ -123,21 +174,24 @@ L_10276209: ;
             eax = t11;
             ecx = t12;
             edx = t13;
-L_10276216: ;
-            if (xi_ld32(XI_PTR(unsigned char *, eax)) == 0xcafefeedu) goto L_10276253;
-            t14 = xi_ld32(XI_PTR(unsigned char *, edx + 4u)) + 0x10u;
-            xi_st32(XI_PTR(unsigned char *, edx + 4u), (uint32_t)(t14));
-            t15 = t14 + xi_ld32(XI_PTR(unsigned char *, eax + 4u));
-            xi_st32(XI_PTR(unsigned char *, edx + 4u), (uint32_t)(t15));
-            *out_eax = eax;
+        L_10276216:;
+            if (((struct o_10276110_v93 *)eax)->f_0 == 0xcafefeedu)
+            {
+                goto L_10276253;
+            }
+            t14 = ((struct o_10276110_v94 *)edx)->f_4 + 0x10u;
+            ((struct o_10276110_v94 *)edx)->f_4 = t14;
+            t15 = t14 + ((struct o_10276110_v93 *)eax)->f_4;
+            ((struct o_10276110_v94 *)edx)->f_4 = t15;
+            *out_eax = (uintptr_t)((struct o_10276110_v93 *)eax);
             *out_edx = edx;
-            t16 = (SqMem_GetPayloadEnd(eax, &pnx_callee_eax), pnx_callee_eax);
+            t16 = (SqMem_GetPayloadEnd((uintptr_t)((struct o_10276110_v93 *)eax), &pnx_callee_eax), pnx_callee_eax);
             t17 = (*out_edx);
-            xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(0xeeeeeeeeu));
-            xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(0xeeeeeeeeu));
-            xi_st32(XI_PTR(unsigned char *, eax + 8u), (uint32_t)(0xeeeeeeeeu));
-            xi_st32(XI_PTR(unsigned char *, eax + 0xcu), (uint32_t)(0xeeeeeeeeu));
-            if (t16 < xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u)))
+            ((struct o_10276110_v93 *)eax)->f_0 = 0xeeeeeeeeu;
+            ((struct o_10276110_v93 *)eax)->f_4 = 0xeeeeeeeeu;
+            ((struct o_10276110_v93 *)eax)->f_8 = 0xeeeeeeeeu;
+            ((struct o_10276110_v93 *)eax)->f_c = 0xeeeeeeeeu;
+            if ((uint32_t)t16 < (uint32_t)ebx->a_0[0].f_58)
             {
                 eax = t16;
                 ecx = 0xeeeeeeeeu;
@@ -147,24 +201,31 @@ L_10276216: ;
             eax = t16;
             ecx = 0xeeeeeeeeu;
             edx = t17;
-L_10276253: ;
-            if (eax >= xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u)))
+        L_10276253:;
+            if ((uint32_t)eax >= (uint32_t)ebx->a_0[0].f_58)
             {
-                xi_st32(XI_PTR(unsigned char *, ebx + 0x58u), (uint32_t)(edx));
+                ebx->a_0[0].f_58 = edx;
             }
-L_1027625b: ;
+        L_1027625b:;
             *out_eax = eax;
             *out_ecx = ecx;
-            t18 = (SqMem_GetPayloadEnd(edx, &pnx_callee_eax), pnx_callee_eax);
-            t19 = (*out_ecx);
-            if (t18 < xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u)))
+            t18 = (SqMem_GetPayloadEnd((uintptr_t)((struct o_1018d6e0_v70 *)edx), &pnx_callee_eax), pnx_callee_eax);
+            t19 = (uint32_t)(*out_ecx);
+            if ((uint32_t)t18 < (uint32_t)ebx->a_0[0].f_58)
             {
                 ecx = t19;
                 edx = t18;
-                esi = xi_ld32(XI_PTR(unsigned char *, ebx + 0x58u));
+                esi = ebx->a_0[0].f_58;
                 goto L_102761f9;
             }
         }
     }
     return 0u;
 }
+
+#undef sq_debug_printf
+#undef l_10
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqMemFree(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) sqMemFree((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

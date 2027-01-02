@@ -6,7 +6,7 @@ uintptr_t CBaseVideoRenderer_CBaseVideoRenderer_inner_add_ref(uint32_t pnx_entry
 {
     XI_ENTER
     uintptr_t t1;
-    struct o_1000be50_v51 **t2;
+    struct o_1000d400_0 **t2;
     switch (pnx_entry)
     {
         case 1:
@@ -18,7 +18,7 @@ uintptr_t CBaseVideoRenderer_CBaseVideoRenderer_inner_add_ref(uint32_t pnx_entry
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)t1 - 0xd8u;
 E_1021df50:;
-    t2 = ((struct o_1000be50_v51 ***)arg_0x4)[-2];
+    t2 = ((struct o_1000d400_0 ***)arg_0x4)[-2];
     arg_0x4 = (uintptr_t)t2;
     return XI_CALL_AT(0, (uintptr_t)(*t2)->f_4, 0x17u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }

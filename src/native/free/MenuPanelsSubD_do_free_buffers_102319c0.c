@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102319c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102319c0 */
+#define XI_TYPED
 #include "MenuPanelsSubD_do_free_buffers_102319c0.h"
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaListBox_free_buffers_10221a30.h"
@@ -7,41 +7,44 @@
 #include "MenuPanelsSubD_OnDrawPrimitive_shared_step_10087c90.h"
 #include "module_do_qsort_100fde80.h"
 
-uint32_t MenuPanelsSubD_do_free_buffers(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MenuPanelsSubD_do_free_buffers(struct o_1022a7d0_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    struct o_102319c0_v39 *t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    if ((uint8_t)arg1 == 0u) goto L_102319d5;
-    if ((uint8_t)arg1 != 1u)
+    struct o_1022a7d0_0 *t9;
+    if (((uint8_t)arg1) == 0u)
+    {
+        goto L_102319d5;
+    }
+    if (((uint8_t)arg1) != 1u)
     {
         eax = in_eax;
         goto L_10231a7c;
     }
-L_102319d5: ;
-    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
+L_102319d5:;
+    if (!(g_10485824.f_0_1 & 1u))
     {
         eax = in_eax;
         goto L_10231a7c;
@@ -50,7 +53,7 @@ L_102319d5: ;
     t1 = MenuPanelsSubD_OnDrawPrimitive_shared_step(0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         goto L_10231a7c;
@@ -60,7 +63,7 @@ L_102319d5: ;
     *out_edx = edx;
     t4 = MenuPanelsSubD_OnDrawPrimitive_shared_step(1u);
     t5 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
         goto L_10231a7c;
@@ -69,57 +72,63 @@ L_102319d5: ;
     edx = t5;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = (KaListBox_free_buffers(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t6 = ((XI_AT(-16) KaListBox_free_buffers((struct o_10221a30_0 *)self, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t7 = (*out_edx);
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = t7;
-    { pnx_callee_eax = (*out_eax); t8 = (KaMenuMagicSel_fn_10221900(0u, 0xbu, 0u, 8u, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-    t9 = (*out_ecx);
+    {
+        pnx_callee_eax = (*out_eax);
+        t8 = (uint32_t)((XI_AT(-32) KaMenuMagicSel_fn_10221900(0u, 0xbu, 0u, 8u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
+    t9 = ((struct o_1022a7d0_0 *)(*out_ecx));
     t10 = (*out_edx);
-    t11 = 0x10483164u + ((uint8_t)arg1 << 0xcu);
-    *out_ecx = t9;
+    t11 = &g_10483164.a_0[(uint8_t)arg1];
+    *out_ecx = (uintptr_t)t9;
     *out_edx = t10;
-    module_do_qsort(XI_CAST(unsigned char *, (*out_ecx)), 0x106689e0u, t11, reg_edi, (*out_edx), (pnx_sp0_src - 0x18u), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    (XI_AT(-24) module_do_qsort((void *)((struct o_1022a7d0_0 *)(*out_ecx)), (struct o_100fde80_1 *)(&g_106689e0), (uintptr_t *)t11, reg_edi, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = 0u;
     ecx = t12;
     edx = t13;
-    edi = 0x106689e0u;
-L_10231a3d: ;
-    if (xi_ld8(XI_PTR(unsigned char *, edi)) == 0u)
+    edi = (uintptr_t)(&g_106689e0);
+L_10231a3d:;
+    if (((struct o_102319c0_v48 *)edi)->f_0 == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102319c0_v48 *)edi)->f_0;
     }
     else
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi));
-        if ((int32_t)eax >= 0)
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_102319c0_v48 *)edi)->f_0;
+        if (((int32_t)eax) >= 0)
         {
-            if ((int32_t)eax < (int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u)))
+            if (((int32_t)eax) < ((int32_t)self->f_44))
             {
-                if (eax * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) == 0u)
+                if ((((uint32_t)eax * 8u) + (uint32_t)self->f_20) == 0u)
                 {
-                    edx = eax * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
+                    edx = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
                 }
                 else
                 {
-                    edx = eax * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-                    xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)((uint8_t)ecx));
+                    edx = ((uint32_t)eax * 8u) + (uint32_t)self->f_20;
+                    ((struct o_100013c0_t3 *)edx)->f_0 = (uint32_t)((uint8_t)ecx);
                     eax = eax + 1u;
                     ecx = (uint8_t)ecx;
                 }
             }
         }
     }
-    if ((int32_t)(edi + 8u) < (int32_t)0x10668a40u)
+    if ((uintptr_t)((((struct o_102319c0_v48 *)edi) + (1))) < (uintptr_t)(&g_10668a40))
     {
-        edi = edi + 8u;
+        edi = (uintptr_t)((((struct o_102319c0_v48 *)edi) + (1)));
         goto L_10231a3d;
     }
     *out_eax = eax;
-    t14 = KaListBox_SetListCnt(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, 0u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx);
-    return (t14 & 0xffffff00u) | 1u;
-L_10231a7c: ;
-    return eax & 0xffffff00u;
+    t14 = (XI_AT(-24) KaListBox_SetListCnt((struct o_10221a80_0 *)self, eax, 0u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
+    return ((uint32_t)t14 & 0xffffff00u) | 1u;
+L_10231a7c:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanelsSubD_do_free_buffers(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) MenuPanelsSubD_do_free_buffers((struct o_1022a7d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

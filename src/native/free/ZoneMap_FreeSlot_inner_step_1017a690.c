@@ -12,13 +12,13 @@ void ZoneMap_FreeSlot_inner_step(uintptr_t arg1, uint32_t in_df)
     edx = (uint32_t)arg1 + 4u;
     esi = 0x100u;
 L_1017a69e:;
-    if (((struct o_10057e10_v161 **)edx)[-1] != 0)
+    if (((struct o_1004e8d0_v10344 **)edx)[-1] != 0)
     {
-        if ((*((struct o_10057e10_v161 **)edx)) != 0)
+        if ((*((struct o_1004e8d0_v10344 **)edx)) != 0)
         {
-            edi = (uintptr_t)(*((struct o_10057e10_v161 **)edx));
-            ((struct o_10057e10_v161 *)edi)->f_4 = (uint16_t)((uint16_t)(((struct o_10057e10_v161 *)edi)->f_4 - 1u));
-            if (((struct o_10057e10_v161 *)edi)->f_4 == 0u)
+            edi = (uintptr_t)(*((struct o_1004e8d0_v10344 **)edx));
+            ((struct o_1004e8d0_v10344 *)edi)->f_4 = (uint16_t)((uint16_t)(((struct o_1004e8d0_v10344 *)edi)->f_4 - 1u));
+            if (((struct o_1004e8d0_v10344 *)edi)->f_4 == 0u)
             {
                 eax = 0u;
                 ecx = 0x1cu;
@@ -33,7 +33,7 @@ L_1017a69e:;
     }
     if (esi != 1u)
     {
-        edx = (uintptr_t)(((struct o_10057e10_v161 **)edx) + (19));
+        edx = (uintptr_t)(((struct o_1004e8d0_v10344 **)edx) + (19));
         esi = esi - 1u;
         goto L_1017a69e;
     }

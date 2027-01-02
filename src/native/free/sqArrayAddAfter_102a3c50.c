@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "sqArrayAddAfter_102a3c50.h"
 #include "sqArrayAddAfter_shared_step_102a3b00.h"
+#include "sqArrayInsert_102a3b80.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -15,31 +16,19 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqArrayInsert */
-#ifdef XI_JUDGE32
-#include "sqArrayInsert_102a3b80.h"
-#ifdef XI_STACK
-#define sqArrayInsert(sp, a0, a1, a2, a4, a5, a6) (sqArrayInsert)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define sqArrayInsert(sp, a0, a1, a2, a4, a5, a6) (sqArrayInsert)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void sqArrayInsert(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqArrayInsert(sp, ...) (sqArrayInsert)(__VA_ARGS__)
-#endif
 uint32_t sqArrayAddAfter(uint32_t pnx_entry, void *self, struct o_102a3c50_2 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -188,7 +177,7 @@ E_102a3c95:;
     *out_edx = (uint32_t)edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        (sqArrayInsert(-28, (uintptr_t)arg1, esi + 1u, arg3, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-28) sqArrayInsert((struct o_102a3b80_0 *)arg1, esi + 1u, arg3, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t8 = (*out_edx);
     edx = t8;
@@ -201,7 +190,6 @@ E_102a3ca4:;
 }
 
 #undef sq_debug_printf
-#undef sqArrayInsert
 #undef l_10
 #undef l_14
 #undef l_1c

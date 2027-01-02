@@ -5,61 +5,27 @@
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "YkWndAuctionItem_update_selection_101d7df0.h"
+#include "YkWndAuctionItem_wraps_GetCurPos_101d7da0.h"
+#include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YmSePlayBeep_10037c50.h"
 #include "auction_send_and_close_100dfcb0.h"
-
-/* not converted yet: system_message_show_formatted */
-#ifdef XI_JUDGE32
 #include "system_message_show_formatted_100a1ab0.h"
-#ifdef XI_STACK
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
-#endif
-/* not converted yet: YkWndAuctionItem_wraps_GetCurPos */
-#ifdef XI_JUDGE32
-#include "YkWndAuctionItem_wraps_GetCurPos_101d7da0.h"
-#define YkWndAuctionItem_wraps_GetCurPos(a0, a1, a2) (YkWndAuctionItem_wraps_GetCurPos)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndAuctionItem_wraps_GetCurPos(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndAuctionItem_update_selection */
-#ifdef XI_JUDGE32
-#include "YkWndAuctionItem_update_selection_101d7df0.h"
-#define YkWndAuctionItem_update_selection(a0, a1, a2) (YkWndAuctionItem_update_selection)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndAuctionItem_update_selection(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndSearchList_GetCurData */
-#ifdef XI_JUDGE32
-#include "YkWndSearchList_GetCurData_1020a420.h"
-#ifdef XI_STACK
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t YkWndSearchList_GetCurData(uintptr_t);
-#define YkWndSearchList_GetCurData(sp, ...) (YkWndSearchList_GetCurData)(__VA_ARGS__)
-#endif
+
 uint32_t YkWndItemCtrlAuction_fn_101d8580(struct o_101d8580_0 *self, uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_10077ed0_v105 *)(uintptr_t)(xi_my + (-84)))
 #else
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
     struct o_100013c0_t3 l_5c;
     struct o_100013c0_t3 l_58;
     struct o_10077ed0_v105 l_54;
@@ -139,7 +105,7 @@ L_101d859e:;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t3 = (YkWndAuctionItem_update_selection((uintptr_t)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t3 = (YkWndAuctionItem_update_selection((struct o_101d7da0_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t4 = (*out_edx);
     l_5c.f_0 = 0u;
@@ -170,14 +136,14 @@ L_101d8607:;
     }
     l_5c.f_0 = 0x6eu;
     *out_edx = edx;
-    t15 = (XI_AT(-96) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, in_zf, 0x6eu, 0x6eu >> 8, 0x6eu >> 16, &pnx_callee_eax, out_edx));
+    t15 = (XI_AT(-96) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, in_zf, 0x6eu, 0x6eu >> 8, 0x6eu >> 16, &pnx_callee_eax, out_edx));
     t16 = (*out_edx);
     *out_esi = l_58.f_0;
     *out_edx = t16;
     return (uint32_t)t15 & 0xffffff00u;
 L_101d85cb:;
     *out_edx = in_edx;
-    t8 = YkWndSearchList_GetCurData(-92, (uintptr_t)self);
+    t8 = (uintptr_t)YkWndSearchList_GetCurData((void *)self);
     t9 = (*out_edx);
     if (t8 == 0)
     {
@@ -215,7 +181,7 @@ L_101d85f8:;
     ecx = g_10578204;
 L_101d8602:;
     *out_edx = edx;
-    t13 = CTkItemInfo_CTkItemInfo_show_for_item((uintptr_t)((struct o_10142830_v70 *)ecx), 0, 0u, eax, (*out_edx), out_ecx, out_edx);
+    t13 = CTkItemInfo_CTkItemInfo_show_for_item(ecx, 0, 0u, eax, (*out_edx), out_ecx, out_edx);
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -229,7 +195,7 @@ L_101d8626:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t17 = (YkWndAuctionItem_wraps_GetCurPos((uintptr_t)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t17 = (YkWndAuctionItem_wraps_GetCurPos((struct o_101d7da0_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -301,12 +267,12 @@ L_101d8674:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     t29 = ((struct o_101d8580_v104 *)edx)->f_16;
-    ((struct o_10002780_0 *)&l_54.a_c[1])->f_0 = t29;
+    *(&l_54.a_c[1]) = t29;
     l_60.f_0 = (uintptr_t)(&l_54);
     t30 = ((struct o_101d8580_v104 *)edx)->f_14;
     (&l_54.a_c[0])[0] = t30;
@@ -314,7 +280,7 @@ L_101d8674:;
     *out_edx = (uintptr_t)(&l_54);
     {
         pnx_callee_eax = (*out_eax);
-        system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-100) system_message_show_formatted(0u, (struct o_100a1ab0_1 *)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t31 = (uintptr_t)((void *)(*out_ecx));
     t32 = (*out_edx);
@@ -336,12 +302,12 @@ L_101d86c8:;
     ecx = 0x15u;
     while ((uint32_t)ecx)
     {
-        ((struct o_10004ed0_0 *)edi)->f_0 = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     t23 = ((struct o_101d8580_v104 *)edx)->f_16;
-    ((struct o_10002780_0 *)&l_54.a_c[1])->f_0 = t23;
+    *(&l_54.a_c[1]) = t23;
     l_60.f_0 = (uintptr_t)(&l_54);
     t24 = ((struct o_101d8580_v104 *)edx)->f_14;
     (&l_54.a_c[0])[0] = t24;
@@ -349,7 +315,7 @@ L_101d86c8:;
     *out_edx = (uintptr_t)(&l_54);
     {
         pnx_callee_eax = (*out_eax);
-        system_message_show_formatted(-100, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-100) system_message_show_formatted(0u, (struct o_100a1ab0_1 *)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t25 = (uintptr_t)((void *)(*out_ecx));
     t26 = (*out_edx);
@@ -390,7 +356,7 @@ L_101d8739:;
     return ((uint32_t)t35 & 0xffffff00u) | 1u;
 L_101d8748:;
     *out_edx = edx;
-    t37 = YkWndSearchList_GetCurData(-96, (uintptr_t)self);
+    t37 = (uintptr_t)YkWndSearchList_GetCurData((void *)self);
     t38 = (*out_edx);
     if (t37 == 0)
     {
@@ -419,10 +385,6 @@ L_101d8764:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef system_message_show_formatted
-#undef YkWndAuctionItem_wraps_GetCurPos
-#undef YkWndAuctionItem_update_selection
-#undef YkWndSearchList_GetCurData
 #undef l_54
 #undef l_58
 #undef l_5c

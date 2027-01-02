@@ -1,45 +1,23 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010f270 */
 #define XI_TYPED
 #include "FDtHist_do_Empty_1010f270.h"
+#include "GNString_Empty_101094d0.h"
+#include "GNString_set__rec_const_wrapper_10109160.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "std_string_assign_cstr_101093b0.h"
 
-/* not converted yet: GNString_set__rec_const_wrapper */
-#ifdef XI_JUDGE32
-#include "GNString_set__rec_const_wrapper_10109160.h"
-#ifdef XI_STACK
-#define GNString_set__rec_const_wrapper(sp, a0, a1, a3, a4, a5, a6) (GNString_set__rec_const_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define GNString_set__rec_const_wrapper(sp, a0, a1, a3, a4, a5, a6) (GNString_set__rec_const_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void GNString_set__rec_const_wrapper(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString_set__rec_const_wrapper(sp, ...) (GNString_set__rec_const_wrapper)(__VA_ARGS__)
-#endif
-/* not converted yet: GNString_Empty */
-#ifdef XI_JUDGE32
-#include "GNString_Empty_101094d0.h"
-#ifdef XI_STACK
-#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define GNString_Empty(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(GNString_Empty)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t GNString_Empty(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString_Empty(sp, ...) (GNString_Empty)(__VA_ARGS__)
-#endif
 uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_10109340_0 *arg1, uintptr_t in_eax, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10109c60_0 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_10109c60_0 l_8;
@@ -64,7 +42,7 @@ uintptr_t FDtHist_do_Empty(struct o_1010f270_0 *self, struct o_10109340_0 *arg1,
     l_14.f_0 = in_edi;
     l_18.f_0 = 0u;
     *out_edx = in_edx;
-    GNString_Empty(-28, 0x0u, (uintptr_t)arg1, 0u, in_eax, in_edi, (*out_edx), esi, in_edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    (XI_AT(-28) GNString_Empty(0u, (uintptr_t)arg1, 0u, in_eax, in_edi, (*out_edx), esi, in_edi, esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t1 = (*out_edx);
     edx = t1;
     ebx = 0u;
@@ -92,7 +70,7 @@ L_1010f28a:;
     *out_ebx = ebx;
     *out_eax = t3;
     *out_edx = edx;
-    t4 = (GNString_set__rec_const_wrapper(-28, (uintptr_t)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), ((struct o_10109c60_0 *)(*out_eax)));
+    t4 = ((XI_AT(-28) GNString_set__rec_const_wrapper((struct o_10004ed0_0 *)(&l_8), t3, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), ((struct o_10109c60_0 *)(*out_eax)));
     t5 = (*out_edx);
     if (t4->f_4 == 0)
     {
@@ -103,7 +81,7 @@ L_1010f28a:;
     {
         eax = (uintptr_t)t4->f_4;
         edx = t5;
-        eax = ((struct o_1000be50_v51 *)eax)->f_4;
+        eax = ((struct o_1000d400_0 *)eax)->f_4;
     }
     l_18.f_0 = eax;
     *out_eax = eax;
@@ -131,8 +109,6 @@ L_1010f2e6:;
     return eax;
 }
 
-#undef GNString_set__rec_const_wrapper
-#undef GNString_Empty
 #undef l_10
 #undef l_14
 #undef l_18

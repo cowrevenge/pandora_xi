@@ -1,13 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009f7c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009f7c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "recv_0x031_recipe_1009f7c0.h"
 #include "RecvDebufPrint_1009f960.h"
 #include "recv_0x031_recipe_inner_step_1009f8e0.h"
 
-uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x031_recipe(struct o_1009f7c0_0 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -26,80 +27,88 @@ uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src,
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    if (xi_ld16(XI_PTR(unsigned char *, arg3 + 0x30u)) - 1u > 3u)
+    uintptr_t t9;
+    if ((arg3->f_30 - 1u) > 3u)
     {
-        eax = xi_ld16(XI_PTR(unsigned char *, arg3 + 0x30u)) - 1u;
+        eax = arg3->f_30 - 1u;
         edx = in_edx;
         goto L_1009f8c3;
     }
-    eax = xi_ld16(XI_PTR(unsigned char *, arg3 + 0x30u)) - 1u;
+    eax = arg3->f_30 - 1u;
     switch (eax)
     {
-    case 0: case 2: goto L_1009f7dc;
-    case 1: goto L_1009f836;
-    case 3: goto L_1009f874;
-    default: XI_TRAP(0u, "switch");
+        case 0:
+            ;
+        case 2:
+            goto L_1009f7dc;
+        case 1:
+            goto L_1009f836;
+        case 3:
+            goto L_1009f874;
+        default:
+            XI_TRAP(0u, "switch");
     }
     return 0;
-L_1009f7dc: ;
-    t12 = xi_ld16(XI_PTR(unsigned char *, arg3 + 4u));
-    XI_GLOBAL(uint32_t, 0x104888f8u) = (uint32_t)(t12);
-    t13 = xi_ld16(XI_PTR(unsigned char *, arg3 + 6u));
-    XI_GLOBAL(uint32_t, 0x104888fcu) = (uint32_t)(t13);
-    t14 = xi_ld16(XI_PTR(unsigned char *, arg3 + 8u));
-    XI_GLOBAL(uint32_t, 0x10488900u) = (uint32_t)(t14);
-    t15 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xau));
-    XI_GLOBAL(uint32_t, 0x10488904u) = (uint32_t)(t15);
-    t16 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xcu));
-    XI_GLOBAL(uint32_t, 0x10488908u) = (uint32_t)(t16);
+L_1009f7dc:;
+    t12 = arg3->f_4;
+    g_104888f8 = t12;
+    t13 = arg3->f_6;
+    g_104888fc = t13;
+    t14 = arg3->f_8;
+    g_10488900 = t14;
+    t15 = arg3->f_a;
+    g_10488904 = t15;
+    t16 = arg3->f_c;
+    g_10488908 = t16;
     *out_eax = t15;
-    t17 = RecvDebufPrint(arg3);
-    t18 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xeu));
-    XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(0u);
-    XI_GLOBAL(uint32_t, 0x1048894cu) = (uint32_t)(t18);
+    t17 = RecvDebufPrint((uintptr_t)arg3);
+    t18 = arg3->f_e;
+    g_10480a90 = (uint8_t)0u;
+    g_1048894c = t18;
     *out_edx = t18;
     return (t17 & 0xffffff00u) | 1u;
-L_1009f836: ;
+L_1009f836:;
     eax = 0u;
-    ecx = arg3 + 0x20u;
-L_1009f83b: ;
-    t9 = xi_ld16(XI_PTR(unsigned char *, ecx - 0x10u));
-    xi_st32(XI_PTR(unsigned char *, 0x104887fcu + eax + 4u), (uint32_t)(t9));
-    t10 = xi_ld16(XI_PTR(unsigned char *, ecx));
-    xi_st32(XI_PTR(unsigned char *, 0x1048897cu + eax + 4u), (uint32_t)(t10));
-    if ((int32_t)(eax + 4u) < 32)
+    ecx = (uintptr_t)(&arg3->p_20);
+L_1009f83b:;
+    t9 = ((uint16_t *)ecx)[-8];
+    *(uint32_t *)&(*(uint8_t *)(r_10488800 + ((int32_t)eax) * XI_BY(1, 5))) = (uint32_t)t9;
+    t10 = *((uint16_t *)ecx);
+    *(uint32_t *)&(*(uint8_t *)(r_10488980 + ((int32_t)eax) * XI_BY(1, 5))) = t10;
+    if (((int32_t)(eax + 4u)) < 32)
     {
         eax = eax + 4u;
-        ecx = ecx + 2u;
+        ecx = (uintptr_t)(((uint16_t *)ecx) + (1));
         goto L_1009f83b;
     }
     edx = t10;
-    t11 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0x32u));
-    XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(0u);
-    XI_GLOBAL(uint32_t, 0x104889a0u) = (uint32_t)(t11);
+    t11 = arg3->f_32;
+    g_10480a90 = (uint8_t)0u;
+    g_104889a0 = t11;
     *out_edx = edx;
     return (t11 & 0xffffff00u) | 1u;
-L_1009f874: ;
-    t2 = xi_ld16(XI_PTR(unsigned char *, arg3 + 4u));
-    XI_GLOBAL(uint32_t, 0x104888f8u) = (uint32_t)(t2);
-    t3 = xi_ld16(XI_PTR(unsigned char *, arg3 + 6u));
-    XI_GLOBAL(uint32_t, 0x104888fcu) = (uint32_t)(t3);
-    t4 = xi_ld16(XI_PTR(unsigned char *, arg3 + 8u));
-    XI_GLOBAL(uint32_t, 0x10488900u) = (uint32_t)(t4);
-    t5 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xau));
-    XI_GLOBAL(uint32_t, 0x10488904u) = (uint32_t)(t5);
-    t6 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xcu));
-    XI_GLOBAL(uint32_t, 0x10488908u) = (uint32_t)(t6);
-    recv_0x031_recipe_inner_step(arg3, t6);
-    t7 = (*out_edx);
-    t8 = xi_ld16(XI_PTR(unsigned char *, arg3 + 0xeu));
-    XI_GLOBAL(uint32_t, 0x1048894cu) = (uint32_t)(t8);
+L_1009f874:;
+    t2 = arg3->f_4;
+    g_104888f8 = t2;
+    t3 = arg3->f_6;
+    g_104888fc = t3;
+    t4 = arg3->f_8;
+    g_10488900 = t4;
+    t5 = arg3->f_a;
+    g_10488904 = t5;
+    t6 = arg3->f_c;
+    g_10488908 = t6;
+    recv_0x031_recipe_inner_step((uintptr_t)arg3, t6);
+    t7 = (uint32_t)(*out_edx);
+    t8 = arg3->f_e;
+    g_1048894c = t8;
     eax = t8;
     edx = t7;
-L_1009f8c3: ;
-    XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(0u);
+L_1009f8c3:;
+    g_10480a90 = (uint8_t)0u;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x031_recipe(a0, a1, a2, a3, a4, a5) recv_0x031_recipe((struct o_1009f7c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

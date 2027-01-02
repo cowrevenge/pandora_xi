@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10188190 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "ZoneMap_ApplyColors_10188190.h"
 #include "Env_GetAmbientColorPtr_10186fa0.h"
@@ -67,7 +68,7 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     double d96;
     double d99;
     uintptr_t eax;
-    struct o_10188190_6 *ebx;
+    struct o_1001d940_2 *ebx;
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
@@ -101,20 +102,20 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     uint32_t t130;
     uint32_t t131;
     uint32_t t132;
-    uint32_t t133;
-    uint32_t t134;
-    uint32_t t135;
-    uint32_t t136;
-    uint32_t t137;
-    uint32_t t138;
-    uint32_t t139;
-    uint32_t t140;
-    uint32_t t141;
-    uint32_t t142;
-    uint32_t t143;
-    uint32_t t144;
-    uint32_t t145;
-    uint32_t t146;
+    uintptr_t t133;
+    uintptr_t t134;
+    uintptr_t t135;
+    uintptr_t t136;
+    uintptr_t t137;
+    uintptr_t t138;
+    uintptr_t t139;
+    uintptr_t t140;
+    uintptr_t t141;
+    uintptr_t t142;
+    uintptr_t t143;
+    uintptr_t t144;
+    uintptr_t t145;
+    uintptr_t t146;
     uintptr_t t147;
     uintptr_t t148;
     uint32_t t149;
@@ -147,7 +148,7 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     uint32_t t46;
     uint32_t t47;
     uint32_t t48;
-    uint32_t t49;
+    uintptr_t t49;
     uint32_t t5;
     struct o_1001d000_1 *t50;
     uint32_t t51;
@@ -167,13 +168,13 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     uint32_t t74;
     uint32_t t76;
     struct o_100013c0_t3 *t78;
-    struct o_10188190_6 *t79;
+    struct o_1001d940_2 *t79;
     uint32_t t80;
     struct o_100013c0_t3 *t81;
     uint32_t t82;
     uint32_t t83;
     struct o_100013c0_t3 *t84;
-    struct o_10188190_6 *t85;
+    struct o_1001d940_2 *t85;
     uint32_t t86;
     struct o_100013c0_t3 *t87;
     uint32_t t88;
@@ -192,15 +193,15 @@ uintptr_t ZoneMap_ApplyColors(struct o_10188190_0 *self, uintptr_t arg_0x4, doub
     }
     eax = g_1065cb04;
     esi = arg_0x4;
-    if ((uintptr_t)self != (uintptr_t)((struct o_10046380_v14 *)eax)->f_1c4)
+    if ((uintptr_t)self != (uintptr_t)((struct o_1003d9a0_v19 *)eax)->f_1c4)
     {
         goto L_101881c3;
     }
-    if (((struct o_10046380_v14 *)eax)->f_1b4 == 0xb6u)
+    if (((struct o_1003d9a0_v19 *)eax)->f_1b4 == 0xb6u)
     {
         goto L_10188208;
     }
-    eax = ((struct o_10046380_v14 *)eax)->f_1b4;
+    eax = ((struct o_1003d9a0_v19 *)eax)->f_1b4;
     if (eax == 0x84u)
     {
         goto L_10188208;
@@ -223,29 +224,29 @@ L_10188208:;
     t7 = ((struct o_10188190_v6 *)esi)->f_14;
     arg_0x4 = t7;
     d8 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_84_4 = (float)((float)d8);
+    self->a_0_412[0].f_84 = (float)((float)d8);
     t9 = ((struct o_10188190_v6 *)esi)->f_15;
     arg_0x4 = t9;
     d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_88_4 = (float)((float)d10);
+    self->a_0_412[0].f_88 = (float)((float)d10);
     t11 = ((struct o_10188190_v6 *)esi)->f_16;
-    self->f_90_4 = 0x3f800000u;
+    self->a_0_412[0].f_90 = 0x3f800000u;
     arg_0x4 = t11;
     d12 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_8c_4 = (float)((float)d12);
+    self->a_0_412[0].f_8c = (float)((float)d12);
     t13 = ((struct o_10188190_v6 *)esi)->f_18;
     arg_0x4 = t13;
     d14 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_94_4 = (float)((float)d14);
+    self->a_0_412[0].f_94 = (float)((float)d14);
     t15 = ((struct o_10188190_v6 *)esi)->f_19;
     arg_0x4 = t15;
     d16 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_98_4 = (float)((float)d16);
+    self->a_0_412[0].f_98 = (float)((float)d16);
     t17 = ((struct o_10188190_v6 *)esi)->f_1a;
-    self->f_a0_4 = 0x3f800000u;
+    self->a_0_412[0].f_a0 = 0x3f800000u;
     arg_0x4 = t17;
     d18 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_9c_4 = (float)((float)d18);
+    self->a_0_412[0].f_9c = (float)((float)d18);
     t19 = ((struct o_10188190_v6 *)esi)->f_2c;
     arg_0x4 = t19;
     d20 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
@@ -262,29 +263,29 @@ L_10188208:;
     t25 = ((struct o_10188190_v6 *)esi)->f_34;
     arg_0x4 = t25;
     d26 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_104_4 = (float)((float)d26);
+    self->a_0_412[0].f_104 = (float)((float)d26);
     t27 = ((struct o_10188190_v6 *)esi)->f_35;
     arg_0x4 = t27;
     d28 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_108_4 = (float)((float)d28);
+    self->a_0_412[0].f_108 = (float)((float)d28);
     t29 = ((struct o_10188190_v6 *)esi)->f_36;
     arg_0x4 = t29;
-    self->f_110_4 = 0x3f800000u;
+    self->a_0_412[0].f_110 = 0x3f800000u;
     d30 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_10c_4 = (float)((float)d30);
+    self->a_0_412[0].f_10c = (float)((float)d30);
     t31 = ((struct o_10188190_v6 *)esi)->f_38;
     arg_0x4 = t31;
     d32 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_114_4 = (float)((float)d32);
+    self->a_0_412[0].f_114 = (float)((float)d32);
     t33 = ((struct o_10188190_v6 *)esi)->f_39;
     arg_0x4 = t33;
     d34 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_118_4 = (float)((float)d34);
+    self->a_0_412[0].f_118 = (float)((float)d34);
     t35 = ((struct o_10188190_v6 *)esi)->f_3a;
-    self->f_120_4 = 0x3f800000u;
+    self->a_0_412[0].f_120 = 0x3f800000u;
     arg_0x4 = t35;
     d36 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e94));
-    self->f_11c_4 = (float)((float)d36);
+    self->a_0_412[0].f_11c = (float)((float)d36);
     if (!(((struct o_10188190_v6 *)esi)->f_0 & 1u))
     {
         goto L_10188857;
@@ -299,10 +300,10 @@ L_10188208:;
     self->a_0_412[0].f_a8 = (float)((float)((double)((int32_t)t40)));
     t41 = (uint32_t)((int8_t)((struct o_10188190_v6 *)esi)->f_32);
     arg_0x4 = t41;
-    self->f_b0_4 = 0x3f800000u;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0xb0, 0x160)) = 0x3f800000u;
     t42 = (uint32_t)arg_0x4;
     self->a_0_412[0].f_ac = (float)((float)((double)((int32_t)t42)));
-    YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(&self->a_0_412[0].f_a4), (uintptr_t)(&self->a_0_412[0].f_a4), 0u, pnx_st, pnx_top, pnx_fcw);
+    YmCameraManager_fn_100274b0((struct o_10003890_v392 *)(&self->a_0_412[0].f_a4), (uintptr_t)(&self->a_0_412[0].f_a4), 0u, pnx_st, pnx_top, pnx_fcw);
     t43 = (uint32_t)((int8_t)((struct o_10188190_v6 *)esi)->f_10);
     arg_0x4 = t43;
     t44 = (uint32_t)arg_0x4;
@@ -316,23 +317,23 @@ L_10188208:;
     self->a_0_412[0].f_30 = 0x3f800000u;
     t48 = (uint32_t)arg_0x4;
     self->f_2c_4 = (float)((float)((double)((int32_t)t48)));
-    YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)(&self->a_0_412[0].f_24), (uintptr_t)(&self->a_0_412[0].f_24), 0u, pnx_st, pnx_top, pnx_fcw);
+    YmCameraManager_fn_100274b0((struct o_10003890_v392 *)(&self->f_24_4), (uintptr_t)(&self->f_24_4), 0u, pnx_st, pnx_top, pnx_fcw);
     *(uint32_t *)&self->f_74_4 = *(uint32_t *)&g_103779a4;
     *(uint32_t *)&self->f_78_4 = *(uint32_t *)&g_103779a8;
     *(uint32_t *)&self->f_7c_4 = *(uint32_t *)&g_103779ac;
     self->a_0_412[0].f_80 = g_103779b0;
     *(uint32_t *)&self->f_f4_4 = *(uint32_t *)&g_103779b4;
     t49 = *(uint32_t *)&g_103779b8;
-    *(uint32_t *)&self->f_f8_4 = t49;
+    *(uint32_t *)&self->f_f8_4 = (uint32_t)t49;
     *(uint32_t *)&self->f_fc_4 = *(uint32_t *)&g_103779bc;
     self->a_0_412[0].f_100 = g_103779c0;
     if (g_1065cb04 == (uintptr_t)self)
     {
         eax = g_1065cb04;
         edx = t49;
-        if (((struct o_10046380_v14 *)eax)->f_1c4 != 0)
+        if (((struct o_1003d9a0_v19 *)eax)->f_1c4 != 0)
         {
-            ebx = ((struct o_10046380_v14 *)eax)->f_1c4;
+            ebx = ((struct o_1003d9a0_v19 *)eax)->f_1c4;
             if ((uintptr_t)self != (uintptr_t)ebx)
             {
                 {
@@ -405,30 +406,30 @@ L_10188208:;
                 t71->f_c = 0x3f800000u;
                 {
                     pnx_callee_eax = reg_eax;
-                    t78 = (ZoneMap_GetAddrRef18Plus3C((struct o_10186f40_0 *)ebx, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
+                    t78 = (ZoneMap_GetAddrRef18Plus3C((struct o_1003b210_v264 *)ebx, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
                 }
-                t79 = ((struct o_10188190_6 *)(*out_ecx));
+                t79 = ((struct o_1001d940_2 *)(*out_ecx));
                 t80 = ((struct o_10188190_v6 *)esi)->f_3c;
                 t78->f_0 = t80;
                 *out_edx = t80;
                 {
                     pnx_callee_eax = reg_eax;
-                    t81 = (ZoneMap_GetAddrRef18Plus40((struct o_10186f40_0 *)t79, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
+                    t81 = (ZoneMap_GetAddrRef18Plus40((struct o_1003b210_v264 *)t79, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
                 }
                 t82 = (uint32_t)(*out_edx);
                 t83 = ((struct o_10188190_v6 *)esi)->f_40;
                 t81->f_0 = t83;
                 {
                     pnx_callee_eax = reg_eax;
-                    t84 = (ZoneMap_GetAddrRef18Plus1C((struct o_10186f40_0 *)ebx, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
+                    t84 = (ZoneMap_GetAddrRef18Plus1C((struct o_1003b210_v264 *)ebx, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
                 }
-                t85 = ((struct o_10188190_6 *)(*out_ecx));
+                t85 = ((struct o_1001d940_2 *)(*out_ecx));
                 t86 = ((struct o_10188190_v6 *)esi)->f_1c;
                 t84->f_0 = t86;
                 *out_edx = t86;
                 {
                     pnx_callee_eax = reg_eax;
-                    t87 = (ZoneMap_GetAddrRef18Plus20((struct o_10186f40_0 *)t85, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
+                    t87 = (ZoneMap_GetAddrRef18Plus20((struct o_1003b210_v264 *)t85, &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
                 }
                 t88 = (uint32_t)(*out_edx);
                 t89 = ((struct o_10188190_v6 *)esi)->f_20;
@@ -485,7 +486,7 @@ L_10188208:;
                 t110 = (uint32_t)arg_0x4;
                 t104->f_8 = (float)((float)((double)((int32_t)t110)));
                 *out_edx = t109;
-                YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t104, (uintptr_t)t104, 0u, pnx_st, pnx_top, pnx_fcw);
+                YmCameraManager_fn_100274b0((struct o_10003890_v392 *)t104, (uintptr_t)t104, 0u, pnx_st, pnx_top, pnx_fcw);
                 t111 = (uint32_t)(*out_edx);
                 {
                     pnx_callee_eax = reg_eax;
@@ -504,13 +505,13 @@ L_10188208:;
                 t112->f_c = 0x3f800000u;
                 t118 = (uint32_t)arg_0x4;
                 t112->f_8 = (float)((float)((double)((int32_t)t118)));
-                YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t112, (uintptr_t)t112, 0u, pnx_st, pnx_top, pnx_fcw);
-                if (((struct o_10046380_v14 *)g_1065cb04)->f_1b4 == 0xb6u)
+                YmCameraManager_fn_100274b0((struct o_10003890_v392 *)t112, (uintptr_t)t112, 0u, pnx_st, pnx_top, pnx_fcw);
+                if (((struct o_1003d9a0_v19 *)g_1065cb04)->f_1b4 == 0xb6u)
                 {
                     edx = g_1065cb04;
                     goto L_1018871e;
                 }
-                eax = ((struct o_10046380_v14 *)g_1065cb04)->f_1b4;
+                eax = ((struct o_1003d9a0_v19 *)g_1065cb04)->f_1b4;
                 edx = g_1065cb04;
                 if (eax != 0x84u)
                 {
@@ -551,7 +552,7 @@ L_10188208:;
                 t126->f_c = 0x3f800000u;
                 t132 = (uint32_t)arg_0x4;
                 t126->f_8 = (float)((float)((double)((int32_t)t132)));
-                YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t126, (uintptr_t)t126, 0u, pnx_st, pnx_top, pnx_fcw);
+                YmCameraManager_fn_100274b0((struct o_10003890_v392 *)t126, (uintptr_t)t126, 0u, pnx_st, pnx_top, pnx_fcw);
             }
         }
     }
@@ -560,7 +561,7 @@ L_101887a8:;
     t134 = *(uint32_t *)&self->a_0_412[0].f_a8;
     t135 = *(uint32_t *)&self->a_0_412[0].f_ac;
     self->a_0_412[0].f_14c = t133;
-    t136 = self->f_b0_4;
+    t136 = *(uintptr_t *)((unsigned char *)self + XI_BY(0xb0, 0x160));
     self->a_0_412[0].f_150 = t134;
     t137 = *(uint32_t *)&self->f_e4_4;
     self->a_0_412[0].f_154 = t135;

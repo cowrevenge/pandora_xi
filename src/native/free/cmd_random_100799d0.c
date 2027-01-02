@@ -12,8 +12,9 @@ void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t 
     char cVar1;
     uintptr_t uVar2;
     uVar2 = 0;
-    if (((struct o_10078260_v91 *)g_103551e0)->f_4 != 0)
+    if (((struct o_10078260_v92 *)g_103551e0)->f_4 != 0)
     {
+        *out_ecx = ((struct o_10078260_v92 *)g_103551e0)->f_4;
         uVar2 = TextCommand_ParseNumber((*out_ecx), (struct o_10079a00_1 *)(*out_ecx), 0u, (*out_edx), out_edx);
     }
     cVar1 = (gcDiceSet(uVar2, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));

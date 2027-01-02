@@ -13,8 +13,8 @@ void YkPolData_ctor(struct o_10201020_0 *param_1, uintptr_t *out_eax, uintptr_t 
     param_1->f_4 = 0;
     param_1->f_8 = 0;
     param_1->f_c = 0;
-    piVar2 = (uintptr_t)(get_font_by_index(1u, out_eax), ((struct o_n18532 **)(*out_eax)));
-    if (((struct o_n18532 **)piVar2) == 0)
+    piVar2 = (uintptr_t)(get_font_by_index(1u, out_eax), ((struct o_n22478 **)(*out_eax)));
+    if (((struct o_n22478 **)piVar2) == 0)
     {
         param_1->f_18 = 0;
         param_1->f_1c = 0;
@@ -22,19 +22,19 @@ void YkPolData_ctor(struct o_10201020_0 *param_1, uintptr_t *out_eax, uintptr_t 
     }
     else
     {
-        param_1->f_18 = (*((struct o_n18532 **)piVar2))->f_8;
-        param_1->f_1c = (*((struct o_n18532 **)piVar2))->f_688;
-        param_1->f_24 = (*((struct o_n18532 **)piVar2))->f_90;
+        param_1->f_18 = (*((struct o_n22478 **)piVar2))->f_8;
+        param_1->f_1c = (*((struct o_n22478 **)piVar2))->f_688;
+        param_1->f_24 = (*((struct o_n22478 **)piVar2))->f_90;
     }
-    piVar2 = (uintptr_t)(get_font_by_index(0, out_eax), ((struct o_n18533 **)(*out_eax)));
-    if (((struct o_n18533 **)piVar2) == 0)
+    piVar2 = (uintptr_t)(get_font_by_index(0, out_eax), ((struct o_n22479 **)(*out_eax)));
+    if (((struct o_n22479 **)piVar2) == 0)
     {
         param_1->f_20 = 0;
         param_1->f_14 = 0;
         *out_eax = (uintptr_t)param_1;
         return;
     }
-    uVar1 = (*((struct o_n18533 **)piVar2))->f_1d8;
+    uVar1 = (*((struct o_n22479 **)piVar2))->f_1d8;
     param_1->f_14 = 0;
     param_1->f_20 = uVar1;
     *out_eax = (uintptr_t)param_1;

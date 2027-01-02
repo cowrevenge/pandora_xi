@@ -7,7 +7,7 @@ uintptr_t sqmdDMBTextureSave_inner_step_a(struct o_10286e80_0 *arg1, struct o_10
     uintptr_t eax;
     struct o_10286e80_v13 *ecx;
     uint32_t edi;
-    struct o_n18742 **edx;
+    struct o_n22682 **edx;
     uintptr_t esi;
     if (arg1 == 0)
     {

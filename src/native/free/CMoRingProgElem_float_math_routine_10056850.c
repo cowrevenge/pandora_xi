@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoRingProgElem_float_math_routine_10056850.h"
 
-uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct x_KzFQuat *arg3, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struct o_10003710_v59 *arg3, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d11;
@@ -80,7 +80,7 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
             d9 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)ecx)->f_c) - ((double)g_1032b7b4));
             ((struct o_10056850_v7 *)ecx)->f_c = (float)((float)d9);
             t10 = g_1047bfa8;
-            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
+            d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1003d220_v238 *)g_1047bfa8)->f_eb0) * ((double)g_1032b7b4)) + ((double)((struct o_10056850_v7 *)ecx)->f_8));
             ((struct o_10056850_v7 *)ecx)->f_8 = (float)((float)d11);
             eax = t10;
             ecx = (uintptr_t)((((struct o_10056850_v7 *)ecx) + (1)));
@@ -96,4 +96,4 @@ uintptr_t CMoRingProgElem_float_math_routine(uint32_t arg1, uint32_t arg2, struc
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoRingProgElem_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)CMoRingProgElem_float_math_routine((a0), (a1), (struct x_KzFQuat *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CMoRingProgElem_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)CMoRingProgElem_float_math_routine((a0), (a1), (struct o_10003710_v59 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

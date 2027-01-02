@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_inner_step_p_1003de40.h"
 
-uintptr_t CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de40_1 *self, uintptr_t in_eax, struct o_1003de40_1 *in_ecx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+uintptr_t CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de40_1 *self, uintptr_t in_eax, struct o_1003de40_1 *in_ecx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
     uintptr_t reg_eax = in_eax;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     switch (pnx_entry)
     {
         case 1:
@@ -92,16 +92,16 @@ uintptr_t CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1
     esi = 0u;
 L_1003de46:;
 E_1003de46:;
-    if (((uint8_t)(*((uintptr_t *)ecx))) == 0u)
+    if (((uint8_t)((struct o_1003de40_v37 *)ecx)->a_0[0].f_0_4) == 0u)
     {
-        edx = (uint8_t)(*((uintptr_t *)ecx));
+        edx = (uint8_t)((struct o_1003de40_v37 *)ecx)->a_0[0].f_0_4;
     E_1003de5d:;
         eax = 0u;
     }
     else
     {
-        eax = *((uintptr_t *)ecx);
-        edx = (uint8_t)(*((uintptr_t *)ecx));
+        eax = ((struct o_1003de40_v37 *)ecx)->a_0[0].f_0_4;
+        edx = (uint8_t)((struct o_1003de40_v37 *)ecx)->a_0[0].f_0_4;
     E_1003de52:;
         eax = (uint32_t)ecx + ((((uint32_t)eax >> 8u) & 0x1fu) * 4u);
     }
@@ -111,9 +111,9 @@ E_1003de5f:;
         goto L_1003de6d;
     }
 E_1003de64:;
-    ((struct o_1003de40_v44 *)ecx)->f_4 = (uint16_t)0u;
-    ecx = (uintptr_t)((struct o_1003de40_1 *)eax);
-    esi = esi + 1u;
+    ((struct o_1003de40_v44 *)ecx)->a_0[0].f_4_2 = (uint16_t)0u;
+    ecx = (uintptr_t)((struct o_1003de40_2 *)eax);
+    esi = (uint32_t)esi + 1u;
     goto L_1003de46;
 L_1003de6d:;
 E_1003de6d:;
@@ -122,12 +122,12 @@ E_1003de6d:;
         goto L_1003de79;
     }
 E_1003de72:;
-    ((struct o_1003de40_v44 *)ecx)->f_4 = (uint16_t)0u;
+    ((struct o_1003de40_v44 *)ecx)->a_0[0].f_4_2 = (uint16_t)0u;
     if (esi == 1u)
     {
         goto L_1003de7d;
     }
-    esi = esi - 1u;
+    esi = (uint32_t)esi - 1u;
 L_1003de79:;
 E_1003de79:;
     ecx = (uintptr_t)((struct o_1003de40_1 *)eax);
@@ -138,4 +138,4 @@ E_1003de7d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_inner_step_p(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)CMoSchedularTask_Interpret_inner_step_p(((a0) == 0x1003de46u ? 1u : (a0) == 0x1003de52u ? 2u : (a0) == 0x1003de5du ? 3u : (a0) == 0x1003de5fu ? 4u : (a0) == 0x1003de64u ? 5u : (a0) == 0x1003de6du ? 6u : (a0) == 0x1003de72u ? 7u : (a0) == 0x1003de79u ? 8u : (a0) == 0x1003de7du ? 9u : 0u), (struct o_1003de40_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1003de40_1 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CMoSchedularTask_Interpret_inner_step_p(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)CMoSchedularTask_Interpret_inner_step_p(((a0) == 0x1003de46u ? 1u : (a0) == 0x1003de52u ? 2u : (a0) == 0x1003de5du ? 3u : (a0) == 0x1003de5fu ? 4u : (a0) == 0x1003de64u ? 5u : (a0) == 0x1003de6du ? 6u : (a0) == 0x1003de72u ? 7u : (a0) == 0x1003de79u ? 8u : (a0) == 0x1003de7du ? 9u : 0u), (struct o_1003de40_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1003de40_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

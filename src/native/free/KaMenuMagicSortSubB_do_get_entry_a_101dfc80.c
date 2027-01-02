@@ -4,21 +4,10 @@
 #include "CTkItemInfo_do_next_char_to_sq_101ca3c0.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 #include "MenuPanels_GetRowFirstCell_1022bf00.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "XiAtelMess_fn_1022bda0_1022bda0.h"
 #include "mojishadow_10129f00.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -36,43 +25,47 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
     XI_ENTER
 #ifdef XI_STACK
 #define l_ac (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-156)))
-#define l_98 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-152)))
-#define l_94 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-148)))
-#define l_90 (*(uintptr_t *)(uintptr_t)(xi_my + (-144)))
+#define l_a8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-152)))
+#define l_94 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-144)))
 #define l_8c (*(struct o_101dfc80_8 **)(uintptr_t)(xi_my + (-140)))
 #define l_88 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(uintptr_t *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_n18478 *)(uintptr_t)(xi_my + (-128)))
+#define l_84 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-120)))
 #else
     struct o_100013c0_t3 l_ac;
-    struct o_10010020_4 l_a8;
-    struct o_10010020_4 l_a4;
-    struct o_10010020_4 l_a0;
-    struct o_10010020_4 l_9c;
-    struct o_10010020_4 l_98;
-    struct o_10010020_4 l_94;
-    uintptr_t l_90;
+    struct o_10005a40_v6732 l_a8;
+    struct o_10005a40_v6732 l_a4;
+    struct o_10005a40_v6732 l_a0;
+    struct o_10005a40_v6732 l_9c;
+    struct o_10005a40_v6732 l_98;
+    struct o_10005a40_v6732 l_94;
+    struct o_10005a40_v6146 l_90;
     struct o_101dfc80_8 *l_8c;
     struct o_100013c0_t3 l_88;
-    uintptr_t l_84;
-    struct o_n18478 l_80;
+    struct o_10005a40_v6146 l_84;
+    struct o_100013c0_t3 l_80;
+    struct o_100013c0_t3 l_7c;
+    struct o_100013c0_t3 l_78;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ebp = in_ebp;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
     uintptr_t loc_84;
     uint32_t loc_88;
     uintptr_t loc_8c;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
@@ -102,8 +95,8 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
             esi = (uintptr_t)machine_esi;
             in_edi = (uintptr_t)l_8c;
             in_esi = l_88.f_0;
-            in_ebx = l_84;
-            *out_ebx = l_84;
+            in_ebx = l_84.f_0;
+            *out_ebx = l_84.f_0;
             *out_edi = (uintptr_t)l_8c;
             *out_esi = l_88.f_0;
             goto E_101dfc96;
@@ -113,8 +106,8 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
             esi = (uintptr_t)machine_esi;
             in_edi = (uintptr_t)l_8c;
             in_esi = l_88.f_0;
-            in_ebx = l_84;
-            *out_ebx = l_84;
+            in_ebx = l_84.f_0;
+            *out_ebx = l_84.f_0;
             *out_edi = (uintptr_t)l_8c;
             *out_esi = l_88.f_0;
             goto E_101dfca5;
@@ -129,12 +122,12 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
             esi = (uintptr_t)machine_esi;
             loc_8c = (uintptr_t)l_8c;
             loc_88 = l_88.f_0;
-            loc_84 = l_84;
+            loc_84 = l_84.f_0;
             goto E_101dfd46;
         default:
             break;
     }
-    l_84 = in_ebx;
+    l_84.f_0 = in_ebx;
     l_88.f_0 = in_esi;
     l_8c = ((struct o_101dfc80_8 *)in_edi);
     if (arg1 != 1u)
@@ -157,7 +150,7 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
         else
         {
         E_101dfca5:;
-            l_90 = (uint32_t)((uint32_t)arg5 - 0x200u);
+            l_90.f_0 = (uint32_t)((uint32_t)arg5 - 0x200u);
             *out_eax = (uint32_t)arg5 - 0x200u;
             t1 = (uintptr_t)g_106631e8;
             {
@@ -167,13 +160,13 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
             }
             t3 = (*out_ecx);
             t4 = (*out_edx);
-            l_90 = 0x80808080u;
+            l_90.f_0 = 0x80808080u;
             l_94.f_0 = 0u;
             l_98.f_0 = arg5;
             {
                 l_98.f_0 = arg5;
                 l_94.f_0 = 0u;
-                l_90 = 0x80808080u;
+                l_90.f_0 = 0x80808080u;
                 pnx_callee_eax = (uintptr_t)t2;
                 *out_ecx = t3;
                 *out_edx = t4;
@@ -195,12 +188,12 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
             {
                 l_8c = ((struct o_101dfc80_8 *)in_edi);
                 l_88.f_0 = in_esi;
-                l_84 = in_ebx;
+                l_84.f_0 = in_ebx;
                 l_80.f_0 = l_80.f_0;
-                ((struct o_10002780_0 *)&l_80.a_4[0])->f_0 = ((struct o_10002780_0 *)&l_80.a_4[0])->f_0;
-                ((struct o_10002780_0 *)&l_80.a_4[1])->f_0 = ((struct o_10002780_0 *)&l_80.a_4[1])->f_0;
+                l_7c.f_0 = l_7c.f_0;
+                l_78.f_0 = l_78.f_0;
                 pnx_callee_eax = (*out_eax);
-                t10 = ((XI_AT(-164) mojishadow(arg2, arg3, t7, 0u, 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+                t10 = ((XI_AT(-164) mojishadow(arg2, arg3, t7, 0u, 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
             }
             t11 = (*out_edx);
             if (t2 == 0)
@@ -216,20 +209,20 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
                 edx = t11;
                 esi = (uintptr_t)t2;
             E_101dfcea:;
-                t12 = ((struct o_101dfc80_v84 *)esi)->f_5 + 0x52u;
-                l_90 = t12;
+                t12 = ((struct o_101dfc80_v87 *)esi)->f_5 + 0x52u;
+                l_90.f_0 = t12;
                 l_94.f_0 = 0xcu;
                 *out_eax = eax;
                 *out_ecx = t12;
-                t13 = StringPageDestroyAll(-152, (*out_ecx), t12, (*out_edx), 0xcu, t12, &pnx_callee_eax, out_ecx, out_edx);
+                t13 = StringPageDestroyAll((void *)(*out_ecx), t12, (*out_edx), 0xcu, t12, &pnx_callee_eax, out_ecx, out_edx);
                 t14 = (*out_ecx);
-                l_90 = t13;
-                t15 = ((struct o_101dfc80_v84 *)esi)->f_3_1 + 0x3eu;
+                l_90.f_0 = t13;
+                t15 = ((struct o_101dfc80_v87 *)esi)->f_3_1 + 0x3eu;
                 l_94.f_0 = t15;
                 l_98.f_0 = 0xcu;
                 *out_ecx = t14;
                 *out_edx = t15;
-                t16 = StringPageDestroyAll(-156, (*out_ecx), t15, (*out_edx), 0xcu, t15, &pnx_callee_eax, out_ecx, out_edx);
+                t16 = StringPageDestroyAll((void *)(*out_ecx), t15, (*out_edx), 0xcu, t15, &pnx_callee_eax, out_ecx, out_edx);
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 l_94.f_0 = t16;
@@ -237,7 +230,7 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
                 l_9c.f_0 = 0xau;
                 *out_ecx = t17;
                 *out_edx = t18;
-                t19 = StringPageDestroyAll(-160, (*out_ecx), 0x54u, (*out_edx), 0xau, 0x54u, &pnx_callee_eax, out_ecx, out_edx);
+                t19 = StringPageDestroyAll((void *)(*out_ecx), 0x54u, (*out_edx), 0xau, 0x54u, &pnx_callee_eax, out_ecx, out_edx);
                 t20 = (*out_ecx);
                 t21 = (*out_edx);
                 l_98.f_0 = t19;
@@ -246,7 +239,7 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
                 *out_eax = (uintptr_t)(&l_80);
                 {
                     l_94.f_0 = l_94.f_0;
-                    l_90 = l_90;
+                    l_90.f_0 = l_90.f_0;
                     l_8c = l_8c;
                     pnx_callee_eax = (*out_eax);
                     t22 = ((uint32_t)fn_10312031(-160, 0x0u, (*out_ecx), (uintptr_t)(&l_80), t19, reg_ebp, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_80), t19));
@@ -262,7 +255,7 @@ uint32_t KaMenuMagicSortSubB_do_get_entry_a(uint32_t pnx_entry, uint32_t arg4, u
                 }
                 t23 = (*out_edx);
                 edx = t23;
-                loc_84 = l_84;
+                loc_84 = l_84.f_0;
                 loc_88 = l_88.f_0;
                 loc_8c = (uintptr_t)l_8c;
             }
@@ -276,8 +269,9 @@ E_101dfd46:;
     return 1u;
 }
 
-#undef StringPageDestroyAll
 #undef fn_10312031
+#undef l_78
+#undef l_7c
 #undef l_80
 #undef l_84
 #undef l_88

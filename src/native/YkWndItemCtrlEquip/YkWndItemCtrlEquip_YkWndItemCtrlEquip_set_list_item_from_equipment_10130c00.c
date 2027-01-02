@@ -4,21 +4,21 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "get_font_by_index_101c8c30.h"
 
-uint32_t YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(uint32_t pnx_entry, struct o_10055780_v108 **self, struct o_10130c00_2 *arg1, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(uint32_t pnx_entry, struct o_1002dc10_v2434 **self, struct o_10130c00_2 *arg1, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t loc_c;
-    struct o_10055780_v108 *t1;
+    struct o_1002dc10_v2434 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -40,7 +40,7 @@ uint32_t YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(uint
             goto E_10130c09;
         case 2:
             eax = (*out_eax);
-            self = ((struct o_10055780_v108 **)(*out_ecx));
+            self = ((struct o_1002dc10_v2434 **)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
@@ -108,7 +108,7 @@ uint32_t YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(uint
         case 13:
             eax = (*out_eax);
             edx = (*out_edx);
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_10130c77;
@@ -185,7 +185,7 @@ L_10130c77:;
 E_10130c77:;
     *out_eax = eax;
     t5 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 0u, 0x40u, loc_c, edx, out_edx);
-    t6 = (uintptr_t)((struct o_10055780_v108 **)(*out_ecx));
+    t6 = (uintptr_t)((struct o_1002dc10_v2434 **)(*out_ecx));
     t7 = (*out_edx);
     t8 = (get_font_by_index(4u, &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
     t9 = ((struct o_10130c00_v51 *)(*t8))->f_2e4;
@@ -193,8 +193,8 @@ E_10130c77:;
     t10 = *t8;
     t11 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 1u, 0x41u, t9, t10, out_edx);
     t12 = (*out_edx);
-    arg1->a_28[9] = 0u;
-    arg1->a_28[8] = 0xffffffffu;
+    arg1->f_4c = 0u;
+    arg1->f_48 = 0xffffffffu;
     *out_esi = in_esi;
     *out_edx = t12;
     return (t11 & 0xffffff00u) | 1u;
@@ -237,4 +237,4 @@ E_10130c70:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(((a0) == 0x10130c09u ? 1u : (a0) == 0x10130c0fu ? 2u : (a0) == 0x10130c19u ? 3u : (a0) == 0x10130c28u ? 4u : (a0) == 0x10130c31u ? 5u : (a0) == 0x10130c3au ? 6u : (a0) == 0x10130c43u ? 7u : (a0) == 0x10130c4cu ? 8u : (a0) == 0x10130c55u ? 9u : (a0) == 0x10130c5eu ? 10u : (a0) == 0x10130c67u ? 11u : (a0) == 0x10130c70u ? 12u : (a0) == 0x10130c77u ? 13u : 0u), (struct o_10055780_v108 **)(uintptr_t)(a1), (struct o_10130c00_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) YkWndItemCtrlEquip_YkWndItemCtrlEquip_set_list_item_from_equipment(((a0) == 0x10130c09u ? 1u : (a0) == 0x10130c0fu ? 2u : (a0) == 0x10130c19u ? 3u : (a0) == 0x10130c28u ? 4u : (a0) == 0x10130c31u ? 5u : (a0) == 0x10130c3au ? 6u : (a0) == 0x10130c43u ? 7u : (a0) == 0x10130c4cu ? 8u : (a0) == 0x10130c55u ? 9u : (a0) == 0x10130c5eu ? 10u : (a0) == 0x10130c67u ? 11u : (a0) == 0x10130c70u ? 12u : (a0) == 0x10130c77u ? 13u : 0u), (struct o_1002dc10_v2434 **)(uintptr_t)(a1), (struct o_10130c00_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

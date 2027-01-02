@@ -32,7 +32,7 @@ uintptr_t CTkItemInfo_Open(struct o_1013e3b0_0 *self, uint32_t arg4, uintptr_t a
     *out_eax = 0u;
     *out_edx = self->f_0;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_10026c70_v26 *)t1)->f_44, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)1u, (uintptr_t)0u);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100224d0_v1167 *)t1)->f_44, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)1u, (uintptr_t)0u);
     t3 = (*out_edx);
     {
         pnx_callee_eax = (*out_eax);

@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093a90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10093a90 */
+#define XI_TYPED
 #include "Acter_ResetGlobalSentinels_10093a90.h"
 
-void Acter_ResetGlobalSentinels()
+void Acter_ResetGlobalSentinels(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    puVar2 = 0x104804d0u;
-      for (iVar1 = 200; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      XI_GLOBAL(uint32_t, 0x104804d8u) = (uint32_t)(0xffffffff);
-;
-      XI_GLOBAL(uint32_t, 0x104804dcu) = (uint32_t)(0xffffffff);
-;
-      if (((XI_GLOBAL(uint32_t, 0x103601bcu)) != (uint32_t)0x0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103601bcu))) + (16)) != 0)) {
-        XI_GLOBAL(uint32_t, 0x10487eecu) = (uint32_t)(0);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    edi = (uintptr_t)(&g_104804d0);
+    eax = 0u;
+    ecx = 0xc8u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    g_104804d8.f_0_4 = 0xffffffffu;
+    g_104804dc = 0xffffffffu;
+    if (g_103601bc != 0)
+    {
+        eax = g_103601bc;
+        if (((struct o_10013ad0_v21 *)eax)->f_10 != 0u)
+        {
+            g_10487eec = (uint16_t)0u;
+        }
+    }
+    return;
 }

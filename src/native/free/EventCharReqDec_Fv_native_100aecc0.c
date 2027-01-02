@@ -50,7 +50,7 @@ uint32_t EventCharReqDec_Fv_native(void *self, uintptr_t in_eax, uintptr_t in_ed
     }
     ecx = t7;
     *out_edx = edx;
-    return event_flag_bitmap_clear();
+    return (uint32_t)event_flag_bitmap_clear();
 L_100aecdf:;
     return (uint32_t)eax;
 }

@@ -5,12 +5,12 @@
 #include "config_get_value_10193850.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-uintptr_t CTkMouse_CTkMouse_OnMButtonDown(struct o_10124ad0_0 *param_1, uint32_t in_eax, uint32_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMouse_CTkMouse_OnMButtonDown(struct o_10124ad0_0 *param_1, uint32_t in_eax, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
-    uint32_t in0_ebx = (uint32_t)(*out_ebx);
-    uint32_t in_ebx = in0_ebx;
+    uintptr_t in0_ebx = (*out_ebx);
+    uintptr_t in_ebx = in0_ebx;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -99,4 +99,4 @@ L_10124b4b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMouse_CTkMouse_OnMButtonDown(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CTkMouse_CTkMouse_OnMButtonDown((struct o_10124ad0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkMouse_CTkMouse_OnMButtonDown(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CTkMouse_CTkMouse_OnMButtonDown((struct o_10124ad0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

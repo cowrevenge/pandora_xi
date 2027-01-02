@@ -19,7 +19,7 @@ void fn_102a5150(void *self, struct o_102a5150_1 *arg1, uint32_t *arg2, uint32_t
     t2 = fn_102a5080((struct o_102a5080_0 *)arg1, t1, t1, pnx_callee_st, &pnx_callee_top, 0u);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
-    ((XI_AT(-20) fn_102b3d20((uintptr_t)(&arg1->p_40), t2, (struct o_10001e70_v187 *)arg2, 0u, 0u, out_ecx, out_edx)), 0u);
+    ((XI_AT(-20) fn_102b3d20((uintptr_t)(&arg1->a_40[0]), t2, (struct o_10001520_v178 *)arg2, 0u, 0u, out_ecx, out_edx)), 0u);
     return;
 }
 

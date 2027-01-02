@@ -25,9 +25,9 @@ uintptr_t CTkMenuMng_fn_10126480(struct o_10126480_0 *self, uintptr_t arg1, uint
     {
         ecx = (uintptr_t)self->f_4;
         ((struct o_10126480_v5 *)eax)->f_4 = ecx;
-        self->f_4->f_0 = (uintptr_t)((struct o_10126480_v5 *)eax);
+        *self->f_4 = (uintptr_t)((struct o_10126480_v5 *)eax);
     }
-    self->f_4 = (struct o_10002780_0 *)((struct o_10126480_v5 *)eax);
+    self->f_4 = (uintptr_t *)((struct o_10126480_v5 *)eax);
     ((struct o_10126480_v5 *)eax)->f_10 = arg1;
     t2 = (uint32_t)self->f_10 + 1u;
     self->f_10 = t2;

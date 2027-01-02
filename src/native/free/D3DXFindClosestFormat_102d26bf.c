@@ -1,60 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d26bf.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d26bf */
+#define XI_TYPED
 #include "D3DXFindClosestFormat_102d26bf.h"
 #include "D3DXGetFormatInfo_102d2626.h"
+
+/* not converted yet: D3DXScoreFormat */
+#ifdef XI_JUDGE32
 #include "D3DXScoreFormat_102d264a.h"
-
-uint32_t D3DXFindClosestFormat(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+#define D3DXScoreFormat(a0, a1, a2) ((uintptr_t)(uint32_t)(D3DXScoreFormat)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t D3DXScoreFormat(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t D3DXFindClosestFormat(void *self, uintptr_t arg2, struct o_102d26bf_2 *arg3, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    struct o_102d26bf_v13 *esi;
+    struct o_102d26bf_5 *t1;
+    struct o_102d26bf_v13 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t zf;
-
-    t1 = arg_0x4;
-    arg_0x4 = t1;
-    eax = t1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    t1 = ((struct o_102d26bf_5 *)arg_0x4);
+    arg_0x4 = (uintptr_t)t1;
+    eax = (uintptr_t)t1;
+    ecx = (uintptr_t)self;
     edx = in_edx;
     ebx = 0xffffffffu;
-    edi = 0x10345708u;
-L_102d271c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax)) != 0u)
+    edi = (uintptr_t)(&g_10345708);
+L_102d271c:;
+    if (((struct o_102d26bf_v4 *)eax)->f_0 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax));
+        eax = ((struct o_102d26bf_v4 *)eax)->f_0;
         goto L_102d26d5;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, edi));
-L_102d2724: ;
+    eax = ((struct o_102d26bf_v6 *)edi)->f_0;
+L_102d2724:;
     return eax;
-L_102d26d5: ;
+L_102d26d5:;
     *out_edx = edx;
-    t2 = D3DXGetFormatInfo(eax, (*out_edx), out_edx);
+    t2 = ((struct o_102d26bf_v13 *)D3DXGetFormatInfo(eax, (*out_edx), out_edx));
     t3 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t2)) == 0u)
+    if (t2->f_0 == 0)
     {
         ecx = eax;
         edx = t3;
         goto L_102d2715;
     }
     ecx = eax;
-    eax = xi_ld32(XI_PTR(unsigned char *, t2));
+    eax = t2->f_0;
     edx = t3;
     esi = t2;
-    if (xi_ld32(XI_PTR(unsigned char *, esi + 4u)) != 1u) goto L_102d26f0;
-    if (arg2 == 0u) goto L_102d2715;
-L_102d26f0: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3)) == eax) goto L_102d2729;
-    t4 = D3DXScoreFormat(XI_CAST(unsigned char *, arg3), esi, out_edx);
+    if (esi->f_4 != 1u)
+    {
+        goto L_102d26f0;
+    }
+    if (arg2 == 0)
+    {
+        goto L_102d2715;
+    }
+L_102d26f0:;
+    if (arg3->f_0 == eax)
+    {
+        goto L_102d2729;
+    }
+    t4 = D3DXScoreFormat((uintptr_t)arg3, (uintptr_t)esi, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0xffffffffu)
@@ -67,27 +81,35 @@ L_102d26f0: ;
         eax = t4;
         ecx = t5;
         edx = t6;
-        if (eax <= ebx)
+        if ((uint32_t)eax <= (uint32_t)ebx)
         {
             zf = eax == ebx;
-            if (!zf) goto L_102d2711;
-            if (xi_ld32(XI_PTR(unsigned char *, esi + 8u)) >= xi_ld32(XI_PTR(unsigned char *, edi + 8u)))
+            if (!zf)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
+                goto L_102d2711;
+            }
+            if ((uint32_t)esi->f_8 >= (uint32_t)((struct o_102d26bf_v6 *)edi)->f_8)
+            {
+                ecx = esi->f_8;
                 goto L_102d2715;
             }
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
-L_102d2711: ;
+            ecx = esi->f_8;
+        L_102d2711:;
             ebx = eax;
-            edi = esi;
+            edi = (uintptr_t)esi;
         }
     }
-L_102d2715: ;
-    arg_0x4 = arg_0x4 + 4u;
+L_102d2715:;
+    arg_0x4 = (uint32_t)arg_0x4 + 4u;
     eax = arg_0x4;
     goto L_102d271c;
-L_102d2729: ;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg3));
+L_102d2729:;
+    eax = arg3->f_0;
     goto L_102d2724;
     return 0u;
 }
+
+#undef D3DXScoreFormat
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXFindClosestFormat(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)D3DXFindClosestFormat((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102d26bf_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -2,29 +2,11 @@
 #define XI_TYPED
 #include "gcGroupComlinkActiveSet_100e95e0.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: gcItemMaxSpaceGet */
-#ifdef XI_JUDGE32
 #include "gcItemMaxSpaceGet_100eb940.h"
-#ifdef XI_STACK
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
-#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
-#endif
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
+
 uint32_t gcGroupComlinkActiveSet(uintptr_t self, uintptr_t arg4, struct o_100e95e0_2 *arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
     uintptr_t reg_edi = 0u;
@@ -54,7 +36,7 @@ uint32_t gcGroupComlinkActiveSet(uintptr_t self, uintptr_t arg4, struct o_100e95
     }
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = gcItemMaxSpaceGet(-16, (uint8_t)arg2, out_ecx);
+    t1 = gcItemMaxSpaceGet((uint8_t)arg2, out_ecx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)arg3) >= ((uint8_t)t1))
@@ -66,7 +48,7 @@ uint32_t gcGroupComlinkActiveSet(uintptr_t self, uintptr_t arg4, struct o_100e95
     edx = t3;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0xc4u, &pnx_callee_eax, out_ecx, out_edx, 0xc4u, 0u, 0u);
+    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, (*out_edx), (*out_edx), 0xc4u, &pnx_callee_eax, out_ecx, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0)
@@ -108,8 +90,5 @@ L_100e962a:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef gcItemMaxSpaceGet
-#undef gcZoneSendQueSearch
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupComlinkActiveSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a10) gcGroupComlinkActiveSet((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100e95e0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define gcGroupComlinkActiveSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) gcGroupComlinkActiveSet((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100e95e0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))

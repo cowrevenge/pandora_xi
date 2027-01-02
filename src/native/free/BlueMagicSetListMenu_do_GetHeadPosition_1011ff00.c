@@ -2,42 +2,36 @@
 #define XI_TYPED
 #include "BlueMagicSetListMenu_do_GetHeadPosition_1011ff00.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-
-/* not converted yet: CTkObList_GetNext */
-#ifdef XI_JUDGE32
 #include "CTkObList_GetNext_10126520.h"
-#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    uintptr_t l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6732 l_8;
     uint32_t l_4;
 #endif
     uintptr_t eax;
@@ -80,7 +74,7 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             goto E_1011ff32;
         case 3:
@@ -98,7 +92,7 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_1011ff5f;
         case 6:
             eax = (*out_eax);
@@ -108,7 +102,7 @@ uintptr_t BlueMagicSetListMenu_do_GetHeadPosition(uint32_t pnx_entry, uintptr_t 
             esi = machine_esi;
             edi = machine_edi;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             goto E_1011ff62;
         default:
@@ -139,7 +133,7 @@ E_1011ff00:;
         l_14.f_0 = in_ebx;
         l_18.f_0 = in_ebp;
         l_1c.f_0 = in_edi;
-        l_c = esi;
+        l_c.f_0 = esi;
         loc_10 = in_esi;
         loc_4 = (uint32_t)(self + 4u);
         loc_14 = in_ebx;
@@ -150,7 +144,7 @@ E_1011ff00:;
     E_1011ff32:;
         l_20.f_0 = (uintptr_t)(&l_8);
         *out_eax = (uintptr_t)(&l_8);
-        t4 = ((uint32_t)CTkObList_GetNext((uintptr_t)(&l_8), edx, out_edx));
+        t4 = (uint32_t)CTkObList_GetNext((struct o_100016c0_v553 **)(&l_8), edx, out_edx);
         t5 = (*out_edx);
         if (t4 == 0u)
         {
@@ -172,9 +166,9 @@ E_1011ff00:;
             edx = t6;
         }
     E_1011ff54:;
-        t7 = (uint32_t)l_c - 1u;
-        t8 = l_c;
-        l_c = t7;
+        t7 = (uint32_t)l_c.f_0 - 1u;
+        t8 = l_c.f_0;
+        l_c.f_0 = t7;
         if (t8 != 1u)
         {
             loc_10 = l_10.f_0;
@@ -201,7 +195,6 @@ E_1011ff62:;
     return eax;
 }
 
-#undef CTkObList_GetNext
 #undef l_10
 #undef l_14
 #undef l_18

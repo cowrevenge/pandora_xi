@@ -3,7 +3,7 @@
 #include "YmResourceFile_SubTexture_10073e50.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-struct o_10004eb0_0 *YmResourceFile_SubTexture(uint32_t arg4, struct o_10004ed0_0 *arg1, uintptr_t arg2, uintptr_t arg3)
+struct x_XiDateTime *YmResourceFile_SubTexture(uint32_t arg4, struct o_10004ed0_0 *arg1, uintptr_t arg2, uintptr_t arg3)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -13,13 +13,13 @@ struct o_10004eb0_0 *YmResourceFile_SubTexture(uint32_t arg4, struct o_10004ed0_
         goto L_10073e76;
     }
     (YmResourceFile_YmResourceFile_AddTexture(0u, arg1, arg2, arg3, eax, ecx), 0u);
-    return (struct o_10004eb0_0 *)arg1;
+    return (struct x_XiDateTime *)arg1;
 L_10073e76:;
     if (arg2 != 0)
     {
         goto L_10073eb3;
     }
-    if ((*g_1047d124)->f_14 == 0)
+    if ((*g_1047d124)->f_14 == 0u)
     {
         goto L_10073ea4;
     }
@@ -37,7 +37,7 @@ L_10073e92:;
     }
 L_10073ea4:;
     arg1->f_0 = 0u;
-    return (struct o_10004eb0_0 *)arg1;
+    return (struct x_XiDateTime *)arg1;
 L_10073eb3:;
     if (g_1047cf80[(int32_t)((uint32_t)arg2)] == 0)
     {
@@ -46,7 +46,7 @@ L_10073eb3:;
     else
     {
         eax = g_1047cf80[(int32_t)((uint32_t)arg2)];
-        eax = ((struct o_10004ed0_0 *)eax)->f_0;
+        eax = (uintptr_t)(*((struct o_n21965 **)eax));
     }
     if (eax == 0)
     {
@@ -75,17 +75,17 @@ L_10073ec8:;
         goto L_10073ec8;
     }
     arg1->f_0 = 0u;
-    return (struct o_10004eb0_0 *)arg1;
+    return (struct x_XiDateTime *)arg1;
 L_10073ef5:;
     t1 = ((struct o_10073e50_v23 *)eax)->f_14;
     arg1->f_0 = t1;
-    return (struct o_10004eb0_0 *)arg1;
+    return (struct x_XiDateTime *)arg1;
 L_10073f03:;
     ecx = ((struct o_10073e50_v23 *)eax)->f_14;
 L_10073f06:;
     arg1->f_0 = ecx;
-    return (struct o_10004eb0_0 *)arg1;
-    return ((struct o_10004eb0_0 *)eax);
+    return (struct x_XiDateTime *)arg1;
+    return ((struct x_XiDateTime *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

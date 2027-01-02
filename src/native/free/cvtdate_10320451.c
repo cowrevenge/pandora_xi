@@ -4,8 +4,8 @@
 
 uint32_t cvtdate(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0xc, uintptr_t *out_edx)
 {
-    uintptr_t a_c;
-    a_c = arg_0xc;
+    uintptr_t arg_at_c;
+    arg_at_c = arg_0xc;
     uint32_t eax = 0u;
     uintptr_t ebx;
     uintptr_t ecx;
@@ -33,9 +33,9 @@ uint32_t cvtdate(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7,
     else
     {
         ebx = arg_0xc;
-        a_c = ebx;
+        arg_at_c = ebx;
         arg_0xc = ebx;
-        a_c = (uint32_t)((uint32_t)arg_0xc & 3u);
+        arg_at_c = (uint32_t)((uint32_t)arg_0xc & 3u);
         arg_0xc = (uint32_t)((uint32_t)arg_0xc & 3u);
         if ((((uint32_t)arg_0xc) & 3u) != 0u)
         {

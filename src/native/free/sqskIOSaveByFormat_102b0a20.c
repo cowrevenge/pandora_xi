@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b0a20 */
 #define XI_TYPED
 #include "sqskIOSaveByFormat_102b0a20.h"
+#include "sqmdIO_path_has_extension_1028a1f0.h"
 #include "sqskIOSaveFile_102b0b90.h"
 
 /* not converted yet: sq_debug_printf */
@@ -15,29 +16,17 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqmdIO_path_has_extension */
-#ifdef XI_JUDGE32
-#include "sqmdIO_path_has_extension_1028a1f0.h"
-#ifdef XI_STACK
-#define sqmdIO_path_has_extension(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(sqmdIO_path_has_extension)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define sqmdIO_path_has_extension(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(sqmdIO_path_has_extension)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define sqmdIO_path_has_extension(sp, ...) (sqmdIO_path_has_extension)(__VA_ARGS__)
-#endif
-uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_100da750_v752 *arg2, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_1026ea20_2 *arg2, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -125,7 +114,7 @@ uintptr_t sqskIOSaveByFormat(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             break;
     }
     *out_edx = in_edx;
-    t1 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b9930), in_df, reg_ebx, &pnx_callee_ebx));
+    t1 = (XI_AT(-16) sqmdIO_path_has_extension(arg2, (uintptr_t)(&g_103b9930), in_df, reg_ebx, &pnx_callee_ebx));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -139,7 +128,7 @@ E_102b0a30:;
 E_102b0a37:;
     *out_eax = (uint32_t)eax;
     *out_edx = (uint32_t)edx;
-    t4 = ((uint32_t)sqmdIO_path_has_extension(-16, (uintptr_t)arg2, (uintptr_t)(&g_103b992c), in_df, reg_ebx, &pnx_callee_ebx));
+    t4 = (XI_AT(-16) sqmdIO_path_has_extension(arg2, (uintptr_t)(&g_103b992c), in_df, reg_ebx, &pnx_callee_ebx));
     t5 = ((void *)(*out_ecx));
     t6 = (uint32_t)(*out_edx);
     eax = t4;
@@ -196,11 +185,10 @@ E_102b0a75:;
 }
 
 #undef sq_debug_printf
-#undef sqmdIO_path_has_extension
 #undef l_14
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a15) sqskIOSaveByFormat(((a0) == 0x102b0a30u ? 1u : (a0) == 0x102b0a37u ? 2u : (a0) == 0x102b0a42u ? 3u : (a0) == 0x102b0a49u ? 4u : (a0) == 0x102b0a5au ? 5u : (a0) == 0x102b0a65u ? 6u : (a0) == 0x102b0a6au ? 7u : (a0) == 0x102b0a75u ? 8u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_100da750_v752 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define sqskIOSaveByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a15) sqskIOSaveByFormat(((a0) == 0x102b0a30u ? 1u : (a0) == 0x102b0a37u ? 2u : (a0) == 0x102b0a42u ? 3u : (a0) == 0x102b0a49u ? 4u : (a0) == 0x102b0a5au ? 5u : (a0) == 0x102b0a65u ? 6u : (a0) == 0x102b0a6au ? 7u : (a0) == 0x102b0a75u ? 8u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1026ea20_2 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

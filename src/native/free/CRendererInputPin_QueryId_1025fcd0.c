@@ -3,7 +3,7 @@
 #include "CRendererInputPin_QueryId_1025fcd0.h"
 #include "wide_string_copy_10266090.h"
 
-uint32_t CRendererInputPin_QueryId(uint32_t pnx_entry, void *self, struct o_10010020_4 *arg2, uintptr_t in_eax, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CRendererInputPin_QueryId(uint32_t pnx_entry, void *self, struct o_10005a40_v6732 *arg2, uintptr_t in_eax, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -63,7 +63,7 @@ E_1025fce2:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (struct o_10004f10_18 *)((struct o_10004f10_18 *)(XI_CALL_AT(-4, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)8u)));
+    t1 = (struct o_10004f10_18 *)XI_CALL_AT(-4, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)8u);
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     arg2->f_0 = (uintptr_t)t1;
@@ -92,4 +92,4 @@ E_1025fcf9:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererInputPin_QueryId(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CRendererInputPin_QueryId(((a0) == 0x1025fcd9u ? 1u : (a0) == 0x1025fce2u ? 2u : (a0) == 0x1025fcf0u ? 3u : (a0) == 0x1025fcf9u ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_10010020_4 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CRendererInputPin_QueryId(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CRendererInputPin_QueryId(((a0) == 0x1025fcd9u ? 1u : (a0) == 0x1025fce2u ? 2u : (a0) == 0x1025fcf0u ? 3u : (a0) == 0x1025fcf9u ? 4u : 0u), (void *)(uintptr_t)(a1), (struct o_10005a40_v6732 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

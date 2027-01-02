@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e5340 */
 #define XI_TYPED
 #include "gcEquipChangeSet_100e5340.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
+
 uintptr_t gcEquipChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -21,7 +15,7 @@ uintptr_t gcEquipChangeSet(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t 
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), arg1 + 1u, arg1 + 1u, arg1 + 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x50u, out_eax, out_ecx, out_edx, 0x50u, arg1 + 1u, arg1 + 1u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), arg1 + 1u, arg1 + 1u, arg1 + 1u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0x50u, out_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -42,8 +36,6 @@ L_100e535c:;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
     return eax;
 }
-
-#undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcEquipChangeSet(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) gcEquipChangeSet((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

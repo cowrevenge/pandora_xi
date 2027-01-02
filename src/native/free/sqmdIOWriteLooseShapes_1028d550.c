@@ -3,35 +3,13 @@
 #include "sqmdIOWriteLooseShapes_1028d550.h"
 #include "SqmdModel_FindItemName_10279bc0.h"
 #include "SqmdModel_GetItemNameKind3_10279b60.h"
+#include "sqMemFree_10276110.h"
 #include "sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper_1028d4b0.h"
+#include "sqmdIOWriteLooseShapes_in_file_sqmdIO_1028d680.h"
 #include "sqmdIOWriteShadowFlags_1028cf60.h"
 #include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
 
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdIOWriteLooseShapes_in_file_sqmdIO */
-#ifdef XI_JUDGE32
-#include "sqmdIOWriteLooseShapes_in_file_sqmdIO_1028d680.h"
-#ifdef XI_STACK
-#define sqmdIOWriteLooseShapes_in_file_sqmdIO(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(sqmdIOWriteLooseShapes_in_file_sqmdIO)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define sqmdIOWriteLooseShapes_in_file_sqmdIO(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(sqmdIOWriteLooseShapes_in_file_sqmdIO)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t sqmdIOWriteLooseShapes_in_file_sqmdIO(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdIOWriteLooseShapes_in_file_sqmdIO(sp, ...) (sqmdIOWriteLooseShapes_in_file_sqmdIO)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10314d95 */
 #ifdef XI_JUDGE32
 #include "fn_10314d95_10314d95.h"
@@ -48,54 +26,54 @@ void sqmdIOWriteLooseShapes(uint32_t pnx_entry, void *self, uint32_t *arg3, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(void **)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     void *l_4;
-    struct o_10004eb0_0 a_4;
-    a_4.f_0 = (uint32_t)arg_0x4;
+    struct x_XiDateTime arg_at_4;
+    arg_at_4.tick_count = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -339,7 +317,7 @@ E_1028d579:;
         ((uint32_t)fn_10314d95(-28, (*out_ecx), t1, (uintptr_t)(&g_103ba4ec), (*out_ebx), (*out_edi), (uintptr_t)arg3, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, t1, (uintptr_t)(&g_103ba4ec)));
     }
     t2 = (*out_edx);
-    if (((int32_t)((struct o_10278010_v1249 *)edi)->f_58) <= 0)
+    if (((int32_t)((struct o_102705f0_1 *)edi)->f_58) <= 0)
     {
         ebp = in_ebp;
         loc_4 = (uintptr_t)self;
@@ -360,17 +338,17 @@ E_1028d579:;
         if (arg3[(int32_t)((uint32_t)esi)] != 1u)
         {
         E_1028d5a7:;
-            l_18.f_0 = (uintptr_t)(&a_4);
+            l_18.f_0 = (uintptr_t)(&arg_at_4);
             l_1c.f_0 = esi;
             l_20.f_0 = (uintptr_t)((struct o_1028d550_12 *)edi);
             *out_eax = (uintptr_t)arg3;
-            *out_ecx = (uintptr_t)(&a_4);
+            *out_ecx = (uintptr_t)(&arg_at_4);
             *out_edx = edx;
             {
                 l_14.f_0 = loc_14;
                 l_10.f_0 = l_10.f_0;
                 l_c.f_0 = l_c.f_0;
-                t3 = (XI_AT(-36) sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper((void *)((struct o_10004eb0_0 *)(*out_ecx)), (struct o_1028d4b0_1 *)((struct o_1028d550_12 *)edi), (struct o_10004ed0_0 *)(&a_4), (*out_ebp), (*out_edi), (*out_edx), (*out_esi), esi, &pnx_callee_eax, out_ecx, out_edx));
+                t3 = (XI_AT(-36) sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper((void *)((struct x_XiDateTime *)(*out_ecx)), (struct o_1028d4b0_1 *)((struct o_1028d550_12 *)edi), (struct o_10004ed0_0 *)(&arg_at_4), (*out_ebp), (*out_edi), (*out_edx), (*out_esi), esi, &pnx_callee_eax, out_ecx, out_edx));
             }
             t4 = (*out_ecx);
             t5 = (*out_edx);
@@ -400,7 +378,7 @@ E_1028d579:;
                 *out_edx = t8;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t9 = sqmdIOWriteLooseShapes_in_file_sqmdIO(-36, 0x0u, (uintptr_t)t7, (uintptr_t)t6, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                    t9 = (XI_AT(-36) sqmdIOWriteLooseShapes_in_file_sqmdIO(0u, (void *)t7, t6, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 }
                 t10 = (uint32_t)(*out_ecx);
                 t11 = (*out_edx);
@@ -429,7 +407,7 @@ E_1028d579:;
                 *out_eax = t17;
                 *out_edx = ((struct o_1028d550_12 *)edi)->f_98;
                 t18 = ((struct o_1028d550_12 *)edi)->f_98;
-                t19 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)((struct o_1028d550_12 *)edi), 1u, t17, (*out_eax), (*out_edx), (struct o_10001e70_v187 *)(*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                t19 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)((struct o_1028d550_12 *)edi), 1u, t17, (*out_eax), (*out_edx), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t20 = (*out_edx);
                 t21 = arg_0x4;
                 arg_0x8 = t19;
@@ -511,7 +489,7 @@ E_1028d579:;
                 l_4c.f_0 = t9;
                 arg3[(int32_t)((uint32_t)esi)] = 1u;
                 *out_edx = t38;
-                ((uint32_t)sqMemFree(-80, t9, (uintptr_t)(&g_103b98f8), 0x40eu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+                (XI_AT(-80) sqMemFree(t9, (uintptr_t)(&g_103b98f8), 0x40eu, 0u, &pnx_callee_eax, out_ecx, out_edx));
                 t39 = (*out_edx);
                 edx = t39;
                 loc_14 = l_14.f_0;
@@ -539,10 +517,8 @@ E_1028d678:;
     return;
 }
 
-#undef sqMemFree
-#undef sqmdIOWriteLooseShapes_in_file_sqmdIO
 #undef fn_10314d95
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

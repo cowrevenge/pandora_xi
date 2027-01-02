@@ -6,9 +6,9 @@ uintptr_t CBasePin_NonDelegatingAddRef(uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uintptr_t t1;
-    t1 = ((struct o_100446a0_v233 *)arg_0x4)->f_28 + 0xcu;
+    t1 = ((struct o_10005a40_v7194 *)arg_0x4)->f_28 + 0xcu;
     arg_0x4 = t1;
-    return XI_CALL_AT(0, (uintptr_t)(*((struct o_1000be50_v51 **)t1))->f_4, 0x17u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000be50_v51 **)t1)), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
+    return XI_CALL_AT(0, (uintptr_t)(*((struct o_1000d400_0 **)t1))->f_4, 0x17u, (uintptr_t)t1, (uintptr_t)(*((struct o_1000d400_0 **)t1)), (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -20,13 +20,13 @@ void cmdf_COM_QUEST(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintpt
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    if (g_10668ecc == 0)
+    if ((*((uintptr_t *)&g_10668c78.a_0[0].p_254)) == 0)
     {
-        eax = g_10668ecc;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_254);
     }
     else
     {
-        eax = g_10668ecc;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_254);
         ((struct o_1007d240_v5 *)eax)->f_68 = 0u;
     }
     *out_edx = in_edx;

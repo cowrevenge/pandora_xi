@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c715b */
 #define XI_TYPED
 #include "inflate_blocks_new_102c715b.h"
-
-/* not converted yet: inflate_blocks_reset */
-#ifdef XI_JUDGE32
 #include "inflate_blocks_reset_102c70f0.h"
-#ifdef XI_STACK
-#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void inflate_blocks_reset(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define inflate_blocks_reset(sp, ...) (inflate_blocks_reset)(__VA_ARGS__)
-#endif
+
 uintptr_t inflate_blocks_new(uint32_t pnx_entry, void *self, struct o_102c715b_2 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102c3d20_v12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -141,7 +130,7 @@ uintptr_t inflate_blocks_new(uint32_t pnx_entry, void *self, struct o_102c715b_2
     }
     t1 = arg1->f_28;
     *out_edx = in_edx;
-    t2 = (struct o_102c3d20_v12 *)((struct o_102c3d20_v12 *)(XI_CALL_AT(-12, (uintptr_t)arg1->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x40u)));
+    t2 = (struct o_102c3d20_v12 *)XI_CALL_AT(-12, (uintptr_t)arg1->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x40u);
     t3 = ((void *)(*out_ecx));
     t4 = (uint32_t)(*out_edx);
     if (t2 == 0)
@@ -220,14 +209,13 @@ E_102c71c5:;
     {
         l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
-        (inflate_blocks_reset(-28, (uintptr_t)((void *)ecx), (uintptr_t)((struct o_102c715b_v97 *)edi), (uintptr_t)arg1, 0u, (*out_edi), edx, (*out_esi), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        ((XI_AT(-28) inflate_blocks_reset(((void *)ecx), (struct o_102c70f0_1 *)((struct o_102c715b_v97 *)edi), (struct o_102c70f0_2 *)arg1, 0, (*out_edi), edx, (*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     }
     eax = (uintptr_t)((struct o_102c715b_v97 *)edi);
     goto L_102c71e2;
     return 0u;
 }
 
-#undef inflate_blocks_reset
 #undef l_4
 #undef l_8
 #undef l_c

@@ -8,14 +8,14 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -180,8 +180,8 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -301,8 +301,8 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -323,8 +323,8 @@ uint32_t cmd_blockaid(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -406,11 +406,11 @@ E_1007f41e:;
         goto L_1007f43d;
     }
 E_1007f422:;
-    t4 = ((struct o_100037d0_3 *)eax)->f_4;
+    t4 = ((struct o_10005a40_v7900 *)eax)->f_4;
     *out_edx = t4;
     {
         pnx_callee_eax = reg_eax;
-        ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_100037d0_3 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        (send_0x01A_action_wrapper(((struct o_10005a40_v7900 *)eax)->f_0, t4, 0x18u, edx, edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t5 = (uint32_t)(*out_edx);
     edx = t5;
@@ -471,12 +471,12 @@ E_1007f458:;
     loc_14 = 1u;
 L_1007f461:;
 E_1007f461:;
-    t6 = ((struct o_100037d0_3 *)eax)->f_4;
-    *out_edx = ((struct o_100037d0_3 *)eax)->f_0;
-    t7 = ((struct o_100037d0_3 *)eax)->f_0;
+    t6 = ((struct o_10005a40_v7900 *)eax)->f_4;
+    *out_edx = ((struct o_10005a40_v7900 *)eax)->f_0;
+    t7 = ((struct o_10005a40_v7900 *)eax)->f_0;
     {
         pnx_callee_eax = reg_eax;
-        ((XI_AT(-36) send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t8 = (uint32_t)(*out_edx);
     edx = t8;

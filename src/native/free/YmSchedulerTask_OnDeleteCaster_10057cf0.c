@@ -20,7 +20,7 @@ uint32_t YmSchedulerTask_OnDeleteCaster(uintptr_t self, uintptr_t in_eax, uint32
         *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
         *out_edx = in_edx;
         t1 = ((struct o_100013c0_v172 **)self)[-13];
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;

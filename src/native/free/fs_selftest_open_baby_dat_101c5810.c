@@ -17,18 +17,18 @@
 extern uintptr_t XiFileManager_fileSystemInit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define XiFileManager_fileSystemInit(sp, ...) (XiFileManager_fileSystemInit)(__VA_ARGS__)
 #endif
-uint32_t fs_selftest_open_baby_dat(uint32_t pnx_entry, void *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t fs_selftest_open_baby_dat(uint32_t pnx_entry, void *self, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -49,9 +49,9 @@ uint32_t fs_selftest_open_baby_dat(uint32_t pnx_entry, void *self, uint32_t in_a
     uintptr_t t13;
     uintptr_t t14;
     uint32_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uint32_t t17;
-    uintptr_t t18;
+    uint32_t t18;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -229,13 +229,10 @@ E_101c5874:;
     *out_eax = eax;
     *out_edx = edx;
     {
-        l_10.f_0 = 0x400000u;
-        l_c.f_0 = 0u;
         *out_ecx = esi;
-        (XI_AT(-28) XiFileManager_readFile((*out_eax), 0xf4240u, edi, out_ecx, out_edx));
-        t15 = 0u;
+        t15 = (uint32_t)(XI_AT(-28) XiFileManager_readFile((*out_eax), 0xf4240u, edi, out_ecx, out_edx, 0x400000u, 0u));
     }
-    t16 = (*out_edx);
+    t16 = (uint32_t)(*out_edx);
     if (((int32_t)t15) >= 0)
     {
         eax = t15;
@@ -246,15 +243,12 @@ E_101c5874:;
     edx = t16;
 E_101c588c:;
     *out_eax = eax;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     {
-        l_10.f_0 = 0x400000u;
-        l_c.f_0 = 0xf4240u;
         *out_ecx = esi;
-        (XI_AT(-28) XiFileManager_readFile((*out_eax), 1u, edi, out_ecx, out_edx));
-        t17 = 0u;
+        t17 = (uint32_t)(XI_AT(-28) XiFileManager_readFile((*out_eax), 1u, edi, out_ecx, out_edx, 0x400000u, 0xf4240u));
     }
-    t18 = (*out_edx);
+    t18 = (uint32_t)(*out_edx);
     if (((int32_t)t17) >= 0)
     {
         eax = t17;
@@ -265,7 +259,7 @@ E_101c588c:;
 E_101c58a4:;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 1u;
 L_101c58ac:;
 E_101c58ac:;
@@ -282,4 +276,4 @@ E_101c58ac:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fs_selftest_open_baby_dat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a16) fs_selftest_open_baby_dat(((a0) == 0x101c5839u ? 1u : (a0) == 0x101c5848u ? 2u : (a0) == 0x101c584au ? 3u : (a0) == 0x101c585fu ? 4u : (a0) == 0x101c5874u ? 5u : (a0) == 0x101c588cu ? 6u : (a0) == 0x101c58a4u ? 7u : (a0) == 0x101c58acu ? 8u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))
+#define fs_selftest_open_baby_dat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XI_SP(a16) fs_selftest_open_baby_dat(((a0) == 0x101c5839u ? 1u : (a0) == 0x101c5848u ? 2u : (a0) == 0x101c584au ? 3u : (a0) == 0x101c585fu ? 4u : (a0) == 0x101c5874u ? 5u : (a0) == 0x101c588cu ? 6u : (a0) == 0x101c58a4u ? 7u : (a0) == 0x101c58acu ? 8u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21)))

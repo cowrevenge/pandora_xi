@@ -18,7 +18,7 @@ uintptr_t YmCameraManager_YmCameraManager_read_members(struct o_1001e380_0 *self
     {
         eax = 3u;
     }
-    t1 = (uintptr_t)(&self->a_0[(int32_t)eax]);
+    t1 = (uintptr_t)self + (uintptr_t)(eax * 0xcu);
     *out_eax = eax * 3u;
     *out_edx = arg1;
     t2 = VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)arg1, (struct o_10026eb0_1 *)t1, &pnx_callee_eax, out_edx);

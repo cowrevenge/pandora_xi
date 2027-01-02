@@ -11,9 +11,9 @@ void YmMcb_GarbageCollection_wrapper_b(uint32_t in_ebp, uint32_t in_ebx, uintptr
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (uintptr_t)g_104570c8;
-    *out_ecx = g_104570c4;
-    ((XI_AT(-12) YmMcb_GarbageCollection(0u, (struct o_10028850_v148 *)((struct o_10028740_v7 *)(*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (*out_ecx), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    *out_eax = (uintptr_t)(*((struct o_10028e90_v0 **)&g_10456fac.a_11c[0]));
+    *out_ecx = *(&g_10456fac.f_118);
+    ((XI_AT(-12) YmMcb_GarbageCollection(0u, (struct o_10028cd0_1 *)((struct o_10028e90_v0 *)(*out_eax)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (*out_ecx), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     return;
 }
 

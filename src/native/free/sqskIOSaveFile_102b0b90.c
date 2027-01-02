@@ -2,19 +2,9 @@
 #define XI_TYPED
 #include "sqskIOSaveFile_102b0b90.h"
 #include "fn_10311f70_10311f70.h"
-
-/* not converted yet: sqskIOSaveFile_in_file_sqskSkeleton */
-#ifdef XI_JUDGE32
+#include "mdlview_printf_to_output_10291220.h"
 #include "sqskIOSaveFile_in_file_sqskSkeleton_1027c000.h"
-#ifdef XI_STACK
-#define sqskIOSaveFile_in_file_sqskSkeleton(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) (sqskIOSaveFile_in_file_sqskSkeleton)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#else
-#define sqskIOSaveFile_in_file_sqskSkeleton(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) (sqskIOSaveFile_in_file_sqskSkeleton)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#endif
-#else
-extern void sqskIOSaveFile_in_file_sqskSkeleton(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqskIOSaveFile_in_file_sqskSkeleton(sp, ...) (sqskIOSaveFile_in_file_sqskSkeleton)(__VA_ARGS__)
-#endif
+
 /* not converted yet: sqskSkeletonWriteText */
 #ifdef XI_JUDGE32
 #include "sqskSkeletonWriteText_1027c210.h"
@@ -39,18 +29,6 @@ extern void sqskSkeletonWriteText(uint32_t, uintptr_t, uintptr_t, uintptr_t, uin
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
 /* not converted yet: sqSQOWriteHeader */
 #ifdef XI_JUDGE32
 #include "sqSQOWriteHeader_1029cd60.h"
@@ -67,17 +45,17 @@ void sqskIOSaveFile(uint32_t pnx_entry, void *self, struct o_102b0b90_2 *arg1, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -432,7 +410,7 @@ void sqskIOSaveFile(uint32_t pnx_entry, void *self, struct o_102b0b90_2 *arg1, u
             break;
     }
     *out_edx = in_edx;
-    t1 = mdlview_printf_to_output(-24, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi);
+    t1 = (XI_AT(-24) mdlview_printf_to_output(0u, (uintptr_t)self, arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
     t2 = ((uintptr_t *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -591,7 +569,7 @@ E_102b0c55:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t23 = (sqskIOSaveFile_in_file_sqskSkeleton(-24, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t23 = ((XI_AT(-24) sqskIOSaveFile_in_file_sqskSkeleton(((void *)(*out_ecx)), 0, 0u, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -615,7 +593,7 @@ E_102b0c6a:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((uintptr_t *)ecx);
     *out_edx = edx;
-    t26 = (sqskSkeletonWriteText(-24, 0x0u, (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)arg1, loc_10, in_df, (*out_eax), reg_ebp, (*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), 0u, (*out_ebx), (uint32_t)(*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t26 = (sqskSkeletonWriteText(-24, 0x0u, (uintptr_t)((uintptr_t *)(*out_ecx)), (uintptr_t)arg1, loc_10, in_df, (*out_eax), reg_ebp, (*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), 0u, (*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     eax = t26;
@@ -635,10 +613,8 @@ E_102b0c78:;
     return;
 }
 
-#undef sqskIOSaveFile_in_file_sqskSkeleton
 #undef sqskSkeletonWriteText
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
 #undef sqSQOWriteHeader
 #undef l_10
 #undef l_14

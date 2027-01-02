@@ -4,7 +4,7 @@
 #include "Mem_AllocDefault_1002c890.h"
 #include "texture_object_ctor_10039920.h"
 
-uintptr_t CYyTexMng_do_AllocDefault(uint32_t arg4, uint32_t arg5, uint32_t arg6, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t CYyTexMng_do_AllocDefault(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,15 +41,15 @@ L_1003aff9:;
 L_1003affe:;
     eax->f_1c = arg2;
     eax->f_20 = arg1;
-    eax->f_24 = (uint16_t)((uint16_t)arg3);
-    eax->f_26 = (uint16_t)((uint16_t)arg4);
-    eax->f_28 = (uint8_t)((uint8_t)arg5);
-    eax->f_29 = (uint8_t)((uint8_t)arg6);
-    eax->f_2a = (uint8_t)0u;
-    *out_edx = ((((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)arg4)) & 0xffffff00u) | ((uint8_t)arg6);
+    eax->f_24_2 = (uint16_t)((uint16_t)arg3);
+    eax->f_26_2 = (uint16_t)((uint16_t)arg4);
+    eax->f_28_1 = (uint8_t)((uint8_t)arg5);
+    eax->f_29_1 = (uint8_t)((uint8_t)arg6);
+    eax->f_2a_1 = (uint8_t)0u;
+    *out_edx = (((arg1 & 0xffff0000u) | ((uint16_t)arg4)) & 0xffffff00u) | ((uint8_t)arg6);
     return (uintptr_t)eax;
     return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyTexMng_do_AllocDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CYyTexMng_do_AllocDefault((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))
+#define CYyTexMng_do_AllocDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CYyTexMng_do_AllocDefault((a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))

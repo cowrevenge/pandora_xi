@@ -6,8 +6,8 @@ void FDtHist_CurNode(struct o_1010d220_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t piVar1;
     uint32_t uVar2;
-    uVar2 = (uint32_t)((uint32_t)((uint32_t)param_1->f_44));
-    if (uVar2 < param_1->f_2a)
+    uVar2 = (uint32_t)((uint32_t)((uint32_t)param_1->f_44_2));
+    if (uVar2 < param_1->f_2a_2)
     {
         piVar1 = (uintptr_t)param_1->f_34;
         for (; uVar2 != 0; uVar2 = uVar2 - 1)

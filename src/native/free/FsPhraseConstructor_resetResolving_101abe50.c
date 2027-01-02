@@ -8,12 +8,12 @@ void FsPhraseConstructor_resetResolving(struct o_101abe50_0 *param_1, uintptr_t 
     *out_esi = (uintptr_t)((struct o_101abe50_2 *)(*out_ecx));
     *out_eax = 0u;
     (FsHistory_reset((uintptr_t)((struct o_101abe50_2 *)(*out_ecx)), out_eax), (uint32_t)(*out_eax));
-    param_1->f_0_1 = (uint8_t)0;
-    param_1->f_38 = 0;
-    param_1->f_a4 = 0;
-    param_1->f_70 = 0;
-    param_1->f_c70 = 0;
-    param_1->f_c74 = 0;
+    param_1->a_0[0].f_0_1 = (uint8_t)0;
+    param_1->a_0[0].f_38 = 0;
+    param_1->a_0[0].f_a4 = 0;
+    param_1->a_0[0].f_70 = 0;
+    param_1->a_0[0].f_c70 = 0;
+    param_1->a_0[0].f_c74 = 0;
     return;
 }
 

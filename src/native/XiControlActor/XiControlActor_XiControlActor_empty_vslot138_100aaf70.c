@@ -3,7 +3,7 @@
 #include "XiControlActor_XiControlActor_empty_vslot138_100aaf70.h"
 #include "XiControlActor_XiControlActor_empty_vslot137_shared_step_100aafb0.h"
 
-uintptr_t XiControlActor_XiControlActor_empty_vslot138(uint32_t param_1, struct o_100aaf70_v8 **param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiControlActor_XiControlActor_empty_vslot138(uint32_t param_1, struct o_100aaf50_1 **param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t reg_eax = in_eax;
     uint32_t reg_ebp = 0u;
@@ -18,7 +18,7 @@ uintptr_t XiControlActor_XiControlActor_empty_vslot138(uint32_t param_1, struct 
     uint32_t in_ebp = 0u;
     uintptr_t eax;
     uint32_t ebp;
-    struct o_100aaf70_v8 **edi;
+    struct o_100aaf50_1 **edi;
     uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
@@ -36,9 +36,9 @@ L_100aaf85:;
     {
         eax = 0u;
     }
-    reg_eax = (uintptr_t)((struct o_100aaf70_v8 *)eax);
+    reg_eax = (uintptr_t)((struct o_100aaf50_1 *)eax);
     *out_edx = edx;
-    t1 = XiControlActor_XiControlActor_empty_vslot137_shared_step((struct o_100aafb0_0 *)((struct o_100aaf70_v10 *)esi), (struct o_100aafb0_1 *)((struct o_100aaf70_v8 *)eax));
+    t1 = XiControlActor_XiControlActor_empty_vslot137_shared_step((struct o_100aafb0_0 *)((struct o_100aaf70_v10 *)esi), (struct o_100aafb0_1 *)((struct o_100aaf50_1 *)eax));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -58,4 +58,4 @@ L_100aaf85:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_XiControlActor_empty_vslot138(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiControlActor_XiControlActor_empty_vslot138((a0), (struct o_100aaf70_v8 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiControlActor_XiControlActor_empty_vslot138(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiControlActor_XiControlActor_empty_vslot138((a0), (struct o_100aaf50_1 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

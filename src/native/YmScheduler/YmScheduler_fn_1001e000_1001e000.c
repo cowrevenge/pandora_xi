@@ -9,24 +9,24 @@ uintptr_t YmScheduler_fn_1001e000(struct o_1001e000_0 *self, uint32_t in_edx, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct x_YkWndMyroomBankCtrlMove *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n21838 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    struct x_YkWndMyroomBankCtrlMove l_10;
+    struct o_n21838 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    struct o_1001d800_v145 *t3;
+    struct o_1000a820_v82 *t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -43,7 +43,7 @@ uintptr_t YmScheduler_fn_1001e000(struct o_1001e000_0 *self, uint32_t in_edx, ui
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = g_1047b970;
-        t3 = (CMoBpRes_wraps_FindByName((uintptr_t)(&l_10), (uintptr_t)self, &pnx_callee_eax, &reg_ecx, out_edx), ((struct o_1001d800_v145 *)pnx_callee_eax));
+        t3 = (CMoBpRes_wraps_FindByName((uintptr_t)(&l_10), (uintptr_t)self, &pnx_callee_eax, &reg_ecx, out_edx), ((struct o_1000a820_v82 *)pnx_callee_eax));
     }
     t4 = (*out_edx);
     if (t3 == 0)
@@ -55,16 +55,16 @@ uintptr_t YmScheduler_fn_1001e000(struct o_1001e000_0 *self, uint32_t in_edx, ui
     {
         eax = (uintptr_t)t3;
         edx = t4;
-        if (((struct o_1001d800_v145 *)eax)->f_4 != 0u)
+        if (((struct o_1000a820_v82 *)eax)->f_4 != 0)
         {
-            ecx = ((struct o_1001d800_v145 *)eax)->f_4;
-            ((struct o_1001d800_v145 *)eax)->f_4 = (uint32_t)(ecx - 1u);
+            ecx = ((struct o_1000a820_v82 *)eax)->f_4;
+            ((struct o_1000a820_v82 *)eax)->f_4 = (uint32_t)((uint32_t)ecx - 1u);
         }
-        if (((struct o_1001d800_v145 *)eax)->f_4 == 0u)
+        if (((struct o_1000a820_v82 *)eax)->f_4 == 0)
         {
-            *out_eax = (uintptr_t)((struct o_1001d800_v145 *)eax);
+            *out_eax = (uintptr_t)((struct o_1000a820_v82 *)eax);
             *out_edx = edx;
-            t5 = (XI_AT(-20) TexObj_Release((struct o_100399d0_0 *)((struct o_1001d800_v145 *)eax), &reg_ecx, out_edx));
+            t5 = (XI_AT(-20) TexObj_Release((struct o_100399d0_0 *)((struct o_1000a820_v82 *)eax), &reg_ecx, out_edx));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;

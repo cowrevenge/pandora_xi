@@ -3,7 +3,7 @@
 #include "YmGenerater_fn_10053860_10053860.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-uintptr_t YmGenerater_fn_10053860(struct o_10037ac0_1 *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YmGenerater_fn_10053860(struct o_10028850_v123 *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -40,4 +40,4 @@ L_1005387e:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_fn_10053860(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) YmGenerater_fn_10053860((struct o_10037ac0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define YmGenerater_fn_10053860(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) YmGenerater_fn_10053860((struct o_10028850_v123 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

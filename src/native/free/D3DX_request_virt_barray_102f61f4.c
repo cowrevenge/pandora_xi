@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f61f4 */
 #define XI_TYPED
 #include "D3DX_request_virt_barray_102f61f4.h"
-
-/* not converted yet: D3DX_alloc_small */
-#ifdef XI_JUDGE32
 #include "D3DX_alloc_small_102f5ed9.h"
-#ifdef XI_STACK
-#define D3DX_alloc_small(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_alloc_small)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define D3DX_alloc_small(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(D3DX_alloc_small)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t D3DX_alloc_small(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define D3DX_alloc_small(sp, ...) (D3DX_alloc_small)(__VA_ARGS__)
-#endif
+
 uintptr_t D3DX_request_virt_barray(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_102f61f4_5 *arg1, uintptr_t arg2, uint32_t arg3, struct o_102f5ed9_13 *in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102f61f4_14 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -37,7 +26,7 @@ uintptr_t D3DX_request_virt_barray(uint32_t pnx_entry, void *self, uint32_t arg4
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_102ed879_v159 *t1;
+    struct o_102f5fd5_t3 *t1;
     struct o_102f5ed9_13 *t2;
     uint32_t t3;
     struct o_102f61f4_v54 *t4;
@@ -120,7 +109,7 @@ uintptr_t D3DX_request_virt_barray(uint32_t pnx_entry, void *self, uint32_t arg4
         *out_eax = (uintptr_t)arg1->f_0;
         *out_edx = in_edx;
         t1 = arg1->f_0;
-        t2 = (struct o_102f5ed9_13 *)((struct o_102f5ed9_13 *)(XI_CALL_AT(-16, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1)));
+        t2 = (struct o_102f5ed9_13 *)XI_CALL_AT(-16, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
         t3 = (uint32_t)(*out_edx);
         eax = (uintptr_t)t2;
         edx = t3;
@@ -133,7 +122,7 @@ E_102f621c:;
         l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
         pnx_callee_eax = (uintptr_t)((struct o_102f5ed9_13 *)(*out_eax));
-        t4 = ((struct o_102f61f4_v54 *)D3DX_alloc_small(-32, 0x0u, ecx, (uintptr_t)arg1, (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), arg2, 0x78u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = ((struct o_102f61f4_v54 *)(XI_AT(-32) D3DX_alloc_small(0u, (struct x_XiDateTime *)ecx, (struct o_102f5ed9_2 *)arg1, (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), arg2, 0x78u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t5 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t4;
@@ -156,7 +145,6 @@ E_102f6225:;
     return (uintptr_t)((struct o_102f61f4_v56 *)eax);
 }
 
-#undef D3DX_alloc_small
 #undef l_10
 #undef l_4
 #undef l_8

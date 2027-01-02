@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t FsCSKLogic_initialUpdate(struct o_10190bb0_0 *self);
+uintptr_t FsCSKLogic_initialUpdate(struct o_10190bb0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsCSKLogic_initialUpdate(a0) FsCSKLogic_initialUpdate((struct o_10190bb0_0 *)(uintptr_t)(a0))
+#define FsCSKLogic_initialUpdate(a0) ((uint32_t)(uintptr_t)FsCSKLogic_initialUpdate((struct o_10190bb0_0 *)(uintptr_t)(a0)))
 #endif

@@ -4,19 +4,19 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-void CBasePin_NonDelegatingQueryInterface(uintptr_t arg1, struct o_10004eb0_0 *arg3, uint32_t in_df, struct o_1000be50_v51 **arg_0x4, struct o_10004eb0_0 *arg_0x8, struct o_10004eb0_0 *arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CBasePin_NonDelegatingQueryInterface(uintptr_t arg1, struct x_XiDateTime *arg3, uint32_t in_df, struct o_1000d400_0 **arg_0x4, struct x_XiDateTime *arg_0x8, struct x_XiDateTime *arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t af;
     uint32_t cf;
-    struct o_10004eb0_0 *eax;
+    struct x_XiDateTime *eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10004eb0_0 *t1;
+    struct x_XiDateTime *t1;
     uint32_t zf;
     t1 = arg_0x8;
     esi = (uintptr_t)t1;
@@ -113,4 +113,4 @@ L_10262632:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a3) CBasePin_NonDelegatingQueryInterface((uintptr_t)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (a2), (struct o_1000be50_v51 **)(uintptr_t)(a4), (struct o_10004eb0_0 *)(uintptr_t)(a5), (struct o_10004eb0_0 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CBasePin_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a3) CBasePin_NonDelegatingQueryInterface((uintptr_t)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (struct o_1000d400_0 **)(uintptr_t)(a4), (struct x_XiDateTime *)(uintptr_t)(a5), (struct x_XiDateTime *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

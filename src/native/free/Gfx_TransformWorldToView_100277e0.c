@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "Gfx_TransformWorldToView_100277e0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
+#include "KzObject_fn_10028140_10028140.h"
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "fn_10026e90_10026e90.h"
@@ -18,31 +19,19 @@
 extern uintptr_t KzObject_fn_10027d10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
 #define KzObject_fn_10027d10(sp, ...) (KzObject_fn_10027d10)(__VA_ARGS__)
 #endif
-/* not converted yet: KzObject_fn_10028140 */
-#ifdef XI_JUDGE32
-#include "KzObject_fn_10028140_10028140.h"
-#ifdef XI_STACK
-#define KzObject_fn_10028140(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(KzObject_fn_10028140)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define KzObject_fn_10028140(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(KzObject_fn_10028140)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t KzObject_fn_10028140(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define KzObject_fn_10028140(sp, ...) (KzObject_fn_10028140)(__VA_ARGS__)
-#endif
 void Gfx_TransformWorldToView(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (-128)))
 #define l_40 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
     struct o_10002760_0 l_80;
     struct o_10002760_0 l_40;
 #endif
@@ -82,11 +71,11 @@ void Gfx_TransformWorldToView(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, 
     l_8c.f_0 = 0x100u;
     *out_eax = (uintptr_t)(&l_80);
     *out_edx = t2;
-    t3 = KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)g_1045666c, 0x100u, (uintptr_t)(&l_80), 0u);
+    t3 = (uint32_t)KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)g_1045666c, 0x100u, (uintptr_t)(&l_80), 0u);
     t4 = (*out_edx);
     l_88.f_0 = (uintptr_t)(&l_40);
     l_8c.f_0 = 2u;
-    t5 = KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)g_1045666c, 2u, (uintptr_t)(&l_40), 0u);
+    t5 = (uint32_t)KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)g_1045666c, 2u, (uintptr_t)(&l_40), 0u);
     l_88.f_0 = (uintptr_t)(&l_40);
     *out_edx = (uintptr_t)(&l_40);
     ((uint32_t)KzObject_fn_10027d10(-140, (uintptr_t)(&l_80), (uintptr_t)(&l_40), reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_edx));
@@ -100,17 +89,17 @@ void Gfx_TransformWorldToView(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, 
     t9 = (*out_edx);
     l_88.f_0 = arg1;
     *out_edx = t9;
-    t10 = ((uint32_t)KzObject_fn_10028140(-140, (uintptr_t)(&l_80), arg1, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
+    t10 = (uint32_t)(XI_AT(-140) KzObject_fn_10028140((void *)(&l_80), arg1, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     t11 = (uint32_t)(*out_edx);
     *out_edx = t11;
-    t12 = (uint32_t)MathVector_Nop();
+    MathVector_Nop();
+    t12 = 0u;
     t13 = (uint32_t)(*out_edx);
     MathVector_Nop();
     return;
 }
 
 #undef KzObject_fn_10027d10
-#undef KzObject_fn_10028140
 #undef l_40
 #undef l_80
 #undef l_84

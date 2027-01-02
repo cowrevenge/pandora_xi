@@ -5,7 +5,7 @@
 uint32_t CMoSchedularTask_Interpret_inner_step_c(struct o_1005e570_0 *self, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t t1;
-    t1 = (uint32_t)((int16_t)((struct o_10010d10_0 *)arg_0x4)->f_6);
+    t1 = (uint32_t)((int16_t)((struct o_1005e200_0 *)arg_0x4)->a_0[0].f_6_2);
     arg_0x4 = t1;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)self->f_9c)));
     return 0u;

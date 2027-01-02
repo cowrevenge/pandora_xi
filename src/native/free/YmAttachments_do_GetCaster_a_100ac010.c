@@ -17,7 +17,7 @@ uintptr_t YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uintptr_t in_e
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_100013c0_v172 *t8;
+    struct o_10035f00_v12 *t8;
     uintptr_t t9;
     *out_edx = in_edx;
     t1 = (XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_c4[0]), (*out_edx), out_edx));
@@ -66,7 +66,7 @@ uintptr_t YmAttachments_do_GetCaster_a(struct o_100ac010_0 *self, uintptr_t in_e
                 *out_eax = (uintptr_t)self->f_0;
                 *out_edx = edx;
                 t8 = self->f_0;
-                t9 = XI_CALL_AT(-8, (uintptr_t)t8->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+                t9 = XI_CALL_AT(-8, (uintptr_t)t8->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;

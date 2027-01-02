@@ -4,7 +4,7 @@
 
 uint32_t CTkDrawMessageWindow_SetDrawMaxLine(struct o_10161b10_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
-    uint32_t eax = 0u;
+    uint32_t eax;
     uint32_t edx;
     int64_t q1;
     uint32_t t2;

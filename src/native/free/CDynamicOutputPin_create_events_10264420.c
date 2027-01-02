@@ -5,7 +5,7 @@
 #include "CDynamicOutputPin_WaitEvent_10264ba0.h"
 #include "CDynamicOutputPin_block_sync_10264480.h"
 
-uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_1 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fs_base, struct o_10264420_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -44,7 +44,7 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -68,7 +68,7 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -80,7 +80,7 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -90,7 +90,7 @@ uintptr_t CDynamicOutputPin_create_events(uint32_t pnx_entry, struct o_10264420_
         default:
             break;
     }
-    *out_ecx = (uintptr_t)self;
+    *out_ecx = self;
     *out_edx = in_edx;
     t1 = XI_CALL_AT(-8, (uintptr_t)g_103291b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
     t2 = (*out_ecx);
@@ -115,7 +115,7 @@ E_1026443f:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = (XI_AT(-16) CDynamicOutputPin_block_sync(0u, (uintptr_t)self, esi, reg_ebx, (uint32_t)(*out_edi), (uint32_t)edx, (*out_esi), (struct o_10010020_4 *)in_fs_base, reg_ebx, (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-16) CDynamicOutputPin_block_sync(0u, self, esi, reg_ebx, (*out_edi), (uint32_t)edx, (*out_esi), (struct o_10005a40_v6732 *)in_fs_base, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
@@ -157,4 +157,4 @@ E_10264459:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_create_events(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) CDynamicOutputPin_create_events(((a0) == 0x10264438u ? 1u : (a0) == 0x1026443fu ? 2u : (a0) == 0x1026444eu ? 3u : (a0) == 0x10264459u ? 4u : 0u), (struct o_10264420_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10264420_1 *)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define CDynamicOutputPin_create_events(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) CDynamicOutputPin_create_events(((a0) == 0x10264438u ? 1u : (a0) == 0x1026443fu ? 2u : (a0) == 0x1026444eu ? 3u : (a0) == 0x10264459u ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

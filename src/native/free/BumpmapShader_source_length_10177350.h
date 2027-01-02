@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df);
+uintptr_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define BumpmapShader_source_length(a0, a1) BumpmapShader_source_length((struct o_10177350_0 *)(uintptr_t)(a0), (a1))
+#define BumpmapShader_source_length(a0, a1) ((uint32_t)(uintptr_t)BumpmapShader_source_length((struct o_10177350_0 *)(uintptr_t)(a0), (a1)))
 #endif

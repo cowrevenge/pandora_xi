@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_cropzeros_1031803c_1031803c.h"
 
-uintptr_t free_cropzeros_1031803c(uintptr_t self, struct o_10064440_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t free_cropzeros_1031803c(uintptr_t self, struct o_10067de0_1 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -32,13 +32,13 @@ L_1031804c:;
     ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10004f10_v370 *)eax)[1].f_0;
     eax = (uintptr_t)((((struct o_10004f10_v370 *)eax) + (1)));
 L_10318058:;
-    if (((struct o_1010c590_v74 *)eax)->f_0 == 0u)
+    if (((struct o_10108b50_v680 *)eax)->f_0 == 0u)
     {
-        eax = (uintptr_t)(&((struct o_1010c590_v74 *)eax)->p_1);
+        eax = (uintptr_t)(&((struct o_10108b50_v680 *)eax)->p_1);
         goto L_10318089;
     }
-    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_1010c590_v74 *)eax)->f_0;
-    eax = (uintptr_t)(&((struct o_1010c590_v74 *)eax)->p_1);
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10108b50_v680 *)eax)->f_0;
+    eax = (uintptr_t)(&((struct o_10108b50_v680 *)eax)->p_1);
 L_1031805f:;
     if (((struct o_1031803c_v21 *)eax)->f_0 == 0u)
     {
@@ -86,4 +86,4 @@ L_10318089:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_cropzeros_1031803c(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_cropzeros_1031803c((uintptr_t)(uintptr_t)(a0), (struct o_10064440_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define free_cropzeros_1031803c(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_cropzeros_1031803c((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

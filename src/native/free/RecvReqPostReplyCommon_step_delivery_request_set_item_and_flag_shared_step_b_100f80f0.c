@@ -76,7 +76,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
         ecx = 7u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
@@ -85,7 +85,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
         ecx = 6u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+            *((uintptr_t *)edi) = *((uintptr_t *)esi);
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -101,7 +101,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_s
         ecx = 7u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }

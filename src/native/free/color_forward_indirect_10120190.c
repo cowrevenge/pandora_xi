@@ -7,7 +7,7 @@ void color_forward_indirect(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_
 {
     XI_ENTER
     *out_ecx = (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0));
-    (XI_AT(0) menu_shape_sheets_destroy_all_wrapper((struct o_101201f0_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uint32_t)(*out_edx), out_edx));
+    (XI_AT(0) menu_shape_sheets_destroy_all_wrapper((struct o_101201a0_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), (uint32_t)(*out_edx), out_edx));
     return;
     return;
 }

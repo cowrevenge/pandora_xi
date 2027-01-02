@@ -20,30 +20,30 @@ void menu_bluinven_fn_101fdc20(struct o_101fdc20_0 *self, uint32_t arg1, uint32_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     uint32_t l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg1;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg1;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -85,24 +85,24 @@ L_101fdc64:;
             l_8 = (uint32_t)(arg1 + 0x1fu);
             l_c.f_0 = 0xefu;
             l_10.f_0 = (uintptr_t)(&g_1036fef0);
-            l_14.f_0 = (uintptr_t)(&a_4);
+            l_14.f_0 = (uintptr_t)(&arg_at_4);
             {
                 l_c.f_0 = 0xefu;
                 l_8 = (uint32_t)(arg1 + 0x1fu);
                 l_4.f_0 = in_esi;
                 pnx_callee_eax = reg_eax;
-                ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&a_4), (uintptr_t)(&g_1036fef0), reg_ebp, reg_edx, reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &reg_edx, &pnx_callee_esi, (uintptr_t)(&a_4), (uintptr_t)(&g_1036fef0)));
+                ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&arg_at_4), (uintptr_t)(&g_1036fef0), reg_ebp, reg_edx, reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &reg_edx, &pnx_callee_esi, (uintptr_t)(&arg_at_4), (uintptr_t)(&g_1036fef0)));
             }
             l_18.f_0 = 0x20808080u;
             l_1c.f_0 = 0u;
-            l_20.f_0 = (uintptr_t)(&a_4);
+            l_20.f_0 = (uintptr_t)(&arg_at_4);
             t3 = ((arg3 * 0x18u) + ((uint32_t)((int16_t)self->f_2e))) + 5u;
             l_24.f_0 = t3;
             t4 = ((arg2 * 0x18u) + ((uint32_t)((int16_t)self->f_2c))) + 5u;
             l_28.f_0 = t4;
             {
                 pnx_callee_eax = reg_eax;
-                ((XI_AT(-44) mojishadow(t4, t3, (uintptr_t)(&a_4), 0u, 0x20808080u, &pnx_callee_eax, out_ecx, &reg_edx)), (uint32_t)pnx_callee_eax);
+                ((XI_AT(-44) mojishadow(t4, t3, (uintptr_t)(&arg_at_4), 0u, 0x20808080u, &pnx_callee_eax, out_ecx, &reg_edx)), pnx_callee_eax);
             }
         }
     }
@@ -110,7 +110,7 @@ L_101fdc64:;
 }
 
 #undef fn_10312031
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

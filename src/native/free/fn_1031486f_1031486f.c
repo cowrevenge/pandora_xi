@@ -32,7 +32,7 @@ uint32_t fn_1031486f(void *self, uintptr_t arg1)
     t1 = ((uint32_t)free_isctype_10315180(-12, 0x0u, (uintptr_t)self, 0x157u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg1));
     return t1;
 L_10314889:;
-    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x157u;
+    return ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x157u;
     return 0u;
 }
 

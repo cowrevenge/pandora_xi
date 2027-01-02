@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b0f0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "KzMotionQueList_KzMotionQueList_GetPrev_1001b0f0.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
@@ -16,7 +17,7 @@ void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct o_1001b0
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1001b0f0_v14 *t1;
+    struct o_1001ad00_v333 *t1;
     struct o_100141c0_0 *t2;
     struct o_1001b0f0_1 *t3;
     uintptr_t t4;
@@ -24,28 +25,28 @@ void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct o_1001b0
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_100141c0_0 *)(*out_eax));
+            eax = (*out_eax);
             self = ((struct o_1001b0f0_1 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_1001b0fc;
         case 2:
-            eax = (uintptr_t)((struct o_100141c0_0 *)(*out_eax));
+            eax = (*out_eax);
             self = ((struct o_1001b0f0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_1001b10f;
         case 3:
-            eax = (uintptr_t)((struct o_100141c0_0 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1001b0f0_1 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_1001b119;
         case 4:
-            eax = (uintptr_t)((struct o_100141c0_0 *)(*out_eax));
+            eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1001b0f0_1 *)(*out_ecx));
             edx = (*out_edx);
             in_esi = l_4.f_0;
@@ -54,14 +55,14 @@ void KzMotionQueList_KzMotionQueList_GetPrev(uint32_t pnx_entry, struct o_1001b0
         default:
             break;
     }
-    if ((uintptr_t)arg1 != (uintptr_t)self->a_0[1])
+    if ((uintptr_t)arg1 != *(uintptr_t *)((unsigned char *)self + XI_BY(0x4, 0x8)))
     {
-        eax = (uintptr_t)self->a_0[1];
+        eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x4, 0x8));
         goto L_1001b10f;
     }
 E_1001b0fc:;
     t1 = arg1->f_4;
-    self->a_0[1] = t1;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x4, 0x8)) = (uintptr_t)t1;
     XI_CALL_AT(-4, (uintptr_t)arg1->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return;
@@ -71,7 +72,7 @@ E_1001b10f:;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t2 = (KzMotionQueList_read_members_for_GetPrev((struct o_1001b140_0 *)self, (uintptr_t)arg1, &pnx_callee_eax), ((struct o_100141c0_0 *)pnx_callee_eax));
+        t2 = (KzMotionQueList_read_members_for_GetPrev((struct o_1001b1a0_0 *)self, (uintptr_t)arg1, &pnx_callee_eax), ((struct o_100141c0_0 *)pnx_callee_eax));
     }
     t3 = ((struct o_1001b0f0_1 *)(*out_ecx));
     t4 = (*out_edx);
@@ -85,7 +86,7 @@ E_1001b10f:;
     eax = (uintptr_t)t2;
 E_1001b119:;
     t5 = (uintptr_t)arg1->f_4;
-    ((struct o_1001b0f0_v31 *)eax)->f_4 = t5;
+    ((struct o_1001af60_v5 *)eax)->f_4 = t5;
     XI_CALL_AT(-4, (uintptr_t)arg1->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return;

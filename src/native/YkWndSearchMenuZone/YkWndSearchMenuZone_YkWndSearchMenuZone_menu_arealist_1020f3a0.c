@@ -5,33 +5,11 @@
 #include "FFWCaClrQueryZone_10107b40.h"
 #include "YkWndList_SetLine_101f6700.h"
 #include "YkWndSearchList_InitInfo_1020a600.h"
+#include "YkWndSearchMenuZone_CloseZone_1020eed0.h"
+#include "YkWndSearchMenuZone_menu_arealist_step_SetItem_1020f290.h"
 #include "get_font_by_index_101c8c30.h"
 
-/* not converted yet: YkWndSearchMenuZone_CloseZone */
-#ifdef XI_JUDGE32
-#include "YkWndSearchMenuZone_CloseZone_1020eed0.h"
-#ifdef XI_STACK
-#define YkWndSearchMenuZone_CloseZone(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchMenuZone_CloseZone)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define YkWndSearchMenuZone_CloseZone(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchMenuZone_CloseZone)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t YkWndSearchMenuZone_CloseZone(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndSearchMenuZone_CloseZone(sp, ...) (YkWndSearchMenuZone_CloseZone)(__VA_ARGS__)
-#endif
-/* not converted yet: YkWndSearchMenuZone_menu_arealist_step_SetItem */
-#ifdef XI_JUDGE32
-#include "YkWndSearchMenuZone_menu_arealist_step_SetItem_1020f290.h"
-#ifdef XI_STACK
-#define YkWndSearchMenuZone_menu_arealist_step_SetItem(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) (YkWndSearchMenuZone_menu_arealist_step_SetItem)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#else
-#define YkWndSearchMenuZone_menu_arealist_step_SetItem(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) (YkWndSearchMenuZone_menu_arealist_step_SetItem)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#endif
-#else
-extern void YkWndSearchMenuZone_menu_arealist_step_SetItem(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndSearchMenuZone_menu_arealist_step_SetItem(sp, ...) (YkWndSearchMenuZone_menu_arealist_step_SetItem)(__VA_ARGS__)
-#endif
-void YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(uint32_t pnx_entry, struct o_1020f3a0_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, struct o_1020f3a0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(uint32_t pnx_entry, struct o_1020f3a0_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, struct o_1020f3a0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -52,7 +30,7 @@ void YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(uint32_t pnx_entry, s
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_10095900_v517 **t11;
+    struct o_10083430_v363 **t11;
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
@@ -136,11 +114,11 @@ E_1020f3b8:;
 E_1020f3d1:;
     self->f_6c = (uint8_t)4u;
     *out_eax = eax;
-    t8 = YkWndSearchMenuZone_CloseZone(-8, (uintptr_t)self, edx, (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    t8 = (XI_AT(-8) YkWndSearchMenuZone_CloseZone((struct o_1020eed0_0 *)self, edx, (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_10095900_v517 **)pnx_callee_eax));
+    t11 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_10083430_v363 **)pnx_callee_eax));
     t12 = (*out_edx);
     t13 = (*t11)->f_12c;
     self->f_68 = t13;
@@ -153,7 +131,7 @@ E_1020f3d1:;
     self->f_26 = (uint16_t)0x10u;
     {
         pnx_callee_eax = (*out_eax);
-        t16 = (YkWndSearchMenuZone_menu_arealist_step_SetItem(-8, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, t15, (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t16 = ((XI_AT(-8) YkWndSearchMenuZone_menu_arealist_step_SetItem(0u, (struct o_1020f290_1 *)self, reg_ebp, reg_ebx, reg_edi, t15, (*out_esi), reg_ebp, reg_ebx, reg_edi, (struct o_1020f290_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t17 = (*out_edx);
     {
@@ -164,9 +142,7 @@ E_1020f3d1:;
     return;
 }
 
-#undef YkWndSearchMenuZone_CloseZone
-#undef YkWndSearchMenuZone_menu_arealist_step_SetItem
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a12) YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(((a0) == 0x1020f3b8u ? 1u : (a0) == 0x1020f3c0u ? 2u : (a0) == 0x1020f3d1u ? 3u : 0u), (struct o_1020f3a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (struct o_1020f3a0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a12) YkWndSearchMenuZone_YkWndSearchMenuZone_menu_arealist(((a0) == 0x1020f3b8u ? 1u : (a0) == 0x1020f3c0u ? 2u : (a0) == 0x1020f3d1u ? 3u : 0u), (struct o_1020f3a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (struct o_1020f3a0_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

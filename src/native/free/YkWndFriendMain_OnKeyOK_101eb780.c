@@ -2,35 +2,18 @@
 #define XI_TYPED
 #include "YkWndFriendMain_OnKeyOK_101eb780.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-
-/* not converted yet: YkWndFriendMenuMess_fn_101eacf0 */
-#ifdef XI_JUDGE32
-#include "YkWndFriendMenuMess_fn_101eacf0_101eacf0.h"
-#define YkWndFriendMenuMess_fn_101eacf0(a0, a1, a2) (YkWndFriendMenuMess_fn_101eacf0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndFriendMenuMess_fn_101eacf0(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndFriendMain_YkWndFriendMain_rebuild_rows */
-#ifdef XI_JUDGE32
 #include "YkWndFriendMain_YkWndFriendMain_rebuild_rows_101eb0d0.h"
-#ifdef XI_STACK
-#define YkWndFriendMain_YkWndFriendMain_rebuild_rows(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) (YkWndFriendMain_YkWndFriendMain_rebuild_rows)((a0), (struct YkWndFriendMain *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#else
-#define YkWndFriendMain_YkWndFriendMain_rebuild_rows(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) (YkWndFriendMain_YkWndFriendMain_rebuild_rows)((a0), (struct YkWndFriendMain *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#endif
-#else
-extern void YkWndFriendMain_YkWndFriendMain_rebuild_rows(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndFriendMain_YkWndFriendMain_rebuild_rows(sp, ...) (YkWndFriendMain_YkWndFriendMain_rebuild_rows)(__VA_ARGS__)
-#endif
+#include "YkWndFriendMenuMess_fn_101eacf0_101eacf0.h"
+
 uint32_t YkWndFriendMain_OnKeyOK(uint32_t pnx_entry, struct o_101eb780_1 *self, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, struct o_101eb780_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -58,31 +41,31 @@ uint32_t YkWndFriendMain_OnKeyOK(uint32_t pnx_entry, struct o_101eb780_1 *self, 
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101eb78c;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101eb792;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101eb797;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101eb7c1;
         default:
             break;
@@ -90,7 +73,7 @@ uint32_t YkWndFriendMain_OnKeyOK(uint32_t pnx_entry, struct o_101eb780_1 *self, 
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (YkWndFriendMenuMess_fn_101eacf0((uintptr_t)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t1 = (YkWndFriendMenuMess_fn_101eacf0((struct o_101eacf0_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -114,7 +97,7 @@ E_101eb792:;
         goto L_101eb7c1;
     }
 E_101eb797:;
-    t4 = ((struct o_1007b710_v97 *)eax)->f_2;
+    t4 = ((struct o_10023bd0_v525 *)eax)->f_2;
     self->a_a4[(int32_t)((uint32_t)((int16_t)t4))] = (uint8_t)(self->a_a4[(int32_t)((uint32_t)((int16_t)t4))] == 0u);
     t5 = ((uint32_t)edx & 0xffffff00u) | self->f_58;
     *out_eax = (uintptr_t)(&self->a_a4[(int32_t)((uint32_t)((int16_t)t4))]);
@@ -122,7 +105,7 @@ E_101eb797:;
     {
         l_8.f_0 = t5;
         pnx_callee_eax = (*out_eax);
-        t6 = (YkWndFriendMain_YkWndFriendMain_rebuild_rows(-12, 0x0u, (uintptr_t)self, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t6 = ((XI_AT(-12) YkWndFriendMain_YkWndFriendMain_rebuild_rows(0u, (struct o_101eb0d0_1 *)self, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (struct o_101eb0d0_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t7 = (*out_edx);
     *out_esi = in_esi;
@@ -142,8 +125,6 @@ E_101eb7c1:;
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 }
 
-#undef YkWndFriendMenuMess_fn_101eacf0
-#undef YkWndFriendMain_YkWndFriendMain_rebuild_rows
 #undef l_4
 #undef l_8
 

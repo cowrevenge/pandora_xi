@@ -79,7 +79,7 @@ uintptr_t YkWndImage_CalcLimit(struct o_101edee0_0 *self, uintptr_t in_eax, uint
         }
     }
     d9 = xi_fr(pnx_fcw, ((double)self->f_c4) * ((double)self->f_68_4));
-    self->f_58_4 = (float)((float)d9);
+    self->a_0_148[0].f_58_4 = (float)((float)d9);
     t10 = (uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4));
     d11 = xi_fr(pnx_fcw, ((double)self->f_bc) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t10)) * xi_fr(pnx_fcw, ((double)g_1032961c) / d9)) * ((double)g_10329a08)));
     d12 = xi_fr(pnx_fcw, ((double)g_1032961c) / d9);

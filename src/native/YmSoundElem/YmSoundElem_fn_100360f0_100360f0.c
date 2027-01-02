@@ -27,12 +27,12 @@ uintptr_t YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx
     uintptr_t t4;
     uintptr_t t5;
     d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_103516fc) * ((double)g_103516f8)) * ((double)arg_0x4)) * ((double)g_1032a34c)));
-    if (g_104638f5.f_0 == 0u)
+    if (g_104638f5 == 0u)
     {
         loc_4_f = d1;
         goto L_1003616b;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | g_104638f5.f_0;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | g_104638f5;
     loc_4_f = d1;
     d2 = (double)arg_0x4;
     if (!(d2 <= ((double)g_103295d8)))
@@ -49,7 +49,7 @@ uintptr_t YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx
         pnx_callee_eax = reg_eax;
         (SqsSeStop((uintptr_t)g_10463920, g_1046391c, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
     return reg_eax;
 L_1003614a:;
     *out_ecx = (uintptr_t)self;
@@ -60,7 +60,7 @@ L_1003614a:;
     t5 = (*out_edx);
     SqsSeVolumeDirect((uintptr_t)g_10463920, t3, 0u, reg_eax, &pnx_callee_eax);
 L_10036164:;
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
 L_1003616b:;
     return reg_eax;
 }

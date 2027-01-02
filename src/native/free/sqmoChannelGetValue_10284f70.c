@@ -14,23 +14,23 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-struct o_1027d130_8 *sqmoChannelGetValue(uint32_t pnx_entry, void *self, struct o_10056ef0_0 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_10003710_t3 *sqmoChannelGetValue(uint32_t pnx_entry, void *self, struct o_10056ef0_0 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_1027d130_8 *t3;
+    struct o_10003710_t3 *t3;
     switch (pnx_entry)
     {
         case 1:
@@ -73,7 +73,7 @@ E_10284f7c:;
 L_10284fa2:;
 E_10284fa2:;
     *out_eax = eax;
-    t3 = (struct o_1027d130_8 *)((struct o_1027d130_8 *)(XI_CALL_AT(-4, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2)));
+    t3 = (struct o_10003710_t3 *)XI_CALL_AT(-4, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)arg2, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
     *out_esi = in_esi;
     return t3;
 }

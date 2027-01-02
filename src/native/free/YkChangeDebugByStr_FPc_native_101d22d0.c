@@ -219,7 +219,7 @@ void YkChangeDebugByStr_FPc_native(uint32_t param_1, uintptr_t *out_eax, uintptr
 L_101d2981:;
     *out_eax = eax;
     *out_edx = edx;
-    t187 = CTsZoneMap_Render_shared_step(loc_c, loc_8);
+    t187 = (uint32_t)CTsZoneMap_Render_shared_step(loc_c, loc_8);
     t188 = (uint32_t)(*out_edx);
     eax = t187;
     edx = t188;

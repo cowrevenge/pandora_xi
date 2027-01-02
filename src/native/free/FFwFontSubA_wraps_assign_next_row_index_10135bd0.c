@@ -1,31 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135bd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10135bd0 */
+#define XI_TYPED
 #include "FFwFontSubA_wraps_assign_next_row_index_10135bd0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "YmSePlayWindowSelect_10037e90.h"
 
-void FFwFontSubA_wraps_assign_next_row_index(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FFwFontSubA_wraps_assign_next_row_index(struct o_10135ba0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t reg_esi = 0u;
+    XI_ENTER
+    uintptr_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) != 2u) goto L_10135bf7;
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu), (uint32_t)(1u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u)) + 8u));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10663740u));
-    t2 = (XI_GLOBAL(uint32_t, 0x10663740u));
-    t3 = CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t1, 0u, in_edx, out_edx);
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (self->a_0[0].f_1c_4 != 2u)
+    {
+        goto L_10135bf7;
+    }
+    self->a_0[0].f_1c_4 = 1u;
+    t1 = ((struct o_10130a80_v322 *)g_10663740)->f_8;
+    *out_eax = g_10663740;
+    t2 = g_10663740;
+    t3 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, in_edx, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;
-    *out_eax = YmSePlayWindowSelect(XI_CAST(unsigned char *, t4), t5, reg_esi, (pnx_sp0_src - 0x0u), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    *out_eax = (XI_AT(0) YmSePlayWindowSelect((void **)t4, t5, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
     return;
-L_10135bf7: ;
+L_10135bf7:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFwFontSubA_wraps_assign_next_row_index(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FFwFontSubA_wraps_assign_next_row_index((struct o_10135ba0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "char_is_vowel_10235dd0.h"
 
-uintptr_t char_is_vowel(uintptr_t arg1)
+uint32_t char_is_vowel(uintptr_t arg1)
 {
     if (((uint8_t)arg1) == 0x61u)
     {
@@ -31,4 +31,4 @@ L_10235dee:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define char_is_vowel(a0) ((uint32_t)(uintptr_t)char_is_vowel((uintptr_t)(uintptr_t)(a0)))
+#define char_is_vowel(a0) char_is_vowel((uintptr_t)(uintptr_t)(a0))

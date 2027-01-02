@@ -1,65 +1,89 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a5a00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a5a00 */
+#define XI_TYPED
 #include "FsMacroEditMenu_OnDrawCalc_101a5a00.h"
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 #include "CTkMouse_IsLockedByMenu_101262e0.h"
 
-uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FsMacroEditMenu_OnDrawCalc(struct o_101a5a00_0 *self, uint32_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
-    uint32_t t25;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-    if ((uint8_t)arg1 == 0u)
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t23;
+    uintptr_t t24;
+    uintptr_t t25;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
+    if (((uint8_t)arg1) == 0u)
     {
-        eax = (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) & 0xffffff00u) | (uint8_t)arg1;
+        eax = ((uint32_t)self->f_8 & 0xffffff00u) | ((uint8_t)arg1);
         edx = in_edx;
     }
     else
     {
-        eax = (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) & 0xffffff00u) | (uint8_t)arg1;
-        edi = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) + 0x4cu));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)(0x89u));
-        xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu));
+        eax = ((uint32_t)self->f_8 & 0xffffff00u) | ((uint8_t)arg1);
+        edi = (uint32_t)((int16_t)((struct o_100c3160_0 *)self->f_8)->f_4c);
+        l_14.f_0 = 0xffffffffu;
+        l_18.f_0 = 1u;
+        l_1c.f_0 = 0x89u;
+        l_20.f_0 = 0x3eu;
         *out_edx = in_edx;
-        { xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu)); xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(xi_ld32(pnx_sp0 + (-8)))); t1 = CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), (pnx_sp0_src - 0x24u), 0x89u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx); }
+        {
+            l_20.f_0 = 0x3eu;
+            l_10.f_0 = in_edi;
+            l_c.f_0 = in_esi;
+            l_8.f_0 = l_8.f_0;
+            t1 = (XI_AT(-36) CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), 0x89u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        }
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        if ((uint8_t)t1 == 0u)
+        if (((uint8_t)t1) == 0u)
         {
             eax = t1;
             ecx = t2;
@@ -69,37 +93,43 @@ uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t
         {
             eax = t1;
             edx = t3;
-            if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) != 0u)
+            if (self->f_1c != 0u)
             {
-                eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
-                xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
-                xi_st32(pnx_sp0 + (-24), (uint32_t)(6u));
-                *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-                t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-                pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t4 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 2u, 6u, 0u);
+                eax = ((uint32_t)eax & 0xffffff00u) | self->f_1c;
+                l_14.f_0 = 0u;
+                l_18.f_0 = 6u;
+                *out_edx = self->f_0;
+                t4 = self->f_0;
+                XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t4 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)6u, (uintptr_t)0u);
                 t5 = (*out_edx);
                 edx = t5;
             }
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
-            xi_st32(pnx_sp0 + (-24), (uint32_t)(5u));
-            *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+            l_14.f_0 = 1u;
+            l_18.f_0 = 5u;
+            *out_eax = self->f_0;
             *out_edx = edx;
-            t6 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-            t7 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t6 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 2u, 5u, 1u);
+            t6 = self->f_0;
+            t7 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t6 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)1u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             eax = t7;
             ecx = t8;
             edx = t9;
         }
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)(0x8au));
-        xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu));
+        l_14.f_0 = 0xffffffffu;
+        l_18.f_0 = 1u;
+        l_1c.f_0 = 0x8au;
+        l_20.f_0 = 0x3eu;
         *out_edx = edx;
-        { xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu)); xi_st32(pnx_sp0 + (-16), (uint32_t)(xi_ld32(pnx_sp0 + (-16)))); xi_st32(pnx_sp0 + (-12), (uint32_t)(xi_ld32(pnx_sp0 + (-12)))); xi_st32(pnx_sp0 + (-8), (uint32_t)(xi_ld32(pnx_sp0 + (-8)))); t10 = CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), (pnx_sp0_src - 0x24u), 0x8au, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx); }
+        {
+            l_20.f_0 = 0x3eu;
+            l_10.f_0 = l_10.f_0;
+            l_c.f_0 = l_c.f_0;
+            l_8.f_0 = l_8.f_0;
+            t10 = (XI_AT(-36) CTkInputCtrl_fn_10123a70(1u, eax, reg_ebx, (*out_edx), 0x8au, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+        }
         t11 = (*out_edx);
-        if ((uint8_t)t10 == 0u)
+        if (((uint8_t)t10) == 0u)
         {
             eax = t10;
             edx = t11;
@@ -108,31 +138,34 @@ uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t
         {
             eax = t10;
             edx = t11;
-            if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) != 0u)
+            if (self->f_1c != 0u)
             {
-                eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
-                xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
-                xi_st32(pnx_sp0 + (-24), (uint32_t)(6u));
-                *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-                t12 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-                pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t12 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 2u, 6u, 0u);
+                eax = ((uint32_t)eax & 0xffffff00u) | self->f_1c;
+                l_14.f_0 = 0u;
+                l_18.f_0 = 6u;
+                *out_edx = self->f_0;
+                t12 = self->f_0;
+                XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t12 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)6u, (uintptr_t)0u);
                 t13 = (*out_edx);
                 edx = t13;
             }
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
-            xi_st32(pnx_sp0 + (-24), (uint32_t)(5u));
-            *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+            l_14.f_0 = 2u;
+            l_18.f_0 = 5u;
+            *out_eax = self->f_0;
             *out_edx = edx;
-            t14 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-            t15 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t14 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 2u, 5u, 2u);
+            t14 = self->f_0;
+            t15 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t14 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)2u);
             t16 = (*out_edx);
             eax = t15;
             edx = t16;
         }
         *out_edx = edx;
-        { pnx_callee_eax = eax; t17 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_edx), pnx_callee_eax); }
+        {
+            pnx_callee_eax = eax;
+            t17 = (CTkMouse_IsLockedByMenu((struct o_101252c0_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+        }
         t18 = (*out_edx);
-        if ((uint8_t)t17 == 0u)
+        if (((uint8_t)t17) == 0u)
         {
             eax = t17;
             edx = t18;
@@ -141,33 +174,33 @@ uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t
         {
             eax = t17;
             edx = t18;
-            if ((int32_t)edi >= 4)
+            if (((int32_t)edi) >= 4)
             {
-                if ((int32_t)edi <= 9)
+                if (((int32_t)edi) <= 9)
                 {
-                    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-                    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-                    if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) != 0u)
+                    l_8.f_0 = 0u;
+                    l_4.f_0 = 0u;
+                    if ((*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)) != 0)
                     {
-                        eax = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
-                        t19 = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
-                        xi_st32(pnx_sp0 + (-8), (uint32_t)(t19));
-                        t20 = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
-                        xi_st32(pnx_sp0 + (-4), (uint32_t)(t20));
+                        eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
+                        t19 = ((struct o_100016c0_v725 *)eax)->f_4;
+                        l_8.f_0 = t19;
+                        t20 = ((struct o_100016c0_v725 *)eax)->f_8;
+                        l_4.f_0 = t20;
                         edx = t20;
                     }
-                    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627bcu)) + 8u)) == 0u)
+                    if (g_106627bc->f_8 == 0u)
                     {
-                        eax = (XI_GLOBAL(uint32_t, 0x106627bcu));
+                        eax = (uintptr_t)g_106627bc;
                     }
                     else
                     {
-                        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627bcu)) + 8u));
-                        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
-                        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
-                        t21 = CTkMenuCtrlData_IsOnWindow(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)));
+                        ecx = g_106627bc->f_8;
+                        l_14.f_0 = (uintptr_t)(&l_8);
+                        *out_edx = (uintptr_t)(&l_8);
+                        t21 = CTkMenuCtrlData_IsOnWindow((struct o_10118c10_0 *)ecx, (struct o_10056160_v50 *)(&l_8));
                         t22 = (*out_edx);
-                        if ((uint8_t)t21 == 0u)
+                        if (((uint8_t)t21) == 0u)
                         {
                             eax = t21;
                             edx = t22;
@@ -175,12 +208,12 @@ uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t
                         else
                         {
                             edx = t22;
-                            xi_st32(pnx_sp0 + (-20), (uint32_t)(edi));
-                            xi_st32(pnx_sp0 + (-24), (uint32_t)(8u));
-                            *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+                            l_14.f_0 = edi;
+                            l_18.f_0 = 8u;
+                            *out_eax = self->f_0;
                             *out_edx = edx;
-                            t23 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-                            t24 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t23 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 2u, 8u, edi);
+                            t23 = self->f_0;
+                            t24 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t23 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)8u, (uintptr_t)edi);
                             t25 = (*out_edx);
                             eax = t24;
                             edx = t25;
@@ -193,3 +226,15 @@ uint32_t FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t
     *out_edx = edx;
     return eax;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroEditMenu_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) FsMacroEditMenu_OnDrawCalc((struct o_101a5a00_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

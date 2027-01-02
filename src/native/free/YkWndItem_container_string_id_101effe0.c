@@ -4,7 +4,7 @@
 
 void YkWndItem_container_string_id(uintptr_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = g_103820b0[(int32_t)((uint32_t)param_1)];
+    *out_eax = (uintptr_t)g_103820b0[(int32_t)((uint32_t)param_1)];
     return;
 }
 

@@ -2,7 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t Acter_GetMaskedFlagByte_wrapper_b(uintptr_t eax);
-#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Acter_GetMaskedFlagByte_wrapper_b(a0) Acter_GetMaskedFlagByte_wrapper_b((uintptr_t)(uintptr_t)(a0))
-#endif
+uint32_t Acter_GetMaskedFlagByte_wrapper_b(uint32_t eax);

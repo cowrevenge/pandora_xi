@@ -6,7 +6,7 @@
 #include "StatusMeritPointsMenuSubA_do_GetCurPos_1014a3a0.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-uint32_t menu_levmeri2_OnCalc(struct o_1014a3f0_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t menu_levmeri2_OnCalc(struct o_10146340_v564 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -42,7 +42,7 @@ uint32_t menu_levmeri2_OnCalc(struct o_1014a3f0_0 *self, uint32_t arg1, uint32_t
         edx = t2;
         esi = t1;
         t3 = g_106636a0;
-        ((struct o_10142170_v36 *)t3)->f_2a_2 = (uint16_t)0xcu;
+        ((struct o_10142170_v36 *)t3)->f_2a = (uint16_t)0xcu;
         if (((int32_t)esi) <= 0)
         {
             eax = t3;
@@ -84,4 +84,4 @@ uint32_t menu_levmeri2_OnCalc(struct o_1014a3f0_0 *self, uint32_t arg1, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_levmeri2_OnCalc(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_levmeri2_OnCalc((struct o_1014a3f0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define menu_levmeri2_OnCalc(a0, a1, a2, a3, a4, a5) (XI_SP(a3) menu_levmeri2_OnCalc((struct o_10146340_v564 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

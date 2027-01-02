@@ -30,13 +30,21 @@ for e in es:                                                     # a method's ob
             m=re.match(r'^struct (\w+) ?\*$',ty)
             if m and not pn.startswith(('pnx_','out_')): C.CLSP.append((m.group(1),e,pn))
 BAN={}
-LASTW={}
+RAWS={}                                              # RAWS: the units with places by offset, and what kept them from a field's name
+LASTW={}; LEVR={}
 WHY={}                                                       # the reasons of every round: a later round only sees what is left
 def write_all():
     global live,no,out,why,GE
     Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PL.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
-    def one(e):
-        if e in Gn.BLAME: raise No('seen in two ways that do not agree')
+    def one(e,raw=0):
+        if e in RAWS and not raw: raw=LEVR.get(e,1)
+        Gn.RAWM[0]=raw
+        if raw: LEVR[e]=raw
+        try: return one_(e)
+        finally: Gn.RAWM[0]=0
+    RAWS.clear()
+    def one_(e):
+        if e in Gn.BLAME and not Gn.RAWM[0]: raise No('seen in two ways that do not agree')
         if any(C.isout(UN[e],i) and '*'+pn not in UN[e].track for i,(pn,_t) in enumerate(UN[e].params)): raise No('an out cell it hands on')
         g=Gn.Gen(UN[e]); b=g.body()
         if re.search(r'(?:[(,=!&|] ?|return )\?(?=[ ,;)])',b if isinstance(b,str) else '\n'.join(map(str,b))): raise No('an address the text only compares')
@@ -45,6 +53,7 @@ def write_all():
     for tour in range(6):                                        # what the writing itself shows about two views goes into the map
         Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear()
         if not tour: Gn.pmaps()
+        Gn.inner()
         n=Gn.taint(); print('  %d views left out'%n,flush=True); why.clear()
         t=time.time(); out={}
         for e in sorted(live):                                   # what one unit becomes does not depend on the others
@@ -60,15 +69,38 @@ def write_all():
         tr=[Gn.TREL[e][:3] for e in why if e in Gn.TREL and not isinstance(Gn.TREL[e],list)]
         j_=Gn.join([pr[k] for k,_ in cn.most_common()]+tr); j_+=Gn.addcells([l[1:4] for l in k0 if l[0]=='mem'])
         if not j_: break
+    if 'R' in Gn.FLG:                                        # two views of one place that do not agree keep nobody from writing down where the place is
+        n=len(out); c=collections.Counter()
+        for e in sorted(why):
+            w0=why[e]
+            try: out[e]=one(e,1); RAWS[e]=w0
+            except No as x:
+                if str(x)=='32-bit number as pointer':
+                    try: out[e]=one(e,2); RAWS[e]=w0; continue
+                    except No as x_: x=x_
+                    except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError) as x_: x=x_
+                c[str(x)]+=1; why[e]=str(x)
+            except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError) as x:
+                c['bug '+repr(x)[:60]]+=1
+                if 'TB' in globals() and repr(x)[:60] not in TB: import traceback; TB[repr(x)[:60]]=e+' '+traceback.format_exc()[-900:]
+        for e in RAWS: why.pop(e,None)
+        print('  by offset: %d more, still not: %s'%(len(out)-n,c.most_common(25)),flush=True)
     GE_OLD=set(out)
     while 1:                                                 # a call goes to the converted callee or to the unit as it is now
-        Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}; todo=sorted(out); n=len(out)
+        Gn.STR.clear(); Gn.GL.clear(); Gn.RGL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}; todo=sorted(out); n=len(out)
         while todo:
             Gn.TYPED=set(out); gone=set()
             for e in todo:
                 if e not in out: continue
                 try: r_=one(e); out[e]=r_[:4]; GE[e]=r_[4]
-                except No as x: why[e]=str(x); del out[e]; GE.pop(e,None); gone.add(e)
+                except No as x0_:
+                    x=x0_
+                    try:
+                        if 'R' not in Gn.FLG or e in RAWS: raise
+                        r_=one(e,1); RAWS[e]=str(x); out[e]=r_[:4]; GE[e]=r_[4]; continue
+                    except No as x_: x=x_
+                    except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError): pass
+                    why[e]=str(x); del out[e]; GE.pop(e,None); gone.add(e)
             todo=sorted(e for e in out if e not in GE or gone & set(GE[e].calls)) if gone else []
         print('    pass over %d units, %d left out %s'%(n,n-len(out),[(e_,why.get(e_)) for e_ in set(GE_OLD)-set(out)][:3]),flush=True); GE_OLD=set(out)
         if len(out)==n: break
@@ -102,6 +134,8 @@ def objects_h():
 #else
 #define XI_BY(n32, n64) (n64)
 #endif
+#define XI_NARROW(x) ((uintptr_t)(x))         /* a 32-bit number taken for an address: still to be widened for the 64-bit build */
+#define XI_WIDE(x) (*(uintptr_t *)&(x))      /* a field known as a number in which an address is kept */
 /* Byte for byte in both builds, so that every struct that is another way of seeing the same object moves the same way
    when its pointers grow. */
 #pragma pack(push, 1)
@@ -146,7 +180,7 @@ def globals_c():
     v=['/* types/globals64.c - generated by tools/type64/run.py. The variables of the 64-bit build. They start at zero: the',
        '   start values that are in the image are not copied yet. In the 32-bit judge a variable is the original\'s memory. */',
        '#include "objects64.h"','#ifndef XI_JUDGE32']
-    ks=sorted(Gn.GL)
+    ks=sorted(set(Gn.GL)|set(Gn.RGL))
     for i,a in enumerate(ks):
         n=min(ks[i+1]-a if i+1<len(ks) else 4096,1<<20); n=max(n,1)
         v.append('_Alignas(16) unsigned char s_%x[%d];'%(a,2*n+16))
@@ -191,9 +225,9 @@ def emit(root):
         h='/* %s - true 64-bit, written by tools/pnx_type64.py - do not hand edit */\n#pragma once\n#include "xi_native.h"\n#include "objects64.h"\n%s;\n'%(stem,sg)
         if dr: h+='#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge\'s shim */\n%s\n#endif\n'%dr
         inc=[os.path.basename(UN[c].path)[:-2]+'.h' for c in calls]
-        c='/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_%s */\n#define XI_TYPED\n#include "%s.h"\n'%(e,stem)
+        c='/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_%s */\n%s#define XI_TYPED\n#include "%s.h"\n'%(e,'/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */\n' if e in RAWS and 'XI_BY(' in b else '',stem)
         c+=''.join('#include "%s"\n'%i for i in sorted(set(inc)-{stem+'.h'}))+'\n'+''.join(Gn.pending(UN[p]) for p in sorted(GE[e].pend))+sg+'\n'+b+'\n'
-        ud=''.join('#undef %s\n'%x for x in [UN[p].name for p in sorted(GE[e].pend)]+(sorted(v[0] for v in GE[e].locs.values()) if '#ifdef XI_STACK\n#define' in b else []))
+        ud=''.join('#undef %s\n'%x for x in [UN[p].name for p in sorted(GE[e].pend)]+(sorted(v[0] for v in GE[e].locs.values()) if '#ifdef XI_STACK\n#define' in b or '\n#define l_' in b or '\n#define arg_at_' in b else []))
         if ud: c+='\n'+ud
         if dr: c+='\n/* the judge\'s shim includes this file and calls it with 32-bit words */\n%s\n'%dr
         open(D+'/n/'+rel[:-2]+'.h','w').write(h); open(D+'/n/'+rel,'w').write(c)

@@ -56,7 +56,7 @@ void ZoneMap_ReleaseBuffers(struct o_10167950_0 *param_1, uintptr_t *out_eax, ui
     ecx = 0x1bu;
     while ((uint32_t)ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }

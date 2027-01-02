@@ -25,7 +25,7 @@ void menu_menu_mp_invnt(struct o_101424e0_0 *self, uintptr_t *arg1, uintptr_t ar
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_n18252 **t14;
+    struct o_n22232 **t14;
     uint32_t t15;
     uintptr_t t2;
     uintptr_t t3;
@@ -74,7 +74,7 @@ void menu_menu_mp_invnt(struct o_101424e0_0 *self, uintptr_t *arg1, uintptr_t ar
             ecx = t12;
             edx = t13;
             *out_eax = eax;
-            t14 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n18252 **)pnx_callee_eax));
+            t14 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n22232 **)pnx_callee_eax));
             t15 = (*t14)->f_6b0;
             self->f_49 = (uint8_t)1u;
             self->f_34 = t15;
@@ -93,7 +93,7 @@ void menu_menu_mp_invnt(struct o_101424e0_0 *self, uintptr_t *arg1, uintptr_t ar
         if (self->f_8 != 0)
         {
             esi = self->f_8;
-            ((struct o_101424e0_v57 *)esi)->f_38 = (uint16_t)0x81u;
+            ((struct o_10134250_v558 *)esi)->f_38 = (uint16_t)0x81u;
         }
     }
     return;

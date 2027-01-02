@@ -14,7 +14,7 @@ uint32_t XiFileManager_XiFileManager_forward_c(struct o_101c4840_0 *self, uint32
     uint32_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
     uintptr_t eax;
-    struct o_101bedd0_0 *t1;
+    struct o_101bf7f0_1 *t1;
     if (((uint32_t)arg6) != 0u)
     {
         eax = (uint32_t)arg6;
@@ -27,7 +27,7 @@ uint32_t XiFileManager_XiFileManager_forward_c(struct o_101c4840_0 *self, uint32
     arg6 = eax;
     {
         *out_edx = edx;
-        return (XI_AT(0) XiFileImpl_XiFileImpl_request_path_write(t1, arg4, arg5, arg6, arg1, arg2, arg3, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_path_write((struct o_101bedd0_0 *)t1, arg4, arg5, arg6, arg1, arg2, arg3, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_edx, &pnx_callee_esi));
     }
 }
 

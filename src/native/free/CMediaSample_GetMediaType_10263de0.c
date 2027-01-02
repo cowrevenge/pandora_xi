@@ -3,7 +3,7 @@
 #include "CMediaSample_GetMediaType_10263de0.h"
 #include "CreateMediaType_1026a660.h"
 
-uint32_t CMediaSample_GetMediaType(struct o_10263de0_0 *arg1, struct o_10010020_4 *arg2, uint32_t in_edx, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
+uint32_t CMediaSample_GetMediaType(struct o_10263de0_0 *arg1, struct o_10005a40_v6732 *arg2, uint32_t in_edx, uintptr_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_af = 0u;
@@ -33,4 +33,4 @@ L_10263dfc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaSample_GetMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) CMediaSample_GetMediaType((struct o_10263de0_0 *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))
+#define CMediaSample_GetMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) CMediaSample_GetMediaType((struct o_10263de0_0 *)(uintptr_t)(a0), (struct o_10005a40_v6732 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8)))

@@ -58,7 +58,7 @@ uint32_t gcLoginCliinitProc_copy_block_switch_routine(struct o_100f9ba0_0 *dest,
                 n = count & 3u;
                 for (i = 0u; i < n; ++i)
                 {
-                    ((struct o_n18119 *)&((struct o_100f9ba0_v26 *)edi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i] = (uint8_t)((struct o_n18119 *)&((struct o_100f9ba0_v26 *)esi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i];
+                    ((struct o_n22111 *)&((struct o_100f9ba0_v26 *)edi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i] = (uint8_t)((struct o_n22111 *)&((struct o_100f9ba0_v26 *)esi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i];
                 }
                 *out_edx = count;
                 return eax;
@@ -85,7 +85,7 @@ uint32_t gcLoginCliinitProc_copy_block_switch_routine(struct o_100f9ba0_0 *dest,
                 n = count & 3u;
                 for (i = 0u; i < n; ++i)
                 {
-                    ((struct o_n18119 *)&((struct o_100f9ba0_v26 *)edi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i] = (uint8_t)((struct o_n18119 *)&((struct o_100f9ba0_v26 *)esi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i];
+                    ((struct o_n22111 *)&((struct o_100f9ba0_v26 *)edi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i] = (uint8_t)((struct o_n22111 *)&((struct o_100f9ba0_v26 *)esi)->a_0[(int32_t)(count >> 2u)])->a_0_1[(int32_t)i];
                 }
                 *out_edx = (uintptr_t)dest;
                 return eax;

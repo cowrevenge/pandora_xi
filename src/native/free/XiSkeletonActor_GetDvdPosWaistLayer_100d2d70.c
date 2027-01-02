@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor_GetDvdPosWaistLayer_100d2d70.h"
 
-uint32_t XiSkeletonActor_GetDvdPosWaistLayer(struct o_100d2d70_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor_GetDvdPosWaistLayer(struct o_100d2d70_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -92,4 +92,4 @@ L_100d2e10:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_GetDvdPosWaistLayer(a0, a1, a2, a3, a4) XiSkeletonActor_GetDvdPosWaistLayer((struct o_100d2d70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiSkeletonActor_GetDvdPosWaistLayer(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiSkeletonActor_GetDvdPosWaistLayer((struct o_100d2d70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -16,7 +16,7 @@ void YmScheduler_fn_1003fd70(struct o_1003fd70_0 *param_1, uintptr_t *out_eax, u
         return;
     }
     iVar2 = (YmElem_GetRgbInt((struct o_1003fcf0_0 *)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-    *out_eax = (uint32_t)((uint32_t)iVar2 + (((uint32_t)param_1->f_34) * 0x10));
+    *out_eax = (uint32_t)((uint32_t)iVar2 + (((uint32_t)param_1->f_34_1) * 0x10));
     return;
 }
 

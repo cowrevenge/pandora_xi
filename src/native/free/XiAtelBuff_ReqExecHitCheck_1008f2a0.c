@@ -51,7 +51,7 @@ L_1008f2c6:;
     }
     ecx = self->f_a0;
     *out_edx = edx;
-    reg_eax = XI_CALL_AT(0, (uintptr_t)ecx->f_0->f_180, 0x17u, (uintptr_t)ecx->f_0, (uintptr_t)ecx, (uintptr_t)edx, 0u);
+    reg_eax = XI_CALL_AT(0, (uintptr_t)ecx->f_0->a_0[3].f_18_4, 0x17u, (uintptr_t)ecx->f_0, (uintptr_t)ecx, (uintptr_t)edx, 0u);
     return reg_eax;
 L_1008f2d8:;
     return (uint32_t)reg_eax;

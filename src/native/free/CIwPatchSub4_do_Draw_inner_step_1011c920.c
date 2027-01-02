@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwPatchSub4_do_Draw_inner_step_1011c920.h"
 
-uint32_t CIwPatchSub4_do_Draw_inner_step(struct o_100eb1b0_v3 *param)
+uint32_t CIwPatchSub4_do_Draw_inner_step(struct o_1000de20_2 *param)
 {
     uint32_t b = 0u;
     if (param->f_0 != 0x85u)
@@ -19,4 +19,4 @@ uint32_t CIwPatchSub4_do_Draw_inner_step(struct o_100eb1b0_v3 *param)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwPatchSub4_do_Draw_inner_step(a0) CIwPatchSub4_do_Draw_inner_step((struct o_100eb1b0_v3 *)(uintptr_t)(a0))
+#define CIwPatchSub4_do_Draw_inner_step(a0) CIwPatchSub4_do_Draw_inner_step((struct o_1000de20_2 *)(uintptr_t)(a0))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Mat4x4_Transpose_1006d460.h"
 
-uint32_t Mat4x4_Transpose(struct o_100279b0_0 *arg1, struct o_100279b0_0 *arg2, uintptr_t *out_edx)
+uint32_t Mat4x4_Transpose(struct o_10003890_v407 *arg1, struct o_10003890_v407 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t10;
@@ -56,4 +56,4 @@ uint32_t Mat4x4_Transpose(struct o_100279b0_0 *arg1, struct o_100279b0_0 *arg2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mat4x4_Transpose(a0, a1, a2) Mat4x4_Transpose((struct o_100279b0_0 *)(uintptr_t)(a0), (struct o_100279b0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define Mat4x4_Transpose(a0, a1, a2) Mat4x4_Transpose((struct o_10003890_v407 *)(uintptr_t)(a0), (struct o_10003890_v407 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

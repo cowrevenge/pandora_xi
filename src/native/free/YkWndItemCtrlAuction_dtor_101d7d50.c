@@ -1,58 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7d50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d7d50 */
+#define XI_TYPED
 #include "YkWndItemCtrlAuction_dtor_101d7d50.h"
 #include "YkWndPartySolo1_dtor_101f6870.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndItemCtrlAuction_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrlAuction_dtor(struct o_101d7d50_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    t1 = xi_ld32(self + (2236));
-    xi_st32(self + (0), (uint32_t)(0x10338670u));
-    if (t1 == 0u)
+    t1 = (uintptr_t)self->f_8bc;
+    self->f_0 = (struct o_101f6c70_v76 *)c_10338670;
+    if (t1 == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
         eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        *out_eax = (uint32_t)(uintptr_t)(operator_delete(eax, (pnx_sp0_src - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
-        t2 = (*out_ecx);
-        t3 = (*out_edx);
-        xi_st32(self + (2236), (uint32_t)(0u));
+        (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t2 = (uint32_t)(*out_ecx);
+        t3 = (uint32_t)(*out_edx);
+        self->f_8bc = 0;
         ecx = t2;
         edx = t3;
     }
-    if (xi_ld32(self + (2232)) == 0u)
+    if (self->f_8b8 == 0)
     {
-        eax = xi_ld32(self + (2232));
+        eax = self->f_8b8;
     }
     else
     {
-        eax = xi_ld32(self + (2232));
+        eax = self->f_8b8;
         *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        t5 = (*out_edx);
-        xi_st32(self + (2232), (uint32_t)(0u));
+        t4 = (uint32_t)(XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
+        t5 = (uint32_t)(*out_edx);
+        self->f_8b8 = 0u;
         eax = t4;
         edx = t5;
     }
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    YkWndPartySolo1_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), edx, 0u, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    *out_eax = ((XI_AT(0) YkWndPartySolo1_dtor_101f6870(eax, (struct o_101f6870_1 *)self, edx, reg_esi, reg_edi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_edi)), (uint32_t)pnx_callee_eax);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlAuction_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YkWndItemCtrlAuction_dtor((struct o_101d7d50_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -7,13 +7,13 @@
 #include "YmAttachments_YmAttachments_OnDeleteTarget_1003b780.h"
 #include "YmAttachments_fn_1003b640_1003b640.h"
 
-uint32_t YmAttachments_YmAttachments_are_both_valid(struct o_1003b690_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t YmAttachments_YmAttachments_are_both_valid(struct o_1003b690_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
@@ -43,7 +43,7 @@ uint32_t YmAttachments_YmAttachments_are_both_valid(struct o_1003b690_0 *self, u
         edx = t3;
     }
     *out_edx = edx;
-    t4 = (uintptr_t)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
+    t4 = (XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
     t5 = (*out_edx);
     if (t4 == 0)
     {
@@ -71,4 +71,4 @@ uint32_t YmAttachments_YmAttachments_are_both_valid(struct o_1003b690_0 *self, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmAttachments_YmAttachments_are_both_valid(a0, a1, a2, a3) (XI_SP(a2) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define YmAttachments_YmAttachments_are_both_valid(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

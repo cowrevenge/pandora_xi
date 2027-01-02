@@ -9,7 +9,7 @@ void merit_get_count(struct o_100e4be0_0 *param_1, uintptr_t *out_eax, uintptr_t
     uVar1 = 0;
     if (param_1 != 0)
     {
-        uVar1 = param_1->f_2cffe;
+        uVar1 = param_1->f_2cffe_2;
     }
     *out_eax = (uint32_t)uVar1;
     return;

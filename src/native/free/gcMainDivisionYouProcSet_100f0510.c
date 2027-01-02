@@ -13,9 +13,9 @@ uint32_t gcMainDivisionYouProcSet(uintptr_t arg1, uintptr_t in_eax)
     }
     return (uint32_t)in_eax & 0xffffff00u;
 L_100f051d:;
-    ((struct o_100e19a0_v0 *)ecx)->a_15110[1] = (uint8_t)((struct o_100bdb80_1 *)arg1)->f_0;
-    ((struct o_100e19a0_v0 *)g_104df770)->a_15110[2] = (uint8_t)((struct o_100bdb80_1 *)arg1)->f_1;
-    t1 = ((struct o_100bdb80_1 *)arg1)->f_2;
+    ((struct o_100e19a0_v0 *)ecx)->a_15110[1] = (uint8_t)((struct o_10094190_v347 *)arg1)->f_0;
+    ((struct o_100e19a0_v0 *)g_104df770)->a_15110[2] = (uint8_t)((struct o_10094190_v347 *)arg1)->f_1;
+    t1 = ((struct o_10094190_v347 *)arg1)->f_2;
     ((struct o_100e19a0_v0 *)g_104df770)->a_15110[3] = (uint8_t)((uint8_t)t1);
     return (((uint32_t)arg1 | t1) & 0xffffff00u) | 1u;
 }

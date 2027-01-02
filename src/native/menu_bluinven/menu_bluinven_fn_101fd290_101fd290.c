@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "menu_bluinven_fn_101fd290_101fd290.h"
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
-
-/* not converted yet: menu_bluinven_fn_101fda30 */
-#ifdef XI_JUDGE32
 #include "menu_bluinven_fn_101fda30_101fda30.h"
-#ifdef XI_STACK
-#define menu_bluinven_fn_101fda30(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_bluinven_fn_101fda30)((struct menu_bluinven *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define menu_bluinven_fn_101fda30(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_bluinven_fn_101fda30)((struct menu_bluinven *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t menu_bluinven_fn_101fda30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define menu_bluinven_fn_101fda30(sp, ...) (menu_bluinven_fn_101fda30)(__VA_ARGS__)
-#endif
+
 uint32_t menu_bluinven_fn_101fd290(struct o_101fd290_0 *self, uintptr_t in_eax, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -223,14 +212,14 @@ L_101fd525:;
 L_101fd52b:;
     edi = (uint32_t)edi & 3u;
 L_101fd52e:;
-    if (((int8_t)(((struct o_n18523 *)&((struct o_103850aa *)&g_103850a8.a_0[0].p_2)->a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)])->a_0[(int32_t)((uint32_t)edi)] >> 8u)) < 0)
+    if (((int8_t)(((struct o_n22474 *)&((struct o_103850aa *)&g_103850a8.a_0[0].p_2)->a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)])->a_0[(int32_t)((uint32_t)edi)] >> 8u)) < 0)
     {
         edx = (uintptr_t)(&g_106638a7[(int32_t)((uint32_t)esi)]);
         esi = (uint32_t)esi - 1u;
     }
     else
     {
-        ecx = ((uint32_t)((uintptr_t)(&g_103850a8.a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)]) & 0xffff0000u)) | ((struct o_n18523 *)&((struct o_103850aa *)&g_103850a8.a_0[0].p_2)->a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)])->a_0[(int32_t)((uint32_t)edi)];
+        ecx = ((uint32_t)((uintptr_t)(&g_103850a8.a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)]) & 0xffff0000u)) | ((struct o_n22474 *)&((struct o_103850aa *)&g_103850a8.a_0[0].p_2)->a_0[(int32_t)(g_106638a7[(int32_t)((uint32_t)esi)] >> 4u)])->a_0[(int32_t)((uint32_t)edi)];
         edx = (uintptr_t)(&g_106638a7[(int32_t)((uint32_t)esi)]);
         esi = (uint32_t)esi - 1u;
         if (((ecx >> 8u) & 0x40u) != 0u)
@@ -243,7 +232,7 @@ L_101fd52e:;
             ebp = ebp - 1u;
         }
     }
-    ((uint32_t)menu_bluinven_fn_101fda30(-52, (uintptr_t)self, (uintptr_t)((struct x_menu_conf1 *)edx), edi, (uint32_t)esi + 0x7080u, ebp, eax, &reg_ecx));
+    menu_bluinven_fn_101fda30((struct o_101fda30_0 *)self, (uint8_t *)((struct x_menu_conf1 *)edx), edi, (uint32_t)esi + 0x7080u, ebp, eax, &reg_ecx);
     eax = loc_8;
 L_101fd572:;
     if ((eax >> 1u) != 0u)
@@ -304,8 +293,6 @@ L_101fd519:;
     goto L_101fd525;
     return 0u;
 }
-
-#undef menu_bluinven_fn_101fda30
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_bluinven_fn_101fd290(a0, a1, a2, a3, a4) (XI_SP(a2) menu_bluinven_fn_101fd290((struct o_101fd290_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -6,7 +6,7 @@
 void XiDateTime_ctor_thunk_1018bb80(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_ecx = (uintptr_t)(&g_1065cb18);
-    XiDateTime_ctor_v((uintptr_t *)(&g_1065cb18));
+    XiDateTime_ctor_v((struct o_100013c0_t3 *)(&g_1065cb18));
     return;
     return;
 }

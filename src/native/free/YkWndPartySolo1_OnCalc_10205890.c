@@ -3,22 +3,11 @@
 #include "YkWndPartySolo1_OnCalc_10205890.h"
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "CTkMenuCtrlData_set_button_state_1011ae50.h"
 #include "FFWCaSetQueryDefaultZone_101070f0.h"
 #include "gcConfFlagGet_100e47c0.h"
 #include "get_font_by_index_101c8c30.h"
 
-/* not converted yet: CTkMenuCtrlData_set_button_state */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_set_button_state_1011ae50.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_set_button_state(sp, a0, a1, a2, a4, a5, a6) (CTkMenuCtrlData_set_button_state)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define CTkMenuCtrlData_set_button_state(sp, a0, a1, a2, a4, a5, a6) (CTkMenuCtrlData_set_button_state)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void CTkMenuCtrlData_set_button_state(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuCtrlData_set_button_state(sp, ...) (CTkMenuCtrlData_set_button_state)(__VA_ARGS__)
-#endif
 uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -30,7 +19,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_n18548 **t1;
+    struct o_n22496 **t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -68,7 +57,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     uintptr_t t9;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n18548 **)pnx_callee_eax));
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n22496 **)pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
@@ -78,7 +67,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     {
         edx = t5;
         edi = (uintptr_t)t1;
-        t7 = (*((struct o_n18548 **)edi))->f_138;
+        t7 = (*((struct o_n22496 **)edi))->f_138;
         ((struct o_10205890_0 *)self)->f_2c = (uint8_t)0u;
         eax = t7;
     }
@@ -86,7 +75,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     {
         edx = t5;
         edi = (uintptr_t)t1;
-        t6 = (*((struct o_n18548 **)edi))->f_404;
+        t6 = (*((struct o_n22496 **)edi))->f_404;
         ((struct o_10205890_0 *)self)->f_2c = (uint8_t)1u;
         eax = t6;
     }
@@ -96,7 +85,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     t8 = ((struct o_10205890_0 *)self)->f_8;
     {
         pnx_callee_eax = (*out_eax);
-        t9 = (CTkMenuCtrlData_set_button_state(-24, t8, 1u, eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t9 = ((XI_AT(-24) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)t8, 1u, eax, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -138,7 +127,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     t18 = ((struct o_10205890_0 *)self)->f_8;
     {
         pnx_callee_eax = (*out_eax);
-        t19 = (CTkMenuCtrlData_set_button_state(-24, t18, 3u, eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t19 = ((XI_AT(-24) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)t18, 3u, eax, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t20 = (*out_ecx);
     t21 = (*out_edx);
@@ -165,7 +154,7 @@ uintptr_t YkWndPartySolo1_OnCalc(uintptr_t self, uint32_t in_edi, uintptr_t in_e
     t27 = ((struct o_10205890_0 *)self)->f_8;
     {
         pnx_callee_eax = (*out_eax);
-        (CTkMenuCtrlData_set_button_state(-24, t27, 5u, eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        ((XI_AT(-24) CTkMenuCtrlData_set_button_state((struct o_101190f0_0 *)t27, 5u, eax, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t28 = (*out_ecx);
     t29 = (*out_edx);
@@ -221,8 +210,6 @@ L_1020598b:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkMenuCtrlData_set_button_state
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndPartySolo1_OnCalc(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartySolo1_OnCalc((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

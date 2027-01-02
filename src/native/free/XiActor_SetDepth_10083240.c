@@ -9,7 +9,7 @@ void XiActor_SetDepth(struct o_10083240_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((param_1->f_70->f_13c >> 0x13) & 1);
+    *out_eax = (uint32_t)(((uint32_t)param_1->f_70->a_0[2].f_4c >> 0x13) & 1);
     return;
 }
 

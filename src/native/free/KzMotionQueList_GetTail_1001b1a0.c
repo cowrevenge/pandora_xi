@@ -5,12 +5,12 @@
 void KzMotionQueList_GetTail(struct o_1001b1a0_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t eax;
-    struct o_1001b1a0_v2 *ecx;
-    if (param_1->f_4 == 0)
+    struct o_1001ad00_v333 *ecx;
+    if (param_1->a_0[0].start == 0)
     {
         goto L_1001b1b4;
     }
-    eax = (uintptr_t)param_1->f_4;
+    eax = (uintptr_t)param_1->a_0[0].start;
 L_1001b1a7:;
     if (((struct o_1001b1a0_v0 *)eax)->f_4 == 0)
     {

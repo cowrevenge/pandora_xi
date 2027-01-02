@@ -1,85 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10038070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10038070 */
+#define XI_TYPED
 #include "party_solicit_play_sound_10038070.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SqsSePlay_10072290.h"
+
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
-
-uint32_t party_solicit_play_sound(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uintptr_t party_solicit_play_sound(uintptr_t arg1, uintptr_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = in_esi;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(void ***)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10005a40_v6732 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_100013c0_t3 l_4;
+    void **arg_at_4;
+    arg_at_4 = (void **)arg1;
+#endif
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = in_esi;
     double d5;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t6;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    void ***t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-    if ((int32_t)arg1 >= 8)
+    uintptr_t t8;
+    l_4.f_0 = in_esi;
+    if (((int32_t)arg1) >= 8)
     {
         eax = arg1;
     }
     else
     {
-        if (xi_ld32(XI_PTR(unsigned char *, 0x1032a8e4u + arg1 * 4u)) == 0u)
+        if (g_1032a8e4[(int32_t)((uint32_t)arg1)] == 0u)
         {
             eax = arg1;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, 0x1032a8e4u + arg1 * 4u));
-            if (xi_ld32(XI_PTR(unsigned char *, 0x104627a8u + arg1 * 4u)) != 0u)
+            ecx = g_1032a8e4[(int32_t)((uint32_t)arg1)];
+            if (g_104627a8[(int32_t)((uint32_t)arg1)] != 0)
             {
                 edx = in_edx;
             }
             else
             {
-                xi_st32(pnx_sp0 + (-8), (uint32_t)(ecx));
-                xi_st32(pnx_sp0 + (-12), (uint32_t)(0x3du));
-                xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-                t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u)) + 0x40008u))));
+                l_8.f_0 = ecx;
+                l_c.f_0 = 0x3du;
+                l_10.f_0 = (uintptr_t)(&arg_at_4);
+                t1 = *((struct o_100108b0_v467 *)g_1047d128)->f_40008;
                 *out_edx = in_edx;
-                t2 = SqsSePlay(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x3du, ecx, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x14u), out_edx);
+                t2 = ((void ***)(XI_AT(-20) SqsSePlay((void *)t1, (struct x_XiDateTime *)(&arg_at_4), 0x3du, ecx, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx)));
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
-                xi_st32(XI_PTR(unsigned char *, 0x104627a8u + arg1 * 4u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2))));
+                g_104627a8[(int32_t)((uint32_t)arg1)] = (uintptr_t)(*t2);
                 ecx = t3;
                 edx = t4;
             }
-            if (xi_ld32(XI_PTR(unsigned char *, 0x104627a8u + arg1 * 4u)) == 0u)
+            if (g_104627a8[(int32_t)((uint32_t)arg1)] == 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, 0x104627a8u + arg1 * 4u));
+                eax = g_104627a8[(int32_t)((uint32_t)arg1)];
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, 0x104627a8u + arg1 * 4u));
-                if (xi_ld32(XI_PTR(unsigned char *, eax)) != 0u)
+                eax = g_104627a8[(int32_t)((uint32_t)arg1)];
+                if ((*((void **)eax)) != 0)
                 {
-                    if (eax != 0u)
+                    if (eax != 0)
                     {
                         esi = eax;
-                        if (xi_ld32(XI_PTR(unsigned char *, esi)) != 0u)
+                        if ((*((void **)esi)) != 0)
                         {
-                            esi = xi_ld32(XI_PTR(unsigned char *, esi));
+                            esi = (uintptr_t)(*((void **)esi));
                             *out_edx = edx;
-                            d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10351700u)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
+                            d5 = xi_fr(pnx_fcw, ((double)g_10351700) * ((double)g_1032a34c));
                             xi_fpush(pnx_st, pnx_top, d5);
                             t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
-                            t7 = (*out_edx);
-                            xi_st32(pnx_sp0 + (-8), (uint32_t)(t6));
-                            xi_st32(pnx_sp0 + (-12), (uint32_t)(0x40u));
-                            t8 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, esi), t6, (pnx_sp0_src - 0x10u), 0x40u, out_edx);
+                            t7 = (uint32_t)(*out_edx);
+                            l_8.f_0 = t6;
+                            l_c.f_0 = 0x40u;
+                            t8 = (XI_AT(-16) SoundVolume_SetVolumeScalar(((void *)esi), t6, 0x40u, out_edx));
                             eax = t8;
                         }
                     }
@@ -89,3 +108,13 @@ uint32_t party_solicit_play_sound(uint32_t arg1, uint32_t in_edx, uint32_t in_es
     }
     return eax;
 }
+
+#undef free_ftol_10311c6c
+#undef arg_at_4
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define party_solicit_play_sound(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a3) party_solicit_play_sound((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

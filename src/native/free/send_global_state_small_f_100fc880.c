@@ -9,7 +9,7 @@ void send_global_state_small_f(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = g_104e0af0->f_8a0;
+    *out_eax = ((struct o_100f9cc0_t3 *)g_104e0af0)->f_8a0;
     return;
 }
 

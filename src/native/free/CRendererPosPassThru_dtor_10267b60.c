@@ -4,22 +4,22 @@
 #include "CBaseObject_dtor_10265980.h"
 #include "CUnknown_release_inner_10266b90.h"
 
-void CRendererPosPassThru_dtor(uintptr_t self, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+void CRendererPosPassThru_dtor(uintptr_t self, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_18;
+    struct o_10005a40_v6146 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t reg_ecx = self;
@@ -37,9 +37,9 @@ void CRendererPosPassThru_dtor(uintptr_t self, uint32_t in_edx, uint32_t in_esi,
     l_c.f_0 = in_fs_base->f_0;
     t1 = in_fs_base->f_0;
     in_fs_base->f_0 = (uintptr_t)(&l_c);
-    l_10 = self;
+    l_10.f_0 = self;
     l_14.f_0 = in_esi;
-    l_18 = self + 0x14u;
+    l_18.f_0 = self + 0x14u;
     *out_edx = in_edx;
     XI_CALL_AT(-20, (uintptr_t)g_103292f4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x14u));
     t2 = (uint32_t)(*out_edx);
@@ -53,7 +53,7 @@ void CRendererPosPassThru_dtor(uintptr_t self, uint32_t in_edx, uint32_t in_esi,
         edx = t2;
         eax = self - 4u;
     }
-    l_10 = (uint32_t)(((uint32_t)eax) + 4u);
+    l_10.f_0 = (uint32_t)(((uint32_t)eax) + 4u);
     l_4.f_0 = 0u;
     *out_eax = (uint32_t)eax;
     t3 = CUnknown_release_inner(((uint32_t)eax) + 0x10u, (*out_eax), &reg_ecx, out_edx);
@@ -93,4 +93,4 @@ L_10267bc0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererPosPassThru_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CRendererPosPassThru_dtor((uintptr_t)(uintptr_t)(a0), (a1), (a2), (struct o_10010020_4 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CRendererPosPassThru_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CRendererPosPassThru_dtor((uintptr_t)(uintptr_t)(a0), (a1), (a2), (struct o_10005a40_v6732 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10077ba0 */
 #define XI_TYPED
 #include "cmd_do_strncmp_10077ba0.h"
-
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
 #include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
-struct o_10024a70_8 *cmd_do_strncmp(uintptr_t self, struct o_10076ff0_v1865 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+struct o_10024a70_8 *cmd_do_strncmp(uintptr_t self, struct o_1004e8d0_v14844 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uintptr_t eax;
@@ -50,7 +44,7 @@ L_10077bc9:;
         *out_ecx = ecx;
         *out_edx = edx;
         t1 = ((struct o_10077ba0_v7 *)edi)->f_0;
-        t2 = ((uint32_t)fn_10312980(arg2, t1, (uint8_t)((uint32_t)eax), 0u));
+        t2 = (uint32_t)fn_10312980((struct x_menu_conf1 *)arg2, (void *)t1, (uint8_t)((uint32_t)eax), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -114,7 +108,5 @@ L_10077c28:;
     return ((struct o_10024a70_8 *)ebx);
 }
 
-#undef fn_10312980
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_do_strncmp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)cmd_do_strncmp((uintptr_t)(uintptr_t)(a0), (struct o_10076ff0_v1865 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define cmd_do_strncmp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)cmd_do_strncmp((uintptr_t)(uintptr_t)(a0), (struct o_1004e8d0_v14844 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

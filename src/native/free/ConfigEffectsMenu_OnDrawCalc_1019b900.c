@@ -10,7 +10,7 @@ uintptr_t ConfigEffectsMenu_OnDrawCalc(struct x_CTkMyRoom2 *self, uintptr_t in_e
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;

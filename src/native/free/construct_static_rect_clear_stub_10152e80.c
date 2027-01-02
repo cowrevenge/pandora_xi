@@ -5,7 +5,7 @@
 
 uintptr_t construct_static_rect_clear_stub(uint32_t in_eax, uint32_t in_edx)
 {
-    return rect_clear((struct o_10257880_0 *)(&g_10578498));
+    return rect_clear((struct o_100132b0_v275 *)(&g_10578498));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

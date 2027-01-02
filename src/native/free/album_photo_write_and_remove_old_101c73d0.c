@@ -4,23 +4,17 @@
 #include "TextInputFiles_FileMngSubmitPathKind3_101c4920.h"
 #include "TextInputFiles_FileMngSubmitPathKind6_101c49e0.h"
 #include "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames_101c4c90.h"
-
-/* not converted yet: YkWndMapMain_fn_101c8c50 */
-#ifdef XI_JUDGE32
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
-#define YkWndMapMain_fn_101c8c50(a0, a1, a2, a3) (YkWndMapMain_fn_101c8c50)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void YkWndMapMain_fn_101c8c50(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 uint32_t album_photo_write_and_remove_old(uint32_t pnx_entry, struct o_101c73d0_1 *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, struct o_101c73d0_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
@@ -29,11 +23,11 @@ uint32_t album_photo_write_and_remove_old(uint32_t pnx_entry, struct o_101c73d0_
 #define l_6 (*(uint16_t *)(uintptr_t)(xi_my + (-6)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
@@ -240,10 +234,8 @@ E_101c7488:;
     l_1c.f_0 = 0u;
     l_20.f_0 = arg1;
     {
-        l_20.f_0 = arg1;
-        l_1c.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-36) TextInputFiles_FileMngSubmitPathKind6(0u, 0u, (*out_eax), reg_ebp, (*out_ebx), (uint32_t)(*out_edi), (*out_esi), 0u, 0u, 0u, 0u, out_ecx, out_edx));
+        (XI_AT(-36) TextInputFiles_FileMngSubmitPathKind6(0u, 0u, (*out_eax), reg_ebp, (*out_ebx), (uint32_t)(*out_edi), (*out_esi), 0u, 0u, 0u, 0u, out_ecx, out_edx, arg1, 0u));
     }
     *out_ebx = l_10.f_0;
     *out_esi = l_14.f_0;
@@ -257,7 +249,6 @@ E_101c74a4:;
     return 0u;
 }
 
-#undef YkWndMapMain_fn_101c8c50
 #undef l_10
 #undef l_14
 #undef l_18

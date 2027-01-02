@@ -18,8 +18,8 @@ uint32_t YkWndSearchMenuName_global_state_small(uintptr_t *out_edx)
         edx = *((uint8_t *)((unsigned char *)&g_10485698.f_0 + 1));
     }
     t1 = g_106644d4;
-    ((struct o_1020dc40_v0 *)t1)->f_18 = (uint16_t)((uint16_t)ecx);
-    ((struct o_1020dc40_v0 *)t1)->f_1a = (uint16_t)((uint16_t)edx);
+    ((struct o_1020bc80_v33 *)t1)->f_18 = (uint16_t)((uint16_t)ecx);
+    ((struct o_1020bc80_v33 *)t1)->f_1a = (uint16_t)((uint16_t)edx);
     *out_edx = edx;
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
     return 0u;

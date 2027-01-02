@@ -3,22 +3,22 @@
 #include "XiAtelBuff_IsCompassAct_10098210.h"
 #include "XiAtelBuff_fn_10098180_10098180.h"
 
-uint32_t XiAtelBuff_IsCompassAct(struct o_10098210_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiAtelBuff_IsCompassAct(struct o_10098210_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ebx;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    struct o_10098210_5 *t2;
+    struct o_10057fb0_v32157 *t2;
     if (self->f_ee == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_ee;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee;
         goto L_10098237;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_ee;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee;
     if (((uint8_t)eax) == 1u)
     {
         goto L_10098237;
@@ -72,10 +72,10 @@ L_1009826a:;
     }
     if (self->f_1ff < 2u)
     {
-        edx = (in_edx & 0xffffff00u) | self->f_1ff;
+        edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_1ff;
         goto L_10098292;
     }
-    edx = (in_edx & 0xffffff00u) | self->f_1ff;
+    edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_1ff;
     if (((uint8_t)edx) > 0x63u)
     {
         goto L_10098292;
@@ -92,7 +92,7 @@ L_10098292:;
     {
         goto L_100982b5;
     }
-    edx = (edx & 0xffffff00u) | g_104807f5;
+    edx = ((uint32_t)edx & 0xffffff00u) | g_104807f5;
     if ((esi & 0x20000u) == 0u)
     {
         goto L_100982d1;
@@ -106,7 +106,7 @@ L_100982b5:;
     }
     return eax & 0xffffff00u;
 L_100982c6:;
-    if (((int8_t)(edx >> 8u)) >= 0)
+    if (((int8_t)(((uint32_t)edx) >> 8u)) >= 0)
     {
         goto L_100982d1;
     }
@@ -123,7 +123,7 @@ L_100982d1:;
     }
 L_100982d9:;
     t1 = (XiAtelBuff_fn_10098180((struct o_10098180_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    t2 = ((struct o_10098210_5 *)(*out_ecx));
+    t2 = ((struct o_10057fb0_v32157 *)(*out_ecx));
     if (((uint8_t)t1) == 0u)
     {
         ecx = (uintptr_t)t2;
@@ -152,4 +152,4 @@ L_1009830c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_IsCompassAct(a0, a1, a2, a3, a4, a5, a6) XiAtelBuff_IsCompassAct((struct o_10098210_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define XiAtelBuff_IsCompassAct(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)XiAtelBuff_IsCompassAct((struct o_10098210_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

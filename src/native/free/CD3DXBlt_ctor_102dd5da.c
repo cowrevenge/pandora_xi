@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXBlt_ctor_102dd5da.h"
 
-void CD3DXBlt_ctor(struct o_1001b4e0_0 *param_1)
+void CD3DXBlt_ctor(struct o_10119550_v414 *param_1)
 {
     param_1->f_4 = 0;
     param_1->f_0 = 0;
@@ -10,4 +10,4 @@ void CD3DXBlt_ctor(struct o_1001b4e0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXBlt_ctor(a0) CD3DXBlt_ctor((struct o_1001b4e0_0 *)(uintptr_t)(a0))
+#define CD3DXBlt_ctor(a0) CD3DXBlt_ctor((struct o_10119550_v414 *)(uintptr_t)(a0))

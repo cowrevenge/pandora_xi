@@ -14,7 +14,7 @@ uintptr_t merit_get_record(struct o_100e4c00_0 *arg1, uint32_t arg2)
         goto L_100e4c28;
     }
     ecx = arg1->f_2d000;
-    if (((uint16_t)arg2) >= arg1->f_2cffe)
+    if (((uint16_t)arg2) >= arg1->f_2cffe_2)
     {
         goto L_100e4c28;
     }

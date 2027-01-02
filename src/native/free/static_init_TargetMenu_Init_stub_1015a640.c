@@ -12,18 +12,18 @@ void static_init_TargetMenu_Init_stub(uintptr_t *out_eax, uintptr_t *out_ecx, ui
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
     uintptr_t eax;
-    uintptr_t ecx;
-    uint32_t edx;
+    uint32_t ecx;
+    uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     *out_ecx = self;
     {
         *out_edx = in_edx;
         t1 = (XI_AT(-4) TargetMenu_Init_on_static_object((uint32_t)(*out_eax), out_ecx, out_edx));
     }
     t2 = (uint32_t)(*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;

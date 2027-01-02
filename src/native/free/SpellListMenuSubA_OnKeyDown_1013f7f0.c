@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f7f0 */
 #define XI_TYPED
 #include "SpellListMenuSubA_OnKeyDown_1013f7f0.h"
+#include "AbilitySortMenu_do_SetTargetActionCallBack_1013f880.h"
 #include "KaMenuMount_Open_10226490.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "menu_abisortw_fn_10222b90_10222b90.h"
 
-/* not converted yet: AbilitySortMenu_do_SetTargetActionCallBack */
-#ifdef XI_JUDGE32
-#include "AbilitySortMenu_do_SetTargetActionCallBack_1013f880.h"
-#ifdef XI_STACK
-#define AbilitySortMenu_do_SetTargetActionCallBack(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16) (AbilitySortMenu_do_SetTargetActionCallBack)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#else
-#define AbilitySortMenu_do_SetTargetActionCallBack(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16) (AbilitySortMenu_do_SetTargetActionCallBack)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#endif
-#else
-extern void AbilitySortMenu_do_SetTargetActionCallBack(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define AbilitySortMenu_do_SetTargetActionCallBack(sp, ...) (AbilitySortMenu_do_SetTargetActionCallBack)(__VA_ARGS__)
-#endif
 uintptr_t SpellListMenuSubA_OnKeyDown(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -188,7 +177,7 @@ E_1013f83c:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t9 = (AbilitySortMenu_do_SetTargetActionCallBack(-4, 0x0u, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t9 = ((XI_AT(-4) AbilitySortMenu_do_SetTargetActionCallBack(0u, 0u, 0u, 0u, reg_ebp, reg_ebx, (uint32_t)reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t10 = (*out_edx);
     eax = t9;
@@ -224,8 +213,6 @@ E_1013f861:;
     *out_edx = edx;
     return eax;
 }
-
-#undef AbilitySortMenu_do_SetTargetActionCallBack
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define SpellListMenuSubA_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) SpellListMenuSubA_OnKeyDown(((a0) == 0x1013f7f8u ? 1u : (a0) == 0x1013f803u ? 2u : (a0) == 0x1013f80au ? 3u : (a0) == 0x1013f815u ? 4u : (a0) == 0x1013f81bu ? 5u : (a0) == 0x1013f826u ? 6u : (a0) == 0x1013f82cu ? 7u : (a0) == 0x1013f835u ? 8u : (a0) == 0x1013f83cu ? 9u : (a0) == 0x1013f841u ? 10u : (a0) == 0x1013f844u ? 11u : (a0) == 0x1013f84fu ? 12u : (a0) == 0x1013f855u ? 13u : (a0) == 0x1013f85eu ? 14u : (a0) == 0x1013f861u ? 15u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

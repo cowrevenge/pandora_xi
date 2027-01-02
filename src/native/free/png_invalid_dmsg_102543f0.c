@@ -6,11 +6,11 @@ uint32_t png_invalid_dmsg(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint
 {
     XI_ENTER
     uint32_t reg_eax = in_eax;
-    g_10669428 = (uint8_t)(param_1 >> 0x18u);
-    g_1066942c = 0;
-    g_10669430 = 0u;
-    g_10669434 = 0u;
-    XI_CALL_AT(-4, (uintptr_t)c_10254480, 0x2u, (uintptr_t)0u, (uintptr_t)(&g_10669428), (uintptr_t)0u, 2u, (uintptr_t)(&g_10389d9c), (uintptr_t)0u);
+    *((uint8_t *)&g_10668c78.a_0[0].p_7b0) = (uint8_t)(param_1 >> 0x18u);
+    *((uint8_t **)&g_10668c78.a_0[0].p_7b4) = 0;
+    *((uint32_t *)&g_10668c78.a_0[0].p_7b8) = 0u;
+    *((uint32_t *)&g_10668c78.a_0[0].p_7bc) = 0u;
+    XI_CALL_AT(-4, (uintptr_t)c_10254480, 0x2u, (uintptr_t)0u, (uintptr_t)(((uint8_t *)&g_10668c78.a_0[0].p_7b0)), (uintptr_t)0u, 2u, (uintptr_t)(&g_10389d9c), (uintptr_t)0u);
     return reg_eax;
 }
 

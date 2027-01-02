@@ -1,38 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027cc70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027cc70 */
+#define XI_TYPED
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_1027cc70.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_1027ca10.h"
 #include "Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step_10285830.h"
 
-void Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(struct o_1027cc40_t3 *param_1, struct o_100031f0_4 *param_2, struct o_100013c0_t3 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    *out_eax = param_3;
-    *out_ecx = xi_ld32(XI_PTR(unsigned char *, param_3));
-    *out_edx = param_2;
-    t1 = xi_ld32(XI_PTR(unsigned char *, param_3));
-    t2 = Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, (*out_eax), (pnx_sp0_src - 0xcu), param_2, 0u, out_ecx, out_edx);
+    void *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    *out_eax = (uintptr_t)param_3;
+    *out_ecx = param_3->f_0;
+    *out_edx = (uintptr_t)param_2;
+    t1 = param_3->f_0;
+    t2 = (XI_AT(-12) Chn_do_sqmoMotionDispatchByType_shared_step_wrapper_shared_step(0u, (*out_eax), (uintptr_t)param_2, 0u, out_ecx, out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    eax = t2;
+    eax = (uintptr_t)t2;
     ecx = t3;
     edx = t4;
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_edx = edx;
-    t5 = Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, param_1), eax, (*out_eax), reg_esi, (pnx_sp0_src - 0x14u), out_ecx, out_edx);
+    t5 = (XI_AT(-20) Chn_do_sqmoMotionDispatchByType_shared_step((struct o_1027ca10_0 *)param_1, ((void *)eax), (*out_eax), reg_esi, out_ecx, out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
     *out_edx = edx;
-    { *out_eax = eax; return; }
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Chn_do_sqmoMotionDispatchByType_shared_step_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) Chn_do_sqmoMotionDispatchByType_shared_step_wrapper((struct o_1027cc40_t3 *)(uintptr_t)(a0), (struct o_100031f0_4 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

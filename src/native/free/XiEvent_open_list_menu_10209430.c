@@ -4,32 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "YkCommon_Init_101c8260.h"
+#include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 
-/* not converted yet: YkCommon_Init */
-#ifdef XI_JUDGE32
-#include "YkCommon_Init_101c8260.h"
-#ifdef XI_STACK
-#define YkCommon_Init(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (YkCommon_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define YkCommon_Init(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (YkCommon_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void YkCommon_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkCommon_Init(sp, ...) (YkCommon_Init)(__VA_ARGS__)
-#endif
-/* not converted yet: file_buffer_alloc_and_read */
-#ifdef XI_JUDGE32
-#include "file_buffer_alloc_and_read_101c8290.h"
-#ifdef XI_STACK
-#define file_buffer_alloc_and_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(file_buffer_alloc_and_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define file_buffer_alloc_and_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(file_buffer_alloc_and_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t file_buffer_alloc_and_read(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define file_buffer_alloc_and_read(sp, ...) (file_buffer_alloc_and_read)(__VA_ARGS__)
-#endif
 void XiEvent_open_list_menu(uint32_t pnx_entry, struct o_10209430_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, struct o_10209430_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -55,11 +33,11 @@ void XiEvent_open_list_menu(uint32_t pnx_entry, struct o_10209430_1 *self, uintp
     uintptr_t t12;
     uintptr_t t2;
     struct o_100b0a00_v340 *t3;
-    uint32_t t4;
-    struct o_100b0a00_v340 *t5;
+    uintptr_t t4;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -135,7 +113,7 @@ void XiEvent_open_list_menu(uint32_t pnx_entry, struct o_10209430_1 *self, uintp
             *out_edx = edx;
             t3 = ((struct o_100b0a00_v340 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x68u), &pnx_callee_eax, out_ecx, out_edx)));
         }
-        t4 = (uint32_t)(*out_edx);
+        t4 = (*out_edx);
         if (t3 == 0)
         {
             edx = t4;
@@ -147,14 +125,14 @@ void XiEvent_open_list_menu(uint32_t pnx_entry, struct o_10209430_1 *self, uintp
             eax = (uintptr_t)t3;
             edx = t4;
         E_1020948c:;
-            *out_eax = (uintptr_t)((struct o_100b0a00_v340 *)eax);
+            *out_eax = eax;
             *out_edx = edx;
             {
                 pnx_callee_eax = (*out_eax);
-                t5 = (YkCommon_Init(-8, (uintptr_t)((struct o_100b0a00_v340 *)eax), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_100b0a00_v340 *)pnx_callee_eax));
+                t5 = ((XI_AT(-8) YkCommon_Init((struct o_101c8260_0 *)eax, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
             }
             t6 = (*out_edx);
-            eax = (uintptr_t)t5;
+            eax = t5;
             edx = t6;
         }
     E_10209497:;
@@ -166,7 +144,7 @@ E_1020949d:;
     t7 = self->f_84;
     {
         pnx_callee_eax = (*out_eax);
-        t8 = ((uint32_t)file_buffer_alloc_and_read(-12, 0x0u, t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), 0xau, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t8 = (XI_AT(-12) file_buffer_alloc_and_read(0u, (struct o_101c8290_1 *)t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, reg_edi, (struct o_101c8290_1 *)(*out_esi), 0xau, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -180,8 +158,6 @@ E_1020949d:;
     return;
 }
 
-#undef YkCommon_Init
-#undef file_buffer_alloc_and_read
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

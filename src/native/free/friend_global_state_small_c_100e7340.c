@@ -6,7 +6,7 @@ uintptr_t friend_global_state_small_c(uint32_t param, uint32_t edx, uintptr_t *o
 {
     uintptr_t eax = g_104df770;
     *out_ecx = (((uint32_t)(*out_ecx)) & 0xFFFFFF00u) | (param & 0xFFu);
-    ((struct o_100e19a0_v0 *)eax)->f_294 = (uint8_t)((uint8_t)param);
+    ((struct o_100e19a0_v0 *)eax)->f_294_1 = (uint8_t)((uint8_t)param);
     eax = g_104df770;
     {
         uintptr_t addr = (uint32_t)eax + 0x1C4u;

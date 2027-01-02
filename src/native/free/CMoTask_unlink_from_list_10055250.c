@@ -27,7 +27,7 @@ uintptr_t CMoTask_unlink_from_list(uintptr_t param_1)
         {
             eax = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
             t2 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_4;
-            ((struct o_10029f50_0 *)eax)->f_4 = t2;
+            ((struct o_10005a40_v7412 *)eax)->f_4 = t2;
         }
     }
     return eax;

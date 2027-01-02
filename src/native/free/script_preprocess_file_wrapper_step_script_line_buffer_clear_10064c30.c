@@ -7,23 +7,23 @@
 #include "script_preprocess_file_noop_helper_1006b4f0.h"
 #include "script_preprocess_file_wrapper_step_script_line_buffer_clear_inner_step_1006b5f0.h"
 
-uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t pnx_entry, struct o_10064c30_1 *self, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10064c30_1 *machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t pnx_entry, struct o_10064c30_1 *self, struct o_100642b0_2 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10064c30_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(uintptr_t *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
-#define l_100 (*(struct o_10004f10_18 *)(uintptr_t)(xi_my + (-256)))
+#define l_114 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-260)))
+#define l_100 (*(struct o_100642b0_3 *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_114;
-    struct o_100013c0_t3 l_110;
-    uintptr_t l_10c;
-    struct o_10010020_4 l_108;
-    struct o_10010020_4 l_104;
-    struct o_10004f10_18 l_100;
+    struct o_10005a40_v6732 l_114;
+    struct o_10005a40_v6732 l_110;
+    struct o_10005a40_v6146 l_10c;
+    struct o_10005a40_v6732 l_108;
+    struct o_10005a40_v6732 l_104;
+    struct o_100642b0_3 l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -64,13 +64,13 @@ uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t p
             sf = in_sf;
             of = in_of;
             in_edi = l_110.f_0;
-            in_esi = l_10c;
+            in_esi = l_10c.f_0;
             in_ebp = l_108.f_0;
             in_ebx = l_104.f_0;
             *out_ebp = l_108.f_0;
             *out_ebx = l_104.f_0;
             *out_edi = l_110.f_0;
-            *out_esi = l_10c;
+            *out_esi = l_10c.f_0;
             goto E_10064c73;
         case 2:
             ecx = (*out_ecx);
@@ -84,23 +84,23 @@ uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t p
             sf = in_sf;
             of = in_of;
             in_edi = l_110.f_0;
-            in_esi = l_10c;
+            in_esi = l_10c.f_0;
             in_ebp = l_108.f_0;
             in_ebx = l_104.f_0;
             *out_ebp = l_108.f_0;
             *out_ebx = l_104.f_0;
             *out_edi = l_110.f_0;
-            *out_esi = l_10c;
+            *out_esi = l_10c.f_0;
             goto E_10064c95;
         default:
             break;
     }
     l_104.f_0 = in_ebx;
     l_108.f_0 = in_ebp;
-    l_10c = in_esi;
+    l_10c.f_0 = in_esi;
     l_110.f_0 = in_edi;
     *out_edx = in_edx;
-    script_line_buffer_clear((uint8_t *)(&l_100));
+    script_line_buffer_clear((struct o_100642b0_v189 *)(&l_100));
     t1 = 0u;
     t2 = (*out_edx);
     l_114.f_0 = (uintptr_t)arg1;
@@ -155,7 +155,7 @@ E_10064c73:;
     *out_edx = edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t7 = (XI_AT(-280) gcPMsgDbg_ScanMessageCB(0u, self, (uintptr_t)arg1, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (struct o_10064c30_1 *)(*out_ebx), (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t7 = (XI_AT(-280) gcPMsgDbg_ScanMessageCB(0u, self, (uintptr_t)arg1, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (struct o_10064c30_1 *)(*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t8 = (*out_edx);
     t9 = script_preprocess_file_noop_helper();
@@ -183,4 +183,4 @@ E_10064c95:;
 #undef l_114
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_preprocess_file_wrapper_step_script_line_buffer_clear(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a18) script_preprocess_file_wrapper_step_script_line_buffer_clear(((a0) == 0x10064c73u ? 1u : (a0) == 0x10064c95u ? 2u : 0u), (struct o_10064c30_1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (struct o_10064c30_1 *)(uintptr_t)(a15), (a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))
+#define script_preprocess_file_wrapper_step_script_line_buffer_clear(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (XI_SP(a18) script_preprocess_file_wrapper_step_script_line_buffer_clear(((a0) == 0x10064c73u ? 1u : (a0) == 0x10064c95u ? 2u : 0u), (struct o_10064c30_1 *)(uintptr_t)(a1), (struct o_100642b0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (struct o_10064c30_1 *)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiDancerActor_XiDancerActor_create_furniture_actor(struct o_100ab0f0_2 *param_1, struct o_100ab0f0_2 *param_2, struct o_10014390_v650 *param_3, uint32_t param_4, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void XiDancerActor_XiDancerActor_create_furniture_actor(struct o_10054f80_0 *param_1, struct o_10054f80_0 *param_2, struct o_10014390_v650 *param_3, uint32_t param_4, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiDancerActor_XiDancerActor_create_furniture_actor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiDancerActor_XiDancerActor_create_furniture_actor((struct o_100ab0f0_2 *)(uintptr_t)(a0), (struct o_100ab0f0_2 *)(uintptr_t)(a1), (struct o_10014390_v650 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define XiDancerActor_XiDancerActor_create_furniture_actor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiDancerActor_XiDancerActor_create_furniture_actor((struct o_10054f80_0 *)(uintptr_t)(a0), (struct o_10054f80_0 *)(uintptr_t)(a1), (struct o_10014390_v650 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #endif

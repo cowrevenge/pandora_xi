@@ -16,10 +16,10 @@ uint32_t CEnumPins_Reset(uint32_t pnx_entry, struct o_10261fc0_1 *arg1, uint32_t
     uint32_t reg_edi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10022270_0 *t1;
+    struct o_10261bd0_v27 *t1;
     uintptr_t t2;
-    struct o_10022270_0 **t3;
-    struct o_10022270_0 *t4;
+    struct o_10261bd0_v27 **t3;
+    struct o_10261bd0_v27 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;

@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012a900 */
 #define XI_TYPED
 #include "tkstrncmp_wrapper_step_strncmp_1012a900.h"
-
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
 #include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 uint32_t tkstrncmp_wrapper_step_strncmp(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -153,7 +147,7 @@ E_1012a90e:;
     t1 = (~((uint32_t)ecx)) - 1u;
     *out_eax = (uint32_t)eax;
     *out_ecx = t1;
-    t2 = fn_10312980(arg1, (uintptr_t)((struct x_menu_conf1 *)edx), t1, in_df);
+    t2 = fn_10312980((struct x_menu_conf1 *)arg1, (void *)((struct x_menu_conf1 *)edx), t1, in_df);
     t3 = (*out_ecx);
     if (t2 == 0)
     {
@@ -182,7 +176,6 @@ E_1012a948:;
     return ((uint32_t)eax & 0xffff0000u) | ((uint16_t)esi);
 }
 
-#undef fn_10312980
 #undef l_4
 #undef l_8
 #undef l_c

@@ -10,7 +10,7 @@ void VCalibrate2_es_anmo_inner_step_f(struct o_10170fd0_0 *param_1, uintptr_t *o
     iVar2 = 0;
     for (puVar1 = (uintptr_t)param_1->f_4; ((struct o_10170fd0_v0 *)puVar1) != 0; puVar1 = (uintptr_t)((struct o_10170fd0_v0 *)puVar1)->f_0)
     {
-        iVar2 = iVar2 + ((struct o_10170fd0_v0 *)puVar1)->f_40;
+        iVar2 = iVar2 + (uint32_t)((struct o_10170fd0_v0 *)puVar1)->f_40;
     }
     *out_eax = iVar2;
     return;

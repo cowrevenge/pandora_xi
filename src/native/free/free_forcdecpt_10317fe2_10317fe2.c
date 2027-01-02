@@ -66,7 +66,7 @@ L_10317ff6:;
     if (((int32_t)g_103d023c) <= 1)
     {
         esi = (uint32_t)esi + 1u;
-        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)((int8_t)(*((uint8_t *)esi))))].f_0_1 & 4u;
+        eax = ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)((int8_t)(*((uint8_t *)esi))))].f_0_1 & 4u;
         ecx = g_103d0030;
     }
     else
@@ -91,12 +91,12 @@ L_10317ff6:;
         goto L_10317ff6;
     }
 L_10318022:;
-    t7 = ((struct o_1010c590_v74 *)esi)->f_0;
+    t7 = ((struct o_10108b50_v680 *)esi)->f_0;
     t8 = g_103d0240;
-    ((struct o_1010c590_v74 *)esi)->f_0 = (uint8_t)((uint8_t)t8);
+    ((struct o_10108b50_v680 *)esi)->f_0 = (uint8_t)((uint8_t)t8);
     eax = ((uint32_t)eax & 0xffffff00u) | t7;
     ecx = ((uint32_t)ecx & 0xffffff00u) | t8;
-    esi = (uintptr_t)(&((struct o_1010c590_v74 *)esi)->p_1);
+    esi = (uintptr_t)(&((struct o_10108b50_v680 *)esi)->p_1);
 L_1031802d:;
     t9 = *((uint8_t *)esi);
     *((uint8_t *)esi) = (uint8_t)((uint8_t)((uint32_t)eax));

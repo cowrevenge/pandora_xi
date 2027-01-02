@@ -1,49 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e6f10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e6f10 */
+#define XI_TYPED
 #include "YkWndConquestMain_menu_campsan_inner_step_101e6f10.h"
 
-uint32_t YkWndConquestMain_menu_campsan_inner_step(uint32_t param_1, uint32_t param_2)
+uintptr_t YkWndConquestMain_menu_campsan_inner_step(struct o_101e6d30_0 *param_1, uintptr_t param_2)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    struct o_10023bd0_v525 *edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-
-    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x166u)) >= (int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u)))
+    if (((int16_t)param_1->f_166) >= ((int16_t)param_1->f_168))
     {
-        eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u));
+        eax = (uint32_t)((int16_t)param_1->f_168);
     }
     else
     {
-        edi = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x166u));
+        edi = (uint32_t)((int16_t)param_1->f_166);
         esi = edi << 5u;
-L_101e6f2e: ;
-        t1 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu)) + 0x1cu)) + 4u));
-        if ((uint16_t)t1 != 0xffffu)
+    L_101e6f2e:;
+        t1 = (*(struct o_1004e8d0_v10344 **)(esi + param_1->f_15c + 28))->f_4;
+        if (((uint16_t)t1) != 0xffffu)
         {
-            eax = esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu));
-            edx = xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, param_1 + 0x15cu)) + 0x1cu));
-            if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx + 2u)) != param_2)
+            eax = (uint32_t)esi + (uint32_t)param_1->f_15c;
+            edx = *(struct o_10023bd0_v525 **)(esi + param_1->f_15c + 28);
+            if ((uint32_t)((int16_t)edx->f_2) != param_2)
             {
-                t3 = xi_ld8(XI_PTR(unsigned char *, eax));
-                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)(t3 & 0xfeu));
+                t3 = *((uint8_t *)eax);
+                *((uint8_t *)eax) = (uint8_t)(t3 & 0xfeu);
             }
             else
             {
-                t2 = xi_ld8(XI_PTR(unsigned char *, eax));
-                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)((uint8_t)(t2 | 1u)));
+                t2 = *((uint8_t *)eax);
+                *((uint8_t *)eax) = (uint8_t)((uint8_t)(t2 | 1u));
             }
         }
-        if ((int32_t)(edi + 1u) < (int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u)))
+        if (((int32_t)(edi + 1u)) < ((int16_t)param_1->f_168))
         {
-            esi = esi + 0x20u;
+            esi = (uint32_t)esi + 0x20u;
             edi = edi + 1u;
             goto L_101e6f2e;
         }
-        eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1 + 0x168u));
+        eax = (uint32_t)((int16_t)param_1->f_168);
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndConquestMain_menu_campsan_inner_step(a0, a1) ((uint32_t)(uintptr_t)YkWndConquestMain_menu_campsan_inner_step((struct o_101e6d30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

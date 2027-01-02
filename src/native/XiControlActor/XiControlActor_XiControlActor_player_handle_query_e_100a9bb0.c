@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a9bb0 */
 #define XI_TYPED
 #include "XiControlActor_XiControlActor_player_handle_query_e_100a9bb0.h"
-
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
 #include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
+
 uint32_t XiControlActor_XiControlActor_player_handle_query_e(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -25,7 +14,7 @@ uint32_t XiControlActor_XiControlActor_player_handle_query_e(uint32_t arg1, uint
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    t1 = XiActorHandle_GetActor(-4, (uintptr_t)(&g_1047d600), edx, 0u, out_eax, out_edx);
+    t1 = (XI_AT(-4) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), edx, 0u, out_eax, out_edx));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -46,8 +35,6 @@ L_100a9bd6:;
     return (uint32_t)eax & 0xffffff00u;
     return (uint32_t)eax;
 }
-
-#undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiControlActor_XiControlActor_player_handle_query_e(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiControlActor_XiControlActor_player_handle_query_e((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

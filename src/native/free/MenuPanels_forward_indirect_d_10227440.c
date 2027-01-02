@@ -7,7 +7,7 @@ void MenuPanels_forward_indirect_d(uint32_t in_eax, uintptr_t *out_ecx, uintptr_
 {
     XI_ENTER
     *out_ecx = (uintptr_t)(&g_10667194);
-    (XI_AT(0) DmsgTextSubF_wraps_dtor((struct o_10028640_v16 *)(&g_10667194), (uint32_t)(*out_edx)));
+    (XI_AT(0) DmsgTextSubF_wraps_dtor((struct o_10258930_0 *)(&g_10667194), (uint32_t)(*out_edx)));
     return;
     return;
 }

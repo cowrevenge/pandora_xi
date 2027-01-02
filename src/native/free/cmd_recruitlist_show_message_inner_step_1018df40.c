@@ -6,7 +6,7 @@ void cmd_recruitlist_show_message_inner_step(struct o_1018df40_0 *param_1, uintp
 {
     uintptr_t eax;
     uint32_t edx;
-    eax = (uintptr_t)(&param_1->p_18);
+    eax = (uintptr_t)(&param_1->f_18);
     edx = 0x40u;
 L_1018df48:;
     ((struct o_1018df40_v1 *)eax)[-1].f_4 = (uint8_t)0u;

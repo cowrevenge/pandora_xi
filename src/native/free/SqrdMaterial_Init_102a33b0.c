@@ -18,7 +18,7 @@ void SqrdMaterial_Init(struct o_102a33b0_0 *param_1, uintptr_t *out_eax, uintptr
     param_1->f_10 = (uintptr_t)c_102a3410;
     param_1->f_20 = 0x3e4ccccd;
     param_1->f_24 = 0x3f4ccccd;
-    param_1->f_34 = (uint8_t)0;
+    param_1->f_34_1 = (uint8_t)0;
     param_1->f_30 = 0;
     return;
 }

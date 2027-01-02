@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e1dc0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_101e1dc0.h"
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_101e2480.h"
@@ -6,7 +7,7 @@
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_a_101e1d00.h"
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_b_101e28b0.h"
 
-void YkWndCombine_Recv_inner_step_shared_step_inner_step(struct o_101e1dc0_0 *param_1, struct o_101e1b10_v8 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void YkWndCombine_Recv_inner_step_shared_step_inner_step(struct o_101e1dc0_0 *param_1, struct o_101e1d70_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_esi = 0u;
@@ -47,13 +48,13 @@ void YkWndCombine_Recv_inner_step_shared_step_inner_step(struct o_101e1dc0_0 *pa
         goto L_101e1e10;
     }
     esi = (uintptr_t)param_1->f_0;
-    t3 = ((struct o_101e1b10_v1 *)esi)->f_20;
+    t3 = *(struct o_101e1b10_v1 **)((unsigned char *)((struct o_101e1b10_v1 *)esi) + XI_BY(0x20, 0x24));
     param_1->f_0 = t3;
     eax = (uintptr_t)t3;
 L_101e1dda:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step((struct o_101e2480_0 *)((struct o_101e1dc0_v17 *)esi));
+    t4 = YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step((struct x_XiDateTime *)((struct o_101e1dc0_v17 *)esi));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -69,13 +70,13 @@ L_101e1dda:;
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-    ((struct o_101e1dc0_v17 *)esi)->f_20 = 0;
+    *(struct o_101e1b10_v1 **)((unsigned char *)((struct o_101e1dc0_v17 *)esi) + XI_BY(0x20, 0x24)) = 0;
     *out_eax = eax;
-    t8 = ((struct o_101e1dc0_v33 *)YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_101e1d40_0 *)param_1));
+    t8 = ((struct o_101e1dc0_v33 *)YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_101e1b10_v1 **)param_1));
     eax = (uintptr_t)t8;
     if (((struct o_101e1dc0_v33 *)eax) != 0)
     {
-        ((struct o_101e1dc0_v33 *)eax)->f_20 = (uintptr_t)((struct o_101e1dc0_v17 *)esi);
+        *(uintptr_t *)((unsigned char *)((struct o_101e1dc0_v33 *)eax) + XI_BY(0x20, 0x24)) = (uintptr_t)((struct o_101e1dc0_v17 *)esi);
     }
     ((struct o_101e1dc0_v17 *)esi)->f_0 = 3u;
     if (param_1->f_0 == 0)
@@ -89,4 +90,4 @@ L_101e1e10:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_Recv_inner_step_shared_step_inner_step(a0, a1, a2, a3, a4, a5) YkWndCombine_Recv_inner_step_shared_step_inner_step((struct o_101e1dc0_0 *)(uintptr_t)(a0), (struct o_101e1b10_v8 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step(a0, a1, a2, a3, a4, a5) YkWndCombine_Recv_inner_step_shared_step_inner_step((struct o_101e1dc0_0 *)(uintptr_t)(a0), (struct o_101e1d70_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

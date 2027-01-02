@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_float_math_routine_b_10274c70.h"
 
-uint32_t SqVec_float_math_routine_b(struct o_1001e6d0_1 *arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t SqVec_float_math_routine_b(struct o_10003890_v392 *arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d5;
     double d7;
@@ -34,4 +34,4 @@ uint32_t SqVec_float_math_routine_b(struct o_1001e6d0_1 *arg1, uintptr_t arg_0x8
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqVec_float_math_routine_b((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqVec_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqVec_float_math_routine_b((struct o_10003890_v392 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

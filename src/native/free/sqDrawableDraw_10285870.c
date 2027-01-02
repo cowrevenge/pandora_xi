@@ -2,16 +2,23 @@
 #define XI_TYPED
 #include "sqDrawableDraw_10285870.h"
 
-void sqDrawableDraw(struct o_10285870_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
+void sqDrawableDraw(void *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t arg_0x4)
 {
-    uintptr_t target = self->f_30;
-    if (target != 0)
+    uint32_t in_edx = 0u;
+    uint32_t v_eax;
+    uintptr_t v_ecx;
+    if (((struct o_10285870_5 *)arg_0x4)->f_30 == 0u)
     {
-        *out_ecx = (uintptr_t)self;
-        *out_eax = target;
-        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        goto L_10285881;
     }
+    v_eax = ((struct o_10285870_5 *)arg_0x4)->f_30;
+    v_ecx = (uintptr_t)((struct o_10285870_5 *)arg_0x4);
+    arg_0x4 = v_ecx;
+    *out_eax = XI_CALL((uintptr_t)v_eax, 0x17u, (uintptr_t)v_eax, (uintptr_t)v_ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
+    return;
+L_10285881:;
+    return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqDrawableDraw(a0, a1, a2, a3, a4) sqDrawableDraw((struct o_10285870_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define sqDrawableDraw(a0, a1, a2, a3, a4, a5) sqDrawableDraw((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5))

@@ -44,7 +44,7 @@ L_1002b486:;
     edx = edx + 1u;
 L_1002b495:;
     *out_edx = edx;
-    return ((uint32_t)(*((uintptr_t *)eax)) & 0xffffff00u) | (((struct o_n17831 *)(*((uintptr_t *)eax)))->f_c != 0u);
+    return ((uint32_t)(*((uintptr_t *)eax)) & 0xffffff00u) | (((struct o_n21856 *)(*((uintptr_t *)eax)))->f_c != 0u);
 L_1002b4a3:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;

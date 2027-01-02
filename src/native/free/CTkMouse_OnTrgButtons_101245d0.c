@@ -6,12 +6,12 @@
 #include "FontGlyphCache_AddToCounter_1025e230.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-uint32_t CTkMouse_OnTrgButtons(struct o_101245d0_0 *self, struct o_100f25f0_2 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CTkMouse_OnTrgButtons(struct o_101245d0_0 *self, struct o_101245d0_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
     uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
@@ -47,18 +47,18 @@ uint32_t CTkMouse_OnTrgButtons(struct o_101245d0_0 *self, struct o_100f25f0_2 *a
         goto L_101245ff;
     }
     edx = t5;
-    ((XI_AT(-16) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_10124640_1 *)arg1, arg2, arg2, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-16) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_100ad950_2 *)arg1, arg2, arg2, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     return reg_eax;
 L_101245ff:;
     *out_edx = (uint32_t)((int16_t)arg2);
     FontGlyphCache_AddToCounter((uint32_t)((int16_t)arg2));
     t6 = (*out_edx);
-    ((XI_AT(-20) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_10124640_1 *)arg1, arg2, (uintptr_t)arg1, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-20) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_100ad950_2 *)arg1, arg2, (uintptr_t)arg1, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     return reg_eax;
 L_10124622:;
-    ((XI_AT(-16) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_10124640_1 *)arg1, arg2, eax, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-16) CTkMouse_OnMouseMove((struct o_10124640_0 *)self, (struct o_100ad950_2 *)arg1, arg2, eax, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMouse_OnTrgButtons(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMouse_OnTrgButtons((struct o_101245d0_0 *)(uintptr_t)(a0), (struct o_100f25f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CTkMouse_OnTrgButtons(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMouse_OnTrgButtons((struct o_101245d0_0 *)(uintptr_t)(a0), (struct o_101245d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

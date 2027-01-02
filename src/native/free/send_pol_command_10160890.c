@@ -6,17 +6,16 @@ uintptr_t send_pol_command(void *self, uint32_t in_eax, uint32_t in_edx, uintptr
 {
     XI_ENTER
     uint32_t eax;
-    if (arg_0x8 == 0u)
+    if (((uint8_t)arg_0x8) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | arg_0x8;
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg_0x8);
         goto L_101608ad;
     }
-    eax = (in_eax & 0xffffff00u) | arg_0x8;
+    eax = (in_eax & 0xffffff00u) | ((uint8_t)arg_0x8);
     arg_0x8 = 0u;
     arg_0x4 = (uintptr_t)(&g_10376384);
-    return XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0xfu, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    return XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)in_edx, 2u, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8);
 L_101608ad:;
-    return eax;
     return eax;
 }
 

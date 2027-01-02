@@ -6,12 +6,12 @@ void FsTextInput_defaultCB(struct o_101ba1c0_0 *self, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_101b9ec0_v11 *ecx;
+    struct o_101ba1c0_v0 *ecx;
     uintptr_t esi;
     struct o_100013c0_t3 *t1;
-    struct o_101b9ec0_t3 *t2;
+    struct o_101ba1c0_v5 *t2;
     uintptr_t t3;
-    struct o_101b9ec0_t3 *t4;
+    struct o_101ba1c0_v5 *t4;
     uintptr_t t5;
     self->f_0 = (uintptr_t)c_10337b28;
     if (self->f_4 != 0)

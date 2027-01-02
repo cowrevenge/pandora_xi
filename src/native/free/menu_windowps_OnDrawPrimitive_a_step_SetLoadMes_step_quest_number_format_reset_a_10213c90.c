@@ -6,11 +6,11 @@
 #include "pol_viewer_api_slot_698_wrapper_wrapper_10216050.h"
 #include "quest_number_format_reset_10212100.h"
 
-uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(struct o_10213c90_0 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(struct o_10213c90_0 *self, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
@@ -28,22 +28,22 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     t3 = (*out_edx);
     if (((int32_t)t2) <= 0)
     {
-        eax = (uint32_t)t2;
+        eax = t2;
         edx = t3;
         ebx = (uint32_t)t2;
     }
     else
     {
-        eax = (uint32_t)t2;
+        eax = t2;
         ebx = (uint32_t)t2;
         edx = (uintptr_t)(&self->f_10);
         edi = 0x1fu;
     L_10213cb1:;
-        if ((*((struct o_10213c90_v15 **)edx)) != 0)
+        if ((*((struct o_102133c0_v233 **)edx)) != 0)
         {
-            ecx = (uintptr_t)(*((struct o_10213c90_v15 **)edx));
-            *out_edx = (uintptr_t)((struct o_10213c90_v15 **)edx);
-            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_10213c90_v15 *)ecx)), 0u);
+            ecx = (uintptr_t)(*((struct o_102133c0_v233 **)edx));
+            *out_edx = (uintptr_t)((struct o_102133c0_v233 **)edx);
+            t4 = (quest_number_format_reset((struct o_10212100_0 *)((struct o_102133c0_v233 *)ecx)), 0u);
             t5 = (*out_edx);
             eax = t4;
             edx = t5;
@@ -70,8 +70,8 @@ uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_forma
     }
     *out_ebx = in_ebx;
     return ebx;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a((struct o_10213c90_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a((struct o_10213c90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

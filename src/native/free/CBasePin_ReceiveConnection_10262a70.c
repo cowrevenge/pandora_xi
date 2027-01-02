@@ -2,26 +2,26 @@
 #define XI_TYPED
 #include "CBasePin_ReceiveConnection_10262a70.h"
 
-uintptr_t CBasePin_ReceiveConnection(uint32_t pnx_entry, void *self, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t machine_ebp, struct o_1019f740_11 *machine_ebx, struct o_10262a70_11 *machine_edi, struct o_10262a70_t32 **machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBasePin_ReceiveConnection(uint32_t pnx_entry, void *self, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t machine_ebp, struct o_1000d400_0 **machine_ebx, struct o_10262a70_11 *machine_edi, struct o_10262a70_t32 **machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
@@ -331,9 +331,9 @@ uintptr_t CBasePin_ReceiveConnection(uint32_t pnx_entry, void *self, uintptr_t a
     l_14.f_0 = in_ebp;
     l_18.f_0 = in_esi;
     l_1c.f_0 = in_edi;
-    if (((struct o_1019f740_11 *)arg_0x8) != 0)
+    if (((struct o_1000d400_0 **)arg_0x8) != 0)
     {
-        ebx = (uintptr_t)((struct o_1019f740_11 *)arg_0x8);
+        ebx = (uintptr_t)((struct o_1000d400_0 **)arg_0x8);
         loc_c = t1;
     E_10262a9b:;
         if (arg3 != 0)
@@ -529,9 +529,9 @@ E_10262ba9:;
     goto L_10262bae;
 L_10262b5a:;
 E_10262b5a:;
-    ((struct o_10262a70_v278 *)edi)->f_c = (uintptr_t)((struct o_1019f740_11 *)ebx);
-    l_20.f_0 = (uintptr_t)((struct o_1019f740_11 *)ebx);
-    XI_CALL_AT(-28, (uintptr_t)((struct o_1019f740_11 *)ebx)->f_0->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1019f740_11 *)ebx)->f_0, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1019f740_11 *)ebx));
+    ((struct o_10262a70_v278 *)edi)->f_c = (uintptr_t)((struct o_1000d400_0 **)ebx);
+    l_20.f_0 = (uintptr_t)((struct o_1000d400_0 **)ebx);
+    XI_CALL_AT(-28, (uintptr_t)(*((struct o_1000d400_0 **)ebx))->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_1000d400_0 **)ebx)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_1000d400_0 **)ebx));
     l_20.f_0 = arg3;
     *out_eax = arg3;
     *out_edx = (uintptr_t)(*((struct o_10262a70_t32 **)esi));
@@ -603,4 +603,4 @@ E_10262b92:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ReceiveConnection(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) CBasePin_ReceiveConnection(((a0) == 0x10262a91u ? 1u : (a0) == 0x10262a9bu ? 2u : (a0) == 0x10262aa3u ? 3u : (a0) == 0x10262aadu ? 4u : (a0) == 0x10262ad2u ? 5u : (a0) == 0x10262ae3u ? 6u : (a0) == 0x10262aedu ? 7u : (a0) == 0x10262af4u ? 8u : (a0) == 0x10262b05u ? 9u : (a0) == 0x10262b19u ? 10u : (a0) == 0x10262b28u ? 11u : (a0) == 0x10262b38u ? 12u : (a0) == 0x10262b43u ? 13u : (a0) == 0x10262b4bu ? 14u : (a0) == 0x10262b53u ? 15u : (a0) == 0x10262b5au ? 16u : (a0) == 0x10262b75u ? 17u : (a0) == 0x10262b83u ? 18u : (a0) == 0x10262b92u ? 19u : (a0) == 0x10262ba9u ? 20u : (a0) == 0x10262baeu ? 21u : (a0) == 0x10262bb6u ? 22u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_10010020_4 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_1019f740_11 *)(uintptr_t)(a10), (struct o_10262a70_11 *)(uintptr_t)(a11), (struct o_10262a70_t32 **)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define CBasePin_ReceiveConnection(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a13) CBasePin_ReceiveConnection(((a0) == 0x10262a91u ? 1u : (a0) == 0x10262a9bu ? 2u : (a0) == 0x10262aa3u ? 3u : (a0) == 0x10262aadu ? 4u : (a0) == 0x10262ad2u ? 5u : (a0) == 0x10262ae3u ? 6u : (a0) == 0x10262aedu ? 7u : (a0) == 0x10262af4u ? 8u : (a0) == 0x10262b05u ? 9u : (a0) == 0x10262b19u ? 10u : (a0) == 0x10262b28u ? 11u : (a0) == 0x10262b38u ? 12u : (a0) == 0x10262b43u ? 13u : (a0) == 0x10262b4bu ? 14u : (a0) == 0x10262b53u ? 15u : (a0) == 0x10262b5au ? 16u : (a0) == 0x10262b75u ? 17u : (a0) == 0x10262b83u ? 18u : (a0) == 0x10262b92u ? 19u : (a0) == 0x10262ba9u ? 20u : (a0) == 0x10262baeu ? 21u : (a0) == 0x10262bb6u ? 22u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_10005a40_v6732 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_1000d400_0 **)(uintptr_t)(a10), (struct o_10262a70_11 *)(uintptr_t)(a11), (struct o_10262a70_t32 **)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

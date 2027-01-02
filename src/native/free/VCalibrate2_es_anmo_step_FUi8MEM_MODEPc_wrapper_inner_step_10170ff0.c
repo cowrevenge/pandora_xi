@@ -5,7 +5,7 @@
 void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(struct o_10170ff0_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax)
 {
     *out_eax = in_ecx;
-    param_1->f_0 = (uintptr_t)c_1033666c;
+    param_1->f_0 = (struct o_1000d080_v0 *)c_1033666c;
     param_1->f_1a8 = (uint8_t)0;
     return;
 }

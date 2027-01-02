@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_IsBound_10257b30.h"
 
-uint32_t DmsgText_IsBound(struct o_10028cd0_v170 *self, uintptr_t eax, uintptr_t ecx)
+uint32_t DmsgText_IsBound(struct o_10005a40_v6916 *self, uintptr_t eax, uintptr_t ecx)
 {
     uint32_t val = self->f_4;
     uint32_t result = (val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
@@ -11,4 +11,4 @@ uint32_t DmsgText_IsBound(struct o_10028cd0_v170 *self, uintptr_t eax, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_IsBound(a0, a1, a2) DmsgText_IsBound((struct o_10028cd0_v170 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define DmsgText_IsBound(a0, a1, a2) DmsgText_IsBound((struct o_10005a40_v6916 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

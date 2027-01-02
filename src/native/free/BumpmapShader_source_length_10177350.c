@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "BumpmapShader_source_length_10177350.h"
 
-uint32_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df)
+uintptr_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df)
 {
     uintptr_t edi = (uintptr_t)self->f_4;
     uint32_t ecx = 0xFFFFFFFFu;
@@ -29,4 +29,4 @@ uint32_t BumpmapShader_source_length(struct o_10177350_0 *self, uint32_t in_df)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BumpmapShader_source_length(a0, a1) BumpmapShader_source_length((struct o_10177350_0 *)(uintptr_t)(a0), (a1))
+#define BumpmapShader_source_length(a0, a1) ((uint32_t)(uintptr_t)BumpmapShader_source_length((struct o_10177350_0 *)(uintptr_t)(a0), (a1)))

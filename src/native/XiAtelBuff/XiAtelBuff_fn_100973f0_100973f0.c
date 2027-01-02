@@ -1,23 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100973f0 */
 #define XI_TYPED
 #include "XiAtelBuff_fn_100973f0_100973f0.h"
+#include "XiSkeletonActor_GetDvdPosUpperBodyLayer_ii_100cf100.h"
 #include "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h"
 #include "XiSkeletonActor_XiSkeletonActor_refresh_part_visibility_100cf0b0.h"
 #include "XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled_100cf060.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-/* not converted yet: XiSkeletonActor_GetDvdPosUpperBodyLayer_ii */
-#ifdef XI_JUDGE32
-#include "XiSkeletonActor_GetDvdPosUpperBodyLayer_ii_100cf100.h"
-#ifdef XI_STACK
-#define XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiSkeletonActor_GetDvdPosUpperBodyLayer_ii)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiSkeletonActor_GetDvdPosUpperBodyLayer_ii)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(sp, ...) (XiSkeletonActor_GetDvdPosUpperBodyLayer_ii)(__VA_ARGS__)
-#endif
 uint32_t XiAtelBuff_fn_100973f0(uint32_t pnx_entry, struct o_100973f0_1 *self, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_100973f0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -44,7 +33,7 @@ uint32_t XiAtelBuff_fn_100973f0(uint32_t pnx_entry, struct o_100973f0_1 *self, u
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct o_100441a0_v15 *t15;
+    struct o_1001ad00_v432 *t15;
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
@@ -52,7 +41,7 @@ uint32_t XiAtelBuff_fn_100973f0(uint32_t pnx_entry, struct o_100973f0_1 *self, u
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    struct o_1005e0e0_0 *t22;
+    struct o_10005a40_v6471 *t22;
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
@@ -62,7 +51,7 @@ uint32_t XiAtelBuff_fn_100973f0(uint32_t pnx_entry, struct o_100973f0_1 *self, u
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -314,12 +303,12 @@ E_10097420:;
         E_1009744c:;
             *out_eax = eax;
             *out_edx = edx;
-            t7 = (XI_AT(-16) XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled((struct o_100cf060_0 *)((struct o_1008c480_6 *)ecx), loc_c, (*out_edx), &pnx_callee_eax, out_edx));
+            t7 = (XI_AT(-16) XiSkeletonActor_XiSkeletonActor_refresh_parts_if_modeled((struct o_100cf060_0 *)ecx, loc_c, (*out_edx), &pnx_callee_eax, out_edx));
             t8 = (*out_edx);
             *out_edx = t8;
             {
                 l_c.f_0 = 0u;
-                ((uint32_t)XiSkeletonActor_GetDvdPosUpperBodyLayer_ii(-16, (uintptr_t)self->f_a0, (*out_eax), (*out_edx), &pnx_callee_eax, out_edx));
+                (XI_AT(-16) XiSkeletonActor_GetDvdPosUpperBodyLayer_ii((struct o_100cf100_0 *)self->f_a0, (*out_eax), (*out_edx), &pnx_callee_eax, out_edx));
             }
             t9 = (*out_edx);
             edx = t9;
@@ -331,7 +320,7 @@ E_10097420:;
         E_10097438:;
             *out_eax = eax;
             *out_edx = edx;
-            t4 = (XI_AT(-16) XiSkeletonActor_XiSkeletonActor_refresh_part_visibility((struct o_100cf0b0_0 *)((struct o_1008c480_6 *)ecx), loc_c, (*out_edx), out_edx));
+            t4 = (XI_AT(-16) XiSkeletonActor_XiSkeletonActor_refresh_part_visibility((struct o_100cf0b0_0 *)((struct o_100973f0_v110 *)ecx), loc_c, (*out_edx), out_edx));
             t5 = (*out_edx);
             *out_edx = t5;
             {
@@ -370,7 +359,7 @@ E_1009748a:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)ecx);
     t12 = *((uintptr_t *)ecx);
-    t13 = XI_CALL_AT(-8, (uintptr_t)((struct o_100441a0_v15 *)t12)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)0x27808080u);
+    t13 = XI_CALL_AT(-8, (uintptr_t)((struct o_1001ad00_v432 *)t12)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)0x27808080u);
     t14 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -378,10 +367,10 @@ E_1009748a:;
     return ((uint32_t)t13 & 0xffffff00u) | 1u;
 L_10097499:;
 E_10097499:;
-    *out_eax = (uintptr_t)(*((struct o_100441a0_v15 **)ecx));
+    *out_eax = (uintptr_t)((struct o_1002dc10_v2476 *)ecx)->f_0;
     *out_edx = edx;
-    t15 = *((struct o_100441a0_v15 **)ecx);
-    t16 = XI_CALL_AT(-8, (uintptr_t)t15->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100441a0_v15 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)0x808080u);
+    t15 = ((struct o_1002dc10_v2476 *)ecx)->f_0;
+    t16 = XI_CALL_AT(-8, (uintptr_t)t15->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1002dc10_v2476 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)0x808080u);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -401,7 +390,7 @@ E_100974a8:;
         self->f_128 = t18;
         *out_edx = t19->f_0;
         t20 = t19->f_0;
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100973f0_v163 *)t20)->f_30_4, 0x12u, (uintptr_t)0u, (uintptr_t)t19, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100973f0_v163 *)t20)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t19, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
         t21 = (*out_edx);
         edx = t21;
     }
@@ -414,10 +403,10 @@ E_100974c4:;
     {
         ecx = (uintptr_t)self->f_a0;
     E_100974d4:;
-        *out_eax = (uintptr_t)(*((struct o_1005e0e0_0 **)ecx));
+        *out_eax = (uintptr_t)(*((struct o_10005a40_v6471 **)ecx));
         *out_edx = edx;
-        t22 = *((struct o_1005e0e0_0 **)ecx);
-        t23 = XI_CALL_AT(-8, (uintptr_t)t22->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005e0e0_0 **)ecx), (uintptr_t)0u, 0u);
+        t22 = *((struct o_10005a40_v6471 **)ecx);
+        t23 = XI_CALL_AT(-8, (uintptr_t)t22->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10005a40_v6471 **)ecx), (uintptr_t)0u, 0u);
         t24 = (*out_edx);
         if (((uint32_t)t23 & 0xff000000u) == 0u)
         {
@@ -431,7 +420,7 @@ E_100974c4:;
             *out_eax = eax;
             *out_edx = self->f_a0->f_0;
             t25 = self->f_a0->f_0;
-            t26 = XI_CALL_AT(-8, (uintptr_t)((struct o_100973f0_v163 *)t25)->f_30_4, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_a0, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
+            t26 = XI_CALL_AT(-8, (uintptr_t)((struct o_100973f0_v163 *)t25)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_a0, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
             t27 = (*out_edx);
             eax = t26;
             edx = t27;
@@ -445,7 +434,6 @@ E_100974f0:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef XiSkeletonActor_GetDvdPosUpperBodyLayer_ii
 #undef l_4
 #undef l_8
 #undef l_c

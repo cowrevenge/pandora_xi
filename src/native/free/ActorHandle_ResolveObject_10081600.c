@@ -9,15 +9,15 @@ struct o_10081600_r *ActorHandle_ResolveObject(struct o_10081600_0 *self, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n17968 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_n17968 l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_100013c0_t3 l_c;
 #endif
     uintptr_t eax;
     uint32_t edx;
@@ -35,15 +35,15 @@ struct o_10081600_r *ActorHandle_ResolveObject(struct o_10081600_0 *self, uintpt
     {
         goto L_10081682;
     }
-    if (!(((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u))
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u))
     {
         goto L_1008163d;
     }
-    if (((struct o_10077cf0_v12 *)eax)->f_78 != self->f_8_4)
+    if (((struct o_10077950_v12 *)eax)->f_78 != self->f_8_4)
     {
         goto L_1008163d;
     }
-    return (struct o_10081600_r *)((struct o_10077cf0_v12 *)eax)->f_a0;
+    return (struct o_10081600_r *)((struct o_10077950_v12 *)eax)->f_a0;
 L_1008163d:;
     edx = 0u;
 L_1008163f:;
@@ -53,16 +53,16 @@ L_1008163f:;
         goto L_10081667;
     }
     eax = g_10480af0.a_0[(int32_t)edx];
-    if (!(((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u))
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u))
     {
         goto L_10081667;
     }
-    if (((struct o_10077cf0_v12 *)eax)->f_78 == 0x4000000u)
+    if (((struct o_10077950_v12 *)eax)->f_78 == 0x4000000u)
     {
-        eax = ((struct o_10077cf0_v12 *)eax)->f_78;
+        eax = ((struct o_10077950_v12 *)eax)->f_78;
         goto L_10081667;
     }
-    eax = ((struct o_10077cf0_v12 *)eax)->f_78;
+    eax = ((struct o_10077950_v12 *)eax)->f_78;
     if (eax == self->f_8_4)
     {
         goto L_10081689;
@@ -78,16 +78,16 @@ L_10081667:;
     *out_edx = edx;
     t3 = ActorHandle_Constructor((struct o_100814a0_0 *)(&l_c));
     t4 = (uint32_t)(*out_edx);
-    ActorHandle_Destructor((struct o_10002780_0 *)(&l_c));
+    ActorHandle_Destructor((struct o_10004ed0_0 *)(&l_c));
 L_10081682:;
     return 0;
 L_10081689:;
-    t1 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)edx])->f_78;
+    t1 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)edx])->f_78;
     l_14.f_0 = t1;
-    t2 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)edx])->f_74;
+    t2 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)edx])->f_74;
     l_18.f_0 = t2;
-    ActorHandle_SetFields((struct o_10081530_0 *)self, t2, t1);
-    return (struct o_10081600_r *)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)self->f_4)])->f_a0;
+    ActorHandle_SetFields((struct o_10067a30_1 *)self, t2, t1);
+    return (struct o_10081600_r *)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)self->f_4)])->f_a0;
 }
 
 #undef l_10

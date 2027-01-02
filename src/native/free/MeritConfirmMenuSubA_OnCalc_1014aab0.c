@@ -68,7 +68,7 @@ uintptr_t MeritConfirmMenuSubA_OnCalc(struct o_1014aab0_0 *self, uint32_t in_edx
     edx = t3;
     esi = t2;
     t4 = g_106636a0;
-    ((struct o_10142170_v36 *)t4)->f_2a_2 = (uint16_t)0xcu;
+    ((struct o_10142170_v36 *)t4)->f_2a = (uint16_t)0xcu;
     if (((int32_t)esi) < 0)
     {
         eax = t4;
@@ -109,7 +109,7 @@ L_1014a9d0:;
         edx = t13;
         esi = t12;
         t14 = g_106636a0;
-        ((struct o_10142170_v36 *)t14)->f_2a_2 = (uint16_t)0xcu;
+        ((struct o_10142170_v36 *)t14)->f_2a = (uint16_t)0xcu;
         if (((int32_t)esi) <= 0)
         {
             eax = t14;

@@ -36,7 +36,7 @@ L_1025b59f:;
     DmsgText_SelectTableByLanguage(eax);
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
-    return (uintptr_t)g_10669464[(int32_t)((uint32_t)arg1)];
+    return (uintptr_t)(*((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec))[(int32_t)((uint32_t)arg1)];
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

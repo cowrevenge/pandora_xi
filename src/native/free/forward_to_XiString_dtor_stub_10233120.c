@@ -3,7 +3,7 @@
 #include "forward_to_XiString_dtor_stub_10233120.h"
 #include "XiString_dtor_1018d250.h"
 
-uintptr_t forward_to_XiString_dtor_stub(struct o_10233120_0 *self, uintptr_t in_eax, uint32_t in_edx)
+uintptr_t forward_to_XiString_dtor_stub(struct o_1004e8d0_v14416 *self, uintptr_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -18,4 +18,4 @@ uintptr_t forward_to_XiString_dtor_stub(struct o_10233120_0 *self, uintptr_t in_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_XiString_dtor_stub(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) forward_to_XiString_dtor_stub((struct o_10233120_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))))
+#define forward_to_XiString_dtor_stub(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) forward_to_XiString_dtor_stub((struct o_1004e8d0_v14416 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))))

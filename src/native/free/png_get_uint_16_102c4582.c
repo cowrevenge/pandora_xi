@@ -4,8 +4,8 @@
 
 uintptr_t png_get_uint_16(uintptr_t ecx, uintptr_t edx, uintptr_t in_eax)
 {
-    uint32_t eax = ((uint32_t)in_eax & 0xFFFF0000u) | ((uint32_t)((struct o_102c4582_0 *)ecx)->f_0_1);
-    ecx = ((uint32_t)ecx & 0xFFFF0000u) | ((uint32_t)((struct o_102c4582_0 *)ecx)->f_1_1);
+    uint32_t eax = ((uint32_t)in_eax & 0xFFFF0000u) | ((uint32_t)((struct o_102bcb20_v88 *)ecx)->f_0_1);
+    ecx = ((uint32_t)ecx & 0xFFFF0000u) | ((uint32_t)((struct o_102bcb20_v88 *)ecx)->f_1_1);
     eax = (uint32_t)(eax << 8);
     eax = (uint32_t)(eax + ((uint32_t)ecx));
     return eax;

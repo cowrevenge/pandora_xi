@@ -3,15 +3,15 @@
 #include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_100f2370.h"
 #include "FFMsg_MsgOperation_InitNormalReplyOperation_100f3790.h"
 
-uintptr_t YkWndMessage_do_MsgOperation_InitNormalReplyOperation(struct o_100f2310_0 *self, uint32_t arg4, struct o_10004f10_18 *arg5, struct o_10004f10_18 *arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uintptr_t arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t YkWndMessage_do_MsgOperation_InitNormalReplyOperation(struct o_100f2310_0 *self, uint32_t arg4, struct x_menu_conf1 *arg5, struct o_10004f10_18 *arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uintptr_t arg1, uint32_t arg2, uint32_t arg3)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
-    uintptr_t reg_ebx = 0u;
+    uint32_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
     uintptr_t reg_edx = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     struct o_100f2240_v1 *ecx;
     uint32_t t1;
     uintptr_t t2;
@@ -28,9 +28,9 @@ L_100f2381:;
         self->f_8 = (uint16_t)1u;
     }
     t1 = ((uint32_t)arg1 & 0xffff0000u) | self->f_8;
-    t2 = (XI_AT(-52) FFMsg_MsgOperation_InitNormalReplyOperation((struct o_100f3790_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)arg6, arg7, arg8, arg9, arg10, (void *)self, t1, (struct o_1000da80_t3 *)arg1, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_edx));
+    t2 = (XI_AT(-52) FFMsg_MsgOperation_InitNormalReplyOperation((struct o_100f3790_0 *)ecx, arg2, arg3, arg4, arg5, (uintptr_t)arg6, arg7, arg8, arg9, arg10, (void *)self, t1, (struct o_100033c0_v18 *)arg1, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_edx));
     return t2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMessage_do_MsgOperation_InitNormalReplyOperation(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a11) YkWndMessage_do_MsgOperation_InitNormalReplyOperation((struct o_100f2310_0 *)(uintptr_t)(a0), (a1), (struct o_10004f10_18 *)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10))))
+#define YkWndMessage_do_MsgOperation_InitNormalReplyOperation(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a11) YkWndMessage_do_MsgOperation_InitNormalReplyOperation((struct o_100f2310_0 *)(uintptr_t)(a0), (a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10))))

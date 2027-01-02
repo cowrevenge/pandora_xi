@@ -12,9 +12,9 @@ void XiEvent_CodeSetWind(struct o_100afcf0_0 *param_1, uintptr_t in_esi, uintptr
     uintptr_t uVar1;
     *out_eax = (XiEvent_XiEvent_save_wind_default(), 0u);
     uVar1 = ((XI_AT(-12) XiEvent_getwork(1u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((struct o_10046380_v14 *)g_1065cb04)->f_138 = uVar1;
+    ((struct o_1003d9a0_v19 *)g_1065cb04)->f_138 = uVar1;
     uVar1 = ((XI_AT(-12) XiEvent_getwork(3u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
-    ((struct o_10046380_v14 *)g_1065cb04)->f_13c = uVar1;
+    ((struct o_1003d9a0_v19 *)g_1065cb04)->f_13c = uVar1;
     param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 5);
     return;
 }

@@ -1,16 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fcf60 */
 #define XI_TYPED
 #include "YkWndMapList_YkWndMapList_do_item_container_is_accessible_101fcf60.h"
+#include "GetMenuRes_101cb830.h"
 #include "YkWndMapList_YkWndMapList_menu_prvdungp_101fcec0.h"
 #include "item_container_is_accessible_101cb7a0.h"
 
-/* not converted yet: GetMenuRes */
-#ifdef XI_JUDGE32
-#include "GetMenuRes_101cb830.h"
-#define GetMenuRes(a0, a1) ((uintptr_t)(uint32_t)(GetMenuRes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t GetMenuRes(uintptr_t, uintptr_t);
-#endif
 uintptr_t YkWndMapList_YkWndMapList_do_item_container_is_accessible(struct o_101fcf60_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -49,8 +43,6 @@ uintptr_t YkWndMapList_YkWndMapList_do_item_container_is_accessible(struct o_101
     }
     return eax;
 }
-
-#undef GetMenuRes
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndMapList_YkWndMapList_do_item_container_is_accessible(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndMapList_YkWndMapList_do_item_container_is_accessible((struct o_101fcf60_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

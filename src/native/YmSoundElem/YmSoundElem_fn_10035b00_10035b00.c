@@ -15,7 +15,7 @@ void YmSoundElem_fn_10035b00(struct o_10035b00_0 *self, uint32_t in_edx, uintptr
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -29,14 +29,14 @@ void YmSoundElem_fn_10035b00(struct o_10035b00_0 *self, uint32_t in_edx, uintptr
     uintptr_t t8;
     uintptr_t t9;
     t1 = self->f_34;
-    self->f_0 = (struct o_100013c0_v172 *)c_1032a904;
-    if ((t1 - 1u) > 7u)
+    self->f_0 = (struct o_10035940_v52 *)c_1032a904;
+    if (((uint32_t)t1 - 1u) > 7u)
     {
-        eax = t1 - 1u;
+        eax = (uint32_t)t1 - 1u;
         edx = in_edx;
         goto L_10035b90;
     }
-    eax = t1 - 1u;
+    eax = (uint32_t)t1 - 1u;
     switch ((uint32_t)eax)
     {
         case 0:

@@ -18,7 +18,7 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
@@ -26,19 +26,19 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
     struct o_100013c0_t3 l_40;
-    struct o_10010020_4 l_3c;
+    struct o_10005a40_v6732 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
@@ -46,13 +46,13 @@ uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine(void *self, uint32_t in_
     uint32_t l_28;
     uint32_t l_24;
     uint32_t l_20;
-    struct o_10014390_v713 l_1c;
+    struct o_10005a40_v6653 l_1c;
     uint32_t l_18;
     uint32_t l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = in_eax;
@@ -282,7 +282,7 @@ L_102b5067:;
     d30 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x10) - ((double)((int32_t)loc_14))));
     l_4.f_0 = (float)((float)d30);
     *out_edx = edx;
-    SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step((void *)&l_10, loc_20, ebp, edi, esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx);
+    SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(0, loc_20, ebp, edi, esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx);
     t31 = (uint32_t)(*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     l_14 = (uint32_t)(esi - 1u);

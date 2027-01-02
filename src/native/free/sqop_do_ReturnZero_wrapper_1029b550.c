@@ -13,7 +13,7 @@ void sqop_do_ReturnZero_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t 
     do
     {
         param_1 = (uint32_t)param_1 + (4u * 1);
-        *out_eax = (XI_AT(-24) sqop_do_ReturnZero(((void *)(*out_ecx)), param_2, (*out_edx), ((struct o_10010020_4 *)param_1)->f_0, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-24) sqop_do_ReturnZero(((void *)(*out_ecx)), param_2, (*out_edx), ((struct o_10005a40_v6732 *)param_1)->f_0, out_eax, &pnx_callee_ecx, out_edx));
         iVar1 = iVar1 + (-1);
     }
     while (iVar1 != 0);

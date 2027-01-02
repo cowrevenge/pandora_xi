@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "mog_global_state_small_a_100f98c0.h"
 
-uint32_t mog_global_state_small_a(struct o_100f98c0_0 *arg1)
+uint32_t mog_global_state_small_a(uint32_t arg1)
 {
     uintptr_t ecx;
-    if (arg1 != 0)
+    if (arg1 != 0u)
     {
-        ecx = (uintptr_t)arg1;
+        ecx = arg1;
         goto L_100f98d2;
     }
     if (g_104dfd98 == 0)
@@ -20,6 +20,3 @@ L_100f98d2:;
 L_100f98db:;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define mog_global_state_small_a(a0) mog_global_state_small_a((struct o_100f98c0_0 *)(uintptr_t)(a0))

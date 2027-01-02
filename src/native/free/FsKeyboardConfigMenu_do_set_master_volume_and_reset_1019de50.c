@@ -82,7 +82,7 @@ L_1019deb8:;
     t4 = ((uint32_t)arg_0x8) & ((((int32_t)((uint32_t)arg_0x8)) <= 0) - 1u);
     t5 = (uint32_t)arg_0x8;
     self->f_30 = t4;
-    Gfx_ApplyAspectScale(((void *)(*out_ecx)), t4, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u, out_ecx, out_edx);
+    Gfx_ApplyAspectScale(((void *)(*out_ecx)), t4, (*out_edx), pnx_st, pnx_top, 0u, out_ecx, out_edx);
     return;
 L_1019ded5:;
     t3 = ((((int32_t)((uint32_t)arg_0x8)) <= 0) - 1u) & ((uint32_t)arg_0x8);

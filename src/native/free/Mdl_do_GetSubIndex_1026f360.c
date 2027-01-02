@@ -1,57 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026f360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026f360 */
+#define XI_TYPED
 #include "Mdl_do_GetSubIndex_1026f360.h"
 #include "Chn_GetSubIndex_1027df90.h"
 #include "Mdl_do_GetFlagByte14_1026f490.h"
 
-uint32_t Mdl_do_GetSubIndex(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t Mdl_do_GetSubIndex(void *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
     double d1;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1099aed8u)) <= 0)
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((int32_t)g_1099aed8) <= 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1099aed8u));
+        eax = g_1099aed8;
         edx = in_edx;
     }
     else
     {
-        ecx = (uint32_t)(uintptr_t)(self);
+        ecx = (uintptr_t)self;
         edx = in_edx;
         ebx = 0u;
         edi = 0u;
-L_1026f370: ;
-        if ((xi_ld8(XI_PTR(unsigned char *, ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu)))) & 0x20u) != 0u)
+    L_1026f370:;
+        if (((*(uint8_t *)((unsigned char *)g_1099aedc + ((int32_t)ebx))) & 0x20u) != 0u)
         {
-            eax = ((XI_GLOBAL(uint32_t, 0x1099aedcu)) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu))));
-            esi = ebx + (XI_GLOBAL(uint32_t, 0x1099aedcu));
-            d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi + 0xacu)) - (double)(XI_GLOBAL(float, 0x1033cd84u)));
-            xi_stf32(XI_PTR(unsigned char *, esi + 0xacu), (float)((float)d1));
-            if (d1 < (double)(XI_GLOBAL(float, 0x103295d8u)))
+            eax = ((uint32_t)g_1099aedc & 0xffffff00u) | (*(uint8_t *)((unsigned char *)g_1099aedc + ((int32_t)ebx)));
+            esi = (uintptr_t)(((unsigned char *)g_1099aedc + ((int32_t)ebx)));
+            d1 = xi_fr(pnx_fcw, ((double)((struct o_1026f360_v5 *)esi)->f_ac) - ((double)g_1033cd84));
+            ((struct o_1026f360_v5 *)esi)->f_ac = (float)((float)d1);
+            if (d1 < ((double)g_103295d8))
             {
-                t2 = xi_ld32(XI_PTR(unsigned char *, esi + 0xa8u));
-                xi_st32(XI_PTR(unsigned char *, esi + 0xacu), (uint32_t)(t2));
+                t2 = *(uint32_t *)&((struct o_1026f360_v5 *)esi)->f_a8;
+                *(uint32_t *)&((struct o_1026f360_v5 *)esi)->f_ac = (uint32_t)t2;
                 ecx = t2;
             }
-            t3 = xi_ld32(XI_PTR(unsigned char *, esi + 0x98u)) - 2u;
-            t4 = xi_ld32(XI_PTR(unsigned char *, esi + 0x98u));
-            xi_st32(XI_PTR(unsigned char *, esi + 0x98u), (uint32_t)(t3));
-            if ((int32_t)(t4 - 2u) >= 0)
+            t3 = (uint32_t)((struct o_1026f360_v5 *)esi)->f_98 - 2u;
+            t4 = ((struct o_1026f360_v5 *)esi)->f_98;
+            ((struct o_1026f360_v5 *)esi)->f_98 = t3;
+            if (((int32_t)((uint32_t)t4 - 2u)) >= 0)
             {
                 eax = t3;
             }
@@ -59,30 +58,36 @@ L_1026f370: ;
             {
                 eax = t3;
                 *out_ecx = ecx;
-                { pnx_callee_eax = eax; t5 = (Chn_GetSubIndex(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax); }
+                {
+                    pnx_callee_eax = eax;
+                    t5 = (Chn_GetSubIndex((struct o_1024e2a0_v688 *)esi, &pnx_callee_eax), pnx_callee_eax);
+                }
                 t6 = (*out_ecx);
-                t7 = t5 * 2u - 2u;
-                xi_st32(XI_PTR(unsigned char *, esi + 0x98u), (uint32_t)(t7));
+                t7 = ((uint32_t)t5 * 2u) - 2u;
+                ((struct o_1026f360_v5 *)esi)->f_98 = t7;
                 eax = t5;
                 ecx = t6;
                 edx = t7;
             }
             *out_ecx = ecx;
             *out_edx = edx;
-            (Mdl_do_GetFlagByte14(edi, reg_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), pnx_callee_eax);
+            (Mdl_do_GetFlagByte14(edi, reg_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             ecx = t8;
             edx = t9;
         }
-        if ((int32_t)(edi + 1u) < (int32_t)(XI_GLOBAL(uint32_t, 0x1099aed8u)))
+        if (((int32_t)(edi + 1u)) < ((int32_t)g_1099aed8))
         {
             ebx = ebx + 0xc0u;
             edi = edi + 1u;
             goto L_1026f370;
         }
-        eax = (XI_GLOBAL(uint32_t, 0x1099aed8u));
+        eax = g_1099aed8;
     }
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mdl_do_GetSubIndex(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)Mdl_do_GetSubIndex((void *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

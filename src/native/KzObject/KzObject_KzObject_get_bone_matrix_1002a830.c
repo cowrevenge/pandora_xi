@@ -10,13 +10,13 @@ uint32_t KzObject_KzObject_get_bone_matrix(struct o_1002a830_0 *self, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
     struct o_100013c0_t3 l_44;
     struct x_YmMcb l_40;
 #endif
@@ -43,7 +43,7 @@ uint32_t KzObject_KzObject_get_bone_matrix(struct o_1002a830_0 *self, uintptr_t 
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uintptr_t)(&self->p_8);
-        t2 = ((XI_AT(-76) Skel_GetRecordAt(arg1, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+        t2 = (Skel_GetRecordAt(arg1, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     }
     t3 = (*out_edx);
     if (t2 != 0)
@@ -55,7 +55,8 @@ uint32_t KzObject_KzObject_get_bone_matrix(struct o_1002a830_0 *self, uintptr_t 
     eax = t2;
     edx = t3;
     *out_eax = eax;
-    t4 = (uint32_t)MathVector_Nop();
+    MathVector_Nop();
+    t4 = 0u;
     return t4 & 0xffffff00u;
 L_1002a862:;
     l_48.f_0 = arg2;
@@ -67,7 +68,8 @@ L_1002a862:;
         t5 = (KzObject_fn_1002a890(eax, arg2, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     }
     t6 = (*out_edx);
-    t7 = (uint32_t)MathVector_Nop();
+    MathVector_Nop();
+    t7 = 0u;
     return (t7 & 0xffffff00u) | 1u;
 }
 

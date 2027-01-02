@@ -7,7 +7,7 @@ void XiFileManager_isReadingUserFile(uintptr_t in_eax, uintptr_t *out_ecx, uintp
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    (XI_AT(0) XiFileImpl_isReadingUserFile((struct o_101c1460_0 *)((struct o_101c2d90_3 *)(*out_ecx)), (*out_edx), in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    (XI_AT(0) XiFileImpl_isReadingUserFile((struct o_101c1460_0 *)((struct o_101c4a40_2 *)(*out_ecx)), (*out_edx), in_eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return;
     return;
 }

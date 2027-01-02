@@ -16,7 +16,7 @@ uint32_t word_filter_list_filenames_wrapper(uintptr_t ecx, uintptr_t *out_eax, u
     uint32_t reg_esi = 0u;
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
-    struct o_101a8b50_v132 *v_ecx;
+    struct o_101a8c80_v38 *v_ecx;
     if (g_10662dc0 != 0)
     {
         v_ecx = g_10662dc0;

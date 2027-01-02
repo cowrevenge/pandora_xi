@@ -8,7 +8,7 @@ void FDtBrowser_CurDepth(struct o_1010a4f0_0 *param_1, uintptr_t *out_eax)
     uVar1 = 0;
     if (param_1->f_8f0 != 0)
     {
-        uVar1 = param_1->f_8f0->f_44;
+        uVar1 = param_1->f_8f0->f_44_2;
     }
     *out_eax = (uint32_t)uVar1;
     return;

@@ -46,13 +46,13 @@ uint32_t XiControlActor_ChangeVectorLengthByDirection(struct o_100a8000_0 *self,
     t1 = ((struct o_10024020_16 *)arg_0x4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = sceVu0InnerProduct((struct o_1001e6d0_1 *)t1, (struct o_1001e6d0_1 *)t1, pnx_st, pnx_top, pnx_fcw);
+    t2 = sceVu0InnerProduct((struct o_10003890_v392 *)t1, (struct o_10003890_v392 *)t1, pnx_st, pnx_top, pnx_fcw);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)xi_fr(pnx_fcw, sqrt(d5))));
     *out_edx = t4;
-    YmCameraManager_fn_100274b0((struct o_1001e6d0_1 *)t1, t2, 0u, pnx_st, pnx_top, pnx_fcw);
+    YmCameraManager_fn_100274b0((struct o_10003890_v392 *)t1, t2, 0u, pnx_st, pnx_top, pnx_fcw);
     t6 = (*out_edx);
     if (self->f_598 == 2u)
     {
@@ -76,12 +76,12 @@ uint32_t XiControlActor_ChangeVectorLengthByDirection(struct o_100a8000_0 *self,
 L_100a802f:;
     x0 = (double)xi_as_f32((uint32_t)arg_0x4);
 L_100a8033:;
-    d25 = xi_fr(pnx_fcw, x0 * ((double)((struct o_1001e6d0_1 *)edi)->f_0));
-    ((struct o_1001e6d0_1 *)edi)->f_0 = (float)((float)d25);
-    d26 = xi_fr(pnx_fcw, x0 * ((double)((struct o_1001e6d0_1 *)edi)->f_4));
-    ((struct o_1001e6d0_1 *)edi)->f_4 = (float)((float)d26);
-    d27 = xi_fr(pnx_fcw, x0 * ((double)((struct o_1001e6d0_1 *)edi)->f_8));
-    ((struct o_1001e6d0_1 *)edi)->f_8 = (float)((float)d27);
+    d25 = xi_fr(pnx_fcw, x0 * ((double)((struct o_10003890_v392 *)edi)->f_0));
+    ((struct o_10003890_v392 *)edi)->f_0 = (float)((float)d25);
+    d26 = xi_fr(pnx_fcw, x0 * ((double)((struct o_10003890_v392 *)edi)->f_4));
+    ((struct o_10003890_v392 *)edi)->f_4 = (float)((float)d26);
+    d27 = xi_fr(pnx_fcw, x0 * ((double)((struct o_10003890_v392 *)edi)->f_8));
+    ((struct o_10003890_v392 *)edi)->f_8 = (float)((float)d27);
     return eax;
 L_100a804c:;
     *out_edx = edx;

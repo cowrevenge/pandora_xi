@@ -8,8 +8,8 @@ uintptr_t LobbyThread_global_state_small(uint32_t arg1, uintptr_t *out_edx)
     {
         goto L_10245fcc;
     }
-    *out_edx = (uintptr_t)g_10669100;
-    return (uintptr_t)(&g_10669100->a_0[(int32_t)arg1]);
+    *out_edx = (uintptr_t)(*((struct o_10245f70_v3 **)&g_10668c78.a_0[0].p_488));
+    return (uintptr_t)(&(*((struct o_10245f70_v3 **)&g_10668c78.a_0[0].p_488))->a_0[(int32_t)arg1]);
 L_10245fcc:;
     return 0u;
     return 0u;

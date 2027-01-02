@@ -21,7 +21,7 @@ uint32_t net_global_state_routine_b(uint32_t pnx_entry, uint32_t in_eax, uint32_
     uint32_t eax;
     uintptr_t esi;
     uint32_t t1;
-    struct o_100dc0a0_v5 *t2;
+    struct o_100dbe50_v27 *t2;
     uint32_t t4;
     uint32_t t5;
     switch (pnx_entry)

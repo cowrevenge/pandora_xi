@@ -21,17 +21,17 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
     uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -181,9 +181,9 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
         default:
             break;
     }
-    t1 = (uint32_t)self->f_8;
+    t1 = self->f_8;
     self->f_0 = (uintptr_t)c_1032aa14;
-    if (t1 != 0u)
+    if (t1 != 0)
     {
         eax = t1;
     E_10039623:;
@@ -212,7 +212,7 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
             ecx = t6;
             edx = t7;
         E_10039640:;
-            t8 = (uint32_t)self->f_8;
+            t8 = self->f_8;
             *out_eax = t8;
             *out_edx = edx;
             t9 = XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)0u);
@@ -229,13 +229,13 @@ void CYyObject_CYyObject_GetResFile_inner_step(uint32_t pnx_entry, struct o_1003
         E_1003964e:;
         }
     E_1003964f:;
-        t12 = (uint32_t)self->f_8;
+        t12 = self->f_8;
         XI_CALL_AT(-12, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t12);
     E_10039659:;
     }
 E_1003965a:;
-    self->f_4 = (uint8_t)0u;
-    self->f_5 = (uint8_t)0u;
+    self->f_4_1 = (uint8_t)0u;
+    self->f_5_1 = (uint8_t)0u;
     self->f_8 = 0u;
     self->f_c = 0u;
     *out_ebx = in_ebx;

@@ -22,13 +22,13 @@ uintptr_t SqDebug_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_e
         default:
             break;
     }
-    if (((struct o_1005e0e0_0 *)arg_0x4)->f_2c == 0u)
+    if (((struct o_10005a40_v6471 *)arg_0x4)->f_2c == 0u)
     {
-        eax = ((struct o_1005e0e0_0 *)arg_0x4)->f_2c;
+        eax = ((struct o_10005a40_v6471 *)arg_0x4)->f_2c;
         goto L_102858a1;
     }
-    eax = ((struct o_1005e0e0_0 *)arg_0x4)->f_2c;
-    ecx = (uintptr_t)((struct o_1005e0e0_0 *)arg_0x4);
+    eax = ((struct o_10005a40_v6471 *)arg_0x4)->f_2c;
+    ecx = (uintptr_t)((struct o_10005a40_v6471 *)arg_0x4);
 E_1028589b:;
     arg_0x4 = ecx;
     return XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x17u, (uintptr_t)((uint32_t)eax), (uintptr_t)ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);

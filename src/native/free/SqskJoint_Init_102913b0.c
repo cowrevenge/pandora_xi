@@ -13,7 +13,7 @@ void SqskJoint_Init(void *self, struct o_102913b0_1 *arg1, uintptr_t in_edx, uin
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -31,13 +31,12 @@ void SqskJoint_Init(void *self, struct o_102913b0_1 *arg1, uintptr_t in_edx, uin
     SqVec_ZeroDwords((struct o_1000d950_0 *)(&arg1->p_5c));
     t3 = 0u;
     t4 = (*out_edx);
-    *out_ecx = (uintptr_t)(&arg1->p_68);
-    SqQuat_SetIdentity((struct o_1027ae70_0 *)(&arg1->p_68));
-    t5 = 0u;
+    *out_ecx = (uintptr_t)(&arg1->a_68[0]);
+    t5 = SqQuat_SetIdentity((struct o_1001b990_1 *)(&arg1->a_68[0]));
     t6 = (*out_ecx);
     {
         pnx_callee_eax = (*out_eax);
-        (SqVec_SetXyz((struct o_10274690_0 *)(&arg1->a_70[2]), 0x3f800000u, 0x3f800000u, 0x3f800000u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (SqVec_SetXyz((struct o_10274690_0 *)(&arg1->a_68[4]), 0x3f800000u, 0x3f800000u, 0x3f800000u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     arg1->f_84 = 0u;
     arg1->f_88 = 0u;

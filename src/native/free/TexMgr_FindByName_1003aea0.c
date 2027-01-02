@@ -28,11 +28,11 @@ void TexMgr_FindByName(uint8_t *param_1, uintptr_t param_2, uint32_t param_3, ui
         t1 = (TexMgr_GetField8(self, &pnx_callee_eax), pnx_callee_eax);
     }
     eax = t1;
-    if ((*((struct o_n17853 **)eax)) == 0)
+    if ((*((struct o_n21875 **)eax)) == 0)
     {
         goto L_1003aef7;
     }
-    edx = (uintptr_t)(*((struct o_n17853 **)eax));
+    edx = (uintptr_t)(*((struct o_n21875 **)eax));
     esi = eax;
     eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)param_3);
     ebx = in_ebx;
@@ -100,7 +100,7 @@ L_1003af00:;
     reg_edi = in_edi;
     reg_ebp = in_ebp;
     {
-        *out_eax = ((struct o_10002780_0 *)esi)->f_0;
+        *out_eax = *((uintptr_t *)esi);
         return;
     }
 }

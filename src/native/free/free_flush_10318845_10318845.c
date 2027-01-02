@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10318845 */
 #define XI_TYPED
 #include "free_flush_10318845_10318845.h"
-
-/* not converted yet: free_write_1031981f */
-#ifdef XI_JUDGE32
 #include "free_write_1031981f_1031981f.h"
-#ifdef XI_STACK
-#define free_write_1031981f(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(free_write_1031981f)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define free_write_1031981f(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(free_write_1031981f)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t free_write_1031981f(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_write_1031981f(sp, ...) (free_write_1031981f)(__VA_ARGS__)
-#endif
+
 uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -171,7 +160,7 @@ uintptr_t free_flush_10318845(uint32_t pnx_entry, struct o_10318845_1 *arg1, uin
             E_1031886c:;
                 t2 = arg1->f_10;
                 *out_eax = eax;
-                t3 = ((uint32_t)free_write_1031981f(-28, ecx, t2, eax, edi, (*out_eax), (*out_ebx), (*out_edi), in_edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+                t3 = (uint32_t)(XI_AT(-28) free_write_1031981f((void *)ecx, t2, eax, edi, (*out_eax), (*out_ebx), (*out_edi), in_edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;
@@ -212,7 +201,6 @@ E_10318892:;
     return ebx;
 }
 
-#undef free_write_1031981f
 #undef l_4
 #undef l_8
 #undef l_c

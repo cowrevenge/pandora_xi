@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TargetMenu_IsCachedPtrMatch_1015b190.h"
 
-uint32_t TargetMenu_IsCachedPtrMatch(struct o_1015b190_0 *self)
+uintptr_t TargetMenu_IsCachedPtrMatch(struct o_1015b190_0 *self)
 {
     uintptr_t eax;
     if (self->f_14f0 == 0)
@@ -48,4 +48,4 @@ L_1015b1ce:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_IsCachedPtrMatch(a0) TargetMenu_IsCachedPtrMatch((struct o_1015b190_0 *)(uintptr_t)(a0))
+#define TargetMenu_IsCachedPtrMatch(a0) ((uint32_t)(uintptr_t)TargetMenu_IsCachedPtrMatch((struct o_1015b190_0 *)(uintptr_t)(a0)))

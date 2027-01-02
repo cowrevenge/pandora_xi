@@ -3,52 +3,41 @@
 #include "Acter_SnapHeightToZoneMap_100929d0.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
 #include "VCalibrate2_fn_10181290_10181290.h"
+#include "VCalibrate2_fn_10181300_10181300.h"
 #include "fn_10026e90_10026e90.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-/* not converted yet: VCalibrate2_fn_10181300 */
-#ifdef XI_JUDGE32
-#include "VCalibrate2_fn_10181300_10181300.h"
-#ifdef XI_STACK
-#define VCalibrate2_fn_10181300(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181300)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define VCalibrate2_fn_10181300(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181300)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t VCalibrate2_fn_10181300(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define VCalibrate2_fn_10181300(sp, ...) (VCalibrate2_fn_10181300)(__VA_ARGS__)
-#endif
 void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebx = in_ebx;
@@ -57,7 +46,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
@@ -76,7 +65,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
     uintptr_t t22;
     uintptr_t t23;
     uintptr_t t24;
-    uint32_t t25;
+    uintptr_t t25;
     uintptr_t t26;
     uintptr_t t3;
     uintptr_t t4;
@@ -86,7 +75,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
     uintptr_t t8;
     uintptr_t t9;
     l_14.f_0 = in_esi;
-    if (((self->f_120 >> 8u) & 2u) != 0u)
+    if ((((uint32_t)self->f_120 >> 8u) & 2u) != 0u)
     {
         ecx = self->f_120;
         if (self->f_ee == 0u)
@@ -117,7 +106,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
         }
     L_10092a07:;
         l_10 = 0u;
-        if ((ecx & 0x100000u) != 0u)
+        if (((uint32_t)ecx & 0x100000u) != 0u)
         {
             edx = in_edx;
         }
@@ -138,7 +127,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
                 l_24.f_0 = t10;
                 *out_eax = t8;
                 *out_edx = t10;
-                t11 = ((uint32_t)VCalibrate2_fn_10181300(-40, g_10631f24, (uintptr_t)(&l_10), t10, t8, reg_ebx, reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t9), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
+                t11 = (uint32_t)(XI_AT(-40) VCalibrate2_fn_10181300((struct o_10181300_0 *)g_10631f24, (float *)(&l_10), t10, t8, reg_ebx, reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t9), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
                 t12 = (*out_edx);
                 if (((uint8_t)t11) != 1u)
                 {
@@ -168,7 +157,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
                 l_28.f_0 = t4;
                 *out_eax = t4;
                 *out_edx = t3;
-                t5 = (XI_AT(-44) VCalibrate2_fn_10181290((struct o_10181290_0 *)g_10631f24, 0x42480000u, (float *)(&l_10), t4, t2, xi_as_f32((uint32_t)t3), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx));
+                t5 = (XI_AT(-44) VCalibrate2_fn_10181290((void *)g_10631f24, 0x42480000u, (float *)(&l_10), t4, t2, xi_as_f32((uint32_t)t3), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx));
                 t6 = (*out_edx);
                 if (((uint8_t)t5) != 1u)
                 {
@@ -213,7 +202,7 @@ void Acter_SnapHeightToZoneMap(struct o_100929d0_0 *self, uintptr_t in_eax, uint
         l_20.f_0 = (uintptr_t)(&self->f_4);
         *out_edx = t23;
         t24 = CXiControlActor_SetVec4((struct o_100a57c0_0 *)self->f_a0, (uintptr_t)(&self->f_4), out_edx);
-        t25 = (uint32_t)(*out_edx);
+        t25 = (*out_edx);
         l_20.f_0 = (uintptr_t)(&self->f_4);
         t26 = (uintptr_t)(&self->f_a0->a_0[49]);
         l_24.f_0 = t26;
@@ -223,7 +212,6 @@ L_10092b14:;
     return;
 }
 
-#undef VCalibrate2_fn_10181300
 #undef l_10
 #undef l_14
 #undef l_18

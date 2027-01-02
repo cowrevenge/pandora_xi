@@ -1,71 +1,77 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10290930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10290930 */
+#define XI_TYPED
 #include "SqsdGeneric_Init_10290930.h"
 #include "SqrdMaterial_Init_102a33b0.h"
 
-uint32_t SqsdGeneric_Init(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uintptr_t SqsdGeneric_Init(uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = 0u;
-    uint32_t reg_ecx = 0u;
-    uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = 0u;
+    struct o_10290930_1 *eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-
-    t1 = arg_0x4;
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x80u), (uint32_t)(0x3f000000u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x6cu), (uint32_t)(0x3f000000u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xa0u), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x74u), (uint32_t)(0x3f800000u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x7cu), (uint32_t)(0x3f800000u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x88u), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x8cu), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x98u), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, t1), (uint32_t)(0xf0001u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 8u), (uint32_t)(0x102908f0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xcu), (uint32_t)(0x10290900u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x10u), (uint32_t)(0x10290aa0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x4cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x50u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x54u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x58u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x5cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x64u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x70u), (uint32_t)(0x3ba3d70au));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xa4u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x78u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x84u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x90u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x94u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xa8u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0x9cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xb0u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xacu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, t1 + 0xb4u), (uint32_t)(0u));
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_10290930_1 *t1;
+    t1 = ((struct o_10290930_1 *)arg_0x4);
+    t1->f_80 = 0x3f000000u;
+    t1->f_6c = 0x3f000000u;
+    t1->f_a0 = 1u;
+    t1->f_74 = 0x3f800000u;
+    t1->f_7c = 0x3f800000u;
+    t1->f_88 = 1u;
+    t1->f_8c = 1u;
+    t1->f_98 = 1u;
+    t1->f_0 = 0xf0001u;
+    t1->f_8 = (uintptr_t)c_102908f0;
+    t1->f_c = (uintptr_t)c_10290900;
+    t1->f_10 = (uintptr_t)c_10290aa0;
+    t1->f_4c = 0u;
+    t1->f_50 = 0u;
+    t1->f_54 = 0u;
+    t1->f_58 = 0u;
+    t1->f_5c = 0u;
+    t1->f_64 = 0u;
+    t1->f_70 = 0x3ba3d70au;
+    t1->f_a4 = 0u;
+    t1->f_78 = 0u;
+    t1->f_84 = 0u;
+    t1->f_90 = 0u;
+    t1->f_94 = 0u;
+    t1->f_a8 = 0u;
+    t1->f_9c = 0u;
+    t1->f_b0 = 0u;
+    t1->f_ac = 0u;
+    t1->f_b4 = 0u;
     eax = t1;
-    edx = t1 + 0xbcu;
-    esi = t1 + 0x158u;
+    edx = (uintptr_t)(&t1->p_bc);
+    esi = (uintptr_t)(&t1->p_158);
     edi = 0xau;
-L_102909ec: ;
-    xi_st32(XI_PTR(unsigned char *, edx - 4u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx + 4u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, esi - 0x28u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, esi), (uint32_t)(0u));
+L_102909ec:;
+    ((uint32_t *)edx)[-1] = 0u;
+    *((uint32_t *)edx) = 0u;
+    ((uint32_t *)edx)[1] = 0u;
+    ((uint32_t *)esi)[-10] = 0u;
+    *((uint32_t *)esi) = 0u;
     if (edi != 1u)
     {
-        edx = edx + 0xcu;
-        esi = esi + 4u;
+        edx = (uintptr_t)(((uint32_t *)edx) + (3));
+        esi = (uintptr_t)(((uint32_t *)esi) + (1));
         edi = edi - 1u;
         goto L_102909ec;
     }
-    edx = edx + 0xcu;
-    xi_st32(XI_PTR(unsigned char *, eax + 0x60u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax + 0x68u), (uint32_t)(0u));
-    arg_0x4 = eax + 0x14u;
+    edx = (uintptr_t)(((uint32_t *)edx) + (3));
+    eax->f_60 = 0u;
+    eax->f_68 = 0u;
+    arg_0x4 = (uintptr_t)(&eax->p_14);
     *out_edx = edx;
-    { pnx_callee_eax = eax + 0x14u; reg_ecx = 0u; reg_eax = (SqrdMaterial_Init(arg_0x4, &pnx_callee_eax, &reg_ecx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (uintptr_t)(&eax->p_14);
+        reg_ecx = 0u;
+        reg_eax = (SqrdMaterial_Init((struct o_102a33b0_0 *)((struct o_10290930_v48 *)arg_0x4), &pnx_callee_eax, &reg_ecx), pnx_callee_eax);
+    }
     return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsdGeneric_Init(a0, a1, a2) ((uint32_t)(uintptr_t)SqsdGeneric_Init((uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

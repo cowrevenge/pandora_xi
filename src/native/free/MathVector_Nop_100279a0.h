@@ -2,7 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t MathVector_Nop(void);
-#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MathVector_Nop() ((uint32_t)(uintptr_t)MathVector_Nop())
-#endif
+void MathVector_Nop(void);

@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101425b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101425b0 */
+#define XI_TYPED
 #include "menu_mp_invntSubA_OnDestroy_101425b0.h"
 #include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_mp_invntSubA_OnDestroy(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_mp_invntSubA_OnDestroy(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106636a0u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac((*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
-      *out_eax = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045376u, 0u, (pnx_esp - 0x8u), out_edx);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    *out_ecx = g_106636a0;
+    *out_eax = ((XI_AT(-4) BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac((*out_eax), out_edx)), 0u);
+    *out_eax = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10371540), 0u, out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mp_invntSubA_OnDestroy(a0, a1, a2, a3) (XI_SP(a0) menu_mp_invntSubA_OnDestroy((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

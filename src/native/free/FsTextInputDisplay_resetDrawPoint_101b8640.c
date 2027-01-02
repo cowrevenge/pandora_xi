@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b8640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b8640 */
+#define XI_TYPED
 #include "FsTextInputDisplay_resetDrawPoint_101b8640.h"
 
-uint32_t FsTextInputDisplay_resetDrawPoint(unsigned char *self)
+uint32_t FsTextInputDisplay_resetDrawPoint(struct o_101b8640_0 *self)
 {
-const uint32_t v = xi_ld32(self + (44));
-    const int32_t sv = (int32_t)v;
-
-    if (sv < 14 || sv > 15)
+    uintptr_t v = self->a_0[0].f_2c;
+    uintptr_t sv = (int32_t)v;
+    if (((uint32_t)sv < 14) || ((uint32_t)sv > 15))
     {
-        return v & 0xFFFFFF00u;
+        return (uint32_t)v & 0xFFFFFF00u;
     }
-
-    return (v & 0xFFFFFF00u) | 1u;
+    return ((uint32_t)v & 0xFFFFFF00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInputDisplay_resetDrawPoint(a0) FsTextInputDisplay_resetDrawPoint((struct o_101b8640_0 *)(uintptr_t)(a0))

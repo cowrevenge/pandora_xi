@@ -3,7 +3,7 @@
 #include "TextInputFiles_HasPendingInput_101b7160.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 
-uint32_t TextInputFiles_HasPendingInput(struct o_101b7160_0 *self, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t TextInputFiles_HasPendingInput(struct o_101b7160_0 *self, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
@@ -12,12 +12,11 @@ uint32_t TextInputFiles_HasPendingInput(struct o_101b7160_0 *self, uint32_t in_e
     struct o_101b7160_3 *t2;
     if (self->f_f0ec != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_f0ec;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_f0ec;
         goto L_101b7180;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_f0ec;
-    pnx_callee_eax = eax;
-    t1 = (FsTextInput_get_wordCompletionOn((struct o_101b6e90_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_f0ec;
+    t1 = (FsTextInput_get_wordCompletionOn((struct o_101b5c40_3 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t2 = ((struct o_101b7160_3 *)(*out_ecx));
     if (((uint8_t)t1) != 0u)
     {
@@ -39,4 +38,4 @@ L_101b7180:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_HasPendingInput(a0, a1, a2, a3, a4) TextInputFiles_HasPendingInput((struct o_101b7160_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define TextInputFiles_HasPendingInput(a0, a1, a2, a3, a4) TextInputFiles_HasPendingInput((struct o_101b7160_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

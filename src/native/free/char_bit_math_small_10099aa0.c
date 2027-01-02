@@ -15,7 +15,7 @@ uint32_t char_bit_math_small(uintptr_t arg1, uintptr_t *out_edx)
     return ((uint32_t)arg1 & 0xffffff00u) | 1u;
 L_10099ab6:;
     *out_edx = g_10480af0.a_0[((struct o_10099aa0_0 *)arg1)->f_8];
-    return (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[((struct o_10099aa0_0 *)arg1)->f_8])->f_12c >> 0xdu) & 0xffffff00u) | (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[((struct o_10099aa0_0 *)arg1)->f_8])->f_12c >> 0xdu) & 1u);
+    return (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[((struct o_10099aa0_0 *)arg1)->f_8])->f_12c >> 0xdu) & 0xffffff00u) | (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[((struct o_10099aa0_0 *)arg1)->f_8])->f_12c >> 0xdu) & 1u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

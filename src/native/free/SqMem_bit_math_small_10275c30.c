@@ -1,19 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10275c30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10275c30 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SqMem_bit_math_small_10275c30.h"
 
-uint32_t SqMem_bit_math_small(uint32_t param_1)
+uintptr_t SqMem_bit_math_small(uint32_t param_1)
 {
     uint32_t reg_edx = 0u;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x1099cf4cu + param_1 * 0x60u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, 0x1099cef8u + param_1 * 0x60u));
-    t3 = xi_ld32(XI_PTR(unsigned char *, 0x1099cf4cu + param_1 * 0x60u));
-    xi_st32(XI_PTR(unsigned char *, 0x1099cf50u + param_1 * 0x60u), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, 0x1099cf54u + param_1 * 0x60u), (uint32_t)(t2 + t3));
-    reg_edx = t2 + t3;
-    return 0x1099cef8u + param_1 * 0x60u;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    t1 = *(uintptr_t *)(r_1099cef8 + XI_BY(0x54, 0xa8) + ((int32_t)param_1) * XI_BY(96, 192));
+    t2 = g_1099cef8.a_0[(int32_t)param_1].f_0_4;
+    t3 = *(uintptr_t *)(r_1099cef8 + XI_BY(0x54, 0xa8) + ((int32_t)param_1) * XI_BY(96, 192));
+    *(uintptr_t *)(r_1099cef8 + XI_BY(0x58, 0xb0) + ((int32_t)param_1) * XI_BY(96, 192)) = t1;
+    *(uintptr_t *)(r_1099cef8 + XI_BY(0x5c, 0xb8) + ((int32_t)param_1) * XI_BY(96, 192)) = (uintptr_t)(((unsigned char *)t3 + ((int32_t)((uint32_t)t2))));
+    reg_edx = (uint32_t)(uintptr_t)(((unsigned char *)t3 + ((int32_t)((uint32_t)t2))));
+    return (uintptr_t)(&g_1099cef8.a_0[(int32_t)param_1]);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMem_bit_math_small(a0) ((uint32_t)(uintptr_t)SqMem_bit_math_small((a0)))

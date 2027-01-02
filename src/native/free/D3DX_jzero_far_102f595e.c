@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_jzero_far_102f595e.h"
 
-uint32_t D3DX_jzero_far(struct o_10001e70_v187 *param_1, uint32_t param_2)
+uint32_t D3DX_jzero_far(struct o_10001520_v178 *param_1, uint32_t param_2)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -27,4 +27,4 @@ uint32_t D3DX_jzero_far(struct o_10001e70_v187 *param_1, uint32_t param_2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jzero_far(a0, a1) D3DX_jzero_far((struct o_10001e70_v187 *)(uintptr_t)(a0), (a1))
+#define D3DX_jzero_far(a0, a1) D3DX_jzero_far((struct o_10001520_v178 *)(uintptr_t)(a0), (a1))

@@ -1,8 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031040c.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031040c */
+#define XI_TYPED
 #include "sqPlayOnlineMessageIsValid_1031040c.h"
 
-uint32_t sqPlayOnlineMessageIsValid(unsigned char *self, uint32_t in_edx)
+struct o_100f27e0_18 *sqPlayOnlineMessageIsValid(void *self, uintptr_t in_edx)
 {
-    return pnx_gcall(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a2cu)) + 0x468u)), 0x17u, (XI_GLOBAL(uint32_t, 0x10456a2cu)), (uint32_t)(uintptr_t)(self), in_edx, 0u);
+    return (struct o_100f27e0_18 *)XI_CALL((uintptr_t)g_10456a2c.f_0->f_468, 0x17u, (uintptr_t)g_10456a2c.f_0, (uintptr_t)self, (uintptr_t)in_edx, 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqPlayOnlineMessageIsValid(a0, a1) ((uint32_t)(uintptr_t)sqPlayOnlineMessageIsValid((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

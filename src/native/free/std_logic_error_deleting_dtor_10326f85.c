@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "std_logic_error_deleting_dtor_10326f85.h"
 #include "operator_delete_10311bf0.h"
-
-/* not converted yet: std_logic_error_dtor */
-#ifdef XI_JUDGE32
 #include "std_logic_error_dtor_10326f48.h"
-#ifdef XI_STACK
-#define std_logic_error_dtor(sp, a0, a1, a2, a3, a4, a6) (std_logic_error_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6))
-#else
-#define std_logic_error_dtor(sp, a0, a1, a2, a3, a4, a6) (std_logic_error_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void std_logic_error_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define std_logic_error_dtor(sp, ...) (std_logic_error_dtor)(__VA_ARGS__)
-#endif
+
 uintptr_t std_logic_error_deleting_dtor(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -28,7 +17,7 @@ uintptr_t std_logic_error_deleting_dtor(void *self, uint32_t arg1, uint32_t in_e
     uintptr_t t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (std_logic_error_dtor(-8, (*out_ecx), 0u, edx, 0u, 0u, out_edx), 0u);
+    t1 = ((XI_AT(-8) std_logic_error_dtor((struct o_10326f48_0 *)(*out_ecx), 0u, edx, 0u, 0, out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))
@@ -48,8 +37,6 @@ uintptr_t std_logic_error_deleting_dtor(void *self, uint32_t arg1, uint32_t in_e
     return (uintptr_t)self;
     return eax;
 }
-
-#undef std_logic_error_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define std_logic_error_deleting_dtor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) std_logic_error_deleting_dtor((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

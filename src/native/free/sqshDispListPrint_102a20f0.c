@@ -20,16 +20,16 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -60,9 +60,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a20fc;
         case 2:
             eax = (*out_eax);
@@ -70,18 +70,18 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a210b;
         case 3:
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a2117;
         case 4:
             eax = (*out_eax);
@@ -89,9 +89,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a211e;
         case 5:
             eax = (*out_eax);
@@ -99,9 +99,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a212b;
         case 6:
             eax = (*out_eax);
@@ -109,9 +109,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a2131;
         case 7:
             eax = (*out_eax);
@@ -119,9 +119,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a213f;
         case 8:
             eax = (*out_eax);
@@ -129,9 +129,9 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
             edx = (uint32_t)(*out_edx);
             loc_10 = l_10.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_102a2142;
         default:
             break;
@@ -140,7 +140,7 @@ uintptr_t sqshDispListPrint(uint32_t pnx_entry, void *self, struct o_10146c60_v2
     *out_edx = in_edx;
     {
         l_8.f_0 = in_edi;
-        l_4 = in_esi;
+        l_4.f_0 = in_esi;
         t1 = ((XI_AT(-16) sq_debug_print_indent(0u, ((void *)(*out_ecx)), arg3, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_ecx);
@@ -171,7 +171,7 @@ E_102a210b:;
         *out_edx = edx;
         {
             l_8.f_0 = in_edi;
-            l_4 = in_esi;
+            l_4.f_0 = in_esi;
             ((XI_AT(-16) sq_debug_print_indent(0u, ((void *)(*out_ecx)), (uint32_t)arg3 + 1u, (*out_eax), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t6 = (*out_ecx);

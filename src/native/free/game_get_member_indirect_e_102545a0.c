@@ -4,7 +4,7 @@
 
 void game_get_member_indirect_e(struct o_100013c0_v172 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_18;
+    *out_eax = *(uint32_t *)((unsigned char *)param_1 + 24);
     return;
 }
 

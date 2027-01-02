@@ -66,8 +66,8 @@ uintptr_t CBaseAllocator_ctor(uint32_t pnx_entry, struct o_10264bd0_1 *self, uin
     t1 = (CUnknown_ctor((struct o_102659d0_0 *)self, arg1, 0u, (*out_eax), (*out_edi), in_edx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (uint32_t)(*out_ecx);
     *out_ecx = t2;
-    *out_edx = (uintptr_t)(&self->a_0[0].a_0[4]);
-    XI_CALL_AT(-8, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->a_0[0].a_0[4]));
+    *out_edx = (uintptr_t)(&self->a_0[0].f_10);
+    XI_CALL_AT(-8, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->a_0[0].f_10));
     t3 = (uint32_t)(*out_ecx);
     t4 = (*out_edx);
     self->f_28 = 0u;

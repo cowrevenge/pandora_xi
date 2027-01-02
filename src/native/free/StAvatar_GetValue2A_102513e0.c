@@ -7,18 +7,18 @@ uint32_t StAvatar_GetValue2A(struct o_10251390_0 *arg0, struct o_102513e0_1 *arg
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10002760_0 a_8;
-    a_8.f_0 = (uint32_t)arg_0x8;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct x_XiDateTime arg_at_8;
+    arg_at_8.tick_count = (uint32_t)arg_0x8;
 #endif
     struct o_102513e0_1 *edi;
     struct o_10251390_0 *esi;
@@ -43,9 +43,9 @@ uint32_t StAvatar_GetValue2A(struct o_10251390_0 *arg0, struct o_102513e0_1 *arg
         goto L_10251423;
     }
     l_c.f_0 = 0u;
-    l_10.f_0 = (uintptr_t)(&a_8);
-    Mdl_GetEntryTable((struct o_10002780_0 *)(&a_8), 0);
-    t4 = ((struct o_102513e0_1 *)(uintptr_t)a_8.f_0)->a_a8[(int32_t)((uint32_t)esi->f_c)].f_0;
+    l_10.f_0 = (uintptr_t)(&arg_at_8);
+    Mdl_GetEntryTable((struct o_10004ed0_0 *)(&arg_at_8), 0);
+    t4 = arg1->a_a8[(int32_t)((uint32_t)esi->f_c)].f_0;
     edi->f_0 = t4;
     *out_esi = l_4.f_0;
     *out_edi = l_8.f_0;
@@ -56,7 +56,7 @@ L_10251423:;
     return 0xffffffffu;
 }
 
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_4
 #undef l_8

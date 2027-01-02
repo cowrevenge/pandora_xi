@@ -1,41 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100474d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100474d0 */
+#define XI_TYPED
 #include "YmSoundElem_DisableEffect_100474d0.h"
 #include "CAcc_fn_10009e00_10009e00.h"
 
-uint32_t YmSoundElem_DisableEffect(uint32_t in_edx, uint32_t *out_edx)
+uintptr_t YmSoundElem_DisableEffect(uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
+    struct o_1000a3b0_v4 *t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t4;
+    uintptr_t t5;
+    struct o_1000a3b0_v12 *t6;
     uint32_t t7;
-    uint32_t t8;
-
-    t1 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-    XI_GLOBAL(uint32_t, 0x1047bbc8u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1047bbccu) = (uint32_t)(0u);
-;
+    uintptr_t t8;
+    t1 = g_1047bfa8;
+    *(uint32_t *)&g_1047bbc8 = 0u;
+    *(uint32_t *)&g_1047bbcc = 0u;
     *out_edx = in_edx;
-    CAcc_fn_10009e00(xi_ld32(XI_PTR(unsigned char *, t1) + (3528)), &pnx_callee_eax);
-    t2 = pnx_callee_eax;
-    t3 = (*out_edx);
-    t4 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (8));
-    XI_GLOBAL(float, 0x1047bbd0u) = (float)(double)(int32_t)t5;
-;
+    CAcc_fn_10009e00((struct o_10009e00_0 *)((struct o_1003d220_v238 *)t1)->f_dc8, &pnx_callee_eax);
+    t2 = ((struct o_1000a3b0_v4 *)pnx_callee_eax);
+    t3 = (uint32_t)(*out_edx);
+    t4 = g_1047bfa8;
+    t5 = t2->f_8;
+    g_1047bbd0 = (float)((double)((int32_t)t5));
     *out_edx = t3;
-    CAcc_fn_10009e00(xi_ld32(XI_PTR(unsigned char *, t4) + (3528)), &pnx_callee_eax);
-    t6 = pnx_callee_eax;
-    t7 = (*out_edx);
-    t8 = xi_ld32(XI_PTR(unsigned char *, t6) + (12));
-    XI_GLOBAL(float, 0x1047bbd4u) = (float)(double)(int32_t)t8;
-;
+    CAcc_fn_10009e00((struct o_10009e00_0 *)((struct o_1003d220_v238 *)t4)->f_dc8, &pnx_callee_eax);
+    t6 = ((struct o_1000a3b0_v12 *)pnx_callee_eax);
+    t7 = (uint32_t)(*out_edx);
+    t8 = t6->f_c;
+    g_1047bbd4 = (float)((double)((int32_t)t8));
     *out_edx = t7;
-    return t6;
+    return (uintptr_t)t6;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_DisableEffect(a0, a1) ((uint32_t)(uintptr_t)YmSoundElem_DisableEffect((a0), (uintptr_t *)(uintptr_t)(a1)))

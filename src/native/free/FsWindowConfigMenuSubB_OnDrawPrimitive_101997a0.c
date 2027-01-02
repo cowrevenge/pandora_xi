@@ -3,39 +3,17 @@
 #include "FsWindowConfigMenuSubB_OnDrawPrimitive_101997a0.h"
 #include "FsConfigMenu_DrawButtonShape_10196a20.h"
 #include "FsGameConfigMenu_do_DrawButtonShape_10196b80.h"
-
-/* not converted yet: FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a */
-#ifdef XI_JUDGE32
-#include "FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a_10199e00.h"
-#ifdef XI_STACK
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#endif
-#else
-extern void FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a(sp, ...) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a)(__VA_ARGS__)
-#endif
-/* not converted yet: FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate */
-#ifdef XI_JUDGE32
 #include "FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_10199ea0.h"
-#ifdef XI_STACK
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#endif
-#else
-extern void FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate(sp, ...) (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate)(__VA_ARGS__)
-#endif
+#include "FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a_10199e00.h"
+
 uintptr_t FsWindowConfigMenuSubB_OnDrawPrimitive(uint32_t pnx_entry, struct o_101997a0_1 *self, uint32_t in_esi, struct o_101997a0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -129,7 +107,7 @@ E_101997e9:;
     *out_eax = eax;
     {
         l_8.f_0 = t13;
-        t14 = (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a(-12, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t14 = ((XI_AT(-12) FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a((struct o_10199e00_0 *)self, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t14;
 E_101997f4:;
@@ -137,7 +115,7 @@ E_101997f4:;
     *out_eax = eax;
     {
         l_8.f_0 = t15;
-        t16 = (FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate(-12, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, t15, (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t16 = ((XI_AT(-12) FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate((struct o_10199ea0_0 *)self, reg_ebp, reg_ebx, reg_edi, t15, (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     t17 = (*out_edx);
     eax = t16;
@@ -148,8 +126,6 @@ E_101997ff:;
     return eax;
 }
 
-#undef FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate_a
-#undef FsWindowConfigMenuSubB_OnDrawPrimitive_step_GetButtonLocate
 #undef l_4
 #undef l_8
 

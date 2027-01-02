@@ -7,7 +7,7 @@ void CMediaType_SetSampleSize(struct o_1026a360_0 *param_1, uint32_t param_2, ui
 {
     if (param_2 == 0)
     {
-        (CMediaType_SetVariableSize((struct o_1000fe50_1 *)param_1), 0u);
+        (CMediaType_SetVariableSize((struct o_10005a40_v6463 *)param_1), 0u);
         return;
     }
     param_1->f_20 = 1;

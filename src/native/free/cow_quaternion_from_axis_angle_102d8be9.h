@@ -13,4 +13,4 @@ typedef struct PnxQuaternionAxisAngle
                 multiplier at 0x102d8c28/0x102d8c32/0x102d8c3b; kept here so the three components above
                 and the word in memory are the same value by construction, not by coincidence */
 } PnxQuaternionAxisAngle;
-void cow_quaternion_from_axis_angle(float half, const float axis[3], PnxQuaternionAxisAngle* out);
+void cow_quaternion_from_axis_angle(float half, const float axis[3], PnxQuaternionAxisAngle* out, uint32_t pnx_sp0_src);

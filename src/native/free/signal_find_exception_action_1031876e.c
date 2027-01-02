@@ -10,7 +10,7 @@ void signal_find_exception_action(uintptr_t param_1, struct o_1031876e_1 *param_
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    t1 = param_2->f_4_4;
+    t1 = param_2->a_0[0].f_4;
     if (t1 == param_1)
     {
         eax = (uintptr_t)param_2;
@@ -20,7 +20,7 @@ void signal_find_exception_action(uintptr_t param_1, struct o_1031876e_1 *param_
     {
         ecx = g_103d2e8c;
         eax = (uintptr_t)param_2;
-        edi = (uintptr_t)(&param_2->a_0_12[(int32_t)ecx]);
+        edi = (uintptr_t)(&param_2->a_0[(int32_t)ecx]);
     L_1031878b:;
         if (((uint32_t)eax + 0xcu) >= (uint32_t)edi)
         {
@@ -28,18 +28,18 @@ void signal_find_exception_action(uintptr_t param_1, struct o_1031876e_1 *param_
             goto L_10318797;
         }
         eax = (uint32_t)eax + 0xcu;
-        t2 = ((struct o_1000be50_v51 *)eax)->f_4;
+        t2 = ((struct o_1000d400_0 *)eax)->f_4;
         if (t2 != param_1)
         {
             goto L_1031878b;
         }
     }
 L_10318797:;
-    if (eax >= (uintptr_t)(&param_2->a_0_12[(int32_t)ecx]))
+    if (eax >= (uintptr_t)(&param_2->a_0[(int32_t)ecx]))
     {
         goto L_103187a6;
     }
-    t3 = ((struct o_1000be50_v51 *)eax)->f_4;
+    t3 = ((struct o_1000d400_0 *)eax)->f_4;
     if (t3 == param_1)
     {
         goto L_103187a8;

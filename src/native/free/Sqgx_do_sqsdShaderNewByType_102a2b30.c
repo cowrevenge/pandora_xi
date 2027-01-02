@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a2b30 */
 #define XI_TYPED
 #include "Sqgx_do_sqsdShaderNewByType_102a2b30.h"
+#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
 #include "SqPlanarShadow_do_sqsdShaderNewByType_shared_step_10297310.h"
 #include "Sqgx_do_sqsdShaderNewByType_inner_step_10281d40.h"
 #include "SqsnScene_DrawPassByKind_102a1f40.h"
@@ -11,31 +12,19 @@
 #include "sqgxShadowStencilEnable_10297ee0.h"
 #include "sqsdShaderNewByType_102a1ee0.h"
 
-/* not converted yet: SqPlanarShadow_do_SetCurrentIndex */
-#ifdef XI_JUDGE32
-#include "SqPlanarShadow_do_SetCurrentIndex_1028f610.h"
-#ifdef XI_STACK
-#define SqPlanarShadow_do_SetCurrentIndex(sp, a0, a1, a3, a4, a5, a6) (SqPlanarShadow_do_SetCurrentIndex)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define SqPlanarShadow_do_SetCurrentIndex(sp, a0, a1, a3, a4, a5, a6) (SqPlanarShadow_do_SetCurrentIndex)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void SqPlanarShadow_do_SetCurrentIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqPlanarShadow_do_SetCurrentIndex(sp, ...) (SqPlanarShadow_do_SetCurrentIndex)(__VA_ARGS__)
-#endif
 uintptr_t Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, struct o_102a2b30_1 *arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, struct o_102a2b30_5 *machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -162,7 +151,7 @@ uintptr_t Sqgx_do_sqsdShaderNewByType(uint32_t pnx_entry, struct o_102a2b30_1 *a
     *out_ecx = arg3 * 0x30u;
     *out_edx = (uintptr_t)arg1->f_40;
     t11 = (uintptr_t)arg1->f_40;
-    t12 = (SqPlanarShadow_do_SetCurrentIndex(-36, (uintptr_t)arg1, 0u, t10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t12 = ((XI_AT(-36) SqPlanarShadow_do_SetCurrentIndex((struct o_1028f610_0 *)arg1, 0u, t10, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_ecx = t13;
@@ -264,7 +253,6 @@ E_102a2bb3:;
     return (uintptr_t)t50;
 }
 
-#undef SqPlanarShadow_do_SetCurrentIndex
 #undef l_34
 #undef l_38
 #undef l_4

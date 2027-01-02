@@ -4,7 +4,7 @@
 
 void mdlviewWriteLightFile_inner_step_a(uintptr_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(g_1099c604.a_0[(int32_t)((uint32_t)param_1)].f_0 != 0);
+    *out_eax = (uint32_t)(((struct o_1099c604 *)&g_1099c578.a_0[0].p_8c)->a_0[(int32_t)((uint32_t)param_1)].f_0 != 0);
     return;
 }
 

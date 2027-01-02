@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FaqWndTextBox_compare_small_1021b370.h"
 
-void FaqWndTextBox_compare_small(struct o_10215440_v199 *self, struct o_10215440_v199 *arg1)
+void FaqWndTextBox_compare_small(struct o_102136d0_v530 *self, struct o_102136d0_v530 *arg1)
 {
     uint32_t t1;
     uint32_t t2;
@@ -25,4 +25,4 @@ void FaqWndTextBox_compare_small(struct o_10215440_v199 *self, struct o_10215440
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndTextBox_compare_small(a0, a1) FaqWndTextBox_compare_small((struct o_10215440_v199 *)(uintptr_t)(a0), (struct o_10215440_v199 *)(uintptr_t)(a1))
+#define FaqWndTextBox_compare_small(a0, a1) FaqWndTextBox_compare_small((struct o_102136d0_v530 *)(uintptr_t)(a0), (struct o_102136d0_v530 *)(uintptr_t)(a1))

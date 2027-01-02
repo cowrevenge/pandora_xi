@@ -17,7 +17,7 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uint32_t in_eax, 
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = ((struct o_10087230_v3 *)menu_fulllog_fn_101cc4f0());
@@ -35,9 +35,9 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uint32_t in_eax, 
             t4 = (Acter_IsEvent(out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
             if (((uint8_t)t4) == 0u)
             {
-                if (((int32_t)(((g_104807ec.f_0_4 >> 3u) & 1u) - 1u)) >= 0)
+                if (((int32_t)((((uint32_t)g_104807ec.f_0_4 >> 3u) & 1u) - 1u)) >= 0)
                 {
-                    eax = ((g_104807ec.f_0_4 >> 3u) & 1u) - 1u;
+                    eax = (((uint32_t)g_104807ec.f_0_4 >> 3u) & 1u) - 1u;
                     if (((uint32_t)eax) < 1u)
                     {
                         if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
@@ -60,9 +60,9 @@ void Acter_UpdateFrame_forward_helper_step_IsEvent(void *self, uint32_t in_eax, 
                         }
                     L_10087286:;
                         t5 = (uintptr_t)esi->f_a0;
-                        t6 = ((struct o_n17787 *)&g_1035b53c.a_0[(int32_t)((uint32_t)eax)])->a_0[(int32_t)((uint32_t)edx)];
+                        t6 = ((struct o_n21997 *)&g_1035b53c.a_0[(int32_t)((uint32_t)eax)])->a_0[(int32_t)((uint32_t)edx)];
                         XI_CALL_AT(-4, (uintptr_t)(*esi->f_a0)->f_2c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t5, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
-                        t7 = (g_104807ec.f_0_4 & 0xffffff00u) | (g_104807ec.f_0_4 & 0xf7u);
+                        t7 = ((uint32_t)g_104807ec.f_0_4 & 0xffffff00u) | ((uint32_t)g_104807ec.f_0_4 & 0xf7u);
                         g_104807ec.f_0_4 = t7;
                     }
                 }

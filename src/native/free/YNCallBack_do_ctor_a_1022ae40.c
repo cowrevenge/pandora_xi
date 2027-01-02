@@ -3,53 +3,31 @@
 #include "YNCallBack_do_ctor_a_1022ae40.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "KaBuffEntry_ctor_10233250.h"
+#include "KaBuffEntry_do_GetTableEntry_10233280.h"
 #include "KaBuffEntry_dtor_10233240.h"
 #include "KaListBox_get_entry_get_member_helper_102295d0.h"
 #include "OnKeyDown_wraps_GetBitIndexForId_1022b010.h"
-
-/* not converted yet: TargetMenu_GetEntryOrEmpty */
-#ifdef XI_JUDGE32
 #include "TargetMenu_GetEntryOrEmpty_10154550.h"
-#ifdef XI_STACK
-#define TargetMenu_GetEntryOrEmpty(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(TargetMenu_GetEntryOrEmpty)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_GetEntryOrEmpty(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(TargetMenu_GetEntryOrEmpty)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_GetEntryOrEmpty(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_GetEntryOrEmpty(sp, ...) (TargetMenu_GetEntryOrEmpty)(__VA_ARGS__)
-#endif
-/* not converted yet: KaBuffEntry_do_GetTableEntry */
-#ifdef XI_JUDGE32
-#include "KaBuffEntry_do_GetTableEntry_10233280.h"
-#ifdef XI_STACK
-#define KaBuffEntry_do_GetTableEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (KaBuffEntry_do_GetTableEntry)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define KaBuffEntry_do_GetTableEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (KaBuffEntry_do_GetTableEntry)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void KaBuffEntry_do_GetTableEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KaBuffEntry_do_GetTableEntry(sp, ...) (KaBuffEntry_do_GetTableEntry)(__VA_ARGS__)
-#endif
+
 void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edi, uintptr_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_n18606 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_n22553 *)(uintptr_t)(xi_my + (-20)))
 #else
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
-    uintptr_t l_24;
-    uintptr_t l_20;
+    struct o_10005a40_v6146 l_24;
+    struct o_10005a40_v6146 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_n18606 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_n22553 l_14;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -71,7 +49,7 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
     uintptr_t t2;
     struct o_10222490_0 *t3;
     uintptr_t t4;
-    struct o_10229510_v9 *t5;
+    struct o_101bb4b0_v111 *t5;
     uintptr_t t6;
     uintptr_t t7;
     struct o_10222490_0 *t8;
@@ -117,24 +95,24 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             goto E_1022aea4;
         case 7:
             eax = (*out_eax);
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             goto E_1022aea8;
         case 8:
             eax = (*out_eax);
             edx = (*out_edx);
             esi = machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
-            loc_20 = l_20;
+            loc_24 = l_24.f_0;
+            loc_20 = l_20.f_0;
             goto E_1022aeaa;
         case 9:
             eax = (*out_eax);
@@ -183,7 +161,7 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
                 E_1022ae61:;
                     {
                         pnx_callee_eax = eax;
-                        t1 = (KaListBox_get_entry_get_member_helper((struct o_10057e10_v161 *)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+                        t1 = (KaListBox_get_entry_get_member_helper((struct o_1004e8d0_v10344 *)eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
                     }
                     if (((int16_t)t1) < 0)
                     {
@@ -195,42 +173,42 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
                         esi = (uint32_t)((int16_t)t1);
                     E_1022ae6f:;
                         l_1c.f_0 = in_edi;
-                        l_20 = arg3;
-                        l_24 = arg1;
+                        l_20.f_0 = arg3;
+                        l_24.f_0 = arg1;
                         *out_eax = arg1;
                         *out_edx = arg3;
                         {
                             pnx_callee_eax = (*out_eax);
                             pnx_callee_esi = (*out_esi);
-                            t2 = ((XI_AT(-40) KaBuffEntry_ctor((struct o_1006b7a0_0 *)(&l_14), arg1, arg3, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+                            t2 = ((XI_AT(-40) KaBuffEntry_ctor((struct o_10025330_1 *)(&l_14), arg1, arg3, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
                         }
                         t3 = ((struct o_10222490_0 *)(*out_ecx));
                         t4 = (*out_edx);
-                        l_20 = esi;
+                        l_20.f_0 = esi;
                         {
-                            l_20 = esi;
+                            l_20.f_0 = esi;
                             pnx_callee_eax = t2;
                             *out_ecx = (uintptr_t)t3;
                             *out_edx = t4;
-                            t5 = ((XI_AT(-36) CTkSocial_fn_10153ff0(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10229510_v9 *)pnx_callee_eax));
+                            t5 = ((XI_AT(-36) CTkSocial_fn_10153ff0(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_101bb4b0_v111 *)pnx_callee_eax));
                         }
                         t6 = (*out_edx);
                         *out_edx = t6;
-                        t7 = TargetMenu_GetEntryOrEmpty(-36, (uintptr_t)t5, l_20, (*out_eax), (uintptr_t)t5, (*out_edx), l_20, out_edx);
+                        t7 = (uintptr_t)TargetMenu_GetEntryOrEmpty((struct o_10154550_0 *)t5, l_20.f_0, (*out_eax), (uintptr_t)t5, (*out_edx), l_20.f_0, out_edx);
                         t8 = ((struct o_10222490_0 *)(*out_ecx));
                         t9 = (*out_edx);
-                        l_20 = esi;
+                        l_20.f_0 = esi;
                         *out_edx = t9;
-                        t10 = (XI_AT(-36) OnKeyDown_wraps_GetBitIndexForId((uintptr_t)t8, esi, (*out_eax), 0u, 0u, 0u, 0u, out_edx));
+                        t10 = (uint32_t)(XI_AT(-36) OnKeyDown_wraps_GetBitIndexForId((uintptr_t)t8, esi, (*out_eax), 0u, 0u, 0u, 0u, out_edx));
                         t11 = (*out_edx);
-                        l_20 = t7;
+                        l_20.f_0 = t7;
                         if (t10 != 0u)
                         {
                             eax = t10;
                             edx = t11;
                             loc_20 = t7;
                         E_1022aea8:;
-                            l_24 = 0u;
+                            l_24.f_0 = 0u;
                             loc_24 = 0u;
                         }
                         else
@@ -239,7 +217,7 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
                             edx = t11;
                             loc_20 = t7;
                         E_1022aea4:;
-                            l_24 = 1u;
+                            l_24.f_0 = 1u;
                             loc_24 = 1u;
                         }
                     E_1022aeaa:;
@@ -247,7 +225,7 @@ void YNCallBack_do_ctor_a(uint32_t pnx_entry, struct o_10222490_0 *self, uintptr
                         l_2c.f_0 = 0x12u;
                         *out_eax = eax;
                         *out_edx = edx;
-                        t12 = (KaBuffEntry_do_GetTableEntry(-48, (uintptr_t)(&l_14), loc_20, 0x12u, 0u, loc_24, reg_ebx, (*out_edi), (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+                        t12 = ((XI_AT(-48) KaBuffEntry_do_GetTableEntry((struct o_10233280_0 *)(&l_14), loc_20, 0x12u, 0u, loc_24, reg_ebx, (*out_edi), (*out_edx), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
                         t13 = (*out_edx);
                         {
                             *out_ecx = (uintptr_t)(&l_14);
@@ -266,8 +244,6 @@ E_1022aebd:;
     return;
 }
 
-#undef TargetMenu_GetEntryOrEmpty
-#undef KaBuffEntry_do_GetTableEntry
 #undef l_14
 #undef l_18
 #undef l_1c

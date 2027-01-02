@@ -1,52 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007bc10 */
 #define XI_TYPED
 #include "cmdf_COM_RECAST_1007bc10.h"
+#include "CTkMsgWinData_AddSystemString_10129e80.h"
 #include "KaMenuMagicGetRecastTime_1022b2f0.h"
+#include "MenuPanels_FindRecordIdByText_10222e20.h"
+#include "MenuPanels_FindTableIdByText_1022b430.h"
+#include "MenuPanels_GetSlotInfo_10222c90.h"
 #include "format_hours_minutes_seconds_101c93c0.h"
 
-/* not converted yet: CTkMsgWinData_AddSystemString */
-#ifdef XI_JUDGE32
-#include "CTkMsgWinData_AddSystemString_10129e80.h"
-#ifdef XI_STACK
-#define CTkMsgWinData_AddSystemString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(CTkMsgWinData_AddSystemString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define CTkMsgWinData_AddSystemString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(CTkMsgWinData_AddSystemString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t CTkMsgWinData_AddSystemString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMsgWinData_AddSystemString(sp, ...) (CTkMsgWinData_AddSystemString)(__VA_ARGS__)
-#endif
-/* not converted yet: MenuPanels_GetSlotInfo */
-#ifdef XI_JUDGE32
-#include "MenuPanels_GetSlotInfo_10222c90.h"
-#define MenuPanels_GetSlotInfo(a0, a1, a2, a3, a4) (MenuPanels_GetSlotInfo)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void MenuPanels_GetSlotInfo(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: MenuPanels_FindRecordIdByText */
-#ifdef XI_JUDGE32
-#include "MenuPanels_FindRecordIdByText_10222e20.h"
-#ifdef XI_STACK
-#define MenuPanels_FindRecordIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(MenuPanels_FindRecordIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define MenuPanels_FindRecordIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(MenuPanels_FindRecordIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t MenuPanels_FindRecordIdByText(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_FindRecordIdByText(sp, ...) (MenuPanels_FindRecordIdByText)(__VA_ARGS__)
-#endif
-/* not converted yet: MenuPanels_FindTableIdByText */
-#ifdef XI_JUDGE32
-#include "MenuPanels_FindTableIdByText_1022b430.h"
-#ifdef XI_STACK
-#define MenuPanels_FindTableIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21) ((uintptr_t)(uint32_t)(MenuPanels_FindTableIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21)))
-#else
-#define MenuPanels_FindTableIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21) ((uintptr_t)(uint32_t)(MenuPanels_FindTableIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21)))
-#endif
-#else
-extern uintptr_t MenuPanels_FindTableIdByText(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_FindTableIdByText(sp, ...) (MenuPanels_FindTableIdByText)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -63,11 +24,11 @@ uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint3
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_21c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-540)))
-#define l_218 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-524)))
+#define l_21c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-540)))
+#define l_218 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-536)))
+#define l_214 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-524)))
 #define l_208 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-520)))
 #define l_204 (*(uintptr_t *)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-512)))
@@ -76,11 +37,11 @@ uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint3
 #define l_1f4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-500)))
 #define l_1f0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-496)))
 #else
-    struct o_10010020_4 l_21c;
-    struct o_10010020_4 l_218;
-    struct o_10010020_4 l_214;
-    struct o_10010020_4 l_210;
-    struct o_10010020_4 l_20c;
+    struct o_10005a40_v6732 l_21c;
+    struct o_10005a40_v6732 l_218;
+    struct o_10005a40_v6732 l_214;
+    struct o_10005a40_v6732 l_210;
+    struct o_10005a40_v6732 l_20c;
     struct o_100013c0_t3 l_208;
     uintptr_t l_204;
     struct o_100013c0_t3 l_200;
@@ -141,7 +102,7 @@ uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint3
     t2 = g_103551e0;
     {
         pnx_callee_eax = t2;
-        t3 = MenuPanels_FindTableIdByText(-536, 0x0u, t1, t1, 0u, 1u, reg_ebp, reg_ebx, reg_edi, in_edx, (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t3 = (XI_AT(-536) MenuPanels_FindTableIdByText(0u, t1, (struct o_10078350_v11 *)t1, 0u, 1u, reg_ebp, reg_ebx, reg_edi, in_edx, (*out_esi), reg_ebp, reg_ebx, (struct o_100aaf50_1 *)reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -189,7 +150,7 @@ uint32_t cmdf_COM_RECAST(uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint3
     }
     l_20c.f_0 = (uintptr_t)(&l_200);
     *out_edx = (uintptr_t)(&l_200);
-    CTkMsgWinData_AddSystemString(-528, (uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    (XI_AT(-528) CTkMsgWinData_AddSystemString((uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax));
     t12 = (*out_edx);
     *out_esi = l_208.f_0;
     *out_edx = t12;
@@ -220,7 +181,7 @@ L_1007bc8a:;
         l_1f4.f_0 = l_1f4.f_0;
         l_1f0.f_0 = l_1f0.f_0;
         pnx_callee_eax = (*out_eax);
-        t15 = MenuPanels_FindRecordIdByText(-544, 0x0u, t13, 0u, 0u, t13, 0u, 1u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t15 = (XI_AT(-544) MenuPanels_FindRecordIdByText(0u, t13, 0u, 0u, t13, 0u, 1u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t16 = (*out_ecx);
     t17 = (*out_edx);
@@ -238,7 +199,7 @@ L_1007bc8a:;
     {
         pnx_callee_eax = (*out_eax);
         *out_ecx = ecx;
-        t18 = (MenuPanels_GetSlotInfo(eax, (uintptr_t)(&l_204), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t18 = (MenuPanels_GetSlotInfo(eax, (struct o_10004ed0_0 *)(&l_204), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t19 = (*out_edx);
     if (((int32_t)t18) < 0)
@@ -297,7 +258,7 @@ L_1007bc8a:;
     t24 = (*out_edx);
     l_20c.f_0 = (uintptr_t)(&l_200);
     *out_edx = t24;
-    CTkMsgWinData_AddSystemString(-528, (uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    (XI_AT(-528) CTkMsgWinData_AddSystemString((uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax));
     t25 = (*out_edx);
     *out_esi = l_208.f_0;
     *out_edx = t25;
@@ -327,7 +288,7 @@ L_1007bd23:;
     t28 = (*out_edx);
     l_20c.f_0 = (uintptr_t)(&l_200);
     *out_edx = t28;
-    CTkMsgWinData_AddSystemString(-528, (uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    (XI_AT(-528) CTkMsgWinData_AddSystemString((uintptr_t)g_10578158, (uintptr_t)(&l_200), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax));
     t29 = (*out_edx);
     *out_esi = l_208.f_0;
     *out_edx = t29;
@@ -338,10 +299,6 @@ L_1007bd62:;
     return -arg3;
 }
 
-#undef CTkMsgWinData_AddSystemString
-#undef MenuPanels_GetSlotInfo
-#undef MenuPanels_FindRecordIdByText
-#undef MenuPanels_FindTableIdByText
 #undef fn_10312031
 #undef l_1f0
 #undef l_1f4

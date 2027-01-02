@@ -29,7 +29,7 @@ void YkWndSearchList_ReadMessage(uintptr_t param_1, uintptr_t *out_eax, uintptr_
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     if (param_1 == 0)
     {
@@ -65,7 +65,7 @@ void YkWndSearchList_ReadMessage(uintptr_t param_1, uintptr_t *out_eax, uintptr_
             ecx = 0x12u;
             while ((uint32_t)ecx)
             {
-                ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+                ((struct o_10004ed0_0 *)edi)->f_0 = *((uintptr_t *)esi);
                 esi = (uint32_t)esi + (0u ? (-4) : 4u);
                 edi = (uint32_t)edi + (0u ? (-4) : 4u);
                 ecx--;

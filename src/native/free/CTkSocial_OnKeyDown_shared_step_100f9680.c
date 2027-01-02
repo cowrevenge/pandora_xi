@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkSocial_OnKeyDown_shared_step_100f9680.h"
 
-void CTkSocial_OnKeyDown_shared_step(struct o_100f9620_0 *param_1, uintptr_t *out_eax)
+void CTkSocial_OnKeyDown_shared_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -10,7 +10,7 @@ void CTkSocial_OnKeyDown_shared_step(struct o_100f9620_0 *param_1, uintptr_t *ou
     uint32_t t1;
     if (param_1 != 0)
     {
-        eax = (uintptr_t)param_1;
+        eax = param_1;
         goto L_100f9694;
     }
     if (g_104dfd98 != 0)
@@ -24,11 +24,11 @@ void CTkSocial_OnKeyDown_shared_step(struct o_100f9620_0 *param_1, uintptr_t *ou
         return;
     }
 L_100f9694:;
-    if (((uint32_t)((struct o_100f9680_v3 *)eax)->f_3c350 - 0xe6u) > 0xbu)
+    if ((((struct o_100f9680_v3 *)eax)->f_3c350 - 0xe6u) > 0xbu)
     {
         goto L_100f96c4;
     }
-    ecx = (uint32_t)((struct o_100f9680_v3 *)eax)->f_3c350 - 0xe6u;
+    ecx = ((struct o_100f9680_v3 *)eax)->f_3c350 - 0xe6u;
     switch (ecx)
     {
         case 0:
@@ -76,4 +76,4 @@ L_100f96c4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkSocial_OnKeyDown_shared_step(a0, a1) CTkSocial_OnKeyDown_shared_step((struct o_100f9620_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CTkSocial_OnKeyDown_shared_step(a0, a1) CTkSocial_OnKeyDown_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,61 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253e10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10253e10 */
+#define XI_TYPED
 #include "png_bit_math_routine_10253e10.h"
 
-uint32_t png_bit_math_routine(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t png_bit_math_routine(uint32_t arg3, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-
-    t1 = (xi_ld32(XI_PTR(unsigned char *, arg_0x8)) + 1u) >> 1u;
+    t1 = (((struct o_1006bb60_0 *)arg_0x8)->f_0 + 1u) >> 1u;
     if ((t1 & 1u) != 1u)
     {
         eax = t1 & 1u;
         ecx = arg3 + (t1 >> 1u);
-        edx = arg_0x8;
+        edx = (uintptr_t)((struct o_1006bb60_0 *)arg_0x8);
         esi = arg3 + t1;
         edi = t1;
     }
     else
     {
         ecx = arg3 + (t1 >> 1u);
-        edx = arg_0x8;
+        edx = (uintptr_t)((struct o_1006bb60_0 *)arg_0x8);
         esi = arg3 + t1;
         edi = t1;
-        t2 = xi_ld8(XI_PTR(unsigned char *, ecx));
-        t3 = xi_ld8(XI_PTR(unsigned char *, 0x1033ce44u + (xi_ld8(XI_PTR(unsigned char *, ecx)) >> 4u)));
-        xi_st8(XI_PTR(unsigned char *, esi - 1u), (uint8_t)((uint8_t)t3));
-        eax = (t2 >> 4u & 0xffffff00u) | t3;
-        esi = esi - 1u;
+        t2 = *((uint8_t *)ecx);
+        t3 = g_1033ce44[(int32_t)((*((uint8_t *)ecx)) >> 4u)];
+        ((uint8_t *)esi)[-1] = (uint8_t)((uint8_t)t3);
+        eax = ((t2 >> 4u) & 0xffffff00u) | t3;
+        esi = (uintptr_t)(((uint8_t *)esi) + (-1));
     }
-    if (ecx > arg3)
+    if ((uint32_t)ecx > arg3)
     {
-L_10253e47: ;
-        arg_0x8 = (arg_0x8 & ~(0xffu << 0)) | ((uint32_t)(uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx - 1u))) << 0);
+    L_10253e47:;
+        arg_0x8 = ((uint32_t)arg_0x8 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t *)ecx)[-1])) << 0);
         t4 = (uint8_t)arg_0x8;
-        xi_st8(XI_PTR(unsigned char *, esi - 1u), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, 0x1033ce44u + (t4 & 0xfu)))));
-        t5 = xi_ld8(XI_PTR(unsigned char *, 0x1033ce44u + (t4 >> 4u)));
-        xi_st8(XI_PTR(unsigned char *, esi - 2u), (uint8_t)((uint8_t)t5));
-        if (ecx - 1u > arg3)
+        ((uint8_t *)esi)[-1] = (uint8_t)g_1033ce44[(int32_t)(t4 & 0xfu)];
+        t5 = g_1033ce44[(int32_t)(t4 >> 4u)];
+        ((uint8_t *)esi)[-2] = (uint8_t)((uint8_t)t5);
+        if ((uintptr_t)(((uint8_t *)ecx) + (-1)) > arg3)
         {
-            eax = (t4 >> 4u & 0xffffff00u) | t5;
-            ecx = ecx - 1u;
-            esi = esi - 2u;
+            eax = ((t4 >> 4u) & 0xffffff00u) | t5;
+            ecx = (uintptr_t)(((uint8_t *)ecx) + (-1));
+            esi = (uintptr_t)(((uint8_t *)esi) + (-2));
             goto L_10253e47;
         }
-        eax = (t4 >> 4u & 0xffffff00u) | t5;
+        eax = ((t4 >> 4u) & 0xffffff00u) | t5;
     }
-    xi_st32(XI_PTR(unsigned char *, edx + 4u), (uint32_t)(edi));
-    xi_st8(XI_PTR(unsigned char *, edx + 9u), (uint8_t)(4u));
-    xi_st8(XI_PTR(unsigned char *, edx + 0xbu), (uint8_t)(4u));
-    *out_edx = edx;
+    ((struct o_10253e10_v38 *)edx)->f_4 = edi;
+    ((struct o_10253e10_v38 *)edx)->f_9 = (uint8_t)4u;
+    ((struct o_10253e10_v38 *)edx)->f_b = (uint8_t)4u;
+    *out_edx = (uintptr_t)((struct o_10253e10_v38 *)edx);
     return (eax & 0xffffff00u) | 4u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_bit_math_routine(a0, a1, a2, a3) png_bit_math_routine((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

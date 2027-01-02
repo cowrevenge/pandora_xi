@@ -116,29 +116,29 @@ uintptr_t task_wait_inner_step(uint32_t pnx_entry, struct o_10039700_1 *self, ui
     }
     eax = self->f_8;
 E_1003970b:;
-    if (self->f_5 != 1u)
+    if (self->f_5_1 != 1u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_6_1;
         goto L_10039738;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_6_1;
 E_10039715:;
     if (((uint8_t)eax) != 1u)
     {
     E_10039719:;
         t1 = g_103290f8;
-        self->f_5 = (uint8_t)0u;
+        self->f_5_1 = (uint8_t)0u;
         ecx = (uintptr_t)self;
         edx = in_edx;
         edi = t1;
     L_10039723:;
     E_10039723:;
-        if (self->f_6 != 0u)
+        if (self->f_6_1 != 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_6_1;
             goto L_10039735;
         }
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_6_1;
     E_1003972a:;
         *out_eax = eax;
         *out_edx = edx;
@@ -149,16 +149,16 @@ E_10039715:;
         ecx = (uintptr_t)t3;
         edx = t4;
     E_1003972e:;
-        if (self->f_5 == 0u)
+        if (self->f_5_1 == 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | self->f_5;
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_5_1;
             goto L_10039723;
         }
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_5;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_5_1;
     }
 L_10039735:;
 E_10039735:;
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_6_1;
 L_10039738:;
 E_10039738:;
     *out_esi = in_esi;

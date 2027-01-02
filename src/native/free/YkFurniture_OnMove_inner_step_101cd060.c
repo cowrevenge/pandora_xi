@@ -17,8 +17,8 @@ uint32_t YkFurniture_OnMove_inner_step(uint32_t arg1, uintptr_t in_eax, uintptr_
     {
         goto L_101cd097;
     }
-    d2 = (double)((struct o_10014cf0_v5 *)g_104568fc)->f_50->f_4c;
-    d3 = (double)((struct o_10014cf0_v5 *)g_104568fc)->f_50->f_58;
+    d2 = (double)((struct o_10001520_v99 *)g_104568fc)->f_50->f_4c;
+    d3 = (double)((struct o_10001520_v99 *)g_104568fc)->f_50->f_58;
     if ((xi_fsw(d2, d3, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u) != 0u)
     {
         goto L_101cd097;

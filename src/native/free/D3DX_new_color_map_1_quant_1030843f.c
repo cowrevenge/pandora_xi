@@ -9,11 +9,10 @@ uintptr_t D3DX_new_color_map_1_quant(struct o_101f2bb0_v462 **arg1, uint32_t in_
     (*arg1)->f_14 = 0x2du;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)(*arg1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
+    t1 = XI_CALL((uintptr_t)(*arg1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)(*arg1), (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

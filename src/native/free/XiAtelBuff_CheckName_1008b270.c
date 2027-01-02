@@ -13,12 +13,12 @@ uintptr_t XiAtelBuff_CheckName(struct o_1008b270_0 *self, uintptr_t arg1, uint32
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    if (self->f_78 == 0)
+    if (self->a_0[3].f_18_4 == 0)
     {
         edx = in_edx;
         goto L_1008b29b;
     }
-    t1 = (XI_AT(-20) Actor_CompareNames(0u, (uintptr_t)(&self->a_7c[0]), arg1, (struct o_1007a4c0_v232 *)(&self->a_7c[0]), arg2, in_cf, in_df, in_eax, in_ebp, in_edi, arg1, in_esi, (struct o_10076830_v119 **)in_edi, (struct o_10076830_v119 **)in_esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-20) Actor_CompareNames(0u, (uintptr_t)(&self->a_0[3].f_1c_4), arg1, (struct o_1002a3b0_v477 *)(&self->a_0[3].f_1c_4), arg2, in_cf, in_df, in_eax, in_ebp, in_edi, arg1, in_esi, (struct o_1002a3b0_v477 *)in_edi, (struct o_100574a0_v143 *)in_esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     if (((uint8_t)t1) != 1u)
     {
@@ -27,7 +27,7 @@ uintptr_t XiAtelBuff_CheckName(struct o_1008b270_0 *self, uintptr_t arg1, uint32
     }
     edx = t2;
     *out_edx = edx;
-    return (uintptr_t)(&self->f_74);
+    return (uintptr_t)(&self->a_0[3].f_14_4);
 L_1008b29b:;
     *out_edx = edx;
     return 0u;

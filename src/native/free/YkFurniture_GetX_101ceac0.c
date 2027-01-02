@@ -4,7 +4,7 @@
 
 void YkFurniture_GetX(struct o_101ceac0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_14;
+    *out_eax = param_1->a_0[0].f_14_4;
     return;
 }
 

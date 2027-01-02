@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "sqmoMixerMotion_do_Create_wrapper_1027d500.h"
 #include "SqmoPlaybackChannel_Create_wrapper_10292ba0.h"
-
-/* not converted yet: SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d */
-#ifdef XI_JUDGE32
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_102930c0.h"
-#ifdef XI_STACK
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (a16), (a17), (a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25))
-#else
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (a16), (a17), (a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25))
-#endif
-#else
-extern void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(sp, ...) (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d)(__VA_ARGS__)
-#endif
-uintptr_t sqmoMixerMotion_do_Create_wrapper(struct o_1027d4a0_1 *arg1, struct o_10001e70_v187 *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uintptr_t sqmoMixerMotion_do_Create_wrapper(struct o_1027d4a0_1 *arg1, struct o_10001520_v178 *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -33,13 +22,13 @@ uintptr_t sqmoMixerMotion_do_Create_wrapper(struct o_1027d4a0_1 *arg1, struct o_
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    struct o_10001e70_v187 *t1;
+    struct o_10001520_v178 *t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
     struct o_1027d4a0_5 *t5;
     uintptr_t t6;
-    struct o_10067b70_1 *t7;
+    struct o_10111a60_12 *t7;
     uintptr_t t8;
     t1 = arg1->f_2c;
     t2 = arg1->f_20;
@@ -82,14 +71,12 @@ L_1027d544:;
     *out_edx = (uintptr_t)arg2;
     {
         pnx_callee_eax = reg_eax;
-        (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg2, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, (uintptr_t)((struct o_1027d4a0_v43 *)edi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        ((XI_AT(-20) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg2, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, (struct o_1027d4a0_v43 *)reg_esi, (uintptr_t)((struct o_1027d4a0_v43 *)edi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t8 = (*out_edx);
     *out_edx = t8;
     return (uintptr_t)((struct o_1027d4a0_v43 *)edi);
 }
 
-#undef SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMixerMotion_do_Create_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoMixerMotion_do_Create_wrapper((struct o_1027d4a0_1 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define sqmoMixerMotion_do_Create_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoMixerMotion_do_Create_wrapper((struct o_1027d4a0_1 *)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

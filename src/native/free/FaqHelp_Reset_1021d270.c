@@ -4,11 +4,11 @@
 
 void FaqHelp_Reset(struct o_1021d270_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    param_1->f_0 = 0u;
-    param_1->f_4 = 0u;
-    param_1->f_8 = 0u;
-    param_1->f_c = 0u;
-    param_1->f_14 = (uint16_t)0u;
+    param_1->a_0[0].f_0 = 0u;
+    param_1->a_0[0].f_4 = 0u;
+    param_1->a_0[0].f_8 = 0u;
+    param_1->a_0[0].f_c = 0u;
+    param_1->a_0[0].f_14 = (uint16_t)0u;
     *out_edx = (uintptr_t)param_1;
     {
         *out_eax = 1u;

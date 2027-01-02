@@ -11,7 +11,7 @@ uintptr_t XiActor_fn_10084350(struct o_10084350_0 *self, uintptr_t eax_in, uintp
         return (uint32_t)eax_in & 0xFFFFFF00u;
     }
     uintptr_t stack_arg = arg_0x4;
-    return CalcMove_fn_10095680((struct o_10095680_0 *)ecx, stack_arg);
+    return CalcMove_fn_10095680(ecx, stack_arg);
     return 0u;
 }
 

@@ -9,7 +9,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_
     struct o_10213bd0_v5 *iVar3;
     if (param_1->f_12c != '\0')
     {
-        iVar3 = param_1->a_10[(int32_t)(param_1->f_128)];
+        iVar3 = param_1->a_10[(int32_t)((uint32_t)param_1->f_128)].f_0;
         if (param_1->f_128 == 0)
         {
             param_1->f_17a = (uint16_t)0;

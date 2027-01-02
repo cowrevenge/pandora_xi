@@ -2,45 +2,12 @@
 #define XI_TYPED
 #include "FsShortcut_CanUseShortcut_101ae010.h"
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
-#include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
-#include "CTkMenuMng_fn_10087070_10087070.h"
-
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkMenuMng_IsDrawWindow */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_IsDrawWindow_1015ec50.h"
-#ifdef XI_STACK
-#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_IsDrawWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_IsDrawWindow(sp, ...) (CTkMenuMng_IsDrawWindow)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkMenuMng_CTkMenuMng_IsPropertyWindow */
-#ifdef XI_JUDGE32
 #include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CTkMenuMng_IsPropertyWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, ...) (CTkMenuMng_CTkMenuMng_IsPropertyWindow)(__VA_ARGS__)
-#endif
+#include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
+#include "CTkMenuMng_IsDrawWindow_1015ec50.h"
+#include "CTkMenuMng_fn_10087070_10087070.h"
+#include "XiActorHandle_GetActor_10081550.h"
+
 uint32_t FsShortcut_CanUseShortcut(uint32_t pnx_entry, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_101ae010_4 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -361,7 +328,7 @@ uint32_t FsShortcut_CanUseShortcut(uint32_t pnx_entry, uint32_t arg1, uintptr_t 
             break;
     }
     *out_edx = in_edx;
-    t1 = ((struct o_101adf20_7 *)XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
+    t1 = ((struct o_101adf20_7 *)(XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx)));
     t2 = (uintptr_t)((struct o_101ae010_7 *)(*out_ecx));
     t3 = (*out_edx);
     eax = (uintptr_t)t1;
@@ -375,7 +342,7 @@ E_101ae01d:;
     else
     {
     E_101ae021:;
-        esi = (uintptr_t)((struct o_101ae010_v145 *)eax)->f_70;
+        esi = (uintptr_t)((struct o_101adf20_v83 *)eax)->f_70;
     }
 E_101ae024:;
     if ((arg1 - 1u) > 3u)
@@ -411,9 +378,9 @@ E_101ae0e2:;
         goto L_101ae12c;
     }
 E_101ae0e6:;
-    if (((struct o_10079810_v28 *)g_1057876c)->f_59 != 0u)
+    if (((struct o_10020ba0_v258 *)g_1057876c)->f_59 != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10079810_v28 *)g_1057876c)->f_59;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10020ba0_v258 *)g_1057876c)->f_59;
         goto L_101ae12c;
     }
     ecx = g_1057876c;
@@ -455,7 +422,7 @@ E_101ae118:;
     }
     eax = g_106631d4;
 E_101ae121:;
-    t23 = ((struct o_101ae010_v168 *)eax)->f_1c;
+    t23 = ((struct o_101ae010_v168 *)eax)->f_1c_2;
     if (((uint16_t)t23) != 0u)
     {
         goto L_101ae12c;
@@ -502,7 +469,7 @@ E_101ae076:;
 E_101ae07a:;
     *out_eax = eax;
     *out_edx = edx;
-    t16 = CTkMenuMng_IsDrawWindow(-12, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10376364), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t16 = (XI_AT(-12) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_10376364), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -514,7 +481,7 @@ E_101ae089:;
 E_101ae08d:;
     *out_eax = eax;
     *out_edx = edx;
-    t18 = CTkMenuMng_IsDrawWindow(-12, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1037633c), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t18 = (XI_AT(-12) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_1037633c), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -525,7 +492,7 @@ E_101ae09c:;
     }
 E_101ae0a0:;
     *out_eax = eax;
-    t20 = CTkMenuMng_IsDrawWindow(-12, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1036f5b4), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t20 = (XI_AT(-12) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_1036f5b4), reg_edi, (*out_edx), (*out_esi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     eax = t20;
 E_101ae0af:;
     if (((uint8_t)eax) == 0u)
@@ -561,7 +528,7 @@ E_101ae0cf:;
     }
 E_101ae0d3:;
     *out_eax = eax;
-    t9 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(-12, (uintptr_t)(&g_10621838), 0x20000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    t9 = (XI_AT(-12) CTkMenuMng_CTkMenuMng_IsPropertyWindow((void *)(&g_10621838), 0x20000u, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
     eax = t9;
     goto L_101ae0e2;
 L_101ae12c:;
@@ -570,9 +537,6 @@ E_101ae12c:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef XiActorHandle_GetActor
-#undef CTkMenuMng_IsDrawWindow
-#undef CTkMenuMng_CTkMenuMng_IsPropertyWindow
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

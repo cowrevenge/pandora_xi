@@ -4,8 +4,8 @@
 
 uintptr_t cmdf_COM_EMOTE_ACTION_common(uintptr_t in_df, struct x_menu_conf1 *arg_0x4)
 {
-    uintptr_t a_4;
-    a_4 = (uintptr_t)arg_0x4;
+    uintptr_t arg_at_4;
+    arg_at_4 = (uintptr_t)arg_0x4;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -148,7 +148,7 @@ L_1007ff80:;
     {
         eax = ((-cf) + 1u) - cf;
     }
-    a_4 = eax;
+    arg_at_4 = eax;
 L_1007ff9b:;
     return 0u;
     return eax;

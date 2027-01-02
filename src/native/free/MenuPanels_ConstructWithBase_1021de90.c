@@ -9,7 +9,7 @@ void MenuPanels_ConstructWithBase(struct o_1021de90_0 *param_1, uint32_t param_2
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = 0u;
-    (XI_AT(-28) CBaseVideoRenderer_ctor((struct o_1025fd70_0 *)param_1, in_edi, (struct o_100d54c0_v501 *)(&g_10385eb0), 0u, (*out_eax), 0u, 0, out_edx, &pnx_callee_esi));
+    (XI_AT(-28) CBaseVideoRenderer_ctor((struct o_1025fd70_0 *)param_1, in_edi, (struct o_100d54c0_v501 *)(&g_10385eb0), 0u, (uint32_t)(*out_eax), 0u, 0, out_edx, &pnx_callee_esi));
     param_1->f_0 = (struct o_1025e480_t32 *)c_1033be90;
     param_1->f_c = (uintptr_t)(&g_1033be54);
     param_1->f_10 = (uintptr_t)c_1033be40;

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "diary_entry_read_101cc720.h"
 #include "TextInputFiles_FileMngSubmitPathKind1_101c4790.h"
-
-/* not converted yet: diary_get_entry */
-#ifdef XI_JUDGE32
 #include "diary_get_entry_101cc6f0.h"
-#define diary_get_entry(a0, a1, a2) (diary_get_entry)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void diary_get_entry(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -22,27 +16,27 @@ extern void diary_get_entry(uintptr_t, uintptr_t, uintptr_t *);
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t diary_entry_read(uint32_t pnx_entry, struct o_101cc720_1 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, struct o_101cc720_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t diary_entry_read(uint32_t pnx_entry, struct o_101cc720_1 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, struct o_101cc720_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_101cc720_10 *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_101cc720_10 l_20;
 #endif
@@ -55,11 +49,11 @@ uint32_t diary_entry_read(uint32_t pnx_entry, struct o_101cc720_1 *self, uintptr
     uintptr_t loc_28;
     uint32_t loc_2c;
     struct o_101cc720_10 *t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
@@ -137,7 +131,7 @@ uint32_t diary_entry_read(uint32_t pnx_entry, struct o_101cc720_1 *self, uintptr
     l_28.f_0 = in_esi;
     l_2c.f_0 = in_edi;
     l_30.f_0 = arg1;
-    t1 = (diary_get_entry((uintptr_t)self, arg1, &pnx_callee_eax), ((struct o_101cc720_10 *)pnx_callee_eax));
+    t1 = (diary_get_entry((struct o_101cc6f0_0 *)self, arg1, &pnx_callee_eax), ((struct o_101cc720_10 *)pnx_callee_eax));
     if (t1 != 0)
     {
         eax = (uintptr_t)t1;
@@ -186,11 +180,8 @@ E_101cc754:;
     l_40.f_0 = (uintptr_t)(&self->a_c[109].p_4);
     *out_eax = (uintptr_t)(&self->a_c[99]);
     {
-        l_34.f_0 = 0u;
-        l_30.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-68) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&self->a_c[109].p_4), (uintptr_t)(&self->a_c[99]), 0x54u, out_ecx, out_edx));
-        t5 = 0u;
+        t5 = (XI_AT(-68) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&self->a_c[109].p_4), (uintptr_t)(&self->a_c[99]), 0x54u, out_ecx, out_edx, 0u, 0u));
     }
     if (((int32_t)t5) >= 0)
     {
@@ -238,11 +229,8 @@ E_101cc7ac:;
     l_3c.f_0 = arg2;
     l_40.f_0 = (uintptr_t)(&l_20);
     {
-        l_34.f_0 = 0u;
-        l_30.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-68) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&l_20), arg2, 0x54u, out_ecx, out_edx));
-        t10 = 0u;
+        t10 = (XI_AT(-68) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&l_20), arg2, 0x54u, out_ecx, out_edx, 0u, 0u));
     }
     if (((int32_t)t10) >= 0)
     {
@@ -258,7 +246,6 @@ E_101cc7e1:;
     return 5u;
 }
 
-#undef diary_get_entry
 #undef fn_10312031
 #undef l_20
 #undef l_24
@@ -271,4 +258,4 @@ E_101cc7e1:;
 #undef l_40
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define diary_entry_read(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) diary_entry_read(((a0) == 0x101cc736u ? 1u : (a0) == 0x101cc744u ? 2u : (a0) == 0x101cc74cu ? 3u : (a0) == 0x101cc754u ? 4u : (a0) == 0x101cc78du ? 5u : (a0) == 0x101cc79bu ? 6u : (a0) == 0x101cc7a1u ? 7u : (a0) == 0x101cc7acu ? 8u : (a0) == 0x101cc7e1u ? 9u : 0u), (struct o_101cc720_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (struct o_101cc720_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define diary_entry_read(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) diary_entry_read(((a0) == 0x101cc736u ? 1u : (a0) == 0x101cc744u ? 2u : (a0) == 0x101cc74cu ? 3u : (a0) == 0x101cc754u ? 4u : (a0) == 0x101cc78du ? 5u : (a0) == 0x101cc79bu ? 6u : (a0) == 0x101cc7a1u ? 7u : (a0) == 0x101cc7acu ? 8u : (a0) == 0x101cc7e1u ? 9u : 0u), (struct o_101cc720_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (struct o_101cc720_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

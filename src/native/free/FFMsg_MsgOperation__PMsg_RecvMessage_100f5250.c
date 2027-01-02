@@ -597,7 +597,7 @@ E_100f52e8:;
     if (eax != 0xffffeb32u)
     {
     E_100f52ef:;
-        ((struct o_10028b90_0 *)ebp)->f_8 = eax;
+        ((struct o_10074e60_v26 *)ebp)->f_8 = eax;
     }
 E_100f52f2:;
     *out_ebx = in_ebx;
@@ -654,10 +654,10 @@ E_100f52fa:;
                 ecx = ((struct o_100013c0_t3 *)esi)->f_0;
                 edi = (uintptr_t)((struct o_100f5250_v317 *)ebp)->f_a0;
             E_100f5327:;
-                if (((struct o_1000be50_v51 *)esi)->f_4 != ((struct o_1000be50_v51 *)edi)->f_4)
+                if (((struct o_1000d400_0 *)esi)->f_4 != ((struct o_1000d400_0 *)edi)->f_4)
                 {
-                    eax = ((struct o_1000be50_v51 *)edi)->f_4;
-                    edx = ((struct o_1000be50_v51 *)esi)->f_4;
+                    eax = ((struct o_1000d400_0 *)edi)->f_4;
+                    edx = ((struct o_1000d400_0 *)esi)->f_4;
                 }
                 else
                 {
@@ -672,17 +672,17 @@ E_100f52fa:;
                     {
                         ecx = ((struct o_100f5250_v325 *)esi)->f_9c;
                     E_100f5346:;
-                        if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((struct o_100f5250_v330 *)edi)->f_3c)
+                        if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((struct o_100224d0_v671 *)edi)->f_3c)
                         {
-                            eax = ((struct o_100f5250_v330 *)edi)->f_3c;
+                            eax = ((struct o_100224d0_v671 *)edi)->f_3c;
                             ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
-                            edx = (uint32_t)(((int32_t)((struct o_100f5250_v330 *)edi)->f_3c) >> 0x1fu);
+                            edx = (uint32_t)(((int32_t)((struct o_100224d0_v671 *)edi)->f_3c) >> 0x1fu);
                         }
                         else
                         {
-                            eax = ((struct o_100f5250_v330 *)edi)->f_3c;
+                            eax = ((struct o_100224d0_v671 *)edi)->f_3c;
                             ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
-                            edx = (uint32_t)(((int32_t)((struct o_100f5250_v330 *)edi)->f_3c) >> 0x1fu);
+                            edx = (uint32_t)(((int32_t)((struct o_100224d0_v671 *)edi)->f_3c) >> 0x1fu);
                         E_100f5358:;
                             if (0u == edx)
                             {
@@ -731,7 +731,7 @@ E_100f5377:;
         *out_edx = in_edx;
         sqPlayOnlineMessageAbort((void *)(*out_ecx), (uint32_t)(*out_edx));
         t2 = (uint32_t)(*out_edx);
-        ((struct o_10028850_v110 *)esi)->f_c = 0xffffffffu;
+        ((struct o_10074ed0_v10 *)esi)->f_c = 0xffffffffu;
         edx = t2;
     }
 E_100f5392:;

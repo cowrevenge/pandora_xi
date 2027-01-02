@@ -20,13 +20,13 @@ uint32_t D3DXEncodeDXT4(uint32_t arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t
     XI_ENTER
 #ifdef XI_STACK
 #define l_10c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-260)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10003710_v59 *)(uintptr_t)(xi_my + (-260)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10c;
-    struct o_10010020_4 l_108;
-    struct x_KzFQuat l_104;
+    struct o_10005a40_v6732 l_108;
+    struct o_10003710_v59 l_104;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -50,7 +50,7 @@ uint32_t D3DXEncodeDXT4(uint32_t arg1, uintptr_t arg2, uint32_t in_ebp, uint32_t
     uint32_t t5;
     l_4.f_0 = in_ebp;
     *out_edx = in_edx;
-    t1 = EncodePremult(&l_104, (struct x_KzFQuat *)arg2, pnx_callee_st, &pnx_callee_top, 0x27fu);
+    t1 = EncodePremult(&l_104, (struct o_10003710_v59 *)arg2, pnx_callee_st, &pnx_callee_top, 0x27fu);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (((int32_t)t1) < 0)

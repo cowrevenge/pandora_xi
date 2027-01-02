@@ -32,9 +32,9 @@ void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a(void)
         eax = (((uint32_t)eax) * 0x54u) + (uint32_t)edx;
         eax = (uintptr_t)((struct o_101e3200_v12 *)eax)->f_48;
     L_101e323e:;
-        if (((struct o_100e3ee0_0 *)eax) != 0)
+        if (((struct o_100d2220_v29 *)eax) != 0)
         {
-            ((struct o_100e3ee0_0 *)eax)->f_9 = (uint8_t)(((struct o_100e3ee0_0 *)eax)->f_9 | 0x80u);
+            ((struct o_100d2220_v29 *)eax)->f_9 = (uint8_t)(((struct o_100d2220_v29 *)eax)->f_9 | 0x80u);
         }
     }
     return;

@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b7920 */
 #define XI_TYPED
 #include "sqshSuQuadMeshCalcFaceNormals_102b7920.h"
+#include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_102b7a70.h"
+#include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a_102b79b0.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -14,39 +16,15 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a */
-#ifdef XI_JUDGE32
-#include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a_102b79b0.h"
-#ifdef XI_STACK
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#else
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
-#endif
-#else
-extern void sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(sp, ...) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a)(__VA_ARGS__)
-#endif
-/* not converted yet: sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords */
-#ifdef XI_JUDGE32
-#include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_102b7a70.h"
-#ifdef XI_STACK
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12, a13) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12, a13) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(sp, ...) (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords)(__VA_ARGS__)
-#endif
 void sqshSuQuadMeshCalcFaceNormals(void *self, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -133,16 +111,14 @@ L_102b7958:;
         ecx = t7;
         edx = t8;
     }
-    (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords(-16, (uintptr_t)(&((struct o_102b7920_3 *)esi)->p_8), (uintptr_t)(&((struct o_102b7920_3 *)esi)->a_254[0]), reg_edi, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-16) sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords((struct o_1016c160_1 *)(&((struct o_102b7920_3 *)esi)->p_8), (struct o_1026e110_v1 *)(&((struct o_102b7920_3 *)esi)->a_254[0]), reg_edi, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return;
 L_102b7993:;
-    (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&((struct o_102b7920_v53 *)esi)->p_8), (uintptr_t)(&((struct o_102b7920_v53 *)esi)->a_254[0]), ((struct o_102b7920_v53 *)esi)->f_0, reg_ebx, reg_edi, (uint32_t)(*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-20) sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(((void *)(*out_ecx)), (struct o_102b79b0_1 *)(&((struct o_102b7920_v53 *)esi)->p_8), (struct o_1026e110_v1 *)(&((struct o_102b7920_v53 *)esi)->a_254[0]), ((struct o_102b7920_v53 *)esi)->f_0, reg_ebx, reg_edi, (uint32_t)(*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     return;
 }
 
 #undef sq_debug_printf
-#undef sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a
-#undef sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords
 #undef l_10
 #undef l_c
 

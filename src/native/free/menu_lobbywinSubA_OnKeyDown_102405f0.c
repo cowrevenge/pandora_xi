@@ -1,24 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102405f0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "menu_lobbywinSubA_OnKeyDown_102405f0.h"
+#include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "CTkMouse_RequestJumpWindow_10124b70.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 #include "LobbyMenuProc_shared_step_1023ffd0.h"
 #include "YmSePlayBeep_10037c50.h"
 
-/* not converted yet: CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)((a0), (struct CTkMenuCtrlData *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, ...) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)((a0), (struct CTkMenuCtrlData *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(sp, ...) (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol)(__VA_ARGS__)
-#endif
 uintptr_t menu_lobbywinSubA_OnKeyDown(uint32_t pnx_entry, struct o_102405f0_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -196,7 +186,7 @@ E_1024061f:;
     return t26;
 L_10240636:;
 E_10240636:;
-    if (self->a_20[(int32_t)((uint32_t)self->f_18_4)] != 0u)
+    if ((*(uintptr_t *)((unsigned char *)self + XI_BY(0x20, 0x40) + ((int32_t)((uint32_t)self->f_18_4)) * XI_BY(4, 8))) != 0)
     {
         eax = self->f_18_4;
         goto L_1024064e;
@@ -261,7 +251,7 @@ E_10240676:;
     *out_edx = t6;
     {
         pnx_callee_eax = (*out_eax);
-        t7 = CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(-12, 0x0u, t2->f_8, (*out_ebx), reg_edi, (*out_edx), reg_esi, reg_edi, reg_esi, t6, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t6);
+        t7 = (XI_AT(-12) CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, (struct o_10118170_1 *)t2->f_8, (*out_ebx), reg_edi, (*out_edx), reg_esi, reg_edi, (struct o_10118170_1 *)reg_esi, t6, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t8 = (*out_edx);
     *out_edx = t8;
@@ -281,7 +271,6 @@ E_102406ac:;
     return eax;
 }
 
-#undef CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -2,28 +2,22 @@
 #define XI_TYPED
 #include "DmsgText_ComputeTotalSize_10257600.h"
 #include "DmsgText_Align4_102575b0.h"
+#include "DmsgText_GetCellData_10257570.h"
 #include "DmsgText_GetWord40_102575f0.h"
 #include "DmsgText_IsNotHashOrDot_102575d0.h"
 
-/* not converted yet: DmsgText_GetCellData */
-#ifdef XI_JUDGE32
-#include "DmsgText_GetCellData_10257570.h"
-#define DmsgText_GetCellData(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_GetCellData)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t DmsgText_GetCellData(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ebp;
     uint32_t ebx;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uintptr_t loc_4;
+    uint32_t loc_4;
     uint32_t loc_8;
     uint32_t of;
     uint32_t pf;
@@ -33,8 +27,8 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
     uint32_t t11;
     uintptr_t t12;
     uintptr_t t2;
-    uintptr_t t3;
-    struct o_10076830_v119 **t4;
+    uint32_t t3;
+    struct o_100091b0_v1018 *t4;
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -45,7 +39,7 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
     t1 = (DmsgText_GetWord40((struct o_102575f0_0 *)arg1, out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     t3 = ((struct o_10257600_0 *)t2)->f_28;
-    if (((struct o_10257600_0 *)t2)->f_28 == 0)
+    if (((struct o_10257600_0 *)t2)->f_28 == 0u)
     {
         edx = t2;
         ebx = 0x40u;
@@ -69,7 +63,7 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
         *out_eax = arg1;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = ((struct o_10076830_v119 **)DmsgText_GetCellData(arg1, ebp, esi, out_edx));
+        t4 = ((struct o_100091b0_v1018 *)DmsgText_GetCellData((struct o_10257570_0 *)arg1, ebp, esi, out_edx));
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         *out_ecx = t5;
@@ -100,8 +94,8 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
             while (ecx)
             {
                 {
-                    uint8_t a = (uint8_t)((uint32_t)eax);
-                    uint8_t b = ((struct o_1007a4c0_2 *)edi)->f_0_1;
+                    uint8_t a = (uint8_t)eax;
+                    uint8_t b = ((struct o_100091b0_v1021 *)edi)->f_0_1;
                     uint8_t r = (uint8_t)(a - b);
                     cf = a < b;
                     of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -117,7 +111,7 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
                     break;
                 }
             }
-            *out_eax = (uint32_t)eax;
+            *out_eax = eax;
             *out_ecx = ~ecx;
             *out_edx = edx;
             t10 = DmsgText_Align4(~ecx, out_edx);
@@ -134,7 +128,7 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
         }
         eax = loc_4;
     L_10257673:;
-        if (((uint32_t)ebp + 1u) < (uint32_t)eax)
+        if (((uint32_t)ebp + 1u) < eax)
         {
             ebp = (uint32_t)ebp + 1u;
             goto L_1025762a;
@@ -144,8 +138,6 @@ uintptr_t DmsgText_ComputeTotalSize(uintptr_t arg1, uint32_t in_df, uintptr_t *o
     return ebx;
     return eax;
 }
-
-#undef DmsgText_GetCellData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define DmsgText_ComputeTotalSize(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_ComputeTotalSize((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

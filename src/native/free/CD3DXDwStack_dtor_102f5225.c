@@ -14,13 +14,13 @@ uintptr_t CD3DXDwStack_dtor(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_e
     uintptr_t eax;
     uintptr_t loc_4;
     uint32_t t1;
-    if (((struct o_10002780_0 *)param_1)->f_0 == 0)
+    if ((*((uintptr_t *)param_1)) == 0)
     {
-        eax = ((struct o_10002780_0 *)param_1)->f_0;
+        eax = *((uintptr_t *)param_1);
     }
     else
     {
-        eax = ((struct o_10002780_0 *)param_1)->f_0;
+        eax = *((uintptr_t *)param_1);
         reg_eax = eax;
         t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, &pnx_callee_eax, &reg_ecx));
         loc_4 = eax;

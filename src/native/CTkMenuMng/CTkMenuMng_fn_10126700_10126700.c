@@ -4,11 +4,11 @@
 #include "CTkMenuMng_fn_101263b0_101263b0.h"
 #include "CTkMenuMng_fn_10126480_10126480.h"
 
-void CTkMenuMng_fn_10126700(struct o_101266b0_0 *param_1, struct o_1003b210_v268 **param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void CTkMenuMng_fn_10126700(struct o_101266b0_0 *param_1, struct o_10039410_0 **param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
     *out_edi = (uintptr_t)((struct o_101266b0_5 *)(*out_ecx));
-    struct o_1003b210_v268 *iVar1;
+    struct o_10039410_0 *iVar1;
     struct o_10126700_v13 *piVar2;
     if (param_2 == 0)
     {
@@ -19,11 +19,11 @@ void CTkMenuMng_fn_10126700(struct o_101266b0_0 *param_1, struct o_1003b210_v268
     iVar1 = *param_2;
     if ((uintptr_t)param_1->f_4 == (uintptr_t)param_2)
     {
-        param_1->f_4 = (struct o_10002780_0 *)piVar2;
+        param_1->f_4 = (uintptr_t *)piVar2;
     }
     piVar2->f_4 = (uintptr_t)param_2;
     piVar2->f_0 = (uintptr_t)iVar1;
-    *param_2 = (struct o_1003b210_v268 *)piVar2;
+    *param_2 = (struct o_10039410_0 *)piVar2;
     if (iVar1 != 0)
     {
         iVar1->f_4 = (uintptr_t)piVar2;
@@ -34,4 +34,4 @@ void CTkMenuMng_fn_10126700(struct o_101266b0_0 *param_1, struct o_1003b210_v268
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_fn_10126700(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CTkMenuMng_fn_10126700((struct o_101266b0_0 *)(uintptr_t)(a0), (struct o_1003b210_v268 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkMenuMng_fn_10126700(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CTkMenuMng_fn_10126700((struct o_101266b0_0 *)(uintptr_t)(a0), (struct o_10039410_0 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

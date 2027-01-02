@@ -8,7 +8,7 @@ uint32_t forward_to_text_reset_member_indirect_stub(struct o_10156970_0 *param_1
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     param_1->f_0 = (uintptr_t)c_103351d8;
-    return text_reset_member_indirect((struct o_10002780_0 *)param_1, in_eax);
+    return text_reset_member_indirect((uintptr_t *)param_1, in_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

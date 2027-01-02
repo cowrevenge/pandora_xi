@@ -4,13 +4,13 @@
 #include "XiErrDisposeDialog_10018140.h"
 #include "XiErrMsgGetErrCode_10017d90.h"
 
-void ErrorReport_DispatchErrorCode(void *self, uintptr_t arg1, uint32_t in_ebp, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void ErrorReport_DispatchErrorCode(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
@@ -81,4 +81,4 @@ L_10018107:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ErrorReport_DispatchErrorCode(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) ErrorReport_DispatchErrorCode((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define ErrorReport_DispatchErrorCode(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) ErrorReport_DispatchErrorCode((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

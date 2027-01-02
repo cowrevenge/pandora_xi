@@ -4,7 +4,7 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, struct o_10260b50_1 *arg1, struct o_10004eb0_0 *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, struct o_10004eb0_0 *arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, struct o_10260b50_1 *arg1, struct x_XiDateTime *arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, struct x_XiDateTime *arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,7 +24,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10004eb0_0 *t1;
+    struct x_XiDateTime *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -36,7 +36,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
     uint32_t t18;
     uint32_t t19;
     uint32_t t2;
-    struct o_1006d9c0_v114 *t20;
+    struct o_10005a40_v6049 *t20;
     uintptr_t t21;
     uintptr_t t22;
     uint32_t t3;
@@ -44,13 +44,13 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    struct o_10004eb0_0 *t8;
-    struct o_10004eb0_0 *t9;
+    struct x_XiDateTime *t8;
+    struct x_XiDateTime *t9;
     uint32_t zf;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -62,7 +62,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             of = in_of;
             goto E_1025e5b0;
         case 2:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -78,7 +78,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_1025e5c8;
         case 3:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -94,7 +94,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_1025e5da;
         case 4:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -110,7 +110,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_1025e5e5;
         case 5:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -141,7 +141,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10260b70;
         case 7:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -157,7 +157,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10260b85;
         case 8:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -188,7 +188,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10260b9f;
         case 10:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -204,7 +204,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10260bb4;
         case 11:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -220,7 +220,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10260bc6;
         case 12:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -232,7 +232,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             of = in_of;
             goto E_10261150;
         case 13:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -263,7 +263,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10261170;
         case 15:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -279,7 +279,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10261183;
         case 16:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -295,7 +295,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_10261195;
         case 17:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -326,7 +326,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_102611af;
         case 19:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -342,7 +342,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_102611c2;
         case 20:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -373,7 +373,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_102611dc;
         case 22:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -389,7 +389,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_102611ef;
         case 23:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -420,7 +420,7 @@ uintptr_t CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, str
             *out_esi = l_4.f_0;
             goto E_1026120d;
         case 25:
-            eax = (uintptr_t)((struct o_10004eb0_0 *)(*out_eax));
+            eax = (uintptr_t)((struct x_XiDateTime *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             esi = machine_esi;
             edi = machine_edi;
@@ -527,7 +527,7 @@ E_1025e5b0:;
     }
     eax = (uintptr_t)t8;
 E_1025e5c8:;
-    esi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    esi = (uintptr_t)((struct x_XiDateTime *)eax);
     edi = (uintptr_t)(&g_1033e878);
     ecx = 4u;
     cf = 0u;
@@ -562,7 +562,7 @@ E_1025e5c8:;
         goto L_1025e5e5;
     }
 E_1025e5da:;
-    arg_0x8 = ((struct o_10004eb0_0 *)eax);
+    arg_0x8 = ((struct x_XiDateTime *)eax);
 E_10261150:;
     t9 = arg_0x8;
     esi = (uintptr_t)t9;
@@ -626,7 +626,7 @@ E_1025e5e5:;
     return t21;
 L_10260b85:;
 E_10260b85:;
-    esi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    esi = (uintptr_t)((struct x_XiDateTime *)eax);
     edi = (uintptr_t)(&g_1033e828);
     ecx = 4u;
     cf = 0u;
@@ -684,7 +684,7 @@ E_10260bb4:;
     return t6;
 L_10260bc6:;
 E_10260bc6:;
-    arg_0x8 = ((struct o_10004eb0_0 *)eax);
+    arg_0x8 = ((struct x_XiDateTime *)eax);
     goto L_1025e5b0;
 L_10261183:;
 E_10261183:;
@@ -697,7 +697,7 @@ E_10261183:;
     return t18;
 L_10261195:;
 E_10261195:;
-    esi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    esi = (uintptr_t)((struct x_XiDateTime *)eax);
     edi = (uintptr_t)(&g_1033e928);
     ecx = 4u;
     cf = 0u;
@@ -746,7 +746,7 @@ E_102611af:;
     return t12;
 L_102611c2:;
 E_102611c2:;
-    esi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    esi = (uintptr_t)((struct x_XiDateTime *)eax);
     edi = (uintptr_t)(&g_1034a158);
     ecx = 4u;
     cf = 0u;
@@ -795,7 +795,7 @@ E_102611dc:;
     return t14;
 L_102611ef:;
 E_102611ef:;
-    esi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+    esi = (uintptr_t)((struct x_XiDateTime *)eax);
     edi = (uintptr_t)(&g_1033e888);
     ecx = 4u;
     cf = 0u;
@@ -844,15 +844,15 @@ E_1026120d:;
     return t16;
 L_10261220:;
 E_10261220:;
-    arg_0x8 = ((struct o_10004eb0_0 *)eax);
+    arg_0x8 = ((struct x_XiDateTime *)eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = 0u;
-    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface((struct o_1000be50_v51 **)arg1, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
+    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface((struct o_1000d400_0 **)arg1, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
 }
 
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a14) CBaseVideoRenderer_NonDelegatingQueryInterface(((a0) == 0x1025e5b0u ? 1u : (a0) == 0x1025e5c8u ? 2u : (a0) == 0x1025e5dau ? 3u : (a0) == 0x1025e5e5u ? 4u : (a0) == 0x10260b68u ? 5u : (a0) == 0x10260b70u ? 6u : (a0) == 0x10260b85u ? 7u : (a0) == 0x10260b97u ? 8u : (a0) == 0x10260b9fu ? 9u : (a0) == 0x10260bb4u ? 10u : (a0) == 0x10260bc6u ? 11u : (a0) == 0x10261150u ? 12u : (a0) == 0x10261168u ? 13u : (a0) == 0x10261170u ? 14u : (a0) == 0x10261183u ? 15u : (a0) == 0x10261195u ? 16u : (a0) == 0x102611a7u ? 17u : (a0) == 0x102611afu ? 18u : (a0) == 0x102611c2u ? 19u : (a0) == 0x102611d4u ? 20u : (a0) == 0x102611dcu ? 21u : (a0) == 0x102611efu ? 22u : (a0) == 0x10261201u ? 23u : (a0) == 0x1026120du ? 24u : (a0) == 0x10261220u ? 25u : 0u), (struct o_10260b50_1 *)(uintptr_t)(a1), (struct o_10004eb0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a15), (struct o_10004eb0_0 *)(uintptr_t)(a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define CBaseVideoRenderer_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a14) CBaseVideoRenderer_NonDelegatingQueryInterface(((a0) == 0x1025e5b0u ? 1u : (a0) == 0x1025e5c8u ? 2u : (a0) == 0x1025e5dau ? 3u : (a0) == 0x1025e5e5u ? 4u : (a0) == 0x10260b68u ? 5u : (a0) == 0x10260b70u ? 6u : (a0) == 0x10260b85u ? 7u : (a0) == 0x10260b97u ? 8u : (a0) == 0x10260b9fu ? 9u : (a0) == 0x10260bb4u ? 10u : (a0) == 0x10260bc6u ? 11u : (a0) == 0x10261150u ? 12u : (a0) == 0x10261168u ? 13u : (a0) == 0x10261170u ? 14u : (a0) == 0x10261183u ? 15u : (a0) == 0x10261195u ? 16u : (a0) == 0x102611a7u ? 17u : (a0) == 0x102611afu ? 18u : (a0) == 0x102611c2u ? 19u : (a0) == 0x102611d4u ? 20u : (a0) == 0x102611dcu ? 21u : (a0) == 0x102611efu ? 22u : (a0) == 0x10261201u ? 23u : (a0) == 0x1026120du ? 24u : (a0) == 0x10261220u ? 25u : 0u), (struct o_10260b50_1 *)(uintptr_t)(a1), (struct x_XiDateTime *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a15), (struct x_XiDateTime *)(uintptr_t)(a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqmoChannel_copy_block_small_102b3c00.h"
 
-uint32_t sqmoChannel_copy_block_small(struct o_102b3c00_0 *arg1, uint32_t arg2, struct o_10001e70_v187 *arg3, uint32_t in_df)
+uint32_t sqmoChannel_copy_block_small(struct o_102b3c00_0 *arg1, uint32_t arg2, struct o_10001520_v178 *arg3, uint32_t in_df)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -33,4 +33,4 @@ uint32_t sqmoChannel_copy_block_small(struct o_102b3c00_0 *arg1, uint32_t arg2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoChannel_copy_block_small(a0, a1, a2, a3) sqmoChannel_copy_block_small((struct o_102b3c00_0 *)(uintptr_t)(a0), (a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (a3))
+#define sqmoChannel_copy_block_small(a0, a1, a2, a3) sqmoChannel_copy_block_small((struct o_102b3c00_0 *)(uintptr_t)(a0), (a1), (struct o_10001520_v178 *)(uintptr_t)(a2), (a3))

@@ -1,3 +1,8 @@
+/* NetCellFont_FindChar_101278b0 - true 64-bit, written by tools/pnx_type64.py - do not hand edit */
 #pragma once
-#include "pnx_mach.h"
-void pnxm_u101278b0_cow_adapter_101278b0(PnxMach* m);
+#include "xi_native.h"
+#include "objects64.h"
+struct o_10004f10_18 *NetCellFont_FindChar_101278b0(uintptr_t self, uintptr_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define NetCellFont_FindChar_101278b0(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)NetCellFont_FindChar_101278b0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#endif

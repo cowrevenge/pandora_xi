@@ -8,7 +8,7 @@ uintptr_t YmElem_SetAttachDocument(struct o_10044c20_0 *self, uintptr_t arg_0x4,
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     struct o_10044c20_2 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     t1 = ((struct o_10044c20_2 *)arg_0x4);
     arg_0x4 = (uintptr_t)self;
     t2 = t1->f_14;

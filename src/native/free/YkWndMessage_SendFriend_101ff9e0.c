@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-uintptr_t YkWndMessage_SendFriend(struct o_101de060_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf)
+uintptr_t YkWndMessage_SendFriend(struct o_1012d210_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,7 +22,7 @@ uintptr_t YkWndMessage_SendFriend(struct o_101de060_0 *self, uintptr_t in_ebx, u
     {
         goto L_101ff9f7;
     }
-    (XI_AT(-8) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, in_zf, 0x7au, 0x7au >> 8, 0x7au >> 16, &pnx_callee_eax, &reg_edx));
+    (XI_AT(-8) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, in_zf, 0x7au, 0x7au >> 8, 0x7au >> 16, &pnx_callee_eax, &reg_edx));
     return reg_eax;
 L_101ff9f7:;
     self->f_14 = (uint16_t)2u;
@@ -34,4 +34,4 @@ L_101ff9f7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMessage_SendFriend(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a5) YkWndMessage_SendFriend((struct o_101de060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4))))
+#define YkWndMessage_SendFriend(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a5) YkWndMessage_SendFriend((struct o_1012d210_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4))))

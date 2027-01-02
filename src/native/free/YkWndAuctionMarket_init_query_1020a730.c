@@ -5,7 +5,7 @@
 
 void YkWndAuctionMarket_init_query(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (FFWCaInitItemQuery((uint32_t *)((struct o_10001e70_v187 *)(*out_ecx))), 0u);
+    (FFWCaInitItemQuery(((struct o_100e3070_v95 **)(*out_ecx))), 0u);
     return;
 }
 

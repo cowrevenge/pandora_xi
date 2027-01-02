@@ -1,48 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10130000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10130000 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkDelivery_PhaseSetbackCheck_10130000.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-void CTkDelivery_PhaseSetbackCheck(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void CTkDelivery_PhaseSetbackCheck(struct o_10130000_0 *self, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_edx = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-
-    if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u)) & 0x4000000u) == 0u) goto L_1013002c;
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2c7d0u));
-    ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx + 0x2c7c8u)) != 0xau) goto L_10130072;
-    xi_st32(XI_PTR(unsigned char *, ecx + 0x2c7d0u), (uint32_t)(eax & 0xfbffffffu));
-L_1013004a: ;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1c0u), (uint32_t)(0xffffffffu));
-    xi_st8(XI_PTR(unsigned char *, t2 + 0x5du), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1b4u), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1b6u))));
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1b6u), (uint16_t)(0x18u));
-L_10130072: ;
-    return;
-L_1013002c: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1c0u)) > 0) goto L_10130072;
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1c0u));
-    if ((XI_GLOBAL(uint32_t, 0x10578158u)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    struct o_1012f620_v20 *t2;
+    if (((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_2c7d0 & 0x4000000u) == 0u)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
+        goto L_1013002c;
+    }
+    eax = ((struct o_10014220_v6 *)g_104dfd98)->f_2c7d0;
+    ecx = g_104dfd98;
+    if (((struct o_10014220_v6 *)ecx)->f_2c7c8 != 0xau)
+    {
+        goto L_10130072;
+    }
+    ((struct o_10014220_v6 *)ecx)->f_2c7d0 = (uint32_t)((uint32_t)eax & 0xfbffffffu);
+L_1013004a:;
+    t2 = *(struct o_1012f620_v20 **)((unsigned char *)self + XI_BY(0x8, 0x10));
+    self->f_1c0 = 0xffffffffu;
+    t2->f_5d = (uint8_t)0u;
+    self->a_0[2].f_8c_2 = (uint16_t)self->a_0[2].f_8e_2;
+    self->a_0[2].f_8e_2 = (uint16_t)0x18u;
+L_10130072:;
+    return;
+L_1013002c:;
+    if (((int32_t)self->f_1c0) > 0)
+    {
+        goto L_10130072;
+    }
+    eax = self->f_1c0;
+    if (g_10578158 == 0)
+    {
+        ecx = (uintptr_t)g_10578158;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), 0x85u, (0x85u >> 8), (0x85u >> 16), &pnx_callee_eax, &reg_edx);
+        ecx = (uintptr_t)g_10578158;
+        (XI_AT(-12) ChatLog_AddMessage7Code37B((uintptr_t)((struct o_100024f0_v65 *)ecx), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, 0u, 0x85u, 0x85u >> 8, 0x85u >> 16, &pnx_callee_eax, &reg_edx));
         t1 = (*out_ecx);
         ecx = t1;
     }
     goto L_1013004a;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDelivery_PhaseSetbackCheck(a0, a1, a2) (XI_SP(a1) CTkDelivery_PhaseSetbackCheck((struct o_10130000_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

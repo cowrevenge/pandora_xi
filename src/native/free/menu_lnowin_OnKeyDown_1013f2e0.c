@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "menu_lnowin_OnKeyDown_1013f2e0.h"
 #include "YmSePlayWindowSelect_10037e90.h"
+#include "gcItemTrophyAbsenceSet_wrapper_100ebd70.h"
 #include "menu_lnowin_fn_1013f320_1013f320.h"
 
-/* not converted yet: gcItemTrophyAbsenceSet_wrapper */
-#ifdef XI_JUDGE32
-#include "gcItemTrophyAbsenceSet_wrapper_100ebd70.h"
-#ifdef XI_STACK
-#define gcItemTrophyAbsenceSet_wrapper(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(gcItemTrophyAbsenceSet_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define gcItemTrophyAbsenceSet_wrapper(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(gcItemTrophyAbsenceSet_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t gcItemTrophyAbsenceSet_wrapper(uintptr_t, uintptr_t *, uintptr_t *);
-#define gcItemTrophyAbsenceSet_wrapper(sp, ...) (gcItemTrophyAbsenceSet_wrapper)(__VA_ARGS__)
-#endif
-uintptr_t menu_lnowin_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_lnowin_OnKeyDown(void *self, uint32_t arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     double pnx_callee_st[8] = {0.0};
@@ -68,7 +57,7 @@ L_1013f305:;
     else
     {
         *out_edx = in_edx;
-        t6 = ((uint32_t)gcItemTrophyAbsenceSet_wrapper(-8, edx, out_ecx, out_edx));
+        t6 = gcItemTrophyAbsenceSet_wrapper(edx, out_ecx, out_edx);
         t7 = (*out_edx);
         t8 = (menu_lnowin_fn_1013f320(out_edx), 0u);
         t9 = (*out_edx);
@@ -80,7 +69,5 @@ L_1013f319:;
     return eax;
 }
 
-#undef gcItemTrophyAbsenceSet_wrapper
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_lnowin_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) menu_lnowin_OnKeyDown((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define menu_lnowin_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) menu_lnowin_OnKeyDown((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

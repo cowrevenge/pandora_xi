@@ -10,7 +10,7 @@ void TargetMenu_LoadMessageBlocksSetB(uintptr_t *out_eax, uintptr_t *out_ecx, ui
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t in0_ecx = (*out_ecx);
     uintptr_t self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084480 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "CXiActor_GetModelPartWord_10084480.h"
 
@@ -6,11 +7,11 @@ uintptr_t CXiActor_GetModelPartWord(uint32_t pnx_entry, struct o_10084480_1 *sel
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_8;
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t edi;
     uintptr_t edx;
@@ -97,7 +98,7 @@ E_100844c4:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return g_1047d61c.a_0_2[(int32_t)((uint32_t)arg1)] | ((uint32_t)arg1 << 0xcu);
+    return (*(uint16_t *)(r_1047d600 + XI_BY(0x1c, 0x38) + ((int32_t)((uint32_t)arg1)) * XI_BY(2, 6))) | ((uint32_t)arg1 << 0xcu);
 }
 
 #undef l_4

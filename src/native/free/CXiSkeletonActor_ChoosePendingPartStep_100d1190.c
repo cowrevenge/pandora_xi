@@ -5,29 +5,29 @@
 #include "CXiSkeletonActor_FindListEntry_100d4540.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-uintptr_t CXiSkeletonActor_ChoosePendingPartStep(struct o_100d1190_0 *param_1, uint32_t in_eax, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CXiSkeletonActor_ChoosePendingPartStep(struct o_100d1190_0 *param_1, uintptr_t in_eax, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
     {
-        pnx_callee_eax = (uint32_t)reg_eax;
+        pnx_callee_eax = reg_eax;
         t1 = (XiActor_GetGameStatus((struct o_10084390_0 *)param_1, &pnx_callee_eax), pnx_callee_eax);
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
     if ((uint32_t)eax > 0x53u)
@@ -225,14 +225,14 @@ L_100d11b0:;
         goto L_100d1258;
     }
 L_100d11cd:;
-    param_1->f_8a4 = (uint8_t)2u;
+    param_1->f_8a4_1 = (uint8_t)2u;
     *out_esi = in_esi;
     return eax;
 L_100d11d6:;
     reg_eax = eax;
     *out_edx = edx;
     t5 = CXiActor_GetModelByteEE((struct o_10084400_0 *)param_1);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     eax = t5;
     edx = t6;
     if (((int32_t)eax) >= 0)
@@ -254,7 +254,7 @@ L_100d11d6:;
         eax = t7;
         if (eax == 0)
         {
-            param_1->f_8a4 = (uint8_t)2u;
+            param_1->f_8a4_1 = (uint8_t)2u;
         }
     }
 L_100d11ff:;
@@ -276,14 +276,14 @@ L_100d120b:;
             goto L_100d1227;
         }
     L_100d1220:;
-        param_1->f_8a4 = (uint8_t)1u;
+        param_1->f_8a4_1 = (uint8_t)1u;
     }
 L_100d1227:;
     param_1->f_7d8 = 0x20202020u;
     *out_esi = in_esi;
     return eax;
 L_100d1233:;
-    param_1->f_8a4 = (uint8_t)5u;
+    param_1->f_8a4_1 = (uint8_t)5u;
     *out_esi = in_esi;
     return eax;
 L_100d123c:;
@@ -301,7 +301,7 @@ L_100d123c:;
             goto L_100d1258;
         }
     L_100d1251:;
-        param_1->f_8a4 = (uint8_t)1u;
+        param_1->f_8a4_1 = (uint8_t)1u;
     }
 L_100d1258:;
     *out_esi = in_esi;
@@ -309,4 +309,4 @@ L_100d1258:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_ChoosePendingPartStep(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CXiSkeletonActor_ChoosePendingPartStep((struct o_100d1190_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CXiSkeletonActor_ChoosePendingPartStep(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CXiSkeletonActor_ChoosePendingPartStep((struct o_100d1190_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

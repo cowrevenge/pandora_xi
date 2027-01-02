@@ -25,7 +25,7 @@ uint32_t YkWndMogOut_ExitMyroom2(uint32_t in_edx, uintptr_t *out_eax, uintptr_t 
         *out_eax = t1;
         *out_edx = (uintptr_t)g_106631dc;
         t2 = (uintptr_t)g_106631dc;
-        t3 = XiAtelBuff_MyroomOut((struct o_1008aec0_0 *)ecx, t1);
+        t3 = XiAtelBuff_MyroomOut((struct o_10003890_v365 *)ecx, t1);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

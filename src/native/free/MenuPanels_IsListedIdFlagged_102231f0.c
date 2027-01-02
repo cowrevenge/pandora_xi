@@ -25,7 +25,7 @@ void MenuPanels_IsListedIdFlagged(uintptr_t param_1, uintptr_t *out_eax, uintptr
         goto L_1022322d;
     }
     eax = 0u;
-    ecx = (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_124 >> 1u) & 0xffffff00u) | (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_124 >> 1u) & 7u);
+    ecx = (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_124 >> 1u) & 0xffffff00u) | (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))])->f_124 >> 1u) & 7u);
 L_10223219:;
     if (g_10483118[(int32_t)eax] == param_1)
     {

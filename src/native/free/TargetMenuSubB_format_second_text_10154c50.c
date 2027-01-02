@@ -1,76 +1,95 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154c50 */
+#define XI_TYPED
 #include "TargetMenuSubB_format_second_text_10154c50.h"
 #include "DmsgText_ExpandFormCodes_10258450.h"
 #include "TextInputFiles_Append_1018d440.h"
 #include "XiString_XiString_clear_1018d3d0.h"
 
-uint32_t TargetMenuSubB_format_second_text(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t TargetMenuSubB_format_second_text(struct o_10154c50_0 *self, struct o_10154bf0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = in_ebx;
-    uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_100013c0_t3 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    void *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    void *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     *out_edx = in_edx;
-    XiString_XiString_clear(XI_CAST(struct XiString *, arg1), (*out_eax), (*out_edx), out_ecx, out_edx);
-    t1 = (*out_ecx);
+    XiString_XiString_clear((struct o_1018d3d0_0 *)arg1, (*out_eax), (*out_edx), out_ecx, out_edx);
+    t1 = ((void *)(*out_ecx));
     t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) == 0u)
+    if (self->f_14 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+        eax = (uintptr_t)self->f_14;
         edx = t2;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-        ecx = t1;
+        eax = (uintptr_t)self->f_14;
+        ecx = (uintptr_t)t1;
         edx = t2;
         *out_edx = edx;
-        { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), eax, arg1, arg2, arg3, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax); }
-        t3 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) == 0u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            l_c.f_0 = in_edi;
+            l_8.f_0 = in_esi;
+            pnx_callee_eax = (*out_eax);
+            ((XI_AT(-32) DmsgText_ExpandFormCodes(0u, (uintptr_t)((void *)ecx), (struct o_10258450_2 *)((struct o_10154bf0_v20 *)eax), arg1, arg2, arg3, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, (struct x_menu_conf1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
+        t3 = (*out_edx);
+        if (self->f_4 == 0)
+        {
+            eax = self->f_4;
             edx = t3;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            eax = self->f_4;
             edx = t3;
-            if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)))) == 0u)
+            if (self->f_14->f_0_1 == 0u)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
+                ecx = (uintptr_t)self->f_14;
             }
             else
             {
                 *out_eax = eax;
-                { *out_ecx = arg1; t4 = (TextInputFiles_Append(0x1034f2b8u, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-                t5 = (*out_ecx);
+                {
+                    *out_ecx = (uintptr_t)arg1;
+                    t4 = ((XI_AT(-20) TextInputFiles_Append((uintptr_t)(&g_1034f2b8), in_cf, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+                }
+                t5 = ((void *)(*out_ecx));
                 eax = t4;
-                ecx = t5;
+                ecx = (uintptr_t)t5;
             }
-            t6 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+            t6 = self->f_18;
             *out_eax = eax;
             *out_edx = t6;
-            { xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t7 = (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, ecx), t6, arg1, 0xffffffffu, arg3, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x20u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+            {
+                l_c.f_0 = in_edi;
+                l_8.f_0 = in_esi;
+                pnx_callee_eax = (*out_eax);
+                t7 = ((XI_AT(-32) DmsgText_ExpandFormCodes(0u, (uintptr_t)((void *)ecx), (struct o_10258450_2 *)t6, arg1, 0xffffffffu, arg3, in_af, in_cf, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, (struct x_menu_conf1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            }
             t8 = (*out_edx);
             eax = t7;
             edx = t8;
@@ -79,3 +98,9 @@ uint32_t TargetMenuSubB_format_second_text(unsigned char *self, uint32_t arg1, u
     *out_edx = edx;
     return eax;
 }
+
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenuSubB_format_second_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a16) TargetMenuSubB_format_second_text((struct o_10154c50_0 *)(uintptr_t)(a0), (struct o_10154bf0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

@@ -38,7 +38,7 @@ uintptr_t clbk(uint32_t arg1, struct o_1023f940_1 *arg3, uint32_t in_edx, uintpt
     *out_eax = (uintptr_t)arg3->f_0;
     *out_edx = in_edx;
     t1 = arg3->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)3u);
+    t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)3u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
@@ -46,7 +46,7 @@ L_1023f964:;
     *out_eax = arg1;
     *out_edx = (uintptr_t)arg3->f_0;
     t4 = arg3->f_0;
-    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)2u);
+    t5 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t4 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)2u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018f080 */
 #define XI_TYPED
 #include "FsCandidateMenu_OnKeyDown_1018f080.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "FsCandidateList_getCandidateNum_101b4b70.h"
 #include "Input_IsCursorActive_10008830.h"
 
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
 uintptr_t FsCandidateMenu_OnKeyDown(uint32_t pnx_entry, struct o_1018f080_1 *self, uint32_t arg2, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_1018f080_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -43,7 +32,7 @@ uintptr_t FsCandidateMenu_OnKeyDown(uint32_t pnx_entry, struct o_1018f080_1 *sel
     uint32_t sf;
     uint32_t t1;
     uintptr_t t10;
-    struct o_1018f080_v548 *t11;
+    struct o_100013c0_v172 *t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
@@ -53,21 +42,21 @@ uintptr_t FsCandidateMenu_OnKeyDown(uint32_t pnx_entry, struct o_1018f080_1 *sel
     uintptr_t t18;
     uintptr_t t19;
     uint32_t t2;
-    struct o_1018f080_t3 *t20;
-    struct o_1018f080_v548 *t21;
+    uintptr_t t20;
+    struct o_100057d0_v234 *t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_1018f080_v548 *t24;
+    struct o_100057d0_v234 *t24;
     uintptr_t t25;
     uintptr_t t26;
     uintptr_t t27;
     uintptr_t t28;
-    struct o_1018f080_t3 *t29;
-    struct o_1018f080_t3 *t3;
-    struct o_1018f080_v548 *t30;
+    uintptr_t t29;
+    struct o_1018ee40_1 *t3;
+    struct o_100057d0_v234 *t30;
     uintptr_t t31;
     uintptr_t t32;
-    struct o_1018f080_v548 *t33;
+    struct o_100057d0_v234 *t33;
     uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
@@ -97,7 +86,7 @@ uintptr_t FsCandidateMenu_OnKeyDown(uint32_t pnx_entry, struct o_1018f080_1 *sel
     uintptr_t t58;
     uintptr_t t59;
     uintptr_t t6;
-    struct o_1018f080_v548 *t60;
+    struct o_100013c0_v172 *t60;
     uintptr_t t61;
     uintptr_t t62;
     uintptr_t t63;
@@ -1070,7 +1059,7 @@ E_1018f0f1:;
     *out_eax = arg2;
     *out_edx = (uintptr_t)self->f_0;
     t60 = self->f_0;
-    t61 = XI_CALL_AT(-4, (uintptr_t)t60->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)arg2);
+    t61 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t60 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)arg2);
     t62 = (*out_edx);
     eax = t61;
     edx = t62;
@@ -1242,25 +1231,25 @@ E_1018f1d9:;
     *out_edx = in_edx;
     {
         l_14.f_0 = 0x3eu;
-        t27 = CTkInputCtrl_fn_10123a70(-24, 4u, eax, (*out_ebx), (*out_edx), 0x35u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t27 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(4u, eax, (*out_ebx), (*out_edx), 0x35u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t28 = (*out_edx);
     eax = t27;
     edx = t28;
 E_1018f1e6:;
-    t29 = self->f_14;
+    t29 = (uintptr_t)self->f_14;
     if (((uint8_t)eax) == 0u)
     {
-        ecx = (uintptr_t)t29;
-        esi = (uintptr_t)t29;
+        ecx = t29;
+        esi = t29;
         goto L_1018f201;
     }
-    ecx = (uintptr_t)t29;
-    esi = (uintptr_t)t29;
+    ecx = t29;
+    esi = t29;
 E_1018f1f4:;
-    *out_eax = (uintptr_t)((struct o_1018f080_t3 *)esi)->f_0;
+    *out_eax = (uintptr_t)((struct o_100057d0_t3 *)esi)->f_0;
     *out_edx = edx;
-    t30 = ((struct o_1018f080_t3 *)esi)->f_0;
+    t30 = ((struct o_100057d0_t3 *)esi)->f_0;
     t31 = XI_CALL_AT(-4, (uintptr_t)t30->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)3u, (uintptr_t)1u, (uintptr_t)0u);
     t32 = (*out_edx);
     eax = t31;
@@ -1275,8 +1264,8 @@ E_1018f1fd:;
 L_1018f201:;
 E_1018f201:;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_1018f080_t3 *)esi)->f_0;
-    t33 = ((struct o_1018f080_t3 *)esi)->f_0;
+    *out_edx = (uintptr_t)((struct o_100057d0_t3 *)esi)->f_0;
+    t33 = ((struct o_100057d0_t3 *)esi)->f_0;
     t34 = XI_CALL_AT(-4, (uintptr_t)t33->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)3u, (uintptr_t)0u, (uintptr_t)0u);
     t35 = (*out_edx);
     eax = t34;
@@ -1293,25 +1282,25 @@ E_1018f20e:;
     *out_edx = in_edx;
     {
         l_14.f_0 = 0x3eu;
-        t18 = CTkInputCtrl_fn_10123a70(-24, 4u, eax, (*out_ebx), (*out_edx), 0x35u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t18 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(4u, eax, (*out_ebx), (*out_edx), 0x35u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
 E_1018f21b:;
-    t20 = self->f_14;
+    t20 = (uintptr_t)self->f_14;
     if (((uint8_t)eax) == 0u)
     {
-        ecx = (uintptr_t)t20;
-        esi = (uintptr_t)t20;
+        ecx = t20;
+        esi = t20;
         goto L_1018f236;
     }
-    ecx = (uintptr_t)t20;
-    esi = (uintptr_t)t20;
+    ecx = t20;
+    esi = t20;
 E_1018f229:;
-    *out_eax = (uintptr_t)((struct o_1018f080_t3 *)esi)->f_0;
+    *out_eax = (uintptr_t)((struct o_100057d0_t3 *)esi)->f_0;
     *out_edx = edx;
-    t21 = ((struct o_1018f080_t3 *)esi)->f_0;
+    t21 = ((struct o_100057d0_t3 *)esi)->f_0;
     t22 = XI_CALL_AT(-4, (uintptr_t)t21->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)4u, (uintptr_t)1u, (uintptr_t)0u);
     t23 = (*out_edx);
     eax = t22;
@@ -1326,8 +1315,8 @@ E_1018f232:;
 L_1018f236:;
 E_1018f236:;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_1018f080_t3 *)esi)->f_0;
-    t24 = ((struct o_1018f080_t3 *)esi)->f_0;
+    *out_edx = (uintptr_t)((struct o_100057d0_t3 *)esi)->f_0;
+    t24 = ((struct o_100057d0_t3 *)esi)->f_0;
     t25 = XI_CALL_AT(-4, (uintptr_t)t24->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)4u, (uintptr_t)0u, (uintptr_t)0u);
     t26 = (*out_edx);
     eax = t25;
@@ -1403,7 +1392,7 @@ E_1018f287:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t11 = self->f_0;
-    t12 = XI_CALL_AT(-4, (uintptr_t)t11->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)arg2);
+    t12 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t11 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)5u, (uintptr_t)arg2);
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -1434,7 +1423,6 @@ E_1018f2a9:;
     return eax;
 }
 
-#undef CTkInputCtrl_fn_10123a70
 #undef l_10
 #undef l_14
 #undef l_4

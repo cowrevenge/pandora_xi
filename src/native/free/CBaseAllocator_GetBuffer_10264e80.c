@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseAllocator_GetBuffer_10264e80.h"
 
-uint32_t CBaseAllocator_GetBuffer(uint32_t pnx_entry, void *self, uint32_t arg5, uintptr_t arg1, struct o_10010020_4 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_10264e80_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CBaseAllocator_GetBuffer(uint32_t pnx_entry, void *self, uint32_t arg5, uintptr_t arg1, struct o_10005a40_v6732 *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, struct o_10264e80_12 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -361,4 +361,4 @@ E_10264f0e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_GetBuffer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) CBaseAllocator_GetBuffer(((a0) == 0x10264e98u ? 1u : (a0) == 0x10264e9fu ? 2u : (a0) == 0x10264ea4u ? 3u : (a0) == 0x10264ea6u ? 4u : (a0) == 0x10264eb4u ? 5u : (a0) == 0x10264ebbu ? 6u : (a0) == 0x10264ecau ? 7u : (a0) == 0x10264ecdu ? 8u : (a0) == 0x10264ed4u ? 9u : (a0) == 0x10264edbu ? 10u : (a0) == 0x10264ee9u ? 11u : (a0) == 0x10264ef8u ? 12u : (a0) == 0x10264f0eu ? 13u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10010020_4 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (struct o_10264e80_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define CBaseAllocator_GetBuffer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) CBaseAllocator_GetBuffer(((a0) == 0x10264e98u ? 1u : (a0) == 0x10264e9fu ? 2u : (a0) == 0x10264ea4u ? 3u : (a0) == 0x10264ea6u ? 4u : (a0) == 0x10264eb4u ? 5u : (a0) == 0x10264ebbu ? 6u : (a0) == 0x10264ecau ? 7u : (a0) == 0x10264ecdu ? 8u : (a0) == 0x10264ed4u ? 9u : (a0) == 0x10264edbu ? 10u : (a0) == 0x10264ee9u ? 11u : (a0) == 0x10264ef8u ? 12u : (a0) == 0x10264f0eu ? 13u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10005a40_v6732 *)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (struct o_10264e80_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

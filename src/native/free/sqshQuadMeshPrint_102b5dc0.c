@@ -21,26 +21,26 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
     XI_ENTER
 #ifdef XI_STACK
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_3c;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    uintptr_t l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6146 l_14;
     struct o_100013c0_t3 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -111,271 +111,271 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5dce;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5ddd;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5ded;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5df6;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e03;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e09;
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e17;
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e1d;
         case 9:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e2b;
         case 10:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e31;
         case 11:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e3f;
         case 12:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e45;
         case 13:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e4f;
         case 14:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e54;
         case 15:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e56;
         case 16:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e61;
         case 17:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e6b;
         case 18:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e75;
         case 19:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e7a;
         case 20:
             eax = (*out_eax);
@@ -383,28 +383,28 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e80;
         case 21:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e8a;
         case 22:
             eax = (*out_eax);
@@ -412,15 +412,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e8d;
         case 23:
             eax = (*out_eax);
@@ -428,15 +428,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e92;
         case 24:
             eax = (*out_eax);
@@ -444,15 +444,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5e9b;
         case 25:
             eax = (*out_eax);
@@ -460,30 +460,30 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5ea5;
         case 26:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5eb1;
         case 27:
             eax = (*out_eax);
@@ -491,15 +491,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5eb4;
         case 28:
             eax = (*out_eax);
@@ -507,15 +507,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5eba;
         case 29:
             eax = (*out_eax);
@@ -523,15 +523,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5ecc;
         case 30:
             eax = (*out_eax);
@@ -539,15 +539,15 @@ uintptr_t sqshQuadMeshPrint(uint32_t pnx_entry, void *self, struct o_102b5460_2 
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102b5ed7;
         default:
             break;
@@ -691,7 +691,7 @@ E_102b5ddd:;
         *out_ecx = ecx;
         *out_edx = edx;
         {
-            l_14 = eax;
+            l_14.f_0 = eax;
             sq_debug_printf(-28, (uintptr_t)(&g_103bea20), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bea20));
         }
         t33 = ((void *)(*out_ecx));
@@ -717,7 +717,7 @@ E_102b5ddd:;
             *out_eax = eax;
             *out_edx = edx;
             {
-                l_14 = (uint32_t)((uint32_t)arg3 + 1u);
+                l_14.f_0 = (uint32_t)((uint32_t)arg3 + 1u);
                 t40 = sq_debug_printf(-28, (uintptr_t)(&g_103be9fc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103be9fc));
             }
             t41 = (*out_edx);
@@ -761,7 +761,7 @@ E_102b5ddd:;
             *out_ecx = ecx;
             *out_edx = edx;
             {
-                l_14 = loc_14;
+                l_14.f_0 = loc_14;
                 sq_debug_printf(-28, (uintptr_t)(&g_103be9ec), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103be9ec));
             }
             t45 = ((void *)(*out_ecx));

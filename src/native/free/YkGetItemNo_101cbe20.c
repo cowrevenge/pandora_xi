@@ -17,7 +17,7 @@ uint32_t YkGetItemNo(uint32_t arg1, uintptr_t in_eax)
         goto L_101cbe49;
     }
     eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))];
-    return (arg1 & 0xffffff00u) | (((struct o_10077cf0_v12 *)eax)->f_16c == arg1);
+    return (arg1 & 0xffffff00u) | (((struct o_10077950_v12 *)eax)->f_16c == arg1);
 L_101cbe49:;
     return (uint32_t)eax & 0xffffff00u;
 }

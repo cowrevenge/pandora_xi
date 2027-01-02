@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsPs2TextInput_find_key_code_index_101aff00.h"
 
-uint32_t FsPs2TextInput_find_key_code_index(uint32_t arg1)
+uintptr_t FsPs2TextInput_find_key_code_index(uintptr_t arg1)
 {
     uint32_t eax;
     uint32_t t1;
@@ -23,3 +23,6 @@ L_101aff1c:;
     return t1;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPs2TextInput_find_key_code_index(a0) ((uint32_t)(uintptr_t)FsPs2TextInput_find_key_code_index((uintptr_t)(uintptr_t)(a0)))

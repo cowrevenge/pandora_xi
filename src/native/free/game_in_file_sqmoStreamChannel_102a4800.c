@@ -4,7 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Apply_10294500.h"
 
-void game_in_file_sqmoStreamChannel(struct o_102a4800_0 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void game_in_file_sqmoStreamChannel(struct o_10294810_0 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -61,4 +61,4 @@ L_102a4858:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqmoStreamChannel(a0, a1, a2, a3, a4, a5) (XI_SP(a3) game_in_file_sqmoStreamChannel((struct o_102a4800_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define game_in_file_sqmoStreamChannel(a0, a1, a2, a3, a4, a5) (XI_SP(a3) game_in_file_sqmoStreamChannel((struct o_10294810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

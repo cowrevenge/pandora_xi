@@ -4,7 +4,7 @@
 
 void YkWndImage_fn_101efca0(struct o_101efca0_0 *param_1)
 {
-    param_1->f_15_1 = (uint8_t)((uint32_t)(param_1->f_15_1 & 0xfb));
+    param_1->a_0[0].f_15_1 = (uint8_t)((uint32_t)(param_1->a_0[0].f_15_1 & 0xfb));
     param_1->f_bc = 0;
     param_1->f_c0 = 0;
     param_1->f_c4 = 0x3f800000;

@@ -2,31 +2,20 @@
 #define XI_TYPED
 #include "YmCameraManager_YmCameraManager_apply_to_current_camera_1001e410.h"
 #include "Camera_SetPosition_1001e760.h"
+#include "Camera_SetTargetIfMoved_1001e780.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-/* not converted yet: Camera_SetTargetIfMoved */
-#ifdef XI_JUDGE32
-#include "Camera_SetTargetIfMoved_1001e780.h"
-#ifdef XI_STACK
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t Camera_SetTargetIfMoved(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Camera_SetTargetIfMoved(sp, ...) (Camera_SetTargetIfMoved)(__VA_ARGS__)
-#endif
 uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -65,7 +54,7 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
         l_4.f_0 = arg6;
         *out_eax = arg6;
         *out_edx = arg5;
-        t3 = Camera_SetTargetIfMoved(-24, (uintptr_t)esi, (uintptr_t)(&l_c), 0u, (uintptr_t)esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
+        t3 = (XI_AT(-24) Camera_SetTargetIfMoved((struct o_1001e780_0 *)esi, (uintptr_t)(&l_c), 0u, (uintptr_t)esi, 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -74,7 +63,6 @@ uintptr_t YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4,
     return eax;
 }
 
-#undef Camera_SetTargetIfMoved
 #undef l_10
 #undef l_14
 #undef l_4

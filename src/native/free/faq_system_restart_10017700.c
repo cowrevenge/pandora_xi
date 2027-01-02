@@ -59,7 +59,8 @@ void faq_system_restart(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_e
         *out_eax = (uint32_t)eax;
         *out_ecx = (uint32_t)ecx;
         *out_edx = edx;
-        t8 = (uint32_t)ErrorReport_NoOpVarargsA();
+        ErrorReport_NoOpVarargsA();
+        t8 = 0u;
         t9 = (uint32_t)(*out_ecx);
         t10 = (uint32_t)(*out_edx);
         eax = t8;

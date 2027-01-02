@@ -43,7 +43,7 @@ uintptr_t FsGameOut(uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
         *out_edx = edx;
         {
             pnx_callee_eax = eax;
-            t3 = ((XI_AT(-4) FsConfig_saveConfig((struct o_10195350_0 *)ecx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+            t3 = ((XI_AT(-4) FsConfig_saveConfig((struct o_101953f0_0 *)ecx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
         }
         t4 = (*out_edx);
         eax = t3;

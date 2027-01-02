@@ -11,10 +11,10 @@ uint32_t XiActor_set_name_prefix_id(struct o_1009acb0_0 *self, uintptr_t arg1, u
     t1 = self->f_210;
     if (((uint16_t)t1) != ((uint16_t)arg1))
     {
-        t2 = self->f_12c;
+        t2 = self->a_0[9].f_c_4;
         self->f_210 = (uint16_t)((uint16_t)arg1);
         t3 = ((uint32_t)t2 & 0xffffff00u) | ((uint8_t)((uint32_t)t2 | 0x80u));
-        self->f_12c = t3;
+        self->a_0[9].f_c_4 = t3;
     }
     return ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)arg1);
 }

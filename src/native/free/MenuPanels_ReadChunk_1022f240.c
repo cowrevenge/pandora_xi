@@ -21,7 +21,7 @@ uintptr_t MenuPanels_ReadChunk(uintptr_t arg1, uintptr_t in_edx, uintptr_t in_es
     *out_eax = eax;
     t1 = Scene_GetTableValue(0x5au, in_edx, out_edx);
     t2 = (*out_edx);
-    t3 = (XI_AT(-20) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)g_10662dcc, arg1, t1, (uintptr_t)(&g_10668cc8), 0x200u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
+    t3 = (XI_AT(-20) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)g_10662dcc, arg1, t1, (uintptr_t)(((struct o_10668cc8 *)&g_10668c78.a_0[0].p_50)), 0x200u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi));
     if (((int32_t)t3) >= 0)
     {
         eax = t3;

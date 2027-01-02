@@ -7,11 +7,11 @@ uint32_t YkCommon_DrawSmoothedExItem1B_wrapper(struct x_menu_conf1 *arg4, uintpt
 {
     XI_ENTER
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     *out_eax = arg1;
     *out_edx = arg2;
     t1 = ((XI_AT(-36) YkCommon_DrawSmoothedExItem1B(arg1, arg2, arg3, arg4, 0x40000000u, 0x3f800000u, 0x3f800000u, 0x3f800000u)), 0u);
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;

@@ -16,7 +16,7 @@ L_101c7d16:;
     {
         ecx = self->a_0[(int32_t)esi];
         *out_edx = edx;
-        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)(*ecx) + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t1 = (*out_edx);
         self->a_0[(int32_t)esi] = 0;
         edx = t1;

@@ -1,30 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061c10 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "LockColorDriveTaskSubB_kill_self_on_attachment_delete_a_10061c10.h"
 
-uint32_t LockColorDriveTaskSubB_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t LockColorDriveTaskSubB_kill_self_on_attachment_delete_a(uintptr_t self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-
-    if ((uint32_t)(uintptr_t)(self) == 0x34u)
+    if (self == 0x34u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u));
+        *out_eax = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u));
-        t2 = pnx_gcall_at((pnx_sp0_src - 0x0u), xi_ld32(XI_PTR(unsigned char *, t1 + 0x18u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self) - 0x34u, 0u, 1u, 1u);
-        t3 = (*out_edx);
+        t1 = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)(*(uintptr_t *)((unsigned char *)t1 + XI_BY(0x18, 0x30))), 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
     }
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockColorDriveTaskSubB_kill_self_on_attachment_delete_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) LockColorDriveTaskSubB_kill_self_on_attachment_delete_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

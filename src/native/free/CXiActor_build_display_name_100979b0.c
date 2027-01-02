@@ -9,11 +9,11 @@ struct x_menu_conf1 *CXiActor_build_display_name(struct o_100979b0_0 *self, uint
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uint32_t reg_edi = 0u;
     uintptr_t reg_edx = in_edx;
@@ -28,7 +28,7 @@ struct x_menu_conf1 *CXiActor_build_display_name(struct o_100979b0_0 *self, uint
     ((uint8_t *)((unsigned char *)&l_4.f_0 + 2))[0] = (uint8_t)0u;
     *((uint8_t *)((unsigned char *)&l_4.f_0 + 3)) = (uint8_t)0u;
     g_1047fab8[0] = (uint8_t)0u;
-    t1 = (XI_AT(-16) XiAtelBuff_fn_100977f0((struct o_100977f0_0 *)self, reg_edi, in_edx, reg_esi, &reg_edx));
+    t1 = (uint32_t)(XI_AT(-16) XiAtelBuff_fn_100977f0((struct o_100977f0_0 *)self, reg_edi, in_edx, reg_esi, &reg_edx));
     if (((uint8_t)t1) != 0u)
     {
         eax = t1;

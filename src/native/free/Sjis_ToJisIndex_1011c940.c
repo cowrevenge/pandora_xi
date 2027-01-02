@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Sjis_ToJisIndex_1011c940.h"
 
-uint32_t Sjis_ToJisIndex(uint32_t pnx_entry, struct o_1011c940_1 *arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t *out_edx)
+uint32_t Sjis_ToJisIndex(uint32_t pnx_entry, struct o_1000de20_2 *arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -323,17 +323,17 @@ uint32_t Sjis_ToJisIndex(uint32_t pnx_entry, struct o_1011c940_1 *arg1, uintptr_
         default:
             break;
     }
-    t1 = arg1->f_1_1;
-    if (arg1->f_0_1 > 0x9fu)
+    t1 = arg1->f_1;
+    if (arg1->f_0 > 0x9fu)
     {
-        eax = arg1->f_0_1;
+        eax = arg1->f_0;
         ecx = t1;
     E_1011c95b:;
         eax = (uint32_t)eax - 0xb1u;
     }
     else
     {
-        eax = arg1->f_0_1;
+        eax = arg1->f_0;
         ecx = t1;
     E_1011c956:;
         eax = (uint32_t)eax - 0x71u;
@@ -612,4 +612,4 @@ E_1011cb38:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sjis_ToJisIndex(a0, a1, a2, a3, a4) Sjis_ToJisIndex(((a0) == 0x1011c956u ? 1u : (a0) == 0x1011c95bu ? 2u : (a0) == 0x1011c960u ? 3u : (a0) == 0x1011c969u ? 4u : (a0) == 0x1011c96au ? 5u : (a0) == 0x1011c972u ? 6u : (a0) == 0x1011c978u ? 7u : (a0) == 0x1011c97bu ? 8u : (a0) == 0x1011c98au ? 9u : (a0) == 0x1011c98fu ? 10u : (a0) == 0x1011c997u ? 11u : (a0) == 0x1011c9a7u ? 12u : (a0) == 0x1011c9afu ? 13u : (a0) == 0x1011c9bfu ? 14u : (a0) == 0x1011c9c7u ? 15u : (a0) == 0x1011c9d7u ? 16u : (a0) == 0x1011c9dfu ? 17u : (a0) == 0x1011c9e7u ? 18u : (a0) == 0x1011c9efu ? 19u : (a0) == 0x1011c9f7u ? 20u : (a0) == 0x1011c9ffu ? 21u : (a0) == 0x1011ca07u ? 22u : (a0) == 0x1011ca0fu ? 23u : (a0) == 0x1011ca17u ? 24u : (a0) == 0x1011ca1fu ? 25u : (a0) == 0x1011ca27u ? 26u : (a0) == 0x1011ca2fu ? 27u : (a0) == 0x1011ca37u ? 28u : (a0) == 0x1011ca3fu ? 29u : (a0) == 0x1011ca47u ? 30u : (a0) == 0x1011ca4fu ? 31u : (a0) == 0x1011ca57u ? 32u : (a0) == 0x1011ca5fu ? 33u : (a0) == 0x1011ca67u ? 34u : (a0) == 0x1011ca6fu ? 35u : (a0) == 0x1011ca77u ? 36u : (a0) == 0x1011ca7fu ? 37u : (a0) == 0x1011ca87u ? 38u : (a0) == 0x1011ca8fu ? 39u : (a0) == 0x1011ca97u ? 40u : (a0) == 0x1011ca9fu ? 41u : (a0) == 0x1011caa7u ? 42u : (a0) == 0x1011caafu ? 43u : (a0) == 0x1011cab7u ? 44u : (a0) == 0x1011cabfu ? 45u : (a0) == 0x1011cac7u ? 46u : (a0) == 0x1011cacfu ? 47u : (a0) == 0x1011cad7u ? 48u : (a0) == 0x1011cadfu ? 49u : (a0) == 0x1011cae7u ? 50u : (a0) == 0x1011caefu ? 51u : (a0) == 0x1011caf7u ? 52u : (a0) == 0x1011caffu ? 53u : (a0) == 0x1011cb04u ? 54u : (a0) == 0x1011cb0cu ? 55u : (a0) == 0x1011cb11u ? 56u : (a0) == 0x1011cb19u ? 57u : (a0) == 0x1011cb1eu ? 58u : (a0) == 0x1011cb26u ? 59u : (a0) == 0x1011cb2bu ? 60u : (a0) == 0x1011cb33u ? 61u : (a0) == 0x1011cb38u ? 62u : 0u), (struct o_1011c940_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define Sjis_ToJisIndex(a0, a1, a2, a3, a4) Sjis_ToJisIndex(((a0) == 0x1011c956u ? 1u : (a0) == 0x1011c95bu ? 2u : (a0) == 0x1011c960u ? 3u : (a0) == 0x1011c969u ? 4u : (a0) == 0x1011c96au ? 5u : (a0) == 0x1011c972u ? 6u : (a0) == 0x1011c978u ? 7u : (a0) == 0x1011c97bu ? 8u : (a0) == 0x1011c98au ? 9u : (a0) == 0x1011c98fu ? 10u : (a0) == 0x1011c997u ? 11u : (a0) == 0x1011c9a7u ? 12u : (a0) == 0x1011c9afu ? 13u : (a0) == 0x1011c9bfu ? 14u : (a0) == 0x1011c9c7u ? 15u : (a0) == 0x1011c9d7u ? 16u : (a0) == 0x1011c9dfu ? 17u : (a0) == 0x1011c9e7u ? 18u : (a0) == 0x1011c9efu ? 19u : (a0) == 0x1011c9f7u ? 20u : (a0) == 0x1011c9ffu ? 21u : (a0) == 0x1011ca07u ? 22u : (a0) == 0x1011ca0fu ? 23u : (a0) == 0x1011ca17u ? 24u : (a0) == 0x1011ca1fu ? 25u : (a0) == 0x1011ca27u ? 26u : (a0) == 0x1011ca2fu ? 27u : (a0) == 0x1011ca37u ? 28u : (a0) == 0x1011ca3fu ? 29u : (a0) == 0x1011ca47u ? 30u : (a0) == 0x1011ca4fu ? 31u : (a0) == 0x1011ca57u ? 32u : (a0) == 0x1011ca5fu ? 33u : (a0) == 0x1011ca67u ? 34u : (a0) == 0x1011ca6fu ? 35u : (a0) == 0x1011ca77u ? 36u : (a0) == 0x1011ca7fu ? 37u : (a0) == 0x1011ca87u ? 38u : (a0) == 0x1011ca8fu ? 39u : (a0) == 0x1011ca97u ? 40u : (a0) == 0x1011ca9fu ? 41u : (a0) == 0x1011caa7u ? 42u : (a0) == 0x1011caafu ? 43u : (a0) == 0x1011cab7u ? 44u : (a0) == 0x1011cabfu ? 45u : (a0) == 0x1011cac7u ? 46u : (a0) == 0x1011cacfu ? 47u : (a0) == 0x1011cad7u ? 48u : (a0) == 0x1011cadfu ? 49u : (a0) == 0x1011cae7u ? 50u : (a0) == 0x1011caefu ? 51u : (a0) == 0x1011caf7u ? 52u : (a0) == 0x1011caffu ? 53u : (a0) == 0x1011cb04u ? 54u : (a0) == 0x1011cb0cu ? 55u : (a0) == 0x1011cb11u ? 56u : (a0) == 0x1011cb19u ? 57u : (a0) == 0x1011cb1eu ? 58u : (a0) == 0x1011cb26u ? 59u : (a0) == 0x1011cb2bu ? 60u : (a0) == 0x1011cb33u ? 61u : (a0) == 0x1011cb38u ? 62u : 0u), (struct o_1000de20_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

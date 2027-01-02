@@ -6,10 +6,10 @@ uintptr_t friend_global_state_small_b(uint32_t param, uintptr_t *out_ecx, uintpt
 {
     uint32_t t1;
     uintptr_t t2;
-    ((struct o_100e19a0_v0 *)g_104df770)->f_298 = (uint8_t)((uint8_t)param);
-    t1 = ((struct o_100e19a0_v0 *)g_104df770)->f_1c4;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_298_1 = (uint8_t)((uint8_t)param);
+    t1 = ((struct o_100e19a0_v0 *)g_104df770)->f_1c4_1;
     t2 = g_104df770;
-    ((struct o_100e19a0_v0 *)t2)->f_1c4 = (uint8_t)((uint8_t)(t1 | 4u));
+    ((struct o_100e19a0_v0 *)t2)->f_1c4_1 = (uint8_t)((uint8_t)(t1 | 4u));
     return t2;
 }
 

@@ -10,7 +10,7 @@ void CUnknown_deleting_dtor(void *param_1, uint32_t param_2, uint32_t in_esi, ui
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    ((XI_AT(-8) CUnknown_dtor(0u, (uintptr_t)param_1, (uint32_t)(*out_edx), in_esi, (struct o_10010020_4 *)in_fs_base, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+    ((XI_AT(-8) CUnknown_dtor(0u, (uintptr_t)param_1, (uint32_t)(*out_edx), in_esi, (struct o_10005a40_v6732 *)in_fs_base, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     if ((param_2 & 1) != 0)
     {
         (XI_AT(-12) operator_delete(in_esi - 8u, out_eax, &pnx_callee_ecx));

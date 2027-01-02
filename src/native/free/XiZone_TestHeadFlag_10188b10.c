@@ -11,62 +11,62 @@ uint32_t XiZone_TestHeadFlag(uint32_t pnx_entry, struct o_10188b10_1 *self, uint
         case 1:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b23;
         case 2:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b2a;
         case 3:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b31;
         case 4:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b39;
         case 5:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b3c;
         case 6:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b43;
         case 7:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b4c;
         case 8:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b4f;
         case 9:
             eax = in_eax;
             self = in_ecx;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b59;
         case 10:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b5d;
         case 11:
             eax = in_eax;
-            edx = (uintptr_t)((struct o_10188b10_4 *)(*out_edx));
+            edx = (*out_edx);
             goto E_10188b60;
         default:
             break;
     }
-    if (((struct o_10046380_v14 *)g_1065cb04)->f_1b4 == 0xb6u)
+    if (((struct o_1003d9a0_v19 *)g_1065cb04)->f_1b4 == 0xb6u)
     {
         edx = g_1065cb04;
         goto L_10188b3c;
     }
-    eax = ((struct o_10046380_v14 *)g_1065cb04)->f_1b4;
+    eax = ((struct o_1003d9a0_v19 *)g_1065cb04)->f_1b4;
     edx = g_1065cb04;
 E_10188b23:;
     if (eax == 0x84u)
@@ -104,12 +104,12 @@ E_10188b4c:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10188b4f:;
 E_10188b4f:;
-    if (((struct o_10188b10_v35 *)edx)->a_0[113] == 0)
+    if (((struct o_10188b10_v35 *)edx)->f_1c4 == 0)
     {
-        eax = ((struct o_10188b10_v35 *)edx)->a_0[113];
+        eax = ((struct o_10188b10_v35 *)edx)->f_1c4;
         goto L_10188b60;
     }
-    eax = ((struct o_10188b10_v35 *)edx)->a_0[113];
+    eax = ((struct o_10188b10_v35 *)edx)->f_1c4;
 E_10188b59:;
     if ((uintptr_t)self != eax)
     {

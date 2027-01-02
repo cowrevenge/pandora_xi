@@ -3,7 +3,7 @@
 #include "CTkMenuMng_fn_1015def0_1015def0.h"
 #include "CTkMenuMng_OnKeyDown_1015dd00.h"
 
-void CTkMenuMng_fn_1015def0(struct o_10055780_v108 *param_1, uint32_t in_eax, uintptr_t *out_edx)
+void CTkMenuMng_fn_1015def0(struct o_1002dc10_v2434 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t reg_ebp = 0u;
@@ -16,7 +16,7 @@ void CTkMenuMng_fn_1015def0(struct o_10055780_v108 *param_1, uint32_t in_eax, ui
     uint32_t t1;
     if (param_1->f_54 != 0u)
     {
-        t1 = ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d;
+        t1 = ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d;
         if (((uint8_t)t1) == 2u)
         {
             eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
@@ -27,4 +27,4 @@ void CTkMenuMng_fn_1015def0(struct o_10055780_v108 *param_1, uint32_t in_eax, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_fn_1015def0(a0, a1, a2, a3) (XI_SP(a2) CTkMenuMng_fn_1015def0((struct o_10055780_v108 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define CTkMenuMng_fn_1015def0(a0, a1, a2, a3) (XI_SP(a2) CTkMenuMng_fn_1015def0((struct o_1002dc10_v2434 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

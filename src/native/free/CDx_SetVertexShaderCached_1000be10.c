@@ -11,7 +11,7 @@ uintptr_t CDx_SetVertexShaderCached(struct o_1000be10_0 *param_1, uint32_t param
     uint32_t in_edi = 0u;
     uintptr_t eax;
     uint32_t t1;
-    struct o_n17758 **t2;
+    struct o_n21802 **t2;
     uintptr_t t3;
     if (param_2 != 0u)
     {

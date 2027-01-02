@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "game_do_game_do_std_Xran_shared_step_e_10255d50.h"
 
-void game_do_game_do_std_Xran_shared_step_e(uintptr_t src, uintptr_t end, uintptr_t dst, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
+void game_do_game_do_std_Xran_shared_step_e(uintptr_t src, uintptr_t end, uintptr_t dst, uintptr_t esi, uintptr_t saved_esi, uintptr_t *out_esi)
 {
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6732 l_4;
     if (src == end)
     {
         return;
     }
-    struct o_100013c0_t3 *slot = &l_4;
+    struct o_10005a40_v6732 *slot = &l_4;
     l_4.f_0 = saved_esi;
     do
     {
@@ -25,4 +25,4 @@ void game_do_game_do_std_Xran_shared_step_e(uintptr_t src, uintptr_t end, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_game_do_std_Xran_shared_step_e(a0, a1, a2, a3, a4, a5, a6) game_do_game_do_std_Xran_shared_step_e((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))
+#define game_do_game_do_std_Xran_shared_step_e(a0, a1, a2, a3, a4, a5, a6) game_do_game_do_std_Xran_shared_step_e((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))

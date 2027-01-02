@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001d240 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "Model_BeginTranslucentPass_1001d240.h"
 #include "CEnv_CEnv_IsStereoMode_1000d660.h"
@@ -14,22 +15,22 @@ uintptr_t Model_BeginTranslucentPass(struct o_1001d240_0 *self, uintptr_t in_eax
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
-    struct o_100035b0_v27 **edx;
+    uintptr_t edx;
     uintptr_t t1;
-    struct o_100035b0_v27 **t10;
-    uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t10;
+    uint32_t t11;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uintptr_t t19;
+    uint32_t t19;
     uintptr_t t2;
-    struct o_100035b0_v27 **t3;
-    uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t3;
+    uint32_t t4;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -70,53 +71,53 @@ L_1001d268:;
         t2 = self->f_14;
         t3 = self->f_c;
         *out_eax = eax;
-        *out_edx = (uintptr_t)t3;
+        *out_edx = t3;
         t4 = (XI_AT(-20) KO_MapLocation_fn_10009e20((struct o_10009e20_0 *)g_1045666c, t3, t2, 0u, &pnx_callee_eax, out_edx));
-        t5 = (uint32_t)(*out_edx);
+        t5 = (*out_edx);
         t6 = (XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0x3f800000u, 0u, 0u, 0u, 1u, t5, &pnx_callee_eax, out_edx));
         t7 = (*out_edx);
         t8 = (XI_AT(-16) KO_MapLocation_fn_1000a1d0((struct o_1000a1d0_0 *)g_1045666c, 0u, 0u, reg_edi, reg_esi, out_edx));
         eax = t8;
     }
-    if (((struct o_10002be0_v0 *)g_1045666c)->f_158_1 != 0u)
+    if (((struct o_10002040_t3 *)g_1045666c)->f_158_1 != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10002be0_v0 *)g_1045666c)->f_158_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10002040_t3 *)g_1045666c)->f_158_1;
         ecx = g_1045666c;
-        eax = ((struct o_10002be0_v0 *)ecx)->a_70[(uint8_t)((uint32_t)eax)];
+        eax = *(uintptr_t *)((unsigned char *)ecx + XI_BY(0x70, 0xe0) + ((uint8_t)((uint32_t)eax)) * XI_BY(4, 8));
     }
     else
     {
         ecx = g_1045666c;
-        eax = ((struct o_10002be0_v0 *)ecx)->f_94;
+        eax = ((struct o_10002040_t3 *)ecx)->f_94;
     }
     t9 = self->f_10;
     t10 = self->f_8;
     *out_eax = t9;
-    *out_edx = (uintptr_t)t10;
+    *out_edx = t10;
     t11 = (XI_AT(-20) KO_MapLocation_fn_10009e20(((struct o_10009e20_0 *)ecx), t10, t9, eax, &pnx_callee_eax, out_edx));
-    t12 = (uint32_t)(*out_edx);
+    t12 = (*out_edx);
     t13 = (XI_AT(-32) KO_MapLocation_fn_100096b0((struct o_100096b0_0 *)g_1045666c, 0u, 0x3f800000u, 0u, 0u, 0u, 1u, t12, &pnx_callee_eax, out_edx));
     self->f_4 = (uint8_t)1u;
     return ((uint32_t)t13 & 0xffffff00u) | 1u;
 L_1001d311:;
-    if (((struct o_10002be0_v0 *)g_1045666c)->f_158_1 != 0u)
+    if (((struct o_10002040_t3 *)g_1045666c)->f_158_1 != 0u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10002be0_v0 *)g_1045666c)->f_158_1;
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10002040_t3 *)g_1045666c)->f_158_1;
         ecx = g_1045666c;
         goto L_1001d336;
     }
     ecx = g_1045666c;
-    t14 = ((struct o_10002be0_v0 *)ecx)->f_94;
+    t14 = ((struct o_10002040_t3 *)ecx)->f_94;
     t15 = self->f_10;
     *out_eax = t15;
     t16 = (XI_AT(-20) KO_MapLocation_fn_10009e20((struct o_10009e20_0 *)ecx, edx, t15, t14, &pnx_callee_eax, out_edx));
-    return ((uint32_t)t16 & 0xffffff00u) | 1u;
+    return (t16 & 0xffffff00u) | 1u;
 L_1001d336:;
-    t17 = ((struct o_10002be0_v0 *)ecx)->a_70[(uint8_t)((uint32_t)eax)];
+    t17 = *(uintptr_t *)((unsigned char *)ecx + XI_BY(0x70, 0xe0) + ((uint8_t)((uint32_t)eax)) * XI_BY(4, 8));
     t18 = self->f_10;
     *out_eax = t18;
     t19 = (XI_AT(-20) KO_MapLocation_fn_10009e20((struct o_10009e20_0 *)ecx, edx, t18, t17, &pnx_callee_eax, out_edx));
-    return ((uint32_t)t19 & 0xffffff00u) | 1u;
+    return (t19 & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

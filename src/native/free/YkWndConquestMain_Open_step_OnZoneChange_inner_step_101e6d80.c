@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_101e6d80.h"
 
-uint32_t YkWndConquestMain_Open_step_OnZoneChange_inner_step(struct o_101e6d80_0 *self, uint32_t arg1)
+uint32_t YkWndConquestMain_Open_step_OnZoneChange_inner_step(struct o_101e6d80_0 *self, uintptr_t arg1)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -14,7 +14,7 @@ uint32_t YkWndConquestMain_Open_step_OnZoneChange_inner_step(struct o_101e6d80_0
     }
     eax = 0u;
 L_101e6d94:;
-    if (((uint32_t)((int16_t)((struct o_1037f612 *)&g_1037f610.a_0[0].p_2)->a_0[(int32_t)eax].f_0)) == arg1)
+    if ((uint32_t)((int16_t)((struct o_1037f612 *)&g_1037f610.a_0[0].p_2)->a_0[(int32_t)eax].f_0) == arg1)
     {
         goto L_101e6ddd;
     }
@@ -33,7 +33,7 @@ L_101e6d94:;
     ecx = (uintptr_t)(&self->f_15c->f_11c);
     esi = self->f_15c;
 L_101e6dc2:;
-    if (((uint32_t)((int16_t)((struct o_101e6d80_v4 *)ecx)->f_0->f_2)) == arg1)
+    if ((uint32_t)((int16_t)((struct o_101e6d80_v4 *)ecx)->f_0->f_2) == arg1)
     {
         goto L_101e6deb;
     }
@@ -46,9 +46,9 @@ L_101e6dc2:;
     eax = eax + 1u;
     return 0xffffffffu;
 L_101e6ddd:;
-    return (uint32_t)((uint32_t)((uint32_t)((int16_t)g_1037f610.a_0[(int32_t)eax].f_0)));
+    return (uint32_t)((int16_t)g_1037f610.a_0[(int32_t)eax].f_0);
 L_101e6deb:;
-    return (uint32_t)((uint32_t)((uint32_t)((int16_t)esi->a_1c[(int32_t)eax].a_0[0].f_0->f_0)));
+    return (uint32_t)((int16_t)esi->a_1c[(int32_t)eax].a_0[0].f_0->f_0);
 L_101e6dfb:;
     if (((int16_t)self->f_166) >= ((int16_t)self->f_168))
     {
@@ -60,7 +60,7 @@ L_101e6dfb:;
     ecx = (uintptr_t)(&self->f_15c->a_1c[(int32_t)eax]);
     esi = self->f_15c;
 L_101e6e20:;
-    if (((uint32_t)((int16_t)((struct o_101e6d80_v4 *)ecx)->f_0->f_2)) == arg1)
+    if ((uint32_t)((int16_t)((struct o_101e6d80_v4 *)ecx)->f_0->f_2) == arg1)
     {
         goto L_101e6e3b;
     }
@@ -74,9 +74,8 @@ L_101e6e20:;
 L_101e6e32:;
     return 0xffffffffu;
 L_101e6e3b:;
-    return (uint32_t)((uint32_t)((uint32_t)((int16_t)esi->a_1c[(int32_t)eax].a_0[0].f_0->f_0)));
-    return eax;
+    return (uint32_t)((int16_t)esi->a_1c[(int32_t)eax].a_0[0].f_0->f_0);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndConquestMain_Open_step_OnZoneChange_inner_step(a0, a1) YkWndConquestMain_Open_step_OnZoneChange_inner_step((struct o_101e6d80_0 *)(uintptr_t)(a0), (a1))
+#define YkWndConquestMain_Open_step_OnZoneChange_inner_step(a0, a1) YkWndConquestMain_Open_step_OnZoneChange_inner_step((struct o_101e6d80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

@@ -7,7 +7,7 @@ uint32_t YmSoundElem_YmSoundElem_touch_globals(void)
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    g_104627a8.f_0 = 0u;
+    g_104627a8[0] = 0u;
     edi = (uintptr_t)(&g_104627ac);
     eax = 0u;
     ecx = 7u;

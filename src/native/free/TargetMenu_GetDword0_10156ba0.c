@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "TargetMenu_GetDword0_10156ba0.h"
 
-void TargetMenu_GetDword0(struct o_10002780_0 *param_1, uintptr_t *out_eax)
+void TargetMenu_GetDword0(uintptr_t *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_0;
+    *out_eax = *param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_GetDword0(a0, a1) TargetMenu_GetDword0((struct o_10002780_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenu_GetDword0(a0, a1) TargetMenu_GetDword0((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

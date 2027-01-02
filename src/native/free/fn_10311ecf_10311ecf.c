@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_10311ecf_10311ecf.h"
 
-uint32_t fn_10311ecf(struct o_1011d1b0_v98 *str)
+uintptr_t fn_10311ecf(struct o_1011d1b0_v98 *str)
 {
     struct o_1011d1b0_v98 *ecx = str;
     uintptr_t eax = (uintptr_t)(&ecx->p_2);
@@ -26,8 +26,8 @@ uint32_t fn_10311ecf(struct o_1011d1b0_v98 *str)
         diff >>= 1;
     }
     return diff - 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10311ecf(a0) fn_10311ecf((struct o_1011d1b0_v98 *)(uintptr_t)(a0))
+#define fn_10311ecf(a0) ((uint32_t)(uintptr_t)fn_10311ecf((struct o_1011d1b0_v98 *)(uintptr_t)(a0)))

@@ -5,16 +5,17 @@
 
 void d3d_state_cache_get_transform_wrapper_wrapper(struct o_1006a420_0 *self)
 {
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t eax;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edx = 0u;
+    uint32_t eax;
     uintptr_t t1;
     if (self->f_ea0 != 8u)
     {
         eax = self->f_ea0;
-        t1 = (uintptr_t)(&self->a_710[(int32_t)((uint32_t)eax)]);
-        (d3d_state_cache_get_transform_wrapper((struct o_1006a480_0 *)self, t1, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        self->f_ea0 = (uint32_t)((uint32_t)self->f_ea0 + 1u);
+        t1 = (uintptr_t)(&self->a_710[(int32_t)eax]);
+        d3d_state_cache_get_transform_wrapper((struct o_1006a480_0 *)self, t1, reg_eax, &reg_ecx, &reg_edx);
+        self->f_ea0 = (uint32_t)(self->f_ea0 + 1u);
     }
     return;
 }

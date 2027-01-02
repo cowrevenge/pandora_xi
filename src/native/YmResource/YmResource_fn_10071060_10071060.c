@@ -38,12 +38,12 @@ L_10071077:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_10071081:;
-    if (((struct o_10062ed0_10 *)eax)->f_0 != 0)
+    if (((struct o_10071060_v1 *)eax)->a_0[0].f_0_4 != 0)
     {
-        eax = ((struct o_10062ed0_10 *)eax)->f_0;
+        eax = ((struct o_10071060_v1 *)eax)->a_0[0].f_0_4;
         goto L_1007108b;
     }
-    eax = ((struct o_10062ed0_10 *)eax)->f_0;
+    eax = ((struct o_10071060_v1 *)eax)->a_0[0].f_0_4;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 L_1007108b:;

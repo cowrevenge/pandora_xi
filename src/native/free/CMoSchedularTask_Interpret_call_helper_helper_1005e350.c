@@ -9,7 +9,7 @@ void CMoSchedularTask_Interpret_call_helper_helper(uintptr_t *out_eax, uintptr_t
     struct o_1005e350_v2 *iVar1;
     CMoSchedularTask_Interpret_call_helper_helper_shared_step((struct o_1018cec0_0 *)((struct o_1005e350_1 *)(*out_ecx)), &pnx_callee_eax);
     iVar1 = ((struct o_1005e350_v2 *)pnx_callee_eax);
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(iVar1->f_a & 3)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(iVar1->f_a & 3)) & 0xffu));
     return;
 }
 

@@ -9,7 +9,7 @@ void XiActor_GetRenderFlags4_Bit21(struct o_10083340_0 *param_1, uintptr_t *out_
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((param_1->f_70->f_130 >> 0x15) & 1);
+    *out_eax = (uint32_t)(((uint32_t)param_1->f_70->f_130 >> 0x15) & 1);
     return;
 }
 

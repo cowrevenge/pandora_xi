@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiFileManager_XiFileManager_read_members_101c4c60.h"
 
-void XiFileManager_XiFileManager_read_members(struct o_1000be50_v51 *param_1, uintptr_t *out_eax)
+void XiFileManager_XiFileManager_read_members(struct o_1000d400_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_4 + 0x4f4)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_read_members(a0, a1) XiFileManager_XiFileManager_read_members((struct o_1000be50_v51 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiFileManager_XiFileManager_read_members(a0, a1) XiFileManager_XiFileManager_read_members((struct o_1000d400_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

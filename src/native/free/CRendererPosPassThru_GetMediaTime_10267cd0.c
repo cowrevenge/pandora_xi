@@ -2,36 +2,36 @@
 #define XI_TYPED
 #include "CRendererPosPassThru_GetMediaTime_10267cd0.h"
 
-uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_34;
+    struct o_10005a40_v6732 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
@@ -43,7 +43,7 @@ uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, 
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
-    struct o_1004e3a0_0 *t14;
+    struct o_1002a3b0_v535 *t14;
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
@@ -58,7 +58,7 @@ uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, 
     uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    struct o_1004e3a0_0 *t8;
+    struct o_1002a3b0_v535 *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -111,11 +111,11 @@ uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, 
     l_c.f_0 = in_fs_base->f_0;
     t1 = in_fs_base->f_0;
     in_fs_base->f_0 = (uintptr_t)(&l_c);
-    l_10 = self;
+    l_10.f_0 = self;
     l_14.f_0 = in_ebx;
     l_18.f_0 = in_esi;
-    l_1c = self + 0x1cu;
-    l_10 = self + 0x1cu;
+    l_1c.f_0 = self + 0x1cu;
+    l_10.f_0 = self + 0x1cu;
     *out_ecx = self;
     *out_edx = in_edx;
     XI_CALL_AT(-24, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x1cu));
@@ -130,7 +130,7 @@ uintptr_t CRendererPosPassThru_GetMediaTime(uint32_t pnx_entry, uintptr_t self, 
     ecx = t2;
     edx = t3;
 E_10267d08:;
-    l_1c = self + 0x1cu;
+    l_1c.f_0 = self + 0x1cu;
     *out_edx = (uint32_t)edx;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x1cu));
     t4 = (uint32_t)(*out_edx);
@@ -143,8 +143,8 @@ E_10267d08:;
     return 0x80004005u;
 L_10267d27:;
 E_10267d27:;
-    l_1c = in_edi;
-    l_20 = (uintptr_t)(&g_1033f148);
+    l_1c.f_0 = in_edi;
+    l_20.f_0 = (uintptr_t)(&g_1033f148);
     t6 = ((struct o_10267cd0_1 *)self)->f_3c;
     l_24.f_0 = t6;
     t7 = ((struct o_10267cd0_1 *)self)->f_38;
@@ -178,7 +178,7 @@ E_10267d27:;
         else
         {
         E_10267d50:;
-            l_20 = (uintptr_t)(&g_1033f148);
+            l_20.f_0 = (uintptr_t)(&g_1033f148);
             t12 = ((struct o_10267cd0_1 *)self)->f_44;
             l_24.f_0 = t12;
             t13 = ((struct o_10267cd0_1 *)self)->f_40;
@@ -199,14 +199,14 @@ E_10267d27:;
         }
     }
 E_10267d68:;
-    l_20 = self + 0x1cu;
+    l_20.f_0 = self + 0x1cu;
     *out_edx = edx;
     XI_CALL_AT(-28, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x1cu));
     t18 = (*out_edx);
     t19 = l_c.f_0;
     t20 = l_14.f_0;
     t21 = l_18.f_0;
-    t22 = l_1c;
+    t22 = l_1c.f_0;
     in_fs_base->f_0 = t19;
     *out_ebx = t20;
     *out_esi = t21;
@@ -230,4 +230,4 @@ E_10267d68:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererPosPassThru_GetMediaTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a12) CRendererPosPassThru_GetMediaTime(((a0) == 0x10267d08u ? 1u : (a0) == 0x10267d27u ? 2u : (a0) == 0x10267d4cu ? 3u : (a0) == 0x10267d50u ? 4u : (a0) == 0x10267d68u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10010020_4 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))
+#define CRendererPosPassThru_GetMediaTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a12) CRendererPosPassThru_GetMediaTime(((a0) == 0x10267d08u ? 1u : (a0) == 0x10267d27u ? 2u : (a0) == 0x10267d4cu ? 3u : (a0) == 0x10267d50u ? 4u : (a0) == 0x10267d68u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (struct o_10005a40_v6732 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

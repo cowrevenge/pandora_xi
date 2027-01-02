@@ -8,7 +8,7 @@ uint32_t FontGlyphCache_dtor_forward_helper(struct o_1025c200_0 *param_1, uint32
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    param_1->f_0 = (struct o_1000c050_v5 *)c_1033cf00;
+    param_1->f_0 = (struct o_1025c230_t32 *)c_1033cf00;
     return ((XI_AT(0) FontGlyphCache_wraps_free((struct o_1025c870_0 *)(*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     return 0u;
 }

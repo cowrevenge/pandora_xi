@@ -1,38 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b8d70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b8d70 */
+#define XI_TYPED
 #include "FsTextInputDisplay__filterSpecialCharacters_101b8d70.h"
 
-void FsTextInputDisplay__filterSpecialCharacters(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
+void FsTextInputDisplay__filterSpecialCharacters(uintptr_t arg4, uint8_t *arg1, uint32_t arg2, uint8_t *arg3, uintptr_t in_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx;
-
-    if ((int32_t)arg2 <= 0) goto L_101b8db4;
+    uintptr_t edx;
+    if (((int32_t)arg2) <= 0)
+    {
+        goto L_101b8db4;
+    }
     eax = in_eax;
     ecx = 0u;
     edx = 0u;
-L_101b8d8c: ;
-    if ((int32_t)ecx >= (int32_t)arg4) goto L_101b8dac;
-    if (xi_ld8(XI_PTR(unsigned char *, arg3 + ecx)) != 0x7fu)
+L_101b8d8c:;
+    if (((int32_t)ecx) >= ((int32_t)arg4))
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + ecx));
-        xi_st8(XI_PTR(unsigned char *, arg1 + edx), (uint8_t)((uint8_t)eax));
+        goto L_101b8dac;
+    }
+    if (arg3[(int32_t)ecx] != 0x7fu)
+    {
+        eax = ((uint32_t)eax & 0xffffff00u) | arg3[(int32_t)ecx];
+        arg1[(int32_t)((uint32_t)edx)] = (uint8_t)((uint8_t)eax);
         ecx = ecx + 1u;
-        edx = edx + 1u;
+        edx = (uint32_t)edx + 1u;
     }
     else
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + ecx));
+        eax = ((uint32_t)eax & 0xffffff00u) | arg3[(int32_t)ecx];
         ecx = ecx + 2u;
     }
-    if ((int32_t)edx < (int32_t)arg2) goto L_101b8d8c;
-    return;
-L_101b8dac: ;
-    if ((int32_t)edx < (int32_t)arg2)
+    if (((int32_t)edx) < ((int32_t)arg2))
     {
-        xi_st8(XI_PTR(unsigned char *, arg1 + edx), (uint8_t)(0u));
+        goto L_101b8d8c;
     }
-L_101b8db4: ;
+    return;
+L_101b8dac:;
+    if (((int32_t)edx) < ((int32_t)arg2))
+    {
+        arg1[(int32_t)((uint32_t)edx)] = (uint8_t)0u;
+    }
+L_101b8db4:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInputDisplay__filterSpecialCharacters(a0, a1, a2, a3, a4) FsTextInputDisplay__filterSpecialCharacters((uintptr_t)(uintptr_t)(a0), (uint8_t *)(uintptr_t)(a1), (a2), (uint8_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4))

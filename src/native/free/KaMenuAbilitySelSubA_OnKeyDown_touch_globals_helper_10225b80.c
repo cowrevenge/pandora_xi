@@ -2,12 +2,10 @@
 #define XI_TYPED
 #include "KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper_10225b80.h"
 
-uintptr_t KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper(void)
+uintptr_t KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper(uintptr_t in_eax)
 {
-    uint8_t val = *((uint8_t *)((unsigned char *)&g_1066716c.f_0_4 + 2));
-    return (val == 0) ? 1u : 0u;
-    return 0u;
+    return ((uint32_t)in_eax & 0xffffff00u) | ((*((uint8_t *)((unsigned char *)&g_1066716c.f_0_4 + 2))) == 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper() ((uint32_t)(uintptr_t)KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper())
+#define KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper(a0) ((uint32_t)(uintptr_t)KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper((uintptr_t)(uintptr_t)(a0)))

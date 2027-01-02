@@ -50,7 +50,7 @@ L_10159dee:;
     }
 L_10159df8:;
     *out_eax = eax;
-    t5 = CKaTarget_fn_10159e10((struct o_100037d0_3 *)esi, (*out_eax));
+    t5 = CKaTarget_fn_10159e10((struct o_10005a40_v7900 *)esi, (*out_eax));
     eax = t5;
     reg_esi = in_esi;
     {

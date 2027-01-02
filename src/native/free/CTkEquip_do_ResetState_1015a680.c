@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015a680 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "CTkEquip_do_ResetState_1015a680.h"
 #include "Allocator_Generic_10311bfb.h"
@@ -28,11 +29,11 @@ struct o_1015a680_r *CTkEquip_do_ResetState(struct o_1015a680_0 *arg1, uintptr_t
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -59,7 +60,7 @@ struct o_1015a680_r *CTkEquip_do_ResetState(struct o_1015a680_0 *arg1, uintptr_t
     struct o_1015a680_v148 *t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_10155ea0_6 *t24;
+    struct o_10001cc0_2 *t24;
     uintptr_t t25;
     uintptr_t t26;
     uintptr_t t27;
@@ -69,7 +70,7 @@ struct o_1015a680_r *CTkEquip_do_ResetState(struct o_1015a680_0 *arg1, uintptr_t
     uint32_t t30;
     uintptr_t t31;
     uintptr_t t32;
-    struct o_10004f10_18 *t33;
+    struct x_menu_conf1 *t33;
     uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
@@ -92,7 +93,7 @@ struct o_1015a680_r *CTkEquip_do_ResetState(struct o_1015a680_0 *arg1, uintptr_t
     uint32_t t51;
     uintptr_t t52;
     uintptr_t t53;
-    struct o_10004f10_18 *t54;
+    struct x_menu_conf1 *t54;
     uintptr_t t55;
     uintptr_t t56;
     uintptr_t t57;
@@ -108,7 +109,7 @@ struct o_1015a680_r *CTkEquip_do_ResetState(struct o_1015a680_0 *arg1, uintptr_t
     struct x_menu_conf1 *t66;
     uint32_t t67;
     uintptr_t t68;
-    struct o_101540a0_v174 *t69;
+    struct o_100186c0_v21 *t69;
     uint32_t t7;
     uintptr_t t70;
     uintptr_t t71;
@@ -133,15 +134,15 @@ L_1015a68d:;
     (XI_AT(-12) TargetMenu_ResetState((struct o_1015afa0_0 *)(&g_10578788), 0u, out_edx));
     *(&g_10578788.a_14b0[0]) = arg1->f_0;
     *(&g_10578788.a_14b0[1]) = (uintptr_t)(&arg1->p_4);
-    *(&g_10578788.f_14bc) = (uintptr_t)(&arg1->p_8);
-    *((uintptr_t *)&g_10578788.f_14c0) = (uintptr_t)(&arg1->p_c);
-    *(&g_10578788.a_14c4[0]) = (uintptr_t)(&arg1->p_e);
-    *(&g_10578788.a_14d0[0]) = (uintptr_t)(&arg1->p_12);
-    *(&g_10578788.a_14d0[1]) = (uintptr_t)(&arg1->p_14);
-    *(&g_10578788.a_14d0[2]) = (uintptr_t)(&arg1->p_16);
+    *(&g_10578788.f_14bc) = (uintptr_t)(&arg1->a_8[0]);
+    *((uintptr_t *)&g_10578788.f_14c0) = (uintptr_t)(&arg1->a_8[1]);
+    *(&g_10578788.a_14c4[0]) = (uintptr_t)(((unsigned char *)&arg1->a_8[1] + 2));
+    *(&g_10578788.a_14d0[0]) = (uintptr_t)(((unsigned char *)&arg1->a_8[2] + 2));
+    *(&g_10578788.a_14d0[1]) = (uintptr_t)(&arg1->a_8[3]);
+    *(&g_10578788.a_14d0[2]) = (uintptr_t)(((unsigned char *)&arg1->a_8[3] + 2));
     *(&g_10578788.a_14d0[3]) = (uintptr_t)(&arg1->p_18);
     *(&g_10578788.a_14d0[4]) = (uintptr_t)(&arg1->p_3f);
-    *(&g_10578788.a_14d0[5]) = (uintptr_t)(&arg1->p_10);
+    *(&g_10578788.a_14d0[5]) = (uintptr_t)(&arg1->a_8[2]);
     *(&g_10578788.a_14f4[0]) = (uintptr_t)(&arg1->p_1c);
     *(&g_10578788.a_14f4[1]) = (uintptr_t)(&arg1->p_1e);
     *(&g_10578788.a_14f4[2]) = (uintptr_t)(&arg1->p_20);
@@ -163,7 +164,7 @@ L_1015a68d:;
     *(&g_10578788.a_1548[7]) = (uintptr_t)(&arg1->p_90);
     *(&g_10578788.a_1548[8]) = (uintptr_t)(&arg1->p_94);
     *(&g_10578788.a_1548[9]) = (uintptr_t)(&arg1->p_98);
-    *(&g_10578788.a_1548[10]) = (uintptr_t)(&arg1->p_9c);
+    *(&g_10578788.a_1548[10]) = (uintptr_t)(((unsigned char *)arg1 + XI_BY(0x9c, 0xb8)));
     *(&g_10578788.a_1548[11]) = (uintptr_t)(&arg1->p_a0);
     *(&g_10578788.a_1548[12]) = (uintptr_t)(&arg1->p_a4);
     *(&g_10578788.a_1548[13]) = (uintptr_t)(&arg1->p_a6);
@@ -245,7 +246,7 @@ L_1015a894:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t78 = (TargetMenu_GetDword0((struct o_10002780_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t78 = (TargetMenu_GetDword0(&arg1->f_1d4, &pnx_callee_eax), pnx_callee_eax);
     }
     t79 = (*out_edx);
     t80 = TargetMenu_ConstructWithValue((struct o_10112550_0 *)((struct o_10018370_0 *)edi), t78);
@@ -280,7 +281,7 @@ L_1015a8cc:;
     *out_edx = t68;
     {
         pnx_callee_eax = (*out_eax);
-        t69 = (TargetMenu_compute_indirect_h((struct o_101565d0_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_101540a0_v174 *)pnx_callee_eax));
+        t69 = (TargetMenu_compute_indirect_h((struct o_101565d0_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_100186c0_v21 *)pnx_callee_eax));
     }
     t70 = (*out_ecx);
     t71 = (*out_edx);
@@ -301,7 +302,7 @@ L_1015a918:;
     *out_edx = (uint32_t)edx;
     {
         pnx_callee_eax = (*out_eax);
-        t18 = (TargetMenu_compute_indirect((struct o_10002780_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t18 = (TargetMenu_compute_indirect(&arg1->f_1d4, &pnx_callee_eax), pnx_callee_eax);
     }
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
@@ -333,7 +334,7 @@ L_1015a918:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t24 = (TargetMenu_compute_indirect_f((struct o_10155d70_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_10155ea0_6 *)pnx_callee_eax));
+        t24 = (TargetMenu_compute_indirect_f((struct o_10155d70_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_10001cc0_2 *)pnx_callee_eax));
     }
     t25 = (*out_ecx);
     t26 = (*out_edx);
@@ -357,7 +358,7 @@ L_1015a918:;
     *out_edx = t32;
     {
         pnx_callee_eax = (*out_eax);
-        t33 = (TargetMenu_compute_indirect_c((struct o_10155d40_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_10004f10_18 *)pnx_callee_eax));
+        t33 = (TargetMenu_compute_indirect_c((struct o_10155d40_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
     }
     t34 = (*out_ecx);
     t35 = (*out_edx);
@@ -365,14 +366,14 @@ L_1015a918:;
     *out_edx = t35;
     {
         pnx_callee_eax = (*out_eax);
-        t36 = (TargetMenu_compute_indirect_b((struct o_1003b4e0_1 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t36 = (TargetMenu_compute_indirect_b((struct o_1006baf0_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t37 = (*out_ecx);
     t38 = (*out_edx);
     *out_edx = t38;
     {
         pnx_callee_eax = (*out_eax);
-        t39 = (TargetMenu_compute_indirect_a((struct o_1003b210_v268 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t39 = (TargetMenu_compute_indirect_a((struct o_10038a80_1 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t40 = (*out_edx);
     {
@@ -426,7 +427,7 @@ L_1015a98f:;
     *out_edx = t53;
     {
         pnx_callee_eax = (*out_eax);
-        t54 = (TargetMenu_compute_indirect_c((struct o_10155d40_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct o_10004f10_18 *)pnx_callee_eax));
+        t54 = (TargetMenu_compute_indirect_c((struct o_10155d40_0 *)(&arg1->f_1d4), &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
     }
     t55 = (*out_ecx);
     t56 = (*out_edx);
@@ -434,20 +435,20 @@ L_1015a98f:;
     *out_edx = t56;
     {
         pnx_callee_eax = (*out_eax);
-        t57 = (TargetMenu_compute_indirect_b((struct o_1003b4e0_1 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t57 = (TargetMenu_compute_indirect_b((struct o_1006baf0_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t58 = (*out_ecx);
     t59 = (*out_edx);
     *out_edx = t59;
     {
         pnx_callee_eax = (*out_eax);
-        t60 = (TargetMenu_compute_indirect_a((struct o_1003b210_v268 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t60 = (TargetMenu_compute_indirect_a((struct o_10038a80_1 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t61 = (*out_edx);
     {
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = reg_esi;
-        t62 = ((XI_AT(-40) TargetMenuSubF_do_InitTextRecordB((struct o_10155ea0_0 *)((struct o_1015a680_v148 *)edi), 1u, t60, t57, t54, t51, t48, t45, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t62 = (TargetMenuSubF_do_InitTextRecordB((struct o_10155ea0_0 *)((struct o_1015a680_v148 *)edi), 1u, t60, t57, t54, t51, t48, t45, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     *((uintptr_t *)&g_10578788.f_14cc) = t62;
     return (struct o_1015a680_r *)(&g_10578788);
@@ -472,7 +473,7 @@ L_1015a9f3:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t6 = (TargetMenu_GetDword8((struct o_1003b4e0_1 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t6 = (TargetMenu_GetDword8((struct o_1006baf0_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t7 = (uint32_t)(*out_ecx);
     t8 = (*out_edx);
@@ -480,7 +481,7 @@ L_1015a9f3:;
     *out_edx = t8;
     {
         pnx_callee_eax = (*out_eax);
-        t9 = (TargetMenu_GetDword4((struct o_1003b210_v268 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
+        t9 = (TargetMenu_GetDword4((struct o_10039410_0 *)(&arg1->f_1d4), &pnx_callee_eax), pnx_callee_eax);
     }
     t10 = (uint32_t)(*out_ecx);
     t11 = (*out_edx);
@@ -488,17 +489,17 @@ L_1015a9f3:;
     *out_edx = t11;
     {
         pnx_callee_eax = (*out_eax);
-        t12 = (TargetMenu_GetByte1((struct o_100f63c0_v388 *)(&arg1->f_1d4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t12 = (TargetMenu_GetByte1((struct o_1003e640_0 *)(&arg1->f_1d4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t13 = (uint32_t)(*out_ecx);
     t14 = (*out_edx);
     *out_edx = t14;
     {
         pnx_callee_eax = (*out_eax);
-        t15 = (TargetMenu_GetByte0((struct o_10038720_v130 *)(&arg1->f_1d4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t15 = (TargetMenu_GetByte0((struct o_100384b0_v27 *)(&arg1->f_1d4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t16 = (*out_edx);
-    t17 = (TargetMenu_ConstructFields((struct o_10156970_0 *)((struct o_10155370_2 *)edi), t15, t12, t9, t6, 0u, 0u, 0u, (struct o_10078260_v104 *)(&g_103d3c84), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t17 = (TargetMenu_ConstructFields((struct o_10156970_0 *)((struct o_10155370_2 *)edi), t15, t12, t9, t6, 0u, 0u, 0u, (struct o_100e3070_v95 **)(&g_103d3c84), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     *((uintptr_t *)&g_10578788.f_14cc) = t17;
     return (struct o_1015a680_r *)(&g_10578788);
 L_1015aa50:;

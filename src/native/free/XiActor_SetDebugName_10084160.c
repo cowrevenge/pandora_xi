@@ -1,26 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084160 */
+#define XI_TYPED
 #include "XiActor_SetDebugName_10084160.h"
 
-void XiActor_SetDebugName(unsigned char *self, uint32_t arg1)
+void XiActor_SetDebugName(uintptr_t self, uintptr_t arg1)
 {
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
-
-    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu)) + 9u)) == 0u)
+    if (((struct o_10001520_v99 *)g_104568fc)->f_9_1 == 0u)
     {
         eax = arg1;
-        ecx = (uint32_t)(uintptr_t)(self);
-L_10084178: ;
-        t1 = xi_ld8(XI_PTR(unsigned char *, eax));
-        xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)(self) - arg1 + 0xb8u), (uint8_t)((uint8_t)t1));
-        if ((uint8_t)t1 != 0u)
+        ecx = self;
+    L_10084178:;
+        t1 = ((struct o_10001240_v247 *)eax)->f_0;
+        *(uint8_t *)((uintptr_t)((struct o_10001240_v247 *)eax) + self - arg1 + 184) = (uint8_t)((uint8_t)t1);
+        if (((uint8_t)t1) != 0u)
         {
-            eax = eax + 1u;
-            ecx = (ecx & 0xffffff00u) | t1;
+            eax = (uintptr_t)(&((struct o_10001240_v247 *)eax)->p_1);
+            ecx = ((uint32_t)ecx & 0xffffff00u) | t1;
             goto L_10084178;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_SetDebugName(a0, a1) XiActor_SetDebugName((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

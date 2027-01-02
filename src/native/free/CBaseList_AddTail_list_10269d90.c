@@ -9,16 +9,16 @@ uint32_t CBaseList_AddTail_list(struct o_10269320_v190 *self, uint32_t in_edi, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10269b20_v4 **)(uintptr_t)(xi_my + (4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10269b20_v4 **)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10269b20_v4 *a_4;
-    a_4 = (struct o_10269b20_v4 *)arg_0x4;
+    struct o_10005a40_v6732 l_4;
+    struct o_10269b20_v4 *arg_at_4;
+    arg_at_4 = (struct o_10269b20_v4 *)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -39,11 +39,10 @@ uint32_t CBaseList_AddTail_list(struct o_10269320_v190 *self, uint32_t in_edi, u
     *out_edx = in_edx;
     {
         pnx_callee_eax = (uintptr_t)reg_eax;
-        t2 = (CBaseList_GetHeadPositionI((struct o_n18694 **)t1, &pnx_callee_eax), pnx_callee_eax);
+        t2 = (CBaseList_GetHeadPositionI((struct o_n22621 **)t1, &pnx_callee_eax), pnx_callee_eax);
     }
     t3 = (uint32_t)(*out_edx);
     arg_0x4 = t2;
-    a_4 = (struct o_10269b20_v4 *)t2;
     if (t2 == 0)
     {
         goto L_10269dc7;
@@ -51,11 +50,11 @@ uint32_t CBaseList_AddTail_list(struct o_10269320_v190 *self, uint32_t in_edi, u
     edx = t3;
     edi = (uintptr_t)t1;
 L_10269da7:;
-    l_c.f_0 = (uintptr_t)(&a_4);
+    l_c.f_0 = (uintptr_t)(&arg_at_4);
     *out_edx = edx;
     {
         pnx_callee_eax = (uintptr_t)reg_eax;
-        t4 = (CBaseList_GetNextI(&a_4, &pnx_callee_eax), pnx_callee_eax);
+        t4 = (CBaseList_GetNextI(&arg_at_4, &pnx_callee_eax), pnx_callee_eax);
     }
     t5 = (*out_edx);
     l_c.f_0 = t4;
@@ -69,7 +68,7 @@ L_10269da7:;
         goto L_10269dd1;
     }
     edx = t7;
-    if (a_4 != 0)
+    if (arg_0x4 != 0)
     {
         goto L_10269da7;
     }
@@ -81,7 +80,7 @@ L_10269dd1:;
     return 0u;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_4
 #undef l_8
 #undef l_c

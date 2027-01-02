@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101099d0 */
 #define XI_TYPED
 #include "GNString__copyData_wrapper_step__copyData_101099d0.h"
+#include "GNString__copyData_101092c0.h"
 #include "fn_103147f1_103147f1.h"
 
-/* not converted yet: GNString__copyData */
-#ifdef XI_JUDGE32
-#include "GNString__copyData_101092c0.h"
-#ifdef XI_STACK
-#define GNString__copyData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define GNString__copyData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString__copyData(sp, ...) (GNString__copyData)(__VA_ARGS__)
-#endif
 uint32_t GNString__copyData_wrapper_step__copyData(struct o_101099d0_0 *self, uintptr_t *arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -51,7 +40,7 @@ uint32_t GNString__copyData_wrapper_step__copyData(struct o_101099d0_0 *self, ui
         {
             t1 = (uintptr_t)((struct o_101099d0_v1 *)eax)->f_4;
             *out_edx = in_edx;
-            GNString__copyData(-24, (uintptr_t)self, t1, 0u, t1, reg_ebx, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+            (XI_AT(-24) GNString__copyData((struct o_101092c0_0 *)self, (struct o_10001520_v178 *)t1, 0u, t1, reg_ebx, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             ecx = t2;
@@ -191,8 +180,6 @@ L_10109aac:;
 L_10109aaf:;
     return (uint32_t)eax;
 }
-
-#undef GNString__copyData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define GNString__copyData_wrapper_step__copyData(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) GNString__copyData_wrapper_step__copyData((struct o_101099d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

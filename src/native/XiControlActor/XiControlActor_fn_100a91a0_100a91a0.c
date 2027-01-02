@@ -196,7 +196,7 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
         {
             ecx = (uintptr_t)self->f_20;
         E_100a91c4:;
-            eax = (uint32_t)((int16_t)((struct o_1018c890_v1 *)((struct o_100a8fb0_v268 *)ecx)->f_c)->f_1e);
+            eax = (uint32_t)((int16_t)((struct o_1018c890_v1 *)((struct o_100a8fb0_v268 *)ecx)->f_c)->f_1e_2);
         }
     E_100a91d1:;
         if (((int32_t)esi) >= ((int32_t)eax))
@@ -206,7 +206,7 @@ void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct o_100a91a0_1 *self, u
     E_100a91d5:;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (uintptr_t)CXiSchStatus_GetTargetAtelBuf(0u, (struct o_1018c8c0_1 *)((struct o_100a8fb0_v426 *)ecx), esi, (*out_eax), (uintptr_t)((struct o_100a8fb0_v426 *)ecx), out_edx, &pnx_callee_esi);
+        t4 = (uintptr_t)CXiSchStatus_GetTargetAtelBuf(0u, (struct o_1018c8c0_1 *)((struct o_100a8e30_v282 *)ecx), esi, (*out_eax), (uintptr_t)((struct o_100a8e30_v282 *)ecx), out_edx, &pnx_callee_esi);
         t5 = (*out_edx);
         if (t4 == 0)
         {
@@ -230,12 +230,12 @@ L_100a91e9:;
 E_100a91e9:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_0[1].f_4));
+    t7 = (uint32_t)ActorHandle_Destructor((struct o_10004ed0_0 *)(&self->a_0[5]));
     t8 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    *out_eax = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_0[0].f_8));
+    *out_eax = ActorHandle_Destructor((struct o_10004ed0_0 *)(&self->a_0[2]));
     return;
 }
 

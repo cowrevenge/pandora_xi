@@ -1,43 +1,32 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10223c90 */
 #define XI_TYPED
 #include "KaMenuAbilitySel_make_ability_index_10223c90.h"
+#include "KaComMakeIndex_1021e550.h"
 #include "KaMenuAbilitySel_make_ability_index_inner_step_10223c30.h"
 #include "known_abilities_bits_get_100e6020.h"
 #include "player_can_use_item_gate_10097d50.h"
 
-/* not converted yet: KaComMakeIndex */
-#ifdef XI_JUDGE32
-#include "KaComMakeIndex_1021e550.h"
-#ifdef XI_STACK
-#define KaComMakeIndex(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(KaComMakeIndex)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define KaComMakeIndex(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(KaComMakeIndex)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t KaComMakeIndex(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KaComMakeIndex(sp, ...) (KaComMakeIndex)(__VA_ARGS__)
-#endif
 uintptr_t KaMenuAbilitySel_make_ability_index(uint32_t pnx_entry, uintptr_t self, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_n18596 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_n22544 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    uintptr_t l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6146 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_n18596 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_n22544 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -119,12 +108,12 @@ E_10223ca2:;
     l_10.f_0 = 0xb00u;
     t2 = ((struct o_10223c90_1 *)self)->f_1760;
     l_14.f_0 = t2;
-    l_18 = self + 0x160u;
+    l_18.f_0 = self + 0x160u;
     l_1c.f_0 = self;
     l_20.f_0 = eax;
     *out_eax = eax;
     *out_edx = t2;
-    t3 = KaComMakeIndex(-36, 0x0u, 0xb00u, (uintptr_t)(((uint8_t *)((unsigned char *)&l_4.f_0 + 3))), eax, self, self + 0x160u, 0u, (*out_eax), reg_ebp, self + 0x160u, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, t2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t3 = KaComMakeIndex(0u, 0xb00u, ((uint8_t *)((unsigned char *)&l_4.f_0 + 3)), eax, self, self + 0x160u, 0u, (*out_eax), reg_ebp, self + 0x160u, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, t2, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t4 = ((void *)(*out_ecx));
     t5 = (*out_edx);
     ((struct o_10223c90_1 *)self)->f_1760 = t3;
@@ -164,7 +153,6 @@ E_10223ce8:;
     return eax;
 }
 
-#undef KaComMakeIndex
 #undef l_10
 #undef l_14
 #undef l_18

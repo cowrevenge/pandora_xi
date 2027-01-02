@@ -11,14 +11,14 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
     XI_ENTER
 #ifdef XI_STACK
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
     uint32_t l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -71,13 +71,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f626b;
         case 2:
             eax = (*out_eax);
@@ -87,13 +87,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6270;
         case 3:
             eax = (*out_eax);
@@ -103,13 +103,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6283;
         case 4:
             eax = (*out_eax);
@@ -119,13 +119,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6286;
         case 5:
             eax = (*out_eax);
@@ -135,13 +135,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f628a;
         case 6:
             eax = (*out_eax);
@@ -151,13 +151,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f628f;
         case 7:
             eax = (*out_eax);
@@ -167,13 +167,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6294;
         case 8:
             eax = (*out_eax);
@@ -183,13 +183,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62ad;
         case 9:
             eax = (*out_eax);
@@ -199,13 +199,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62b0;
         case 10:
             eax = (*out_eax);
@@ -215,13 +215,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62b4;
         case 11:
             eax = (*out_eax);
@@ -231,13 +231,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62bc;
         case 12:
             eax = (*out_eax);
@@ -247,13 +247,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62d0;
         case 13:
             eax = (*out_eax);
@@ -263,13 +263,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62d9;
         case 14:
             eax = (*out_eax);
@@ -279,13 +279,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62e3;
         case 15:
             eax = (*out_eax);
@@ -295,13 +295,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62ea;
         case 16:
             eax = (*out_eax);
@@ -311,13 +311,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62ef;
         case 17:
             eax = (*out_eax);
@@ -327,13 +327,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f62f4;
         case 18:
             eax = (*out_eax);
@@ -343,13 +343,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6307;
         case 19:
             eax = (*out_eax);
@@ -359,13 +359,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f630c;
         case 20:
             eax = (*out_eax);
@@ -375,13 +375,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f632d;
         case 21:
             eax = (*out_eax);
@@ -391,13 +391,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6354;
         case 22:
             eax = (*out_eax);
@@ -407,13 +407,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6357;
         case 23:
             eax = (*out_eax);
@@ -423,13 +423,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f635b;
         case 24:
             eax = (*out_eax);
@@ -439,13 +439,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6360;
         case 25:
             eax = (*out_eax);
@@ -455,13 +455,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6365;
         case 26:
             eax = (*out_eax);
@@ -471,13 +471,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f6378;
         case 27:
             eax = (*out_eax);
@@ -487,13 +487,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f637d;
         case 28:
             eax = (*out_eax);
@@ -503,13 +503,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f63a1;
         case 29:
             eax = (*out_eax);
@@ -519,13 +519,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f63c8;
         case 30:
             eax = (*out_eax);
@@ -535,13 +535,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f63cb;
         case 31:
             eax = (*out_eax);
@@ -551,13 +551,13 @@ uintptr_t D3DX_realize_virt_arrays(uint32_t pnx_entry, void *self, struct o_102f
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
-            in_esi = l_10;
-            in_ebx = l_c;
+            in_esi = l_10.f_0;
+            in_ebx = l_c.f_0;
             loc_8 = l_8;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_102f63cf;
         default:
             break;

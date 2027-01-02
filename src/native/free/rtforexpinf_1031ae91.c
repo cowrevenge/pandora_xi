@@ -10,11 +10,10 @@ uintptr_t rtforexpinf(uintptr_t self, uint32_t in_eax, uint32_t in_edx, double *
         goto L_1031ae44;
     }
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
-    xi_fpush(pnx_st, pnx_top, g_103d0920);
+    xi_fpush(pnx_st, pnx_top, xi_ld80((uint32_t)(uintptr_t)(&g_103d0920)));
     return in_eax;
 L_1031ae44:;
-    return XI_CALL_AT(0, (uintptr_t)c_1031b056, 0xfu, (uintptr_t)in_eax, (uintptr_t)((uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((uint8_t)self)))), (uintptr_t)in_edx, 0u);
-    return 0u;
+    return XI_CALL_AT(0, (uintptr_t)c_1031b056, 0x7u, (uintptr_t)in_eax, (uintptr_t)(((uint32_t)self & 0xffffff00u) | ((uint8_t)self)), (uintptr_t)in_edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

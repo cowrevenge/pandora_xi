@@ -4,8 +4,8 @@
 
 void FsPhraseConstructor_clearCompletionBuffer(struct o_101acf90_0 *param_1, uintptr_t *out_eax)
 {
-    param_1->f_c70 = 0;
-    param_1->f_c74 = 0;
+    param_1->a_0[0].f_c70 = 0;
+    param_1->a_0[0].f_c74 = 0;
     *out_eax = 1;
     return;
 }

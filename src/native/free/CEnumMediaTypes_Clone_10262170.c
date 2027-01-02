@@ -4,32 +4,32 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CEnumMediaTypes_ctor_10262020.h"
 
-uint32_t CEnumMediaTypes_Clone(struct o_10262170_0 *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CEnumMediaTypes_Clone(struct o_10262170_0 *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_10010020_4 *ebx;
+    struct o_10005a40_v6732 *ebx;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -40,7 +40,7 @@ uint32_t CEnumMediaTypes_Clone(struct o_10262170_0 *arg1, uint32_t in_ebx, uint3
     uintptr_t t12;
     uint32_t t13;
     uint32_t t14;
-    struct o_1000c050_v5 *t2;
+    struct o_100083d0_v160 *t2;
     struct o_10262170_t3 *t3;
     uintptr_t t4;
     uint32_t t5;
@@ -56,9 +56,9 @@ uint32_t CEnumMediaTypes_Clone(struct o_10262170_0 *arg1, uint32_t in_ebx, uint3
     l_10.f_0 = in_ebx;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
-    if (((struct o_10010020_4 *)arg_0x8) != 0)
+    if (((struct o_10005a40_v6732 *)arg_0x8) != 0)
     {
-        ebx = ((struct o_10010020_4 *)arg_0x8);
+        ebx = ((struct o_10005a40_v6732 *)arg_0x8);
         loc_c = t1;
         goto L_102621ab;
     }
@@ -142,4 +142,4 @@ L_102621ab:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CEnumMediaTypes_Clone(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a6) CEnumMediaTypes_Clone((struct o_10262170_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (struct o_10010020_4 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CEnumMediaTypes_Clone(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a6) CEnumMediaTypes_Clone((struct o_10262170_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (struct o_10005a40_v6732 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

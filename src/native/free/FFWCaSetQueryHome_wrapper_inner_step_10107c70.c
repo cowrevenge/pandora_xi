@@ -3,7 +3,7 @@
 #include "FFWCaSetQueryHome_wrapper_inner_step_10107c70.h"
 #include "FFWCaClrQueryRank_wrapper_inner_step_shared_step_10107780.h"
 
-void FFWCaSetQueryHome_wrapper_inner_step(struct o_10107720_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FFWCaSetQueryHome_wrapper_inner_step(struct o_10107860_1 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t reg_ebp = 0u;
     uint32_t in0_edx = (uint32_t)(*out_edx);
@@ -13,4 +13,4 @@ void FFWCaSetQueryHome_wrapper_inner_step(struct o_10107720_0 *param_1, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetQueryHome_wrapper_inner_step(a0, a1, a2, a3, a4) FFWCaSetQueryHome_wrapper_inner_step((struct o_10107720_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define FFWCaSetQueryHome_wrapper_inner_step(a0, a1, a2, a3, a4) FFWCaSetQueryHome_wrapper_inner_step((struct o_10107860_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "ActerBuff_DrawNearby_1021fce0.h"
 #include "MenuPanels_DrawNameRows_1021fbd0.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-/* not converted yet: menu_fep_fn_1011ba40 */
-#ifdef XI_JUDGE32
-#include "menu_fep_fn_1011ba40_1011ba40.h"
-#ifdef XI_STACK
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t menu_fep_fn_1011ba40(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define menu_fep_fn_1011ba40(sp, ...) (menu_fep_fn_1011ba40)(__VA_ARGS__)
-#endif
 /* not converted yet: ActerBuff_CollectNearby */
 #ifdef XI_JUDGE32
 #include "ActerBuff_CollectNearby_1021f140.h"
@@ -28,31 +17,31 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
     XI_ENTER
 #ifdef XI_STACK
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100f04f0_0 *)(uintptr_t)(xi_my + (-20)))
 #define l_13 (*(uint8_t *)(uintptr_t)(xi_my + (-19)))
 #define l_12 (*(uint16_t *)(uintptr_t)(xi_my + (-18)))
-#define l_10 (*(struct o_1020f960_v511 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_100669d0_v1636 *)(uintptr_t)(xi_my + (-16)))
 #define l_c ((uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    uintptr_t l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100f04f0_0 l_14;
     uint8_t l_13;
     uint16_t l_12;
-    struct o_1020f960_v511 l_10;
+    struct o_100669d0_v1636 l_10;
     uintptr_t l_c[3];
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -110,7 +99,7 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
                     eax = (uintptr_t)g_10663acc;
                     *out_eax = eax;
                     *out_edx = in_edx;
-                    t1 = ((uint32_t)menu_fep_fn_1011ba40(-28, ecx, edx, in_esi, out_edx, &pnx_callee_esi));
+                    t1 = (uint32_t)(XI_AT(-28) menu_fep_fn_1011ba40((struct o_1011ba40_0 *)ecx, edx, in_esi, out_edx, &pnx_callee_esi));
                     t2 = (*out_edx);
                     if (((uint8_t)t1) == 0u)
                     {
@@ -123,7 +112,7 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
                         *out_eax = (uint32_t)eax;
                         *out_edx = edx;
                         t3 = g_10663acc;
-                        t4 = ((uint32_t)menu_fep_fn_1011ba40(-28, (uintptr_t)t3, edx, in_esi, out_edx, &pnx_callee_esi));
+                        t4 = (uint32_t)(XI_AT(-28) menu_fep_fn_1011ba40((struct o_1011ba40_0 *)t3, edx, in_esi, out_edx, &pnx_callee_esi));
                         t5 = (*out_ecx);
                         t6 = (*out_edx);
                         if (((uint8_t)t4) == 0u)
@@ -156,7 +145,7 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
                                 else
                                 {
                                     ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1021fce0_v36 *)eax)->f_200;
-                                    l_1c = in_ebx;
+                                    l_1c.f_0 = in_ebx;
                                     l_20.f_0 = 1u;
                                     l_24.f_0 = (uintptr_t)(l_c);
                                     t10 = ((struct o_1021fce0_v36 *)eax)->f_201;
@@ -197,16 +186,16 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
                                     if (t14 != 0)
                                     {
                                         eax = t14;
-                                        ebx = l_1c;
+                                        ebx = l_1c.f_0;
                                     }
                                     else
                                     {
                                         eax = t14;
-                                        ebx = l_1c;
+                                        ebx = l_1c.f_0;
                                         self->f_a = (uint16_t)0u;
                                         self->f_c = (uint8_t)0u;
                                     }
-                                    l_1c = (uintptr_t)(&self->f_a);
+                                    l_1c.f_0 = (uintptr_t)(&self->f_a);
                                     l_20.f_0 = *((uintptr_t *)&g_104e1958.a_0[0].p_28c);
                                     l_24.f_0 = eax;
                                     l_28.f_0 = (uintptr_t)(l_c);
@@ -226,7 +215,6 @@ void ActerBuff_DrawNearby(struct o_1021fce0_0 *self, uintptr_t in_ebx, uintptr_t
     return;
 }
 
-#undef menu_fep_fn_1011ba40
 #undef ActerBuff_CollectNearby
 #undef l_10
 #undef l_12

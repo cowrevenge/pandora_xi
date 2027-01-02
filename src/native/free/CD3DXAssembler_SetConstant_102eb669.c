@@ -15,7 +15,7 @@
 extern uintptr_t CD3DXAssembler_Error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CD3DXAssembler_Error(sp, ...) (CD3DXAssembler_Error)(__VA_ARGS__)
 #endif
-void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, uintptr_t arg1, struct o_101c8200_0 *arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_edi, struct o_102eb669_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CD3DXAssembler_SetConstant(uint32_t pnx_entry, struct o_102eb669_1 *self, uintptr_t arg1, struct o_1001b990_1 *arg2, uint32_t in_af, uintptr_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_edi, struct o_102eb669_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -122,7 +122,7 @@ E_102eb67f:;
     }
 L_102eb687:;
 E_102eb687:;
-    (((uint32_t)CD3DXAssembler_Error(-20, 0x0u, (uintptr_t)self, (uintptr_t)(&g_10346860), in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, (uintptr_t)(&g_10346860))), 0u);
+    (CD3DXAssembler_Error(-20, 0x0u, (uintptr_t)self, (uintptr_t)(&g_10346860), in_af, in_cf, in_df, eax, in_ebp, in_ebx, edi, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)self, (uintptr_t)(&g_10346860)), 0u);
     self[1].f_34 = 1u;
 L_102eb70d:;
 E_102eb70d:;
@@ -131,10 +131,10 @@ E_102eb70d:;
     return;
 L_102eb6a0:;
 E_102eb6a0:;
-    if (self[1].f_48 == 0u)
+    if (self[1].f_48 == 0)
     {
     E_102eb6c4:;
-        self[1].f_38 = (uint32_t)(self[1].f_38 + 0x14u);
+        self[1].f_38 = (uint32_t)((uint32_t)self[1].f_38 + 0x14u);
         eax = (uint32_t)arg1 & 0x70000000u;
         edx = in_edx;
         edi = ((uint32_t)arg1 & 0x1fffu) | 0x82000000u;
@@ -142,7 +142,7 @@ E_102eb6a0:;
     else
     {
     E_102eb6a9:;
-        self[1].f_38 = (uint32_t)(self[1].f_38 + 0x18u);
+        self[1].f_38 = (uint32_t)((uint32_t)self[1].f_38 + 0x18u);
         *out_eax = (uint32_t)arg1 & 0x70000000u;
         *out_edx = in_edx;
         t1 = (XI_AT(-16) CD3DXDwStack_Push((struct o_102f5233_0 *)((self + (1))), 0x51u, in_df, in_ebp, in_ebx, edx, out_eax, out_edx));
@@ -177,4 +177,4 @@ E_102eb6da:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXAssembler_SetConstant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXAssembler_SetConstant(((a0) == 0x102eb67fu ? 1u : (a0) == 0x102eb687u ? 2u : (a0) == 0x102eb6a0u ? 3u : (a0) == 0x102eb6a9u ? 4u : (a0) == 0x102eb6c4u ? 5u : (a0) == 0x102eb6dau ? 6u : (a0) == 0x102eb70du ? 7u : 0u), (struct o_102eb669_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_101c8200_0 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (uintptr_t)(uintptr_t)(a16), (struct o_102eb669_1 *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define CD3DXAssembler_SetConstant(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) CD3DXAssembler_SetConstant(((a0) == 0x102eb67fu ? 1u : (a0) == 0x102eb687u ? 2u : (a0) == 0x102eb6a0u ? 3u : (a0) == 0x102eb6a9u ? 4u : (a0) == 0x102eb6c4u ? 5u : (a0) == 0x102eb6dau ? 6u : (a0) == 0x102eb70du ? 7u : 0u), (struct o_102eb669_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1001b990_1 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (struct o_102eb669_1 *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

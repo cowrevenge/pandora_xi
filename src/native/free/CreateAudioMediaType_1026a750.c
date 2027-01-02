@@ -250,9 +250,9 @@ E_1026a83a:;
     t9 = ((struct o_1026a750_2 *)arg2)->f_40;
     *out_eax = t9;
     *out_edx = edx;
-    t10 = (struct o_1002b390_4 *)((struct o_1002b390_4 *)(XI_CALL_AT(-28, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9)));
+    t10 = (struct o_1002b390_4 *)XI_CALL_AT(-28, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t9);
     t11 = (uint32_t)(*out_edx);
-    ((struct o_1026a750_2 *)arg2)->f_44 = (struct o_10076ff0_v1813 *)t10;
+    ((struct o_1026a750_2 *)arg2)->f_44 = (struct o_100224d0_v1241 *)t10;
     if (t10 != 0)
     {
         eax = (uintptr_t)t10;
@@ -291,7 +291,7 @@ L_1026a887:;
 E_1026a887:;
     t15 = ((struct o_1026a750_2 *)arg2)->f_40;
     esi = (uintptr_t)arg1;
-    edi = (uintptr_t)((struct o_10001e70_v187 *)eax);
+    edi = (uintptr_t)((struct o_10001520_v178 *)eax);
     ecx = t15 >> 2u;
     while (ecx)
     {

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorClone_GetDwordThroughPtrOrZero_100528f0.h"
 
-uint32_t GeneratorClone_GetDwordThroughPtrOrZero(struct o_100013c0_v109 *self)
+uint32_t GeneratorClone_GetDwordThroughPtrOrZero(struct o_100108b0_v517 *self)
 {
     struct o_100013c0_t3 *ptr = self->f_0;
     if (ptr == 0)
@@ -14,4 +14,4 @@ uint32_t GeneratorClone_GetDwordThroughPtrOrZero(struct o_100013c0_v109 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_GetDwordThroughPtrOrZero(a0) GeneratorClone_GetDwordThroughPtrOrZero((struct o_100013c0_v109 *)(uintptr_t)(a0))
+#define GeneratorClone_GetDwordThroughPtrOrZero(a0) GeneratorClone_GetDwordThroughPtrOrZero((struct o_100108b0_v517 *)(uintptr_t)(a0))

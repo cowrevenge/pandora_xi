@@ -19,10 +19,10 @@ uintptr_t scanf_is_digit(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -42,7 +42,7 @@ uintptr_t scanf_is_digit(void *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t
     uint32_t t2;
     if (((int32_t)g_103d023c) <= 1)
     {
-        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 4u;
+        eax = ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_1 & 4u;
         edx = in_edx;
     }
     else

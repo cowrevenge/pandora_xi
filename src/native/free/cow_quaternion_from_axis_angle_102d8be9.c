@@ -82,7 +82,7 @@
 /* What the reading decided, handed to the adapter, which owns the frame, the FPU and the stores. Not a
    guest layout: it never appears in guest memory - the quaternion it describes is written field by
    field by the adapter, from the original's own addresses. */
-void cow_quaternion_from_axis_angle(float half, const float axis[3], PnxQuaternionAxisAngle* out)
+void cow_quaternion_from_axis_angle(float half, const float axis[3], PnxQuaternionAxisAngle* out, uint32_t pnx_sp0_src)
 {
     const double h = (double)half;
     out->w = (float)cos(h);                      /* 0x102d8c21: the cosine, at +0x0c by itself */

@@ -19,7 +19,7 @@ void YkWndMapMain_fn_101fb070(struct o_101fb070_0 *self, uintptr_t arg4, uintptr
     self->f_c8 = arg1;
     self->f_d0 = arg3;
     self->f_cc = arg2;
-    self->f_14_2 = (uint16_t)0x400u;
+    self->a_0[0].f_14_2 = (uint16_t)0x400u;
     *(uint32_t *)&self->f_d4 = (uint32_t)arg4;
     if (!(d1 < d2))
     {

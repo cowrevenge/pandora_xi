@@ -7,20 +7,20 @@ uint32_t MD5Update(struct o_100ddec0_0 *arg1, uintptr_t arg2, uintptr_t arg3, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100ddf60_v32 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
     struct o_100ddf60_v32 l_40;
 #endif
     uintptr_t eax;

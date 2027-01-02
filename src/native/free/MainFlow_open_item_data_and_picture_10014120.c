@@ -40,7 +40,7 @@ void MainFlow_open_item_data_and_picture(uintptr_t in_ebx, uint32_t in_edi, uint
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    t3 = menu_keytops3_fn_10239480((struct o_10239480_0 *)g_10668fd8, 2u);
+    t3 = menu_keytops3_fn_10239480((struct o_10239480_0 *)(*((struct o_10237730_v133 **)&g_10668c78.a_0[0].p_360)), 2u);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

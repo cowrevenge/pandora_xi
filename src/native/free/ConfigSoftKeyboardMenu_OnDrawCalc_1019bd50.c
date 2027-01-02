@@ -10,7 +10,7 @@ uintptr_t ConfigSoftKeyboardMenu_OnDrawCalc(struct x_menu_conf13wi *self, uintpt
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
     uintptr_t edx;
     uint32_t t1;

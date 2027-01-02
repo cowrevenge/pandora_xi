@@ -3,37 +3,15 @@
 #include "YmSchedulerTask_dtor_100574a0.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CMoTask_Destructor_100747c0.h"
+#include "CXiSchStatus_Release_1018cea0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmAttachments_YmAttachments_are_both_valid_1003b690.h"
 #include "YmParentTask_Resume_10074a50.h"
 #include "YmResource_dtor_1003b5c0.h"
 #include "YmSchedulerTask_free_buffers_10055650.h"
-
-/* not converted yet: script_value_free_owned_string */
-#ifdef XI_JUDGE32
 #include "script_value_free_owned_string_100683d0.h"
-#ifdef XI_STACK
-#define script_value_free_owned_string(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(script_value_free_owned_string)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define script_value_free_owned_string(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(script_value_free_owned_string)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t script_value_free_owned_string(uintptr_t, uintptr_t, uintptr_t *);
-#define script_value_free_owned_string(sp, ...) (script_value_free_owned_string)(__VA_ARGS__)
-#endif
-/* not converted yet: CXiSchStatus_Release */
-#ifdef XI_JUDGE32
-#include "CXiSchStatus_Release_1018cea0.h"
-#ifdef XI_STACK
-#define CXiSchStatus_Release(sp, a0, a1, a3, a4, a5, a6) (CXiSchStatus_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define CXiSchStatus_Release(sp, a0, a1, a3, a4, a5, a6) (CXiSchStatus_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void CXiSchStatus_Release(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CXiSchStatus_Release(sp, ...) (CXiSchStatus_Release)(__VA_ARGS__)
-#endif
+
 void YmSchedulerTask_dtor(uint32_t pnx_entry, struct o_100574a0_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, struct o_100574a0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -84,7 +62,7 @@ void YmSchedulerTask_dtor(uint32_t pnx_entry, struct o_100574a0_1 *self, uintptr
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_100574a0_v122 *t9;
+    uintptr_t *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -342,7 +320,7 @@ void YmSchedulerTask_dtor(uint32_t pnx_entry, struct o_100574a0_1 *self, uintptr
         default:
             break;
     }
-    self->f_0 = (struct o_100013c0_v172 *)c_1032b860;
+    self->f_0 = (struct o_10037730_v6 *)c_1032b860;
     self->f_34 = (uintptr_t)c_1032b844;
     *out_edx = in_edx;
     t1 = (XI_AT(-20) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx));
@@ -369,7 +347,7 @@ void YmSchedulerTask_dtor(uint32_t pnx_entry, struct o_100574a0_1 *self, uintptr
 E_100574d2:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (uintptr_t)(XI_AT(-20) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->f_34), (*out_edx), out_edx));
+    t7 = (XI_AT(-20) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->f_34), (*out_edx), out_edx));
     t8 = (*out_edx);
     if (t7 == 0)
     {
@@ -381,9 +359,9 @@ E_100574d2:;
         edx = t8;
     E_100574dd:;
         *out_eax = eax;
-        t9 = ((struct o_100574a0_v122 *)(XI_AT(-20) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->f_34), (*out_edx), out_edx)));
-        *out_edx = t9->f_0;
-        t10 = t9->f_0;
+        t9 = ((uintptr_t *)(XI_AT(-20) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)(&self->f_34), (*out_edx), out_edx)));
+        *out_edx = *t9;
+        t10 = *t9;
         XI_CALL_AT(-16, (uintptr_t)((struct o_100574a0_v106 *)t10)->f_16c, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 0u);
         t11 = (*out_edx);
         edx = t11;
@@ -409,12 +387,12 @@ E_100574ee:;
             }
         }
     E_10057517:;
-        if (((struct o_10034c70_2 *)eax)->f_c != 0)
+        if (((struct o_1002a3b0_v650 *)eax)->f_c != 0)
         {
-            eax = ((struct o_10034c70_2 *)eax)->f_c;
+            eax = ((struct o_1002a3b0_v650 *)eax)->f_c;
             goto L_10057504;
         }
-        eax = ((struct o_10034c70_2 *)eax)->f_c;
+        eax = ((struct o_1002a3b0_v650 *)eax)->f_c;
     }
 E_1005751e:;
     if (self->f_84 != 0)
@@ -430,12 +408,12 @@ E_1005751e:;
 E_1005752d:;
     if (self->f_90 != 0)
     {
-        ecx = self->f_90;
+        ecx = (uintptr_t)self->f_90;
     E_10057537:;
         *out_edx = edx;
         {
             pnx_callee_eax = eax;
-            t14 = (CXiSchStatus_Release(-20, (uintptr_t)((struct o_10004f10_18 *)ecx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            t14 = ((XI_AT(-20) CXiSchStatus_Release((struct o_1018cea0_0 *)((struct o_100574a0_v143 *)ecx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t15 = (*out_edx);
         eax = t14;
@@ -471,7 +449,7 @@ E_1005753c:;
 E_10057560:;
     *out_eax = eax;
     *out_edx = edx;
-    t22 = (XI_AT(-20) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)(&self->f_34), (*out_edx), out_edx));
+    t22 = (uint32_t)(XI_AT(-20) YmAttachments_YmAttachments_are_both_valid((struct o_1003b690_0 *)(&self->f_34), (*out_edx), out_edx));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -482,7 +460,7 @@ E_10057572:;
     *out_eax = eax;
     {
         *out_edx = edx;
-        t24 = script_value_free_owned_string(-20, (uint32_t)edi - 8u, (*out_eax), out_edx);
+        t24 = (XI_AT(-20) script_value_free_owned_string((uint32_t)edi - 8u, (*out_eax), out_edx));
     }
     t25 = (*out_edx);
     if (ebx != 1u)
@@ -497,7 +475,7 @@ E_10057572:;
     edx = t25;
 E_1005757f:;
     *out_eax = eax;
-    t26 = ((XI_AT(-20) YmSchedulerTask_free_buffers((struct o_10055650_0 *)(&self->p_b4), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t26 = ((XI_AT(-20) YmSchedulerTask_free_buffers((struct o_10055650_0 *)(&self->a_b4[0]), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t27 = (*out_edx);
     *out_edx = t27;
     t28 = (XI_AT(-20) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx));
@@ -514,8 +492,6 @@ E_1005757f:;
     return;
 }
 
-#undef script_value_free_owned_string
-#undef CXiSchStatus_Release
 #undef l_10
 #undef l_4
 #undef l_8

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "bgm_stream_decode_block_shared_step_10246ad0.h"
 
-void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_menu_conf1 *arg3, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t arg_0x14, uint32_t arg_0x18)
+void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_menu_conf1 *arg3, uint32_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0x14, uintptr_t arg_0x18)
 {
     uintptr_t eax;
     uintptr_t ebp;
@@ -10,10 +10,10 @@ void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_me
     uint32_t ecx;
     uintptr_t edi;
     uint32_t edx;
-    struct o_1000bb90_1 *esi;
+    struct o_10002130_13 *esi;
     uint32_t loc_4;
     uint32_t loc_8;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -25,12 +25,12 @@ void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_me
     uint32_t t18;
     uint32_t t19;
     uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
     uint32_t t23;
     uint32_t t24;
-    uint32_t t25;
+    uintptr_t t25;
     uint32_t t26;
     uint32_t t27;
     uint32_t t28;
@@ -71,25 +71,25 @@ void bgm_stream_decode_block_shared_step(struct o_10003710_t3 *arg4, struct x_me
     uint32_t t6;
     uint32_t t60;
     uint32_t t61;
-    uint32_t t62;
-    uint32_t t63;
+    uintptr_t t62;
+    uintptr_t t63;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
     if (((int32_t)arg_0x4) >= 2)
     {
         ecx = arg_0x4;
-        esi = ((struct o_1000bb90_1 *)arg_0x14);
+        esi = ((struct o_10002130_13 *)arg_0x14);
         goto L_10246bb8;
     }
-    esi = ((struct o_1000bb90_1 *)arg_0x14);
+    esi = ((struct o_10002130_13 *)arg_0x14);
     t1 = arg_0x8;
-    t2 = (uint32_t)(((int32_t)(t1 - ((uint32_t)(((int32_t)t1) >> 0x1fu)))) >> 1u);
+    t2 = (uint32_t)(((int32_t)((uint32_t)t1 - ((uint32_t)(((int32_t)t1) >> 0x1fu)))) >> 1u);
     arg_0x4 = t2;
     eax = t2;
     ebx = (uintptr_t)arg3;
     ebp = (uintptr_t)arg4;
-    loc_8 = t1 * 2u;
+    loc_8 = (uint32_t)t1 * 2u;
 L_10246b0b:;
     arg_0x8 = (uint32_t)eax;
     t3 = (*((uint8_t *)ebx)) & 0xfu;
@@ -107,7 +107,7 @@ L_10246b27:;
     esi->f_4 = t6;
     t11 = ((uint32_t)(((int32_t)((t5 * t6) + (t7 * t8))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)(t9 << 0xcu)))) >> (((t10 & 0x1fu) < 0x20u) ? (t10 & 0x1fu) : 0x1fu)));
     esi->f_0 = t11;
-    ((struct o_1003e6b0_v53 *)ebp)->f_0 = (uint16_t)((uint16_t)t11);
+    ((struct o_100fd9d0_v23 *)ebp)->f_0 = (uint16_t)((uint16_t)t11);
     t12 = ((struct o_10246ad0_v17 *)edi)->f_0;
     t13 = esi->f_0;
     t14 = ((struct o_10246ad0_v17 *)edi)->f_4;
@@ -116,22 +116,22 @@ L_10246b27:;
     t17 = (uint32_t)arg_0x14;
     esi->f_4 = t13;
     t18 = ((uint32_t)(((int32_t)((t12 * t13) + (t14 * t15))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)((t16 & 0xf0u) << 8u)))) >> (((t17 & 0x1fu) < 0x20u) ? (t17 & 0x1fu) : 0x1fu)));
-    t19 = arg_0x8;
+    t19 = (uint32_t)arg_0x8;
     esi->f_0 = t18;
-    ((struct o_1003e6b0_v53 *)ebp)->f_2 = (uint16_t)((uint16_t)t18);
+    ((struct o_100fd9d0_v23 *)ebp)->f_2 = (uint16_t)((uint16_t)t18);
     arg_0x8 = (uint32_t)(t19 - 1u);
     if (t19 != 1u)
     {
         ebx = (uintptr_t)(((uint8_t *)ebx) + (1));
-        ebp = (uintptr_t)((((struct o_1003e6b0_v53 *)ebp) + (1)));
+        ebp = (uintptr_t)((((struct o_100fd9d0_v23 *)ebp) + (1)));
         goto L_10246b27;
     }
     ebx = (uintptr_t)(((uint8_t *)ebx) + (1));
-    ebp = (uintptr_t)((((struct o_1003e6b0_v53 *)ebp) + (1)));
-    t20 = arg_0x18 - loc_8;
+    ebp = (uintptr_t)((((struct o_100fd9d0_v23 *)ebp) + (1)));
+    t20 = (uint32_t)arg_0x18 - loc_8;
     t21 = arg_0x18;
     arg_0x18 = t20;
-    if (((int32_t)(t21 - loc_8)) > 0)
+    if (((int32_t)((uint32_t)t21 - loc_8)) > 0)
     {
         goto L_10246b07;
     }
@@ -141,11 +141,11 @@ L_10246b07:;
     goto L_10246b0b;
 L_10246bb8:;
     t22 = arg_0x8;
-    t23 = arg_0x8 * 4u;
-    t24 = t22 - ((uint32_t)(((int32_t)t22) >> 0x1fu));
+    t23 = (uint32_t)arg_0x8 * 4u;
+    t24 = (uint32_t)t22 - ((uint32_t)(((int32_t)t22) >> 0x1fu));
     t25 = arg_0x8;
     arg_0x4 = (uint32_t)((uint32_t)(((int32_t)t24) >> 1u));
-    t26 = (ecx * t25) * 2u;
+    t26 = (ecx * (uint32_t)t25) * 2u;
     edx = (uint32_t)(((int32_t)t24) >> 1u);
     ebp = (uintptr_t)arg3;
     edi = (uintptr_t)arg4;
@@ -177,7 +177,7 @@ L_10246c08:;
     t41 = (uint32_t)arg_0x14;
     esi->f_4 = t37;
     t42 = ((uint32_t)(((int32_t)((t36 * t37) + (t38 * t39))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)((t40 & 0xf0u) << 8u)))) >> (((t41 & 0x1fu) < 0x20u) ? (t41 & 0x1fu) : 0x1fu)));
-    t43 = arg_0x8;
+    t43 = (uint32_t)arg_0x8;
     esi->f_0 = t42;
     ((struct o_10246ad0_v104 *)edi)->f_4 = (uint16_t)((uint16_t)t42);
     arg_0x8 = (uint32_t)(t43 - 1u);
@@ -217,7 +217,7 @@ L_10246cb2:;
     t59 = (uint32_t)arg_0x14;
     esi->f_c = t53;
     t60 = ((uint32_t)(((int32_t)((t54 * t55) + (t56 * t57))) >> 6u)) + ((uint32_t)(((int32_t)((uint32_t)((int16_t)((t58 & 0xf0u) << 8u)))) >> (((t59 & 0x1fu) < 0x20u) ? (t59 & 0x1fu) : 0x1fu)));
-    t61 = arg_0x8;
+    t61 = (uint32_t)arg_0x8;
     esi->f_8 = t60;
     ((struct o_10246ad0_v104 *)edi)->f_4 = (uint16_t)((uint16_t)t60);
     arg_0x8 = (uint32_t)(t61 - 1u);
@@ -229,10 +229,10 @@ L_10246cb2:;
     }
     ebp = (uintptr_t)(((uint8_t *)ebp) + (1));
     edi = (uintptr_t)((((struct o_10246ad0_v104 *)edi) + (1)));
-    t62 = arg_0x18 - loc_4;
+    t62 = (uint32_t)arg_0x18 - loc_4;
     t63 = arg_0x18;
     arg_0x18 = t62;
-    if (((int32_t)(t63 - loc_4)) > 0)
+    if (((int32_t)((uint32_t)t63 - loc_4)) > 0)
     {
         edi = (uint32_t)edi - 2u;
         goto L_10246be7;
@@ -247,4 +247,4 @@ L_10246cae:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define bgm_stream_decode_block_shared_step(a0, a1, a2, a3, a4, a5, a6) bgm_stream_decode_block_shared_step((struct o_10003710_t3 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6))
+#define bgm_stream_decode_block_shared_step(a0, a1, a2, a3, a4, a5, a6) bgm_stream_decode_block_shared_step((struct o_10003710_t3 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))

@@ -26,9 +26,9 @@ void CTkItemInfo_draw_text_block_b(struct o_1013d4d0_0 *self, uint32_t arg1, uin
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    if (self->f_ac_1 != 0u)
+    if (self->f_ac != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_ac_1;
+        eax = (in_eax & 0xffffff00u) | self->f_ac;
         if (((uint8_t)arg2) == 0u)
         {
             eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)(self->f_34e + 0x168u));
@@ -38,12 +38,12 @@ void CTkItemInfo_draw_text_block_b(struct o_1013d4d0_0 *self, uint32_t arg1, uin
             eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)(self->f_34e + 0x168u));
             eax = ((uint32_t)eax) - 0x14u;
         }
-        t1 = (((uint32_t)((uintptr_t)(&self->f_ac_4) & 0xffff0000u)) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + self->f_350))) + 4u;
+        t1 = (((uint32_t)((uintptr_t)(&self->f_ac) & 0xffff0000u)) | ((uint16_t)((((uint8_t)arg1) * 0x10u) + self->f_350))) + 4u;
         *out_ecx = t1;
         *out_edx = in_edx;
         {
             l_c.f_0 = in_ebx;
-            t2 = (XI_AT(-32) CTkItemInfo_do_next_char_to_sq((void *)(*out_ecx), 0x80808080u, eax, t1, reg_ebx, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&self->f_ac_4), &pnx_callee_eax, out_ecx, out_edx));
+            t2 = (XI_AT(-32) CTkItemInfo_do_next_char_to_sq((void *)(*out_ecx), 0x80808080u, eax, t1, reg_ebx, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&self->f_ac), &pnx_callee_eax, out_ecx, out_edx));
         }
         t3 = ((void *)(*out_ecx));
         t4 = (*out_edx);

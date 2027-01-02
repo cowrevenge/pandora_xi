@@ -1,39 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036170.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036170 */
+#define XI_TYPED
 #include "YmSoundElem_SetZoneSound_10036170.h"
 #include "SoundVolume_SendStopToLobby_10036b90.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
+
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
-
-void YmSoundElem_SetZoneSound(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void YmSoundElem_SetZoneSound(struct o_1000b460_v72 *arg1, uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     double d2;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t t1;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-
-    if (arg1 != 0u) goto L_10036196;
-    if ((XI_GLOBAL(uint32_t, 0x10463914u)) == 0u) goto L_100361cd;
-    ecx = (XI_GLOBAL(uint32_t, 0x10463914u));
-    SoundVolume_SendStopToLobby(XI_CAST(unsigned char *, ecx), (XI_GLOBAL(uint32_t, 0x10463910u)), (pnx_sp0_src - 0xcu));
-    XI_GLOBAL(uint32_t, 0x10463914u) = (uint32_t)(arg1);
-    return;
-L_10036196: ;
-    if ((XI_GLOBAL(uint32_t, 0x10463914u)) != arg1)
+    uintptr_t t5;
+    if (arg1 != 0)
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x38u));
-        d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10351708u)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
-        XI_GLOBAL(uint32_t, 0x10463918u) = (uint32_t)(t1);
+        goto L_10036196;
+    }
+    if (g_10463914 == 0)
+    {
+        goto L_100361cd;
+    }
+    ecx = g_10463914;
+    SoundVolume_SendStopToLobby((struct o_10036b90_0 *)ecx, (struct o_10035fb0_v13 *)g_10463910);
+    g_10463914 = (uintptr_t)arg1;
+    return;
+L_10036196:;
+    if (g_10463914 != (uintptr_t)arg1)
+    {
+        t1 = arg1->f_38;
+        d2 = xi_fr(pnx_fcw, ((double)g_10351708) * ((double)g_1032a34c));
+        g_10463918 = t1;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, d2);
         t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
-        t4 = (*out_edx);
-        t5 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, arg1), t3, (pnx_sp0_src - 0x10u), 0x40u, out_edx);
-        XI_GLOBAL(uint32_t, 0x10463910u) = (uint32_t)(t5);
-        XI_GLOBAL(uint32_t, 0x10463914u) = (uint32_t)(arg1);
+        t4 = (uint32_t)(*out_edx);
+        t5 = (XI_AT(-16) SoundVolume_SetVolumeScalar((void *)arg1, t3, 0x40u, out_edx));
+        g_10463910 = t5;
+        g_10463914 = (uintptr_t)arg1;
     }
-L_100361cd: ;
+L_100361cd:;
     return;
 }
+
+#undef free_ftol_10311c6c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_SetZoneSound(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) YmSoundElem_SetZoneSound((struct o_1000b460_v72 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -10,15 +10,15 @@ void XiFileManager_touchUserDirectory(uintptr_t in_eax, uintptr_t *out_ecx, uint
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_eax = in_eax;
     uint32_t reg_esi = 0u;
-    struct o_1000be50_v51 *in0_ecx = ((struct o_1000be50_v51 *)(*out_ecx));
-    struct o_1000be50_v51 *self = in0_ecx;
+    struct o_1000d400_0 *in0_ecx = ((struct o_1000d400_0 *)(*out_ecx));
+    struct o_1000d400_0 *self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     {
         pnx_callee_eax = in_eax;
         *out_ecx = self->f_4;
         *out_edx = in_edx;
-        reg_eax = ((XI_AT(0) XiFileImpl_touchUserDirectory(reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        reg_eax = ((XI_AT(0) XiFileImpl_touchUserDirectory(reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     return;
 }

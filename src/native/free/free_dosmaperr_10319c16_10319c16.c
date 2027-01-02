@@ -18,7 +18,7 @@ uintptr_t free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t
     uintptr_t eax;
     uint32_t edx;
     uint32_t esi;
-    struct o_10010020_4 *t1;
+    struct o_10005a40_v6732 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -33,12 +33,12 @@ uintptr_t free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t
         pnx_callee_eax = reg_eax;
         *out_ecx = self;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-8) free_doserrno_10319c92(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10010020_4 *)pnx_callee_eax));
+        t1 = ((XI_AT(-8) free_doserrno_10319c92(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10005a40_v6732 *)pnx_callee_eax));
     }
     t2 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t1;
     edx = t2;
-    ((struct o_10010020_4 *)eax)->f_0 = param_1;
+    ((struct o_10005a40_v6732 *)eax)->f_0 = param_1;
     eax = (uintptr_t)(&g_103d0798);
     esi = 0u;
 L_10319c29:;

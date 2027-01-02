@@ -22,13 +22,13 @@ uintptr_t SqIOHooks_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in
         default:
             break;
     }
-    if (((struct o_1001b230_v8 *)arg_0x4)->f_38 == 0u)
+    if (((struct o_1000b460_v72 *)arg_0x4)->f_38 == 0u)
     {
-        eax = ((struct o_1001b230_v8 *)arg_0x4)->f_38;
+        eax = ((struct o_1000b460_v72 *)arg_0x4)->f_38;
         goto L_102912e1;
     }
-    eax = ((struct o_1001b230_v8 *)arg_0x4)->f_38;
-    ecx = (uintptr_t)((struct o_1001b230_v8 *)arg_0x4);
+    eax = ((struct o_1000b460_v72 *)arg_0x4)->f_38;
+    ecx = (uintptr_t)((struct o_1000b460_v72 *)arg_0x4);
 E_102912db:;
     arg_0x4 = ecx;
     return XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x17u, (uintptr_t)((uint32_t)eax), (uintptr_t)ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);

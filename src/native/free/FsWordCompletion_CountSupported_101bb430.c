@@ -4,25 +4,19 @@
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
 #include "MenuPanels_IsBitSetForId_1022aff0.h"
 #include "TargetMenu_GetCount_101549e0.h"
-
-/* not converted yet: TargetMenu_GetWordAt */
-#ifdef XI_JUDGE32
 #include "TargetMenu_GetWordAt_101549f0.h"
-#define TargetMenu_GetWordAt(a0, a1, a2) (TargetMenu_GetWordAt)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void TargetMenu_GetWordAt(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-void FsWordCompletion_CountSupported(uint32_t pnx_entry, void *self, struct o_101bb430_2 *arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_10005130_9 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void FsWordCompletion_CountSupported(uint32_t pnx_entry, void *self, struct o_101bb430_2 *arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_100141c0_0 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     uintptr_t l_4;
 #endif
@@ -219,7 +213,7 @@ E_101bb44e:;
 E_101bb45b:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (TargetMenu_GetWordAt((uintptr_t)((struct o_10005130_9 *)edi), esi, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t9 = (TargetMenu_GetWordAt((struct o_100215c0_v83 *)((struct o_100141c0_0 *)edi), esi, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((int32_t)((uint16_t)t9)) < 385)
@@ -264,11 +258,10 @@ E_101bb48d:;
     return;
 }
 
-#undef TargetMenu_GetWordAt
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCompletion_CountSupported(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) FsWordCompletion_CountSupported(((a0) == 0x101bb44eu ? 1u : (a0) == 0x101bb45bu ? 2u : (a0) == 0x101bb46fu ? 3u : (a0) == 0x101bb476u ? 4u : (a0) == 0x101bb477u ? 5u : (a0) == 0x101bb480u ? 6u : (a0) == 0x101bb488u ? 7u : (a0) == 0x101bb48du ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_101bb430_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10005130_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define FsWordCompletion_CountSupported(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) FsWordCompletion_CountSupported(((a0) == 0x101bb44eu ? 1u : (a0) == 0x101bb45bu ? 2u : (a0) == 0x101bb46fu ? 3u : (a0) == 0x101bb476u ? 4u : (a0) == 0x101bb477u ? 5u : (a0) == 0x101bb480u ? 6u : (a0) == 0x101bb488u ? 7u : (a0) == 0x101bb48du ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_101bb430_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_100141c0_0 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

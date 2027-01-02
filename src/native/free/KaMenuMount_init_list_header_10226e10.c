@@ -2,16 +2,16 @@
 #define XI_TYPED
 #include "KaMenuMount_init_list_header_10226e10.h"
 
-void KaMenuMount_init_list_header(void *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t KaMenuMount_init_list_header(void *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_100037d0_3 *in0_ecx = ((struct o_100037d0_3 *)(*out_ecx));
-    struct o_100037d0_3 *self = in0_ecx;
+    struct o_10005a40_v7900 *in0_ecx = ((struct o_10005a40_v7900 *)(*out_ecx));
+    struct o_10005a40_v7900 *self = in0_ecx;
     uint32_t t1;
     self->f_0 = 0u;
     self->f_4 = 0u;
     t1 = self->f_0 | 0xff000000u;
     self->f_0 = t1;
-    return;
+    return t1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

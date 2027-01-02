@@ -4,7 +4,7 @@
 
 uint32_t Help_UpdateFromFlags_inner_step_a(struct o_102212c0_0 *self, uint32_t arg)
 {
-    return (uint32_t)((self->f_6c & arg) != 0u);
+    return (uint32_t)(((uint32_t)self->f_6c & arg) != 0u);
     return 0u;
 }
 

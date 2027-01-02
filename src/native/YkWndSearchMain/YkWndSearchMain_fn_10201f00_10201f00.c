@@ -1,28 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10201f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10201f00 */
+#define XI_TYPED
 #include "YkWndSearchMain_fn_10201f00_10201f00.h"
 #include "YkWndSearchMain_fn_10201eb0_10201eb0.h"
 
-uint32_t YkWndSearchMain_fn_10201f00(struct YkWndSearchMain *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkWndSearchMain_fn_10201f00(void *self, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
-    edx = 0x10663ad8u;
+    ecx = (uintptr_t)self;
+    edx = (uintptr_t)(&g_10663ad8);
     esi = 0u;
     edi = 0u;
-L_10201f0b: ;
-    if (xi_ld8(XI_PTR(unsigned char *, edx + 0x7au)) == 0u)
+L_10201f0b:;
+    if (((struct o_10201f00_v1 *)edx)->f_7a == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx + 0x7au));
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10201f00_v1 *)edx)->f_7a;
     }
     else
     {
@@ -30,7 +29,7 @@ L_10201f0b: ;
         t1 = YkWndSearchMain_fn_10201eb0(edx);
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        if ((uint8_t)t1 == 0u)
+        if (((uint8_t)t1) == 0u)
         {
             eax = t1;
             ecx = t2;
@@ -45,14 +44,23 @@ L_10201f0b: ;
             edi = edi + 1u;
         }
     }
-    if ((int32_t)(edx + 0x7cu) < (int32_t)0x10664390u)
+    if (((int32_t)((uint32_t)edx + 0x7cu)) < (uintptr_t)(&g_10664390))
     {
-        edx = edx + 0x7cu;
+        edx = (uint32_t)edx + 0x7cu;
         goto L_10201f0b;
     }
-    if ((uint16_t)esi != 1u) goto L_10201f3e;
-    if ((uint16_t)edi == 0u) goto L_10201f3e;
-    return (eax & 0xffffff00u) | 1u;
-L_10201f3e: ;
-    return eax & 0xffffff00u;
+    if (((uint16_t)esi) != 1u)
+    {
+        goto L_10201f3e;
+    }
+    if (((uint16_t)edi) == 0u)
+    {
+        goto L_10201f3e;
+    }
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10201f3e:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMain_fn_10201f00(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkWndSearchMain_fn_10201f00((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

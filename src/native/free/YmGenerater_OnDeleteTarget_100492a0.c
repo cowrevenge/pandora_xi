@@ -8,8 +8,8 @@ void YmGenerater_OnDeleteTarget(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_
     XI_ENTER
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
-    struct o_10047ce0_v444 *in0_ecx = ((struct o_10047ce0_v444 *)(*out_ecx));
-    struct o_10047ce0_v444 *self = in0_ecx;
+    struct o_1003b690_0 *in0_ecx = ((struct o_1003b690_0 *)(*out_ecx));
+    struct o_1003b690_0 *self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     uintptr_t eax;

@@ -25,7 +25,7 @@ uintptr_t D3DX_alloc_large(uint32_t pnx_entry, void *self, struct o_102f5fd5_2 *
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_102ed879_v159 *t3;
+    struct o_102f5fd5_t3 *t3;
     uintptr_t t4;
     struct o_10093720_v43 *t5;
     uintptr_t t6;

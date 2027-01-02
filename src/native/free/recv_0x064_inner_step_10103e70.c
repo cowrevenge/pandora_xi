@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x064_inner_step_10103e70.h"
 
-uint32_t recv_0x064_inner_step(uintptr_t param_1, struct o_10001e70_v187 *param_2, uint32_t param_3, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t recv_0x064_inner_step(uintptr_t param_1, struct o_10001520_v178 *param_2, uint32_t param_3, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -17,12 +17,12 @@ uint32_t recv_0x064_inner_step(uintptr_t param_1, struct o_10001e70_v187 *param_
     ecx = 0xcu;
     while (ecx)
     {
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
         esi = (uint32_t)esi + (0u ? (-4) : 4u);
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
     return param_3 * 0x32u;
 L_10103ea3:;
     t1 = 0x40u - (param_3 * 0x32u);
@@ -48,4 +48,4 @@ L_10103ea3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x064_inner_step(a0, a1, a2, a3, a4) recv_0x064_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define recv_0x064_inner_step(a0, a1, a2, a3, a4) recv_0x064_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

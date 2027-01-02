@@ -18,14 +18,14 @@ uintptr_t frame_rate_set_divisor(uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_10c;
-    struct o_10010020_4 l_108;
-    struct o_10010020_4 l_104;
+    struct o_10005a40_v6732 l_10c;
+    struct o_10005a40_v6732 l_108;
+    struct o_10005a40_v6732 l_104;
     struct x_YmMcb l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -50,7 +50,7 @@ uintptr_t frame_rate_set_divisor(uintptr_t arg1, uint32_t in_ebp, uintptr_t in_e
         t1 = g_104568fc;
         g_1035b5e8 = eax;
         l_10c.f_0 = (uintptr_t)(&l_100);
-        ((struct o_10014cf0_v5 *)t1)->f_30 = eax;
+        ((struct o_10001520_v99 *)t1)->f_30 = eax;
         reg_eax = eax;
         {
             l_104.f_0 = l_104.f_0;

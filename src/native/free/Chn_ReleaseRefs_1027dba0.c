@@ -13,7 +13,7 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    if (((struct o_1027dba0_2 *)arg_0x4)->f_bc == 0)
+    if (((struct o_1027dba0_2 *)arg_0x4)->f_bc == 0u)
     {
         edx = in_edx;
         esi = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4);
@@ -21,23 +21,23 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
     else
     {
         eax = (uintptr_t)(&((struct o_1027dba0_2 *)arg_0x4)->f_bc);
-        ecx = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4)->f_bc;
+        ecx = ((struct o_1027dba0_2 *)arg_0x4)->f_bc;
         esi = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4);
         *out_edx = in_edx;
-        ((XI_AT(-12) SqObject_Release((uintptr_t)((struct o_n17769 **)eax), (uintptr_t)((struct o_n17769 **)eax), &pnx_callee_ecx, out_edx)), 0u);
+        ((XI_AT(-12) SqObject_Release(eax, eax, &pnx_callee_ecx, out_edx)), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
-    if (((struct o_1027dba0_v13 *)esi)->f_b8 != 0)
+    if (((struct o_1027dba0_v13 *)esi)->f_b8 != 0u)
     {
         eax = (uintptr_t)(&((struct o_1027dba0_v13 *)esi)->f_b8);
-        ecx = (uintptr_t)((struct o_1027dba0_v13 *)esi)->f_b8;
+        ecx = ((struct o_1027dba0_v13 *)esi)->f_b8;
         *out_edx = edx;
-        ((XI_AT(-12) SqObject_Release((uintptr_t)((struct o_n17769 **)eax), (uintptr_t)((struct o_n17769 **)eax), &pnx_callee_ecx, out_edx)), 0u);
+        ((XI_AT(-12) SqObject_Release(eax, eax, &pnx_callee_ecx, out_edx)), 0u);
         t2 = (*out_edx);
         edx = t2;
     }
-    if (((struct o_1027dba0_v13 *)esi)->f_b4 == 0)
+    if (((struct o_1027dba0_v13 *)esi)->f_b4 == 0u)
     {
         goto L_1027dbf4;
     }
@@ -47,14 +47,14 @@ uintptr_t Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ed
         ecx = ((struct o_1027dba0_v13 *)esi)->f_0;
         goto L_1027dbf6;
     }
-    *((struct o_n17769 **)eax) = 0;
+    ((struct o_100013c0_t3 *)eax)->f_0 = 0u;
 L_1027dbf4:;
     return eax;
 L_1027dbf6:;
-    arg_0x4 = (uintptr_t)((struct o_n17769 **)eax);
+    arg_0x4 = (uintptr_t)((struct o_100013c0_t3 *)eax);
     *out_edx = edx;
-    (XI_AT(-12) SqObject_Release(ecx, (uintptr_t)((struct o_n17769 **)arg_0x4), &pnx_callee_ecx, out_edx));
-    return (uintptr_t)((struct o_n17769 **)eax);
+    (XI_AT(-12) SqObject_Release(ecx, arg_0x4, &pnx_callee_ecx, out_edx));
+    return (uintptr_t)((struct o_100013c0_t3 *)eax);
     return 0u;
 }
 

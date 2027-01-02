@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "get_int_arg_103194da.h"
 
-uint32_t get_int_arg(uintptr_t *arg1)
+uintptr_t get_int_arg(uintptr_t *arg1)
 {
     *arg1 = (*arg1) + 4u;
-    return ((uint32_t *)(*arg1))[-1];
+    return ((uintptr_t *)(*arg1))[-1];
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define get_int_arg(a0) get_int_arg((uintptr_t *)(uintptr_t)(a0))
+#define get_int_arg(a0) ((uint32_t)(uintptr_t)get_int_arg((uintptr_t *)(uintptr_t)(a0)))

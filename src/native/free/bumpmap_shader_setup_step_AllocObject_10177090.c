@@ -15,25 +15,25 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void bumpmap_shader_setup_step_AllocObject(uint32_t pnx_entry, struct o_10029f50_0 *self, struct x_menu_conf1 **arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, struct x_menu_conf1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void bumpmap_shader_setup_step_AllocObject(uint32_t pnx_entry, struct o_10005a40_v7412 *self, struct x_menu_conf1 **arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, struct x_menu_conf1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10029f50_0 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v7412 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10029f50_0 *l_4;
+    struct o_10005a40_v7412 *l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -50,7 +50,7 @@ void bumpmap_shader_setup_step_AllocObject(uint32_t pnx_entry, struct o_10029f50
     uint32_t pf;
     uint32_t sf;
     uintptr_t t1;
-    struct o_10001e70_v187 *t2;
+    struct o_10001520_v178 *t2;
     struct x_menu_conf1 *t3;
     uint32_t t4;
     uint32_t t5;
@@ -344,7 +344,7 @@ E_101770a9:;
 L_101770bd:;
 E_101770bd:;
     t1 = (arg2 + (uint32_t)esi) + 0x80u;
-    t2 = ((struct o_10001e70_v187 *)(XI_AT(-32) Mem_AllocObject(ecx, t1, 4u, edx, out_ecx, out_edx)));
+    t2 = ((struct o_10001520_v178 *)(XI_AT(-32) Mem_AllocObject(ecx, t1, 4u, edx, out_ecx, out_edx)));
     self->f_4 = (uintptr_t)t2;
     edi = (uintptr_t)t2;
     eax = 0u;
@@ -469,4 +469,4 @@ E_1017711a:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define bumpmap_shader_setup_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) bumpmap_shader_setup_step_AllocObject(((a0) == 0x101770a9u ? 1u : (a0) == 0x101770bdu ? 2u : (a0) == 0x101770f6u ? 3u : (a0) == 0x10177114u ? 4u : (a0) == 0x10177118u ? 5u : (a0) == 0x1017711au ? 6u : (a0) == 0x1017711eu ? 7u : (a0) == 0x10177121u ? 8u : (a0) == 0x10177132u ? 9u : (a0) == 0x1017713bu ? 10u : 0u), (struct o_10029f50_0 *)(uintptr_t)(a1), (struct x_menu_conf1 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (struct x_menu_conf1 *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))
+#define bumpmap_shader_setup_step_AllocObject(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) bumpmap_shader_setup_step_AllocObject(((a0) == 0x101770a9u ? 1u : (a0) == 0x101770bdu ? 2u : (a0) == 0x101770f6u ? 3u : (a0) == 0x10177114u ? 4u : (a0) == 0x10177118u ? 5u : (a0) == 0x1017711au ? 6u : (a0) == 0x1017711eu ? 7u : (a0) == 0x10177121u ? 8u : (a0) == 0x10177132u ? 9u : (a0) == 0x1017713bu ? 10u : 0u), (struct o_10005a40_v7412 *)(uintptr_t)(a1), (struct x_menu_conf1 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (struct x_menu_conf1 *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))

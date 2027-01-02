@@ -19,22 +19,22 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-8)))
 #define l_7 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-7)))
 #define l_6 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-6)))
 #define l_5 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-5)))
 #define l_4 (*(uint8_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct x_menu_conf1 l_8;
     struct x_YmMcb l_7;
     struct x_YmMcb l_6;
@@ -43,7 +43,7 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
 #endif
     uint32_t af;
     uint32_t cf;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t edi = in_edi;
     uintptr_t edx = in_edx;
@@ -51,13 +51,13 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t15;
     void *t16;
     uintptr_t t17;
     uintptr_t t18;
@@ -65,7 +65,7 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    uintptr_t t22;
+    uint32_t t22;
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
@@ -78,7 +78,7 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uintptr_t t8;
+    uint32_t t8;
     void *t9;
     uint32_t zf;
     l_c.f_0 = in_esi;
@@ -89,7 +89,7 @@ uintptr_t sqSQORead(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_df, 
     *out_eax = (uintptr_t)(&l_8);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg1, (uintptr_t)(&l_8), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
+    t1 = (uint32_t)(XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg1, (uintptr_t)(&l_8), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 1u)
@@ -121,7 +121,7 @@ L_1029cc44:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)(&l_7);
     *out_edx = edx;
-    t8 = (XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg1, (uintptr_t)(&l_7), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
+    t8 = (uint32_t)(XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg1, (uintptr_t)(&l_7), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
     t9 = ((void *)(*out_ecx));
     t10 = (*out_edx);
     if (t8 == 1u)
@@ -154,7 +154,7 @@ L_1029cc80:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = (uintptr_t)(&l_6);
-    t15 = (XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg1, (uintptr_t)(&l_6), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
+    t15 = (uint32_t)(XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg1, (uintptr_t)(&l_6), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
     t16 = ((void *)(*out_ecx));
     t17 = (*out_edx);
     if (t15 == 1u)
@@ -187,7 +187,7 @@ L_1029ccbc:;
     *out_eax = (uintptr_t)(&l_5);
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t22 = (XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg1, (uintptr_t)(&l_5), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
+    t22 = (uint32_t)(XI_AT(-32) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg1, (uintptr_t)(&l_5), 1u, 1u, edi, edx, esi, out_eax, out_ecx, out_edx));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if (t22 == 1u)

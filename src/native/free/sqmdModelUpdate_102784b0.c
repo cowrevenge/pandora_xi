@@ -7,20 +7,9 @@
 #include "SqIOHooks_CallHook3C_102912f0.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 #include "SqmdModel_GetItemKind3_102798b0.h"
+#include "sqTimerNow_102750b0.h"
 #include "sqmdModelValidate_10277a70.h"
 
-/* not converted yet: sqTimerNow */
-#ifdef XI_JUDGE32
-#include "sqTimerNow_102750b0.h"
-#ifdef XI_STACK
-#define sqTimerNow(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqTimerNow)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define sqTimerNow(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqTimerNow)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t sqTimerNow(uint32_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqTimerNow(sp, ...) (sqTimerNow)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -37,15 +26,15 @@ void sqmdModelUpdate(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -59,7 +48,7 @@ void sqmdModelUpdate(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_1026e5b0_v100 *t1;
+    struct o_1026e5b0_v113 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -1459,7 +1448,7 @@ void sqmdModelUpdate(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t
         default:
             break;
     }
-    t1 = ((struct o_1026e5b0_v100 *)arg_0x4);
+    t1 = ((struct o_1026e5b0_v113 *)arg_0x4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     {
@@ -1509,7 +1498,7 @@ E_102784ea:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t8 = sqTimerNow(-16, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t8 = (XI_AT(-16) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t9 = (*out_ecx);
         t10 = (*out_edx);
@@ -1539,18 +1528,18 @@ E_102784ea:;
         ecx = t12;
         edx = t13;
     E_10278512:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t14 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t14 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t15 = (*out_ecx);
         t16 = (*out_edx);
         ecx = t15;
         edx = t16;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t14;
     E_1027851a:;
         if (((uint8_t)eax) != 0u)
@@ -1559,10 +1548,10 @@ E_102784ea:;
             if (((struct o_100013c0_t3 *)edi)->f_0 == 0x130001u)
             {
             E_10278529:;
-                *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+                *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
                 *out_edx = edx;
-                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-                t17 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+                t17 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
                 t18 = (*out_edx);
                 ecx = t17;
                 edx = t18;
@@ -1599,30 +1588,30 @@ E_102784ea:;
         ecx = t20;
         edx = t21;
     E_1027854a:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t22 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t22 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t23 = (*out_ecx);
         t24 = (*out_edx);
         ecx = t23;
         edx = t24;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t22;
     E_10278552:;
         if (((uint8_t)eax) != 0u)
         {
         E_10278559:;
-            if (((int32_t)(*((uintptr_t *)edi))) > 1376257)
+            if (((int32_t)((struct o_10005a40_v6146 *)edi)->f_0) > 1376257)
             {
-                eax = *((uintptr_t *)edi);
+                eax = ((struct o_10005a40_v6146 *)edi)->f_0;
                 goto L_10278588;
             }
-            eax = *((uintptr_t *)edi);
-            zf = *((uintptr_t *)edi) == 0x150001u;
+            eax = ((struct o_10005a40_v6146 *)edi)->f_0;
+            zf = ((struct o_10005a40_v6146 *)edi)->f_0 == 0x150001u;
         E_10278562:;
             if (zf)
             {
@@ -1641,10 +1630,10 @@ E_102784ea:;
         E_10278572:;
         L_10278596:;
         E_10278596:;
-            *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+            *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
             *out_edx = edx;
-            SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-            t25 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+            SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+            t25 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
             t26 = (*out_edx);
             ecx = t25;
             edx = t26;
@@ -1681,18 +1670,18 @@ E_102784ea:;
         ecx = t28;
         edx = t29;
     E_102785b7:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t30 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t30 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t31 = (*out_ecx);
         t32 = (*out_edx);
         ecx = t31;
         edx = t32;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t30;
     E_102785bf:;
         if (((uint8_t)eax) != 0u)
@@ -1704,10 +1693,10 @@ E_102784ea:;
                 if (((struct o_10071f80_v7 *)edi)->f_1c == 2u)
                 {
                 E_102785d4:;
-                    *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+                    *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
                     *out_edx = edx;
-                    SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-                    t33 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+                    SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+                    t33 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
                     t34 = (*out_edx);
                     ecx = t33;
                     edx = t34;
@@ -1724,12 +1713,12 @@ E_102784ea:;
         }
     L_102785e5:;
     E_102785e5:;
-        if (((int32_t)((struct o_10183da0_v1001 *)esi)->f_44) <= 0)
+        if (((int32_t)((struct o_100d2f40_1 *)esi)->f_44) <= 0)
         {
-            eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             goto L_1027861d;
         }
-        eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
         ebx = 0u;
     L_102785ee:;
     E_102785ee:;
@@ -1738,7 +1727,7 @@ E_102784ea:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t35 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_10183da0_v1001 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+            t35 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_100d2f40_1 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t36 = (*out_ecx);
         t37 = (*out_edx);
@@ -1746,18 +1735,18 @@ E_102784ea:;
         ecx = t36;
         edx = t37;
     E_102785f5:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t38 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t38 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t39 = (*out_ecx);
         t40 = (*out_edx);
         ecx = t39;
         edx = t40;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t38;
     E_102785fd:;
         if (((uint8_t)eax) != 0u)
@@ -1766,10 +1755,10 @@ E_102784ea:;
             if (((struct o_100013c0_t3 *)edi)->f_0 == 0x150001u)
             {
             E_1027860c:;
-                *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+                *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
                 *out_edx = edx;
-                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-                t41 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+                t41 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
                 t42 = (*out_edx);
                 ecx = t41;
                 edx = t42;
@@ -1777,19 +1766,19 @@ E_102784ea:;
             }
         }
     E_10278615:;
-        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_10183da0_v1001 *)esi)->f_44))
+        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_100d2f40_1 *)esi)->f_44))
         {
-            eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             ebx = (uint32_t)ebx + 1u;
             goto L_102785ee;
         }
-        eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
     L_1027861d:;
     E_1027861d:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t43 = sqTimerNow(-20, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t43 = (XI_AT(-20) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t44 = (*out_ecx);
         t45 = (*out_edx);
@@ -1802,7 +1791,7 @@ E_102784ea:;
         *out_eax = t46;
         {
             pnx_callee_eax = (*out_eax);
-            t47 = sqTimerNow(-20, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t47 = (XI_AT(-20) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t48 = (*out_ecx);
         t49 = (*out_edx);
@@ -1810,10 +1799,10 @@ E_102784ea:;
         ecx = t48;
         edx = t49;
     E_10278631:;
-        if (((int32_t)((struct o_102784b0_v917 *)esi)->f_58) <= 0)
+        if (((int32_t)((struct o_1002a3b0_v472 *)esi)->f_58) <= 0)
         {
             ebp = eax;
-            eax = ((struct o_102784b0_v917 *)esi)->f_58;
+            eax = ((struct o_1002a3b0_v472 *)esi)->f_58;
             goto L_10278675;
         }
         ebp = eax;
@@ -1843,10 +1832,10 @@ E_102784ea:;
             edx = t52;
         E_1027864e:;
             *out_ecx = ecx;
-            (XI_AT(-32) SqIOHooks_CallHook2C(0u, (*out_eax), (*out_edx), (uintptr_t)((struct o_100ae9e0_v5 *)eax), out_ecx, out_edx));
+            (XI_AT(-32) SqIOHooks_CallHook2C(0u, (*out_eax), (*out_edx), (uintptr_t)((struct o_10055300_v17 *)eax), out_ecx, out_edx));
             t53 = (*out_ecx);
             ecx = t53;
-            ebx = (uintptr_t)((struct o_100ae9e0_v5 *)eax);
+            ebx = (uintptr_t)((struct o_10055300_v17 *)eax);
         E_10278656:;
             if (((((uint32_t *)((struct o_102784b0_v922 *)esi)->f_54)[(int32_t)((uint32_t)edi)] >> 8u) & 0x10u) == 0u)
             {
@@ -1879,7 +1868,7 @@ E_102784ea:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t56 = sqTimerNow(-20, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t56 = (XI_AT(-20) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t57 = (*out_ecx);
         t58 = (*out_edx);
@@ -1891,7 +1880,7 @@ E_102784ea:;
         *out_eax = (uint32_t)eax - (uint32_t)ebp;
         {
             pnx_callee_eax = (*out_eax);
-            t59 = sqTimerNow(-20, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t59 = (XI_AT(-20) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t60 = (*out_ecx);
         t61 = (*out_edx);
@@ -1900,12 +1889,12 @@ E_102784ea:;
         edx = t61;
     E_10278686:;
         arg_0x4 = eax;
-        if (((int32_t)((struct o_10183da0_v1001 *)esi)->f_44) <= 0)
+        if (((int32_t)((struct o_100d2f40_1 *)esi)->f_44) <= 0)
         {
-            eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             goto L_102786c9;
         }
-        eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
         ebx = 0u;
     L_10278694:;
     E_10278694:;
@@ -1914,7 +1903,7 @@ E_102784ea:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t62 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_10183da0_v1001 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+            t62 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_100d2f40_1 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t63 = (*out_ecx);
         t64 = (*out_edx);
@@ -1922,18 +1911,18 @@ E_102784ea:;
         ecx = t63;
         edx = t64;
     E_1027869b:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t65 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t65 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t66 = (*out_ecx);
         t67 = (*out_edx);
         ecx = t66;
         edx = t67;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t65;
     E_102786a3:;
         if (((uint8_t)eax) != 0u)
@@ -1945,10 +1934,10 @@ E_102784ea:;
                 if (((struct o_10071f80_v7 *)edi)->f_1c != 2u)
                 {
                 E_102786b8:;
-                    *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+                    *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
                     *out_edx = edx;
-                    SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-                    t68 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+                    SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+                    t68 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
                     t69 = (*out_edx);
                     ecx = t68;
                     edx = t69;
@@ -1957,19 +1946,19 @@ E_102784ea:;
             }
         }
     E_102786c1:;
-        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_10183da0_v1001 *)esi)->f_44))
+        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_100d2f40_1 *)esi)->f_44))
         {
-            eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             ebx = (uint32_t)ebx + 1u;
             goto L_10278694;
         }
-        eax = ((struct o_10183da0_v1001 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
     L_102786c9:;
     E_102786c9:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t70 = sqTimerNow(-16, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t70 = (XI_AT(-16) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t71 = (*out_ecx);
         t72 = (*out_edx);
@@ -1982,7 +1971,7 @@ E_102784ea:;
         *out_eax = t73;
         {
             pnx_callee_eax = (*out_eax);
-            t74 = sqTimerNow(-16, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t74 = (XI_AT(-16) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t75 = (*out_ecx);
         t76 = (*out_edx);
@@ -1991,12 +1980,12 @@ E_102784ea:;
         edx = t76;
     E_102786dc:;
         arg_0x4 = eax;
-        if (((int32_t)((struct o_10025150_0 *)esi)->f_44) <= 0)
+        if (((int32_t)((struct o_100d2f40_1 *)esi)->f_44) <= 0)
         {
-            eax = ((struct o_10025150_0 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             goto L_10278718;
         }
-        eax = ((struct o_10025150_0 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
         ebx = 0u;
     L_102786e9:;
     E_102786e9:;
@@ -2005,7 +1994,7 @@ E_102784ea:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t77 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_10025150_0 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+            t77 = ((XI_AT(-24) SqmdModel_GetItemKind2((struct o_10279850_0 *)((struct o_100d2f40_1 *)esi), ebx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t78 = (*out_ecx);
         t79 = (*out_edx);
@@ -2013,18 +2002,18 @@ E_102784ea:;
         ecx = t78;
         edx = t79;
     E_102786f0:;
-        *out_eax = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        *out_eax = (uintptr_t)((struct o_10251220_v86 *)eax);
         *out_ecx = ecx;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t80 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_102505a0_v212 *)eax), &pnx_callee_eax), pnx_callee_eax);
+            t80 = (SqDebug_GetFlagByte14((struct o_102857f0_0 *)((struct o_10251220_v86 *)eax), &pnx_callee_eax), pnx_callee_eax);
         }
         t81 = (*out_ecx);
         t82 = (*out_edx);
         ecx = t81;
         edx = t82;
-        edi = (uintptr_t)((struct o_102505a0_v212 *)eax);
+        edi = (uintptr_t)((struct o_10251220_v86 *)eax);
         eax = t80;
     E_102786f8:;
         if (((uint8_t)eax) != 0u)
@@ -2033,10 +2022,10 @@ E_102784ea:;
             if (((struct o_100013c0_t3 *)edi)->f_0 == 0x1c0003u)
             {
             E_10278707:;
-                *out_ecx = (uintptr_t)((struct o_1026e5b0_v86 *)ecx);
+                *out_ecx = (uintptr_t)((struct o_1026e5b0_v97 *)ecx);
                 *out_edx = edx;
-                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v86 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx)));
-                t83 = (uintptr_t)((struct o_1026e5b0_v86 *)(*out_ecx));
+                SqDebug_InvokeCallback18((struct o_10285810_0 *)((struct o_1026e5b0_v97 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx)));
+                t83 = (uintptr_t)((struct o_1026e5b0_v97 *)(*out_ecx));
                 t84 = (*out_edx);
                 ecx = t83;
                 edx = t84;
@@ -2044,19 +2033,19 @@ E_102784ea:;
             }
         }
     E_10278710:;
-        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_10025150_0 *)esi)->f_44))
+        if (((int32_t)((uint32_t)ebx + 1u)) < ((int32_t)((struct o_100d2f40_1 *)esi)->f_44))
         {
-            eax = ((struct o_10025150_0 *)esi)->f_44;
+            eax = ((struct o_100d2f40_1 *)esi)->f_44;
             ebx = (uint32_t)ebx + 1u;
             goto L_102786e9;
         }
-        eax = ((struct o_10025150_0 *)esi)->f_44;
+        eax = ((struct o_100d2f40_1 *)esi)->f_44;
     L_10278718:;
     E_10278718:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t85 = sqTimerNow(-16, 0x0u, (uintptr_t)((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx);
+            t85 = (XI_AT(-16) sqTimerNow(0u, ((void *)ecx), edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
         }
         eax = t85;
     E_1027871d:;
@@ -2071,7 +2060,7 @@ E_1027872a:;
     return;
 L_10278574:;
 E_10278574:;
-    if (((struct o_1005e0e0_0 *)edi)->f_2c == 0xffffffffu)
+    if (((struct o_10005a40_v6471 *)edi)->f_2c == 0xffffffffu)
     {
         goto L_1027859f;
     }
@@ -2102,7 +2091,6 @@ E_1027858f:;
     return;
 }
 
-#undef sqTimerNow
 #undef sq_debug_printf
 #undef l_10
 #undef l_14

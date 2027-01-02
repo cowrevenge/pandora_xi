@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "Dbg_DrawOrientedBoxes_inner_step_10175780.h"
 
-void Dbg_DrawOrientedBoxes_inner_step(struct o_100d59a0_1 *arg1, uintptr_t arg2, struct o_1000d950_0 *arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Dbg_DrawOrientedBoxes_inner_step(struct o_1016c060_0 *arg1, uintptr_t arg2, struct o_1000d950_0 *arg3, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     struct o_100013c0_t3 l_98;
-    struct o_100013c0_t3 l_94;
+    struct o_10005a40_v6732 l_94;
     struct o_100013c0_t3 l_90;
-    struct o_100013c0_t3 l_8c;
+    struct o_10005a40_v6732 l_8c;
     uint32_t l_88;
     struct o_100013c0_t3 l_84;
     float l_80;
@@ -26,7 +26,7 @@ void Dbg_DrawOrientedBoxes_inner_step(struct o_100d59a0_1 *arg1, uintptr_t arg2,
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
-    struct o_10034c70_t32 l_40;
+    struct o_10111f10_t3 l_40;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
@@ -51,23 +51,23 @@ void Dbg_DrawOrientedBoxes_inner_step(struct o_100d59a0_1 *arg1, uintptr_t arg2,
     uint32_t loc_84;
     uint32_t loc_88;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
     uint32_t t2;
-    uint32_t t20;
+    uintptr_t t20;
     uint32_t t3;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     double x0;
     l_8c.f_0 = in_ebx;
     l_90.f_0 = in_ebp;
@@ -75,7 +75,7 @@ void Dbg_DrawOrientedBoxes_inner_step(struct o_100d59a0_1 *arg1, uintptr_t arg2,
     l_94.f_0 = in_esi;
     l_98.f_0 = in_edi;
     l_40.f_0 = 0x3f800000u;
-    ((struct o_100013c0_t3 *)&l_40.p_4)->f_0 = 0u;
+    ((struct o_100013c0_t3 *)&l_40.f_4)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_8)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_c)->f_0 = 0u;
     l_30.f_0 = 0u;
@@ -106,7 +106,7 @@ L_1017584d:;
     d4 = (double)g_103295d8;
     *(uint32_t *)&(*((float *)esi)) = 0u;
     eax = (uintptr_t)((struct o_100283c0_v7 *)edi);
-    ecx = (uintptr_t)((struct o_10001e70_v187 *)ebx);
+    ecx = (uintptr_t)((struct o_10001520_v178 *)ebx);
     edx = 4u;
     x0 = d4;
 L_10175862:;
@@ -174,4 +174,4 @@ L_1017583e:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Dbg_DrawOrientedBoxes_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Dbg_DrawOrientedBoxes_inner_step((struct o_100d59a0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10))
+#define Dbg_DrawOrientedBoxes_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Dbg_DrawOrientedBoxes_inner_step((struct o_1016c060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a8), (a9), (a10))

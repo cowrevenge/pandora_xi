@@ -4,7 +4,7 @@
 
 void FsTextInput_get_wordCompletionOn(struct o_101b5c40_3 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_8c81) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_8c81_1) & 0xffu))));
     return;
 }
 

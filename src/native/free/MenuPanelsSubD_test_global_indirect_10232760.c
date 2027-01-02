@@ -4,7 +4,7 @@
 
 void MenuPanelsSubD_test_global_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(0x1d < (uint32_t)g_10668edc)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(0x1d < (uint32_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_264)))) & 0xffu));
     return;
 }
 

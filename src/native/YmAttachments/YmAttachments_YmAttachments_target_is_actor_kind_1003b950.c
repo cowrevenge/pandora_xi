@@ -21,7 +21,7 @@ void YmAttachments_YmAttachments_target_is_actor_kind(uintptr_t *out_eax, uintpt
     uintptr_t t2;
     uintptr_t t3;
     *out_edx = in_edx;
-    t1 = (uintptr_t)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
+    t1 = (XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

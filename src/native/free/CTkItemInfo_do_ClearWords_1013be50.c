@@ -18,15 +18,15 @@ void CTkItemInfo_do_ClearWords(struct o_1013be50_0 *param_1, uintptr_t param_2, 
     uintptr_t t2;
     uintptr_t t3;
     *out_edx = param_2;
-    t1 = NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
     param_1->f_e = (uint16_t)0xffffu;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1u;
-    param_1->f_14 = 0;
-    param_1->f_18 = 0;
+    param_1->f_14 = 0u;
+    param_1->f_18 = 0u;
     param_1->f_34e = (uint16_t)0u;
     param_1->f_350 = (uint16_t)0u;
     param_1->f_352 = (uint16_t)0u;
@@ -36,7 +36,7 @@ void CTkItemInfo_do_ClearWords(struct o_1013be50_0 *param_1, uintptr_t param_2, 
     param_1->f_381 = (uint8_t)0u;
     param_1->f_382 = (uint8_t)0u;
     param_1->f_3a7 = (uint8_t)0u;
-    param_1->f_0 = (struct o_10055780_v86 *)c_10333ec0;
+    param_1->f_0 = (struct o_1002dc10_v2383 *)c_10333ec0;
     *out_edx = edx;
     (CTkItemInfo_fn_1013bf40((struct o_1013bf40_0 *)param_1, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t3 = (*out_edx);

@@ -1,16 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10323bce.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10323bce */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "free_isatty_10323bce_10323bce.h"
 
-void free_isatty_10323bce(uint32_t param_1, uint32_t *out_eax)
+void free_isatty_10323bce(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_1 < (XI_GLOBAL(uint32_t, 0x109f83e0u))) {
-        *out_eax = (uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + 4u * (uint32_t)((int)param_1 >> 5))) + 4 + (param_1 & 0x1f) * 0x24)) & 0x40); return;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    if ((uint32_t)param_1 < (uint32_t)g_109f83e0)
+    {
+        goto L_10323bdd;
+    }
+    {
+        *out_eax = 0u;
+        return;
+    }
+L_10323bdd:;
+    {
+        *out_eax = (*(struct o_n22899 **)(r_109f82e0 + ((int32_t)((uint32_t)(((int32_t)param_1) >> 5u))) * XI_BY(4, 8)))->a_0[(int32_t)((uint32_t)param_1 & 0x1fu)].a_0[0].f_4_1 & 0x40u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_isatty_10323bce(a0, a1) free_isatty_10323bce((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

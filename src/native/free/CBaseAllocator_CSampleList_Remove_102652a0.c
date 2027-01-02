@@ -32,7 +32,7 @@ L_102652ad:;
     return eax;
 L_102652bf:;
     t1 = arg1->f_1c;
-    ((struct o_10002780_0 *)edx)->f_0 = t1;
+    *((uintptr_t *)edx) = t1;
     arg1->f_1c = 0u;
     self->f_4 = (uint32_t)(self->f_4 - 1u);
     eax = t1;

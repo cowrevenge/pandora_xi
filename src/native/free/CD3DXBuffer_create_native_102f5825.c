@@ -3,7 +3,7 @@
 #include "CD3DXBuffer_create_native_102f5825.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uintptr_t CD3DXBuffer_create_native(uint32_t pnx_entry, void *self, uint32_t arg1, struct o_10010020_4 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, struct o_10022270_0 **machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CD3DXBuffer_create_native(uint32_t pnx_entry, void *self, uint32_t arg1, struct o_10005a40_v6732 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, struct o_10261bd0_v27 **machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,9 +21,9 @@ uintptr_t CD3DXBuffer_create_native(uint32_t pnx_entry, void *self, uint32_t arg
     uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    struct o_10022270_0 **t3;
+    struct o_10261bd0_v27 **t3;
     uint32_t t4;
-    struct o_10022270_0 *t5;
+    struct o_10261bd0_v27 *t5;
     uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
@@ -171,21 +171,21 @@ E_102f582e:;
     E_102f5833:;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = (struct o_10022270_0 **)((struct o_10022270_0 **)(XI_CALL_AT(-8, (uintptr_t)c_102f57ee, 0x2u, (uintptr_t)0u, (uintptr_t)eax, (uintptr_t)0u, 0u)));
+        t3 = (struct o_10261bd0_v27 **)XI_CALL_AT(-8, (uintptr_t)c_102f57ee, 0x2u, (uintptr_t)0u, (uintptr_t)eax, (uintptr_t)0u, 0u);
         t4 = (uint32_t)(*out_edx);
         eax = (uintptr_t)t3;
         edx = t4;
     E_102f583a:;
-        esi = (uintptr_t)((struct o_10022270_0 **)eax);
+        esi = (uintptr_t)((struct o_10261bd0_v27 **)eax);
     }
 E_102f5840:;
     if (esi != 0)
     {
     E_102f584b:;
-        *out_eax = (uintptr_t)(*((struct o_10022270_0 **)esi));
+        *out_eax = (uintptr_t)(*((struct o_10261bd0_v27 **)esi));
         *out_edx = edx;
-        t5 = *((struct o_10022270_0 **)esi);
-        t6 = XI_CALL_AT(-8, (uintptr_t)t5->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10022270_0 **)esi), (uintptr_t)0u, 1u, (uintptr_t)arg1);
+        t5 = *((struct o_10261bd0_v27 **)esi);
+        t6 = XI_CALL_AT(-8, (uintptr_t)t5->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10261bd0_v27 **)esi), (uintptr_t)0u, 1u, (uintptr_t)arg1);
         t7 = (uint32_t)(*out_edx);
         eax = t6;
         edx = t7;
@@ -212,7 +212,7 @@ E_102f5864:;
     {
     E_102f5868:;
         *out_edx = edx;
-        XI_CALL_AT(-8, (uintptr_t)(*((struct o_10022270_0 **)esi))->f_14, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10022270_0 **)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*((struct o_10261bd0_v27 **)esi))->f_14, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10261bd0_v27 **)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t8 = (uint32_t)(*out_edx);
         edx = t8;
     }
@@ -227,4 +227,4 @@ E_102f5871:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXBuffer_create_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXBuffer_create_native(((a0) == 0x102f582eu ? 1u : (a0) == 0x102f5833u ? 2u : (a0) == 0x102f583au ? 3u : (a0) == 0x102f583eu ? 4u : (a0) == 0x102f5840u ? 5u : (a0) == 0x102f5844u ? 6u : (a0) == 0x102f584bu ? 7u : (a0) == 0x102f5856u ? 8u : (a0) == 0x102f585cu ? 9u : (a0) == 0x102f5864u ? 10u : (a0) == 0x102f5868u ? 11u : (a0) == 0x102f5871u ? 12u : 0u), (void *)(uintptr_t)(a1), (a2), (struct o_10010020_4 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (struct o_10022270_0 **)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define CD3DXBuffer_create_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a9) CD3DXBuffer_create_native(((a0) == 0x102f582eu ? 1u : (a0) == 0x102f5833u ? 2u : (a0) == 0x102f583au ? 3u : (a0) == 0x102f583eu ? 4u : (a0) == 0x102f5840u ? 5u : (a0) == 0x102f5844u ? 6u : (a0) == 0x102f584bu ? 7u : (a0) == 0x102f5856u ? 8u : (a0) == 0x102f585cu ? 9u : (a0) == 0x102f5864u ? 10u : (a0) == 0x102f5868u ? 11u : (a0) == 0x102f5871u ? 12u : 0u), (void *)(uintptr_t)(a1), (a2), (struct o_10005a40_v6732 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (struct o_10261bd0_v27 **)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

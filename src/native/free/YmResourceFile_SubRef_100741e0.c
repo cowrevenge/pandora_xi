@@ -22,7 +22,7 @@ uintptr_t YmResourceFile_SubRef(struct o_1002a830_0 *self, uintptr_t arg1, uintp
     }
     else
     {
-        ecx = *((uintptr_t *)arg1);
+        ecx = ((struct o_1003de40_v37 *)arg1)->a_0[0].f_0_4;
     }
     if (ecx < (uintptr_t)(&self->p_8))
     {
@@ -35,7 +35,7 @@ uintptr_t YmResourceFile_SubRef(struct o_1002a830_0 *self, uintptr_t arg1, uintp
     }
     else
     {
-        eax = *((uintptr_t *)arg1);
+        eax = ((struct o_1003de40_v37 *)arg1)->a_0[0].f_0_4;
     }
     if (eax <= (uintptr_t)(&self->p_40004))
     {

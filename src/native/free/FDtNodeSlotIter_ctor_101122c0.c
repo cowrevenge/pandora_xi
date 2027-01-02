@@ -13,7 +13,7 @@ uintptr_t FDtNodeSlotIter_ctor(struct o_101122c0_0 *self, uint32_t arg4, struct 
     self->f_4 = (uint8_t)((uint8_t)arg4);
     self->f_5 = (uint8_t)((uint8_t)arg3);
     self->f_8 = (uintptr_t)c_10332f3c;
-    self->f_c = (uintptr_t)(&arg1->a_8[7]);
+    self->f_c = (uintptr_t)(&arg1->f_24);
     if (((uint8_t)arg4) == 0u)
     {
         goto L_10112300;

@@ -4,7 +4,7 @@
 
 void CXiControlActor_IsParallelMove_Set(struct o_100a46a0_0 *param_1, uint32_t param_2)
 {
-    param_1->f_fb_1 = (uint8_t)param_2;
+    param_1->f_fb = (uint8_t)param_2;
     return;
 }
 

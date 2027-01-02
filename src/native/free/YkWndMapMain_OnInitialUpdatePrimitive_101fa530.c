@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fa530.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fa530 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndMapMain_OnInitialUpdatePrimitive_101fa530.h"
 #include "OnDrawCalc_fn_101ee440_101ee440.h"
 
-uint32_t YkWndMapMain_OnInitialUpdatePrimitive(uint32_t edx_after_call, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkWndMapMain_OnInitialUpdatePrimitive(uint32_t edx_after_call, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    uint32_t in0_ecx = (*out_ecx);
-    uint32_t self = in0_ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
+    uint32_t pnx_callee_top = 0u;
+    struct x_OnDrawCalc *in0_ecx = ((struct x_OnDrawCalc *)(*out_ecx));
+    struct x_OnDrawCalc *self = in0_ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
     *out_edx = edx_after_call;
-    OnDrawCalc_fn_101ee440(XI_CAST(struct OnDrawCalc *, self), (pnx_sp0_src - 0x4u), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    (XI_AT(-4) OnDrawCalc_fn_101ee440((struct o_101ee440_0 *)self, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
     t1 = (*out_edx);
     edx = t1;
-    t2 = (XI_GLOBAL(uint32_t, 0x10663894u));
-    xi_st8(XI_PTR(unsigned char *, t2 + 0x66u), (uint8_t)(0u));
-    XI_GLOBAL(uint8_t, 0x106218e5u) = (uint8_t)(1u);
+    t2 = g_10663894;
+    ((struct o_101f8950_v35 *)t2)->f_66 = (uint8_t)0u;
+    *(uint8_t *)(r_10621838 + XI_BY(0xad, 0x135)) = (uint8_t)1u;
     *out_edx = edx;
     return t2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_OnInitialUpdatePrimitive(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a1) YkWndMapMain_OnInitialUpdatePrimitive((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

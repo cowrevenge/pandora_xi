@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d56a0 */
 #define XI_TYPED
 #include "YkMyroom_YkMyroom_PlaySE_101d56a0.h"
+#include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SqsSePlay_10072290.h"
 
-/* not converted yet: SoundVolume_SetVolumeScalar */
-#ifdef XI_JUDGE32
-#include "SoundVolume_SetVolumeScalar_10036f00.h"
-#ifdef XI_STACK
-#define SoundVolume_SetVolumeScalar(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SoundVolume_SetVolumeScalar)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define SoundVolume_SetVolumeScalar(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SoundVolume_SetVolumeScalar)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t SoundVolume_SetVolumeScalar(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define SoundVolume_SetVolumeScalar(sp, ...) (SoundVolume_SetVolumeScalar)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -26,24 +15,24 @@ void YkMyroom_YkMyroom_PlaySE(struct o_101d56a0_0 *self, uintptr_t arg1, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n18215 *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_n22194 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_100380f0_v44 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(void ***)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_n18215 l_c;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_n22194 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
-    struct o_100380f0_v44 a_4;
-    a_4.f_0 = (void **)arg1;
+    void **arg_at_4;
+    arg_at_4 = (void **)arg1;
 #endif
     uintptr_t reg_ebp = 0u;
     uintptr_t reg_ebx = 0u;
@@ -56,7 +45,7 @@ void YkMyroom_YkMyroom_PlaySE(struct o_101d56a0_0 *self, uintptr_t arg1, uintptr
     void *esi;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_100380f0_v44 *t3;
+    void ***t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t7;
@@ -68,16 +57,16 @@ void YkMyroom_YkMyroom_PlaySE(struct o_101d56a0_0 *self, uintptr_t arg1, uintptr
     t1 = l_c.a_0_4[(int32_t)((uint32_t)arg1)];
     l_14.f_0 = t1;
     l_18.f_0 = 0x3du;
-    l_1c.f_0 = (uintptr_t)(&a_4);
+    l_1c.f_0 = (uintptr_t)(&arg_at_4);
     *out_eax = t1;
-    *out_edx = (uintptr_t)(&a_4);
+    *out_edx = (uintptr_t)(&arg_at_4);
     t2 = self->f_8->f_0;
-    t3 = ((struct o_100380f0_v44 *)(XI_AT(-32) SqsSePlay((void *)t2, (struct x_XiDateTime *)(&a_4), 0x3du, t1, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx)));
+    t3 = ((void ***)(XI_AT(-32) SqsSePlay((void *)t2, (struct x_XiDateTime *)(&arg_at_4), 0x3du, t1, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    if (t3->f_0 != 0)
+    if ((*t3) != 0)
     {
-        eax = t3->f_0;
+        eax = *t3;
         ecx = t4;
         edx = t5;
         if ((*eax) != 0)
@@ -90,15 +79,14 @@ void YkMyroom_YkMyroom_PlaySE(struct o_101d56a0_0 *self, uintptr_t arg1, uintptr
             t8 = (uint32_t)(*out_edx);
             l_14.f_0 = t7;
             l_18.f_0 = 0x40u;
-            SoundVolume_SetVolumeScalar(-28, (uintptr_t)esi, t7, 0x40u, out_edx);
+            (XI_AT(-28) SoundVolume_SetVolumeScalar(esi, t7, 0x40u, out_edx));
         }
     }
     return;
 }
 
-#undef SoundVolume_SetVolumeScalar
 #undef free_ftol_10311c6c
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

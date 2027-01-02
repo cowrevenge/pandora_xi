@@ -2,8 +2,9 @@
 #define XI_TYPED
 #include "XiSkeletonActor_IsAdjustDir_100d5490.h"
 
-void XiSkeletonActor_IsAdjustDir(struct o_100d5490_0 *self, uint32_t arg1)
+uint32_t XiSkeletonActor_IsAdjustDir(struct o_100d5490_0 *self, uint32_t arg1)
 {
+    uint32_t in_eax = 0u;
     uint32_t eax;
     uint32_t t1;
     if (((uint8_t)arg1) != 1u)
@@ -12,17 +13,26 @@ void XiSkeletonActor_IsAdjustDir(struct o_100d5490_0 *self, uint32_t arg1)
     }
     t1 = self->f_86c + 1u;
     self->f_86c = t1;
-    return;
+    return t1;
 L_100d54a8:;
-    if (((uint8_t)arg1) == 0u)
+    if (((uint8_t)arg1) != 0u)
     {
-        if (((int32_t)self->f_86c) > 0)
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
+    }
+    else
+    {
+        if (((int32_t)self->f_86c) <= 0)
+        {
+            eax = self->f_86c;
+        }
+        else
         {
             eax = self->f_86c;
             self->f_86c = (uint32_t)(eax - 1u);
+            eax = eax - 1u;
         }
     }
-    return;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

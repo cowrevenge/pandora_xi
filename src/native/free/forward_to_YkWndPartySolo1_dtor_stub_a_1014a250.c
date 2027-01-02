@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a250.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014a250 */
+#define XI_TYPED
 #include "forward_to_YkWndPartySolo1_dtor_stub_a_1014a250.h"
 #include "YkWndPartySolo1_dtor_101f6870.h"
 
-uint32_t forward_to_YkWndPartySolo1_dtor_stub_a(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t forward_to_YkWndPartySolo1_dtor_stub_a(struct o_1014a250_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10334ab8u);
-;
-      return (uint32_t)((YkWndPartySolo1_dtor(XI_CAST(uint32_t *, (*out_ecx)), (*out_edx), 0u, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax));
-      return 0u;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t reg_eax = (uint32_t)in_eax;
+    uint32_t reg_edi = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uintptr_t in_edx = in0_edx;
+    param_1->f_0 = (uintptr_t)c_10334ab8;
+    reg_eax = ((XI_AT(0) YkWndPartySolo1_dtor_101f6870(in_eax, (struct o_101f6870_1 *)param_1, in_edx, reg_esi, reg_edi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_edi)), (uint32_t)pnx_callee_eax);
+    return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define forward_to_YkWndPartySolo1_dtor_stub_a(a0, a1, a2, a3, a4) (XI_SP(a2) forward_to_YkWndPartySolo1_dtor_stub_a((struct o_1014a250_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

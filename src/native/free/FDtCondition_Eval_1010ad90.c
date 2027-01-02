@@ -2,43 +2,26 @@
 #define XI_TYPED
 #include "FDtCondition_Eval_1010ad90.h"
 #include "FDtCondition_Eval_shared_step_101095d0.h"
+#include "GNString__shareData_10109260.h"
+#include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "fn_103128b2_103128b2.h"
 
-/* not converted yet: GNString_fn_10109110 */
-#ifdef XI_JUDGE32
-#include "GNString_fn_10109110_10109110.h"
-#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: GNString__shareData */
-#ifdef XI_JUDGE32
-#include "GNString__shareData_10109260.h"
-#ifdef XI_STACK
-#define GNString__shareData(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(GNString__shareData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define GNString__shareData(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(GNString__shareData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t GNString__shareData(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString__shareData(sp, ...) (GNString__shareData)(__VA_ARGS__)
-#endif
-uintptr_t FDtCondition_Eval(struct o_1010ad90_0 *self, struct o_1010ad90_1 *arg1, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FDtCondition_Eval(struct o_1010ad90_0 *self, struct o_1010ad90_1 *arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_101091b0_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_101095d0_3 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_100013c0_t3 l_14;
-    struct o_100013c0_t3 l_10;
-    struct o_100013c0_t3 l_c;
-    struct o_101091b0_4 l_8;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_101095d0_3 l_8;
 #endif
     uintptr_t eax;
     uint32_t ebx;
@@ -84,7 +67,7 @@ uintptr_t FDtCondition_Eval(struct o_1010ad90_0 *self, struct o_1010ad90_1 *arg1
     if (((uint32_t)eax) != 1u)
     {
         eax = ((uint32_t)eax) - 1u;
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
         goto L_1010af7e;
     }
     if (self->f_24 == 0)
@@ -122,12 +105,12 @@ L_1010adc4:;
             goto L_1010adf2;
         }
         eax = (uintptr_t)arg1->f_4;
-        if (((struct o_1000be50_v51 *)eax)->f_4 == 0u)
+        if (((struct o_1000d400_0 *)eax)->f_4 == 0u)
         {
-            ecx = ((struct o_1000be50_v51 *)eax)->f_4;
+            ecx = ((struct o_1000d400_0 *)eax)->f_4;
             goto L_1010adf2;
         }
-        ecx = ((struct o_1000be50_v51 *)eax)->f_4;
+        ecx = ((struct o_1000d400_0 *)eax)->f_4;
         l_18.f_0 = ecx;
         *out_eax = ecx;
         t4 = ((XI_AT(-28) fn_103128b2(ecx, out_ecx)), 0u);
@@ -136,7 +119,7 @@ L_1010adc4:;
 L_1010ae04:;
     if (self->f_1c > 5u)
     {
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
         goto L_1010af7e;
     }
     edi = self->f_1c;
@@ -210,14 +193,14 @@ L_1010ae77:;
         edx = t7;
         l_18.f_0 = (uintptr_t)arg1;
         *out_edx = edx;
-        GNString__shareData(-28, (uintptr_t)(&l_8), (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx);
+        (XI_AT(-28) GNString__shareData((uintptr_t)(&l_8), (uintptr_t)arg1, edx, out_eax, out_ecx, out_edx));
         t8 = (*out_edx);
         edx = t8;
     }
     if (self->f_1c > 5u)
     {
         eax = self->f_1c;
-        ebx = in_ebx & 0xffffff00u;
+        ebx = (uint32_t)in_ebx & 0xffffff00u;
         goto L_1010af75;
     }
     eax = self->f_1c;
@@ -241,7 +224,7 @@ L_1010ae77:;
     return 0;
 L_1010aea5:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = edx;
     t24 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t25 = (*out_edx);
@@ -252,7 +235,7 @@ L_1010aea5:;
     return ((uint32_t)t26 & 0xffffff00u) | (t24 == 0);
 L_1010aecb:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = edx;
     t21 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t22 = (*out_edx);
@@ -263,7 +246,7 @@ L_1010aecb:;
     return ((uint32_t)t23 & 0xffffff00u) | (t21 != 0);
 L_1010aef1:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = (uintptr_t)(&l_8);
     t18 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t19 = (*out_edx);
@@ -274,7 +257,7 @@ L_1010aef1:;
     return ((uint32_t)t20 & 0xffffff00u) | (((int32_t)t18) > 0);
 L_1010af17:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = edx;
     t15 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t16 = (*out_edx);
@@ -285,7 +268,7 @@ L_1010af17:;
     return ((uint32_t)t17 & 0xffffff00u) | (((int32_t)t15) >= 0);
 L_1010af3d:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = edx;
     t12 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t13 = (*out_edx);
@@ -296,13 +279,13 @@ L_1010af3d:;
     return ((uint32_t)t14 & 0xffffff00u) | (((int32_t)t12) < 0);
 L_1010af63:;
     l_18.f_0 = (uintptr_t)(&l_8);
-    *out_ebx = in_ebx & 0xffffff00u;
+    *out_ebx = (uint32_t)in_ebx & 0xffffff00u;
     *out_edx = (uintptr_t)(&l_8);
     t10 = FDtCondition_Eval_shared_step((struct o_10109570_0 *)(&self->a_20[0]), (uintptr_t)(&l_8), (uintptr_t)(&l_8));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
-    ebx = (in_ebx & 0xffffff00u) | (((int32_t)t10) <= 0);
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | (((int32_t)t10) <= 0);
 L_1010af75:;
     *out_eax = eax;
     t27 = (XI_AT(-24) NetCellFont_Release((struct o_101090a0_0 *)(&l_8), edx, out_eax, out_ecx, out_edx));
@@ -313,8 +296,6 @@ L_1010af7e:;
     return eax;
 }
 
-#undef GNString_fn_10109110
-#undef GNString__shareData
 #undef l_10
 #undef l_14
 #undef l_18
@@ -322,4 +303,4 @@ L_1010af7e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtCondition_Eval(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) FDtCondition_Eval((struct o_1010ad90_0 *)(uintptr_t)(a0), (struct o_1010ad90_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define FDtCondition_Eval(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) FDtCondition_Eval((struct o_1010ad90_0 *)(uintptr_t)(a0), (struct o_1010ad90_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

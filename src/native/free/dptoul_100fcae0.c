@@ -34,12 +34,12 @@ void dptoul(void *self, struct o_100fcae0_1 *arg1, uint32_t in_edx, uintptr_t *o
         t6 = (uint32_t)(*out_edx);
         t7 = arg1->f_10;
         *out_ecx = t7;
-        (dptoul_inner_step_a((struct o_1000be50_v51 *)arg1, t7, 0xbb8u), 0u);
+        (dptoul_inner_step_a((struct o_1000d400_0 *)arg1, t7, 0xbb8u), 0u);
         t8 = (uint32_t)(*out_ecx);
         arg1->f_c = 0u;
         arg1->f_10 = 0u;
         t9 = ((struct o_10014220_v6 *)g_104dfd98)->f_4190;
-        (dptoul_inner_step((struct o_10038e10_v580 *)arg1, t9, 0xbb8u, out_eax, out_ecx), 0u);
+        (dptoul_inner_step((struct o_10004a80_1 *)arg1, t9, 0xbb8u, out_eax, out_ecx), 0u);
     }
     return;
 }

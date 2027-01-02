@@ -4,68 +4,46 @@
 #include "free_CopyMan_103235fc_103235fc.h"
 #include "free_FillZeroMan_10323617_10323617.h"
 #include "free_IsZeroMan_10323623_10323623.h"
-
-/* not converted yet: free_RoundMan_10323570 */
-#ifdef XI_JUDGE32
 #include "free_RoundMan_10323570_10323570.h"
-#ifdef XI_STACK
-#define free_RoundMan_10323570(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(free_RoundMan_10323570)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5)))
-#else
-#define free_RoundMan_10323570(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(free_RoundMan_10323570)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t free_RoundMan_10323570(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define free_RoundMan_10323570(sp, ...) (free_RoundMan_10323570)(__VA_ARGS__)
-#endif
-/* not converted yet: free_ShrMan_1032363e */
-#ifdef XI_JUDGE32
 #include "free_ShrMan_1032363e_1032363e.h"
-#ifdef XI_STACK
-#define free_ShrMan_1032363e(sp, a0, a2) (free_ShrMan_1032363e)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2))
-#else
-#define free_ShrMan_1032363e(sp, a0, a2) (free_ShrMan_1032363e)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2))
-#endif
-#else
-extern void free_ShrMan_1032363e(uintptr_t, uintptr_t);
-#define free_ShrMan_1032363e(sp, ...) (free_ShrMan_1032363e)(__VA_ARGS__)
-#endif
-uint32_t free_ld12cvt_103236cb(struct o_1000da80_t3 *arg2, struct o_103236cb_1 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t free_ld12cvt_103236cb(struct o_100033c0_v18 *arg2, struct o_103236cb_1 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-28)))
 #define l_10 (*(struct o_100055a0_v3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct x_YmMcb l_1c;
     struct o_100055a0_v3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
@@ -189,7 +167,7 @@ L_10323738:;
     {
         l_30.f_0 = (uintptr_t)(&l_1c);
         l_2c.f_0 = (uintptr_t)(&l_10);
-        t11 = ((uint32_t)free_RoundMan_10323570(-60, (uintptr_t)(&l_10), t10, (*out_eax), (*out_ebp), t10));
+        t11 = free_RoundMan_10323570((uintptr_t)(&l_10), t10, (*out_eax), (*out_ebp), t10);
     }
     t12 = (*out_edx);
     if (t11 == 0u)
@@ -233,7 +211,7 @@ L_10323771:;
     {
         l_30.f_0 = (uintptr_t)(&l_10);
         l_2c.f_0 = (uintptr_t)(&l_1c);
-        free_ShrMan_1032363e(-60, (uintptr_t)(&l_10), eax - ebx);
+        free_ShrMan_1032363e((struct o_10109000_v5 *)(&l_10), eax - ebx);
     }
     t16 = (uint32_t)(*out_ecx);
     t17 = (*out_edx);
@@ -244,7 +222,7 @@ L_10323771:;
     {
         l_38.f_0 = (uintptr_t)(&l_10);
         l_34.f_0 = l_34.f_0;
-        ((uint32_t)free_RoundMan_10323570(-68, (uintptr_t)(&l_10), t18, (*out_eax), (*out_ebp), t18));
+        free_RoundMan_10323570((uintptr_t)(&l_10), t18, (*out_eax), (*out_ebp), t18);
     }
     t19 = (uint32_t)(*out_ecx);
     t20 = (*out_edx);
@@ -255,7 +233,7 @@ L_10323771:;
     {
         l_40.f_0 = (uintptr_t)(&l_10);
         l_3c.f_0 = l_3c.f_0;
-        free_ShrMan_1032363e(-76, (uintptr_t)(&l_10), t21);
+        free_ShrMan_1032363e((struct o_10109000_v5 *)(&l_10), t21);
     }
     goto L_103237ad;
 L_103237b4:;
@@ -277,7 +255,7 @@ L_103237b4:;
     {
         l_2c.f_0 = (uintptr_t)(&l_10);
         l_28.f_0 = l_28.f_0;
-        free_ShrMan_1032363e(-56, (uintptr_t)(&l_10), t24);
+        free_ShrMan_1032363e((struct o_10109000_v5 *)(&l_10), t24);
     }
     l_2c.f_0 = 1u;
     esi = arg3->f_0 + arg3->f_14;
@@ -293,7 +271,7 @@ L_103237e0:;
     {
         l_28.f_0 = l_28.f_0;
         l_24.f_0 = l_24.f_0;
-        free_ShrMan_1032363e(-52, (uintptr_t)(&l_10), t25);
+        free_ShrMan_1032363e((struct o_10109000_v5 *)(&l_10), t25);
     }
     esi = ebx + t26;
 L_103237f7:;
@@ -302,8 +280,6 @@ L_103237f7:;
     return 0u;
 }
 
-#undef free_RoundMan_10323570
-#undef free_ShrMan_1032363e
 #undef l_10
 #undef l_1c
 #undef l_20
@@ -322,4 +298,4 @@ L_103237f7:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_ld12cvt_103236cb(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a7) free_ld12cvt_103236cb((struct o_1000da80_t3 *)(uintptr_t)(a0), (struct o_103236cb_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define free_ld12cvt_103236cb(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a7) free_ld12cvt_103236cb((struct o_100033c0_v18 *)(uintptr_t)(a0), (struct o_103236cb_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

@@ -1,39 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c1b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c1b0 */
+#define XI_TYPED
 #include "XiDateTime_GetCurrentDate_1018c1b0.h"
 #include "XiDateTime_GetTotalDays_1018bd30.h"
 #include "XiDateTime_XiDateTime_split_game_time_1018bfa0.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_GetCurrentDate(unsigned char *self, uint32_t *out_ptr, uint32_t pnx_sp0_src)
+void XiDateTime_GetCurrentDate_1018c1b0(uintptr_t self, uint32_t in_edx, struct o_10005a40_v6732 *arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t reg_eax = 0u;
-    uint32_t reg_edx = 0u;
-    uint32_t in_edx = 0u;
-    uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_8;
+    struct o_10004ed0_0 l_4;
+#endif
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
-    reg_edx = in_edx;
-    t1 = XiDateTime_ctor_v(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    t2 = reg_edx;
+    uintptr_t t5;
+    l_4.f_0 = self;
+    *out_edx = in_edx;
+    t1 = XiDateTime_ctor_v((struct o_100013c0_t3 *)(&l_4));
+    t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
-    reg_eax = eax;
-    reg_edx = edx;
-    t3 = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, 0x1065cb1cu));
-    t4 = reg_edx;
+    *out_eax = eax;
+    *out_edx = edx;
+    t3 = XiDateTime_GetTotalDays(&g_1065cb1c);
+    t4 = (uint32_t)(*out_edx);
     eax = t3;
     edx = t4;
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
-    XiDateTime_XiDateTime_split_game_time(XI_CAST(struct XiDateTime *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), eax, (pnx_sp0_src - 0xcu));
-    t5 = xi_ld32(pnx_sp0 + (-4));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(out_ptr)), (uint32_t)(t5));
+    l_8.f_0 = (uint32_t)eax;
+    XiDateTime_XiDateTime_split_game_time((uintptr_t *)(&l_4), eax);
+    t5 = l_4.f_0;
+    arg_0x4->f_0 = t5;
     return;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDateTime_GetCurrentDate_1018c1b0(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiDateTime_GetCurrentDate_1018c1b0((uintptr_t)(uintptr_t)(a0), (a1), (struct o_10005a40_v6732 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

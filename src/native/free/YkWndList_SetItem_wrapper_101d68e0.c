@@ -7,24 +7,25 @@
 void YkWndList_SetItem_wrapper(struct o_101d68e0_0 *self, uintptr_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     struct o_1005e4e0_0 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_101d68e0_v6 *t5;
+    uintptr_t t5;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_74, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_74, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     *out_esi = (uintptr_t)self;
-    t4 = (XI_AT(-16) YkWndList_SetItem((struct o_101f7020_0 *)self, 0u, 0u, 1u, t3, 0u, out_eax, &pnx_callee_ecx, out_edx));
-    t5 = ((struct o_101d68e0_v6 *)(*out_edx));
+    t4 = (XI_AT(-20) YkWndList_SetItem((struct o_101f7020_0 *)self, 0u, 0u, 1u, t3, (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx));
+    t5 = (*out_edx);
     *out_esi = in_esi;
-    *out_edx = (uintptr_t)t5;
-    (XI_AT(-64) menu_roomlist_fn_101d6850((struct o_101d6850_0 *)t5, (uintptr_t)self, 0u, t4, 0u, arg_0x4, out_esi));
-    return;
+    *out_edx = t5;
+    *out_eax = (XI_AT(0) menu_roomlist_fn_101d6850_101d6850((struct o_101d6850_0 *)self, t5, (uint32_t)(*out_esi), &reg_ecx, out_edx, &pnx_callee_esi));
     return;
 }
 

@@ -13,13 +13,13 @@ uintptr_t YmScheduler_dtor(struct o_10071de0_0 *self, uintptr_t in_eax, uintptr_
     uintptr_t reg_esi = 0u;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10004ed0_0 *t3;
-    self->f_0 = (struct o_100721f0_v22 *)c_1032c8dc;
+    struct o_10071de0_t3 *t3;
+    self->f_0 = (uintptr_t)c_1032c8dc;
     *out_edx = in_edx;
     t1 = (XI_AT(-8) CMoResource_Destroy((struct o_100721f0_0 *)self, in_eax, (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     t2 = (*out_edx);
     t3 = self->f_14;
-    YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (uintptr_t *)t3, reg_eax, (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
+    YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (struct o_10005a40_v6146 *)t3, reg_eax, (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
     return reg_eax;
 }
 

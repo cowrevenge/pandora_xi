@@ -6,9 +6,9 @@ void FsFileQueue_dtor(struct o_101a08c0_0 *self, uint32_t in_eax, uint32_t in_ed
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_100108b0_v278 *ecx;
+    struct o_100108b0_v517 *ecx;
     uintptr_t edx;
-    struct o_100108b0_v278 *t1;
+    struct o_100108b0_v517 *t1;
     uintptr_t t10;
     struct o_100013c0_t3 *t11;
     uintptr_t t12;

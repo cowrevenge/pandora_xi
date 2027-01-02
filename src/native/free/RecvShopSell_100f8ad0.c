@@ -8,7 +8,7 @@ void RecvShopSell(struct o_100f8ad0_0 *param_1, struct o_10004ed0_0 *param_2, ui
     uintptr_t cow_eax_base = param_3;
     if (param_1 == 0)
     {
-        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
     if (param_2 != 0)
@@ -17,7 +17,7 @@ void RecvShopSell(struct o_100f8ad0_0 *param_1, struct o_10004ed0_0 *param_2, ui
     }
     if (param_3 != 0)
     {
-        ((struct o_100013c0_t3 *)param_3)->f_0 = (uint32_t)((uint32_t)param_1->f_8);
+        ((struct o_10004ed0_0 *)param_3)->f_0 = (uint32_t)((uint32_t)param_1->f_8);
     }
     *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));
     return;

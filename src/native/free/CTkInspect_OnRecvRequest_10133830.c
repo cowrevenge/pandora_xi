@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10133830.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10133830 */
+#define XI_TYPED
 #include "CTkInspect_OnRecvRequest_10133830.h"
 #include "CTkInspect_CloseWindows_10134760.h"
 #include "gcEquipClearInspectTable_100e55f0.h"
 
-void CTkInspect_OnRecvRequest(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkInspect_OnRecvRequest(struct o_10133830_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_2 & 0x838) != 0) {
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-          *out_eax = (CTkInspect_CloseWindows(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    if ((param_2 & 0x838) != 0)
+    {
+        if (((int32_t)param_1->a_0[0].f_8) != 0)
+        {
+            *out_eax = ((XI_AT(-4) CTkInspect_CloseWindows((struct o_10134760_0 *)param_1, (*out_eax), (*out_edx), out_eax, out_edx)), (*out_eax));
         }
-        *out_eax = (gcEquipClearInspectTable(out_eax, &pnx_callee_ebp), (*out_eax));
-      }
-      return;
-/* COW_LIFTED END */
+        *out_eax = (gcEquipClearInspectTable(out_eax, &pnx_callee_ebp), (uint32_t)(*out_eax));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInspect_OnRecvRequest(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkInspect_OnRecvRequest((struct o_10133830_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -19,30 +19,30 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uintptr_t arg2, struct o_10202440_3 *arg3, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YkPartyListBase_DrawRollPoint(struct o_10202440_0 *self, uintptr_t arg1, uintptr_t arg2, struct o_10202440_3 *arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_2c;
-    uintptr_t l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_100013c0_t3 l_18;
-    struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6146 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_10002f00_r l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -53,8 +53,8 @@ void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uin
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = in_esi;
     uintptr_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
+    uintptr_t ebp;
+    uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t esi;
@@ -69,7 +69,7 @@ void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uin
     uintptr_t t17;
     uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t20;
     uintptr_t t3;
     uintptr_t t4;
@@ -85,7 +85,7 @@ void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uin
         pnx_callee_eax = in_eax;
         t1 = (CTkLoot_GetCurLootSlotNo((struct o_1013f000_0 *)g_10578214, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (((uint16_t)t1) == 0xffffu)
     {
         ebx = in_ebx;
@@ -101,13 +101,13 @@ void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uin
         l_20.f_0 = 0u;
         l_24.f_0 = 0x80808080u;
         t3 = ((uint32_t)((int16_t)arg2)) + 2u;
-        l_28 = t3;
+        l_28.f_0 = t3;
         t4 = ((uint32_t)((int16_t)arg1)) - 0x1cu;
         l_2c.f_0 = t4;
-        *out_edx = (uint32_t)edx;
+        *out_edx = edx;
         t5 = self->f_34;
         {
-            pnx_callee_eax = (uint32_t)(*out_eax);
+            pnx_callee_eax = (*out_eax);
             (XI_AT(-48) YmMenuShape_Draw(0u, t5, 0u, t4, t3, 0x80808080u, (*out_ebp), (*out_ebx), reg_edi, (*out_edx), reg_esi, in_fswx, (*out_ebp), (*out_ebx), reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t6 = (*out_ecx);
@@ -160,8 +160,8 @@ void YkPartyListBase_DrawRollPoint(struct o_1004e3a0_0 *self, uint32_t arg1, uin
         l_20.f_0 = 0x80808080u;
         t19 = ((uint32_t)t18 + 1u) - ((uint32_t)(((int32_t)((uint32_t)t18 + 1u)) >> 0x1fu));
         l_24.f_0 = (uintptr_t)(&l_8);
-        l_28 = (uint32_t)((uint32_t)arg2 + 2u);
-        t20 = (arg1 - ((uint32_t)(((int32_t)t19) >> 1u))) - 0xfu;
+        l_28.f_0 = (uint32_t)((uint32_t)arg2 + 2u);
+        t20 = ((uint32_t)arg1 - ((uint32_t)(((int32_t)t19) >> 1u))) - 0xfu;
         l_2c.f_0 = t20;
         {
             l_1c.f_0 = (uintptr_t)(&l_8);
@@ -233,4 +233,4 @@ L_102024be:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkPartyListBase_DrawRollPoint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a11) YkPartyListBase_DrawRollPoint((struct o_1004e3a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (struct o_10202440_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define YkPartyListBase_DrawRollPoint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a11) YkPartyListBase_DrawRollPoint((struct o_10202440_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10202440_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

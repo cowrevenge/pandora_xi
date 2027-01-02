@@ -12,7 +12,7 @@ void XiAtelMess_fn_10223930(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *o
     if ((g_10666ea8 & 1) == 0)
     {
         g_10666ea8 = (uint32_t)(g_10666ea8 | 1);
-        *out_eax = ((XI_AT(-4) MenuPanels_GetObjectOnce_step_rect_clear((struct o_10167330_0 *)(&g_10667050), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
+        *out_eax = ((XI_AT(-4) MenuPanels_GetObjectOnce_step_rect_clear((struct x_YkSoldier *)(&g_10667050), 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
         *out_eax = (XI_AT(-8) fn_103134c6(270678384u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), out_eax, &pnx_callee_ecx, out_edx));
     }
     *out_eax = (uintptr_t)(&g_10667050);

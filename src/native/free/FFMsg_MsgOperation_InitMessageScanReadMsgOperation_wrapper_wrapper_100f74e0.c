@@ -7,13 +7,13 @@ uintptr_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_1007eb60_v100 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
@@ -30,7 +30,7 @@ uintptr_t FFMsg_MsgOperation_InitMessageScanReadMsgOperation_wrapper_wrapper(uin
     return 2u;
 L_100f74f8:;
     l_8.f_0 = 0u;
-    ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0u;
+    *(&l_8.f_4) = 0u;
     l_c.f_0 = arg2;
     l_10.f_0 = arg1;
     l_14.f_0 = 0xffffffffu;

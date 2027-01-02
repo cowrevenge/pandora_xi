@@ -3,15 +3,15 @@
 #include "SearchUniqueID_100b3660.h"
 #include "XiAtelBuff_CheckId_1008b380.h"
 
-struct o_10004eb0_0 *SearchUniqueID(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
+struct o_100b3660_v8 *SearchUniqueID(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
-    struct o_10004eb0_0 *eax;
+    struct o_100b3660_v8 *eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10004eb0_0 *t1;
+    struct o_100b3660_v8 *t1;
     uintptr_t t2;
     edx = in_edx;
     esi = (uintptr_t)(&g_10480af0);
@@ -24,7 +24,7 @@ L_100b366b:;
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t1 = (XiAtelBuff_CheckId((struct o_1008b380_0 *)ecx, arg1, &pnx_callee_eax), ((struct o_10004eb0_0 *)pnx_callee_eax));
+        t1 = (XiAtelBuff_CheckId((struct o_1008b380_0 *)ecx, arg1, out_edx), ((struct o_100b3660_v8 *)pnx_callee_eax));
     }
     t2 = (*out_edx);
     if (t1 != 0)

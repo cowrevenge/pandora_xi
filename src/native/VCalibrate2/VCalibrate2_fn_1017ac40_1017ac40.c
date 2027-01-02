@@ -4,7 +4,7 @@
 #include "XiDoorActor_apply_door_state_read_members_helper_10178780.h"
 #include "zone_map_find_object_by_id_101747f0.h"
 
-uint32_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx)
+uintptr_t VCalibrate2_fn_1017ac40(struct o_1017ac40_0 *self, uintptr_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -74,4 +74,4 @@ L_1017ac72:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define VCalibrate2_fn_1017ac40(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -8,10 +8,10 @@ void WeatherRes_IsTimeKeyName(struct o_10189bd0_0 *param_1, uintptr_t *out_eax, 
     uintptr_t in_eax = in0_eax;
     uint32_t eax;
     uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
+    uint32_t edi;
+    uint32_t edx;
     uint32_t esi;
-    uintptr_t t1;
+    uint32_t t1;
     t1 = param_1->f_20;
     if (param_1->f_28 == 0)
     {
@@ -24,9 +24,9 @@ void WeatherRes_IsTimeKeyName(struct o_10189bd0_0 *param_1, uintptr_t *out_eax, 
         ecx = (uintptr_t)param_1->f_28;
         edx = t1;
         edi = t1;
-        ecx = (uintptr_t)((struct o_10189bd0_v9 *)ecx)->f_0;
+        ecx = (uintptr_t)(*((struct o_10008020_16 **)ecx));
     }
-    if (((struct o_1000fe50_1 *)ecx)->f_20 != 0x72747865u)
+    if (((struct o_10005a40_v6463 *)ecx)->f_20 != 0x72747865u)
     {
         eax = ((uint32_t)in_eax & 0xffffff00u) | 1u;
     }
@@ -47,20 +47,20 @@ L_10189bf9:;
     }
     if (((int32_t)(esi + 1u)) < 4)
     {
-        edx = (uint32_t)edx >> 8u;
+        edx = edx >> 8u;
         esi = esi + 1u;
         goto L_10189bf9;
     }
 L_10189c18:;
-    if (((uint32_t)edi & 0xff000000u) > 0x39000000u)
+    if ((edi & 0xff000000u) > 0x39000000u)
     {
         eax = eax & 0xffffff00u;
     }
-    if (((uint32_t)edi & 0xff0000u) > 0x350000u)
+    if ((edi & 0xff0000u) > 0x350000u)
     {
         eax = eax & 0xffffff00u;
     }
-    if (((uint32_t)edi & 0xff00u) > 0x3900u)
+    if ((edi & 0xff00u) > 0x3900u)
     {
         eax = eax & 0xffffff00u;
     }

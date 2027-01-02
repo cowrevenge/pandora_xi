@@ -15,7 +15,7 @@ uint32_t CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_b(uintptr_t arg1)
     {
         goto L_100fd514;
     }
-    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10014220_v6 *)eax)->a_40c64_1[(uint8_t)arg1];
+    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10014220_v6 *)eax)->a_40c64[(uint8_t)arg1];
 L_100fd514:;
     return (uint32_t)eax & 0xffffff00u;
 }

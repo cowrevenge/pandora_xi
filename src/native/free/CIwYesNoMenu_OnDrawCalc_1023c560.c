@@ -259,7 +259,7 @@ L_1023c63c: ;
                 xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
                 *out_eax = eax;
                 t13 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-                { xi_st32(pnx_sp0 + (-536), (uint32_t)(0u)); xi_st32(pnx_sp0 + (-532), (uint32_t)(0u)); *out_ecx = t13; TextInputFiles_FileMngReadText((*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_sf, (pnx_sp0_src - 0x224u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), out_ecx, out_edx); t14 = 0u; }
+                { *out_ecx = t13; t14 = TextInputFiles_FileMngReadText((*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_sf, (pnx_sp0_src - 0x224u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), out_ecx, out_edx, 0u, 0u); }
                 t15 = (*out_ecx);
                 eax = t14;
                 ecx = t15;

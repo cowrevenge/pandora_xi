@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "MenuPanelsSubC_OnKeyDown_step_OnKeyDown_1022e710.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
+#include "KaListBox_OnKeyDown_10222150.h"
 #include "KaListBox_SetCursor_10221b90.h"
 #include "MenuPanelsSubC_OnDrawPrimitive_shared_step_1022df70.h"
 
-/* not converted yet: KaListBox_OnKeyDown */
-#ifdef XI_JUDGE32
-#include "KaListBox_OnKeyDown_10222150.h"
-#ifdef XI_STACK
-#define KaListBox_OnKeyDown(sp, a0, a1, a2, a3, a5, a6, a7) (KaListBox_OnKeyDown)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define KaListBox_OnKeyDown(sp, a0, a1, a2, a3, a5, a6, a7) (KaListBox_OnKeyDown)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void KaListBox_OnKeyDown(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KaListBox_OnKeyDown(sp, ...) (KaListBox_OnKeyDown)(__VA_ARGS__)
-#endif
 void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e710_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, struct o_1022e710_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -105,14 +94,14 @@ void MenuPanelsSubC_OnKeyDown_step_OnKeyDown(uint32_t pnx_entry, struct o_1022e7
             break;
     }
     t1 = self->f_30;
-    self->f_5c = (uint8_t)(self->f_5c | 8u);
+    self->f_5c_1 = (uint8_t)(self->f_5c_1 | 8u);
     *out_eax = arg2;
-    t2 = (KaListBox_OnKeyDown(-20, (uintptr_t)self, arg1, arg2, (*out_edx), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t2 = ((XI_AT(-20) KaListBox_OnKeyDown((uintptr_t)self, arg1, arg2, (*out_edx), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t3 = self->f_30;
     *out_edx = t3;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = (MenuPanelsSubC_OnDrawPrimitive_shared_step((struct o_1022a7d0_0 *)self, t3, &pnx_callee_eax), pnx_callee_eax);
+        t4 = (MenuPanelsSubC_OnDrawPrimitive_shared_step((struct o_1022df70_0 *)self, t3, &pnx_callee_eax), pnx_callee_eax);
     }
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -153,14 +142,13 @@ E_1022e749:;
         edx = t10;
     }
 E_1022e753:;
-    self->f_5c = (uint8_t)(self->f_5c & 0xf7u);
+    self->f_5c_1 = (uint8_t)(self->f_5c_1 & 0xf7u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
     return;
 }
 
-#undef KaListBox_OnKeyDown
 #undef l_4
 #undef l_8
 

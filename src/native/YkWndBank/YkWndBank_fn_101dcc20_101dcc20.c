@@ -5,9 +5,9 @@
 uintptr_t YkWndBank_fn_101dcc20(struct o_101dcc20_0 *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_100611e0_v23 **ecx;
+    struct o_10057fb0_v25993 **ecx;
     uint32_t t1;
-    struct o_100611e0_v23 *t2;
+    struct o_10057fb0_v25993 *t2;
     uint32_t t3;
     if (self->f_58 == 0)
     {

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_Sub_102749e0.h"
 
-uintptr_t SqVec_Sub(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3)
+uintptr_t SqVec_Sub(struct o_10003890_v392 *param_1, struct o_10003890_v392 *param_2, struct o_10003890_v392 *param_3)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ uintptr_t SqVec_Sub(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_Sub(a0, a1, a2) ((uint32_t)(uintptr_t)SqVec_Sub((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2)))
+#define SqVec_Sub(a0, a1, a2) ((uint32_t)(uintptr_t)SqVec_Sub((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2)))

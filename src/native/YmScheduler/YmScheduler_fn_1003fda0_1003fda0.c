@@ -3,11 +3,11 @@
 #include "YmScheduler_fn_1003fda0_1003fda0.h"
 #include "YmScheduler_fn_1003fd70_1003fd70.h"
 
-uint32_t YmScheduler_fn_1003fda0(struct o_1003fda0_0 *self, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t YmScheduler_fn_1003fda0(struct o_1003fda0_0 *self, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = in_eax;
+    uintptr_t reg_eax = in_eax;
     uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_esi = 0u;
     double d1;
@@ -38,12 +38,12 @@ uint32_t YmScheduler_fn_1003fda0(struct o_1003fda0_0 *self, uint32_t in_eax, uin
         pnx_callee_esi = reg_esi;
         t2 = (YmScheduler_fn_1003fd70((struct o_1003fd70_0 *)self, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
-    if (self->f_36 == 0u)
+    if (self->f_36_2 == 0u)
     {
         x0 = d1;
         goto L_1003fed8;
     }
-    eax = ((uint32_t)t2 & 0xffff0000u) | self->f_36;
+    eax = ((uint32_t)t2 & 0xffff0000u) | self->f_36_2;
     ecx = t2;
     x0 = d1;
     if (((int32_t)(((uint16_t)((uint32_t)eax)) * 3u)) <= 0)
@@ -155,4 +155,4 @@ L_1003fed8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmScheduler_fn_1003fda0(a0, a1, a2, a3, a4, a5, a6, a7) YmScheduler_fn_1003fda0((struct o_1003fda0_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define YmScheduler_fn_1003fda0(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YmScheduler_fn_1003fda0((struct o_1003fda0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

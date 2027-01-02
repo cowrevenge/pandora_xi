@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "FDtSubSlot_FDtSubSlot_call_helper_10110b70.h"
 #include "FDtObject_ctor_10112550.h"
-
-/* not converted yet: GNString_fn_10109110 */
-#ifdef XI_JUDGE32
 #include "GNString_fn_10109110_10109110.h"
-#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-void FDtSubSlot_FDtSubSlot_call_helper(struct o_10110b70_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+
+void FDtSubSlot_FDtSubSlot_call_helper(struct o_10110b30_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -21,7 +15,5 @@ void FDtSubSlot_FDtSubSlot_call_helper(struct o_10110b70_0 *param_1, uintptr_t *
     return;
 }
 
-#undef GNString_fn_10109110
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtSubSlot_FDtSubSlot_call_helper(a0, a1, a2) FDtSubSlot_FDtSubSlot_call_helper((struct o_10110b70_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define FDtSubSlot_FDtSubSlot_call_helper(a0, a1, a2) FDtSubSlot_FDtSubSlot_call_helper((struct o_10110b30_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

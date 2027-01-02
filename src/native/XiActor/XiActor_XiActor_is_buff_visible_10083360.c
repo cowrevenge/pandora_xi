@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_is_buff_visible_10083360.h"
 
-uintptr_t XiActor_XiActor_is_buff_visible(struct o_10083360_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t XiActor_XiActor_is_buff_visible(struct o_10083340_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx;
@@ -24,4 +24,4 @@ uintptr_t XiActor_XiActor_is_buff_visible(struct o_10083360_0 *self, uint32_t ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_is_buff_visible(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_XiActor_is_buff_visible((struct o_10083360_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiActor_XiActor_is_buff_visible(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActor_XiActor_is_buff_visible((struct o_10083340_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

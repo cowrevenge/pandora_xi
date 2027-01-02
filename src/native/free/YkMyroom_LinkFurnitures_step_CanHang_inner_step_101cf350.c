@@ -1,20 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cf350 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkMyroom_LinkFurnitures_step_CanHang_inner_step_101cf350.h"
 #include "YkFurniture_SetPosInt_compute_helper_101cce50.h"
-
-/* not converted yet: YkMyroom_do_grid_draw_outline */
-#ifdef XI_JUDGE32
 #include "YkMyroom_do_grid_draw_outline_101cf410.h"
-#ifdef XI_STACK
-#define YkMyroom_do_grid_draw_outline(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) (YkMyroom_do_grid_draw_outline)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define YkMyroom_do_grid_draw_outline(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) (YkMyroom_do_grid_draw_outline)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void YkMyroom_do_grid_draw_outline(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define YkMyroom_do_grid_draw_outline(sp, ...) (YkMyroom_do_grid_draw_outline)(__VA_ARGS__)
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -66,7 +56,7 @@ void YkMyroom_LinkFurnitures_step_CanHang_inner_step(struct o_101cf350_0 *self, 
     t9 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     if (arg4 == 0x80ff6060u)
     {
-        edx = -((struct o_n18448 *)&self->a_6[(int32_t)((uint32_t)arg_0x8)])->a_0[(int32_t)((uint32_t)arg3)].f_0;
+        edx = -(*(uint16_t *)((unsigned char *)self + XI_BY(0x6, 0xa) + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)((uint32_t)arg_0x8)) * XI_BY(208, 416)));
         ebx = t5;
         ebp = t9;
         arg_0x8 = (uint32_t)edx;
@@ -74,7 +64,7 @@ void YkMyroom_LinkFurnitures_step_CanHang_inner_step(struct o_101cf350_0 *self, 
     }
     else
     {
-        edx = -((struct o_n18448 *)&self->a_6[(int32_t)((uint32_t)arg_0x8)])->a_0[(int32_t)((uint32_t)arg3)].f_0;
+        edx = -(*(uint16_t *)((unsigned char *)self + XI_BY(0x6, 0xa) + ((int32_t)((uint32_t)arg3)) * XI_BY(8, 16) + ((int32_t)((uint32_t)arg_0x8)) * XI_BY(208, 416)));
         ebx = t5;
         ebp = t9;
         arg_0x8 = (uint32_t)edx;
@@ -85,7 +75,7 @@ void YkMyroom_LinkFurnitures_step_CanHang_inner_step(struct o_101cf350_0 *self, 
     *out_ebx = ebx;
     *out_eax = t10;
     *out_edx = (uint32_t)edx;
-    YkMyroom_do_grid_draw_outline(-40, t10, ebx, ebp, arg4, (uint32_t)(*out_eax), xi_as_f32(0u), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+    (XI_AT(-40) YkMyroom_do_grid_draw_outline(t10, ebx, ebp, arg4, (uint32_t)(*out_eax), xi_as_f32(0u), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx));
     t11 = 0u;
     t12 = (*out_edx);
     if (arg4 != 0x808080ffu)
@@ -99,7 +89,7 @@ void YkMyroom_LinkFurnitures_step_CanHang_inner_step(struct o_101cf350_0 *self, 
         t13 = (uint32_t)arg_0x8;
         *out_ebx = ebx;
         *out_edx = edx;
-        YkMyroom_do_grid_draw_outline(-40, t13, ebx, ebp, arg4, (uint32_t)(*out_eax), xi_as_f32(0x3d4ccccdu), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+        (XI_AT(-40) YkMyroom_do_grid_draw_outline(t13, ebx, ebp, arg4, (uint32_t)(*out_eax), xi_as_f32(0x3d4ccccdu), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx));
         t14 = (*out_edx);
         edx = t14;
     }
@@ -108,7 +98,6 @@ void YkMyroom_LinkFurnitures_step_CanHang_inner_step(struct o_101cf350_0 *self, 
     return;
 }
 
-#undef YkMyroom_do_grid_draw_outline
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

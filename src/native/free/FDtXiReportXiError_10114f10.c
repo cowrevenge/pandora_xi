@@ -3,6 +3,7 @@
 #include "FDtXiReportXiError_10114f10.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FDtReportError_1010feb0.h"
+#include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "operator_delete_10311bf0.h"
 #include "xiGetTime_100dbe10.h"
@@ -19,53 +20,42 @@
 extern void FDtXi_fn_10114250(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define FDtXi_fn_10114250(sp, ...) (FDtXi_fn_10114250)(__VA_ARGS__)
 #endif
-/* not converted yet: fn_10312eed */
-#ifdef XI_JUDGE32
-#include "fn_10312eed_10312eed.h"
-#ifdef XI_STACK
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
-#endif
-void FDtXiReportXiError(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, struct o_10004eb0_0 *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, struct o_100141c0_0 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void FDtXiReportXiError(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, struct x_XiDateTime *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebp, struct o_100141c0_0 *machine_ebx, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t in_fs_base)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10015cb0_v964 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10008020_v122 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10015cb0_v964 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_100013c0_t3 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10008020_v122 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    uintptr_t ebp = in_ebp;
+    uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
-    uintptr_t edx = in_edx;
-    uintptr_t esi = in_esi;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uintptr_t loc_14;
     uintptr_t loc_18;
-    uintptr_t loc_1c;
+    uint32_t loc_1c;
     uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -73,7 +63,7 @@ void FDtXiReportXiError(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, stru
     uint32_t t13;
     uint32_t t14;
     uintptr_t t15;
-    struct o_10004eb0_0 *t16;
+    struct x_XiDateTime *t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
@@ -327,7 +317,6 @@ void FDtXiReportXiError(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, stru
         default:
             break;
     }
-E_10114f10:;
     l_14.f_0 = in_ebx;
     l_18.f_0 = in_ebp;
     l_1c.f_0 = in_esi;
@@ -357,7 +346,7 @@ E_10114f10:;
         E_10114f2c:;
             *out_eax = in_eax;
             *out_edx = in_edx;
-            t2 = (XI_AT(-32) xiGetTime(0u, (void *)self, edx, out_ecx, out_edx));
+            t2 = (XI_AT(-32) xiGetTime(0u, (void *)self, (*out_edx), out_ecx, out_edx));
             t3 = ((void *)(*out_ecx));
             t4 = (*out_edx);
             eax = t2;
@@ -370,7 +359,7 @@ E_10114f10:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            t5 = (FDtReportError(arg1, eax, eax, out_ecx, out_edx), 0u);
+            t5 = FDtReportError(arg1, eax, (*out_eax), out_ecx, out_edx);
             t6 = ((void *)(*out_ecx));
             t7 = (*out_edx);
             eax = t5;
@@ -397,7 +386,7 @@ E_10114f10:;
             l_c.f_0_2 = (uint16_t)((uint16_t)arg1);
             *out_eax = eax;
             *out_edx = edx;
-            t9 = (XI_AT(-36) xiGetTime(0u, ((void *)ecx), edx, out_ecx, out_edx));
+            t9 = (XI_AT(-36) xiGetTime(0u, (void *)ecx, (*out_edx), out_ecx, out_edx));
             t10 = (uint32_t)(*out_ecx);
             t11 = (uint32_t)(*out_edx);
             eax = t9;
@@ -421,7 +410,13 @@ E_10114f10:;
                 E_10114f74:;
                     l_24.f_0 = 8u;
                     *out_eax = eax;
-                    t12 = ((struct o_100141c0_0 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(8u), out_eax, out_ecx, out_edx)));
+                    {
+                        l_20.f_0 = l_20.f_0;
+                        l_1c.f_0 = l_1c.f_0;
+                        pnx_callee_eax = (*out_eax);
+                        *out_edx = edx;
+                        t12 = ((struct o_100141c0_0 *)(XI_AT(-40) Allocator_Generic(XI_ROOM(8u), &pnx_callee_eax, out_ecx, out_edx)));
+                    }
                     t13 = (uint32_t)(*out_ecx);
                     t14 = (uint32_t)(*out_edx);
                     eax = (uintptr_t)t12;
@@ -450,7 +445,11 @@ E_10114f10:;
                         t15 = (((uint32_t)edi + 3u) & 0xffffff00u) | (((uint32_t)edi + 3u) & 0xfcu);
                         l_24.f_0 = t15;
                         *out_eax = t15;
-                        t16 = ((struct o_10004eb0_0 *)(XI_AT(-40) fn_10312fd6(t15, out_ecx)));
+                        {
+                            l_20.f_0 = l_20.f_0;
+                            l_1c.f_0 = l_1c.f_0;
+                            t16 = ((struct x_XiDateTime *)(XI_AT(-40) fn_10312fd6(t15, out_ecx)));
+                        }
                         t17 = (*out_ecx);
                         t18 = (*out_edx);
                         eax = (uintptr_t)t16;
@@ -458,13 +457,13 @@ E_10114f10:;
                         edx = t18;
                         ebp = (uint32_t)edi + 3u;
                     E_10114f9f:;
-                        ((struct o_1001b0f0_v31 *)ebx)->f_4 = eax;
+                        ((struct o_1001af60_v5 *)ebx)->f_4 = eax;
                         if (eax == 0)
                         {
                         E_10114fc8:;
                             l_24.f_0 = ebx;
                             *out_eax = eax;
-                            t20 = (uint32_t)(XI_AT(-40) operator_delete(ebx, out_eax, out_ecx));
+                            t20 = (uint32_t)(XI_AT(-40) operator_delete(ebx, &pnx_callee_eax, out_ecx));
                             t21 = (*out_edx);
                             eax = t20;
                             edx = t21;
@@ -477,7 +476,7 @@ E_10114f10:;
                         E_10114fa9:;
                             t19 = edi;
                             esi = (uintptr_t)arg2;
-                            edi = (uintptr_t)((struct o_10004eb0_0 *)eax);
+                            edi = (uintptr_t)((struct x_XiDateTime *)eax);
                             ecx = (uint32_t)t19 >> 2u;
                             while ((uint32_t)ecx)
                             {
@@ -489,7 +488,7 @@ E_10114f10:;
                             ecx = (uint32_t)t19 & 3u;
                             while ((uint32_t)ecx)
                             {
-                                ((struct o_100179e0_v36 *)edi)->f_0_1 = (uint8_t)((struct o_100179e0_v36 *)esi)->f_0_1;
+                                ((struct o_100091b0_v1021 *)edi)->f_0_1 = (uint8_t)((struct o_100091b0_v1021 *)esi)->f_0_1;
                                 esi = (uint32_t)esi + (in_df ? (-1) : 1u);
                                 edi = (uint32_t)edi + (in_df ? (-1) : 1u);
                                 ecx--;
@@ -504,7 +503,10 @@ E_10114f10:;
         E_10114fd7:;
             l_24.f_0 = (uintptr_t)(&l_10);
             t22 = *((uintptr_t *)&g_104e1958.a_0[0].p_214);
-            *out_eax = (FDtXi_fn_10114250(-40, 0x0u, t22, (uintptr_t)(&l_10), edi, edx, esi, ebx, edi, esi, (uintptr_t)(&l_10), out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+            {
+                pnx_callee_eax = (*out_eax);
+                (FDtXi_fn_10114250(-40, 0x0u, t22, (*out_ebx), (*out_edi), edx, (*out_esi), (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)(&l_10), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            }
             t23 = (*out_ecx);
             t24 = (*out_edx);
             ecx = t23;
@@ -535,18 +537,22 @@ E_10114f10:;
                 {
                     edx = t25;
                 E_10114ff8:;
-                    if (((struct o_1001b0f0_v31 *)ebx)->f_4 == 0)
+                    if (((struct o_1001af60_v5 *)ebx)->f_4 == 0)
                     {
-                        eax = ((struct o_1001b0f0_v31 *)ebx)->f_4;
+                        eax = ((struct o_1001af60_v5 *)ebx)->f_4;
                     }
                     else
                     {
-                        eax = ((struct o_1001b0f0_v31 *)ebx)->f_4;
+                        eax = ((struct o_1001af60_v5 *)ebx)->f_4;
                     E_10114fff:;
                         l_20.f_0 = eax;
                         *out_ebx = ebx;
                         *out_eax = eax;
-                        t27 = ((uint32_t)fn_10312eed(-36, ecx, eax, ebp, ebx, edi, edx, esi, 0u, out_eax, out_ecx, out_edx));
+                        {
+                            l_1c.f_0 = l_1c.f_0;
+                            l_18.f_0 = l_18.f_0;
+                            t27 = (uint32_t)(XI_AT(-36) fn_10312eed((void *)ecx, eax, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_10005a40_v6732 *)in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
+                        }
                         t28 = (uint32_t)(*out_ecx);
                         t29 = (*out_edx);
                         eax = t27;
@@ -556,7 +562,7 @@ E_10114f10:;
                     }
                 E_10115008:;
                     l_20.f_0 = ebx;
-                    *out_eax = (XI_AT(-36) operator_delete(ebx, out_eax, out_ecx));
+                    (XI_AT(-36) operator_delete(ebx, &pnx_callee_eax, out_ecx));
                     t30 = (*out_edx);
                     edx = t30;
                 E_1011500e:;
@@ -577,7 +583,6 @@ E_10115011:;
 }
 
 #undef FDtXi_fn_10114250
-#undef fn_10312eed
 #undef l_10
 #undef l_14
 #undef l_18
@@ -588,4 +593,4 @@ E_10115011:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtXiReportXiError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a16) FDtXiReportXiError(((a0) == 0x10114f24u ? 1u : (a0) == 0x10114f2cu ? 2u : (a0) == 0x10114f31u ? 3u : (a0) == 0x10114f38u ? 4u : (a0) == 0x10114f3bu ? 5u : (a0) == 0x10114f47u ? 6u : (a0) == 0x10114f60u ? 7u : (a0) == 0x10114f6cu ? 8u : (a0) == 0x10114f74u ? 9u : (a0) == 0x10114f7bu ? 10u : (a0) == 0x10114f88u ? 11u : (a0) == 0x10114f8du ? 12u : (a0) == 0x10114f92u ? 13u : (a0) == 0x10114f9fu ? 14u : (a0) == 0x10114fa9u ? 15u : (a0) == 0x10114fc8u ? 16u : (a0) == 0x10114fceu ? 17u : (a0) == 0x10114fd7u ? 18u : (a0) == 0x10114fe7u ? 19u : (a0) == 0x10114fecu ? 20u : (a0) == 0x10114ff8u ? 21u : (a0) == 0x10114fffu ? 22u : (a0) == 0x10115005u ? 23u : (a0) == 0x10115008u ? 24u : (a0) == 0x1011500eu ? 25u : (a0) == 0x10115011u ? 26u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10004eb0_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (struct o_100141c0_0 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define FDtXiReportXiError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a16) FDtXiReportXiError(((a0) == 0x10114f24u ? 1u : (a0) == 0x10114f2cu ? 2u : (a0) == 0x10114f31u ? 3u : (a0) == 0x10114f38u ? 4u : (a0) == 0x10114f3bu ? 5u : (a0) == 0x10114f47u ? 6u : (a0) == 0x10114f60u ? 7u : (a0) == 0x10114f6cu ? 8u : (a0) == 0x10114f74u ? 9u : (a0) == 0x10114f7bu ? 10u : (a0) == 0x10114f88u ? 11u : (a0) == 0x10114f8du ? 12u : (a0) == 0x10114f92u ? 13u : (a0) == 0x10114f9fu ? 14u : (a0) == 0x10114fa9u ? 15u : (a0) == 0x10114fc8u ? 16u : (a0) == 0x10114fceu ? 17u : (a0) == 0x10114fd7u ? 18u : (a0) == 0x10114fe7u ? 19u : (a0) == 0x10114fecu ? 20u : (a0) == 0x10114ff8u ? 21u : (a0) == 0x10114fffu ? 22u : (a0) == 0x10115005u ? 23u : (a0) == 0x10115008u ? 24u : (a0) == 0x1011500eu ? 25u : (a0) == 0x10115011u ? 26u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct x_XiDateTime *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (struct o_100141c0_0 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t)(uintptr_t)(a24)))

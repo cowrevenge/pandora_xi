@@ -54,8 +54,8 @@ uintptr_t CAcc_ctor_alt(struct o_1000cff0_0 *self, uintptr_t in_edx, uintptr_t *
     else
     {
         eax = (uintptr_t)self->f_8;
-        reg_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        t7 = XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        reg_eax = (uintptr_t)((struct o_1000cff0_v18 *)eax);
+        t7 = XI_CALL_AT(-4, (uintptr_t)((struct o_1000cff0_v18 *)eax)->f_0->a_0[0].f_8_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1000cff0_v18 *)eax)->f_0, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1000cff0_v18 *)eax));
         eax = t7;
         self->f_8 = 0;
     }

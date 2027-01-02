@@ -8,7 +8,7 @@ void SqShadowVolumeDraw_CopyBounds(void *param_1, void *param_2, uintptr_t *out_
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (SqBounds_Copy((struct o_1028d9e0_0 *)((struct o_10290fe0_v137 *)(*out_ecx)), (struct o_1028d9c0_0 *)((struct o_102725c0_1 *)(*out_eax)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    *out_eax = (SqBounds_Copy((uintptr_t)((struct o_1028fdf0_v176 *)(*out_ecx)), (uintptr_t)((struct o_1028fdf0_v176 *)(*out_eax)), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     *out_eax = (uint32_t)((uint32_t)(SqgxDlist_Nop(), 0u));
     return;
 }

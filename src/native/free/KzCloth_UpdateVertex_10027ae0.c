@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzCloth_UpdateVertex_10027ae0.h"
 
-void KzCloth_UpdateVertex(struct o_100279b0_0 *param_1, struct o_1000f790_1 *param_2)
+void KzCloth_UpdateVertex(struct o_10003890_v407 *param_1, struct o_1000f790_1 *param_2)
 {
     param_1->f_4 = 0;
     param_1->f_8 = 0;
@@ -24,4 +24,4 @@ void KzCloth_UpdateVertex(struct o_100279b0_0 *param_1, struct o_1000f790_1 *par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzCloth_UpdateVertex(a0, a1) KzCloth_UpdateVertex((struct o_100279b0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1))
+#define KzCloth_UpdateVertex(a0, a1) KzCloth_UpdateVertex((struct o_10003890_v407 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1))

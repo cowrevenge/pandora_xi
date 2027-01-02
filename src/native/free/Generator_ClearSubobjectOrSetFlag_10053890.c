@@ -7,11 +7,11 @@ uintptr_t Generator_ClearSubobjectOrSetFlag(struct o_10053890_0 *self, uint32_t 
     XI_ENTER
     uintptr_t eax;
     struct o_10053890_v3 *ecx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    t1 = ((uint32_t)self->f_d8 & 0xffff00ffu) | ((((uint32_t)self->f_d8 >> 8u) & 0xf7u) << 8u);
+    t1 = (self->f_d8 & 0xffff00ffu) | (((self->f_d8 >> 8u) & 0xf7u) << 8u);
     self->f_d8 = t1;
     if (self->f_a8 == 0)
     {
@@ -26,7 +26,7 @@ uintptr_t Generator_ClearSubobjectOrSetFlag(struct o_10053890_0 *self, uint32_t 
     *out_eax = ecx->f_0;
     *out_edx = in_edx;
     t2 = ecx->f_0;
-    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_v172 *)t2)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+    t3 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t2 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t4 = (*out_edx);
     self->f_a8 = 0;
     *out_edx = t4;

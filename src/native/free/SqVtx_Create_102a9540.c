@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "SqVtx_Create_102a9540.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-
-/* not converted yet: SqVtx_Init */
-#ifdef XI_JUDGE32
 #include "SqVtx_Init_102a9570.h"
-#define SqVtx_Init(a0, a1, a2, a3) (SqVtx_Init)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void SqVtx_Init(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 void SqVtx_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -45,7 +39,7 @@ void SqVtx_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     {
         pnx_callee_eax = (*out_eax);
         pnx_callee_ebx = reg_ebx;
-        (SqVtx_Init(eax, &pnx_callee_eax, &pnx_callee_ebx, out_edx), (uint32_t)pnx_callee_eax);
+        (SqVtx_Init((struct o_102a9570_0 *)eax, &pnx_callee_eax, &pnx_callee_ebx, out_edx), (uint32_t)pnx_callee_eax);
     }
     esi = eax;
     reg_esi = in_esi;
@@ -54,8 +48,6 @@ void SqVtx_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
         return;
     }
 }
-
-#undef SqVtx_Init
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define SqVtx_Create(a0, a1, a2, a3) (XI_SP(a0) SqVtx_Create((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

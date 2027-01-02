@@ -7,14 +7,14 @@ uint32_t gcStepWaitingCommProc(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_e
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_c (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10002760_0 a_c;
-    a_c.f_0 = (uint32_t)arg_0xc;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct x_XiDateTime arg_at_c;
+    arg_at_c.tick_count = (uint32_t)arg_0xc;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -73,13 +73,13 @@ uint32_t gcStepWaitingCommProc(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_e
     }
     eax = arg_0xc;
 E_100e16a8:;
-    l_4.f_0 = (uintptr_t)(&a_c);
+    l_4.f_0 = (uintptr_t)(&arg_at_c);
     l_8.f_0 = (uintptr_t)(*((struct o_100e16a0_v30 **)eax));
     *out_eax = eax;
     t1 = *((struct o_100e16a0_v30 **)eax);
     {
         pnx_callee_eax = (*out_eax);
-        t2 = (XI_AT(-12) ntCacheCheckStatus(0u, (struct o_100d92a0_1 *)t1, (struct o_10002780_0 *)(&a_c), (uintptr_t)t1, reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
+        t2 = (XI_AT(-12) ntCacheCheckStatus(0u, (struct o_100d92a0_1 *)t1, (struct o_10004ed0_0 *)(&arg_at_c), (uintptr_t)t1, reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
     }
     t3 = (*out_edx);
     eax = t2;
@@ -115,7 +115,7 @@ E_100e16d3:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef a_c
+#undef arg_at_c
 #undef l_4
 #undef l_8
 

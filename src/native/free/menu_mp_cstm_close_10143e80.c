@@ -1,16 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10143e80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10143e80 */
+#define XI_TYPED
 #include "menu_mp_cstm_close_10143e80.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void menu_mp_cstm_close(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void menu_mp_cstm_close(uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272045436u, 0u, (pnx_esp - 0x8u), out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    ((XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1037157c), 0u, out_edx)), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mp_cstm_close(a0, a1, a2) (XI_SP(a1) menu_mp_cstm_close((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

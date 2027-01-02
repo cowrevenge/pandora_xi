@@ -29,7 +29,7 @@ uintptr_t CTkPostSubA_on_key_confirm_or_cancel(void *self, uint32_t arg1, uintpt
         edx = in_edx;
         goto L_1014c74a;
     }
-    t1 = g_10578450->a_0[0].f_8;
+    t1 = g_10578450->a_0[0].f_8_4;
     *out_eax = (uintptr_t)g_10578450;
     t2 = (uintptr_t)g_10578450;
     t3 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, in_edx, out_edx);

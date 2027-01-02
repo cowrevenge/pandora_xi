@@ -3,15 +3,9 @@
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_10142280.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_101433c0.h"
+#include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a_10142d20.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b_101425d0.h"
 
-/* not converted yet: menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a */
-#ifdef XI_JUDGE32
-#include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a_10142d20.h"
-#define menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(a0) ((uintptr_t)(uint32_t)(menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a)((uint32_t *)(uintptr_t)(a0)))
-#else
-extern uintptr_t menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(uintptr_t);
-#endif
 uintptr_t menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -120,7 +114,7 @@ uintptr_t menu_mp_mnnm_OnInitialUpdatePrimitive(void *self, uint32_t in_edx, uin
     eax = (uintptr_t)t13;
     edx = t14;
     *out_eax = (uintptr_t)((struct o_10142280_v37 *)eax);
-    t15 = ((struct o_10142280_v37 *)menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a((uintptr_t)((struct o_10142280_v37 *)eax)));
+    t15 = ((struct o_10142280_v37 *)menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a((struct o_10142d20_0 *)((struct o_10142280_v37 *)eax)));
     t16 = (uint32_t)(*out_edx);
     g_10578288 = (struct o_10142310_v17 *)t15;
     *out_edx = t16;
@@ -131,8 +125,6 @@ L_1014230c:;
     *out_edx = edx;
     return eax;
 }
-
-#undef menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_mp_mnnm_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_mp_mnnm_OnInitialUpdatePrimitive((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

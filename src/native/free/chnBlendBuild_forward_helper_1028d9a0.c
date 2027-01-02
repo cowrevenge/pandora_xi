@@ -9,7 +9,7 @@ uintptr_t chnBlendBuild_forward_helper(void *self, uintptr_t in_edx, uintptr_t a
     struct o_100013c0_v172 *t1;
     t1 = ((struct o_100013c0_v172 *)arg_0x4);
     arg_0x4 = (uintptr_t)t1;
-    reg_eax = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x17u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
+    reg_eax = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x17u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);
     return reg_eax;
 }
 

@@ -2,29 +2,23 @@
 #define XI_TYPED
 #include "CYyIcon_do_Copy16Bytes_1001d940.h"
 #include "CYyTexBase_SetName_100398e0.h"
-
-/* not converted yet: Util_Copy16Bytes */
-#ifdef XI_JUDGE32
 #include "Util_Copy16Bytes_10039810.h"
-#define Util_Copy16Bytes(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(Util_Copy16Bytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t Util_Copy16Bytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 uintptr_t CYyIcon_do_Copy16Bytes(uint32_t pnx_entry, uintptr_t arg4, struct o_1001d940_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n17809 *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n21837 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_n17809 l_10;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_n21837 l_10;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -43,7 +37,7 @@ uintptr_t CYyIcon_do_Copy16Bytes(uint32_t pnx_entry, uintptr_t arg4, struct o_10
     uintptr_t t17;
     uint32_t t18;
     uint32_t t19;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t20;
     uint32_t t21;
     struct o_1001d940_2 *t3;
@@ -749,13 +743,13 @@ uintptr_t CYyIcon_do_Copy16Bytes(uint32_t pnx_entry, uintptr_t arg4, struct o_10
     l_1c.f_0 = in_edi;
     t1 = arg2;
     l_20.f_0 = t1;
-    ((uint32_t)Util_Copy16Bytes((uintptr_t)(&l_10), t1, in_edx, out_ecx, out_edx));
-    t2 = (*out_edx);
+    Util_Copy16Bytes((uintptr_t)(&l_10), t1, in_edx, out_ecx, out_edx);
+    t2 = (uint32_t)(*out_edx);
     edx = t2;
     edi = t1;
     l_20.f_0 = (uintptr_t)(&l_10);
     t3 = arg1;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     CYyTexBase_SetName((struct o_100398e0_0 *)t3, (struct o_100398e0_1 *)(&l_10), out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -1144,7 +1138,6 @@ E_1001db5c:;
     return 0u;
 }
 
-#undef Util_Copy16Bytes
 #undef l_10
 #undef l_14
 #undef l_18

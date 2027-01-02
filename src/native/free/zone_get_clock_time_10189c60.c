@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "zone_get_clock_time_10189c60.h"
 
-void zone_get_clock_time(struct o_10037ef0_v12 *arg1)
+void zone_get_clock_time(struct o_10004ed0_0 *arg1)
 {
     uintptr_t ecx;
-    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 == 0u)
+    if (((struct o_10001520_v99 *)g_104568fc)->f_9_1 == 0u)
     {
         goto L_10189c85;
     }
-    if (((int32_t)((struct o_10046380_v14 *)g_1065cb04)->f_1c8) < 0)
+    if (((int32_t)(*(uint32_t *)&((struct o_1003d9a0_v19 *)g_1065cb04)->f_1c8)) < 0)
     {
         goto L_10189c85;
     }
-    ecx = ((struct o_10046380_v14 *)g_1065cb04)->f_1c8;
+    ecx = *(uint32_t *)&((struct o_1003d9a0_v19 *)g_1065cb04)->f_1c8;
     arg1->f_0 = ecx;
     return;
 L_10189c85:;
@@ -22,4 +22,4 @@ L_10189c85:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define zone_get_clock_time(a0) zone_get_clock_time((struct o_10037ef0_v12 *)(uintptr_t)(a0))
+#define zone_get_clock_time(a0) zone_get_clock_time((struct o_10004ed0_0 *)(uintptr_t)(a0))

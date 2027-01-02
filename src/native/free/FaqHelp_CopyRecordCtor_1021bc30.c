@@ -6,7 +6,7 @@
 uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v13 *arg1, uint32_t in_df, uintptr_t *out_edx)
 {
     uintptr_t eax;
-    struct o_10001e70_v187 *ebx;
+    struct o_10001520_v178 *ebx;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
@@ -31,7 +31,7 @@ uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v1
         goto L_1021bc6d;
     }
     edx = (uintptr_t)t1;
-    ebx = (struct o_10001e70_v187 *)(&t1->p_4);
+    ebx = (struct o_10001520_v178 *)(&t1->p_4);
     if (arg1->f_0 != 1u)
     {
         eax = edx;

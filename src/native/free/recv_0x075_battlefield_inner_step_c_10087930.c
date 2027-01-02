@@ -13,7 +13,7 @@ uint32_t recv_0x075_battlefield_inner_step_c(struct o_10002760_0 *arg1, uint32_t
     ecx = 0x20u;
     while (ecx)
     {
-        ((struct o_10087930_v2 *)edi)->a_0[0].f_0 = ((struct o_10002780_0 *)esi)->f_0;
+        ((struct o_10087930_v2 *)edi)->a_0[0].f_0 = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

@@ -79,9 +79,9 @@ E_100b3de2:;
     return 0xffffffffu;
 L_100b3de6:;
 E_100b3de6:;
-    if ((((struct o_10087480_v148 *)eax)->f_120 >> 7u) & 1u)
+    if ((((struct o_10084a80_v2 *)eax)->f_120 >> 7u) & 1u)
     {
-        edx = ((struct o_10087480_v148 *)eax)->f_120 >> 7u;
+        edx = ((struct o_10084a80_v2 *)eax)->f_120 >> 7u;
         goto L_100b3df8;
     }
 E_100b3df4:;

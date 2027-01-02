@@ -1,53 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015baf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015baf0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "TargetMenu_FindEmptySlot_1015baf0.h"
 
-uint32_t TargetMenu_FindEmptySlot(uint32_t *out_edx)
+uintptr_t TargetMenu_FindEmptySlot(uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx;
-
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x10621810u)) >= 100)
+    uintptr_t edx;
+    if (((int32_t)g_10621810) >= 100)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10621810u));
-        edx = (XI_GLOBAL(uint32_t, 0x10621810u));
+        ecx = g_10621810;
+        edx = g_10621810;
         goto L_1015bb25;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x10621810u));
-    edx = (XI_GLOBAL(uint32_t, 0x10621810u));
-    eax = 0x1057b1e8u + ecx * 0x15acu;
-L_1015bb13: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax)) == 0u) goto L_1015bb43;
-    if ((int32_t)(eax + 0x15acu) < (int32_t)0x10602918u)
+    ecx = g_10621810;
+    edx = g_10621810;
+    eax = (uintptr_t)(&((struct o_1057b1e8 *)&g_10579d38.a_14b0[0])->a_0[(int32_t)ecx]);
+L_1015bb13:;
+    if (((struct o_1015baf0_v1 *)eax)->f_0 == 0)
     {
-        eax = eax + 0x15acu;
-        edx = edx + 1u;
+        goto L_1015bb43;
+    }
+    if ((uintptr_t)((((struct o_1015baf0_v1 *)eax) + (1))) < (uintptr_t)(&g_10602918))
+    {
+        eax = (uintptr_t)((((struct o_1015baf0_v1 *)eax) + (1)));
+        edx = ((uint32_t)edx) + 1u;
         goto L_1015bb13;
     }
-    edx = edx + 1u;
-L_1015bb25: ;
-    if ((int32_t)ecx <= 0) goto L_1015bb71;
-    eax = 0u;
-    edx = 0x1057b1e8u;
-L_1015bb30: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edx)) == 0u) goto L_1015bb5a;
-    if ((int32_t)(eax + 1u) < (int32_t)ecx)
+    edx = ((uint32_t)edx) + 1u;
+L_1015bb25:;
+    if (((int32_t)ecx) <= 0)
     {
-        eax = eax + 1u;
-        edx = edx + 0x15acu;
+        goto L_1015bb71;
+    }
+    eax = 0u;
+    edx = (uintptr_t)(((struct o_1057b1e8 *)&g_10579d38.a_14b0[0]));
+L_1015bb30:;
+    if (((struct o_1015baf0_v1 *)edx)->f_0 == 0)
+    {
+        goto L_1015bb5a;
+    }
+    if (((int32_t)(((uint32_t)eax) + 1u)) < ((int32_t)ecx))
+    {
+        eax = ((uint32_t)eax) + 1u;
+        edx = (uintptr_t)((((struct o_1015baf0_v1 *)edx) + (1)));
         goto L_1015bb30;
     }
-    edx = edx + 0x15acu;
+    edx = (uintptr_t)((((struct o_1015baf0_v1 *)edx) + (1)));
     *out_edx = edx;
     return 0u;
-L_1015bb43: ;
-    *out_edx = edx * 0x56bu;
-    return 0x10579d38u + edx * 0x15acu;
-L_1015bb5a: ;
-    *out_edx = eax * 0x56bu;
-    return 0x10579d38u + eax * 0x15acu;
-L_1015bb71: ;
-    *out_edx = edx;
+L_1015bb43:;
+    *out_edx = ((uint32_t)edx) * 0x56bu;
+    return (uintptr_t)((r_10579d38 + ((int32_t)((uint32_t)edx)) * XI_BY(5548, 5756)));
+L_1015bb5a:;
+    *out_edx = ((uint32_t)eax) * 0x56bu;
+    return (uintptr_t)((r_10579d38 + ((int32_t)((uint32_t)eax)) * XI_BY(5548, 5756)));
+L_1015bb71:;
+    *out_edx = (uint32_t)edx;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_FindEmptySlot(a0) ((uint32_t)(uintptr_t)TargetMenu_FindEmptySlot((uintptr_t *)(uintptr_t)(a0)))

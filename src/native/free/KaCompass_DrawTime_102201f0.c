@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102201f0 */
 #define XI_TYPED
 #include "KaCompass_DrawTime_102201f0.h"
+#include "KaCompass_KaCompass_FlipTime_10220350.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_101c9780.h"
 #include "get_font_by_index_101c8c30.h"
@@ -9,18 +10,6 @@
 #include "ntGameMinGet_10103b30.h"
 #include "ntGameTimeGet_101039e0.h"
 
-/* not converted yet: KaCompass_KaCompass_FlipTime */
-#ifdef XI_JUDGE32
-#include "KaCompass_KaCompass_FlipTime_10220350.h"
-#ifdef XI_STACK
-#define KaCompass_KaCompass_FlipTime(sp, a0, a1, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(KaCompass_KaCompass_FlipTime)((struct KaCompass *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define KaCompass_KaCompass_FlipTime(sp, a0, a1, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(KaCompass_KaCompass_FlipTime)((struct KaCompass *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t KaCompass_KaCompass_FlipTime(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define KaCompass_KaCompass_FlipTime(sp, ...) (KaCompass_KaCompass_FlipTime)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -40,31 +29,31 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
 #define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(uint32_t *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(uint32_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-64)))
 #else
     struct o_100013c0_t3 l_74;
     uint32_t l_70;
     uint32_t l_6c;
-    struct o_10010020_4 l_68;
+    struct o_10005a40_v6732 l_68;
     struct o_100013c0_t3 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
-    struct o_10010020_4 l_50;
-    uintptr_t l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6146 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
     struct o_10002f00_r l_40;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -93,7 +82,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t **t19;
+    struct o_10119e70_v16 *t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
@@ -128,9 +117,9 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            in_edi = l_4c;
+            in_edi = l_4c.f_0;
             in_esi = l_48.f_0;
-            *out_edi = l_4c;
+            *out_edi = l_4c.f_0;
             *out_esi = l_48.f_0;
             goto E_10220201;
         case 2:
@@ -213,7 +202,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_4c = l_4c;
+            loc_4c = l_4c.f_0;
             loc_48 = l_48.f_0;
             loc_44 = l_44.f_0;
             goto E_10220342;
@@ -222,7 +211,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
     }
     l_44.f_0 = in_ebx;
     l_48.f_0 = in_esi;
-    l_4c = in_edi;
+    l_4c.f_0 = in_edi;
     if (self->f_2e == 0u)
     {
         loc_44 = in_ebx;
@@ -236,10 +225,10 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
         *out_eax = eax;
         *out_edx = in_edx;
         {
-            l_4c = in_edi;
+            l_4c.f_0 = in_edi;
             l_48.f_0 = in_esi;
             l_44.f_0 = in_ebx;
-            t1 = KaCompass_KaCompass_FlipTime(-80, (uintptr_t)self, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+            t1 = (XI_AT(-80) KaCompass_KaCompass_FlipTime((uintptr_t)self, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
         }
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -309,7 +298,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
         l_74.f_0 = 4u;
         *out_ecx = t17;
         *out_edx = t18;
-        t19 = (get_font_by_index(4u, &pnx_callee_eax), ((uint32_t **)pnx_callee_eax));
+        t19 = (get_font_by_index(4u, &pnx_callee_eax), ((struct o_10119e70_v16 *)pnx_callee_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         if (t19 == 0)
@@ -339,15 +328,15 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
                 pnx_callee_eax = (*out_eax);
                 t25 = (ntGameDayWeekGet(t22, &pnx_callee_eax), pnx_callee_eax);
             }
-            if ((*((uint32_t **)esi))[g_10385ee8[(int32_t)((uint32_t)t25)]] == 0u)
+            if (((struct o_10119e70_v16 *)esi)->f_0[g_10385ee8[(int32_t)((uint32_t)t25)]] == 0u)
             {
                 eax = t25;
-                ecx = (*((uint32_t **)esi))[g_10385ee8[(int32_t)((uint32_t)t25)]];
-                edx = (uintptr_t)(*((uint32_t **)esi));
+                ecx = ((struct o_10119e70_v16 *)esi)->f_0[g_10385ee8[(int32_t)((uint32_t)t25)]];
+                edx = (uintptr_t)((struct o_10119e70_v16 *)esi)->f_0;
             }
             else
             {
-                ecx = (*((uint32_t **)esi))[g_10385ee8[(int32_t)((uint32_t)t25)]];
+                ecx = ((struct o_10119e70_v16 *)esi)->f_0[g_10385ee8[(int32_t)((uint32_t)t25)]];
             E_10220288:;
                 l_50.f_0 = 0u;
                 l_54.f_0 = 0u;
@@ -376,7 +365,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
             {
                 loc_44 = l_44.f_0;
                 loc_48 = l_48.f_0;
-                loc_4c = l_4c;
+                loc_4c = l_4c.f_0;
             }
             else
             {
@@ -387,7 +376,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
                 {
                     loc_44 = l_44.f_0;
                     loc_48 = l_48.f_0;
-                    loc_4c = l_4c;
+                    loc_4c = l_4c.f_0;
                 }
                 else
                 {
@@ -397,22 +386,22 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
                     {
                         loc_44 = l_44.f_0;
                         loc_48 = l_48.f_0;
-                        loc_4c = l_4c;
+                        loc_4c = l_4c.f_0;
                     }
                     else
                     {
                     E_102202ca:;
-                        if ((*((struct x_CEnv ***)ecx))[g_10385ef8[(int32_t)((uint32_t)(((int32_t)((((uint16_t)eax) - 4u) - ((uint32_t)(((int32_t)(((uint16_t)eax) - 4u)) >> 0x1fu)))) >> 1u))]] == 0)
+                        if ((*((struct o_10146340_v444 ***)ecx))[g_10385ef8[(int32_t)((uint32_t)(((int32_t)((((uint16_t)eax) - 4u) - ((uint32_t)(((int32_t)(((uint16_t)eax) - 4u)) >> 0x1fu)))) >> 1u))]] == 0)
                         {
                             loc_44 = l_44.f_0;
                             loc_48 = l_48.f_0;
-                            loc_4c = l_4c;
+                            loc_4c = l_4c.f_0;
                         }
                         else
                         {
                             edx = g_10385ef8[(int32_t)((uint32_t)(((int32_t)((((uint16_t)eax) - 4u) - ((uint32_t)(((int32_t)(((uint16_t)eax) - 4u)) >> 0x1fu)))) >> 1u))];
-                            esi = (uintptr_t)(*((struct x_CEnv ***)ecx))[g_10385ef8[(int32_t)((uint32_t)(((int32_t)((((uint16_t)eax) - 4u) - ((uint32_t)(((int32_t)(((uint16_t)eax) - 4u)) >> 0x1fu)))) >> 1u))]];
-                            eax = (uintptr_t)(*((struct x_CEnv ***)ecx));
+                            esi = (uintptr_t)(*((struct o_10146340_v444 ***)ecx))[g_10385ef8[(int32_t)((uint32_t)(((int32_t)((((uint16_t)eax) - 4u) - ((uint32_t)(((int32_t)(((uint16_t)eax) - 4u)) >> 0x1fu)))) >> 1u))]];
+                            eax = (uintptr_t)(*((struct o_10146340_v444 ***)ecx));
                         E_102202ec:;
                             l_50.f_0 = 0u;
                             l_54.f_0 = 0u;
@@ -442,7 +431,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
                             {
                                 loc_44 = l_44.f_0;
                                 loc_48 = l_48.f_0;
-                                loc_4c = l_4c;
+                                loc_4c = l_4c.f_0;
                             }
                             else
                             {
@@ -459,7 +448,7 @@ void KaCompass_DrawTime(uint32_t pnx_entry, struct o_102201f0_1 *self, uintptr_t
                                 }
                                 loc_44 = l_44.f_0;
                                 loc_48 = l_48.f_0;
-                                loc_4c = l_4c;
+                                loc_4c = l_4c.f_0;
                             }
                         }
                     }
@@ -474,7 +463,6 @@ E_10220342:;
     return;
 }
 
-#undef KaCompass_KaCompass_FlipTime
 #undef fn_10312031
 #undef l_40
 #undef l_44

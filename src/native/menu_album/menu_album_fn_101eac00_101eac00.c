@@ -15,7 +15,7 @@ void menu_album_fn_101eac00(struct o_1013aab0_0 *self, uint32_t in_eax, uintptr_
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    self->f_0 = (uintptr_t)c_10339c40;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10339c40;
     if (g_10662f68 == 0)
     {
         eax = in_eax;
@@ -36,7 +36,7 @@ void menu_album_fn_101eac00(struct o_1013aab0_0 *self, uint32_t in_eax, uintptr_
         eax = t4;
         edx = t5;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     CTkObject_dtor();
     return;

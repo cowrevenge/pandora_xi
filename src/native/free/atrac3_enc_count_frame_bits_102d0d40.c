@@ -1,26 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d0d40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d0d40 */
+#define XI_TYPED
 #include "atrac3_enc_count_frame_bits_102d0d40.h"
 
-void atrac3_enc_count_frame_bits(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void atrac3_enc_count_frame_bits(uint32_t param_1, struct o_102d0d40_1 *param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    int iVar2;
-    int iVar3;
-    int iVar4;
-    iVar4 = 0;
-      iVar2 = xi_ld32(XI_PTR(unsigned char *, 0x10344dc8u + 4u * (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (256))))) + 0xff >> 8;
-      xi_st32(XI_PTR(unsigned char *, param_2) + (260), (uint32_t)(iVar2));
-      iVar3 = param_1 + 0x2af0 + iVar2 * 0xcc;
-      do {
-        piVar1 = (uint32_t)(iVar3 + -0xcc);
-        iVar3 = iVar3 + -0xcc;
-        iVar2 = iVar2 + -1;
-        iVar4 = iVar4 + xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
-      } while (iVar2 != 0);
-      *out_eax = (uint32_t)((iVar4 * 3 + xi_ld32(XI_PTR(unsigned char *, param_2) + (260))) * 3); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    t1 = (uint32_t)(((int32_t)((*(uint32_t *)(r_10344dc8 + ((int32_t)(param_2->f_100)) * 4)) + 0xffu)) >> 8u);
+    param_2->f_104 = t1;
+    eax = t1;
+    ecx = (param_1 + (t1 * 0xccu)) + 0x2af0u;
+    edx = 0u;
+L_102d0d78:;
+    if (eax != 1u)
+    {
+        eax = eax - 1u;
+        edx = edx + ((uint32_t *)ecx)[-51];
+        ecx = (uintptr_t)(((uint32_t *)ecx) + (-51));
+        goto L_102d0d78;
+    }
+    edx = edx + ((uint32_t *)ecx)[-51];
+    {
+        *out_eax = (edx * 9u) + (param_2->f_104 * 3u);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define atrac3_enc_count_frame_bits(a0, a1, a2) atrac3_enc_count_frame_bits((a0), (struct o_102d0d40_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

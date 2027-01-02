@@ -4,7 +4,7 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t RecvItemSame(void *self, struct o_100ec6c0_1 *arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t RecvItemSame(void *self, struct o_100669d0_v1810 *arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -54,4 +54,4 @@ L_100ec6e0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvItemSame(a0, a1, a2, a3, a4, a5) (XI_SP(a3) RecvItemSame((void *)(uintptr_t)(a0), (struct o_100ec6c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define RecvItemSame(a0, a1, a2, a3, a4, a5) (XI_SP(a3) RecvItemSame((void *)(uintptr_t)(a0), (struct o_100669d0_v1810 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

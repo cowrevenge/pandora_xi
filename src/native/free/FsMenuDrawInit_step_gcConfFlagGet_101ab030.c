@@ -1,69 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ab030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ab030 */
+#define XI_TYPED
 #include "FsMenuDrawInit_step_gcConfFlagGet_101ab030.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
-#include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 #include "gcConfFlagGet_100e47c0.h"
 #include "send_0x0DB_config_language_wrapper_b_100e4610.h"
 
-void FsMenuDrawInit_step_gcConfFlagGet(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void FsMenuDrawInit_step_gcConfFlagGet(struct x_menu_conf1 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint8_t **)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_8;
+    uint8_t *l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    l_4 = (uint8_t *)self;
+    l_8.f_0 = 0u;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     t1 = gcConfFlagGet(0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((uint8_t)t1 != 0u)
+    t3 = (uint32_t)(*out_edx);
+    if (((uint8_t)t1) != 0u)
     {
         ecx = t2;
         edx = t3;
-        xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+        l_8.f_0 = (uintptr_t)(&l_4);
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = pnx_gcall_at(pnx_esp, 0x100e47a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+        t4 = XI_CALL_AT(-4, (uintptr_t)c_100e47a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&l_4));
         t5 = (*out_ecx);
-        t6 = (*out_edx);
-        if ((uint8_t)t4 != 0u)
+        t6 = (uint32_t)(*out_edx);
+        if (((uint8_t)t4) != 0u)
         {
             ecx = t5;
             edx = t6;
-            if (xi_ld32(pnx_sp0 + (-4)) != 0u)
+            if (l_4 != 0)
             {
-                eax = xi_ld32(pnx_sp0 + (-4));
-                xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0xfbu));
+                eax = (uintptr_t)l_4;
+                *((uint8_t *)eax) = (uint8_t)((*((uint8_t *)eax)) & 0xfbu);
                 *out_ecx = ecx;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x4u;
-                t7 = (send_0x0DB_config_language_wrapper_b((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+                t7 = (send_0x0DB_config_language_wrapper_b(&pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
                 t8 = (*out_ecx);
-                t9 = (*out_edx);
-                if ((uint8_t)t7 == 0u)
+                t9 = (uint32_t)(*out_edx);
+                if (((uint8_t)t7) == 0u)
                 {
                     eax = t7;
                     ecx = t8;
                     edx = t9;
-                    xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1037ab38u));
-                    pnx_esp = pnx_sp0_src - 0x4u;
+                    l_8.f_0 = (uintptr_t)(&g_1037ab38);
                     (ErrorReport_NoOpVarargsB(), 0u);
                 }
             }
@@ -71,3 +71,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     }
     return;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMenuDrawInit_step_gcConfFlagGet(a0, a1, a2, a3, a4) (XI_SP(a2) FsMenuDrawInit_step_gcConfFlagGet((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

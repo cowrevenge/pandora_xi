@@ -38,7 +38,7 @@ void CTkDelivery_PhaseConfirmationWait(struct o_1012f410_0 *self, uintptr_t *out
             t1 = (uint32_t)((struct o_10014220_v6 *)g_104dfd98)->f_2ca18 - 1u;
             t2 = g_104dfd98;
             ((struct o_10014220_v6 *)t2)->f_2ca18 = t1;
-            self->f_1b4 = (uint16_t)3u;
+            self->a_0[2].f_8c_2 = (uint16_t)3u;
             eax = t2;
             edx = t1;
         }

@@ -12,7 +12,7 @@ uintptr_t CTkBattleMode_CTkBattleMode_OnUpdatePrimitive(struct o_1012ae80_0 *sel
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_100446a0_v233 *t1;
+    struct o_10005a40_v7194 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;

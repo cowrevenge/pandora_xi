@@ -10,19 +10,19 @@ void KaListBox_EnableDraw(struct o_10221c30_0 *self, uintptr_t edx_tail, uintptr
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uintptr_t t1;
+    struct o_10221c30_v0 *t1;
     if (self->f_8 == 0)
     {
-        eax = self->f_8;
+        eax = (uintptr_t)self->f_8;
         edx = edx_tail;
     }
     else
     {
-        eax = self->f_8;
+        eax = (uintptr_t)self->f_8;
         ((struct o_10221c30_v0 *)eax)->f_69 = (uint8_t)1u;
         t1 = self->f_8;
-        ((struct o_10221c30_v0 *)t1)->f_6a = (uint8_t)1u;
-        eax = t1;
+        t1->f_6a = (uint8_t)1u;
+        eax = (uintptr_t)t1;
         edx = ((uint32_t)edx_tail & 0xffffff00u) | 1u;
     }
     *out_edx = edx;

@@ -15,10 +15,7 @@ uint32_t sqskBone_logic_small(uintptr_t arg_0x4, uintptr_t *out_edx)
     t1->f_68 = 0x3f800000u;
     arg_0x4 = (uintptr_t)(&t1->f_68);
     *out_edx = 0x3f800000u;
-    {
-        SqQuat_NormalizeVec4((struct o_10026ef0_0 *)((struct x_KzFQuat *)arg_0x4), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu);
-        return 0u;
-    }
+    return SqQuat_NormalizeVec4((struct o_10026ef0_0 *)((struct o_10003710_v59 *)arg_0x4), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

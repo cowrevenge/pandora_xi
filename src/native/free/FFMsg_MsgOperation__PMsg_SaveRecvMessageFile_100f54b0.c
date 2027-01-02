@@ -91,12 +91,12 @@ uint32_t FFMsg_MsgOperation__PMsg_SaveRecvMessageFile(uint32_t pnx_entry, struct
     E_100f54e6:;
     }
 E_100f54e9:;
-    *out_eax = (uintptr_t)(&arg1->a_0[2]);
+    *out_eax = (uintptr_t)(((unsigned char *)arg1 + 8));
     *out_edx = edx;
     {
         l_10.f_0 = 1u;
         pnx_callee_eax = (*out_eax);
-        t4 = (XI_AT(-24) FFMsg_MsgOperation_fileWrite(0u, (struct o_100f3f10_1 *)arg1, arg2, (struct o_10002780_0 *)(&arg1->a_0[2]), (*out_edi), (*out_edx), (*out_esi), 0u, (uint32_t)(*out_edi), (struct o_100f3f10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-24) FFMsg_MsgOperation_fileWrite(0u, (struct o_100f3f10_1 *)arg1, arg2, (uintptr_t *)(((unsigned char *)arg1 + 8)), (*out_edi), (*out_edx), (*out_esi), 0u, (uint32_t)(*out_edi), (struct o_100f3f10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t5 = (*out_edx);
     eax = t4;

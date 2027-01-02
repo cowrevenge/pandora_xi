@@ -4,7 +4,7 @@
 
 void XiCollisionActor_XiCollisionActor_empty_vslot253(struct o_100a4720_0 *param_1, uint32_t param_2)
 {
-    param_1->f_5ec = (uint8_t)param_2;
+    param_1->f_5ec_1 = (uint8_t)param_2;
     return;
 }
 

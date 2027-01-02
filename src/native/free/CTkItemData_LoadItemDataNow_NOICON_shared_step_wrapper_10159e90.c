@@ -1,32 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159e90 */
+#define XI_TYPED
 #include "CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper_10159e90.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_shared_step_1015af60.h"
 
-uint32_t CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper(uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t reg_ecx = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-
+    uintptr_t t2;
     eax = in_eax;
     edx = in_edx;
-    esi = 0x10601468u;
+    esi = (uintptr_t)(&g_10601468);
     edi = 0x64u;
-L_10159e9c: ;
+L_10159e9c:;
     *out_eax = eax;
-    t1 = CTkItemData_LoadItemDataNow_NOICON_shared_step(XI_CAST(unsigned char *, esi - 0x15acu), (*out_eax), esi - 0x15acu, reg_esi, (*out_eax), edx, &reg_ecx, out_edx);
+    t1 = CTkItemData_LoadItemDataNow_NOICON_shared_step(((struct o_1015af60_0 *)((unsigned char *)((void *)esi) - XI_BY(5548, 5580))), (*out_eax), (uintptr_t)(((struct o_1015af60_0 *)((unsigned char *)((void *)esi) - XI_BY(5548, 5580)))), reg_esi, (*out_eax), edx, &reg_ecx, out_edx);
     t2 = (*out_edx);
     if (edi != 1u)
     {
         eax = t1;
         edx = t2;
-        esi = esi - 0x15acu;
+        esi = (uintptr_t)(((struct o_1015af60_0 *)((unsigned char *)((void *)esi) - XI_BY(5548, 5580))));
         edi = edi - 1u;
         goto L_10159e9c;
     }
@@ -35,3 +34,6 @@ L_10159e9c: ;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper(a0, a1, a2, a3, a4) CTkItemData_LoadItemDataNow_NOICON_shared_step_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

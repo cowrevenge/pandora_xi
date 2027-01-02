@@ -4,8 +4,8 @@
 
 uint32_t Rand_global_state_routine(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uint32_t a_4;
-    a_4 = arg_0x4;
+    uint32_t arg_at_4;
+    arg_at_4 = arg_0x4;
     uint32_t eax;
     uint32_t t1;
     if (arg_0x4 != 4u)
@@ -22,7 +22,7 @@ L_1006c0b0:;
         goto L_1006c0c2;
     }
     arg_0x4 = 1u;
-    a_4 = arg_0x4;
+    arg_at_4 = arg_0x4;
     xi_fpush(pnx_st, pnx_top, (double)((int32_t)arg_0x4));
     return eax;
 L_1006c0c2:;
@@ -31,13 +31,13 @@ L_1006c0c2:;
         goto L_1006c0d4;
     }
     arg_0x4 = 2u;
-    a_4 = arg_0x4;
+    arg_at_4 = arg_0x4;
     xi_fpush(pnx_st, pnx_top, (double)((int32_t)arg_0x4));
     return eax;
 L_1006c0d4:;
     t1 = (eax != 0x18u) + 3u;
     arg_0x4 = t1;
-    a_4 = arg_0x4;
+    arg_at_4 = arg_0x4;
     xi_fpush(pnx_st, pnx_top, (double)((int32_t)arg_0x4));
     return eax;
     return eax;

@@ -13,8 +13,8 @@ uint32_t gcMainDivisionNetStateSet(uintptr_t arg1, uint32_t in_eax)
     }
     return in_eax & 0xffffff00u;
 L_100f059d:;
-    ((struct o_100e19a0_v0 *)ecx)->a_15110[6] = (uint8_t)((struct o_100eb1b0_v3 *)arg1)->f_0;
-    t1 = ((struct o_100eb1b0_v3 *)arg1)->f_1;
+    ((struct o_100e19a0_v0 *)ecx)->a_15110[6] = (uint8_t)((struct o_1000de20_2 *)arg1)->f_0;
+    t1 = ((struct o_1000de20_2 *)arg1)->f_1;
     ((struct o_100e19a0_v0 *)g_104df770)->a_15110[7] = (uint8_t)((uint8_t)t1);
     return (((uint32_t)arg1 | t1) & 0xffffff00u) | 1u;
 }

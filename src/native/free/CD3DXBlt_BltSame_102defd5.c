@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102defd5 */
 #define XI_TYPED
 #include "CD3DXBlt_BltSame_102defd5.h"
-
-/* not converted yet: CD3DXBlt_BltSame_DXTn */
-#ifdef XI_JUDGE32
 #include "CD3DXBlt_BltSame_DXTn_102ddda6.h"
-#define CD3DXBlt_BltSame_DXTn(a0, a1, a2) ((uintptr_t)(uint32_t)(CD3DXBlt_BltSame_DXTn)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CD3DXBlt_BltSame_DXTn(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_102defd5_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -40,12 +34,12 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_10;
-    uint32_t loc_14;
+    uintptr_t loc_14;
     uint32_t loc_8;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -504,26 +498,26 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
         ecx = (uintptr_t)self->f_0;
         edx = self->f_4->f_4;
     E_102deff9:;
-        if (((struct o_1000c050_v5 *)ecx)->f_10 != 0u)
+        if (((struct o_100083d0_v160 *)ecx)->f_10 != 0u)
         {
             goto L_102df103;
         }
     E_102df005:;
-        if (((struct o_102defd5_v236 *)eax)->f_1058 != ((struct o_102defd5_v236 *)ecx)->f_1058)
+        if (((struct o_102defd5_v236 *)eax)->f_1058 != ((struct o_102defd5_v237 *)ecx)->f_1058)
         {
             edx = ((struct o_102defd5_v236 *)eax)->f_1058;
             goto L_102df103;
         }
     E_102df017:;
         t1 = ((struct o_102defd5_v239 *)eax)->f_105c;
-        if (((struct o_102defd5_v239 *)eax)->f_105c != ((struct o_102defd5_v239 *)ecx)->f_105c)
+        if (((struct o_102defd5_v239 *)eax)->f_105c != ((struct o_102defd5_v241 *)ecx)->f_105c)
         {
             edx = t1;
             goto L_102df103;
         }
         loc_14 = t1;
     E_102df02c:;
-        if (((struct o_102defd5_v244 *)eax)->f_1060 != ((struct o_102defd5_v244 *)ecx)->f_1060)
+        if (((struct o_102defd5_v244 *)eax)->f_1060 != ((struct o_102defd5_v245 *)ecx)->f_1060)
         {
             edx = ((struct o_102defd5_v244 *)eax)->f_1060;
             goto L_102df103;
@@ -537,7 +531,7 @@ uintptr_t CD3DXBlt_BltSame(uint32_t pnx_entry, struct o_102defd5_1 *self, uint32
     E_102df043:;
         *out_eax = eax;
         *out_edx = edx;
-        t2 = ((uint32_t)CD3DXBlt_BltSame_DXTn((uintptr_t)self, in_df, out_edx));
+        t2 = CD3DXBlt_BltSame_DXTn((uintptr_t)self, in_df, out_edx);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -606,14 +600,14 @@ E_102df05e:;
     edx = 0u;
 L_102df06d:;
 E_102df06d:;
-    if (((struct o_102defd5_v244 *)eax)->f_1060 != 0u)
+    if (((struct o_102defd5_v245 *)eax)->f_1060 != 0u)
     {
     E_102df07e:;
         loc_8 = 0u;
         loc_10 = l_10.f_0;
     L_102df083:;
     E_102df083:;
-        if (loc_14 == 0u)
+        if (loc_14 == 0)
         {
             edx = ((struct o_102defd5_v291 *)eax)->f_18 + (((struct o_102defd5_v291 *)eax)->f_1054 * loc_8);
             loc_10 = 0u;
@@ -677,7 +671,6 @@ E_102df103:;
     return 0u;
 }
 
-#undef CD3DXBlt_BltSame_DXTn
 #undef l_10
 #undef l_14
 #undef l_18

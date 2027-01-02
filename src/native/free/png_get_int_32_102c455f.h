@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t png_get_int_32(struct o_102c453c_0 *arg1);
+uint32_t png_get_int_32(uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define png_get_int_32(a0) png_get_int_32((struct o_102c453c_0 *)(uintptr_t)(a0))
+#define png_get_int_32(a0) png_get_int_32((uintptr_t)(uintptr_t)(a0))
 #endif

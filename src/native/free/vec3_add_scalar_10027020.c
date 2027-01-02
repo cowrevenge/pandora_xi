@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "vec3_add_scalar_10027020.h"
 
-void vec3_add_scalar(struct o_1001e6d0_1 *param_1, float param_2, uintptr_t *out_eax)
+void vec3_add_scalar(struct o_10003890_v392 *param_1, float param_2, uintptr_t *out_eax)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void vec3_add_scalar(struct o_1001e6d0_1 *param_1, float param_2, uintptr_t *out
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_add_scalar(a0, a1, a2) vec3_add_scalar((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define vec3_add_scalar(a0, a1, a2) vec3_add_scalar((struct o_10003890_v392 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

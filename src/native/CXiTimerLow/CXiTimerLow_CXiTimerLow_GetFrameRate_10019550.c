@@ -12,7 +12,7 @@ uint32_t CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019
 #endif
     double d2;
     uint32_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     switch (pnx_entry)
     {
@@ -34,9 +34,9 @@ uint32_t CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019
             break;
     }
     t1 = XI_CALL_AT(-12, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
-    if ((uint32_t)t1 - self->f_1c != self->f_c)
+    if ((uint32_t)t1 - (uint32_t)self->f_1c != self->f_c)
     {
-        eax = ((uint32_t)t1 - self->f_1c) - (uint32_t)self->f_c;
+        eax = ((uint32_t)t1 - (uint32_t)self->f_1c) - (uint32_t)self->f_c;
         edx = self->f_1c;
     }
     else

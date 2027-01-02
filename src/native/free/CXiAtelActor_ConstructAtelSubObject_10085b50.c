@@ -6,7 +6,7 @@
 #include "CXiSchStatus_GetTarget_i_1018c790.h"
 #include "CXiSchStatus_ctor_1018c610.h"
 
-uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_t arg1, struct o_10085b50_v39 **arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_t arg1, struct o_10085b50_0 **arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,7 +37,7 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
     struct o_10085b50_t3 *t3;
     uint32_t t4;
     uint32_t t5;
-    struct o_10085b50_v39 *t6;
+    struct o_10085b50_0 *t6;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
@@ -58,7 +58,7 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t3 = (CXiSchStatus_ctor((struct o_100a8fb0_v426 *)((struct o_10085b50_t3 *)eax), &pnx_callee_eax, out_edx), ((struct o_10085b50_t3 *)pnx_callee_eax));
+        t3 = (CXiSchStatus_ctor((struct o_100a8e30_v282 *)((struct o_10085b50_t3 *)eax), &pnx_callee_eax, out_edx), ((struct o_10085b50_t3 *)pnx_callee_eax));
     }
     t4 = (uint32_t)(*out_edx);
     if (t3 == 0)
@@ -76,7 +76,7 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
         {
             l_18.f_0 = 0u;
             pnx_callee_eax = reg_eax;
-            ((XI_AT(-44) CXiAtelActor_ConstructAtelSubObject_step_free_buffer((struct o_1018c6b0_0 *)((struct o_10085b50_t3 *)ebp), (struct o_1018c6b0_1 *)self, 0u, 0u, arg1, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            ((XI_AT(-44) CXiAtelActor_ConstructAtelSubObject_step_free_buffer((struct o_1018c6b0_0 *)((struct o_10085b50_t3 *)ebp), self, 0u, 0u, arg1, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t5 = (uint32_t)(*out_edx);
         if (((int32_t)arg1) <= 0)
@@ -103,9 +103,9 @@ uintptr_t CXiAtelActor_ConstructAtelSubObject(struct o_10085b50_0 *self, uint32_
                 eax = ((uint32_t)loc_4) + (uint32_t)((struct o_10085b50_t3 *)ebp)->f_c->f_20;
                 edx = t7;
                 esi = (uintptr_t)t6;
-                if (((struct o_10085b50_v39 *)esi)->f_70 != 0)
+                if (((struct o_10085b50_0 *)esi)->f_70 != 0)
                 {
-                    esi = (uintptr_t)((struct o_10085b50_v39 *)esi)->f_70;
+                    esi = (uintptr_t)((struct o_10085b50_0 *)esi)->f_70;
                     t8 = ((struct o_10057c20_v82 *)esi)->f_78;
                     ((struct o_10085b50_v51 *)eax)->f_4 = t8;
                     edx = t8;
@@ -142,4 +142,4 @@ L_10085be3:;
 #undef l_18
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiAtelActor_ConstructAtelSubObject(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CXiAtelActor_ConstructAtelSubObject((struct o_10085b50_0 *)(uintptr_t)(a0), (a1), (struct o_10085b50_v39 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))
+#define CXiAtelActor_ConstructAtelSubObject(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) CXiAtelActor_ConstructAtelSubObject((struct o_10085b50_0 *)(uintptr_t)(a0), (a1), (struct o_10085b50_0 **)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))

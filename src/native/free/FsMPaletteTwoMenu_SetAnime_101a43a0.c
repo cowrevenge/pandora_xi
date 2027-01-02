@@ -4,7 +4,7 @@
 
 uintptr_t FsMPaletteTwoMenu_SetAnime(struct o_101a3cf0_0 *param_1, uintptr_t in_eax)
 {
-    param_1->f_29_1 = (uint8_t)1u;
+    param_1->a_0[0].f_29_1 = (uint8_t)1u;
     return in_eax;
 }
 

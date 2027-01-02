@@ -6,15 +6,15 @@
 uint32_t YkWndClinkItem_bit_math_small(uintptr_t self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_n18491 **eax;
+    struct o_n22441 **eax;
     uint32_t ecx;
     uint32_t edx;
-    struct o_n18491 **t1;
+    struct o_n22441 **t1;
     uintptr_t t2;
     uint32_t t3;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n18491 **)pnx_callee_eax));
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n22441 **)pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))

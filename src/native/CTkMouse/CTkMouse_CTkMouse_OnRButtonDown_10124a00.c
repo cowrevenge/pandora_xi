@@ -109,7 +109,7 @@ uint32_t CTkMouse_CTkMouse_OnRButtonDown(struct o_10124a00_0 *self, uintptr_t *o
         {
             if (self->f_4d != 5u)
             {
-                *((uint32_t *)&g_104e1958.a_0[0].p_3f0) = 1u;
+                *((uintptr_t *)&g_104e1958.a_0[0].p_3f0) = 1u;
             }
         }
     }

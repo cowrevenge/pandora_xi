@@ -19,7 +19,7 @@ uintptr_t atrac3_enc_window_scalar(uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr
     uint32_t t3;
     struct o_102cbf00_v31 *t4;
     uint32_t t5;
-    eax = (uintptr_t)((struct x_KzFQuat *)arg_0x4);
+    eax = (uintptr_t)((struct o_10003710_v59 *)arg_0x4);
     loc_4 = 0x20u;
 L_102cbf13:;
     t1 = ((struct o_100a0110_v2 *)eax)->f_4 * 2u;

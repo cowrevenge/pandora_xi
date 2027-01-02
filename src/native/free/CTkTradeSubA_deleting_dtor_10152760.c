@@ -10,7 +10,7 @@ void CTkTradeSubA_deleting_dtor(struct o_1012ac00_0 *param_1, uint32_t param_2, 
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     g_10578490 = 0;
-    param_1->f_0 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_eax = (CTkObject_dtor(), 0u);
     if ((param_2 & 1) != 0)
     {

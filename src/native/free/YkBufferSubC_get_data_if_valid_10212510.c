@@ -9,7 +9,7 @@ void YkBufferSubC_get_data_if_valid(struct o_10212510_0 *param_1, uintptr_t *out
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->p_4);
+    *out_eax = (uintptr_t)(&param_1->a_0[1]);
     return;
 }
 

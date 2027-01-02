@@ -4,7 +4,7 @@
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -41,4 +41,4 @@ void YmTask_dtor_step_file_buffer_free_step_ReleaseChain(uint32_t in_edi, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_dtor_step_file_buffer_free_step_ReleaseChain(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmTask_dtor_step_file_buffer_free_step_ReleaseChain((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define YmTask_dtor_step_file_buffer_free_step_ReleaseChain(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmTask_dtor_step_file_buffer_free_step_ReleaseChain((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

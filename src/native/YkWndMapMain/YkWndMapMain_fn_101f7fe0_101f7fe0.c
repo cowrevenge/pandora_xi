@@ -1,44 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7fe0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndMapMain_fn_101f7fe0_101f7fe0.h"
 
-uint32_t YkWndMapMain_fn_101f7fe0(struct YkWndMapMain *self)
+uint32_t YkWndMapMain_fn_101f7fe0(struct o_101f7fe0_0 *self)
 {
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
-
-    ecx = (uint32_t)(uintptr_t)(self) + 0x6d4u;
+    ecx = (uintptr_t)(((unsigned char *)self + XI_BY(0x6d4, 0x8c4)));
     esi = 2u;
-L_101f7fef: ;
+L_101f7fef:;
     edx = 0xau;
-L_101f7ff4: ;
+L_101f7ff4:;
     eax = 0u;
-L_101f7ff6: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax + ecx + 4u)) == 0u) goto L_101f8002;
-    if ((int32_t)(eax + 1u) < 16)
+L_101f7ff6:;
+    if ((*(uint8_t *)((unsigned char *)((struct o_101f7fe0_v1 *)ecx) + 4 + ((int32_t)((uint32_t)eax)))) == 0u)
     {
-        eax = eax + 1u;
+        goto L_101f8002;
+    }
+    if (((int32_t)((uint32_t)eax + 1u)) < 16)
+    {
+        eax = (uint32_t)eax + 1u;
         goto L_101f7ff6;
     }
-    eax = eax + 1u;
-L_101f8002: ;
+    eax = (uint32_t)eax + 1u;
+L_101f8002:;
     if (eax == 0x10u)
     {
-        xi_st8(XI_PTR(unsigned char *, ecx + 0x13u), (uint8_t)(0u));
+        ((struct o_101f7fe0_v1 *)ecx)->f_13 = (uint8_t)0u;
     }
     if (edx != 1u)
     {
-        ecx = ecx + 0x16u;
+        ecx = (uintptr_t)((((struct o_101f7fe0_v1 *)ecx) + (1)));
         edx = edx - 1u;
         goto L_101f7ff4;
     }
-    ecx = ecx + 0x16u;
+    ecx = (uintptr_t)((((struct o_101f7fe0_v1 *)ecx) + (1)));
     if (esi != 1u)
     {
         esi = esi - 1u;
         goto L_101f7fef;
     }
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_fn_101f7fe0(a0) YkWndMapMain_fn_101f7fe0((struct o_101f7fe0_0 *)(uintptr_t)(a0))

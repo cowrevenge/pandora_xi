@@ -25,10 +25,10 @@ uintptr_t gcZoneBackUpPos(void)
     eax = g_104dfd94;
     return (uint32_t)eax & 0xffffff00u;
 L_100f9d7c:;
-    ((uint32_t)gcZonePOLProc(((struct o_100f9ca0_v1 *)eax)->f_0, eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, ((struct o_100f9ca0_v1 *)eax)->f_0));
-    t1 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_44bb0 + 1u;
+    ((uint32_t)gcZonePOLProc(((struct o_100f9940_v16 *)eax)->f_0, eax, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, ((struct o_100f9940_v16 *)eax)->f_0));
+    t1 = ((struct o_100f9940_v16 *)g_104dfd94)->f_44bb0 + 1u;
     t2 = g_104dfd94;
-    ((struct o_100f9ca0_v1 *)t2)->f_44bb0 = t1;
+    ((struct o_100f9940_v16 *)t2)->f_44bb0 = t1;
     return ((uint32_t)t2 & 0xffffff00u) | 1u;
     return eax;
 }

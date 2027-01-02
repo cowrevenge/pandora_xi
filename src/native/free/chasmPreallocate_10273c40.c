@@ -3,19 +3,8 @@
 #include "chasmPreallocate_10273c40.h"
 #include "Chasm_in_file_chasm_c_shared_step_10273db0.h"
 #include "Chn_InitDefaults_wrapper_10273fc0.h"
-
-/* not converted yet: sqMemPoolAlloc */
-#ifdef XI_JUDGE32
 #include "sqMemPoolAlloc_10275da0.h"
-#ifdef XI_STACK
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
-#endif
+
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -79,7 +68,7 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
             uintptr_t ecx = ((uint32_t)edi + ((uint32_t)edi * 2u)) << 2;
             *out_ecx = ecx;
             *out_esi = (uintptr_t)self;
-            eax = ((uint32_t)sqMemPoolAlloc(-36, 0x0u, 0xf2u, 1u, ecx, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            eax = (XI_AT(-36) sqMemPoolAlloc(0u, 0xf2u, 1u, ecx, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             ebp = 0u;
             *out_ebp = ebp;
             *out_eax = (uint32_t)eax;
@@ -97,9 +86,9 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
                 do
                 {
                     edx = self->f_10 + ((uint32_t)edi);
-                    *out_edx = (uintptr_t)((struct x_menu_lnowin *)edx);
+                    *out_edx = (uintptr_t)((struct o_10003640_1 *)edx);
                     *out_eax = eax;
-                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct x_menu_lnowin *)edx), out_ecx);
+                    *out_eax = Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)((struct o_10003640_1 *)edx), out_ecx);
                     eax = self->f_c;
                     ++ebp;
                     edi = (uint32_t)edi + (0xcu);
@@ -125,7 +114,7 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
             eax = (uint32_t)eax << (3);
             *out_eax = eax;
             *out_esi = (uintptr_t)self;
-            eax = ((uint32_t)sqMemPoolAlloc(-32, 0x0u, 0xfdu, 1u, eax, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            eax = (XI_AT(-32) sqMemPoolAlloc(0u, 0xfdu, 1u, eax, (uintptr_t)(&g_103b24f4), in_df, ebp, ebx, edi, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             *out_eax = (uint32_t)eax;
             *out_esi = (uintptr_t)self;
             self->f_20 = (uint32_t)eax;
@@ -170,7 +159,6 @@ uintptr_t chasmPreallocate(struct o_10273c40_0 *self, uintptr_t count1, uintptr_
     return eax;
 }
 
-#undef sqMemPoolAlloc
 #undef sq_debug_printf
 
 /* the judge's shim includes this file and calls it with 32-bit words */

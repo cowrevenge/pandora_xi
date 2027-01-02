@@ -7,17 +7,16 @@ uintptr_t fn_1031b0f6(uintptr_t in_eax, uint8_t *in_ebp, double *pnx_st, unsigne
     double x0;
     if (((int8_t)in_ebp[-144]) > 0)
     {
-        x0 = g_103d0980;
+        x0 = xi_ld80((uint32_t)(uintptr_t)(&g_103d0980));
     }
     else
     {
-        x0 = g_103d0980;
+        x0 = xi_ld80((uint32_t)(uintptr_t)(&g_103d0980));
         in_ebp[-144] = (uint8_t)1u;
     }
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     xi_fpush(pnx_st, pnx_top, x0);
     return in_eax;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

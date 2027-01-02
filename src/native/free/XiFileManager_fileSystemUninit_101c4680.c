@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "XiFileManager_fileSystemUninit_101c4680.h"
 
-uint32_t XiFileManager_fileSystemUninit(struct o_101c4680_0 *self)
+uint32_t XiFileManager_fileSystemUninit(struct o_1015bc40_v133 *self)
 {
     XI_ENTER
-    struct o_101c4680_v0 *ecx;
+    struct o_101c4570_v0 *ecx;
     if (self->f_4 != 0)
     {
         ecx = self->f_4;
@@ -17,4 +17,4 @@ uint32_t XiFileManager_fileSystemUninit(struct o_101c4680_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_fileSystemUninit(a0, a1) (XI_SP(a1) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)(uintptr_t)(a0)))
+#define XiFileManager_fileSystemUninit(a0, a1) (XI_SP(a1) XiFileManager_fileSystemUninit((struct o_1015bc40_v133 *)(uintptr_t)(a0)))

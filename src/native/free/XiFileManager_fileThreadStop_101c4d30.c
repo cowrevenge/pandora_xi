@@ -5,8 +5,8 @@
 
 uint32_t XiFileManager_fileThreadStop(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_1000be50_v51 *in0_ecx = ((struct o_1000be50_v51 *)(*out_ecx));
-    struct o_1000be50_v51 *self = in0_ecx;
+    struct o_1000d400_0 *in0_ecx = ((struct o_1000d400_0 *)(*out_ecx));
+    struct o_1000d400_0 *self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     {

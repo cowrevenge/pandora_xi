@@ -4,6 +4,6 @@
 
 void Lobby_clear_global_indirect(void)
 {
-    g_10669094 = 0;
+    *((uintptr_t *)&g_10668c78.a_0[0].p_41c) = 0;
     return;
 }

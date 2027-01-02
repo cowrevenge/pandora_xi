@@ -1,40 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0160 */
+#define XI_TYPED
 #include "menu_itemctrl_fn_100e0160_100e0160.h"
 #include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t menu_itemctrl_fn_100e0160(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t menu_itemctrl_fn_100e0160(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (g_104dfd98 == 0)
     {
         eax = in_eax;
         goto L_100e018d;
     }
-    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    edi = edx + 0x3aeb0u;
+    edx = g_104dfd98;
+    edi = (uint32_t)edx + 0x3aeb0u;
     eax = 0u;
     ecx = 0x3ccu;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    *out_eax = eax;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x105u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x105u, out_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 != 0u)
+    if (t1 != 0)
     {
         eax = t1;
         ecx = t2;
@@ -42,16 +44,18 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_100e0191;
     }
     eax = t1;
-L_100e018d: ;
-    return eax & 0xffffff00u;
-L_100e0191: ;
-    xi_st16(XI_PTR(unsigned char *, eax) + (8), (uint16_t)((uint16_t)arg2));
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(arg1));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    enQueSet(eax, 0xcu, 0u, &pnx_callee_edx);
-    t4 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st16(XI_PTR(unsigned char *, t4) + (245220), (uint16_t)((uint16_t)arg2));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (245216), (uint32_t)(arg1));
-    return (t4 & 0xffffff00u) | 1u;
-    return eax;
+L_100e018d:;
+    return (uint32_t)eax & 0xffffff00u;
+L_100e0191:;
+    ((struct o_100e0160_v21 *)eax)->f_8 = (uint16_t)((uint16_t)arg2);
+    ((struct o_100e0160_v21 *)eax)->f_4 = arg1;
+    enQueSet((struct o_100ddd20_0 *)eax, 0xcu, 0u, &pnx_callee_edx);
+    t4 = g_104dfd98;
+    ((struct o_10014220_v6 *)t4)->f_3bde4 = (uint16_t)((uint16_t)arg2);
+    ((struct o_10014220_v6 *)g_104dfd98)->f_3bde0 = arg1;
+    return ((uint32_t)t4 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_itemctrl_fn_100e0160(a0, a1, a2, a3, a4, a5, a6, a7) menu_itemctrl_fn_100e0160((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

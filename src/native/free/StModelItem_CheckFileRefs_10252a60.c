@@ -7,11 +7,9 @@ uint32_t StModelItem_CheckFileRefs(uint32_t pnx_entry, struct o_10252a60_1 *arg1
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -85,10 +83,8 @@ uint32_t StModelItem_CheckFileRefs(uint32_t pnx_entry, struct o_10252a60_1 *arg1
             *out_eax = eax;
             *out_edx = in_edx;
             {
-                l_c.f_0 = eax;
                 reg_ecx = g_10662dcc;
-                (XI_AT(-16) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx));
-                t1 = 0u;
+                t1 = (XI_AT(-16) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx, eax));
             }
             t2 = (*out_edx);
             if (((uint8_t)t1) == 0u)
@@ -109,10 +105,8 @@ uint32_t StModelItem_CheckFileRefs(uint32_t pnx_entry, struct o_10252a60_1 *arg1
         E_10252a8b:;
             *out_eax = eax;
             {
-                l_c.f_0 = edi;
                 reg_ecx = g_10662dcc;
-                (XI_AT(-16) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx));
-                t4 = 0u;
+                t4 = (XI_AT(-16) XiFileManager_fn_101c4a30((*out_eax), &reg_ecx, out_edx, edi));
             }
             if (((uint8_t)t4) != 0u)
             {
@@ -130,7 +124,6 @@ E_10252aa2:;
 
 #undef l_4
 #undef l_8
-#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define StModelItem_CheckFileRefs(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) StModelItem_CheckFileRefs(((a0) == 0x10252a6au ? 1u : (a0) == 0x10252a71u ? 2u : (a0) == 0x10252a85u ? 3u : (a0) == 0x10252a8bu ? 4u : (a0) == 0x10252a9cu ? 5u : (a0) == 0x10252aa2u ? 6u : 0u), (struct o_10252a60_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

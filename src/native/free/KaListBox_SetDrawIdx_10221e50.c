@@ -2,21 +2,15 @@
 #define XI_TYPED
 #include "KaListBox_SetDrawIdx_10221e50.h"
 #include "KaListBox_KaListBox_SetCursorIndex_10221e10.h"
-
-/* not converted yet: KaListBox_KaListBox_SetDrawIdx_inner_step */
-#ifdef XI_JUDGE32
 #include "KaListBox_KaListBox_SetDrawIdx_inner_step_10221dc0.h"
-#define KaListBox_KaListBox_SetDrawIdx_inner_step(a0, a1, a2) ((uintptr_t)(uint32_t)(KaListBox_KaListBox_SetDrawIdx_inner_step)((struct KaListBox *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t KaListBox_KaListBox_SetDrawIdx_inner_step(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t KaListBox_SetDrawIdx(struct o_10221e50_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    uintptr_t t10;
+    uint32_t t10;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -46,7 +40,7 @@ uintptr_t KaListBox_SetDrawIdx(struct o_10221e50_0 *self, uintptr_t in_edx, uint
     edx = (uint32_t)ecx + (uint32_t)self->f_48;
     t1 = (uint32_t)eax + self->f_58;
     *out_edx = (uint32_t)edx;
-    t2 = KaListBox_KaListBox_SetDrawIdx_inner_step((uintptr_t)self, t1, out_edx);
+    t2 = KaListBox_KaListBox_SetDrawIdx_inner_step((struct o_10221dc0_0 *)self, t1, out_edx);
     t3 = (*out_edx);
     KaListBox_KaListBox_SetCursorIndex((struct o_10221e10_0 *)self, t2, out_edx);
     eax = self->f_38;
@@ -69,13 +63,13 @@ L_10221e96:;
     eax = self->f_8;
     if (self->f_5e == 0u)
     {
-        eax = (uintptr_t)((struct o_10221c30_v0 *)eax)->f_88;
+        eax = (uintptr_t)((struct o_10221e50_v22 *)eax)->f_88;
         goto L_10221eb8;
     }
-    eax = (uintptr_t)((struct o_10221c30_v0 *)eax)->f_88;
+    eax = (uintptr_t)((struct o_10221e50_v22 *)eax)->f_88;
     t9 = self->f_38;
     ((struct o_10221e50_v24 *)eax)->f_14 = t9;
-    t10 = self->f_40;
+    t10 = (uint32_t)self->f_40;
     ((struct o_10221e50_v24 *)eax)->f_10 = t10;
     *out_edx = t9;
     return (uintptr_t)((struct o_10221e50_v24 *)eax);
@@ -86,8 +80,6 @@ L_10221ec6:;
     *out_edx = edx;
     return eax;
 }
-
-#undef KaListBox_KaListBox_SetDrawIdx_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define KaListBox_SetDrawIdx(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)KaListBox_SetDrawIdx((struct o_10221e50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

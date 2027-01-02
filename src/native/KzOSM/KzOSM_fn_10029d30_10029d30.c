@@ -1,66 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029d30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029d30 */
+#define XI_TYPED
 #include "KzOSM_fn_10029d30_10029d30.h"
 #include "CYyMotionQueList_Init_1001abf0.h"
 #include "CYySkl_ctor_10034230.h"
 
-uint32_t KzOSM_fn_10029d30(struct KzOSM *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+struct o_10029d30_v14 *KzOSM_fn_10029d30(struct o_10029d30_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    self->field_0x0 = (void *)(uintptr_t)(0x103299f0u);
-;
+    uintptr_t t4;
+    uintptr_t t5;
+    self->f_0 = (struct o_101d4be0_v15 *)c_103299f0;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CYySkl_ctor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 8u)), 0u);
+    t1 = (CYySkl_ctor((struct o_10034230_0 *)(&self->f_8)), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
     ebx = 7u;
-    edi = (uint32_t)(uintptr_t)(self) + 0x24u;
-L_10029d4b: ;
+    edi = (uintptr_t)(&self->a_24[0]);
+L_10029d4b:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (CYyMotionQueList_Init(XI_CAST(uint32_t *, edi)), 0u);
+    t3 = (CYyMotionQueList_Init((struct o_1001abf0_0 *)((struct o_10029d30_v6 *)edi)), 0u);
     t4 = (*out_edx);
     if (ebx != 1u)
     {
         eax = t3;
         edx = t4;
         ebx = ebx - 1u;
-        edi = edi + 0x14u;
+        edi = (uintptr_t)(&((struct o_10029d30_v6 *)edi)->a_0[5]);
         goto L_10029d4b;
     }
-    self->field_0x0 = (void *)(uintptr_t)(0x1032a710u);
-;
-    self->field_0x4 = (uint32_t)(0u);
-;
-    self->field_0x20 = (uint32_t)(0u);
-;
-    self->field_0xc0 = (uint32_t)(0u);
-;
-    self->field_0xb0 = (uint32_t)((XI_GLOBAL(uint32_t, 0x103514f4u)));
-;
-    self->field_0xb4 = (uint32_t)((XI_GLOBAL(uint32_t, 0x103514f8u)));
-;
-    t5 = (XI_GLOBAL(uint32_t, 0x103514fcu));
-    self->field_0xb8 = (uint32_t)(t5);
-;
-    self->field_0xbc = (uint32_t)(0xbf800000u);
-;
-    self->field_0xc4 = (uint32_t)(0xffffffffu);
-;
+    self->f_0 = (struct o_101d4be0_v15 *)c_1032a710;
+    self->f_4 = 0;
+    self->f_20 = 0;
+    self->f_c0 = 0u;
+    self->f_b0 = g_103514f4;
+    self->f_b4 = g_103514f8;
+    t5 = g_103514fc;
+    self->f_b8 = t5;
+    self->f_bc = 0xbf800000u;
+    self->f_c4 = 0xffffffffu;
     *out_edx = t5;
-return (uint32_t)(uintptr_t)(self);
-    return eax;
+    return (struct o_10029d30_v14 *)self;
+    return (struct o_10029d30_v14 *)XI_NARROW(eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_fn_10029d30(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)KzOSM_fn_10029d30((struct o_10029d30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

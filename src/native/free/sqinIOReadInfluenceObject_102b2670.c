@@ -6,32 +6,10 @@
 #include "fn_10313922_10313922.h"
 #include "fn_10313fa8_10313fa8.h"
 #include "sqIOReadItems_10292420.h"
+#include "sqMemFree_10276110.h"
+#include "sqMemPoolAlloc_10275da0.h"
 #include "sqinClusterNew_102af560.h"
 
-/* not converted yet: sqMemPoolAlloc */
-#ifdef XI_JUDGE32
-#include "sqMemPoolAlloc_10275da0.h"
-#ifdef XI_STACK
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
-#endif
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -60,44 +38,44 @@ uintptr_t sqinIOReadInfluenceObject(uint32_t pnx_entry, void *self, uintptr_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_298 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-664)))
-#define l_294 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-660)))
-#define l_290 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-656)))
-#define l_28c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-652)))
-#define l_288 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-648)))
-#define l_284 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-644)))
-#define l_280 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-640)))
-#define l_27c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-636)))
-#define l_278 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-632)))
-#define l_274 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-628)))
-#define l_270 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-624)))
+#define l_298 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-664)))
+#define l_294 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-660)))
+#define l_290 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-656)))
+#define l_28c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-652)))
+#define l_288 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-648)))
+#define l_284 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-644)))
+#define l_280 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-640)))
+#define l_27c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-636)))
+#define l_278 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-632)))
+#define l_274 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-628)))
+#define l_270 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-624)))
 #define l_26c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-620)))
 #define l_268 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-616)))
 #define l_264 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-612)))
-#define l_260 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-608)))
-#define l_25c (*(struct o_10014390_v713 **)(uintptr_t)(xi_my + (-604)))
-#define l_258 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-600)))
+#define l_260 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-608)))
+#define l_25c (*(struct o_10005a40_v6653 **)(uintptr_t)(xi_my + (-604)))
+#define l_258 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-600)))
 #define l_254 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-596)))
 #define l_250 (*(uint8_t *)(uintptr_t)(xi_my + (-592)))
 #define l_50 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-80)))
 #else
-    struct o_10010020_4 l_298;
-    struct o_10010020_4 l_294;
-    struct o_10010020_4 l_290;
-    struct o_10010020_4 l_28c;
-    struct o_10010020_4 l_288;
-    struct o_10010020_4 l_284;
-    struct o_10010020_4 l_280;
-    struct o_10010020_4 l_27c;
-    struct o_10010020_4 l_278;
-    struct o_10010020_4 l_274;
-    struct o_10010020_4 l_270;
+    struct o_10005a40_v6732 l_298;
+    struct o_10005a40_v6732 l_294;
+    struct o_10005a40_v6732 l_290;
+    struct o_10005a40_v6732 l_28c;
+    struct o_10005a40_v6732 l_288;
+    struct o_10005a40_v6732 l_284;
+    struct o_10005a40_v6732 l_280;
+    struct o_10005a40_v6732 l_27c;
+    struct o_10005a40_v6732 l_278;
+    struct o_10005a40_v6732 l_274;
+    struct o_10005a40_v6732 l_270;
     struct o_100013c0_t3 l_26c;
     struct o_100013c0_t3 l_268;
     struct o_100013c0_t3 l_264;
-    struct o_10010020_4 l_260;
-    struct o_10014390_v713 *l_25c;
-    struct o_10010020_4 l_258;
+    struct o_10005a40_v6732 l_260;
+    struct o_10005a40_v6653 *l_25c;
+    struct o_10005a40_v6732 l_258;
     struct o_100013c0_t3 l_254;
     uint8_t l_250;
     struct x_YmMcb l_50;
@@ -146,7 +124,7 @@ uintptr_t sqinIOReadInfluenceObject(uint32_t pnx_entry, void *self, uintptr_t ar
     uint32_t t25;
     uintptr_t t26;
     uint32_t t27;
-    uint32_t t28;
+    uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
     uint32_t t30;
@@ -159,7 +137,7 @@ uintptr_t sqinIOReadInfluenceObject(uint32_t pnx_entry, void *self, uintptr_t ar
     uintptr_t t37;
     uintptr_t t38;
     uint32_t t39;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t40;
     uint32_t t41;
     uint32_t t42;
@@ -167,7 +145,7 @@ uintptr_t sqinIOReadInfluenceObject(uint32_t pnx_entry, void *self, uintptr_t ar
     uintptr_t t44;
     uint32_t t45;
     uintptr_t t46;
-    uint32_t t47;
+    uintptr_t t47;
     uintptr_t t48;
     uint32_t t49;
     uintptr_t t5;
@@ -177,15 +155,15 @@ uintptr_t sqinIOReadInfluenceObject(uint32_t pnx_entry, void *self, uintptr_t ar
     uintptr_t t53;
     uint32_t t54;
     uint32_t t55;
-    uintptr_t t56;
+    uint32_t t56;
     uint32_t t57;
-    struct o_10014390_v713 *t59;
-    uintptr_t t6;
+    struct o_10005a40_v6653 *t59;
+    uint32_t t6;
     uint32_t t60;
     uintptr_t t61;
     uint32_t t62;
     uint32_t t63;
-    uintptr_t t64;
+    uint32_t t64;
     uint32_t t65;
     uintptr_t t67;
     uint32_t t68;
@@ -1119,7 +1097,7 @@ E_102b26bf:;
         l_25c = l_25c;
         l_258.f_0 = l_258.f_0;
         l_254.f_0 = l_254.f_0;
-        t4 = (XI_AT(-640) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&l_254), 4u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        t4 = (uint32_t)(XI_AT(-640) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&l_254), 4u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
     t5 = (*out_edx);
     eax = t4;
@@ -1139,7 +1117,7 @@ E_102b26ce:;
         l_26c.f_0 = l_26c.f_0;
         l_268.f_0 = l_268.f_0;
         l_264.f_0 = l_264.f_0;
-        t6 = (XI_AT(-656) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&l_50), 1u, 0x50u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        t6 = (uint32_t)(XI_AT(-656) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&l_50), 1u, 0x50u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
     t7 = (*out_ecx);
     eax = t6;
@@ -1468,7 +1446,7 @@ E_102b2813:;
         l_260.f_0 = l_260.f_0;
         l_25c = l_25c;
         pnx_callee_eax = (*out_eax);
-        t22 = ((uint32_t)sqMemPoolAlloc(-640, 0x0u, 0x3bcu, 1u, (uint32_t)ebx * 4u, (uintptr_t)(&g_103bf904), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t22 = (uint32_t)(XI_AT(-640) sqMemPoolAlloc(0u, 0x3bcu, 1u, (uint32_t)ebx * 4u, (uintptr_t)(&g_103bf904), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t23 = (uint32_t)(*out_ecx);
     t24 = (uint32_t)(*out_edx);
@@ -1491,7 +1469,7 @@ E_102b282c:;
         l_270.f_0 = 0x3bcu;
         l_26c.f_0 = l_26c.f_0;
         pnx_callee_eax = (*out_eax);
-        t25 = ((uint32_t)sqMemPoolAlloc(-656, 0x0u, 0x3bdu, 1u, esi, (uintptr_t)(&g_103bf904), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t25 = (uint32_t)(XI_AT(-656) sqMemPoolAlloc(0u, 0x3bdu, 1u, esi, (uintptr_t)(&g_103bf904), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t26 = (*out_ecx);
     t27 = (uint32_t)(*out_edx);
@@ -1500,7 +1478,7 @@ E_102b282c:;
     ebp = eax;
     eax = t25;
 E_102b2840:;
-    l_25c = (struct o_10014390_v713 *)((struct o_10001e70_v187 *)eax);
+    l_25c = (struct o_10005a40_v6653 *)((struct o_10001520_v178 *)eax);
     l_290.f_0 = 0x200u;
     l_294.f_0 = arg2;
     *out_eax = arg2;
@@ -1508,7 +1486,7 @@ E_102b2840:;
     {
         l_28c.f_0 = 1u;
         l_288.f_0 = l_288.f_0;
-        t28 = ((uint32_t)sqinIOParseSkinText_in_file_sqinIO(-664, 0x0u, (uintptr_t)((void *)ecx), arg2, 0x200u, in_af, in_cf, in_df, (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t28 = sqinIOParseSkinText_in_file_sqinIO(-664, 0x0u, (uintptr_t)((void *)ecx), arg2, 0x200u, in_af, in_cf, in_df, (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     }
     t29 = (*out_ecx);
     t30 = (uint32_t)(*out_edx);
@@ -1570,7 +1548,7 @@ E_102b288d:;
     ecx = t37;
     edx = t38;
 E_102b2893:;
-    ((struct o_10010020_4 *)ebp)->f_0 = eax;
+    ((struct o_10005a40_v6732 *)ebp)->f_0 = eax;
     if (((int32_t)ebx) <= 1)
     {
         goto L_102b28c0;
@@ -1619,7 +1597,7 @@ E_102b28c0:;
     l_278.f_0 = edi;
     *out_eax = eax;
     *out_ecx = ecx;
-    t45 = ((uint32_t)sqMemFree(-636, edi, (uintptr_t)(&g_103bf904), 0x3c3u, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    t45 = (uint32_t)(XI_AT(-636) sqMemFree(edi, (uintptr_t)(&g_103bf904), 0x3c3u, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t46 = (*out_ecx);
     eax = t45;
     ecx = t46;
@@ -1631,7 +1609,7 @@ E_102b28d0:;
     {
         l_278.f_0 = l_278.f_0;
         l_274.f_0 = (uintptr_t)(&g_103bf904);
-        t47 = ((uint32_t)sqinIOParseSkinText_in_file_sqinIO(-644, 0x0u, (uintptr_t)((void *)ecx), arg2, 0x200u, in_af, in_cf, in_df, (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t47 = sqinIOParseSkinText_in_file_sqinIO(-644, 0x0u, (uintptr_t)((void *)ecx), arg2, 0x200u, in_af, in_cf, in_df, (*out_eax), (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebp), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     }
     t48 = (*out_ecx);
     t49 = (uint32_t)(*out_edx);
@@ -1691,7 +1669,7 @@ E_102b291b:;
         l_270.f_0 = (uintptr_t)(&g_103bfba0);
         t55 = (uint32_t)(XI_AT(-636) fn_10313922((void *)ecx, (struct x_menu_conf1 *)eax, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx));
     }
-    t56 = (*out_ecx);
+    t56 = (uint32_t)(*out_ecx);
     t57 = (uint32_t)(*out_edx);
     d58 = xi_fpop(pnx_st, pnx_top);
     eax = t55;
@@ -1734,7 +1712,7 @@ E_102b293f:;
         l_270.f_0 = (uintptr_t)(&g_103bfba0);
         t63 = (uint32_t)(XI_AT(-636) fn_10313922((void *)ecx, (struct x_menu_conf1 *)eax, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx));
     }
-    t64 = (*out_ecx);
+    t64 = (uint32_t)(*out_ecx);
     t65 = (uint32_t)(*out_edx);
     d66 = xi_fpop(pnx_st, pnx_top);
     eax = t63;
@@ -1757,7 +1735,7 @@ E_102b2950:;
     *out_eax = eax;
     *out_ecx = t67;
     *out_edx = edx;
-    t68 = ((uint32_t)sqMemFree(-636, t67, (uintptr_t)(&g_103bf904), 0x3cau, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    t68 = (uint32_t)(XI_AT(-636) sqMemFree(t67, (uintptr_t)(&g_103bf904), 0x3cau, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t69 = (uint32_t)(*out_ecx);
     t70 = (uint32_t)(*out_edx);
     eax = t68;
@@ -1787,8 +1765,6 @@ E_102b296c:;
     return (uintptr_t)((struct o_102b2670_v1229 *)eax);
 }
 
-#undef sqMemPoolAlloc
-#undef sqMemFree
 #undef sq_debug_printf
 #undef sqinIOParseSkinText_in_file_sqinIO
 #undef l_250

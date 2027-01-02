@@ -1,72 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e4a36.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e4a36 */
+#define XI_TYPED
 #include "CD3DXCodec_A8P8_Decode_102e4a36.h"
 #include "CD3DXCodec_ColorKey_102e23f6.h"
 
-uint32_t CD3DXCodec_A8P8_Decode(unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CD3DXCodec_A8P8_Decode(struct o_102e4a36_0 *self, uint32_t arg2, uint32_t in_df, uint32_t arg_0x4, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     double d9;
-    uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t eax;
+    struct o_102e4a36_v21 *edi;
+    uintptr_t edx;
+    struct o_10111f10_t3 *esi;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    struct o_10111f10_t3 *t6;
     uint32_t t7;
     uint32_t t8;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) * 2u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u)) * arg2 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u)) * arg_0x4;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
-    t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1054u));
-    t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1050u));
+    t1 = (((uint32_t)self->f_18 + ((uint32_t)self->f_1058 * 2u)) + (self->f_1054 * arg2)) + (self->f_1050 * arg_0x4);
+    t2 = (uint32_t)self->f_18;
+    t3 = self->f_1054;
+    t4 = self->f_1050;
     t5 = arg_0x4;
     arg_0x4 = t1;
-    if (t2 + t3 * arg2 + t4 * t5 >= t1)
+    if (((t2 + (t3 * arg2)) + (t4 * t5)) >= t1)
     {
-        eax = t2 + t3 * arg2 + t4 * t5;
+        eax = (t2 + (t3 * arg2)) + (t4 * t5);
         edx = arg_0xc;
     }
     else
     {
-        eax = t2 + t3 * arg2 + t4 * t5;
+        eax = (t2 + (t3 * arg2)) + (t4 * t5);
         edx = arg_0xc;
-L_102e4a68: ;
-        t6 = (uint32_t)(uintptr_t)(self) + xi_ld8(XI_PTR(unsigned char *, eax)) * 0x10u + 0x30u;
+    L_102e4a68:;
+        t6 = &self->a_30[((struct o_100024f0_v27 *)eax)->f_0];
         esi = t6;
-        edi = edx;
-        xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi))));
-        xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi))));
-        xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi))));
-        xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi))));
-        t7 = xi_ld8(XI_PTR(unsigned char *, eax + 1u));
+        edi = ((struct o_102e4a36_v21 *)edx);
+        edi->f_0 = esi->f_0;
+        edi->f_0 = esi->f_0;
+        edi->f_0 = esi->f_0;
+        edi->f_0 = esi->f_0;
+        t7 = ((struct o_100024f0_v27 *)eax)->f_1;
         arg_0xc = t7;
         t8 = arg_0x4;
-        d9 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x10329e94u)));
-        xi_stf32(XI_PTR(unsigned char *, edx + 0xcu), (float)((float)d9));
-        if (eax + 2u < t8)
+        d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0xc))) * ((double)g_10329e94));
+        ((struct o_102e4a36_v21 *)edx)->f_c = (float)((float)d9);
+        if ((uintptr_t)((((struct o_100024f0_v27 *)eax) + (1))) < t8)
         {
-            eax = eax + 2u;
-            edx = edx + 0x10u;
+            eax = (uintptr_t)((((struct o_100024f0_v27 *)eax) + (1)));
+            edx = (uintptr_t)((((struct o_102e4a36_v21 *)edx) + (1)));
             goto L_102e4a68;
         }
-        eax = eax + 2u;
-        edx = edx + 0x10u;
+        eax = (uintptr_t)((((struct o_100024f0_v27 *)eax) + (1)));
+        edx = (uintptr_t)((((struct o_102e4a36_v21 *)edx) + (1)));
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) != 0u)
+    if (self->f_10 != 0u)
     {
-        t10 = edx - (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) << 4u);
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u)) << 4u;
+        t10 = (uint32_t)edx - ((uint32_t)self->f_1058 << 4u);
+        *out_eax = (uint32_t)self->f_1058 << 4u;
         *out_edx = t10;
-        t11 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1058u));
-        t12 = CD3DXCodec_ColorKey(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), t10, 0u, pnx_st, pnx_top, pnx_fcw);
+        t11 = self->f_1058;
+        t12 = CD3DXCodec_ColorKey((struct o_102e23f6_0 *)self, t10, 0u, pnx_st, pnx_top, pnx_fcw);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;
@@ -74,3 +73,6 @@ L_102e4a68: ;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXCodec_A8P8_Decode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)CD3DXCodec_A8P8_Decode((struct o_102e4a36_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

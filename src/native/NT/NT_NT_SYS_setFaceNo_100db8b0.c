@@ -8,7 +8,7 @@ void NT_NT_SYS_setFaceNo(struct o_10024a70_8 *param_1, uintptr_t param_2, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    (matsui_setfaceno((struct o_10057e10_v161 *)((struct o_10024a70_8 *)(*out_ecx)), (*out_eax), &pnx_callee_ecx), 0u);
+    (matsui_setfaceno((struct o_1004e8d0_v10344 *)((struct o_10024a70_8 *)(*out_ecx)), (*out_eax), &pnx_callee_ecx), 0u);
     *out_eax = 1;
     return;
 }

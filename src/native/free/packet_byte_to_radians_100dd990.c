@@ -4,12 +4,12 @@
 
 uint32_t packet_byte_to_radians(uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uintptr_t a_4;
-    a_4 = arg_0x4;
+    uintptr_t arg_at_4;
+    arg_at_4 = arg_0x4;
     uintptr_t t1;
     t1 = (uint8_t)arg_0x4;
     arg_0x4 = t1;
-    a_4 = t1;
+    arg_at_4 = t1;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_10331818)) * ((double)g_1032ae50)));
     return 0u;
     return 0u;

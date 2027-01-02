@@ -2,31 +2,9 @@
 #define XI_TYPED
 #include "CTkItemCtrl_OnDrawCalc_1013a5b0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-
-/* not converted yet: CTkMenuCtrlData_SetCursol */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_SetCursol_10118db0.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
-#else
-#define CTkMenuCtrlData_SetCursol(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_SetCursol)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_SetCursol(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuCtrlData_SetCursol(sp, ...) (CTkMenuCtrlData_SetCursol)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
+#include "CTkMenuCtrlData_SetCursol_10118db0.h"
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -34,17 +12,17 @@ extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintp
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_eax, uintptr_t machine_edi, struct o_1013a5b0_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_eax, uintptr_t machine_edi, struct o_1013a5b0_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -70,7 +48,7 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
     uintptr_t t2;
     uintptr_t t20;
     uint32_t t21;
-    struct o_10124b70_t3 *t22;
+    struct o_100c3480_v837 *t22;
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t3;
@@ -88,11 +66,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a5cd;
         case 2:
@@ -101,11 +79,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a5d1;
         case 3:
@@ -114,11 +92,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a5e5;
         case 4:
@@ -127,11 +105,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a5e9;
         case 5:
@@ -140,11 +118,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a606;
         case 6:
@@ -153,11 +131,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a610;
         case 7:
@@ -166,11 +144,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a616;
         case 8:
@@ -179,11 +157,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a62f;
         case 9:
@@ -192,11 +170,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a63f;
         case 10:
@@ -205,11 +183,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a660;
         case 11:
@@ -218,11 +196,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a668;
         case 12:
@@ -231,11 +209,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a672;
         case 13:
@@ -244,11 +222,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a67f;
         case 14:
@@ -257,11 +235,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a684;
         case 15:
@@ -270,11 +248,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a692;
         case 16:
@@ -283,11 +261,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a6a3;
         case 17:
@@ -296,11 +274,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a6a9;
         case 18:
@@ -309,11 +287,11 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_1013a6b1;
         default:
@@ -323,10 +301,10 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
     *out_edx = in_edx;
     {
         l_1c.f_0 = 0x3eu;
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         l_4.f_0 = in_ebx;
-        t1 = CTkInputCtrl_fn_10123a70(-32, 4u, in_eax, (*out_ebx), (*out_edx), 1u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t1 = (XI_AT(-32) CTkInputCtrl_fn_10123a70(4u, in_eax, (*out_ebx), (*out_edx), 1u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -340,10 +318,10 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
         *out_edx = edx;
         {
             l_1c.f_0 = 0x3eu;
-            l_c = in_edi;
+            l_c.f_0 = in_edi;
             l_8.f_0 = in_esi;
             l_4.f_0 = in_ebx;
-            t4 = CTkInputCtrl_fn_10123a70(-32, 4u, eax, (*out_ebx), (*out_edx), 0u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+            t4 = (XI_AT(-32) CTkInputCtrl_fn_10123a70(4u, eax, (*out_ebx), (*out_edx), 0u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
         }
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -357,10 +335,10 @@ uintptr_t CTkItemCtrl_OnDrawCalc(uint32_t pnx_entry, struct o_1013a5b0_1 *self, 
             *out_edx = edx;
             {
                 l_1c.f_0 = 0x3eu;
-                l_c = in_edi;
+                l_c.f_0 = in_edi;
                 l_8.f_0 = in_esi;
                 l_4.f_0 = in_ebx;
-                t7 = ((uint32_t)CTkInputCtrl_fn_10123a70(-32, 4u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
+                t7 = (uint32_t)(XI_AT(-32) CTkInputCtrl_fn_10123a70(4u, eax, (*out_ebx), (*out_edx), 0x8bu, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
             }
             t8 = (*out_ecx);
             t9 = (*out_edx);
@@ -492,7 +470,7 @@ E_1013a692:;
         E_1013a6a9:;
             *out_ebx = 1u;
             *out_edx = edx;
-            t23 = CTkMenuCtrlData_SetCursol(-24, 0x0u, ecx, 0u, 0u, in_df, eax, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), 1u, 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t23 = (XI_AT(-24) CTkMenuCtrlData_SetCursol(0u, (struct o_10118db0_1 *)ecx, 0u, 0u, in_df, eax, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (struct o_10118db0_1 *)(*out_esi), 1u, 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t24 = (*out_edx);
             eax = t23;
             edx = t24;
@@ -508,8 +486,6 @@ E_1013a6b1:;
     return eax;
 }
 
-#undef CTkMenuCtrlData_SetCursol
-#undef CTkInputCtrl_fn_10123a70
 #undef free_ftol_10311c6c
 #undef l_1c
 #undef l_4
@@ -517,4 +493,4 @@ E_1013a6b1:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemCtrl_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a17) CTkItemCtrl_OnDrawCalc(((a0) == 0x1013a5cdu ? 1u : (a0) == 0x1013a5d1u ? 2u : (a0) == 0x1013a5e5u ? 3u : (a0) == 0x1013a5e9u ? 4u : (a0) == 0x1013a606u ? 5u : (a0) == 0x1013a610u ? 6u : (a0) == 0x1013a616u ? 7u : (a0) == 0x1013a62fu ? 8u : (a0) == 0x1013a63fu ? 9u : (a0) == 0x1013a660u ? 10u : (a0) == 0x1013a668u ? 11u : (a0) == 0x1013a672u ? 12u : (a0) == 0x1013a67fu ? 13u : (a0) == 0x1013a684u ? 14u : (a0) == 0x1013a692u ? 15u : (a0) == 0x1013a6a3u ? 16u : (a0) == 0x1013a6a9u ? 17u : (a0) == 0x1013a6b1u ? 18u : 0u), (struct o_1013a5b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_1013a5b0_1 *)(uintptr_t)(a16), (a18), (a19), (a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))
+#define CTkItemCtrl_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25) ((uint32_t)(uintptr_t)(XI_SP(a17) CTkItemCtrl_OnDrawCalc(((a0) == 0x1013a5cdu ? 1u : (a0) == 0x1013a5d1u ? 2u : (a0) == 0x1013a5e5u ? 3u : (a0) == 0x1013a5e9u ? 4u : (a0) == 0x1013a606u ? 5u : (a0) == 0x1013a610u ? 6u : (a0) == 0x1013a616u ? 7u : (a0) == 0x1013a62fu ? 8u : (a0) == 0x1013a63fu ? 9u : (a0) == 0x1013a660u ? 10u : (a0) == 0x1013a668u ? 11u : (a0) == 0x1013a672u ? 12u : (a0) == 0x1013a67fu ? 13u : (a0) == 0x1013a684u ? 14u : (a0) == 0x1013a692u ? 15u : (a0) == 0x1013a6a3u ? 16u : (a0) == 0x1013a6a9u ? 17u : (a0) == 0x1013a6b1u ? 18u : 0u), (struct o_1013a5b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (struct o_1013a5b0_1 *)(uintptr_t)(a16), (a18), (a19), (a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25))))

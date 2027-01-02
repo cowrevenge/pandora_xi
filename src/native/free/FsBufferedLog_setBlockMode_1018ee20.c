@@ -12,7 +12,7 @@ uintptr_t FsBufferedLog_setBlockMode(struct o_1018ee20_0 *param_1, uint32_t para
     else
     {
         eax = param_1->f_4;
-        ((struct o_1018ee20_v3 *)eax)->f_da = (uint8_t)((uint8_t)param_2);
+        ((struct o_1018ed80_t3 *)eax)->f_da = (uint8_t)((uint8_t)param_2);
     }
     return eax;
 }

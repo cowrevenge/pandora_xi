@@ -2,33 +2,11 @@
 #define XI_TYPED
 #include "FsCSKButtons_OnDrawPrimitive_10192810.h"
 #include "CTkMenuCtrlData_Blur4Draw_10119f80.h"
+#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "FsCSKButtons__getKeytopData_10192c00.h"
 #include "YmMenuShape_Draw_1011fb60.h"
-
-/* not converted yet: CTkMenuCtrlData_GetButtonLocate */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_GetButtonLocate(sp, ...) (CTkMenuCtrlData_GetButtonLocate)(__VA_ARGS__)
-#endif
-/* not converted yet: YmMenuShape_ExtraDraw */
-#ifdef XI_JUDGE32
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
-#ifdef XI_STACK
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#else
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#endif
-#else
-extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmMenuShape_ExtraDraw(sp, ...) (YmMenuShape_ExtraDraw)(__VA_ARGS__)
-#endif
+
 /* not converted yet: FsCSKButtons_OnDrawPrimitive_inner_step */
 #ifdef XI_JUDGE32
 #include "FsCSKButtons_OnDrawPrimitive_inner_step_10192cc0.h"
@@ -40,49 +18,49 @@ uintptr_t FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, struct o_10192810_1 *
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint16_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t **)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_n18352 **)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_n22318 **)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint16_t *)(uintptr_t)(xi_my + (-16)))
 #define l_e (*(uint16_t *)(uintptr_t)(xi_my + (-14)))
 #define l_c (*(uint16_t *)(uintptr_t)(xi_my + (-12)))
 #define l_a (*(uint16_t *)(uintptr_t)(xi_my + (-10)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_50;
-    uintptr_t l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6146 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     uint16_t l_20;
     uintptr_t *l_1c;
-    uintptr_t l_18;
-    struct o_n18352 *l_14;
+    struct o_10005a40_v6146 l_18;
+    struct o_n22318 *l_14;
     uint16_t l_10;
     uint16_t l_e;
     uint16_t l_c;
     uint16_t l_a;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -179,7 +157,7 @@ uintptr_t FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, struct o_10192810_1 *
             edi = machine_edi;
             loc_40 = l_40.f_0;
             loc_1c = (uintptr_t)l_1c;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = (uintptr_t)l_14;
             goto E_10192877;
         case 5:
@@ -235,7 +213,7 @@ uintptr_t FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, struct o_10192810_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_4c = l_4c;
+            loc_4c = l_4c.f_0;
             loc_40 = l_40.f_0;
             goto E_10192929;
         case 11:
@@ -258,7 +236,7 @@ uintptr_t FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, struct o_10192810_1 *
             edi = machine_edi;
             loc_40 = l_40.f_0;
             loc_1c = (uintptr_t)l_1c;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             goto E_1019294d;
         case 13:
             eax = (*out_eax);
@@ -434,7 +412,7 @@ uintptr_t FsCSKButtons_OnDrawPrimitive(uint32_t pnx_entry, struct o_10192810_1 *
     l_e = (uint16_t)0u;
     l_c = (uint16_t)0u;
     l_a = (uint16_t)0u;
-    if (t1->f_8 == 0u)
+    if (t1->f_8 == 0)
     {
         edx = t1->f_8;
     E_1019283f:;
@@ -452,7 +430,7 @@ E_10192846:;
     l_30.f_0 = in_ebp;
     t3 = self->f_18;
     t4 = self->f_18->f_c;
-    l_20 = (uint16_t)((struct o_10192810_v213 *)self->f_8)->f_4c_2;
+    l_20 = (uint16_t)((struct o_10192810_v213 *)self->f_8)->f_4c;
     l_34.f_0 = t4;
     t5 = t3->f_4;
     l_38.f_0 = t5;
@@ -463,8 +441,8 @@ E_10192846:;
         t6 = (FsCSKButtons__getKeytopData(t5, (uint32_t)t4, &pnx_callee_eax), ((struct o_10192810_v224 *)pnx_callee_eax));
     }
     t7 = (*out_edx);
-    l_14 = (struct o_n18352 *)t6;
-    l_18 = 1u;
+    l_14 = (struct o_n22318 *)t6;
+    l_18.f_0 = 1u;
     l_1c = (uintptr_t *)t6;
     edx = t7;
     ebx = 1u;
@@ -480,9 +458,9 @@ E_10192877:;
     l_40.f_0 = (uintptr_t)(&l_10);
     *out_ebx = ebx;
     *out_edi = edi;
-    CTkMenuCtrlData_GetButtonLocate(-68, self->f_8, 1u, (uintptr_t)(&l_10), ebx, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-68) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_10), ebx, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx));
     t8 = (uint32_t)((int16_t)l_e);
-    l_4 = t8;
+    l_4.f_0 = t8;
     t9 = *l_1c;
     l_34.f_0 = t9;
     *out_eax = t9;
@@ -494,7 +472,7 @@ E_10192877:;
     t14 = (*out_edx);
     if (t12 == 0)
     {
-        ebx = l_18;
+        ebx = l_18.f_0;
         ebp = (uint32_t)((int16_t)t11);
         edi = t12;
     }
@@ -502,7 +480,7 @@ E_10192877:;
     {
         eax = t13;
         edx = t14;
-        ebx = l_18;
+        ebx = l_18.f_0;
         ebp = (uint32_t)((int16_t)t11);
         edi = t12;
     E_101928b5:;
@@ -521,7 +499,7 @@ E_10192877:;
     E_101928ca:;
         l_34.f_0 = edx;
         l_38.f_0 = 0x1eu;
-        t15 = l_4;
+        t15 = l_4.f_0;
         l_3c.f_0 = t15;
         l_40.f_0 = ebp;
         l_44.f_0 = edi;
@@ -535,7 +513,7 @@ L_10192931:;
 E_10192931:;
     t20 = l_1c + (1);
     l_1c = t20;
-    l_18 = (uint32_t)((uint32_t)ebx + 1u);
+    l_18.f_0 = (uint32_t)((uint32_t)ebx + 1u);
     if (((int32_t)ebx) < 9)
     {
         edx = ebx;
@@ -554,7 +532,7 @@ E_1019294d:;
     l_40.f_0 = (uintptr_t)(&l_10);
     *out_ebx = ebx;
     *out_edi = edi;
-    CTkMenuCtrlData_GetButtonLocate(-68, self->f_8, 1u, (uintptr_t)(&l_10), 0xbu, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-68) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_10), 0xbu, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx));
     if (((struct o_10192810_v245 *)(*self->f_14))->a_0[(int32_t)(l_14->f_24)] == 0)
     {
         eax = (uint32_t)((int16_t)l_10);
@@ -598,12 +576,12 @@ E_1019294d:;
                 l_40.f_0 = 0x80805020u;
                 l_44.f_0 = 0x3f800000u;
                 l_48.f_0 = 0x3f800000u;
-                l_4c = edx;
+                l_4c.f_0 = edx;
                 l_50.f_0 = eax;
                 *out_eax = eax;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t22 = YmMenuShape_ExtraDraw(-84, 0x0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                    t22 = (XI_AT(-84) YmMenuShape_ExtraDraw(0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 }
                 eax = t22;
             }
@@ -634,7 +612,7 @@ E_101929ce:;
     l_40.f_0 = (uintptr_t)(&l_10);
     *out_ebx = ebx;
     *out_edi = edi;
-    CTkMenuCtrlData_GetButtonLocate(-68, self->f_8, 1u, (uintptr_t)(&l_10), 0xcu, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-68) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_10), 0xcu, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx));
     if (((struct o_10192810_v245 *)(*self->f_14))->a_0[(int32_t)(((struct o_10192810_v355 *)ebx)->f_28)] == 0)
     {
         eax = (uint32_t)((int16_t)l_10);
@@ -675,12 +653,12 @@ E_101929ce:;
                 l_40.f_0 = 0x80805020u;
                 l_44.f_0 = 0x3f800000u;
                 l_48.f_0 = 0x3f800000u;
-                l_4c = edx;
+                l_4c.f_0 = edx;
                 l_50.f_0 = eax;
                 *out_eax = eax;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t25 = YmMenuShape_ExtraDraw(-84, 0x0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                    t25 = (XI_AT(-84) YmMenuShape_ExtraDraw(0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 }
                 eax = t25;
             }
@@ -711,7 +689,7 @@ E_10192a4b:;
     l_40.f_0 = (uintptr_t)(&l_10);
     *out_ebx = ebx;
     *out_edi = edi;
-    CTkMenuCtrlData_GetButtonLocate(-68, self->f_8, 1u, (uintptr_t)(&l_10), 0xau, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-68) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_10), 0xau, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx));
     if (((struct o_10192810_v245 *)(*self->f_14))->f_44 == 0u)
     {
         eax = (uint32_t)((int16_t)l_10);
@@ -766,8 +744,8 @@ E_101928db:;
     l_40.f_0 = t16;
     l_44.f_0 = 0x3f800000u;
     l_48.f_0 = 0x3f800000u;
-    t17 = l_4;
-    l_4c = t17;
+    t17 = l_4.f_0;
+    l_4c.f_0 = t17;
     eax = t17;
     loc_40 = t16;
     loc_4c = t17;
@@ -776,7 +754,7 @@ E_10192929:;
     l_50.f_0 = ebp;
     {
         pnx_callee_eax = (*out_eax);
-        YmMenuShape_ExtraDraw(-84, 0x0u, edi, 0x3f800000u, loc_40, 0u, 0u, ebp, loc_4c, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-84) YmMenuShape_ExtraDraw(0u, edi, 0x3f800000u, loc_40, 0u, 0u, ebp, loc_4c, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     goto L_10192931;
 L_10192903:;
@@ -788,8 +766,8 @@ E_10192903:;
     l_40.f_0 = t18;
     l_44.f_0 = 0x3f800000u;
     l_48.f_0 = 0x3f800000u;
-    t19 = l_4;
-    l_4c = t19;
+    t19 = l_4.f_0;
+    l_4c.f_0 = t19;
     eax = t18;
     loc_40 = t18;
     loc_4c = t19;
@@ -808,7 +786,7 @@ E_10192a9d:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t29 = YmMenuShape_ExtraDraw(-76, 0x0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t29 = (XI_AT(-76) YmMenuShape_ExtraDraw(0u, ecx, 0x3f800000u, 0x80805020u, 0u, 0u, eax, edx, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t30 = (*out_edx);
     *out_ebx = ebx;
@@ -843,8 +821,6 @@ E_10192acf:;
     return eax;
 }
 
-#undef CTkMenuCtrlData_GetButtonLocate
-#undef YmMenuShape_ExtraDraw
 #undef FsCSKButtons_OnDrawPrimitive_inner_step
 #undef l_10
 #undef l_14

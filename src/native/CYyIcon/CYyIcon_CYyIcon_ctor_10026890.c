@@ -10,10 +10,10 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -42,9 +42,9 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4.f_0;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4.f_0;
             goto E_100268f7;
         case 2:
@@ -52,9 +52,9 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4.f_0;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4.f_0;
             goto E_10026900;
         case 3:
@@ -62,9 +62,9 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4.f_0;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4.f_0;
             goto E_10026902;
         case 4:
@@ -72,9 +72,9 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4.f_0;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4.f_0;
             goto E_10026909;
         case 5:
@@ -82,9 +82,9 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
             ecx = (*out_ecx);
             edx = (*out_edx);
             self = machine_esi;
-            in_edi = l_8;
+            in_edi = l_8.f_0;
             in_esi = l_4.f_0;
-            *out_edi = l_8;
+            *out_edi = l_8.f_0;
             *out_esi = l_4.f_0;
             goto E_1002693c;
         default:
@@ -130,11 +130,11 @@ uintptr_t CYyIcon_CYyIcon_ctor(uint32_t pnx_entry, struct o_10026890_1 *self, ui
         eax = t1;
         edx = t3;
     E_100268f7:;
-        *out_eax = (uintptr_t)((struct o_10026890_v29 *)eax);
+        *out_eax = eax;
         *out_edx = edx;
         {
             pnx_callee_esi = (*out_esi);
-            t4 = ((XI_AT(-12) texture_object_ctor((struct o_10039920_0 *)((struct o_10026890_v29 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            t4 = ((XI_AT(-12) texture_object_ctor((struct o_10039920_0 *)eax, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -147,15 +147,15 @@ E_10026902:;
     if (((struct o_10026890_v43 *)eax) != 0)
     {
     E_10026909:;
-        t7 = (arg2->f_0 >> 4u) & 7u;
-        t8 = ((uint32_t)ecx & 0xffffff00u) | (arg2->f_0 >> 7u);
-        (XI_AT(-28) CYyIcon_do_Copy16Bytes(0u, t7, ((struct o_1001d940_2 *)eax), (uintptr_t)(&arg2->p_1), t8, (*out_eax), reg_ebx, (*out_edi), t7, (*out_esi), in_zf, reg_ebx, (*out_edi), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t7 = (arg2->f_0_1 >> 4u) & 7u;
+        t8 = ((uint32_t)ecx & 0xffffff00u) | (arg2->f_0_1 >> 7u);
+        (XI_AT(-28) CYyIcon_do_Copy16Bytes(0u, t7, ((struct o_1001d940_2 *)eax), (uintptr_t)(((unsigned char *)&arg2->f_0_4 + 1)), t8, (*out_eax), reg_ebx, (*out_edi), t7, (*out_esi), in_zf, reg_ebx, (*out_edi), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t9 = (*out_edx);
         t10 = self->f_8;
         *out_edx = t9;
         (TexMgr_Enqueue(t10, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         t11 = (*out_edx);
-        ((struct o_10026890_v67 *)self->f_8)->f_4 = (uint32_t)(((struct o_10026890_v67 *)self->f_8)->f_4 + 1u);
+        ((struct o_10026890_v67 *)self->f_8)->f_4 = (uint32_t)((uint32_t)((struct o_10026890_v67 *)self->f_8)->f_4 + 1u);
         edx = t11;
     }
 E_1002693c:;

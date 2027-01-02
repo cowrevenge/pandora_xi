@@ -10,12 +10,12 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
     XI_ENTER
 #ifdef XI_STACK
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_9 (*(uint8_t *)(uintptr_t)(xi_my + (-9)))
@@ -23,12 +23,12 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6146 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     uint8_t l_9;
@@ -79,10 +79,10 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1013cc66;
         case 2:
             eax = (*out_eax);
@@ -92,10 +92,10 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1013cc70;
         case 3:
             eax = (*out_eax);
@@ -105,11 +105,11 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
             in_ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_1c;
-            in_esi = l_18;
+            in_edi = l_1c.f_0;
+            in_esi = l_18.f_0;
             loc_8 = l_8.f_0_4;
-            *out_edi = l_1c;
-            *out_esi = l_18;
+            *out_edi = l_1c.f_0;
+            *out_esi = l_18.f_0;
             goto E_1013cc78;
         case 4:
             eax = (*out_eax);
@@ -361,9 +361,9 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
     }
     l_10.f_0 = in_ebx;
     l_14.f_0 = in_ebp;
-    l_18 = in_esi;
-    l_1c = in_edi;
-    if (((struct o_n18240 *)self->f_1c)->f_14bc == 0)
+    l_18.f_0 = in_esi;
+    l_1c.f_0 = in_edi;
+    if (((struct o_n22220 *)self->f_1c)->f_14bc == 0)
     {
         ecx = self->f_1c;
     E_1013cc70:;
@@ -372,7 +372,7 @@ void menu_iteminfo_fn_1013cc50(uint32_t pnx_entry, struct o_1013cc50_1 *self, ui
     }
     else
     {
-        eax = (uintptr_t)((struct o_n18240 *)self->f_1c)->f_14bc;
+        eax = (uintptr_t)((struct o_n22220 *)self->f_1c)->f_14bc;
         ecx = self->f_1c;
     E_1013cc66:;
         l_8.f_0_2 = (uint16_t)(*((uint16_t *)eax));
@@ -561,8 +561,8 @@ E_1013cd99:;
         (XI_AT(-52) YmMenuShape_Draw(0u, self->f_360, 0u, (uint32_t)((int16_t)edi), (uint32_t)((int16_t)arg2), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_ebx = l_10.f_0;
-    *out_esi = l_18;
-    *out_edi = l_1c;
+    *out_esi = l_18.f_0;
+    *out_edi = l_1c.f_0;
     *out_ebp = l_14.f_0;
     return;
 L_1013ccc9:;
@@ -570,7 +570,7 @@ E_1013ccc9:;
     l_20.f_0 = (uintptr_t)(&l_9);
     t9 = self->f_348;
     l_24.f_0 = t9;
-    t10 = *((struct o_n18240 *)self->f_1c)->f_14b4;
+    t10 = *((struct o_n22220 *)self->f_1c)->f_14b4;
     l_28.f_0 = t10;
     t11 = ((uint32_t)self->f_1c & 0xffff0000u) | self->f_24;
     l_2c.f_0 = t11;
@@ -643,8 +643,8 @@ L_1013ce80:;
 L_1013ceb1:;
 E_1013ceb1:;
     *out_ebx = l_10.f_0;
-    *out_esi = l_18;
-    *out_edi = l_1c;
+    *out_esi = l_18.f_0;
+    *out_edi = l_1c.f_0;
     *out_ebp = l_14.f_0;
     return;
 }

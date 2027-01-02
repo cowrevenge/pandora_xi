@@ -7,9 +7,9 @@ void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(uint
     uint32_t iVar1;
     uint32_t iVar2;
     iVar2 = 0;
-    if (g_10364880.f_0_4 != (-1))
+    if (g_10364880.a_0[0].f_0 != -1)
     {
-        iVar1 = g_10364880.f_0_4;
+        iVar1 = (uint32_t)g_10364880.a_0[0].f_0;
         do
         {
             if (iVar1 == ((uint32_t)param_1 * 0x400000))

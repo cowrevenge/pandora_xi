@@ -9,10 +9,10 @@ uint32_t mojishadow_wrapper_b(uint32_t pnx_entry, uintptr_t arg5, uint32_t arg1,
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
@@ -61,9 +61,9 @@ E_1014a610:;
                 eax = t1;
                 edx = t2;
             E_1014a62f:;
-                *out_edx = edx;
+                *out_edx = (uint32_t)edx;
                 ((XI_AT(-24) mojishadow(arg2, arg3, eax, 0u, 0x80808080u, out_eax, &pnx_callee_ecx, out_edx)), 0u);
-                t3 = (uint32_t)(*out_edx);
+                t3 = (*out_edx);
                 edx = t3;
             }
         }

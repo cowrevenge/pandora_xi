@@ -31,55 +31,55 @@ void CTkSubWindow_DrawTime(struct o_1014feb0_0 *self, uintptr_t in_ebp, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_6c;
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
     struct o_100013c0_t3 l_60;
     struct o_100013c0_t3 l_5c;
     struct o_100013c0_t3 l_58;
     struct o_100013c0_t3 l_54;
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
+    struct o_100013c0_t3 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
 #endif
@@ -93,14 +93,14 @@ void CTkSubWindow_DrawTime(struct o_1014feb0_0 *self, uintptr_t in_ebp, uintptr_
     uintptr_t reg_esi = in_esi;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
     void *t13;
     uintptr_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
@@ -112,7 +112,7 @@ void CTkSubWindow_DrawTime(struct o_1014feb0_0 *self, uintptr_t in_ebp, uintptr_
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     l_14.f_0 = in_ebx;
     l_18.f_0 = in_esi;
     l_1c.f_0 = in_edi;
@@ -145,7 +145,7 @@ void CTkSubWindow_DrawTime(struct o_1014feb0_0 *self, uintptr_t in_ebp, uintptr_
     *out_edx = (uintptr_t)(&l_10);
     {
         l_34.f_0 = 1u;
-        draw_string_right(-72, 0x0u, (uintptr_t)t5, 0x3f800000u, (uintptr_t)(&l_10), 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t7, t6, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        ((uint32_t)draw_string_right(-72, 0x0u, (uintptr_t)t5, 0x3f800000u, (uintptr_t)(&l_10), 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t7, t6, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t8 = (*out_edx);
     t9 = self->f_2c;
@@ -177,13 +177,13 @@ void CTkSubWindow_DrawTime(struct o_1014feb0_0 *self, uintptr_t in_ebp, uintptr_
     *out_edx = (uintptr_t)(&l_10);
     {
         l_5c.f_0 = 1u;
-        t16 = draw_string_right(-112, 0x0u, (uintptr_t)t13, 0x3f800000u, (uintptr_t)(&l_10), 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t15, t14, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t16 = ((uint32_t)draw_string_right(-112, 0x0u, (uintptr_t)t13, 0x3f800000u, (uintptr_t)(&l_10), 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), reg_edi, reg_esi, t15, t14, 0x80808080u, xi_as_f32(0x3f800000u), 0x3f800000u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t17 = (*out_ecx);
     t18 = (*out_edx);
     l_20.f_0 = 0x80808080u;
     l_24.f_0 = (uintptr_t)(&g_10371d40);
-    t19 = ((uint32_t)t16 & 0xffff0000u) | ((uint16_t)(self->f_16 + 8u));
+    t19 = (t16 & 0xffff0000u) | ((uint16_t)(self->f_16 + 8u));
     l_28.f_0 = t19;
     t20 = ((uint32_t)t17 & 0xffff0000u) | ((uint16_t)(self->f_14 + 5u));
     l_2c.f_0 = t20;

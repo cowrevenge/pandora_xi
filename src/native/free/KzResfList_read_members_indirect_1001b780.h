@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void KzResfList_read_members_indirect(struct o_1001b780_0 *param_1);
+void KzResfList_read_members_indirect(struct o_1000d660_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KzResfList_read_members_indirect(a0) KzResfList_read_members_indirect((struct o_1001b780_0 *)(uintptr_t)(a0))
+#define KzResfList_read_members_indirect(a0) KzResfList_read_members_indirect((struct o_1000d660_0 *)(uintptr_t)(a0))
 #endif

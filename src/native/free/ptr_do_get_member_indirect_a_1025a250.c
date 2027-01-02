@@ -7,7 +7,7 @@
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "ptr_is_null_wrapper_1025a200.h"
 
-uintptr_t ptr_do_get_member_indirect_a(uint32_t pnx_entry, struct o_10259820_0 *self, struct x_FsWordEntry *arg1, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10259820_0 *machine_ebx, uint32_t machine_edi, struct o_1025a250_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ptr_do_get_member_indirect_a(uint32_t pnx_entry, struct o_10259820_0 *self, struct o_100031f0_4 *arg1, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10259820_0 *machine_ebx, uint32_t machine_edi, struct o_1025a250_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -80,7 +80,7 @@ E_1025a264:;
     ((struct o_1025a250_v18 *)esi)->f_0 = (uintptr_t)c_1033cecc;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (DmsgTextSubE_get_member_indirect((struct o_1000be50_v51 *)arg1, out_eax), (uint32_t)(*out_eax));
+    t3 = (DmsgTextSubE_get_member_indirect((struct o_1000d400_0 *)arg1, out_eax), (uint32_t)(*out_eax));
     t4 = (uint32_t)(*out_edx);
     ((struct o_1025a250_v18 *)esi)->f_c = t3;
     *out_edx = t4;
@@ -117,4 +117,4 @@ E_1025a2b0:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ptr_do_get_member_indirect_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ptr_do_get_member_indirect_a(((a0) == 0x1025a264u ? 1u : (a0) == 0x1025a2b0u ? 2u : 0u), (struct o_10259820_0 *)(uintptr_t)(a1), (struct x_FsWordEntry *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (struct o_10259820_0 *)(uintptr_t)(a7), (a8), (struct o_1025a250_9 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define ptr_do_get_member_indirect_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ptr_do_get_member_indirect_a(((a0) == 0x1025a264u ? 1u : (a0) == 0x1025a2b0u ? 2u : 0u), (struct o_10259820_0 *)(uintptr_t)(a1), (struct o_100031f0_4 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (struct o_10259820_0 *)(uintptr_t)(a7), (a8), (struct o_1025a250_9 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

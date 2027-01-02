@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100cfa50 */
 #define XI_TYPED
 #include "XiSkeletonActor_SetParts_100cfa50.h"
+#include "KzObject_ConnectOSM_10029f70.h"
 #include "ResourceIter_FindNext_100745c0.h"
 #include "XiSkeletonActor_fn_100742b0_100742b0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-/* not converted yet: KzObject_ConnectOSM */
-#ifdef XI_JUDGE32
-#include "KzObject_ConnectOSM_10029f70.h"
-#ifdef XI_STACK
-#define KzObject_ConnectOSM(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(KzObject_ConnectOSM)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define KzObject_ConnectOSM(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(KzObject_ConnectOSM)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t KzObject_ConnectOSM(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KzObject_ConnectOSM(sp, ...) (KzObject_ConnectOSM)(__VA_ARGS__)
-#endif
 /* not converted yet: CXiActor_SpawnResourceGenerators */
 #ifdef XI_JUDGE32
 #include "CXiActor_SpawnResourceGenerators_10085060.h"
@@ -29,25 +18,25 @@ extern uintptr_t KzObject_ConnectOSM(uintptr_t, uintptr_t, uintptr_t, uintptr_t 
 extern uintptr_t CXiActor_SpawnResourceGenerators(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define CXiActor_SpawnResourceGenerators(sp, ...) (CXiActor_SpawnResourceGenerators)(__VA_ARGS__)
 #endif
-void XiSkeletonActor_SetParts(uint32_t pnx_entry, uintptr_t self, struct o_n18073 **arg1, struct o_10029d30_v14 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiSkeletonActor_SetParts(uint32_t pnx_entry, uintptr_t self, struct o_n22072 **arg1, struct o_10029d30_v14 *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n18074 *)(uintptr_t)(xi_my + (-28)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_n22073 *)(uintptr_t)(xi_my + (-28)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_100013c0_t3 l_20;
-    struct o_n18074 l_1c;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_n22073 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -187,9 +176,9 @@ E_100cfa65:;
     E_100cfa83:;
         t2 = ((struct o_100730e0_v72 *)eax)->f_14;
         l_30.f_0 = (uintptr_t)t2;
-        *out_eax = (uintptr_t)((struct o_100730e0_v72 *)eax);
+        *out_eax = eax;
         *out_edx = edx;
-        t3 = KzObject_ConnectOSM(-52, (uintptr_t)arg2, (uintptr_t)t2, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx);
+        t3 = (XI_AT(-52) KzObject_ConnectOSM(arg2, t2, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx));
         t4 = (*out_edx);
         *out_edx = t4;
         t5 = (YmResource_AddRef(t2->f_0, t3, t2->f_0, (*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
@@ -220,7 +209,7 @@ E_100cfaaa:;
         l_28.f_0 = (uintptr_t)arg1;
         {
             pnx_callee_eax = (*out_eax);
-            ((uint32_t)CXiActor_SpawnResourceGenerators(-44, 0x0u, self, (uintptr_t)arg1, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, (*out_ebp), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            CXiActor_SpawnResourceGenerators(-44, 0x0u, self, (uintptr_t)arg1, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, (*out_ebp), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         }
     }
 E_100cfabf:;
@@ -231,7 +220,6 @@ E_100cfabf:;
     return;
 }
 
-#undef KzObject_ConnectOSM
 #undef CXiActor_SpawnResourceGenerators
 #undef l_1c
 #undef l_20
@@ -242,4 +230,4 @@ E_100cfabf:;
 #undef l_34
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_SetParts(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a13) XiSkeletonActor_SetParts(((a0) == 0x100cfa5fu ? 1u : (a0) == 0x100cfa63u ? 2u : (a0) == 0x100cfa65u ? 3u : (a0) == 0x100cfa7du ? 4u : (a0) == 0x100cfa83u ? 5u : (a0) == 0x100cfaa8u ? 6u : (a0) == 0x100cfaaau ? 7u : (a0) == 0x100cfab7u ? 8u : (a0) == 0x100cfabfu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_n18073 **)(uintptr_t)(a2), (struct o_10029d30_v14 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define XiSkeletonActor_SetParts(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a13) XiSkeletonActor_SetParts(((a0) == 0x100cfa5fu ? 1u : (a0) == 0x100cfa63u ? 2u : (a0) == 0x100cfa65u ? 3u : (a0) == 0x100cfa7du ? 4u : (a0) == 0x100cfa83u ? 5u : (a0) == 0x100cfaa8u ? 6u : (a0) == 0x100cfaaau ? 7u : (a0) == 0x100cfab7u ? 8u : (a0) == 0x100cfabfu ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_n22072 **)(uintptr_t)(a2), (struct o_10029d30_v14 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "OtLink_ClearLink_100552f0.h"
 
-void OtLink_ClearLink(struct o_1000d400_0 *param_1)
+void OtLink_ClearLink(struct o_1001b140_0 *param_1)
 {
     param_1->f_4 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define OtLink_ClearLink(a0) OtLink_ClearLink((struct o_1000d400_0 *)(uintptr_t)(a0))
+#define OtLink_ClearLink(a0) OtLink_ClearLink((struct o_1001b140_0 *)(uintptr_t)(a0))

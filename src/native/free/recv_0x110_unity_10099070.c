@@ -6,14 +6,14 @@ uint32_t recv_0x110_unity(struct o_10099070_0 *arg3, uint32_t in_edx, uintptr_t 
 {
     XI_ENTER
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     t1 = arg3->f_4;
     g_104804d0 = t1;
     t2 = arg3->f_8;
@@ -27,10 +27,10 @@ L_10099093:;
     if (((int32_t)(((uint32_t)eax) + 1u)) < 8)
     {
         eax = ((uint32_t)eax) + 1u;
-        edx = (edx & 0xffffff00u) | t3;
+        edx = (((uint32_t)edx) & 0xffffff00u) | t3;
         goto L_10099093;
     }
-    t4 = g_104807ec.f_0_4 | 1u;
+    t4 = (uint32_t)g_104807ec.f_0_4 | 1u;
     t5 = g_104807e0;
     g_104807ec.f_0_4 = t4;
     if (t5 == 0)
@@ -45,7 +45,7 @@ L_10099093:;
         *out_eax = eax;
         *out_edx = edx;
         t6 = XI_CALL_AT(0, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 0u);
-        t7 = (uint32_t)(*out_edx);
+        t7 = (*out_edx);
         eax = t6;
         edx = t7;
     }

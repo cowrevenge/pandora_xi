@@ -2,28 +2,22 @@
 #define XI_TYPED
 #include "MenuPanels_GetBitIndexForId_1022afb0.h"
 #include "CTkSocial_fn_10153ff0_10153ff0.h"
-
-/* not converted yet: TargetMenu_GetWordAt */
-#ifdef XI_JUDGE32
 #include "TargetMenu_GetWordAt_101549f0.h"
-#define TargetMenu_GetWordAt(a0, a1, a2) (TargetMenu_GetWordAt)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void TargetMenu_GetWordAt(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void MenuPanels_GetBitIndexForId(uint32_t pnx_entry, void *self, uintptr_t arg1, struct o_10004ed0_0 *arg2, struct o_100013c0_t3 *arg3, uintptr_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t ecx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10005130_9 *t1;
+    struct o_100141c0_0 *t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -53,10 +47,10 @@ void MenuPanels_GetBitIndexForId(uint32_t pnx_entry, void *self, uintptr_t arg1,
         pnx_callee_eax = arg1;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-8) CTkSocial_fn_10153ff0(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_10005130_9 *)pnx_callee_eax));
+        t1 = ((XI_AT(-8) CTkSocial_fn_10153ff0(&pnx_callee_eax, out_ecx, out_edx)), ((struct o_100141c0_0 *)pnx_callee_eax));
     }
     t2 = (*out_edx);
-    t3 = (TargetMenu_GetWordAt((uintptr_t)t1, arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t3 = (TargetMenu_GetWordAt((struct o_100215c0_v83 *)t1, arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t4 = ((uint16_t)t3) >> 5u;
     arg2->f_0 = t4;
     if (((int32_t)(t3 & 0x1fu)) >= 0)
@@ -83,7 +77,6 @@ E_1022afe0:;
     return;
 }
 
-#undef TargetMenu_GetWordAt
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

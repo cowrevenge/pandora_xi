@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CAppObject_get_static_interface(uint32_t param_1, struct o_10010020_4 *param_2, uintptr_t *out_eax);
+void CAppObject_get_static_interface(uint32_t param_1, struct o_10005a40_v6732 *param_2, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CAppObject_get_static_interface(a0, a1, a2) CAppObject_get_static_interface((a0), (struct o_10010020_4 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CAppObject_get_static_interface(a0, a1, a2) CAppObject_get_static_interface((a0), (struct o_10005a40_v6732 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

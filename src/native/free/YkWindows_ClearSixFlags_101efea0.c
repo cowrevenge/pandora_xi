@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "YkWindows_ClearSixFlags_101efea0.h"
 
-void YkWindows_ClearSixFlags(uint32_t param_1)
+void YkWindows_ClearSixFlags(uintptr_t param_1)
 {
     uintptr_t puVar1;
     uint32_t iVar2;
-    puVar1 = (uint32_t)(param_1 + 4);
+    puVar1 = (uint32_t)((uint32_t)param_1 + 4);
     iVar2 = 6;
     do
     {
@@ -17,3 +17,6 @@ void YkWindows_ClearSixFlags(uint32_t param_1)
     while (iVar2 != 0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_ClearSixFlags(a0) YkWindows_ClearSixFlags((uintptr_t)(uintptr_t)(a0))

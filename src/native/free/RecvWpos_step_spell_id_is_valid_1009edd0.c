@@ -36,13 +36,13 @@ void RecvWpos_step_spell_id_is_valid(uintptr_t self, struct o_1009edd0_1 *arg1, 
             packet_byte_to_radians(t5, pnx_st, pnx_top, pnx_fcw);
             d6 = xi_fpop(pnx_st, pnx_top);
             t7 = g_10480af0.a_0[arg1->f_14];
-            *(uint32_t *)&((struct o_10077cf0_v12 *)t7)->f_14 = 0u;
-            ((struct o_10077cf0_v12 *)t7)->f_18 = (float)((float)d6);
-            *(uint32_t *)&((struct o_10077cf0_v12 *)t7)->f_1c = 0u;
+            *(uint32_t *)&((struct o_10077950_v12 *)t7)->f_14 = 0u;
+            ((struct o_10077950_v12 *)t7)->f_18 = (float)((float)d6);
+            *(uint32_t *)&((struct o_10077950_v12 *)t7)->f_1c = 0u;
             t8 = g_10480af0.a_0[arg1->f_14];
-            *(uint32_t *)&((struct o_10077cf0_v12 *)t8)->f_34 = 0u;
-            ((struct o_10077cf0_v12 *)t8)->f_38 = (float)((float)d6);
-            *(uint32_t *)&((struct o_10077cf0_v12 *)t8)->f_3c = 0u;
+            *(uint32_t *)&((struct o_10077950_v12 *)t8)->f_34 = 0u;
+            ((struct o_10077950_v12 *)t8)->f_38 = (float)((float)d6);
+            *(uint32_t *)&((struct o_10077950_v12 *)t8)->f_3c = 0u;
         }
     }
     return;

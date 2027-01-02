@@ -8,7 +8,7 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
@@ -16,7 +16,7 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
@@ -237,7 +237,7 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
     *out_eax = (uintptr_t)((struct o_10303a91_10 *)arg_0x4)->f_4;
     *out_edx = in_edx;
     t2 = ((struct o_10303a91_10 *)arg_0x4)->f_4;
-    t3 = (struct o_10303a91_t3 *)((struct o_10303a91_t3 *)(XI_CALL_AT(-20, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x74u)));
+    t3 = (struct o_10303a91_t3 *)XI_CALL_AT(-20, (uintptr_t)t2->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x74u);
     t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     t1->f_184 = (uintptr_t)t3;
@@ -294,13 +294,13 @@ void D3DX_jinit_d_coef_controller(uint32_t pnx_entry, void *self, uint32_t in_eb
         E_10303ae6:;
             if (((struct o_10303a91_v101 *)esi)->f_c8 == 0u)
             {
-                eax = ((struct o_10303a91_v102 *)edi)->f_0;
-                ecx = ((struct o_10303a91_v102 *)edi)->f_0;
+                eax = ((struct o_10303a91_v102 *)edi)->a_0[0].f_0;
+                ecx = ((struct o_10303a91_v102 *)edi)->a_0[0].f_0;
             }
             else
             {
-                eax = ((struct o_10303a91_v102 *)edi)->f_0;
-                ecx = ((struct o_10303a91_v102 *)edi)->f_0;
+                eax = ((struct o_10303a91_v102 *)edi)->a_0[0].f_0;
+                ecx = ((struct o_10303a91_v102 *)edi)->a_0[0].f_0;
             E_10303af3:;
                 ecx = (uint32_t)ecx * 3u;
             }

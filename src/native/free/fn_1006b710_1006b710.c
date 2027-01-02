@@ -3,7 +3,7 @@
 #include "fn_1006b710_1006b710.h"
 #include "fn_1006b630_1006b630.h"
 
-void fn_1006b710(struct o_10004f10_18 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_1006b710(struct o_1006b6b0_4 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_ebx = (uint32_t)(*out_ecx);
     *out_eax = 0u;
@@ -64,4 +64,4 @@ void fn_1006b710(struct o_10004f10_18 *param_1, uintptr_t param_2, uintptr_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1006b710(a0, a1, a2, a3, a4, a5) fn_1006b710((struct o_10004f10_18 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define fn_1006b710(a0, a1, a2, a3, a4, a5) fn_1006b710((struct o_1006b6b0_4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -14,16 +14,16 @@ void CMoResource_ConstructBase(struct o_10071d80_0 *param_1, uintptr_t in_esi, u
     uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
-    param_1->f_0 = (struct o_100721f0_v22 *)c_103299f0;
+    param_1->f_0 = (uintptr_t)c_103299f0;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (MeshResourceCreate_Reset((struct o_100711b0_0 *)(&param_1->f_4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t1 = (MeshResourceCreate_Reset((struct o_100711b0_0 *)(&param_1->a_4[0]), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    param_1->f_0 = (struct o_100721f0_v22 *)c_1032c8dc;
+    param_1->f_0 = (uintptr_t)c_1032c8dc;
     *out_esi = (uintptr_t)param_1;
     YmResource_fn_10072990((struct o_10072990_0 *)param_1, edx, out_edx);
     t3 = (uint32_t)(*out_edx);

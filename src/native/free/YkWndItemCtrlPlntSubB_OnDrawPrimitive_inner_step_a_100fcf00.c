@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fcf00 */
 #define XI_TYPED
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_a_100fcf00.h"
-
-/* not converted yet: YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step */
-#ifdef XI_JUDGE32
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
-#define YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(a0) (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(uintptr_t *);
-#endif
+
 uint32_t YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_a(uint32_t pnx_entry, struct o_10015510_v146 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -65,7 +59,6 @@ E_100fcf24:;
     return 0u;
 }
 
-#undef YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -30,9 +30,9 @@ uintptr_t FsCSKButtons_FsCSKButtons_OnDrawCalc(struct o_10192450_0 *self, uintpt
     }
     else
     {
-        if (((struct o_101923c0_v39 *)g_106626a4)->f_8 != 0u)
+        if (((struct o_10079f10_v21 *)g_106626a4)->f_8 != 0u)
         {
-            eax = ((struct o_101923c0_v39 *)g_106626a4)->f_8;
+            eax = ((struct o_10079f10_v21 *)g_106626a4)->f_8;
             edx = in_edx;
         }
         else

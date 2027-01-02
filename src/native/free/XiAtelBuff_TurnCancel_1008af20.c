@@ -17,10 +17,10 @@ void XiAtelBuff_TurnCancel(struct o_1008af20_0 *param_1, uintptr_t in_eax, uintp
         t1 = param_1->f_a0;
         reg_eax = (uintptr_t)t1->f_0;
         t2 = t1->f_0;
-        t3 = XI_CALL((uintptr_t)t2->f_29c, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 2u, (uintptr_t)0x306c7440u, (uintptr_t)t1);
+        t3 = XI_CALL((uintptr_t)t2->a_0[5].f_44, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 2u, (uintptr_t)0x306c7440u, (uintptr_t)t1);
         eax = t3;
         t4 = param_1->f_a0;
-        XI_CALL((uintptr_t)t4->f_0->f_29c, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 2u, (uintptr_t)0x30727440u, (uintptr_t)t4);
+        XI_CALL((uintptr_t)t4->f_0->a_0[5].f_44, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 2u, (uintptr_t)0x30727440u, (uintptr_t)t4);
     }
     reg_esi = in_esi;
     return;

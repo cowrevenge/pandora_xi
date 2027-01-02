@@ -1,40 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ad1e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiDoorActor_OpenDoor_100ad1e0.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
-
-/* not converted yet: YmScheduler_CalcTotalFrame */
-#ifdef XI_JUDGE32
-#include "YmScheduler_CalcTotalFrame_10056ae0.h"
-#define YmScheduler_CalcTotalFrame(a0) ((uintptr_t)(uint32_t)(YmScheduler_CalcTotalFrame)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t YmScheduler_CalcTotalFrame(uintptr_t);
-#endif
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
 #include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-/* not converted yet: XiDoorActor_ActivateEntModel */
-#ifdef XI_JUDGE32
 #include "XiDoorActor_ActivateEntModel_100acd30.h"
-#ifdef XI_STACK
-#define XiDoorActor_ActivateEntModel(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiDoorActor_ActivateEntModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiDoorActor_ActivateEntModel(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiDoorActor_ActivateEntModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiDoorActor_ActivateEntModel(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiDoorActor_ActivateEntModel(sp, ...) (XiDoorActor_ActivateEntModel)(__VA_ARGS__)
-#endif
+#include "YmScheduler_CalcTotalFrame_10056ae0.h"
+
 uintptr_t XiDoorActor_OpenDoor(uint32_t pnx_entry, struct o_100ad1e0_1 *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_100ad1e0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -153,14 +126,14 @@ uintptr_t XiDoorActor_OpenDoor(uint32_t pnx_entry, struct o_100ad1e0_1 *self, ui
         default:
             break;
     }
-    if (self->f_884 == 0)
+    if ((*(uintptr_t *)((unsigned char *)self + XI_BY(0x884, 0x10fc))) == 0)
     {
-        eax = self->f_884;
+        eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x884, 0x10fc));
         edx = in_edx;
     }
     else
     {
-        eax = self->f_884;
+        eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x884, 0x10fc));
     E_100ad1ed:;
         if (((struct o_100013c0_t3 *)eax)->f_0 == 0u)
         {
@@ -181,16 +154,16 @@ uintptr_t XiDoorActor_OpenDoor(uint32_t pnx_entry, struct o_100ad1e0_1 *self, ui
             }
         E_100ad1fd:;
             *out_edx = in_edx;
-            t1 = (XI_AT(-28) Scheduler_Execute((struct o_10056b80_1 *)((struct o_100ad130_v21 *)edi), 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
+            t1 = (XI_AT(-28) Scheduler_Execute((struct o_10056c70_0 *)((struct o_100ad130_v21 *)edi), 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
             t2 = (*out_edx);
             *out_edx = t2;
-            YmScheduler_CalcTotalFrame((uintptr_t)((struct o_100ad130_v21 *)edi));
+            YmScheduler_CalcTotalFrame((struct o_10056ae0_0 *)((struct o_100ad130_v21 *)edi));
             t3 = (*out_edx);
             t4 = ((struct o_100ad130_v21 *)edi)->f_7c;
-            self->f_87c = t4;
+            *(uintptr_t *)((unsigned char *)self + XI_BY(0x87c, 0x10ec)) = t4;
             *out_eax = t4;
             *out_edx = t3;
-            t5 = XiDoorActor_ActivateEntModel(-16, (uintptr_t)self, 1u, (*out_edx), &reg_ecx, out_edx);
+            t5 = (XI_AT(-16) XiDoorActor_ActivateEntModel((struct o_100acd30_0 *)self, 1u, (*out_edx), &reg_ecx, out_edx));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -199,7 +172,7 @@ uintptr_t XiDoorActor_OpenDoor(uint32_t pnx_entry, struct o_100ad1e0_1 *self, ui
 E_100ad224:;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx);
+    t7 = (XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
     t8 = (*out_edx);
     if (t7 == 0)
     {
@@ -219,7 +192,7 @@ E_100ad224:;
         edx = t11;
     }
 E_100ad23c:;
-    self->f_878 = (uint8_t)1u;
+    self->f_878_1 = (uint8_t)1u;
     if (((uint8_t)arg1) != 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1);
@@ -227,9 +200,9 @@ E_100ad23c:;
     else
     {
     E_100ad24b:;
-        t12 = self->f_86c;
+        t12 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x86c, 0x10cc));
         *out_eax = t12;
-        t13 = VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)g_10631f24, t12, 0u, out_edx);
+        t13 = (uint32_t)VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)g_10631f24, t12, 0u, out_edx);
         eax = t13;
     }
 E_100ad25f:;
@@ -238,9 +211,6 @@ E_100ad25f:;
     return eax;
 }
 
-#undef YmScheduler_CalcTotalFrame
-#undef XiActorHandle_GetActor
-#undef XiDoorActor_ActivateEntModel
 #undef l_4
 #undef l_8
 

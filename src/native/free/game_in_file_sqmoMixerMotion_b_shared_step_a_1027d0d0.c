@@ -1,21 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027d0d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027d0d0 */
+#define XI_TYPED
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 
-void game_in_file_sqmoMixerMotion_b_shared_step_a(uint32_t *param_1, uint32_t param_2, uint32_t param_3)
+void game_in_file_sqmoMixerMotion_b_shared_step_a(struct o_1001b990_1 *param_1, struct o_1027d0a0_1 *param_2, uintptr_t param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2 + param_3 * 4)));
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2 + 4 + param_3 * 4)));
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2 + 8 + param_3 * 4)));
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2 + 0xc + param_3 * 4)));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = (uintptr_t)param_2->a_0[(int32_t)((uint32_t)param_3)];
+    param_1->f_4 = (uintptr_t)param_2->a_4[(int32_t)((uint32_t)param_3)];
+    param_1->f_8 = (uintptr_t)param_2->a_8[(int32_t)((uint32_t)param_3)];
+    param_1->f_c = (uintptr_t)param_2->a_c[(int32_t)((uint32_t)param_3)];
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqmoMixerMotion_b_shared_step_a(a0, a1, a2) game_in_file_sqmoMixerMotion_b_shared_step_a((struct o_1001b990_1 *)(uintptr_t)(a0), (struct o_1027d0a0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

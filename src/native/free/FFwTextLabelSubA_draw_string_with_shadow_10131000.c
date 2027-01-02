@@ -17,7 +17,7 @@ void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uintptr_t arg1
             break;
     }
 E_10131000:;
-    ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, 0x80808080u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-24) mojishadow((uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, 0x80808080u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
 E_1013101d:;
     return;
 }

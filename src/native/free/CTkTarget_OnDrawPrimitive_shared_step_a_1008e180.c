@@ -9,7 +9,7 @@ void CTkTarget_OnDrawPrimitive_shared_step_a(struct o_1008e180_0 *param_1, uintp
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    if (!(((uint32_t)param_1->f_1d0 >> 8u) & 1u))
+    if (!((param_1->f_1d0 >> 8u) & 1u))
     {
         goto L_1008e1d0;
     }

@@ -9,7 +9,7 @@ void YkWndParty_ctor(struct o_10205500_0 *param_1, uintptr_t *out_eax, uintptr_t
     uint32_t in_esi = 0u;
     uint32_t ecx;
     uint32_t t1;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t1 = (uint32_t)(*out_ecx);
     ecx = t1;
     param_1->f_8 = 0;
@@ -19,7 +19,7 @@ void YkWndParty_ctor(struct o_10205500_0 *param_1, uintptr_t *out_eax, uintptr_t
     param_1->f_2a = (uint8_t)0u;
     param_1->f_e = (uint16_t)0xffffu;
     param_1->f_c = (uint8_t)1u;
-    param_1->f_0 = (struct o_10055780_v86 *)c_1033b110;
+    param_1->f_0 = (struct o_1002dc10_v2383 *)c_1033b110;
     param_1->f_14 = 0xffffffffu;
     reg_esi = in_esi;
     {

@@ -7,12 +7,12 @@ uintptr_t TargetMenu_MenuForwardItem8(struct o_1015dbb0_0 *self, uintptr_t arg_0
 {
     uintptr_t eax;
     uintptr_t t1;
-    if (((struct o_1015dbb0_2 *)arg_0x4)->f_8 == 0)
+    if (((struct o_10079c10_v117 *)arg_0x4)->f_8 == 0)
     {
-        eax = ((struct o_1015dbb0_2 *)arg_0x4)->f_8;
+        eax = ((struct o_10079c10_v117 *)arg_0x4)->f_8;
         goto L_1015dbcc;
     }
-    eax = ((struct o_1015dbb0_2 *)arg_0x4)->f_8;
+    eax = ((struct o_10079c10_v117 *)arg_0x4)->f_8;
     t1 = arg_0x8;
     arg_0x4 = eax;
     arg_0x8 = t1;

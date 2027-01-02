@@ -3,7 +3,7 @@
 #include "enQueSearch2_clear_block_routine_100de9a0.h"
 #include "fn_10313f9d_10313f9d.h"
 
-uint32_t enQueSearch2_clear_block_routine(struct o_100de9a0_0 *arg1, struct o_100de9a0_1 *arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t enQueSearch2_clear_block_routine(struct o_100496f0_v2939 *arg1, struct o_100de9a0_1 *arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uint32_t eax;
@@ -65,4 +65,4 @@ L_100de9fa:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define enQueSearch2_clear_block_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) enQueSearch2_clear_block_routine((struct o_100de9a0_0 *)(uintptr_t)(a0), (struct o_100de9a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define enQueSearch2_clear_block_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) enQueSearch2_clear_block_routine((struct o_100496f0_v2939 *)(uintptr_t)(a0), (struct o_100de9a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -10,7 +10,7 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     uintptr_t ecx;
     uintptr_t edx;
     struct o_100013c0_t3 *t1;
-    struct o_10114e30_v25 *t10;
+    struct o_100e2860_t3 *t10;
     uintptr_t t11;
     uintptr_t t12;
     struct o_100013c0_t3 *t13;
@@ -30,7 +30,7 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     struct o_100013c0_t3 *t7;
     uintptr_t t8;
     uintptr_t t9;
-    self->f_0 = (uintptr_t)c_10334470;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10334470;
     if (g_105782bc == 0)
     {
         eax = in_eax;
@@ -76,9 +76,9 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
     {
         ecx = (uintptr_t)g_105782b8;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((struct o_10114e30_v25 **)ecx));
-        t10 = *((struct o_10114e30_v25 **)ecx);
-        t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10114e30_v25 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        *out_edx = (uintptr_t)(*((struct o_100e2860_t3 **)ecx));
+        t10 = *((struct o_100e2860_t3 **)ecx);
+        t11 = XI_CALL_AT(-8, (uintptr_t)t10->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100e2860_t3 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t12 = (*out_edx);
         g_105782b8 = 0;
         eax = t11;
@@ -120,7 +120,7 @@ void CTkMyRoom_CTkMyRoom_dtor(struct o_101450c0_0 *self, uint32_t in_eax, uint32
         eax = t20;
         edx = t21;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;

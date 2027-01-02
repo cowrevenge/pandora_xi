@@ -1,40 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10199140.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10199140 */
+#define XI_TYPED
 #include "menu_confyn_OnDrawPrimitive_10199140.h"
 #include "StringPageDestroyAll_10152f20.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-uint32_t menu_confyn_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t menu_confyn_OnDrawPrimitive(struct o_10145bc0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx = in_edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t edx = in_edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    if ((int32_t)xi_ld32(self + (20)) >= 2)
+    uintptr_t t5;
+    if (((int32_t)self->a_0[0].f_14_4) >= 2)
     {
-        eax = xi_ld32(self + (20));
+        eax = self->a_0[0].f_14_4;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (20));
-        t1 = xi_ld32(XI_PTR(unsigned char *, 0x10336a2cu + eax * 4u));
+        eax = self->a_0[0].f_14_4;
+        t1 = g_10336a2c[(int32_t)((uint32_t)eax)];
         *out_eax = t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = StringPageDestroyAll(XI_CAST(unsigned char *, 0u), t1, 0u, pnx_esp, 0xdu, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        t2 = StringPageDestroyAll(0, t1, 0u, 0xdu, t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t3 = (*out_edx);
         *out_edx = t3;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t2, 0u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (uint32_t)(XI_AT(-16) TargetMenu_SetText((struct o_10150cd0_0 *)g_1057847c, t2, 0u, eax, edx, 0u, out_edx));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
@@ -42,3 +39,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_confyn_OnDrawPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) menu_confyn_OnDrawPrimitive((struct o_10145bc0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

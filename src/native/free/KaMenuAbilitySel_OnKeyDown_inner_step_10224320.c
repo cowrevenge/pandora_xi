@@ -22,29 +22,29 @@ uint32_t KaMenuAbilitySel_OnKeyDown_inner_step(uintptr_t self, uintptr_t in_df)
     uintptr_t loc_4;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t zf;
     if (((int32_t)((struct o_10224320_0 *)self)->f_30) < 0)
     {
         goto L_10224338;
     }
     eax = ((struct o_10224320_0 *)self)->f_30;
-    if (((int32_t)((uint32_t)eax)) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
+    if (((int32_t)eax) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
     {
         goto L_10224338;
     }
-    ecx = (((uint32_t)eax) * 8u) + ((struct o_10224320_0 *)self)->f_20;
+    ecx = ((uint32_t)eax * 8u) + (uint32_t)((struct o_10224320_0 *)self)->f_20;
 L_1022433a:;
     if (((int32_t)((struct o_10224320_0 *)self)->f_6c) < 0)
     {
         goto L_1022434e;
     }
     eax = ((struct o_10224320_0 *)self)->f_6c;
-    if (((int32_t)((uint32_t)eax)) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
+    if (((int32_t)eax) >= ((int32_t)((struct o_10224320_0 *)self)->f_44))
     {
         goto L_1022434e;
     }
-    eax = (((uint32_t)eax) * 8u) + ((struct o_10224320_0 *)self)->f_20;
+    eax = ((uint32_t)eax * 8u) + (uint32_t)((struct o_10224320_0 *)self)->f_20;
 L_10224350:;
     if (ecx == 0)
     {
@@ -108,7 +108,7 @@ L_10224350:;
                 pnx_callee_eax = reg_eax;
                 pnx_callee_ebp = reg_ebp;
                 pnx_callee_esi = reg_esi;
-                (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((struct o_10222490_0 *)self, t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
+                (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((struct o_102240b0_0 *)self, t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
             }
         }
     }

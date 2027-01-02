@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "YkMyroom_GetNearestTarget_101d3eb0.h"
 
-uint32_t YkMyroom_GetNearestTarget(struct o_101d3eb0_0 *self)
+uintptr_t YkMyroom_GetNearestTarget(struct o_101d3eb0_0 *self)
 {
     uintptr_t eax;
-    struct o_1005e2b0_0 *ecx;
+    struct o_10005a40_v6148 *ecx;
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
@@ -15,11 +15,11 @@ L_101d3ebd:;
     eax = (uintptr_t)((struct o_101d3eb0_v0 *)esi);
     edx = 0u;
 L_101d3ec1:;
-    if ((*((struct o_1005e2b0_0 **)eax)) == 0)
+    if ((*((struct o_10005a40_v6148 **)eax)) == 0)
     {
         goto L_101d3ecc;
     }
-    ecx = *((struct o_1005e2b0_0 **)eax);
+    ecx = *((struct o_10005a40_v6148 **)eax);
     if (ecx->f_4 == 2u)
     {
         goto L_101d3ee6;
@@ -44,4 +44,4 @@ L_101d3ee6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_GetNearestTarget(a0) YkMyroom_GetNearestTarget((struct o_101d3eb0_0 *)(uintptr_t)(a0))
+#define YkMyroom_GetNearestTarget(a0) ((uint32_t)(uintptr_t)YkMyroom_GetNearestTarget((struct o_101d3eb0_0 *)(uintptr_t)(a0)))

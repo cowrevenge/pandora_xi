@@ -7,11 +7,11 @@ uint32_t YkWndMapMain_YkWndMapMain_request_region_map_on_open(struct o_101fa660_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t reg_eax = in_eax;
     uint32_t eax;
@@ -27,8 +27,7 @@ uint32_t YkWndMapMain_YkWndMapMain_request_region_map_on_open(struct o_101fa660_
     {
         l_c.f_0 = t2;
         l_8.f_0 = t1;
-        map_request_conquest_and_status(0u);
-        t3 = 0u;
+        t3 = map_request_conquest_and_status(0u);
     }
     t4 = (*out_edx);
     eax = t3;

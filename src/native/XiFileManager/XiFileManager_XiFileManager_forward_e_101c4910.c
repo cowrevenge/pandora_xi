@@ -12,7 +12,7 @@ uint32_t XiFileManager_XiFileManager_forward_e(struct o_101c4700_0 *self, uint32
     uint32_t reg_esi = 0u;
     {
         reg_edx = in_edx;
-        return (XI_AT(0) XiFileImpl_XiFileImpl_request_file_open(self->f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, reg_edi, reg_esi, &pnx_callee_eax, &reg_edx));
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_file_open((struct o_101bedd0_0 *)self->f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, reg_edi, reg_esi, &pnx_callee_eax, &reg_edx));
     }
 }
 

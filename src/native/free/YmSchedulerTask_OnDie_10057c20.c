@@ -9,11 +9,11 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
@@ -33,8 +33,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057c30;
         case 2:
@@ -43,8 +43,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057c34;
         case 3:
@@ -53,8 +53,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057c36;
         case 4:
@@ -65,8 +65,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c3e;
@@ -78,8 +78,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c43;
@@ -91,8 +91,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c4f;
@@ -104,8 +104,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c53;
@@ -117,8 +117,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c55;
@@ -130,8 +130,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c61;
@@ -143,8 +143,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c67;
@@ -156,8 +156,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c72;
@@ -169,8 +169,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c74;
@@ -182,8 +182,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             self = machine_edi;
             in_esi = l_c.f_0;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_10057c7a;
@@ -194,8 +194,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057c85;
         case 15:
@@ -205,8 +205,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057c91;
         case 16:
@@ -216,8 +216,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             in_esi = machine_esi;
             self = machine_edi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057ca4;
         case 17:
@@ -226,8 +226,8 @@ uintptr_t YmSchedulerTask_OnDie(uint32_t pnx_entry, struct o_10057c20_1 *self, u
             ebx = machine_ebx;
             in_esi = machine_esi;
             in_edi = l_8.f_0;
-            in_ebx = l_4;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_8.f_0;
             goto E_10057cb0;
         default:
@@ -279,14 +279,14 @@ E_10057c3e:;
         edx = t1;
     }
 E_10057c61:;
-    if (((uint8_t)(*((uintptr_t *)esi))) == 0u)
+    if (((uint8_t)((struct o_10005a40_v6146 *)esi)->f_0) == 0u)
     {
     E_10057c72:;
         eax = 0u;
     }
     else
     {
-        eax = *((uintptr_t *)esi);
+        eax = ((struct o_10005a40_v6146 *)esi)->f_0;
     E_10057c67:;
         eax = (uint32_t)esi + ((((uint32_t)eax >> 8u) & 0x1fu) * 4u);
     }

@@ -35,12 +35,12 @@ uintptr_t YmSoundElem__SetZoneVolume(void *self, uintptr_t in_edx, uint32_t in_f
     }
     eax = t1;
     x0 = d3;
-    if (g_104638f5.f_0 == 0u)
+    if (g_104638f5 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | g_104638f5.f_0;
+        eax = ((uint32_t)eax & 0xffffff00u) | g_104638f5;
         goto L_1003600e;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | g_104638f5.f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | g_104638f5;
     if (x0 == ((double)g_10351708))
     {
         eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_10351708, (*pnx_top), 0u, in_fswx));

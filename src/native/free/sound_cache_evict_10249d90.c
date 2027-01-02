@@ -1,82 +1,105 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10249d90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10249d90 */
+#define XI_TYPED
 #include "sound_cache_evict_10249d90.h"
 #include "sound_cache_evict_shared_step_10249d60.h"
 
-uint32_t sound_cache_evict(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+struct o_10249d90_v40 *sound_cache_evict(void *self, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-
-    pnx_gcall_at((pnx_sp0_src - 0x8u), (XI_GLOBAL(uint32_t, 0x1032918cu)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, 0x106690ccu);
+    uintptr_t t4;
+    XI_CALL_AT(-8, (uintptr_t)g_1032918c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
     t1 = (*out_ecx);
-    eax = (XI_GLOBAL(uint32_t, 0x106690fcu));
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_484);
     ecx = t1;
     edx = 0u;
     esi = 0u;
-    edi = (XI_GLOBAL(uint32_t, 0x106690fcu)) + 0x108u;
-L_10249dac: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax)) != 0u)
+    edi = (uint32_t)((*((uintptr_t *)&g_10668c78.a_0[0].p_484)) + 0x108u);
+L_10249dac:;
+    if (((struct o_10249c80_v0 *)eax)->f_0 != 0)
     {
-        if ((int32_t)edx >= (int32_t)xi_ld32(XI_PTR(unsigned char *, eax + 8u)))
+        if (((int32_t)edx) >= ((int32_t)((struct o_10249c80_v0 *)eax)->f_8))
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
+            ecx = ((struct o_10249c80_v0 *)eax)->f_8;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
+            ecx = ((struct o_10249c80_v0 *)eax)->f_8;
             edx = ecx;
-            esi = eax;
+            esi = (uintptr_t)((struct o_10249c80_v0 *)eax);
         }
     }
-    if (eax + 0xcu < edi)
+    if ((uintptr_t)((((struct o_10249c80_v0 *)eax) + (1))) < edi)
     {
-        eax = eax + 0xcu;
+        eax = (uintptr_t)((((struct o_10249c80_v0 *)eax) + (1)));
         goto L_10249dac;
     }
-    eax = eax + 0xcu;
-    if (esi == 0u) goto L_10249e0b;
-    if (xi_ld32(XI_PTR(unsigned char *, esi)) == 0u)
+    eax = (uintptr_t)((((struct o_10249c80_v0 *)eax) + (1)));
+    if (((struct o_10249d90_v13 *)esi) == 0)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, esi));
+        goto L_10249e0b;
+    }
+    if (((struct o_10249d90_v13 *)esi)->f_0 == 0)
+    {
+        edx = ((struct o_10249d90_v13 *)esi)->f_0;
         goto L_10249e09;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, esi));
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi + 8u)) <= 0)
+    edx = ((struct o_10249d90_v13 *)esi)->f_0;
+    if (((int32_t)((struct o_10249d90_v13 *)esi)->f_8) <= 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi + 8u));
+        eax = ((struct o_10249d90_v13 *)esi)->f_8;
         goto L_10249e09;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x106690c8u));
-    ecx = (XI_GLOBAL(uint32_t, 0x106690c8u));
-L_10249ddc: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 8u)) == edx) goto L_10249e09;
-    if (eax + 0xf4u < ecx + 0x1310u)
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
+    ecx = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
+L_10249ddc:;
+    if (((struct o_10246180_v4 *)eax)->f_8 == edx)
     {
-        eax = eax + 0xf4u;
+        goto L_10249e09;
+    }
+    if ((uintptr_t)((((struct o_10246180_v4 *)eax) + (1))) < ((uint32_t)ecx + 0x1310u))
+    {
+        eax = (uintptr_t)((((struct o_10246180_v4 *)eax) + (1)));
         goto L_10249ddc;
     }
-    eax = eax + 0xf4u;
+    eax = (uintptr_t)((((struct o_10246180_v4 *)eax) + (1)));
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    { xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi)); pnx_callee_eax = (*out_eax); t2 = (sound_cache_evict_shared_step(XI_CAST(uint32_t *, esi), (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-    t3 = (*out_ecx);
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        pnx_callee_eax = (*out_eax);
+        t2 = ((XI_AT(-16) sound_cache_evict_shared_step((struct o_10249d60_0 *)((struct o_10249d90_v13 *)esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
+    t3 = (uint32_t)(*out_ecx);
     t4 = (*out_edx);
-    pnx_gcall_at((pnx_sp0_src - 0x8u), (XI_GLOBAL(uint32_t, 0x10329188u)), 0x12u, 0u, t3, 0u, 1u, 0x106690ccu);
-    return esi;
-L_10249e09: ;
+    XI_CALL_AT(-8, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
+    return (struct o_10249d90_v40 *)((struct o_10249d90_v13 *)esi);
+L_10249e09:;
     esi = 0u;
-L_10249e0b: ;
-    pnx_gcall_at((pnx_sp0_src - 0x8u), (XI_GLOBAL(uint32_t, 0x10329188u)), 0x12u, 0u, ecx, 0u, 1u, 0x106690ccu);
-    return esi;
+L_10249e0b:;
+    XI_CALL_AT(-8, (uintptr_t)g_10329188, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
+    return ((struct o_10249d90_v40 *)esi);
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sound_cache_evict(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) sound_cache_evict((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

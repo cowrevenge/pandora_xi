@@ -53,7 +53,7 @@ void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uintptr_t ecx, uintptr_t ed
         while (((uint32_t)ecx) != 0u)
         {
             uint8_t a = *((uint8_t *)esi);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100e3650_v71 *)edi)->f_0_1;
             uint8_t d = (uint8_t)(a - b);
             zf = d == 0u;
             esi = (uint32_t)esi + (df ? 0xFFFFFFFFu : 1u);

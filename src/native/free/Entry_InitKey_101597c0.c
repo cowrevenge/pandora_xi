@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Entry_InitKey_101597c0.h"
 
-uint32_t Entry_InitKey(uintptr_t self, uintptr_t arg1, uint32_t arg2)
+uint32_t Entry_InitKey(uintptr_t self, uint32_t arg1, uint32_t arg2)
 {
     uint32_t t1;
     ((struct o_101597c0_0 *)self)->f_0 = arg2;
@@ -13,4 +13,4 @@ uint32_t Entry_InitKey(uintptr_t self, uintptr_t arg1, uint32_t arg2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_InitKey(a0, a1, a2) Entry_InitKey((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define Entry_InitKey(a0, a1, a2) Entry_InitKey((uintptr_t)(uintptr_t)(a0), (a1), (a2))

@@ -4,7 +4,7 @@
 
 void LobbyThread_get_global_indirect(uintptr_t *out_eax)
 {
-    *out_eax = g_106690e4;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_46c);
     return;
 }
 

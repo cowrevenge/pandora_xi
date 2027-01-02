@@ -11,7 +11,7 @@ void NetCellFont_global_state_small_a(uintptr_t *out_eax)
     }
     eax = g_104dfd98;
     {
-        *out_eax = ((struct o_10014220_v6 *)eax)->a_2cfe4[5];
+        *out_eax = ((struct o_10014220_v6 *)eax)->f_2cff8;
         return;
     }
 L_100e4900:;

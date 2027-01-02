@@ -164,7 +164,7 @@ L_1022eb83: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu)) * 0x25u;
     t18 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu));
-    { *out_ecx = 0x10667a90u + t18 * 0x94u; MenuPanelsSubC_OnDrawPrimitive_forward_helper((*out_eax), out_ecx, out_edx); t19 = 0u; }
+    { *out_ecx = 0x10667a90u + t18 * 0x94u; t19 = MenuPanelsSubC_OnDrawPrimitive_forward_helper((*out_eax), out_ecx, out_edx, eax); }
     t20 = (*out_edx);
     if (t19 == 0u)
     {

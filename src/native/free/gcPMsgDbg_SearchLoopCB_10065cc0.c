@@ -1,49 +1,82 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10065cc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10065cc0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "gcPMsgDbg_SearchLoopCB_10065cc0.h"
 
-void gcPMsgDbg_SearchLoopCB(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void gcPMsgDbg_SearchLoopCB(uintptr_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uint32_t uVar2;
-    uint32_t puVar3;
-    uint32_t puVar4;
-    while( 1 ) {
-        while (0x7fff < param_3) {
-          param_1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8));
-          param_3 = param_3 + -0x8000;
-          if (param_1 == 0) {
-            return;
-          }
-        }
-        uVar1 = 0x8000U - param_3;
-        if ((int)param_4 < (int)(0x8000U - param_3)) {
-          uVar1 = param_4;
-        }
-        puVar3 = (uint32_t)(param_3 + 0xc + param_1);
-        puVar4 = param_2;
-        for (uVar2 = uVar1 >> 2; uVar2 != 0; uVar2 = uVar2 - 1) {
-          xi_st32(XI_PTR(unsigned char *, puVar4) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))));
-          puVar3 = puVar3 + 4u * (uint32_t)(1);
-          puVar4 = puVar4 + 4u * (uint32_t)(1);
-        }
-        param_4 = param_4 - uVar1;
-        for (uVar2 = uVar1 & 3; uVar2 != 0; uVar2 = uVar2 - 1) {
-          xi_st8(XI_PTR(unsigned char *, puVar4) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, puVar3) + (0))));
-          puVar3 = (uint32_t)((int)puVar3 + 1);
-          puVar4 = (uint32_t)((int)puVar4 + 1);
-        }
-        if (param_4 == 0) break;
-        param_1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8));
-        param_2 = (uint32_t)((int)param_2 + uVar1);
-        if (param_1 == 0) {
-          return;
-        }
-        param_3 = 0;
-      }
-      return;
-/* COW_LIFTED END */
+    struct o_10065cc0_t3 *self = 0;
+    uint32_t eax;
+    uint32_t ebp;
+    uintptr_t ebx;
+    uint32_t ecx;
+    uintptr_t edi;
+    uint32_t edx;
+    uintptr_t esi;
+    struct o_10065bd0_v150 *t1;
+    struct o_10001520_v178 *t2;
+    struct o_10065cc0_t3 *t3;
+    edx = param_2;
+    ebx = (uintptr_t)self;
+    ebp = param_3;
+L_10065cce:;
+    if (((int32_t)edx) < 32768)
+    {
+        goto L_10065cea;
+    }
+    if (((struct o_10065cc0_v4 *)ebx)->f_8 != 0)
+    {
+        edx = edx - 0x8000u;
+        ebx = (uintptr_t)((struct o_10065cc0_v4 *)ebx)->f_8;
+        goto L_10065cce;
+    }
+L_10065ce3:;
+    return;
+L_10065cea:;
+    if (((int32_t)(0x8000u - edx)) <= ((int32_t)ebp))
+    {
+        eax = 0x8000u - edx;
+    }
+    else
+    {
+        eax = ebp;
+    }
+    t1 = ((struct o_10065bd0_v150 *)param_1);
+    esi = (uintptr_t)(((unsigned char *)((struct o_10065cc0_v4 *)ebx) + XI_BY(0xc, 0x10) + ((int32_t)edx)));
+    edi = (uintptr_t)t1;
+    ecx = eax >> 2u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ecx = eax & 3u;
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    if (ebp == eax)
+    {
+        goto L_10065ce3;
+    }
+    ebp = ebp - eax;
+    t2 = (struct o_10001520_v178 *)(((unsigned char *)((struct o_10065bd0_v150 *)param_1) + ((int32_t)eax)));
+    t3 = ((struct o_10065cc0_v4 *)ebx)->f_8;
+    param_1 = (uintptr_t)t2;
+    if (t3 == 0)
+    {
+        goto L_10065ce3;
+    }
+    ebx = (uintptr_t)t3;
+    edx = 0u;
+    goto L_10065cce;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcPMsgDbg_SearchLoopCB(a0, a1, a2, a3) gcPMsgDbg_SearchLoopCB((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3))

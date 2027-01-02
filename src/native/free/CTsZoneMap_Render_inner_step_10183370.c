@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTsZoneMap_Render_inner_step_10183370.h"
 
-void CTsZoneMap_Render_inner_step(uintptr_t arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CTsZoneMap_Render_inner_step(uintptr_t arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d10;
     double d11;
@@ -62,13 +62,13 @@ L_1018339a:;
     ((struct o_10183370_0 *)arg1)->f_1c = 0u;
     ((struct o_10183370_0 *)arg1)->f_c = 0u;
     ((struct o_10183370_0 *)arg1)->f_3c = 0x3f800000u;
-    ((struct o_10183370_0 *)arg1)->f_30 = (float)((float)(-xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 + d7) + d9)));
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, x2 * ((double)((struct o_10183370_0 *)arg1)->f_24)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_10183370_0 *)arg1)->f_14))) + xi_fr(pnx_fcw, x0 * ((double)((struct o_10183370_0 *)arg1)->f_4)));
+    ((struct o_10183370_0 *)arg1)->f_30 = (float)((float)(-xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(d8, d7)), d9))));
+    d10 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, x2 * ((double)((struct o_10183370_0 *)arg1)->f_24)), xi_fr(pnx_fcw, x1 * ((double)((struct o_10183370_0 *)arg1)->f_14)))), xi_fr(pnx_fcw, x0 * ((double)((struct o_10183370_0 *)arg1)->f_4))));
     ((struct o_10183370_0 *)arg1)->f_34 = (float)((float)(-d10));
-    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, x2 * ((double)((struct o_10183370_0 *)arg1)->f_28)) + xi_fr(pnx_fcw, x1 * ((double)((struct o_10183370_0 *)arg1)->f_18))) + xi_fr(pnx_fcw, x0 * ((double)((struct o_10183370_0 *)arg1)->f_8)));
+    d11 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, x2 * ((double)((struct o_10183370_0 *)arg1)->f_28)), xi_fr(pnx_fcw, x1 * ((double)((struct o_10183370_0 *)arg1)->f_18)))), xi_fr(pnx_fcw, x0 * ((double)((struct o_10183370_0 *)arg1)->f_8))));
     ((struct o_10183370_0 *)arg1)->f_38 = (float)((float)(-d11));
-    return;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTsZoneMap_Render_inner_step(a0, a1, a2, a3, a4, a5) CTsZoneMap_Render_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5))
+#define CTsZoneMap_Render_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CTsZoneMap_Render_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqhiNode_AppendChild_10291f30.h"
 
-uintptr_t SqhiNode_AppendChild(struct o_10291f30_0 *arg1, struct o_10291f30_1 *arg2)
+uintptr_t SqhiNode_AppendChild(struct o_1027b7c0_v338 *arg1, struct o_10291f30_1 *arg2)
 {
     uintptr_t eax = 0u;
     uintptr_t ecx;
@@ -36,4 +36,4 @@ L_10291f55:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqhiNode_AppendChild(a0, a1) ((uint32_t)(uintptr_t)SqhiNode_AppendChild((struct o_10291f30_0 *)(uintptr_t)(a0), (struct o_10291f30_1 *)(uintptr_t)(a1)))
+#define SqhiNode_AppendChild(a0, a1) ((uint32_t)(uintptr_t)SqhiNode_AppendChild((struct o_1027b7c0_v338 *)(uintptr_t)(a0), (struct o_10291f30_1 *)(uintptr_t)(a1)))

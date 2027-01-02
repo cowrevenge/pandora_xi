@@ -53,7 +53,7 @@ E_1007489f:;
     self->f_10 = 0u;
     *out_eax = (uintptr_t)self->f_0;
     t2 = self->f_0;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t3 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t2 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return t3;
 }

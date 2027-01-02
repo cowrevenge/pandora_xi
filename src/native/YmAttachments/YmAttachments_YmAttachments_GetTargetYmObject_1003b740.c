@@ -10,12 +10,12 @@ void YmAttachments_YmAttachments_GetTargetYmObject(uintptr_t *out_eax, uintptr_t
     uintptr_t self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
-    struct o_1003b740_v9 *eax;
+    struct o_1002c990_v205 *eax;
     uintptr_t edx;
-    struct o_1003b740_v9 *t1;
+    struct o_1002c990_v205 *t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    t1 = ((struct o_1003b740_v9 *)(XI_AT(-4) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx)));
+    t1 = ((struct o_1002c990_v205 *)(XI_AT(-4) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

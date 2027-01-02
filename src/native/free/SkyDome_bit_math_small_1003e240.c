@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SkyDome_bit_math_small_1003e240.h"
 
-uint32_t SkyDome_bit_math_small(struct o_1003df90_0 *self, uint32_t arg1, uintptr_t *out_edx)
+uint32_t SkyDome_bit_math_small(struct o_1000c900_v111 *self, uint32_t arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -30,4 +30,4 @@ uint32_t SkyDome_bit_math_small(struct o_1003df90_0 *self, uint32_t arg1, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_bit_math_small(a0, a1, a2) SkyDome_bit_math_small((struct o_1003df90_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define SkyDome_bit_math_small(a0, a1, a2) SkyDome_bit_math_small((struct o_1000c900_v111 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

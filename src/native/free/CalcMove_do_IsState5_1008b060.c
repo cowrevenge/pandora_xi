@@ -28,7 +28,7 @@ uintptr_t CalcMove_do_IsState5(struct o_1008b060_0 *self, uint32_t arg1, uint32_
         goto L_1008b0f9;
     }
     *out_edx = in_edx;
-    t1 = (uint32_t)CalcMove_fn_10095680((struct o_10095680_0 *)self, 0xffu);
+    t1 = (uint32_t)CalcMove_fn_10095680((struct o_10084350_v0 *)self, 0xffu);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -38,7 +38,7 @@ uintptr_t CalcMove_do_IsState5(struct o_1008b060_0 *self, uint32_t arg1, uint32_
     }
     edx = t2;
     *out_edx = (uint32_t)edx;
-    t3 = (uint32_t)CalcMove_fn_100956a0((struct o_10095680_0 *)self, 0xffu);
+    t3 = (uint32_t)CalcMove_fn_100956a0((struct o_10084350_v0 *)self, 0xffu);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t3) != 0u)
     {

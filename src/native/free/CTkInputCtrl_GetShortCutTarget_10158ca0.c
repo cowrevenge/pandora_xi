@@ -3,43 +3,10 @@
 #include "CTkInputCtrl_GetShortCutTarget_10158ca0.h"
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
-
-/* not converted yet: Target_FindNearestOnLocalPositiveX */
-#ifdef XI_JUDGE32
-#include "Target_FindNearestOnLocalPositiveX_10083620.h"
-#ifdef XI_STACK
-#define Target_FindNearestOnLocalPositiveX(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uintptr_t)(uint32_t)(Target_FindNearestOnLocalPositiveX)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21)))
-#else
-#define Target_FindNearestOnLocalPositiveX(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uintptr_t)(uint32_t)(Target_FindNearestOnLocalPositiveX)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21)))
-#endif
-#else
-extern uintptr_t Target_FindNearestOnLocalPositiveX(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Target_FindNearestOnLocalPositiveX(sp, ...) (Target_FindNearestOnLocalPositiveX)(__VA_ARGS__)
-#endif
-/* not converted yet: CXiActor_FindNearestLowerInView */
-#ifdef XI_JUDGE32
-#include "CXiActor_FindNearestLowerInView_10083b40.h"
-#ifdef XI_STACK
-#define CXiActor_FindNearestLowerInView(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CXiActor_FindNearestLowerInView)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define CXiActor_FindNearestLowerInView(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CXiActor_FindNearestLowerInView)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t CXiActor_FindNearestLowerInView(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CXiActor_FindNearestLowerInView(sp, ...) (CXiActor_FindNearestLowerInView)(__VA_ARGS__)
-#endif
-/* not converted yet: CXiActor_FindNearestHigherInView */
-#ifdef XI_JUDGE32
 #include "CXiActor_FindNearestHigherInView_10083d00.h"
-#ifdef XI_STACK
-#define CXiActor_FindNearestHigherInView(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CXiActor_FindNearestHigherInView)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define CXiActor_FindNearestHigherInView(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(CXiActor_FindNearestHigherInView)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (a14), (a15), (a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t CXiActor_FindNearestHigherInView(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CXiActor_FindNearestHigherInView(sp, ...) (CXiActor_FindNearestHigherInView)(__VA_ARGS__)
-#endif
+#include "CXiActor_FindNearestLowerInView_10083b40.h"
+#include "Target_FindNearestOnLocalPositiveX_10083620.h"
+
 uintptr_t CTkInputCtrl_GetShortCutTarget(struct o_10158c40_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -119,7 +86,7 @@ uintptr_t CTkInputCtrl_GetShortCutTarget(struct o_10158c40_0 *self, uint32_t arg
         *out_edx = t10;
         {
             pnx_callee_eax = reg_eax;
-            t12 = CXiActor_FindNearestLowerInView(-28, 0x0u, (uintptr_t)((struct o_10083b40_1 *)edi), t11, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t10, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t12 = (uintptr_t)(XI_AT(-28) CXiActor_FindNearestLowerInView(0u, ((struct o_10083b40_1 *)edi), t11, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t10, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t13 = (*out_edx);
         eax = t12;
@@ -134,7 +101,7 @@ uintptr_t CTkInputCtrl_GetShortCutTarget(struct o_10158c40_0 *self, uint32_t arg
         *out_edx = edx;
         {
             pnx_callee_eax = reg_eax;
-            t8 = CXiActor_FindNearestHigherInView(-28, 0x0u, (uintptr_t)((struct o_10083b40_1 *)edi), t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t6, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t8 = (uintptr_t)(XI_AT(-28) CXiActor_FindNearestHigherInView(0u, ((struct o_10083b40_1 *)edi), t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t6, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t9 = (*out_edx);
         eax = t8;
@@ -153,7 +120,7 @@ uintptr_t CTkInputCtrl_GetShortCutTarget(struct o_10158c40_0 *self, uint32_t arg
     *out_ecx = t14;
     {
         pnx_callee_eax = reg_eax;
-        t16 = ((struct o_10083b40_v384 *)CXiActor_FindNearestLowerInView(-28, 0x0u, (uintptr_t)((struct o_10083b40_1 *)edi), t15, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t14, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t16 = (XI_AT(-28) CXiActor_FindNearestLowerInView(0u, ((struct o_10083b40_1 *)edi), t15, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t14, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t17 = (*out_ecx);
     if (t16 == 0)
@@ -168,7 +135,7 @@ L_10158d0d:;
     *out_ecx = t18;
     {
         pnx_callee_eax = reg_eax;
-        t20 = ((struct o_10083b40_v384 *)CXiActor_FindNearestLowerInView(-28, 0x0u, eax, t19, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t18, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t20 = (XI_AT(-28) CXiActor_FindNearestLowerInView(0u, (struct o_10083b40_1 *)eax, t19, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t18, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t21 = (*out_ecx);
     if (t20 != 0)
@@ -188,7 +155,7 @@ L_10158d56:;
     t31 = self->f_60;
     {
         pnx_callee_eax = reg_eax;
-        t32 = Target_FindNearestOnLocalPositiveX(-24, 0x0u, t31, t30, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t32 = (XI_AT(-24) Target_FindNearestOnLocalPositiveX(0u, t31, t30, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     return t32;
 L_10158d26:;
@@ -197,7 +164,7 @@ L_10158d26:;
     *out_ecx = t23;
     {
         pnx_callee_eax = reg_eax;
-        t24 = ((struct o_10083b40_v384 *)CXiActor_FindNearestHigherInView(-28, 0x0u, (uintptr_t)((struct o_10083b40_1 *)edi), t23, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t22, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t24 = (XI_AT(-28) CXiActor_FindNearestHigherInView(0u, ((struct o_10083b40_1 *)edi), t23, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t22, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t25 = (*out_ecx);
     if (t24 == 0)
@@ -212,7 +179,7 @@ L_10158d3b:;
     *out_ecx = t27;
     {
         pnx_callee_eax = reg_eax;
-        t28 = ((struct o_10083b40_v384 *)CXiActor_FindNearestHigherInView(-28, 0x0u, eax, t27, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t26, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t28 = (XI_AT(-28) CXiActor_FindNearestHigherInView(0u, (struct o_10083b40_1 *)eax, t27, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, t26, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t29 = (*out_ecx);
     if (t28 != 0)
@@ -230,16 +197,12 @@ L_10158d74:;
     t34 = self->f_60;
     {
         pnx_callee_eax = reg_eax;
-        t35 = Target_FindNearestOnLocalPositiveX(-24, 0x0u, t34, t33, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t35 = (XI_AT(-24) Target_FindNearestOnLocalPositiveX(0u, t34, t33, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     eax = t35;
 L_10158d84:;
     return eax;
 }
-
-#undef Target_FindNearestOnLocalPositiveX
-#undef CXiActor_FindNearestLowerInView
-#undef CXiActor_FindNearestHigherInView
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkInputCtrl_GetShortCutTarget(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) CTkInputCtrl_GetShortCutTarget((struct o_10158c40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

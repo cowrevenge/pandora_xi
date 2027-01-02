@@ -28,10 +28,10 @@ void YkMyroom_StartMogAnm(struct o_101d55d0_0 *self, uintptr_t arg1, uintptr_t i
     uintptr_t t11;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10004eb0_0 *t4;
+    struct x_XiDateTime *t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_10004eb0_0 *t7;
+    struct x_XiDateTime *t7;
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
@@ -71,9 +71,9 @@ L_101d560b:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t3 = (XI_AT(-12) system_message_decode_and_put(0u, 0x50u, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, (struct o_10001e70_v187 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t3 = (XI_AT(-12) system_message_decode_and_put(0u, 0x50u, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_edi, (struct o_10001520_v178 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
-        t4 = ((struct o_10004eb0_0 *)(*out_ecx));
+        t4 = ((struct x_XiDateTime *)(*out_ecx));
         t5 = (*out_edx);
         eax = t3;
         ecx = (uintptr_t)t4;
@@ -81,22 +81,22 @@ L_101d560b:;
     }
     g_10482f18.f_0_1 = (uint8_t)1u;
     *out_eax = eax;
-    *out_ecx = (uintptr_t)((struct o_10004eb0_0 *)ecx);
+    *out_ecx = (uintptr_t)((struct x_XiDateTime *)ecx);
     *out_edx = edx;
     t6 = (uint32_t)YkMyroom_fn_100a0080((*out_eax), out_ecx, out_edx);
-    t7 = ((struct o_10004eb0_0 *)(*out_ecx));
+    t7 = ((struct x_XiDateTime *)(*out_ecx));
     t8 = (*out_edx);
     if (((uint16_t)t6) != 0u)
     {
         eax = t6;
         ecx = (uintptr_t)t7;
         edx = t8;
-        if (((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0 != 0)
+        if (((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0 != 0)
         {
-            esi = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0;
+            esi = ((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0;
             *out_edx = edx;
-            t9 = (XI_AT(-24) YmScheduler_IsLoadedSchedulerMoving(((struct o_10004eb0_0 *)ecx), esi, 0x6e69616du, (struct o_10056ef0_1 *)esi, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0xbf8u, &pnx_callee_eax, out_edx));
-            t10 = (uintptr_t)((struct o_10004eb0_0 *)(*out_ecx));
+            t9 = (XI_AT(-24) YmScheduler_IsLoadedSchedulerMoving(((struct x_XiDateTime *)ecx), esi, 0x6e69616du, (struct o_10057010_2 *)esi, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0xbf8u, &pnx_callee_eax, out_edx));
+            t10 = (uintptr_t)((struct x_XiDateTime *)(*out_ecx));
             t11 = (*out_edx);
             if (((uint8_t)t9) == 0u)
             {

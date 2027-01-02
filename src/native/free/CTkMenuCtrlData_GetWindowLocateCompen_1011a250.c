@@ -15,33 +15,33 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     float l_2c;
     float l_28;
-    struct o_10010020_4 l_24;
-    uintptr_t l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6653 l_8;
+    float l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
     double d10;
@@ -62,7 +62,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
     uintptr_t loc_24;
     uintptr_t loc_28;
     uintptr_t loc_2c;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
@@ -137,7 +137,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
             edx = (*out_edx);
             ebx = machine_ebx;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
@@ -154,7 +154,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
             ebx = machine_ebx;
             edi = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             goto E_1011a305;
         case 6:
             eax = (*out_eax);
@@ -164,7 +164,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
             esi = machine_esi;
             edi = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             goto E_1011a30d;
         case 7:
             eax = (*out_eax);
@@ -222,7 +222,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
             loc_2c = *(uint32_t *)&l_2c;
             loc_28 = *(uint32_t *)&l_28;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             goto E_1011a387;
         case 13:
             eax = (*out_eax);
@@ -244,8 +244,8 @@ uintptr_t CTkMenuCtrlData_GetWindowLocateCompen(uint32_t pnx_entry, struct o_101
             break;
     }
     t1 = (uint32_t)((int16_t)((uint16_t)arg_0x10));
-    *(uint32_t *)&l_4.f_0 = t1;
-    t2 = t1 - ((uint32_t)((int16_t)((uint16_t)arg_0x14)));
+    *(uint32_t *)&l_4 = (uint32_t)t1;
+    t2 = (uint32_t)t1 - ((uint32_t)((int16_t)((uint16_t)arg_0x14)));
     t3 = (uint16_t)arg_0x14;
     arg_0x10 = t2;
     l_c.f_0 = in_ebx;
@@ -271,7 +271,7 @@ E_1011a291:;
     *(uint32_t *)&l_8.f_0 = 0x3f800000u;
     t6 = self->f_99;
     arg_0x14 = xi_as_u32((float)((float)xi_fr(pnx_fcw, d5 * d5)));
-    *(uint32_t *)&l_4.f_0 = 0x3f800000u;
+    *(uint32_t *)&l_4 = 0x3f800000u;
     if (((uint8_t)t6) == 0u)
     {
         eax = ((uint32_t)eax & 0xffffff00u) | t6;
@@ -280,7 +280,7 @@ E_1011a291:;
     {
     E_1011a2b7:;
         l_1c.f_0 = (uintptr_t)(&l_4);
-        l_20 = (uintptr_t)(&l_8);
+        l_20.f_0 = (uintptr_t)(&l_8);
         *out_eax = (uintptr_t)(&l_4);
         *out_edx = edx;
         t7 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_4), (uintptr_t)(&l_8), pnx_st, pnx_top, pnx_fcw, out_edx);
@@ -291,7 +291,7 @@ E_1011a291:;
 E_1011a2cb:;
     d9 = xi_fr(pnx_fcw, cow_bits2f(0x3f800000u) * ((double)xi_as_f32((uint32_t)arg_0x14)));
     l_1c.f_0 = 0u;
-    l_20 = 0u;
+    l_20.f_0 = 0u;
     l_24.f_0 = 0x80808080u;
     l_28 = (float)((float)((double)((float)d9)));
     d10 = xi_fr(pnx_fcw, cow_bits2f(0x3f800000u) * ((double)xi_as_f32((uint32_t)arg_0x14)));
@@ -332,14 +332,14 @@ E_1011a344:;
     l_1c.f_0 = 0u;
     t20 = arg_0x14;
     arg_0x8 = xi_as_u32((float)((float)d19));
-    d21 = xi_fr(pnx_fcw, x0 * ((double)l_4.f_0));
+    d21 = xi_fr(pnx_fcw, x0 * ((double)l_4));
     arg_0xc = xi_as_u32((float)((float)d21));
     if (t20 == 0)
     {
         esi = ((uint32_t)esi & 0xffffffu) | ((uint32_t)eax << 0x18u);
         eax = t20;
     E_1011a37a:;
-        l_20 = 0u;
+        l_20.f_0 = 0u;
         l_24.f_0 = esi;
         t24 = arg_0xc;
         *(uint32_t *)&l_28 = (uint32_t)t24;
@@ -355,7 +355,7 @@ E_1011a344:;
     {
         esi = ((uint32_t)esi & 0xffffffu) | ((uint32_t)eax << 0x18u);
     E_1011a36b:;
-        l_20 = 0x44u;
+        l_20.f_0 = 0x44u;
         l_24.f_0 = esi;
         t22 = arg_0xc;
         *(uint32_t *)&l_28 = (uint32_t)t22;

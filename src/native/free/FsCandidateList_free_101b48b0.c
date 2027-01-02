@@ -52,11 +52,11 @@ void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t 
     ecx = 0x780u;
     while ((uint32_t)ecx)
     {
-        ((struct o_10078260_v172 *)edi)->f_0_4 = (uint32_t)eax;
+        ((struct o_10008020_v134 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10078260_v172 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    ((struct o_10008020_v134 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     *out_edx = edx;
     return;
 }

@@ -11,22 +11,22 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, dou
     XI_ENTER
 #ifdef XI_STACK
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n18797 *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_1005e9c0_v296 *)(uintptr_t)(xi_my + (-16)))
 #else
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_n18797 l_10;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_1005e9c0_v296 l_10;
 #endif
     double d4;
     uintptr_t t1;
@@ -45,10 +45,10 @@ void SqgxLighting_ApplyLighting(struct o_102a34f0_0 *arg1, uintptr_t in_esi, dou
     t1 = arg1->f_14;
     l_10.f_0 = t1;
     t2 = arg1->f_18;
-    ((struct o_10002780_0 *)&l_10.a_4[0])->f_0 = t2;
+    *(&l_10.a_4[0]) = t2;
     l_18.f_0 = (uintptr_t)(&l_10);
     t3 = arg1->f_1c;
-    ((struct o_10002780_0 *)&l_10.a_4[1])->f_0 = t3;
+    *(&l_10.a_4[1]) = t3;
     d4 = (double)((float)xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg1->f_30)));
     *((float *)&l_10.a_4[2]) = (float)((float)d4);
     *out_eax = (uintptr_t)(&l_10);

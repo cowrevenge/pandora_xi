@@ -54,19 +54,19 @@ uint32_t D3DX_png_do_dither(uintptr_t self, uint8_t *arg4, uintptr_t arg2, uint8
     edx = arg2;
     loc_8 = eax;
 L_102f1755:;
-    t2 = ((struct o_102c0272_v562 *)edx)->f_0;
-    t3 = ((struct o_102c0272_v562 *)edx)->f_1;
-    t4 = arg3[(int32_t)(((((((struct o_102c0272_v562 *)edx)->f_0 & 0xf8u) << 5u) | (((struct o_102c0272_v562 *)edx)->f_1 & 0xf8u)) << 2u) | (((uint32_t)(((int32_t)((struct o_102c0272_v562 *)edx)->f_2) >> 3u)) & 0x1fu))];
+    t2 = ((struct o_102a6970_v1572 *)edx)->f_0;
+    t3 = ((struct o_102a6970_v1572 *)edx)->f_1;
+    t4 = arg3[(int32_t)(((((((struct o_102a6970_v1572 *)edx)->f_0 & 0xf8u) << 5u) | (((struct o_102a6970_v1572 *)edx)->f_1 & 0xf8u)) << 2u) | (((uint32_t)(((int32_t)((struct o_102a6970_v1572 *)edx)->f_2) >> 3u)) & 0x1fu))];
     t5 = ((uint8_t *)arg_0x4);
     arg_0x4 = (uintptr_t)(t5 + (1));
     *t5 = (uint8_t)((uint8_t)t4);
     if (loc_8 != 1u)
     {
-        edx = (uintptr_t)((((struct o_102c0272_v562 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_102a6970_v1572 *)edx) + (1)));
         loc_8 = (uint32_t)loc_8 - 1u;
         goto L_102f1755;
     }
-    edx = (uintptr_t)((((struct o_102c0272_v562 *)edx) + (1)));
+    edx = (uintptr_t)((((struct o_102a6970_v1572 *)edx) + (1)));
 L_102f1788:;
     eax = loc_c;
     ecx = 0xf8u;
@@ -102,19 +102,19 @@ L_102f17aa:;
     edx = arg2;
     loc_8 = eax;
 L_102f17cd:;
-    t6 = ((struct o_102c1700_v816 *)edx)->f_0;
-    t7 = ((struct o_102c1700_v816 *)edx)->f_1;
-    t8 = arg3[(int32_t)(((((((struct o_102c1700_v816 *)edx)->f_0 & 0xf8u) << 5u) | (((struct o_102c1700_v816 *)edx)->f_1 & 0xf8u)) << 2u) | (((uint32_t)(((int32_t)((struct o_102c1700_v816 *)edx)->f_2) >> 3u)) & 0x1fu))];
+    t6 = ((struct o_1021e120_v180 *)edx)->f_0;
+    t7 = ((struct o_1021e120_v180 *)edx)->f_1;
+    t8 = arg3[(int32_t)(((((((struct o_1021e120_v180 *)edx)->f_0 & 0xf8u) << 5u) | (((struct o_1021e120_v180 *)edx)->f_1 & 0xf8u)) << 2u) | (((uint32_t)(((int32_t)((struct o_1021e120_v180 *)edx)->f_2) >> 3u)) & 0x1fu))];
     t9 = ((uint8_t *)arg_0x4);
     arg_0x4 = (uintptr_t)(t9 + (1));
     *t9 = (uint8_t)((uint8_t)t8);
     if (loc_8 != 1u)
     {
-        edx = (uintptr_t)((((struct o_102c1700_v816 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_1021e120_v180 *)edx) + (1)));
         loc_8 = (uint32_t)loc_8 - 1u;
         goto L_102f17cd;
     }
-    edx = (uintptr_t)((((struct o_102c1700_v816 *)edx) + (1)));
+    edx = (uintptr_t)((((struct o_1021e120_v180 *)edx) + (1)));
     goto L_102f1788;
 L_102f1803:;
     if (((uint8_t)((uint32_t)ecx)) != 3u)

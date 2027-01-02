@@ -17,10 +17,10 @@ void CMoCamera_SetPathData(struct o_1003cb30_0 *param_1, struct o_1003cb30_1 *pa
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -43,12 +43,12 @@ void CMoCamera_SetPathData(struct o_1003cb30_0 *param_1, struct o_1003cb30_1 *pa
     t7 = param_2->f_1c;
     param_1->f_40 = t7;
     t8 = (((param_2->f_4 >> 7u) & 0x7ffffu) * 0x10u) - 0x20u;
-    esi = (uintptr_t)(&param_2->p_20);
-    edi = (uintptr_t)(&param_1->p_70);
+    esi = (uintptr_t)(&param_2->f_20);
+    edi = (uintptr_t)(&param_1->a_44[11]);
     ecx = t8 >> 2u;
     while (ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (0u ? (-4) : 4u);
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
@@ -56,7 +56,7 @@ void CMoCamera_SetPathData(struct o_1003cb30_0 *param_1, struct o_1003cb30_1 *pa
     ecx = t8 & 3u;
     while (ecx)
     {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        ((struct o_100384b0_v27 *)edi)->f_0_1 = (uint8_t)((struct o_100384b0_v27 *)esi)->f_0_1;
         esi = (uint32_t)esi + (0u ? (-1) : 1u);
         edi = (uint32_t)edi + (0u ? (-1) : 1u);
         ecx--;

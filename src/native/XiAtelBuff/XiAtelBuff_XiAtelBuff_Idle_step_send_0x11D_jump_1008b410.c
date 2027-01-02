@@ -20,7 +20,7 @@ uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(uintptr_t self, uintptr
     else
     {
         eax = t1;
-        ecx = ((uint32_t)self & 0xffffff00u) | (((struct o_1008b410_0 *)self)->f_74 == (uint32_t)((int16_t)g_10485f7a.f_0_2));
+        ecx = ((uint32_t)self & 0xffffff00u) | (((struct o_1008b410_0 *)self)->a_0[0].f_74_4 == (uint32_t)((int16_t)g_10485f7a.f_0_2));
         edx = (((uint32_t)t1 >> 0x16u) & 0xffffff00u) | (((uint32_t)t1 >> 0x16u) & 1u);
         if (((uint8_t)edx) != (((uint32_t)eax >> 0x15u) & 1u))
         {

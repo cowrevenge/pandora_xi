@@ -56,7 +56,7 @@ L_10231016:;
                 {
                     edx = t2;
                     t3 = ((struct o_10231000_v7 *)esi)->f_0;
-                    ((struct o_10040220_v766 *)arg2)->a_0[(uint8_t)loc_4] = (uint16_t)((uint16_t)t3);
+                    ((uint16_t *)arg2)[(uint8_t)loc_4] = (uint16_t)((uint16_t)t3);
                     eax = ((uint32_t)arg2 & 0xffffff00u) | ((uint8_t)(((uint8_t)loc_4) + 1u));
                     edx = ((uint32_t)edx & 0xffff0000u) | t3;
                     loc_4 = (loc_4 & 0xffffff00u) | ((uint8_t)(((uint8_t)loc_4) + 1u));

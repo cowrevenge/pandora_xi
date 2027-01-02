@@ -9,7 +9,7 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_i(struct o_102bc520_2 *param,
     uintptr_t reg_eax = 0u;
     uintptr_t reg_ecx = 0u;
     uint32_t reg_edx = 0u;
-    struct x_StDancer *self = 0;
+    struct o_1026e110_v1 *self = 0;
     uint32_t in_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -20,13 +20,13 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_i(struct o_102bc520_2 *param,
     uint32_t t4;
     reg_ecx = (uintptr_t)self;
     t1 = sqshQuadMeshCalcVertexIndices_logic_small_a((struct o_102bc480_0 *)param);
-    t2 = (uintptr_t)((struct x_StDancer *)reg_ecx);
+    t2 = (uintptr_t)((struct o_1026e110_v1 *)reg_ecx);
     t3 = reg_edx;
     eax = t1;
     ecx = t2;
     edx = t3;
     reg_eax = eax;
-    sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_101d9640_0 *)((struct x_StDancer *)reg_ecx));
+    sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_102bc4c0_0 *)((struct o_1026e110_v1 *)reg_ecx));
     t4 = 0u;
     eax = t4;
     *out_esi = in_esi;

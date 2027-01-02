@@ -10,19 +10,19 @@ uintptr_t menu_eventtim_OnDrawPrimitive(struct o_1012c280_0 *self, uintptr_t in_
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10015cb0_v964 *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10008020_v122 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10015cb0_v964 l_8;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10008020_v122 l_8;
     uint16_t l_4;
     uint16_t l_2;
 #endif
@@ -47,7 +47,7 @@ uintptr_t menu_eventtim_OnDrawPrimitive(struct o_1012c280_0 *self, uintptr_t in_
     l_14.f_0 = (uintptr_t)(&l_8);
     t1 = self->f_8;
     l_8.f_0_2 = (uint16_t)0u;
-    ((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
+    ((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     *out_edx = in_edx;
@@ -62,7 +62,7 @@ uintptr_t menu_eventtim_OnDrawPrimitive(struct o_1012c280_0 *self, uintptr_t in_
     {
         eax = t2;
         l_14.f_0 = 1u;
-        t4 = ((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4;
+        t4 = ((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4;
         l_18.f_0 = t4;
         t5 = l_8.f_0_4;
         l_1c.f_0 = t5;

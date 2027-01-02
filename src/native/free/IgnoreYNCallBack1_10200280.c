@@ -65,7 +65,7 @@ void IgnoreYNCallBack1(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx
     }
     if (((uint8_t)((uint32_t)eax)) != 0u)
     {
-        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddMsg((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0x18u, 0x18u >> 8, 0x18u >> 16, &pnx_callee_eax, out_edx));
+        (XI_AT(-12) CTkMsgWinData_CTkMsgWinData_AddMsg((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0x18u, 0x18u >> 8, 0x18u >> 16, &pnx_callee_eax, out_edx));
     }
     reg_esi = in_esi;
     return;

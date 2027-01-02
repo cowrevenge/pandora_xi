@@ -7,7 +7,7 @@ void CTkDelivery_commonTimeOutCheck(struct o_1012f410_0 *self)
     if (self->f_1c0 == 0)
     {
         self->f_1c0 = 0xffffffffu;
-        self->f_1b4 = (uint16_t)0x1au;
+        self->a_0[2].f_8c_2 = (uint16_t)0x1au;
     }
     return;
 }

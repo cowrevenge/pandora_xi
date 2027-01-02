@@ -1,11 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124390 */
+#define XI_TYPED
 #include "FsKeyboard_rept_10124390.h"
 
 uint32_t FsKeyboard_rept(uint32_t param)
 {
-const uint8_t al = (uint8_t)param;
-    if (al >= 0xA0u && al <= 0xDFu)
+    uint8_t al = (uint8_t)param;
+    if ((al >= 0xA0u) && (al <= 0xDFu))
     {
         return 1u;
     }

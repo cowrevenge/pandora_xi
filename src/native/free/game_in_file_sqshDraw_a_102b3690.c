@@ -4,8 +4,12 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "game_in_file_sqshDraw_a_shared_step_1028a7d0.h"
 #include "game_in_file_sqshDraw_a_shared_step_a_1028a7b0.h"
+#include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
 #include "game_in_file_sqshDraw_a_shared_step_c_1028a770.h"
 #include "game_in_file_sqshDraw_shared_step_1028bbf0.h"
+#include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
+#include "sqgxContext_BatchIndices_1028a820.h"
+#include "sqgxShapeBegin_1028b000.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -19,57 +23,19 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: game_in_file_sqshDraw_shared_step_a */
-#ifdef XI_JUDGE32
-#include "game_in_file_sqshDraw_shared_step_a_1028a750.h"
-#define game_in_file_sqshDraw_shared_step_a(a0, a1, a2, a3, a4) (game_in_file_sqshDraw_shared_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void game_in_file_sqshDraw_shared_step_a(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: game_in_file_sqshDraw_a_shared_step_b */
-#ifdef XI_JUDGE32
-#include "game_in_file_sqshDraw_a_shared_step_b_1028a790.h"
-#define game_in_file_sqshDraw_a_shared_step_b(a0, a1, a2, a3, a4) (game_in_file_sqshDraw_a_shared_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void game_in_file_sqshDraw_a_shared_step_b(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: sqgxContext_BatchIndices */
-#ifdef XI_JUDGE32
-#include "sqgxContext_BatchIndices_1028a820.h"
-#ifdef XI_STACK
-#define sqgxContext_BatchIndices(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (sqgxContext_BatchIndices)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23))
-#else
-#define sqgxContext_BatchIndices(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (sqgxContext_BatchIndices)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23))
-#endif
-#else
-extern void sqgxContext_BatchIndices(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxContext_BatchIndices(sp, ...) (sqgxContext_BatchIndices)(__VA_ARGS__)
-#endif
-/* not converted yet: sqgxShapeBegin */
-#ifdef XI_JUDGE32
-#include "sqgxShapeBegin_1028b000.h"
-#ifdef XI_STACK
-#define sqgxShapeBegin(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (sqgxShapeBegin)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
-#else
-#define sqgxShapeBegin(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (sqgxShapeBegin)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
-#endif
-#else
-extern void sqgxShapeBegin(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxShapeBegin(sp, ...) (sqgxShapeBegin)(__VA_ARGS__)
-#endif
 uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_102b2f60_10 *machine_ebx, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
-    uintptr_t l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -86,17 +52,17 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    struct o_10023290_v211 *t11;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    uintptr_t t15;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     struct o_102b3690_v83 *t2;
-    struct o_10019ee0_12 *t20;
+    struct o_10284b40_t32 *t20;
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
@@ -126,12 +92,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b36bf;
         case 2:
             eax = (*out_eax);
@@ -139,12 +105,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b36ca;
         case 3:
             eax = (*out_eax);
@@ -152,12 +118,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b36e2;
         case 4:
             eax = (*out_eax);
@@ -165,12 +131,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b36ed;
         case 5:
             eax = (*out_eax);
@@ -178,12 +144,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b36f6;
         case 6:
             eax = (*out_eax);
@@ -191,12 +157,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b371e;
         case 7:
             eax = (*out_eax);
@@ -204,12 +170,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b3726;
         case 8:
             eax = (*out_eax);
@@ -217,12 +183,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b372f;
         case 9:
             eax = (*out_eax);
@@ -230,12 +196,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b3732;
         case 10:
             eax = (*out_eax);
@@ -243,12 +209,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b3746;
         case 11:
             eax = (*out_eax);
@@ -256,12 +222,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b3752;
         case 12:
             eax = (*out_eax);
@@ -269,12 +235,12 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
             edx = (*out_edx);
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_edi = l_c;
-            *out_esi = l_8;
+            in_edi = l_c.f_0;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_c.f_0;
+            *out_esi = l_8.f_0;
             goto E_102b375a;
         default:
             break;
@@ -286,7 +252,7 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
     t2 = ((struct o_102b3690_9 *)arg_0x4)->f_34;
     t3 = ((struct o_102b3690_9 *)arg_0x4);
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         pnx_callee_eax = (*out_eax);
         t4 = ((XI_AT(-32) SqMem_AllocZeroed(t1, 4u, (uintptr_t)(&g_103bfd88), 0x2b5u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), ((struct o_102b2f60_10 *)pnx_callee_eax));
     }
@@ -305,9 +271,9 @@ uintptr_t game_in_file_sqshDraw_a(uint32_t pnx_entry, void *self, uintptr_t in_e
     ebx = (uintptr_t)t4;
     esi = (uintptr_t)t2;
 E_102b36bf:;
-    if (((struct o_10134d50_0 *)eax)->f_14 == 0)
+    if (((struct o_10071270_2 *)eax)->f_14 == 0)
     {
-        ecx = ((struct o_10134d50_0 *)eax)->f_14;
+        ecx = ((struct o_10071270_2 *)eax)->f_14;
         goto L_102b375a;
     }
 E_102b36ca:;
@@ -326,8 +292,8 @@ E_102b36ca:;
         t14 = ((struct o_102b3690_v101 *)esi)->f_60;
         *out_eax = eax;
         *out_ecx = t14;
-        t15 = (uint32_t)game_in_file_sqshDraw_a_shared_step_a(t14);
-        t16 = (uint32_t)(*out_ecx);
+        t15 = game_in_file_sqshDraw_a_shared_step_a((struct o_10023290_v211 *)t14);
+        t16 = (*out_ecx);
         eax = t15;
         ecx = t16;
     }
@@ -336,10 +302,10 @@ E_102b36ca:;
         ecx = t9;
         edx = t10;
     E_102b36e2:;
-        t11 = ((struct o_102b3690_v101 *)esi)->f_60;
-        *out_eax = t11;
+        t11 = ((struct o_102b3690_v110 *)esi)->f_60;
+        *out_eax = (uintptr_t)t11;
         *out_ecx = ecx;
-        t12 = (uint32_t)game_in_file_sqshDraw_a_shared_step(t11);
+        t12 = game_in_file_sqshDraw_a_shared_step(t11);
         t13 = (*out_ecx);
         eax = t12;
         ecx = t13;
@@ -355,12 +321,12 @@ E_102b36f6:;
     *out_eax = (uintptr_t)t20;
     *out_ecx = t18;
     *out_edx = t19;
-    t21 = (game_in_file_sqshDraw_a_shared_step_b((uintptr_t)t20, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t21 = (game_in_file_sqshDraw_a_shared_step_b(t20, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     *out_ecx = t22;
     *out_edx = t23;
-    (sqgxShapeBegin(-16, 0x0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), reg_ebp, (*out_ebx), (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-16) sqgxShapeBegin(0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), reg_ebp, (*out_ebx), (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (((int32_t)((struct o_102b3690_v117 *)esi)->f_14) <= 0)
@@ -403,7 +369,7 @@ E_102b3732:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t26 = (sqgxContext_BatchIndices(-28, 0x0u, 2u, (uintptr_t)((struct o_1028a820_2 *)ebx), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 2u, esi, (uintptr_t)((struct o_1028a820_2 *)ebx), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t26 = ((XI_AT(-28) sqgxContext_BatchIndices(0u, 2u, ((struct o_1028a820_2 *)ebx), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 2u, esi, (uintptr_t)((struct o_1028a820_2 *)ebx), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t27 = (*out_ecx);
     t28 = (*out_edx);
@@ -424,7 +390,7 @@ E_102b3746:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t29 = (sqgxContext_BatchIndices(-28, 0x0u, 1u, (uintptr_t)((struct o_1028a820_2 *)ebx), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 1u, esi, (uintptr_t)((struct o_1028a820_2 *)ebx), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t29 = ((XI_AT(-28) sqgxContext_BatchIndices(0u, 1u, ((struct o_1028a820_2 *)ebx), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), 1u, esi, (uintptr_t)((struct o_1028a820_2 *)ebx), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t30 = (*out_ecx);
     t31 = (*out_edx);
@@ -469,10 +435,6 @@ E_102b375a:;
 }
 
 #undef sq_debug_printf
-#undef game_in_file_sqshDraw_shared_step_a
-#undef game_in_file_sqshDraw_a_shared_step_b
-#undef sqgxContext_BatchIndices
-#undef sqgxShapeBegin
 #undef l_14
 #undef l_4
 #undef l_8

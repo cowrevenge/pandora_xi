@@ -10,7 +10,7 @@ void CTkMenuCtrlData_ctor(struct o_101172c0_0 *param_1, uintptr_t in_esi, uintpt
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (*out_ecx);
-    *out_eax = (NetCellFont_ClearWords((struct o_10023290_v50 *)param_1), 0u);
+    *out_eax = (NetCellFont_ClearWords((struct o_100224d0_v747 *)param_1), 0u);
     *out_eax = (CTkObList_ctor((struct o_10126350_0 *)(&param_1->a_14[0]), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     param_1->f_3a = (uint16_t)0;
     param_1->f_3c = (uint16_t)0;

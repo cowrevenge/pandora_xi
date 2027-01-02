@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_bit_math_small_f_102551b0.h"
 
-uint32_t png_bit_math_small_f(struct o_102551b0_0 *self, uintptr_t *out_edx)
+uint32_t png_bit_math_small_f(struct o_101ef0a0_v1181 *self, uintptr_t *out_edx)
 {
     uint32_t eax;
     int64_t q1;
@@ -25,4 +25,4 @@ L_102551b8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_bit_math_small_f(a0, a1) png_bit_math_small_f((struct o_102551b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define png_bit_math_small_f(a0, a1) png_bit_math_small_f((struct o_101ef0a0_v1181 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -4,8 +4,8 @@
 
 void FsWordCategory_init(struct o_101ba5c0_0 *param_1, uintptr_t *out_eax)
 {
-    param_1->f_18 = 0;
-    param_1->f_20 = 0;
+    param_1->a_0[0].f_18 = 0;
+    param_1->a_0[0].f_20 = 0;
     *out_eax = 1;
     return;
 }

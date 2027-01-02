@@ -8,13 +8,13 @@ uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_
     XI_ENTER
 #ifdef XI_STACK
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(uint8_t *)(uintptr_t)(xi_my + (-104)))
 #define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
 #else
     struct o_100013c0_t3 l_70;
-    struct o_10010020_4 l_6c;
+    struct o_10005a40_v6732 l_6c;
     uint8_t l_68;
     uint32_t l_58;
     uint32_t l_54;

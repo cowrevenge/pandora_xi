@@ -19,8 +19,8 @@ void auction_send_own_list_request(uintptr_t param_1, uint32_t in_ebx, uintptr_t
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10076ff0_v1865 *esi;
-    struct o_10076ff0_v1865 *t1;
+    struct o_1004e8d0_v14844 *esi;
+    struct o_1004e8d0_v14844 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -40,18 +40,18 @@ void auction_send_own_list_request(uintptr_t param_1, uint32_t in_ebx, uintptr_t
     *out_eax = in_eax;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = ((struct o_10076ff0_v1865 *)send_0x04E_auc(0xdu, 0u, out_ecx));
+    t1 = ((struct o_1004e8d0_v14844 *)send_0x04E_auc(0xdu, 0u, out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = (uintptr_t)t1;
     ecx = t2;
     edx = t3;
-    if (((struct o_10076ff0_v1865 *)eax) == 0)
+    if (((struct o_1004e8d0_v14844 *)eax) == 0)
     {
         goto L_100dfbd8;
     }
-    esi = ((struct o_10076ff0_v1865 *)eax);
-    *out_eax = (uintptr_t)((struct o_10076ff0_v1865 *)eax);
+    esi = ((struct o_1004e8d0_v14844 *)eax);
+    *out_eax = (uintptr_t)((struct o_1004e8d0_v14844 *)eax);
     *out_ecx = ecx;
     *out_edx = edx;
     t4 = auction_send_and_close_shared_step(param_1);

@@ -3,20 +3,9 @@
 #include "Camera_UpdateController_10021900.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "Camera_SetPosition_1001e760.h"
+#include "Camera_SetTargetIfMoved_1001e780.h"
 #include "Rand_SignedUniformTimes_1006bfd0.h"
 
-/* not converted yet: Camera_SetTargetIfMoved */
-#ifdef XI_JUDGE32
-#include "Camera_SetTargetIfMoved_1001e780.h"
-#ifdef XI_STACK
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t Camera_SetTargetIfMoved(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Camera_SetTargetIfMoved(sp, ...) (Camera_SetTargetIfMoved)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -28,21 +17,21 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_edi = 0u;
@@ -203,21 +192,21 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             goto E_100219c6;
         case 16:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             goto E_100219dd;
         case 17:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_100219f9;
@@ -232,7 +221,7 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
             goto E_10021a12;
@@ -326,7 +315,7 @@ uint32_t Camera_UpdateController(uint32_t pnx_entry, uintptr_t self, uintptr_t i
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             goto E_10021ad6;
         default:
             break;
@@ -382,7 +371,7 @@ E_1002193f:;
         l_4.f_0 = (float)((float)d11);
         *out_eax = eax;
         *out_edx = edx;
-        t12 = Camera_SetTargetIfMoved(-32, self, (uintptr_t)(&l_c), reg_edi, (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx);
+        t12 = (XI_AT(-32) Camera_SetTargetIfMoved((struct o_1001e780_0 *)self, (uintptr_t)(&l_c), reg_edi, (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         eax = t12;
@@ -450,7 +439,7 @@ E_100219ad:;
     edx = t27;
 E_100219b2:;
     d28 = (double)((struct o_10021900_1 *)self)->f_7c;
-    l_10 = eax;
+    l_10.f_0 = eax;
     if (d28 != ((double)g_103295d8))
     {
         loc_10 = eax;
@@ -570,7 +559,7 @@ E_10021a86:;
     }
 E_10021ab7:;
     l_1c.f_0 = 0x41200000u;
-    t38 = (XI_AT(-32) Rand_SignedUniformTimes(eax, in_fswx, xi_as_f32(0x41200000u), pnx_st, pnx_top, pnx_fcw, out_edx));
+    t38 = Rand_SignedUniformTimes(eax, in_fswx, xi_as_f32(0x41200000u), pnx_st, pnx_top, pnx_fcw, out_edx);
     d39 = xi_fpop(pnx_st, pnx_top);
     eax = t38;
     x0 = d39;
@@ -584,7 +573,6 @@ E_10021ad6:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef Camera_SetTargetIfMoved
 #undef free_ftol_10311c6c
 #undef l_10
 #undef l_14

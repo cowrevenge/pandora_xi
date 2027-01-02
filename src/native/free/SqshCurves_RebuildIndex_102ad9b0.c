@@ -2,82 +2,27 @@
 #define XI_TYPED
 #include "SqshCurves_RebuildIndex_102ad9b0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-/* not converted yet: SqVtx_ClearEntries */
-#ifdef XI_JUDGE32
-#include "SqVtx_ClearEntries_102a9f10.h"
-#ifdef XI_STACK
-#define SqVtx_ClearEntries(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (SqVtx_ClearEntries)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#else
-#define SqVtx_ClearEntries(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (SqVtx_ClearEntries)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#endif
-#else
-extern void SqVtx_ClearEntries(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqVtx_ClearEntries(sp, ...) (SqVtx_ClearEntries)(__VA_ARGS__)
-#endif
-/* not converted yet: SqVtx_ClearEntriesAlt */
-#ifdef XI_JUDGE32
 #include "SqVtx_ClearEntriesAlt_102a9f50.h"
-#ifdef XI_STACK
-#define SqVtx_ClearEntriesAlt(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (SqVtx_ClearEntriesAlt)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define SqVtx_ClearEntriesAlt(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (SqVtx_ClearEntriesAlt)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void SqVtx_ClearEntriesAlt(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqVtx_ClearEntriesAlt(sp, ...) (SqVtx_ClearEntriesAlt)(__VA_ARGS__)
-#endif
-/* not converted yet: SqshCurves_ComputeNormals */
-#ifdef XI_JUDGE32
+#include "SqVtx_ClearEntries_102a9f10.h"
 #include "SqshCurves_ComputeNormals_102ad1f0.h"
-#ifdef XI_STACK
-#define SqshCurves_ComputeNormals(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SqshCurves_ComputeNormals)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define SqshCurves_ComputeNormals(sp, a0, a1, a2, a4, a5, a6, a7, a8) (SqshCurves_ComputeNormals)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void SqshCurves_ComputeNormals(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqshCurves_ComputeNormals(sp, ...) (SqshCurves_ComputeNormals)(__VA_ARGS__)
-#endif
-/* not converted yet: SqshCurves_ComputeTangents */
-#ifdef XI_JUDGE32
 #include "SqshCurves_ComputeTangents_102ad790.h"
-#ifdef XI_STACK
-#define SqshCurves_ComputeTangents(sp, a0, a2, a3, a4, a5, a6, a7, a8) (SqshCurves_ComputeTangents)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define SqshCurves_ComputeTangents(sp, a0, a2, a3, a4, a5, a6, a7, a8) (SqshCurves_ComputeTangents)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void SqshCurves_ComputeTangents(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqshCurves_ComputeTangents(sp, ...) (SqshCurves_ComputeTangents)(__VA_ARGS__)
-#endif
+#include "sqMemFree_10276110.h"
+
 void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, struct o_102ad9b0_2 *arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -94,7 +39,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, stru
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t10;
-    struct o_102ad9b0_v131 *t11;
+    struct o_102ad9b0_v130 *t11;
     uintptr_t t12;
     uintptr_t t13;
     uint32_t t14;
@@ -105,8 +50,8 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, stru
     uintptr_t *t4;
     struct o_103bef68 *t5;
     uintptr_t *t6;
-    uintptr_t t7;
-    uint32_t t8;
+    struct o_102ad9b0_v102 *t7;
+    uintptr_t t8;
     void *t9;
     switch (pnx_entry)
     {
@@ -264,7 +209,7 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, stru
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t1 = ((uint32_t)sqMemFree(-24, eax, (uintptr_t)(&g_103bef68), 0x1ddu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+            t1 = (uint32_t)(XI_AT(-24) sqMemFree(eax, (uintptr_t)(&g_103bef68), 0x1ddu, 0u, &pnx_callee_eax, out_ecx, out_edx));
             t2 = (uint32_t)(*out_ecx);
             t3 = (uint32_t)(*out_edx);
             eax = t1;
@@ -301,27 +246,26 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, stru
         ecx = (uintptr_t)t6;
     L_102ada20:;
     E_102ada20:;
-        t7 = (uintptr_t)arg1->f_34;
+        t7 = arg1->f_34;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
-        *out_edx = t7;
+        *out_edx = (uintptr_t)t7;
         {
-            l_c.f_0 = t7;
             l_8.f_0 = in_esi;
             l_4.f_0 = in_edi;
-            SqVtx_ClearEntries(-16, (uintptr_t)((void *)(*out_ecx)), (*out_eax), (uintptr_t)((void *)(*out_ecx)), (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_edi, &pnx_callee_esi);
-            t8 = 0u;
+            pnx_callee_eax = (*out_eax);
+            t8 = ((XI_AT(-16) SqVtx_ClearEntries_102a9f10((*out_esi), (*out_edi), (struct o_102a9f10_2 *)t7, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_edi)), pnx_callee_eax);
         }
         t9 = ((void *)(*out_ecx));
         t10 = (*out_edx);
         *out_ecx = (uintptr_t)t9;
         *out_edx = t10;
         {
-            l_c.f_0 = t7;
+            l_c.f_0 = (uintptr_t)t7;
             l_8.f_0 = in_esi;
-            (SqshCurves_ComputeNormals(-20, (uintptr_t)((void *)(*out_ecx)), reg_ebx, (*out_edx), (uintptr_t)arg1, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+            ((XI_AT(-20) SqshCurves_ComputeNormals(((void *)(*out_ecx)), reg_ebx, (*out_edx), (uintptr_t)arg1, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
         }
-        t11 = ((struct o_102ad9b0_v131 *)(*out_ecx));
+        t11 = ((struct o_102ad9b0_v130 *)(*out_ecx));
         t12 = (*out_edx);
         t13 = (uintptr_t)arg1->f_34;
         *out_eax = t13;
@@ -330,13 +274,13 @@ void SqshCurves_RebuildIndex(uint32_t pnx_entry, struct o_10002760_0 *self, stru
         {
             l_14.f_0 = t13;
             l_10.f_0 = (uintptr_t)arg1;
-            l_c.f_0 = t7;
-            SqVtx_ClearEntriesAlt(-24, (uintptr_t)((struct o_102ad9b0_v131 *)(*out_ecx)), (*out_edi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+            l_c.f_0 = (uintptr_t)t7;
+            (XI_AT(-24) SqVtx_ClearEntriesAlt((struct o_102a9f50_0 *)((struct o_102ad9b0_v130 *)(*out_ecx)), (*out_edi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
             t14 = 0u;
         }
-        t15 = (uintptr_t)((struct o_102ad9b0_v131 *)(*out_ecx));
+        t15 = (uintptr_t)((struct o_102ad9b0_v130 *)(*out_ecx));
         t16 = (*out_edx);
-        (SqshCurves_ComputeTangents(-28, (*out_edx), (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        ((XI_AT(-28) SqshCurves_ComputeTangents((*out_edx), (uintptr_t)arg1, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         arg1->f_30 = (uintptr_t)c_102b3360;
     }
 E_102ada49:;
@@ -345,11 +289,6 @@ E_102ada49:;
     return;
 }
 
-#undef sqMemFree
-#undef SqVtx_ClearEntries
-#undef SqVtx_ClearEntriesAlt
-#undef SqshCurves_ComputeNormals
-#undef SqshCurves_ComputeTangents
 #undef l_10
 #undef l_14
 #undef l_4

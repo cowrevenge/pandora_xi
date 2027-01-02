@@ -8,12 +8,12 @@ uint32_t FsBufferedLog_open(struct o_1018ebc0_0 *self, uintptr_t in_edx, uintptr
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t ecx;
     uintptr_t edx;
-    if (((struct o_1018ebc0_v4 *)self->f_c)->f_60 == 0u)
+    if (((struct o_1018eb00_v61 *)self->f_c)->f_60 == 0u)
     {
         ecx = self->f_c;
         goto L_1018ebd2;
     }
-    edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_1018ebc0_v4 *)self->f_c)->f_60;
+    edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_1018eb00_v61 *)self->f_c)->f_60;
     *out_edx = (uint32_t)edx;
     return 1u;
 L_1018ebd2:;

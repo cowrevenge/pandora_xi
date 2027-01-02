@@ -14,7 +14,7 @@ void tkstrncmp(void *self, struct o_10004f10_18 *arg1, struct x_menu_conf1 *arg2
     uint32_t t3;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = tkstrncmp_inner_step((uintptr_t)self, (struct o_10064440_0 *)arg1);
+    t1 = tkstrncmp_inner_step((uintptr_t)self, (struct o_10067de0_1 *)arg1);
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "item_parse_augments_inner_step_c_inner_step_a_10100df0.h"
 
-uint32_t item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx)
+uint32_t item_parse_augments_inner_step_c_inner_step_a(struct o_10100df0_0 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebx)
 {
     uint32_t cf;
     uint32_t eax = 0u;
-    uint32_t ebx;
+    uintptr_t ebx;
     uint32_t ecx;
     uint32_t of;
     uint32_t pf;
@@ -23,12 +23,12 @@ L_10100e09:;
     if ((((uint8_t)(1u << (ecx & 0x1fu))) & g_10362878.a_0[(uint16_t)arg2].f_0) == 0u)
     {
         eax = 1u << (ecx & 0x1fu);
-        ebx = (ebx & 0xffffff00u) | g_10362878.a_0[(uint16_t)arg2].f_0;
+        ebx = ((uint32_t)ebx & 0xffffff00u) | g_10362878.a_0[(uint16_t)arg2].f_0;
     }
     else
     {
         eax = 1u << (ecx & 0x1fu);
-        ebx = (ebx & 0xffffff00u) | g_10362878.a_0[(uint16_t)arg2].f_0;
+        ebx = ((uint32_t)ebx & 0xffffff00u) | g_10362878.a_0[(uint16_t)arg2].f_0;
         arg1->a_20[(int32_t)ecx] = (uint8_t)((uint8_t)(((uint8_t)arg3) + arg1->a_20[(int32_t)ecx]));
     }
     if ((((struct o_10362879 *)&g_10362878.a_0[0].p_1)->a_0[(uint16_t)arg2].f_0 & ((uint8_t)eax)) != 0u)
@@ -49,4 +49,4 @@ L_10100e09:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_parse_augments_inner_step_c_inner_step_a(a0, a1, a2, a3) item_parse_augments_inner_step_c_inner_step_a((struct o_10100df0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define item_parse_augments_inner_step_c_inner_step_a(a0, a1, a2, a3) item_parse_augments_inner_step_c_inner_step_a((struct o_10100df0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3))

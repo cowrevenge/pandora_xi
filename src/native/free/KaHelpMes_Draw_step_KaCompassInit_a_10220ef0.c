@@ -13,17 +13,17 @@ void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    struct o_10062900_v347 *eax;
+    struct o_10062900_v368 *eax;
     uintptr_t ecx;
     uintptr_t esi;
     uint32_t t1;
-    struct o_10062900_v347 *t2;
+    struct o_10062900_v368 *t2;
     uintptr_t t3;
     uintptr_t t4;
     if (self->f_4 != 0)
     {
         t1 = self->f_12;
-        t2 = ((struct o_10062900_v347 *)KaCompassInit((struct o_10220f90_0 *)self));
+        t2 = ((struct o_10062900_v368 *)KaCompassInit((struct o_10220f90_0 *)self));
         t3 = (*out_ecx);
         if (t2 != 0)
         {

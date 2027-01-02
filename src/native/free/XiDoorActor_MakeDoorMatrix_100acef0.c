@@ -1,51 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100acef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100acef0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "XiDoorActor_MakeDoorMatrix_100acef0.h"
 #include "XiDoorActor_XiDoorActor_compose_door_matrix_100acf90.h"
 
-void XiDoorActor_MakeDoorMatrix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiDoorActor_MakeDoorMatrix(struct o_100acef0_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     double d10;
     double d11;
     double d9;
-    uint32_t t1;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0xa90u)) + 1u;
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0xa90u)) * 4u + 0xa10u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0xa90u), (uint32_t)(t1));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5ecu));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5e8u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5e4u));
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = (uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 + 1u;
+    t2 = ((struct o_10027de0_v40 *)g_1047cf7c)->a_a10[(int32_t)((uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90)].f_0;
+    ((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 = t1;
+    t3 = (uint32_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x5ec, 0xbd8) + ((int32_t)((uint32_t)arg1)) * XI_BY(16, 32)));
+    t4 = (uint32_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x5e8, 0xbd0) + ((int32_t)((uint32_t)arg1)) * XI_BY(16, 32)));
+    t5 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x5e4, 0xbc8) + ((int32_t)((uint32_t)arg1)) * XI_BY(16, 32));
     *out_eax = t5;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))));
-    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))));
-    t7 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t6 + 0x58u)), 0x12u, 0u, (XI_GLOBAL(uint32_t, 0x1047cf7cu)), 0u, 4u, t2, t5, t4, t3);
+    *out_edx = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
+    t6 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
+    t7 = XI_CALL_AT(-16, (uintptr_t)((struct o_100364e0_v203 *)t6)->a_0[0].f_58_4, 0x12u, (uintptr_t)0u, (uintptr_t)g_1047cf7c, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)t3);
     t8 = (*out_edx);
-    d9 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x624u));
-    d10 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x628u));
-    d11 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x62cu));
-    xi_st32(XI_PTR(unsigned char *, t2 + 0x3cu), (uint32_t)(0x3f800000u));
-    xi_stf32(XI_PTR(unsigned char *, t2 + 0x30u), (float)((float)d9));
-    xi_stf32(XI_PTR(unsigned char *, t2 + 0x34u), (float)((float)d10));
-    xi_stf32(XI_PTR(unsigned char *, t2 + 0x38u), (float)((float)d11));
-    (XiDoorActor_XiDoorActor_compose_door_matrix(XI_CAST(struct XiDoorActor *, (uint32_t)(uintptr_t)(self)), arg1, t2, arg2, (*out_edi), (*out_edx), (*out_esi), (pnx_sp0_src - 0x20u), &pnx_callee_eax, out_edx), pnx_callee_eax);
-    t12 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + 0xa90u)) - 1u;
-    t13 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
-    xi_st32(XI_PTR(unsigned char *, t13 + 0xa90u), (uint32_t)(t12));
-    xi_st32(XI_PTR(unsigned char *, t12 * 4u + t13 + 0xa10u), (uint32_t)(t2));
+    d9 = (double)self->a_624[(int32_t)((uint32_t)arg1)].f_0;
+    d10 = (double)self->a_624[(int32_t)((uint32_t)arg1)].f_4;
+    d11 = (double)self->a_624[(int32_t)((uint32_t)arg1)].f_8;
+    ((struct o_1003be10_v466 *)t2)->f_3c = 0x3f800000u;
+    ((struct o_1003be10_v466 *)t2)->f_30 = (float)((float)d9);
+    ((struct o_1003be10_v466 *)t2)->f_34 = (float)((float)d10);
+    ((struct o_1003be10_v466 *)t2)->f_38 = (float)((float)d11);
+    ((XI_AT(-32) XiDoorActor_XiDoorActor_compose_door_matrix((struct o_100acf90_0 *)self, arg1, t2, arg2, (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t12 = (uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 - 1u;
+    t13 = g_1047cf7c;
+    ((struct o_10027de0_v40 *)t13)->f_a90 = t12;
+    ((struct o_10027de0_v40 *)t13)->a_a10[(int32_t)((uint32_t)t12)].f_0 = t2;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDoorActor_MakeDoorMatrix(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) XiDoorActor_MakeDoorMatrix((struct o_100acef0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

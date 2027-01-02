@@ -11,15 +11,15 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     XI_ENTER
 #ifdef XI_STACK
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -49,7 +49,7 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uintptr_t t23;
     uint32_t t24;
     uint32_t t25;
-    struct o_1024a460_22 *t26;
+    struct o_1024a460_v264 **t26;
     struct o_1024a460_v264 *t27;
     uintptr_t t28;
     uintptr_t t29;
@@ -79,9 +79,9 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     uint32_t t51;
     uint32_t t52;
     uint32_t t53;
-    uint32_t t54;
+    uintptr_t t54;
     uintptr_t t55;
-    struct o_100a2dd0_v187 *t56;
+    struct o_10245d50_v50 *t56;
     uintptr_t t57;
     uintptr_t t58;
     uint32_t t59;
@@ -113,13 +113,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a7e7;
         case 2:
@@ -130,13 +130,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a801;
         case 3:
@@ -145,13 +145,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a811;
         case 4:
@@ -160,13 +160,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a818;
         case 5:
@@ -175,13 +175,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a828;
         case 6:
@@ -190,13 +190,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a82c;
         case 7:
@@ -205,13 +205,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a835;
         case 8:
@@ -220,13 +220,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a839;
         case 9:
@@ -235,13 +235,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a840;
         case 10:
@@ -250,13 +250,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a84b;
         case 11:
@@ -265,13 +265,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a852;
         case 12:
@@ -280,13 +280,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a873;
         case 13:
@@ -295,13 +295,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a878;
         case 14:
@@ -310,13 +310,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a87f;
         case 15:
@@ -326,13 +326,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a890;
         case 16:
@@ -342,13 +342,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a896;
         case 17:
@@ -358,13 +358,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8a6;
         case 18:
@@ -373,13 +373,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8a8;
         case 19:
@@ -388,13 +388,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8b5;
         case 20:
@@ -403,13 +403,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8c5;
         case 21:
@@ -418,13 +418,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8ce;
         case 22:
@@ -433,13 +433,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8d5;
         case 23:
@@ -448,13 +448,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8de;
         case 24:
@@ -463,13 +463,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a8eb;
         case 25:
@@ -478,13 +478,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a905;
         case 26:
@@ -493,13 +493,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a909;
         case 27:
@@ -508,13 +508,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a91f;
         case 28:
@@ -522,13 +522,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ecx = (uintptr_t)((void *)(*out_ecx));
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a925;
         case 29:
@@ -536,13 +536,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ecx = (uintptr_t)((void *)(*out_ecx));
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a931;
         case 30:
@@ -550,13 +550,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ecx = (uintptr_t)((void *)(*out_ecx));
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a942;
         case 31:
@@ -565,13 +565,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a94b;
         case 32:
@@ -580,13 +580,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a951;
         case 33:
@@ -595,13 +595,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a995;
         case 34:
@@ -610,13 +610,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             edx = (*out_edx);
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a9a9;
         case 35:
@@ -626,13 +626,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a9df;
         case 36:
@@ -642,13 +642,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024a9e7;
         case 37:
@@ -659,13 +659,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aa9b;
         case 38:
@@ -676,13 +676,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aab0;
         case 39:
@@ -693,13 +693,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aab7;
         case 40:
@@ -710,13 +710,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aac4;
         case 41:
@@ -726,13 +726,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aac8;
         case 42:
@@ -742,13 +742,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aad1;
         case 43:
@@ -758,13 +758,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aad5;
         case 44:
@@ -774,13 +774,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aade;
         case 45:
@@ -790,13 +790,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024aae8;
         case 46:
@@ -807,13 +807,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024ab4a;
         case 47:
@@ -823,13 +823,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebx = (uintptr_t)machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024ab58;
         case 48:
@@ -840,13 +840,13 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_10;
+            in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
+            in_ebp = l_8.f_0;
             in_ebx = l_4.f_0;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_10;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1024ab68;
         default:
@@ -854,10 +854,10 @@ void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    XI_CALL_AT(-16, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
+    XI_CALL_AT(-16, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
     t1 = ((void *)(*out_ecx));
     t2 = (*out_edx);
-    t3 = g_106690b8;
+    t3 = *((uintptr_t *)&g_10668c78.a_0[0].p_440);
     ((struct o_10246710_v3 *)t3)->f_434 = 0u;
     if ((arg1->f_29 & 0x20u) == 0u)
     {
@@ -888,7 +888,7 @@ E_1024a7e7:;
     ecx = (uintptr_t)t6;
     edx = t7;
 E_1024a801:;
-    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
+    XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -937,16 +937,16 @@ E_1024a852:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t8 = XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_106690cc));
+    t8 = XI_CALL_AT(-16, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(((struct o_106690cc *)&g_10668c78.a_0[0].p_454)));
     t9 = ((void *)(*out_ecx));
     t10 = (*out_edx);
     *out_ecx = (uintptr_t)t9;
     *out_edx = t10;
     {
-        l_10 = in_edi;
+        l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
-        l_8 = in_ebp;
-        t11 = (uintptr_t)(XI_AT(-32) se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(((void *)(*out_ecx)), 1u, esi, ebp, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), out_ecx, out_edx));
+        l_8.f_0 = in_ebp;
+        t11 = (uintptr_t)se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(((void *)(*out_ecx)), 1u, esi, ebp, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), out_ecx, out_edx);
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -959,7 +959,7 @@ E_1024a852:;
     edx = t13;
     ebp = t11;
 E_1024a873:;
-    if (((struct o_1001b0f0_v31 *)ebp)->f_4 != 0)
+    if (((struct o_1001af60_v5 *)ebp)->f_4 != 0)
     {
     E_1024a878:;
         if (((struct o_1024a460_v218 *)ebp)->f_3c != 0)
@@ -1019,8 +1019,8 @@ E_1024a873:;
         }
     E_1024a8b5:;
         t26 = ((struct o_1024a460_v260 *)ebp)->f_4;
-        *out_edx = (uintptr_t)t26->f_0;
-        t27 = t26->f_0;
+        *out_edx = (uintptr_t)(*t26);
+        t27 = *t26;
         XI_CALL_AT(-16, (uintptr_t)t27->f_48, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t26);
         t28 = (*out_ecx);
         t29 = (*out_edx);
@@ -1033,10 +1033,10 @@ E_1024a873:;
             eax = (uintptr_t)((struct o_1024a460_v260 *)ebp)->f_4;
             edx = t29;
         E_1024a8c5:;
-            t30 = ((struct o_1024a460_22 *)eax)->f_0;
-            XI_CALL_AT(-16, (uintptr_t)t30->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t30, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_22 *)eax));
+            t30 = *((struct o_1024a460_v264 **)eax);
+            XI_CALL_AT(-16, (uintptr_t)t30->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t30, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_v264 **)eax));
             t31 = (*out_ecx);
-            ((struct o_1001b0f0_v31 *)ebp)->f_4 = 0u;
+            ((struct o_1001af60_v5 *)ebp)->f_4 = 0u;
             ecx = t31;
         }
     E_1024a8ce:;
@@ -1048,8 +1048,8 @@ E_1024a873:;
         {
             eax = *((uintptr_t *)ebp);
         E_1024a8d5:;
-            *out_eax = (uintptr_t)((struct o_1024a460_22 *)eax);
-            t32 = XI_CALL_AT(-16, (uintptr_t)((struct o_1024a460_22 *)eax)->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_22 *)eax));
+            *out_eax = (uintptr_t)((struct o_1024a460_v264 **)eax);
+            t32 = XI_CALL_AT(-16, (uintptr_t)(*((struct o_1024a460_v264 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_v264 **)eax));
             ((struct o_10004ed0_0 *)ebp)->f_0 = 0u;
             eax = t32;
         }
@@ -1124,7 +1124,7 @@ E_1024a9a9:;
     ((struct o_1024a7c0_v441 *)ebp)->f_c8 = 0u;
     *out_eax = (uint32_t)arg3 << 0xcu;
     {
-        l_10 = in_edi;
+        l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
         pnx_callee_eax = (uint32_t)(*out_eax);
         *out_edx = edx;
@@ -1134,7 +1134,7 @@ E_1024a9a9:;
     t44 = (uint32_t)(*out_edx);
     {
         l_14.f_0 = 0x12u;
-        l_10 = in_edi;
+        l_10.f_0 = in_edi;
         pnx_callee_eax = (uint32_t)(*out_eax);
         *out_edx = t44;
         t45 = ((struct o_1024a460_21 *)(XI_AT(-28) Allocator_Generic(XI_ROOM(0x24u), &pnx_callee_eax, out_ecx, out_edx)));
@@ -1186,14 +1186,14 @@ E_1024a9a9:;
             ((struct o_1024a7c0_v492 *)ebx)->f_1c = g_1034a120;
             t53 = g_1034a124;
             ((struct o_1024a7c0_v492 *)ebx)->f_20 = t53;
-            t54 = g_106690f8;
+            t54 = *((uintptr_t *)&g_10668c78.a_0[0].p_480);
             ((struct o_1024a7c0_v492 *)ebx)->f_10 = (uintptr_t)((struct o_1024a460_v353 *)esi);
-            ((struct o_1024a7c0_v492 *)ebx)->f_4 = (uint32_t)(t54 | 0x500c0u);
+            ((struct o_1024a7c0_v492 *)ebx)->f_4 = (uint32_t)((uint32_t)t54 | 0x500c0u);
             ((struct o_1024a7c0_v492 *)ebx)->f_8 = 0x30000u;
-            *out_eax = (uintptr_t)g_106690f4;
+            *out_eax = (uintptr_t)(*((struct o_10245d50_v48 **)&g_10668c78.a_0[0].p_47c));
             *out_edx = t53;
-            t55 = (uintptr_t)g_106690f4;
-            t56 = *g_106690f4;
+            t55 = (uintptr_t)(*((struct o_10245d50_v48 **)&g_10668c78.a_0[0].p_47c));
+            t56 = (*((struct o_10245d50_v48 **)&g_10668c78.a_0[0].p_47c))->f_0;
             t57 = XI_CALL_AT(-16, (uintptr_t)t56->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)t56, (uintptr_t)0u, 4u, (uintptr_t)t55, (uintptr_t)((struct o_1024a7c0_v492 *)ebx), (uintptr_t)ebp, (uintptr_t)0u);
             t58 = (*out_ecx);
             t59 = (uint32_t)(*out_edx);
@@ -1207,9 +1207,9 @@ E_1024a9a9:;
             {
             E_1024aa9b:;
                 *out_eax = (uintptr_t)((struct o_1024a460_v400 *)ebp)->f_0;
-                *out_edx = (uintptr_t)((struct o_1024a460_v400 *)ebp)->f_0->f_0;
+                *out_edx = (uintptr_t)(*((struct o_1024a460_v400 *)ebp)->f_0);
                 t60 = (uintptr_t)((struct o_1024a460_v400 *)ebp)->f_0;
-                t61 = ((struct o_1024a460_v400 *)ebp)->f_0->f_0;
+                t61 = *((struct o_1024a460_v400 *)ebp)->f_0;
                 t62 = XI_CALL_AT(-16, (uintptr_t)t61->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)(&((struct o_1024a460_v400 *)ebp)->p_4), (uintptr_t)0u, 3u, (uintptr_t)t60, (uintptr_t)(&g_1034185c), (uintptr_t)(&((struct o_1024a460_v400 *)ebp)->p_4));
                 t63 = (*out_ecx);
                 t64 = (*out_edx);
@@ -1224,18 +1224,18 @@ E_1024a9a9:;
                     ecx = t63;
                     edx = t64;
                 E_1024aab0:;
-                    if ((*((struct o_1024a460_22 **)ebp)) == 0)
+                    if ((*((struct o_1024a460_v264 ***)ebp)) == 0)
                     {
-                        eax = (uintptr_t)(*((struct o_1024a460_22 **)ebp));
+                        eax = (uintptr_t)(*((struct o_1024a460_v264 ***)ebp));
                     }
                     else
                     {
-                        eax = (uintptr_t)(*((struct o_1024a460_22 **)ebp));
+                        eax = (uintptr_t)(*((struct o_1024a460_v264 ***)ebp));
                     E_1024aab7:;
-                        *out_eax = (uintptr_t)((struct o_1024a460_22 *)eax);
+                        *out_eax = (uintptr_t)((struct o_1024a460_v264 **)eax);
                         *out_edx = edx;
-                        t65 = ((struct o_1024a460_22 *)eax)->f_0;
-                        t66 = XI_CALL_AT(-16, (uintptr_t)t65->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t65, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_22 *)eax));
+                        t65 = *((struct o_1024a460_v264 **)eax);
+                        t66 = XI_CALL_AT(-16, (uintptr_t)t65->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t65, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1024a460_v264 **)eax));
                         t67 = (*out_ecx);
                         t68 = (*out_edx);
                         ((struct o_10004ed0_0 *)ebp)->f_0 = 0u;
@@ -1274,11 +1274,11 @@ E_1024aae8:;
     ((struct o_1024a7c0_v563 *)ebp)->f_c4 = t72;
     ((struct o_1024a7c0_v563 *)ebp)->f_b8 = 0u;
     esi = (uintptr_t)arg1;
-    edi = (uintptr_t)(&((struct o_1024a7c0_v563 *)ebp)->p_c);
+    edi = (uintptr_t)(&((struct o_1024a7c0_v563 *)ebp)->f_c);
     ecx = 0xcu;
     while ((uint32_t)ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        *((uintptr_t *)edi) = ((struct o_10004ed0_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

@@ -26,10 +26,10 @@ uintptr_t menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_ed
     else
     {
         ecx = (uintptr_t)g_106671c0;
-        *out_eax = (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_100108b0_v278 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_100108b0_v517 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_106671c0 = 0;
         eax = t2;

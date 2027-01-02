@@ -8,7 +8,7 @@ void CYySkl_ctor(struct o_10034230_0 *param_1)
     param_1->f_4 = 0;
     param_1->f_8 = 0;
     param_1->f_c = 0;
-    param_1->f_10 = (uint8_t)0;
+    param_1->f_10_1 = (uint8_t)0;
     param_1->f_14 = 0;
     return;
 }

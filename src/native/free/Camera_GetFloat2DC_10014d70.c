@@ -4,7 +4,7 @@
 
 uint32_t Camera_GetFloat2DC(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014cf0_v5 *)g_104568fc)->f_2dc);
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10001520_v99 *)g_104568fc)->f_2dc);
     return 0u;
     return 0u;
 }

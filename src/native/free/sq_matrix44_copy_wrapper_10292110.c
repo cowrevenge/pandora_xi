@@ -16,9 +16,9 @@ uintptr_t sq_matrix44_copy_wrapper(struct o_10292110_0 *arg1, uint32_t in_edx, u
     edx = in_edx;
     esi = (uintptr_t)arg1;
 L_10292115:;
-    *out_ecx = (uintptr_t)(&((struct o_10292110_v2 *)esi)->a_24[0]);
+    *out_ecx = (uintptr_t)(&((struct o_10292110_v2 *)esi)->f_24);
     *out_edx = edx;
-    (sq_matrix44_copy((uintptr_t)(&((struct o_10292110_v2 *)esi)->a_24[0]), (uintptr_t)(&((struct o_10292110_v2 *)esi)->a_b8[0]), 0u), 0u);
+    (sq_matrix44_copy((uintptr_t)(&((struct o_10292110_v2 *)esi)->f_24), (uintptr_t)(&((struct o_10292110_v2 *)esi)->f_b8), 0u), 0u);
     t1 = (*out_ecx);
     t2 = (uint32_t)(*out_edx);
     if (((struct o_10292110_v2 *)esi)->f_6c == 0)

@@ -3,7 +3,7 @@
 #include "Mdl_do_GetItemKind2_a_1026f180.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 
-struct o_102505a0_v123 *Mdl_do_GetItemKind2_a(struct o_1026f180_0 *arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+struct o_10073750_v380 *Mdl_do_GetItemKind2_a(struct o_1026f180_0 *arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -15,12 +15,12 @@ struct o_102505a0_v123 *Mdl_do_GetItemKind2_a(struct o_1026f180_0 *arg1, uintptr
     uintptr_t esi;
     struct o_1026f180_v12 *t1;
     uint32_t t2;
-    if (((int32_t)((struct o_10270080_v2 *)arg1->a_0[0].f_a8)->f_44) <= 0)
+    if (((int32_t)((struct o_1026f220_v5 *)arg1->a_0[0].f_a8)->f_44) <= 0)
     {
         goto L_1026f1c2;
     }
     eax = arg1->a_0[0].f_a8;
-    ecx = ((struct o_10270080_v2 *)arg1->a_0[0].f_a8)->f_44;
+    ecx = ((struct o_1026f220_v5 *)arg1->a_0[0].f_a8)->f_44;
     edx = in_edx;
     esi = 0u;
     edi = 0u;
@@ -47,7 +47,7 @@ L_1026f19d:;
     }
     edi = edi + 1u;
 L_1026f1b6:;
-    if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)((struct o_10270080_v2 *)arg1->a_0[0].f_a8)->f_44))
+    if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)((struct o_1026f220_v5 *)arg1->a_0[0].f_a8)->f_44))
     {
         eax = arg1->a_0[0].f_a8;
         esi = (uint32_t)esi + 1u;
@@ -56,7 +56,7 @@ L_1026f1b6:;
 L_1026f1c2:;
     eax = 0u;
 L_1026f1c4:;
-    return ((struct o_102505a0_v123 *)eax);
+    return ((struct o_10073750_v380 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

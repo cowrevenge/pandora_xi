@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ntCacheCheckStatus_100d92a0.h"
 
-uintptr_t ntCacheCheckStatus(uint32_t pnx_entry, struct o_100d92a0_1 *arg1, struct o_10002780_0 *arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ntCacheCheckStatus(uint32_t pnx_entry, struct o_100d92a0_1 *arg1, struct o_10004ed0_0 *arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -12,12 +12,12 @@ uintptr_t ntCacheCheckStatus(uint32_t pnx_entry, struct o_100d92a0_1 *arg1, stru
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     switch (pnx_entry)
     {
         case 1:
@@ -109,4 +109,4 @@ E_100d9311:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntCacheCheckStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) ntCacheCheckStatus(((a0) == 0x100d92aeu ? 1u : (a0) == 0x100d92c1u ? 2u : (a0) == 0x100d92cbu ? 3u : (a0) == 0x100d92e2u ? 4u : (a0) == 0x100d9305u ? 5u : (a0) == 0x100d9311u ? 6u : 0u), (struct o_100d92a0_1 *)(uintptr_t)(a1), (struct o_10002780_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define ntCacheCheckStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) ntCacheCheckStatus(((a0) == 0x100d92aeu ? 1u : (a0) == 0x100d92c1u ? 2u : (a0) == 0x100d92cbu ? 3u : (a0) == 0x100d92e2u ? 4u : (a0) == 0x100d9305u ? 5u : (a0) == 0x100d9311u ? 6u : 0u), (struct o_100d92a0_1 *)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

@@ -7,6 +7,7 @@
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_b_100988c0.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_c_10098880.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_shared_step_10233500.h"
+#include "MenuPanels_get_member_indirect_a_1022ee80.h"
 #include "XiAtelBuff_get_global_indirect_100987e0.h"
 #include "XiAtelBuff_test_global_indirect_100987d0.h"
 #include "game_get_global_indirect_100987f0.h"
@@ -18,32 +19,25 @@
 #include "mission_test_global_indirect_10098aa0.h"
 #include "mission_touch_globals_indirect_10098ab0.h"
 
-/* not converted yet: MenuPanels_get_member_indirect_a */
-#ifdef XI_JUDGE32
-#include "MenuPanels_get_member_indirect_a_1022ee80.h"
-#define MenuPanels_get_member_indirect_a(a0, a1) (MenuPanels_get_member_indirect_a)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void MenuPanels_get_member_indirect_a(uintptr_t, uintptr_t *);
-#endif
-uint32_t MenuPanelsSubC_do_game_get_global_indirect_f(uint32_t pnx_entry, struct o_1022dfa0_1 *self, uintptr_t arg1, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t MenuPanelsSubC_do_game_get_global_indirect_f(uint32_t pnx_entry, struct o_1022de70_1 *self, uintptr_t arg1, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n17891 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_1004e8d0_v8795 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    uintptr_t l_14;
-    struct o_10010020_4 l_10;
-    struct o_n17891 l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_1004e8d0_v8795 l_c;
     uintptr_t l_8;
     uintptr_t l_4;
 #endif
@@ -487,7 +481,7 @@ E_1022e3c2:;
     return 0;
 L_1022e3c9:;
 E_1022e3c9:;
-    l_14 = (uintptr_t)(&l_4);
+    l_14.f_0 = (uintptr_t)(&l_4);
     l_18.f_0 = (uintptr_t)(&l_8);
     l_1c.f_0 = (uint32_t)((uint32_t)eax << 6u);
     l_20.f_0 = arg1;
@@ -515,10 +509,10 @@ E_1022e40a:;
     eax = t33;
     edx = t34;
 E_1022e417:;
-    l_14 = arg1;
+    l_14.f_0 = arg1;
     *out_eax = eax;
     *out_edx = edx;
-    t35 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_8 *)esi), arg1);
+    t35 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_v236 *)esi), arg1);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     l_8 = t35;
@@ -662,7 +656,7 @@ E_1022e684:;
     return (uint8_t)l_c.f_0_4;
 L_1022e531:;
 E_1022e531:;
-    l_14 = arg1;
+    l_14.f_0 = arg1;
     *out_eax = eax;
     t32 = (MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_c(arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     if (t32 == 0u)
@@ -674,7 +668,7 @@ E_1022e546:;
     goto L_1022e67f;
 L_1022e54b:;
 E_1022e54b:;
-    l_14 = arg1;
+    l_14.f_0 = arg1;
     *out_eax = arg1;
     t31 = (MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_b(arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     if (t31 == 0u)
@@ -686,7 +680,7 @@ E_1022e560:;
     goto L_1022e67f;
 L_1022e565:;
 E_1022e565:;
-    l_14 = arg1;
+    l_14.f_0 = arg1;
     *out_eax = eax;
     t30 = MenuPanelsSubC_do_game_get_global_indirect_f_inner_step(0u, arg1, (*out_ecx), in_of, in_pf, in_sf, in_zf);
     if (t30 == 0u)
@@ -698,7 +692,7 @@ E_1022e57a:;
     goto L_1022e67f;
 L_1022e57f:;
 E_1022e57f:;
-    l_14 = arg1;
+    l_14.f_0 = arg1;
     *out_eax = eax;
     t29 = MenuPanelsSubC_do_game_get_global_indirect_f_inner_step_a(0u, arg1, (*out_ecx), in_of, in_pf, in_sf, in_zf);
     if (t29 == 0u)
@@ -770,7 +764,7 @@ E_1022e5f7:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t20 = (MenuPanels_get_member_indirect_a((uintptr_t)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
+        t20 = (MenuPanels_get_member_indirect_a((struct o_1022ee80_0 *)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
     }
     t21 = (*out_edx);
     if (((int32_t)arg1) >= ((int32_t)((uint32_t)t20 - 1u)))
@@ -780,10 +774,10 @@ E_1022e5f7:;
     }
     edx = t21;
 E_1022e609:;
-    l_14 = (uint32_t)((uint32_t)arg1 + 1u);
+    l_14.f_0 = (uint32_t)((uint32_t)arg1 + 1u);
     *out_eax = (uint32_t)arg1 + 1u;
     *out_edx = edx;
-    t22 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_8 *)esi), (uint32_t)arg1 + 1u);
+    t22 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_v236 *)esi), (uint32_t)arg1 + 1u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     l_8 = t22;
@@ -819,7 +813,7 @@ E_1022e626:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t13 = (MenuPanels_get_member_indirect_a((uintptr_t)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
+        t13 = (MenuPanels_get_member_indirect_a((struct o_1022ee80_0 *)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
     }
     if (((int32_t)arg1) >= ((int32_t)((uint32_t)t13 - 1u)))
     {
@@ -828,10 +822,10 @@ E_1022e626:;
     }
     edx = (uint32_t)t13 - 1u;
 E_1022e638:;
-    l_14 = (uint32_t)((uint32_t)arg1 + 1u);
+    l_14.f_0 = (uint32_t)((uint32_t)arg1 + 1u);
     *out_eax = (uint32_t)arg1 + 1u;
     *out_edx = edx;
-    t14 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_8 *)esi), (uint32_t)arg1 + 1u);
+    t14 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_v236 *)esi), (uint32_t)arg1 + 1u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     l_8 = t14;
@@ -861,7 +855,7 @@ E_1022e655:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t5 = (MenuPanels_get_member_indirect_a((uintptr_t)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
+        t5 = (MenuPanels_get_member_indirect_a((struct o_1022ee80_0 *)((struct o_1022e3a0_v342 *)esi), &pnx_callee_eax), pnx_callee_eax);
     }
     t6 = (*out_edx);
     if (((int32_t)arg1) >= ((int32_t)((uint32_t)t5 - 1u)))
@@ -871,10 +865,10 @@ E_1022e655:;
     }
     edx = t6;
 E_1022e667:;
-    l_14 = (uint32_t)((uint32_t)arg1 + 1u);
+    l_14.f_0 = (uint32_t)((uint32_t)arg1 + 1u);
     *out_eax = (uint32_t)arg1 + 1u;
     *out_edx = edx;
-    t7 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_8 *)esi), (uint32_t)arg1 + 1u);
+    t7 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(((struct o_1022e3a0_v236 *)esi), (uint32_t)arg1 + 1u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     l_8 = t7;
@@ -887,7 +881,6 @@ E_1022e667:;
     return 0u;
 }
 
-#undef MenuPanels_get_member_indirect_a
 #undef l_10
 #undef l_14
 #undef l_18
@@ -898,4 +891,4 @@ E_1022e667:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanelsSubC_do_game_get_global_indirect_f(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) MenuPanelsSubC_do_game_get_global_indirect_f(((a0) == 0x1022e3c2u ? 1u : (a0) == 0x1022e3c9u ? 2u : (a0) == 0x1022e40au ? 3u : (a0) == 0x1022e417u ? 4u : (a0) == 0x1022e43bu ? 5u : (a0) == 0x1022e449u ? 6u : (a0) == 0x1022e452u ? 7u : (a0) == 0x1022e45eu ? 8u : (a0) == 0x1022e468u ? 9u : (a0) == 0x1022e472u ? 10u : (a0) == 0x1022e47eu ? 11u : (a0) == 0x1022e48au ? 12u : (a0) == 0x1022e496u ? 13u : (a0) == 0x1022e4a2u ? 14u : (a0) == 0x1022e4b0u ? 15u : (a0) == 0x1022e4bcu ? 16u : (a0) == 0x1022e4c8u ? 17u : (a0) == 0x1022e4d2u ? 18u : (a0) == 0x1022e4deu ? 19u : (a0) == 0x1022e4eau ? 20u : (a0) == 0x1022e4f4u ? 21u : (a0) == 0x1022e4feu ? 22u : (a0) == 0x1022e50au ? 23u : (a0) == 0x1022e516u ? 24u : (a0) == 0x1022e522u ? 25u : (a0) == 0x1022e52cu ? 26u : (a0) == 0x1022e531u ? 27u : (a0) == 0x1022e546u ? 28u : (a0) == 0x1022e54bu ? 29u : (a0) == 0x1022e560u ? 30u : (a0) == 0x1022e565u ? 31u : (a0) == 0x1022e57au ? 32u : (a0) == 0x1022e57fu ? 33u : (a0) == 0x1022e594u ? 34u : (a0) == 0x1022e599u ? 35u : (a0) == 0x1022e5adu ? 36u : (a0) == 0x1022e5b2u ? 37u : (a0) == 0x1022e5c9u ? 38u : (a0) == 0x1022e5ceu ? 39u : (a0) == 0x1022e5e5u ? 40u : (a0) == 0x1022e5eau ? 41u : (a0) == 0x1022e5f7u ? 42u : (a0) == 0x1022e609u ? 43u : (a0) == 0x1022e61du ? 44u : (a0) == 0x1022e626u ? 45u : (a0) == 0x1022e638u ? 46u : (a0) == 0x1022e64cu ? 47u : (a0) == 0x1022e655u ? 48u : (a0) == 0x1022e667u ? 49u : (a0) == 0x1022e679u ? 50u : (a0) == 0x1022e67fu ? 51u : (a0) == 0x1022e684u ? 52u : 0u), (struct o_1022dfa0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define MenuPanelsSubC_do_game_get_global_indirect_f(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) MenuPanelsSubC_do_game_get_global_indirect_f(((a0) == 0x1022e3c2u ? 1u : (a0) == 0x1022e3c9u ? 2u : (a0) == 0x1022e40au ? 3u : (a0) == 0x1022e417u ? 4u : (a0) == 0x1022e43bu ? 5u : (a0) == 0x1022e449u ? 6u : (a0) == 0x1022e452u ? 7u : (a0) == 0x1022e45eu ? 8u : (a0) == 0x1022e468u ? 9u : (a0) == 0x1022e472u ? 10u : (a0) == 0x1022e47eu ? 11u : (a0) == 0x1022e48au ? 12u : (a0) == 0x1022e496u ? 13u : (a0) == 0x1022e4a2u ? 14u : (a0) == 0x1022e4b0u ? 15u : (a0) == 0x1022e4bcu ? 16u : (a0) == 0x1022e4c8u ? 17u : (a0) == 0x1022e4d2u ? 18u : (a0) == 0x1022e4deu ? 19u : (a0) == 0x1022e4eau ? 20u : (a0) == 0x1022e4f4u ? 21u : (a0) == 0x1022e4feu ? 22u : (a0) == 0x1022e50au ? 23u : (a0) == 0x1022e516u ? 24u : (a0) == 0x1022e522u ? 25u : (a0) == 0x1022e52cu ? 26u : (a0) == 0x1022e531u ? 27u : (a0) == 0x1022e546u ? 28u : (a0) == 0x1022e54bu ? 29u : (a0) == 0x1022e560u ? 30u : (a0) == 0x1022e565u ? 31u : (a0) == 0x1022e57au ? 32u : (a0) == 0x1022e57fu ? 33u : (a0) == 0x1022e594u ? 34u : (a0) == 0x1022e599u ? 35u : (a0) == 0x1022e5adu ? 36u : (a0) == 0x1022e5b2u ? 37u : (a0) == 0x1022e5c9u ? 38u : (a0) == 0x1022e5ceu ? 39u : (a0) == 0x1022e5e5u ? 40u : (a0) == 0x1022e5eau ? 41u : (a0) == 0x1022e5f7u ? 42u : (a0) == 0x1022e609u ? 43u : (a0) == 0x1022e61du ? 44u : (a0) == 0x1022e626u ? 45u : (a0) == 0x1022e638u ? 46u : (a0) == 0x1022e64cu ? 47u : (a0) == 0x1022e655u ? 48u : (a0) == 0x1022e667u ? 49u : (a0) == 0x1022e679u ? 50u : (a0) == 0x1022e67fu ? 51u : (a0) == 0x1022e684u ? 52u : 0u), (struct o_1022de70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

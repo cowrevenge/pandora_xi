@@ -33,7 +33,7 @@ uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_1005524
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t2 = XI_CALL_AT(-16, (uintptr_t)t1->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
     {
@@ -42,13 +42,13 @@ uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_1005524
     }
     eax = t2;
     edi = t2;
-    XI_CALL_AT(-16, (uintptr_t)self->f_0->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(-16, (uintptr_t)self->f_0->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     return edi;
 L_102627b6:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(-16, (uintptr_t)t4->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
+    t5 = XI_CALL_AT(-16, (uintptr_t)t4->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg2);
     t6 = (*out_edx);
     if (t5 != 0)
     {
@@ -61,10 +61,10 @@ L_102627b6:;
     edx = t6;
     self->f_18 = (struct o_100030c0_v5 **)arg1;
     *out_eax = eax;
-    t7 = XI_CALL_AT(-16, (uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
+    t7 = XI_CALL_AT(-16, (uintptr_t)(*arg1)->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)(*arg1), (uintptr_t)0u, 1u, (uintptr_t)arg1);
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    t9 = XI_CALL_AT(-16, (uintptr_t)t8->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
+    t9 = XI_CALL_AT(-16, (uintptr_t)t8->f_24, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg2);
     t10 = (*out_edx);
     if (((int32_t)t9) < 0)
     {
@@ -75,7 +75,7 @@ L_102627b6:;
     edx = t10;
     *out_eax = (uintptr_t)(*arg1);
     t11 = *arg1;
-    t12 = XI_CALL_AT(-16, (uintptr_t)t11->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&self->f_c), (uintptr_t)arg1, (uintptr_t)(&self->f_c), (uintptr_t)arg2);
+    t12 = XI_CALL_AT(-16, (uintptr_t)t11->f_10, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->f_c), (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)(&self->f_c), (uintptr_t)arg2);
     if (((int32_t)t12) < 0)
     {
         eax = t12;
@@ -86,7 +86,7 @@ L_102627b6:;
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t13 = self->f_0;
-    t14 = XI_CALL_AT(-16, (uintptr_t)t13->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t14 = XI_CALL_AT(-16, (uintptr_t)t13->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (((int32_t)t14) >= 0)
@@ -99,18 +99,18 @@ L_102627b6:;
     edi = t14;
     *out_eax = (uintptr_t)(*arg1);
     t17 = *arg1;
-    t18 = XI_CALL_AT(-16, (uintptr_t)t17->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)arg1);
+    t18 = XI_CALL_AT(-16, (uintptr_t)t17->f_14, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     eax = t18;
 L_1026281b:;
     *out_edx = (uintptr_t)self->f_0;
     t19 = self->f_0;
-    XI_CALL_AT(-16, (uintptr_t)t19->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(-16, (uintptr_t)t19->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t20 = (*out_edx);
     if (self->f_18 != 0)
     {
         eax = (uintptr_t)self->f_18;
         edx = t20;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
         self->f_18 = 0;
     }
 L_10262836:;
@@ -131,7 +131,7 @@ L_10262804:;
 L_10262816:;
     edi = 0x8004022au;
     goto L_1026281b;
-    return eax;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

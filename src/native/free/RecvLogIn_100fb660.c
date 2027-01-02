@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fb660 */
 #define XI_TYPED
 #include "RecvLogIn_100fb660.h"
+#include "StringPageDestroyAll_10152f20.h"
 
 /* not converted yet: ntSysChatPrint */
 #ifdef XI_JUDGE32
@@ -14,30 +15,18 @@
 extern uintptr_t ntSysChatPrint(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define ntSysChatPrint(sp, ...) (ntSysChatPrint)(__VA_ARGS__)
 #endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 void RecvLogIn(uint32_t pnx_entry, struct o_100fb660_1 *arg1, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -157,12 +146,12 @@ void RecvLogIn(uint32_t pnx_entry, struct o_100fb660_1 *arg1, uint32_t in_ebx, u
     t1 = arg1->f_30_2;
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = StringPageDestroyAll(-24, (*out_ecx), t1, (*out_edx), 0x14u, t1, &pnx_callee_eax, out_ecx, out_edx);
+    t2 = StringPageDestroyAll((void *)(*out_ecx), t1, (*out_edx), 0x14u, t1, &pnx_callee_eax, out_ecx, out_edx);
     t3 = (*out_edx);
     t4 = arg1->f_30_2;
     *out_ecx = t4;
     *out_edx = t3;
-    t5 = StringPageDestroyAll(-32, (*out_ecx), t4, (*out_edx), 5u, t4, &pnx_callee_eax, out_ecx, out_edx);
+    t5 = StringPageDestroyAll((void *)(*out_ecx), t4, (*out_edx), 5u, t4, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0)
@@ -187,7 +176,7 @@ void RecvLogIn(uint32_t pnx_entry, struct o_100fb660_1 *arg1, uint32_t in_ebx, u
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t8 = StringPageDestroyAll(-24, (*out_ecx), 0x5eu, (*out_edx), 0xau, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
+        t8 = StringPageDestroyAll((void *)(*out_ecx), 0x5eu, (*out_edx), 0xau, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((*((uint8_t *)t8)) == 0u)
@@ -205,7 +194,7 @@ void RecvLogIn(uint32_t pnx_entry, struct o_100fb660_1 *arg1, uint32_t in_ebx, u
             *out_eax = eax;
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            t11 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0x5eu, (*out_edx), 0xau, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
+            t11 = StringPageDestroyAll(((void *)(*out_ecx)), 0x5eu, (*out_edx), 0xau, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
             t12 = (*out_ecx);
             t13 = (*out_edx);
             *out_ebx = ebx;
@@ -226,7 +215,7 @@ void RecvLogIn(uint32_t pnx_entry, struct o_100fb660_1 *arg1, uint32_t in_ebx, u
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t17 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0x62u, (*out_edx), 0xau, 0x62u, &pnx_callee_eax, out_ecx, out_edx);
+        t17 = StringPageDestroyAll(((void *)(*out_ecx)), 0x62u, (*out_edx), 0xau, 0x62u, &pnx_callee_eax, out_ecx, out_edx);
         t18 = (*out_ecx);
         t19 = (*out_edx);
         eax = t17;
@@ -249,7 +238,6 @@ E_100fb6d9:;
 }
 
 #undef ntSysChatPrint
-#undef StringPageDestroyAll
 #undef l_10
 #undef l_14
 #undef l_4

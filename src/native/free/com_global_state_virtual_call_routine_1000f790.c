@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "com_global_state_virtual_call_routine_1000f790.h"
 
-uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_1000f790_1 *arg1, uint32_t arg2, struct o_100013c0_t3 *arg3, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, struct o_n17761 **machine_edi, struct o_1000f790_11 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_1000f790_1 *arg1, uint32_t arg2, struct o_100013c0_t3 *arg3, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, struct o_n21809 **machine_edi, struct o_1000f790_11 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -36,7 +36,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -50,7 +50,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7a3;
         case 2:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -63,7 +63,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7ae;
         case 3:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
@@ -78,7 +78,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7bf;
         case 4:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -92,7 +92,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7c9;
         case 5:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -106,7 +106,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7d0;
         case 6:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -120,7 +120,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7d6;
         case 7:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -134,7 +134,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7de;
         case 8:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -148,7 +148,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7e6;
         case 9:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -162,7 +162,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7ee;
         case 10:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -176,7 +176,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7f3;
         case 11:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -190,7 +190,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7f8;
         case 12:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -204,7 +204,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f7fb;
         case 13:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -220,7 +220,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f801;
         case 14:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -234,7 +234,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f80f;
         case 15:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -248,7 +248,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f819;
         case 16:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -264,7 +264,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f829;
         case 17:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -280,7 +280,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f838;
         case 18:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -296,7 +296,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f843;
         case 19:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -312,7 +312,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f849;
         case 20:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -328,7 +328,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f856;
         case 21:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -344,7 +344,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f85b;
         case 22:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -360,7 +360,7 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
             *out_esi = l_c.f_0;
             goto E_1000f85f;
         case 23:
-            eax = (uintptr_t)((struct x_KzFQuat *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003710_v59 *)(*out_eax));
             ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             ebp = machine_ebp;
@@ -378,7 +378,6 @@ uintptr_t com_global_state_virtual_call_routine(uint32_t pnx_entry, struct o_100
         default:
             break;
     }
-E_1000f790:;
     if (arg3 != 0)
     {
         esi = (uintptr_t)g_10456700;
@@ -393,12 +392,12 @@ E_1000f7a3:;
 L_1000f7ae:;
 E_1000f7ae:;
     arg3->f_0 = 0u;
-    if ((*((struct x_KzFQuat **)esi)) == 0)
+    if ((*((struct o_10003710_v59 **)esi)) == 0)
     {
         edx = in_edx;
         goto L_1000f85f;
     }
-    eax = (uintptr_t)(*((struct x_KzFQuat **)esi));
+    eax = (uintptr_t)(*((struct o_10003710_v59 **)esi));
 E_1000f7bf:;
     edx = g_104566f0;
 L_1000f7c9:;
@@ -413,7 +412,7 @@ E_1000f7d0:;
         goto L_1000f7ee;
     }
 E_1000f7d6:;
-    if (arg1->f_4 != ((struct o_1000be50_v51 *)eax)->f_4)
+    if (arg1->f_4 != ((struct o_1000d400_0 *)eax)->f_4)
     {
         goto L_1000f7ee;
     }
@@ -440,9 +439,9 @@ E_1000f7ee:;
         esi = (uint32_t)esi + 0x1cu;
     }
 E_1000f7fb:;
-    if ((*((struct x_KzFQuat **)esi)) != 0)
+    if ((*((struct o_10003710_v59 **)esi)) != 0)
     {
-        eax = (uintptr_t)(*((struct x_KzFQuat **)esi));
+        eax = (uintptr_t)(*((struct o_10003710_v59 **)esi));
         goto L_1000f7c9;
     }
 E_1000f801:;
@@ -471,7 +470,7 @@ E_1000f80f:;
         t1 = XI_CALL_AT(-16, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1045673c));
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
-        if (((struct o_10002780_0 *)edi)->f_0 != 0)
+        if ((*((uintptr_t *)edi)) != 0)
         {
             eax = t1;
             ecx = t2;
@@ -486,7 +485,7 @@ E_1000f80f:;
             t4 = ((struct o_1000f790_v156 *)esi)->f_c;
             *out_eax = t4;
             *out_edx = edx;
-            t5 = XI_CALL_AT(-16, (uintptr_t)((struct o_1000f790_v156 *)esi)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)t4, (uintptr_t)(&g_1034a128), (uintptr_t)edi);
+            t5 = XI_CALL_AT(-16, (uintptr_t)((struct o_1000f790_v156 *)esi)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t4, (uintptr_t)(&g_1034a128), (uintptr_t)edi);
             t6 = (*out_ecx);
             t7 = (uint32_t)(*out_edx);
             eax = t5;
@@ -503,13 +502,13 @@ E_1000f80f:;
         edx = t9;
     }
 E_1000f843:;
-    if ((*((struct o_n17761 ***)edi)) != 0)
+    if ((*((struct o_n21809 ***)edi)) != 0)
     {
-        edi = (uintptr_t)(*((struct o_n17761 ***)edi));
+        edi = (uintptr_t)(*((struct o_n21809 ***)edi));
     E_1000f849:;
         *out_eax = eax;
         *out_edx = arg2;
-        t10 = XI_CALL_AT(-16, (uintptr_t)(*((struct o_n17761 **)edi))->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(*((struct o_n17761 **)edi)), (uintptr_t)((struct o_n17761 **)edi), (uintptr_t)arg2, (uintptr_t)arg3);
+        t10 = XI_CALL_AT(-16, (uintptr_t)(*((struct o_n21809 **)edi))->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_n21809 **)edi)), (uintptr_t)0u, 3u, (uintptr_t)((struct o_n21809 **)edi), (uintptr_t)arg2, (uintptr_t)arg3);
         t11 = (uint32_t)(*out_edx);
         edx = t11;
         ebp = t10;
@@ -535,7 +534,6 @@ E_1000f864:;
     *out_ebp = in_ebp;
     *out_edx = edx;
     return ebp;
-    return eax;
 }
 
 #undef l_10
@@ -544,4 +542,4 @@ E_1000f864:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define com_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) com_global_state_virtual_call_routine(((a0) == 0x1000f7a3u ? 1u : (a0) == 0x1000f7aeu ? 2u : (a0) == 0x1000f7bfu ? 3u : (a0) == 0x1000f7c9u ? 4u : (a0) == 0x1000f7d0u ? 5u : (a0) == 0x1000f7d6u ? 6u : (a0) == 0x1000f7deu ? 7u : (a0) == 0x1000f7e6u ? 8u : (a0) == 0x1000f7eeu ? 9u : (a0) == 0x1000f7f3u ? 10u : (a0) == 0x1000f7f8u ? 11u : (a0) == 0x1000f7fbu ? 12u : (a0) == 0x1000f801u ? 13u : (a0) == 0x1000f80fu ? 14u : (a0) == 0x1000f819u ? 15u : (a0) == 0x1000f829u ? 16u : (a0) == 0x1000f838u ? 17u : (a0) == 0x1000f843u ? 18u : (a0) == 0x1000f849u ? 19u : (a0) == 0x1000f856u ? 20u : (a0) == 0x1000f85bu ? 21u : (a0) == 0x1000f85fu ? 22u : (a0) == 0x1000f864u ? 23u : 0u), (struct o_1000f790_1 *)(uintptr_t)(a1), (a2), (struct o_100013c0_t3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (struct o_n17761 **)(uintptr_t)(a10), (struct o_1000f790_11 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define com_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) com_global_state_virtual_call_routine(((a0) == 0x1000f7a3u ? 1u : (a0) == 0x1000f7aeu ? 2u : (a0) == 0x1000f7bfu ? 3u : (a0) == 0x1000f7c9u ? 4u : (a0) == 0x1000f7d0u ? 5u : (a0) == 0x1000f7d6u ? 6u : (a0) == 0x1000f7deu ? 7u : (a0) == 0x1000f7e6u ? 8u : (a0) == 0x1000f7eeu ? 9u : (a0) == 0x1000f7f3u ? 10u : (a0) == 0x1000f7f8u ? 11u : (a0) == 0x1000f7fbu ? 12u : (a0) == 0x1000f801u ? 13u : (a0) == 0x1000f80fu ? 14u : (a0) == 0x1000f819u ? 15u : (a0) == 0x1000f829u ? 16u : (a0) == 0x1000f838u ? 17u : (a0) == 0x1000f843u ? 18u : (a0) == 0x1000f849u ? 19u : (a0) == 0x1000f856u ? 20u : (a0) == 0x1000f85bu ? 21u : (a0) == 0x1000f85fu ? 22u : (a0) == 0x1000f864u ? 23u : 0u), (struct o_1000f790_1 *)(uintptr_t)(a1), (a2), (struct o_100013c0_t3 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (struct o_n21809 **)(uintptr_t)(a10), (struct o_1000f790_11 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

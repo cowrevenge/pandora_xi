@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "Input_SetFlagToggle_10005600.h"
 
-uint32_t Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t in_eax)
+uint32_t Input_SetFlagToggle(struct o_10005600_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     if (((uint8_t)arg1) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | g_10455c42;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | g_10455c42;
         goto L_1000562c;
     }
-    eax = (in_eax & 0xffffff00u) | g_10455c42;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | g_10455c42;
     if (((uint8_t)eax) != 0u)
     {
         goto L_10005651;
@@ -25,7 +25,7 @@ uint32_t Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t 
     eax = (eax & 0xffffff00u) | t1;
 L_10005640:;
     t3 = self->f_90;
-    if (t3 != 0u)
+    if (t3 != 0)
     {
         if (((uint8_t)eax) == 1u)
         {
@@ -48,4 +48,4 @@ L_1000562c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Input_SetFlagToggle(a0, a1, a2) Input_SetFlagToggle((struct o_10005600_0 *)(uintptr_t)(a0), (a1), (a2))
+#define Input_SetFlagToggle(a0, a1, a2) Input_SetFlagToggle((struct o_10005600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

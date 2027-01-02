@@ -4,7 +4,7 @@
 
 void KzMotionQueList_set_weight_const(struct o_1001ac40_0 *param_1)
 {
-    param_1->f_10 = 0;
+    param_1->a_0[0].f_10 = 0;
     return;
 }
 

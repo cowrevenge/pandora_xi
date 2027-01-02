@@ -34,9 +34,9 @@ void TargetMenuSubF_get_second_form_raw(struct o_101564b0_0 *self, uintptr_t arg
     uint32_t reg_esi = 0u;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
-    struct o_10155ea0_6 *t5;
+    struct o_10001cc0_2 *t5;
     uintptr_t t6;
     uint32_t t7;
     if (self->f_4 != 0)
@@ -57,7 +57,7 @@ L_101564bc:;
     *out_edx = t4;
     {
         l_14.f_0 = arg2;
-        pnx_callee_eax = (uintptr_t)((struct o_10155ea0_6 *)(*out_eax));
+        pnx_callee_eax = (uintptr_t)((struct o_10001cc0_2 *)(*out_eax));
         t6 = (TargetMenuSubF_do_PickFormString_b(-40, 0x0u, arg1, arg3, arg4, t2, t1, (uintptr_t)t5, t4, t3, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     t7 = (uint32_t)(*out_edx);

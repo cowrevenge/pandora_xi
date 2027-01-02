@@ -29,7 +29,7 @@ void CMoOcclusionMng_ctor_alt(struct o_1006c1e0_0 *self, uint32_t in_edx, uintpt
         edx = t2;
     }
     *out_edx = edx;
-    (XI_AT(-4) CAcc_ctor_alt((struct o_1000cff0_0 *)(&self->f_8), edx, &pnx_callee_ecx, out_edx));
+    (XI_AT(-4) CAcc_ctor_alt((struct o_1000cff0_0 *)(&self->a_4[1]), edx, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

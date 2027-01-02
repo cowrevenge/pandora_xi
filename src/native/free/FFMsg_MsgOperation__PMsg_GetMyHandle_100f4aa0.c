@@ -1,34 +1,28 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f4aa0 */
 #define XI_TYPED
 #include "FFMsg_MsgOperation__PMsg_GetMyHandle_100f4aa0.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
 #include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
 #include "sqPlayOnlineGetMyPolId_10310417.h"
 
-/* not converted yet: NetCellFont_CopyBounded */
-#ifdef XI_JUDGE32
-#include "NetCellFont_CopyBounded_100f3010.h"
-#define NetCellFont_CopyBounded(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(NetCellFont_CopyBounded)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t NetCellFont_CopyBounded(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
 uint32_t FFMsg_MsgOperation__PMsg_GetMyHandle(uint32_t pnx_entry, uintptr_t self, struct o_100f4aa0_2 *arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-40)))
-#define l_20 (*(struct o_100f3860_6 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10067bf0_v13 *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
     struct x_YmMcb l_28;
-    struct o_100f3860_6 l_20;
+    struct o_10067bf0_v13 l_20;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -184,17 +178,17 @@ E_100f4af1:;
     ecx = t8;
     edx = t9;
 E_100f4b03:;
-    if (l_20.f_0_1 == 0u)
+    if (l_20.f_0 == 0u)
     {
         goto L_100f4ae4;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | l_20.f_0_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | l_20.f_0;
 E_100f4b0b:;
     l_30.f_0 = 0x10u;
     l_34.f_0 = (uintptr_t)(&l_20);
-    l_38.f_0 = (uintptr_t)(&arg1->f_24);
+    l_38.f_0 = (uintptr_t)(&arg1->p_24);
     *out_edx = (uintptr_t)(&l_20);
-    NetCellFont_CopyBounded((uintptr_t)(&arg1->f_24), (uintptr_t)(&l_20), 0x10u, 0u);
+    NetCellFont_CopyBounded((uintptr_t)(&arg1->p_24), (struct o_10001520_v178 *)(&l_20), 0x10u, 0u);
     t10 = (*out_edx);
     *out_esi = l_2c.f_0;
     *out_edx = t10;
@@ -209,7 +203,6 @@ E_100f4b32:;
     return 0x15u;
 }
 
-#undef NetCellFont_CopyBounded
 #undef l_20
 #undef l_28
 #undef l_2c

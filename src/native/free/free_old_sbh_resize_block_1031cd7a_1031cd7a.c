@@ -240,19 +240,19 @@ uint32_t free_old_sbh_resize_block_1031cd7a(uint32_t pnx_entry, uint32_t arg4, s
         default:
             break;
     }
-    if (((struct o_1006b630_0 *)arg3)->a_0[0] <= arg4)
+    if (((struct o_100ec5d0_v3 *)arg3)->a_0[0] <= arg4)
     {
-        ecx = ((struct o_1006b630_0 *)arg3)->a_0[0];
+        ecx = ((struct o_100ec5d0_v3 *)arg3)->a_0[0];
         edi = (uintptr_t)(&arg1->a_18[(int32_t)((uint32_t)(((int32_t)((uint32_t)arg2 - arg1->f_10)) >> 0xcu))]);
-        cf = ((struct o_1006b630_0 *)arg3)->a_0[0] < arg4;
+        cf = ((struct o_100ec5d0_v3 *)arg3)->a_0[0] < arg4;
         goto L_1031cdb4;
     }
-    ecx = ((struct o_1006b630_0 *)arg3)->a_0[0];
+    ecx = ((struct o_100ec5d0_v3 *)arg3)->a_0[0];
     edi = (uintptr_t)(&arg1->a_18[(int32_t)((uint32_t)(((int32_t)((uint32_t)arg2 - arg1->f_10)) >> 0xcu))]);
 E_1031cda2:;
-    ((struct o_1006b630_0 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
-    ((struct o_1000da80_t3 *)edi)->f_0 = (uint32_t)(((uint32_t)ecx + ((struct o_1000da80_t3 *)edi)->f_0) - arg4);
-    ((struct o_1000da80_t3 *)edi)->f_4 = 0xf1u;
+    ((struct o_100ec5d0_v3 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
+    ((struct o_100033c0_v18 *)edi)->f_0 = (uint32_t)(((uint32_t)ecx + ((struct o_100033c0_v18 *)edi)->f_0) - arg4);
+    ((struct o_100033c0_v18 *)edi)->f_4 = 0xf1u;
 L_1031ce14:;
 E_1031ce14:;
     loc_8 = 1u;
@@ -268,18 +268,18 @@ E_1031cdb4:;
         goto L_1031ce1b;
     }
 E_1031cdb6:;
-    if ((uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]) > (arg2 + 0xf8u))
+    if ((uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]) > (arg2 + 0xf8u))
     {
         loc_8 = 0u;
         goto L_1031ce1b;
     }
 E_1031cdc6:;
-    eax = (uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)((uint32_t)ecx)]);
+    eax = (uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)((uint32_t)ecx)]);
 L_1031cdc9:;
 E_1031cdc9:;
-    if (eax >= (uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]))
+    if (eax >= (uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]))
     {
-        zf = eax == (uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]);
+        zf = eax == (uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]);
         goto L_1031cdd7;
     }
 E_1031cdcd:;
@@ -292,7 +292,7 @@ E_1031cdd2:;
     goto L_1031cdc9;
 L_1031cdd5:;
 E_1031cdd5:;
-    zf = eax == (uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]);
+    zf = eax == (uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]);
 L_1031cdd7:;
 E_1031cdd7:;
     if (!zf)
@@ -301,15 +301,15 @@ E_1031cdd7:;
         goto L_1031ce1b;
     }
 E_1031cdd9:;
-    ((struct o_1006b630_0 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
+    ((struct o_100ec5d0_v3 *)arg3)->a_0[0] = (uint8_t)((uint8_t)arg4);
     if ((uint32_t)arg3 <= (uint32_t)((struct o_1031cd7a_3 *)arg2)->f_0)
     {
         eax = ((struct o_1031cd7a_3 *)arg2)->f_0;
     E_1031cde4:;
-        if ((uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]) > eax)
+        if ((uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]) > eax)
         {
         E_1031cde8:;
-            if ((uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]) >= (arg2 + 0xf8u))
+            if ((uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]) >= (arg2 + 0xf8u))
             {
             E_1031ce06:;
                 ((struct o_1031cd7a_3 *)arg2)->f_4 = 0u;
@@ -318,8 +318,8 @@ E_1031cdd9:;
             else
             {
             E_1031cdf2:;
-                ((struct o_1031cd7a_3 *)arg2)->f_0 = (uintptr_t)(&((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4]);
-                if (((struct o_1006b630_0 *)arg3)->a_0[(int32_t)arg4] != 0u)
+                ((struct o_1031cd7a_3 *)arg2)->f_0 = (uintptr_t)(&((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4]);
+                if (((struct o_100ec5d0_v3 *)arg3)->a_0[(int32_t)arg4] != 0u)
                 {
                     eax = 0u;
                     goto L_1031ce01;
@@ -327,7 +327,7 @@ E_1031cdd9:;
                 eax = 0u;
             L_1031cdfa:;
             E_1031cdfa:;
-                if (((struct o_1006b630_0 *)arg3)->a_1[((int32_t)arg4 + (int32_t)((uint32_t)eax))] == 0u)
+                if (((struct o_100ec5d0_v3 *)arg3)->a_1[((int32_t)arg4 + (int32_t)((uint32_t)eax))] == 0u)
                 {
                     eax = (uint32_t)eax + 1u;
                     goto L_1031cdfa;

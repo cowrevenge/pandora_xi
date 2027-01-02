@@ -8,21 +8,21 @@ uintptr_t SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uint32_t arg2, uint3
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
+#define l_60 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct x_YmKeyFrame *)(uintptr_t)(xi_my + (-64)))
 #else
-    uintptr_t l_60;
-    uintptr_t l_5c;
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
-    uintptr_t l_50;
+    struct o_10005a40_v6146 l_60;
+    struct o_10005a40_v6146 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6146 l_50;
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
@@ -47,15 +47,15 @@ uintptr_t SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uint32_t arg2, uint3
     l_44.f_0 = in_esi;
     l_48.f_0 = in_edi;
     l_4c.f_0 = arg2;
-    l_50 = (uintptr_t)(&arg1->p_78);
+    l_50.f_0 = (uintptr_t)(&arg1->p_78);
     l_54.f_0 = (uintptr_t)(&l_40);
-    (SqMat44_float_math_routine((struct o_10028170_0 *)(&l_40), (struct o_10028170_0 *)(&arg1->p_78), xi_as_f32(arg2), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    (SqMat44_float_math_routine((struct o_10027e90_1 *)(&l_40), (struct o_10027e90_1 *)(&arg1->p_78), xi_as_f32(arg2), &pnx_callee_eax, out_ecx), pnx_callee_eax);
     l_58.f_0 = (uintptr_t)(&l_40);
-    l_5c = (uintptr_t)(&arg1->p_b8);
-    l_60 = (uintptr_t)(&arg1->p_24);
+    l_5c.f_0 = (uintptr_t)(&arg1->p_b8);
+    l_60.f_0 = (uintptr_t)(&arg1->p_24);
     *out_ecx = (uintptr_t)(&arg1->p_24);
     *out_edx = (uintptr_t)(&l_40);
-    Mat4x4_float_math_routine((uintptr_t)(&arg1->p_24), (uintptr_t)(&arg1->p_b8), (struct o_10028170_0 *)(&l_40), pnx_callee_st, &pnx_callee_top, 0x27fu);
+    Mat4x4_float_math_routine((uintptr_t)(&arg1->p_24), (uintptr_t)(&arg1->p_b8), (struct o_10027e90_1 *)(&l_40), pnx_callee_st, &pnx_callee_top, 0x27fu);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (arg1->f_6c == 0)
@@ -70,7 +70,7 @@ uintptr_t SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uint32_t arg2, uint3
         ecx = t1;
         edx = t2;
         l_4c.f_0 = arg2;
-        l_50 = eax;
+        l_50.f_0 = eax;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -85,7 +85,7 @@ uintptr_t SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uint32_t arg2, uint3
     {
         esi = arg1->f_70;
         l_4c.f_0 = arg2;
-        l_50 = esi;
+        l_50.f_0 = esi;
         *out_eax = eax;
         *out_edx = edx;
         t6 = (XI_AT(-84) SqhiNode_logic_routine((struct o_102920b0_0 *)esi, arg2, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx));

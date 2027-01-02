@@ -4,19 +4,19 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "get_font_by_index_101c8c30.h"
 
-uintptr_t YkWndCombineSkill_OnInitialUpdatePrimitive(struct o_101e1600_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndCombineSkill_OnInitialUpdatePrimitive(struct o_101e1600_0 *self, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_102e5039_v51 l_8;
     uint16_t l_4;
@@ -40,7 +40,7 @@ uintptr_t YkWndCombineSkill_OnInitialUpdatePrimitive(struct o_101e1600_0 *self, 
     uint32_t t7;
     l_c.f_0 = in_esi;
     l_8.f_0_2 = (uint16_t)0u;
-    ((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
+    ((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
     l_4 = (uint16_t)0u;
     t1 = self->f_8;
     l_2 = (uint16_t)0u;
@@ -52,7 +52,7 @@ uintptr_t YkWndCombineSkill_OnInitialUpdatePrimitive(struct o_101e1600_0 *self, 
     t3 = l_8.f_0_4;
     self->f_14 = (uint16_t)((uint16_t)(t3 + 3u));
     self->f_16 = (uint16_t)((uint16_t)(t3 + ((uint32_t)(((int32_t)((((uint32_t)((int16_t)t2)) - ((uint32_t)((int16_t)t3))) - ((uint32_t)(((int32_t)(((uint32_t)((int16_t)t2)) - ((uint32_t)((int16_t)t3)))) >> 0x1fu)))) >> 1u))));
-    t4 = ((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4;
+    t4 = ((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4;
     self->f_18 = (uint16_t)((uint16_t)(t4 + 4u));
     *out_eax = t4 + 4u;
     t5 = (get_font_by_index(2u, &pnx_callee_eax), ((uint32_t **)pnx_callee_eax));
@@ -93,4 +93,4 @@ L_101e168a:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombineSkill_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndCombineSkill_OnInitialUpdatePrimitive((struct o_101e1600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define YkWndCombineSkill_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndCombineSkill_OnInitialUpdatePrimitive((struct o_101e1600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

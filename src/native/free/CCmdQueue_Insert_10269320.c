@@ -7,32 +7,32 @@
 #include "CBaseList_GetNextI_10269b90.h"
 #include "CCmdQueue_SetTimeAdvise_10269570.h"
 
-uint32_t CCmdQueue_Insert(uint32_t pnx_entry, struct o_10269320_1 *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t in_of, uint32_t in_sf, struct o_10269320_9 *machine_edi, struct o_10269320_1 *machine_esi, struct o_10269320_12 *arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t CCmdQueue_Insert(uint32_t pnx_entry, struct o_10269320_1 *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uint32_t in_of, uint32_t in_sf, struct o_10269320_9 *machine_edi, struct o_10269320_1 *machine_esi, struct o_10269320_12 *arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_24 (*(struct o_10269b20_v4 **)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_10269320_v204 **)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_10269b20_v4 *l_24;
     struct o_10269320_v204 *l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct x_YmMcb l_8;
     struct o_100013c0_t3 l_4;
@@ -267,10 +267,10 @@ E_10269320:;
     l_2c.f_0 = in_esi;
     l_30.f_0 = in_edi;
     l_20 = (struct o_10269320_v204 *)self;
-    l_34.f_0 = (uintptr_t)(&self->p_8);
-    l_1c.f_0 = (uintptr_t)(&self->p_8);
+    l_34.f_0 = (uintptr_t)(&self->a_8[0]);
+    l_1c.f_0 = (uintptr_t)(&self->a_8[0]);
     *out_edx = in_edx;
-    XI_CALL_AT(-48, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
+    XI_CALL_AT(-48, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->a_8[0]));
     t1 = (uint32_t)(*out_edx);
     edx = t1;
 E_10269354:;
@@ -424,4 +424,4 @@ E_102693d0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CCmdQueue_Insert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) CCmdQueue_Insert(((a0) == 0x10269354u ? 1u : (a0) == 0x10269369u ? 2u : (a0) == 0x10269370u ? 3u : (a0) == 0x10269375u ? 4u : (a0) == 0x10269378u ? 5u : (a0) == 0x10269382u ? 6u : (a0) == 0x1026938au ? 7u : (a0) == 0x10269394u ? 8u : (a0) == 0x10269396u ? 9u : (a0) == 0x102693a0u ? 10u : (a0) == 0x102693acu ? 11u : (a0) == 0x102693b4u ? 12u : (a0) == 0x102693bcu ? 13u : (a0) == 0x102693beu ? 14u : (a0) == 0x102693c6u ? 15u : (a0) == 0x102693ceu ? 16u : (a0) == 0x102693d0u ? 17u : (a0) == 0x102693d9u ? 18u : (a0) == 0x102693e2u ? 19u : (a0) == 0x102693edu ? 20u : 0u), (struct o_10269320_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10010020_4 *)(uintptr_t)(a6), (a7), (a8), (struct o_10269320_9 *)(uintptr_t)(a9), (struct o_10269320_1 *)(uintptr_t)(a10), (struct o_10269320_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define CCmdQueue_Insert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) CCmdQueue_Insert(((a0) == 0x10269354u ? 1u : (a0) == 0x10269369u ? 2u : (a0) == 0x10269370u ? 3u : (a0) == 0x10269375u ? 4u : (a0) == 0x10269378u ? 5u : (a0) == 0x10269382u ? 6u : (a0) == 0x1026938au ? 7u : (a0) == 0x10269394u ? 8u : (a0) == 0x10269396u ? 9u : (a0) == 0x102693a0u ? 10u : (a0) == 0x102693acu ? 11u : (a0) == 0x102693b4u ? 12u : (a0) == 0x102693bcu ? 13u : (a0) == 0x102693beu ? 14u : (a0) == 0x102693c6u ? 15u : (a0) == 0x102693ceu ? 16u : (a0) == 0x102693d0u ? 17u : (a0) == 0x102693d9u ? 18u : (a0) == 0x102693e2u ? 19u : (a0) == 0x102693edu ? 20u : 0u), (struct o_10269320_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10005a40_v6732 *)(uintptr_t)(a6), (a7), (a8), (struct o_10269320_9 *)(uintptr_t)(a9), (struct o_10269320_1 *)(uintptr_t)(a10), (struct o_10269320_12 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

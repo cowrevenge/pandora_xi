@@ -10,13 +10,13 @@ uintptr_t DmsgText_Append(struct o_10259120_0 *self, struct o_100141c0_0 *arg1, 
         goto L_10259134;
     }
     eax = (uintptr_t)self->f_8;
-    ((struct o_1001b0f0_v31 *)eax)->f_4 = (uintptr_t)arg1;
-    self->f_8 = (struct o_1001b0f0_v31 *)arg1;
+    ((struct o_1001af60_v5 *)eax)->f_4 = (uintptr_t)arg1;
+    self->f_8 = (struct o_1001af60_v5 *)arg1;
     *out_edx = (uintptr_t)arg1;
-    return (uintptr_t)((struct o_1001b0f0_v31 *)eax);
+    return (uintptr_t)((struct o_1001af60_v5 *)eax);
 L_10259134:;
     self->f_4 = (uintptr_t)arg1;
-    self->f_8 = (struct o_1001b0f0_v31 *)arg1;
+    self->f_8 = (struct o_1001af60_v5 *)arg1;
     return (uint32_t)eax;
 }
 

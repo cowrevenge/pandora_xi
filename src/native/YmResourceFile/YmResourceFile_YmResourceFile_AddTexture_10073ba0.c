@@ -93,7 +93,7 @@ uintptr_t YmResourceFile_YmResourceFile_AddTexture(uint32_t pnx_entry, struct o_
         goto L_10073bd5;
     }
 E_10073ba8:;
-    if ((*g_1047d124)->f_14 == 0)
+    if ((*g_1047d124)->f_14 == 0u)
     {
         goto L_10073bc8;
     }
@@ -101,16 +101,16 @@ E_10073ba8:;
 E_10073bb6:;
 L_10073bba:;
 E_10073bba:;
-    t1 = (*((struct o_1000fe50_1 **)ecx))->f_20;
+    t1 = (*((struct o_10005a40_v6463 **)ecx))->f_20;
     if (t1 == arg3)
     {
         goto L_10073c18;
     }
-    eax = (uintptr_t)(*((struct o_1000fe50_1 **)ecx));
+    eax = (uintptr_t)(*((struct o_10005a40_v6463 **)ecx));
 E_10073bc1:;
-    if (((struct o_1005e0e0_0 *)eax)->f_2c != 0u)
+    if (((struct o_10005a40_v6471 *)eax)->f_2c != 0u)
     {
-        ecx = ((struct o_1005e0e0_0 *)eax)->f_2c;
+        ecx = ((struct o_10005a40_v6471 *)eax)->f_2c;
         goto L_10073bba;
     }
 L_10073bc8:;
@@ -143,20 +143,20 @@ E_10073bee:;
         goto L_10073c21;
     }
 E_10073bf2:;
-    t2 = ((struct o_1000fe50_1 *)eax)->f_20;
+    t2 = ((struct o_10005a40_v6463 *)eax)->f_20;
     if (t2 == arg3)
     {
         goto L_10073c15;
     }
 E_10073bf7:;
-    if (((struct o_1000c050_v5 *)eax)->f_10 == 0u)
+    if (((struct o_100083d0_v160 *)eax)->f_10 == 0u)
     {
     E_10073c02:;
         eax = 0u;
     }
     else
     {
-        eax = ((struct o_1000c050_v5 *)eax)->f_10;
+        eax = ((struct o_100083d0_v160 *)eax)->f_10;
     E_10073bfe:;
         eax = ((struct o_100013c0_t3 *)eax)->f_0;
     }
@@ -177,7 +177,7 @@ E_10073c18:;
     return reg_eax;
 L_10073c21:;
 E_10073c21:;
-    t3 = ((struct o_10073ba0_v61 *)eax)->f_14;
+    t3 = *(uintptr_t *)((unsigned char *)((struct o_10028930_v116 *)eax) + 20);
     arg1->f_0 = t3;
     return reg_eax;
 }

@@ -1,10 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ac1b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsTextInput_GetActiveBuffer_101ac1b0.h"
 
 void FsTextInput_GetActiveBuffer(uintptr_t param_1, uintptr_t *out_eax)
 {
-    if (((struct o_101ac1b0_0 *)param_1)->f_888 == 0)
+    if ((*(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x888, 0xc98))) == 0)
     {
         *out_eax = 0;
         return;

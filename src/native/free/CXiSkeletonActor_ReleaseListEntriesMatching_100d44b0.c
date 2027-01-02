@@ -34,12 +34,12 @@ uintptr_t CXiSkeletonActor_ReleaseListEntriesMatching(struct o_100d44b0_0 *self,
             eax = ((struct o_100d44b0_v3 *)esi)->f_c;
             edi = (uintptr_t)((struct o_100d44b0_v3 *)esi)->f_4;
             *out_edx = edx;
-            ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44b0_v3 *)esi), (struct o_10002780_0 *)(&self->f_7e4), out_edx);
+            ListUtil_PopHead((struct o_1002c800_0 *)((struct o_100d44b0_v3 *)esi), &self->f_7e4, out_edx);
             t1 = (*out_edx);
             *out_eax = (uintptr_t)((struct o_100d44b0_v3 *)esi)->f_0;
             *out_edx = t1;
             t2 = ((struct o_100d44b0_v3 *)esi)->f_0;
-            t3 = XI_CALL_AT(-16, (uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100d44b0_v3 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
+            t3 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t2 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100d44b0_v3 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
             t4 = (*out_edx);
             eax = t3;
             edx = t4;

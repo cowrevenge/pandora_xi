@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_alloc_fs_workspace_1030833e.h"
 
-void D3DX_alloc_fs_workspace(uint32_t pnx_entry, void *self, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t *machine_ebx, uint32_t machine_edi, struct o_1030833e_10 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void D3DX_alloc_fs_workspace(uint32_t pnx_entry, void *self, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t *machine_ebx, uintptr_t machine_edi, struct o_1030833e_10 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -18,9 +18,9 @@ void D3DX_alloc_fs_workspace(uint32_t pnx_entry, void *self, uint32_t in_ebp, ui
     uint32_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
-    struct o_1000be50_v51 *t1;
+    struct o_1000d400_0 *t1;
     uintptr_t t2;
     void *t3;
     uintptr_t t4;
@@ -106,12 +106,12 @@ void D3DX_alloc_fs_workspace(uint32_t pnx_entry, void *self, uint32_t in_ebp, ui
         t3 = ((void *)(*out_ecx));
         t4 = (*out_edx);
         *((uintptr_t *)ebx) = t2;
-        if (((int32_t)(edi + 1u)) < ((int32_t)((struct o_1030833e_v33 *)in_esi)->f_64))
+        if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((struct o_1030833e_v33 *)in_esi)->f_64))
         {
             ecx = (uintptr_t)t3;
             edx = t4;
             ebx = (uintptr_t)(((uintptr_t *)ebx) + (1));
-            edi = edi + 1u;
+            edi = (uint32_t)edi + 1u;
             goto L_10308358;
         }
         edx = t4;
@@ -130,4 +130,4 @@ E_10308371:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_alloc_fs_workspace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) D3DX_alloc_fs_workspace(((a0) == 0x10308354u ? 1u : (a0) == 0x10308358u ? 2u : (a0) == 0x10308370u ? 3u : (a0) == 0x10308371u ? 4u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (a9), (struct o_1030833e_10 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define D3DX_alloc_fs_workspace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a11) D3DX_alloc_fs_workspace(((a0) == 0x10308354u ? 1u : (a0) == 0x10308358u ? 2u : (a0) == 0x10308370u ? 3u : (a0) == 0x10308371u ? 4u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_1030833e_10 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

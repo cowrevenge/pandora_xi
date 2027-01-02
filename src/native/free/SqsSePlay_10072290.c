@@ -24,7 +24,7 @@ uintptr_t SqsSePlay(void *self, struct x_XiDateTime *arg1, uintptr_t arg2, uintp
     *out_edx = arg2;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-24) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)self, t1, (struct o_10037ef0_v12 *)arg1, arg2, arg3, reg_ebp, reg_ebx, reg_edi, reg_esi, (struct o_100722c0_1 *)reg_ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-24) YmGenerater_fn_100722c0(0u, (struct o_100722c0_1 *)self, t1, (struct o_10004ed0_0 *)arg1, arg2, arg3, reg_ebp, reg_ebx, reg_edi, reg_esi, (struct o_100722c0_1 *)reg_ebp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t2 = (*out_edx);
     *out_edx = t2;

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10092710 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiAtelBuff_fn_10092710_10092710.h"
 
@@ -12,7 +13,7 @@ uintptr_t XiAtelBuff_fn_10092710(uint32_t pnx_entry, struct o_10092710_1 *self, 
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t t1;
+    struct o_100013c0_v172 *t1;
     uintptr_t t2;
     switch (pnx_entry)
     {
@@ -62,14 +63,14 @@ E_10092710:;
         {
             ecx = self->f_cc;
         E_10092729:;
-            *out_eax = *((uintptr_t *)ecx);
-            t1 = *((uintptr_t *)ecx);
-            t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_v172 *)t1)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+            *out_eax = (uintptr_t)(*((struct o_100013c0_v172 **)ecx));
+            t1 = *((struct o_100013c0_v172 **)ecx);
+            t2 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100013c0_v172 **)ecx), (uintptr_t)1u);
             self->f_cc = 0u;
             eax = t2;
         }
     E_1009273a:;
-        self->f_a0->f_790 = 0u;
+        *(uintptr_t *)((unsigned char *)(self->f_a0) + XI_BY(0x790, 0xf14)) = 0u;
         self->f_cc = 0u;
         self->f_134 = (uint32_t)((uint32_t)self->f_134 & 0xfffbffffu);
     }

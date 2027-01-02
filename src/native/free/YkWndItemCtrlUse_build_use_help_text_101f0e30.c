@@ -2,33 +2,22 @@
 #define XI_TYPED
 #include "YkWndItemCtrlUse_build_use_help_text_101f0e30.h"
 #include "CTkEquip_do_ResetState_1015a680.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
-#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
-uintptr_t YkWndItemCtrlUse_build_use_help_text(uint32_t pnx_entry, uintptr_t *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_101f0e30_10 *machine_ebp, uintptr_t *machine_ebx, struct o_1015bbd0_v26 *machine_edi, struct o_101f0e30_13 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkWndItemCtrlUse_build_use_help_text(uint32_t pnx_entry, uintptr_t *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_101f0e30_10 *machine_ebp, uintptr_t *machine_ebx, struct o_1015bbd0_v26 *machine_edi, struct o_101f0e30_13 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_14;
-    struct o_100013c0_t3 l_10;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     uintptr_t *l_4;
@@ -72,7 +61,7 @@ uintptr_t YkWndItemCtrlUse_build_use_help_text(uint32_t pnx_entry, uintptr_t *se
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_10001e70_v187 *t9;
+    struct o_10001520_v178 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -732,12 +721,12 @@ E_101f0e96:;
     goto L_101f0e9c;
 L_101f0eb6:;
 E_101f0eb6:;
-    if (((struct o_1005e2a0_0 *)esi)->f_2 != 0u)
+    if (((struct o_1003ebf0_v275 *)esi)->f_2 != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)esi)->f_2;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)esi)->f_2;
         goto L_101f0ec5;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)esi)->f_2;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)esi)->f_2;
 E_101f0ebd:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -775,7 +764,7 @@ E_101f0edf:;
     t10 = *((uint16_t *)esi);
     {
         pnx_callee_eax = (*out_eax);
-        t11 = CTkItemData_LoadItemDataNow_NOICON(-28, 0x0u, (uintptr_t)t9, t10, (*out_edi), (*out_edx), (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t11 = (XI_AT(-28) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t9, t10, (*out_edi), (*out_edx), (*out_esi), (void *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -896,7 +885,7 @@ E_101f0f7d:;
             {
                 eax = ((uint32_t)eax & 0xffffff00u) | ((*((uint16_t *)ebp)) > 1u);
             E_101f0fc0:;
-                t25 = ((struct o_10063b80_v85 *)esi)->f_4;
+                t25 = ((struct o_1004e8d0_v14007 *)esi)->f_4;
                 *out_eax = eax;
                 t26 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg3, 0x80808080u, 2u, 7u, t25, edx, out_edx);
                 eax = t26;
@@ -909,8 +898,8 @@ E_101f0fd4:;
     t27 = *self;
     t28 = XI_CALL_AT(-20, (uintptr_t)((struct o_101f0e30_v257 *)t27)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t29 = (*out_edx);
-    ((struct o_10142e80_v364 *)arg3)->a_28[9] = t28;
-    ((struct o_10142e80_v364 *)arg3)->a_28[8] = esi;
+    ((struct o_10142e80_v364 *)arg3)->f_4c = t28;
+    ((struct o_10142e80_v364 *)arg3)->f_48 = esi;
     t30 = ((struct o_101f0060_v264 *)edi)->f_1b3;
     ((struct o_101f0060_v264 *)edi)->f_1b3 = (uint8_t)((uint8_t)(t30 - 1u));
     *out_ebx = in_ebx;
@@ -921,7 +910,6 @@ E_101f0fd4:;
     return ((uint32_t)t28 & 0xffffff00u) | 1u;
 }
 
-#undef CTkItemData_LoadItemDataNow_NOICON
 #undef l_10
 #undef l_14
 #undef l_4
@@ -929,4 +917,4 @@ E_101f0fd4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlUse_build_use_help_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) YkWndItemCtrlUse_build_use_help_text(((a0) == 0x101f0e43u ? 1u : (a0) == 0x101f0e4du ? 2u : (a0) == 0x101f0e5fu ? 3u : (a0) == 0x101f0e66u ? 4u : (a0) == 0x101f0e6eu ? 5u : (a0) == 0x101f0e76u ? 6u : (a0) == 0x101f0e7eu ? 7u : (a0) == 0x101f0e86u ? 8u : (a0) == 0x101f0e8eu ? 9u : (a0) == 0x101f0e96u ? 10u : (a0) == 0x101f0e9cu ? 11u : (a0) == 0x101f0eacu ? 12u : (a0) == 0x101f0eb6u ? 13u : (a0) == 0x101f0ebdu ? 14u : (a0) == 0x101f0ec5u ? 15u : (a0) == 0x101f0ed7u ? 16u : (a0) == 0x101f0edfu ? 17u : (a0) == 0x101f0ef6u ? 18u : (a0) == 0x101f0f00u ? 19u : (a0) == 0x101f0f29u ? 20u : (a0) == 0x101f0f30u ? 21u : (a0) == 0x101f0f3bu ? 22u : (a0) == 0x101f0f49u ? 23u : (a0) == 0x101f0f61u ? 24u : (a0) == 0x101f0f69u ? 25u : (a0) == 0x101f0f70u ? 26u : (a0) == 0x101f0f74u ? 27u : (a0) == 0x101f0f78u ? 28u : (a0) == 0x101f0f7du ? 29u : (a0) == 0x101f0faau ? 30u : (a0) == 0x101f0fb4u ? 31u : (a0) == 0x101f0fc0u ? 32u : (a0) == 0x101f0fd4u ? 33u : 0u), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_101f0e30_10 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (struct o_1015bbd0_v26 *)(uintptr_t)(a12), (struct o_101f0e30_13 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))
+#define YkWndItemCtrlUse_build_use_help_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) YkWndItemCtrlUse_build_use_help_text(((a0) == 0x101f0e43u ? 1u : (a0) == 0x101f0e4du ? 2u : (a0) == 0x101f0e5fu ? 3u : (a0) == 0x101f0e66u ? 4u : (a0) == 0x101f0e6eu ? 5u : (a0) == 0x101f0e76u ? 6u : (a0) == 0x101f0e7eu ? 7u : (a0) == 0x101f0e86u ? 8u : (a0) == 0x101f0e8eu ? 9u : (a0) == 0x101f0e96u ? 10u : (a0) == 0x101f0e9cu ? 11u : (a0) == 0x101f0eacu ? 12u : (a0) == 0x101f0eb6u ? 13u : (a0) == 0x101f0ebdu ? 14u : (a0) == 0x101f0ec5u ? 15u : (a0) == 0x101f0ed7u ? 16u : (a0) == 0x101f0edfu ? 17u : (a0) == 0x101f0ef6u ? 18u : (a0) == 0x101f0f00u ? 19u : (a0) == 0x101f0f29u ? 20u : (a0) == 0x101f0f30u ? 21u : (a0) == 0x101f0f3bu ? 22u : (a0) == 0x101f0f49u ? 23u : (a0) == 0x101f0f61u ? 24u : (a0) == 0x101f0f69u ? 25u : (a0) == 0x101f0f70u ? 26u : (a0) == 0x101f0f74u ? 27u : (a0) == 0x101f0f78u ? 28u : (a0) == 0x101f0f7du ? 29u : (a0) == 0x101f0faau ? 30u : (a0) == 0x101f0fb4u ? 31u : (a0) == 0x101f0fc0u ? 32u : (a0) == 0x101f0fd4u ? 33u : 0u), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_101f0e30_10 *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (struct o_1015bbd0_v26 *)(uintptr_t)(a12), (struct o_101f0e30_13 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))

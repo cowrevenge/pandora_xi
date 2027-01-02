@@ -50,14 +50,14 @@ uintptr_t EquipSetMenuSubA_OnDrawCalc(struct o_1012e6d0_v172 *self, uintptr_t in
     edx = t5;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 0xbu, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 0xbu, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;
 L_101a73d5:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t8 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 8u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;

@@ -1,53 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011ab50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011ab50 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_SetCursolScale_1011ab50.h"
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
 
-void CTkMenuCtrlData_SetCursolScale(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkMenuCtrlData_SetCursolScale(struct o_1011ab50_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_1011aaf0_v19 **)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_1011aaf0_v19 *l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    struct o_1011ab50_t3 *eax;
+    uintptr_t edx;
+    uintptr_t loc_4;
+    struct o_1011ab50_v4 *t1;
+    uintptr_t t2;
+    struct o_1011ab50_t3 *t3;
+    uintptr_t t4;
+    l_4 = (struct o_1011aaf0_v19 *)self;
+    l_8.f_0 = in_esi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax);
-    t1 = pnx_callee_eax;
-    t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    if (t1 == 0u)
     {
-        loc_4 = t1;
+        pnx_callee_eax = reg_eax;
+        t1 = (CTkMenuMng_fn_10126510((struct o_1000d400_0 *)(&self->a_0[5]), &pnx_callee_eax), ((struct o_1011ab50_v4 *)pnx_callee_eax));
+    }
+    t2 = (*out_edx);
+    l_4 = (struct o_1011aaf0_v19 *)t1;
+    if (t1 == 0)
+    {
+        loc_4 = (uintptr_t)t1;
         goto L_1011ab8c;
     }
     edx = t2;
-    loc_4 = t1;
-L_1011ab64: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = CTkMenuMng_fn_10126550((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx);
+    loc_4 = (uintptr_t)t1;
+L_1011ab64:;
+    l_c.f_0 = (uintptr_t)(&l_4);
+    t3 = ((struct o_1011ab50_t3 *)CTkMenuMng_fn_10126550(&l_4, edx));
     t4 = (*out_edx);
-    if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (0)) == 2u)
+    if (((uint32_t)((int16_t)t3->f_0)) == 2u)
     {
         eax = t3;
         goto L_1011ab85;
     }
     edx = t4;
-    if (xi_ld32(pnx_sp0 + (-4)) != 0u) goto L_1011ab64;
-    *out_esi = xi_ld32(pnx_sp0 + (-8));
+    if (l_4 != 0)
+    {
+        goto L_1011ab64;
+    }
+    *out_esi = l_8.f_0;
     return;
-L_1011ab85: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (36), (uint32_t)(arg1));
-L_1011ab8c: ;
+L_1011ab85:;
+    eax->f_24 = arg1;
+L_1011ab8c:;
     return;
 }
+
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_SetCursolScale(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CTkMenuCtrlData_SetCursolScale((struct o_1011ab50_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

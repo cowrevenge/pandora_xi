@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t free_DestructExceptionObject_fragment_10321796(struct o_100de9a0_0 *in_ebp);
+uint32_t free_DestructExceptionObject_fragment_10321796(struct o_100496f0_v2939 *in_ebp);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define free_DestructExceptionObject_fragment_10321796(a0) free_DestructExceptionObject_fragment_10321796((struct o_100de9a0_0 *)(uintptr_t)(a0))
+#define free_DestructExceptionObject_fragment_10321796(a0) free_DestructExceptionObject_fragment_10321796((struct o_100496f0_v2939 *)(uintptr_t)(a0))
 #endif

@@ -1,64 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102065c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102065c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "TextEntryPromptMenu_OnInitialUpdatePrimitive_102065c0.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_EnableDrawButton_101192e0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndPasswd_OnInitialUpdatePrimitive_10206450.h"
 
-uint32_t TextEntryPromptMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t TextEntryPromptMenu_OnInitialUpdatePrimitive(struct o_102065c0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     *out_edx = in_edx;
-    CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))), 0x10u, 1u, reg_edi, (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*(void **)((unsigned char *)self + XI_BY(0x8, 0x10))), 0x10u, 1u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t1 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u)
+    if (self->a_0[0].f_14_4 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+        eax = self->a_0[0].f_14_4;
+        ecx = (uintptr_t)(*(void **)((unsigned char *)self + XI_BY(0x8, 0x10)));
         edx = t1;
         goto L_102065f2;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-    ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+    eax = self->a_0[0].f_14_4;
+    ecx = (uintptr_t)(*(void **)((unsigned char *)self + XI_BY(0x8, 0x10)));
     edx = t1;
     *out_eax = eax;
     *out_edx = edx;
-    { pnx_callee_eax = (*out_eax); t2 = (CTkMenuCtrlData_EnableDrawButton(ecx, 1u, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = ((XI_AT(-12) CTkMenuCtrlData_EnableDrawButton(ecx, 1u, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    }
     t3 = (*out_edx);
-    YkWndPasswd_OnInitialUpdatePrimitive(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_eax), reg_edi, t3, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    (XI_AT(-8) YkWndPasswd_OnInitialUpdatePrimitive((struct o_10206450_0 *)self, (*out_eax), (uint32_t)reg_edi, t3, reg_esi, out_edx));
     t4 = (*out_edx);
-    t5 = (XI_GLOBAL(uint32_t, 0x1062193cu));
-    xi_st8(XI_PTR(unsigned char *, t5 + 0x4cu), (uint8_t)(1u));
+    t5 = g_1062193c;
+    ((struct o_1012bd10_v218 *)t5)->f_4c = (uint8_t)1u;
     *out_edx = t4;
     return t5;
-L_102065f2: ;
+L_102065f2:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, (*out_edx), (pnx_sp0_src - 0x10u), out_edx);
+    t6 = (XI_AT(-16) CTkMenuCtrlData_DisableDrawButton(((void *)ecx), 1u, 0u, (*out_edx), out_edx));
     t7 = (*out_edx);
-    YkWndPasswd_OnInitialUpdatePrimitive(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_eax), reg_edi, t7, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    (XI_AT(-8) YkWndPasswd_OnInitialUpdatePrimitive((struct o_10206450_0 *)self, (*out_eax), (uint32_t)reg_edi, t7, reg_esi, out_edx));
     t8 = (*out_edx);
-    t9 = (XI_GLOBAL(uint32_t, 0x1062193cu));
-    xi_st8(XI_PTR(unsigned char *, t9 + 0x4cu), (uint8_t)(1u));
+    t9 = g_1062193c;
+    ((struct o_1012bd10_v218 *)t9)->f_4c = (uint8_t)1u;
     *out_edx = t8;
     return t9;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextEntryPromptMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) TextEntryPromptMenu_OnInitialUpdatePrimitive((struct o_102065c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

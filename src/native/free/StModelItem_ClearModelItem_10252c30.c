@@ -9,7 +9,7 @@ void StModelItem_ClearModelItem(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    if ((((struct o_10038720_v130 *)param_1)->f_0_1 & 1) != 0)
+    if ((((struct o_100384b0_v27 *)param_1)->f_0_1 & 1) != 0)
     {
         (XI_AT(-8) StModelItemClear(((void *)(*out_ecx)), (struct o_10252500_1 *)((struct o_10252c30_2 *)(*out_eax)), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
     }

@@ -5,7 +5,7 @@
 void Help_UpdateFromFlags_inner_step_b(struct o_102212e0_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
-    param_1->f_68 = (uint32_t)((uint32_t)(param_1->f_68 & (~param_2)));
+    param_1->f_68 = (uint32_t)((uint32_t)((uint32_t)param_1->f_68 & (~param_2)));
     return;
 }
 

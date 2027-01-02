@@ -12,7 +12,7 @@ void FsErrorQueue_dtor(struct o_101a12d0_0 *self, uint32_t in_edx, uintptr_t *ou
     uint32_t t2;
     t1 = self->f_90;
     self->f_0 = (uintptr_t)c_1033720c;
-    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)t1, 0u);
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)t1, 0u);
     t2 = (uint32_t)(*out_edx);
     if (self->f_90 != 0)
     {

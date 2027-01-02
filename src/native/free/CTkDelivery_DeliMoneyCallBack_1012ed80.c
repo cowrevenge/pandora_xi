@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "CTkDelivery_DeliMoneyCallBack_1012ed80.h"
 #include "CTkDelivery_MoveToDelivery_1012f380.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uintptr_t CTkDelivery_DeliMoneyCallBack(uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -46,8 +40,6 @@ L_1012edb3:;
     *out_edx = t7;
     return t6;
 }
-
-#undef CTkInspect_fn_100eb490
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkDelivery_DeliMoneyCallBack(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkDelivery_DeliMoneyCallBack((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

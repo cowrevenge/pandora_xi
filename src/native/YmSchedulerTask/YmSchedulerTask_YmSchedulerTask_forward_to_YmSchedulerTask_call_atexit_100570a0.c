@@ -8,7 +8,7 @@ void YmSchedulerTask_YmSchedulerTask_forward_to_YmSchedulerTask_call_atexit(uint
 {
     XI_ENTER
     *out_eax = (YmSchedulerTask_YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) YmSchedulerTask_YmSchedulerTask_call_atexit((*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) YmSchedulerTask_YmSchedulerTask_call_atexit((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

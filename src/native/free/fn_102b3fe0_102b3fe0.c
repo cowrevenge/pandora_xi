@@ -10,83 +10,83 @@ uint32_t fn_102b3fe0(void *self, struct o_102b3f30_1 *arg1, uintptr_t arg2, uint
     void *ecx;
     uintptr_t edx;
     uintptr_t esi = in_esi;
-    uintptr_t t1;
-    uintptr_t t10;
+    uint32_t t1;
+    uint32_t t10;
     void *t11;
-    uintptr_t t12;
+    uint32_t t12;
     void *t13;
     uintptr_t t14;
-    uintptr_t t15;
+    uint32_t t15;
     void *t16;
     uintptr_t t17;
-    uintptr_t t18;
+    uint32_t t18;
     uintptr_t t19;
     void *t2;
     uintptr_t t20;
-    uintptr_t t21;
+    uint32_t t21;
     uintptr_t t22;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     void *t5;
     uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t7;
     void *t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
-    t1 = (XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)arg1, 4u, 1u, in_edi, in_edx, esi, &pnx_callee_eax, out_ecx, out_edx));
+    t1 = (uint32_t)(XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)arg1, 4u, 1u, in_edi, in_edx, esi, &pnx_callee_eax, out_ecx, out_edx));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     *out_ecx = (uintptr_t)t2;
-    t4 = (XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->p_4), 4u, 1u, in_edi, t3, esi, &pnx_callee_eax, out_ecx, out_edx));
+    t4 = (uint32_t)(XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->p_4), 4u, 1u, in_edi, t3, esi, &pnx_callee_eax, out_ecx, out_edx));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     *out_ecx = (uintptr_t)t5;
-    t7 = (XI_AT(-68) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->f_8), 4u, 1u, in_edi, t6, esi, &pnx_callee_eax, out_ecx, out_edx));
+    t7 = (uint32_t)(XI_AT(-68) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->f_8), 4u, 1u, in_edi, t6, esi, &pnx_callee_eax, out_ecx, out_edx));
     t8 = ((void *)(*out_ecx));
     t9 = (*out_edx);
     if (arg1->f_8 != 1u)
     {
         ecx = t8;
         edx = t9;
-        esi = ((uint32_t)t1 + (uint32_t)t4) + (uint32_t)t7;
+        esi = (t1 + t4) + t7;
     }
     else
     {
         edx = t9;
-        esi = ((uint32_t)t1 + (uint32_t)t4) + (uint32_t)t7;
+        esi = (t1 + t4) + t7;
         *out_ecx = (uintptr_t)(&arg1->p_c);
-        t10 = (XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->p_c), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
+        t10 = (uint32_t)(XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->p_c), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
         t11 = ((void *)(*out_ecx));
         *out_ecx = (uintptr_t)t11;
-        t12 = (XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->p_10), 4u, 1u, in_edi, (uintptr_t)(&arg1->p_10), esi, &pnx_callee_eax, out_ecx, out_edx));
+        t12 = (uint32_t)(XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->p_10), 4u, 1u, in_edi, (uintptr_t)(&arg1->p_10), esi, &pnx_callee_eax, out_ecx, out_edx));
         t13 = ((void *)(*out_ecx));
         t14 = (*out_edx);
         ecx = t13;
         edx = t14;
-        esi = ((uint32_t)esi + (uint32_t)t10) + (uint32_t)t12;
+        esi = ((uint32_t)esi + t10) + t12;
     }
     *out_ecx = (uintptr_t)ecx;
-    t15 = (XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->f_14), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
+    t15 = (uint32_t)(XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->f_14), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
     t16 = ((void *)(*out_ecx));
     t17 = (*out_edx);
     if (arg1->f_14 != 1u)
     {
         edx = t17;
-        esi = (uint32_t)esi + (uint32_t)t15;
+        esi = (uint32_t)esi + t15;
     }
     else
     {
         ecx = t16;
         edx = t17;
-        esi = (uint32_t)esi + (uint32_t)t15;
+        esi = (uint32_t)esi + t15;
         *out_ecx = (uintptr_t)ecx;
-        t18 = (XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->p_18), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
+        t18 = (uint32_t)(XI_AT(-36) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->p_18), 4u, 1u, in_edi, edx, esi, &pnx_callee_eax, out_ecx, out_edx));
         t19 = (uintptr_t)((void *)(*out_ecx));
         t20 = (*out_edx);
-        t21 = (XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)arg2, (uintptr_t)(&arg1->p_1c), 4u, 1u, in_edi, t20, esi, &pnx_callee_eax, out_ecx, out_edx));
+        t21 = (uint32_t)(XI_AT(-52) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)arg2, (uintptr_t)(&arg1->p_1c), 4u, 1u, in_edi, t20, esi, &pnx_callee_eax, out_ecx, out_edx));
         t22 = (*out_edx);
         edx = t22;
-        esi = ((uint32_t)esi + (uint32_t)t18) + (uint32_t)t21;
+        esi = ((uint32_t)esi + t18) + t21;
     }
     *out_edx = edx;
     return (uint32_t)esi;

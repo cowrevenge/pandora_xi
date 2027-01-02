@@ -4,7 +4,7 @@
 
 void VBPool_Constructor(struct o_1006b0c0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_edx = (uint32_t)(*out_ecx);
+    *out_edx = (*out_ecx);
     *out_ecx = 8u;
     *out_eax = 0u;
     *out_edx = (uintptr_t)param_1;
@@ -12,7 +12,7 @@ void VBPool_Constructor(struct o_1006b0c0_0 *param_1, uintptr_t *out_eax, uintpt
     uintptr_t puVar2;
     param_1->f_0 = (uintptr_t)c_1032c128;
     param_1->f_4 = 0;
-    puVar2 = (uintptr_t)(&param_1->p_8);
+    puVar2 = (uintptr_t)(&param_1->a_8[0]);
     for (iVar1 = 8; iVar1 != 0; iVar1 = iVar1 + (-1))
     {
         *((uint32_t *)puVar2) = 0;

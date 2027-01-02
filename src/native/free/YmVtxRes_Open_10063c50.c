@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "YmVtxRes_Open_10063c50.h"
 
-void YmVtxRes_Open(struct o_1004e3a0_0 *param_1)
+void YmVtxRes_Open(struct o_10063c50_0 *param_1)
 {
     param_1->f_34 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmVtxRes_Open(a0) YmVtxRes_Open((struct o_1004e3a0_0 *)(uintptr_t)(a0))
+#define YmVtxRes_Open(a0) YmVtxRes_Open((struct o_10063c50_0 *)(uintptr_t)(a0))

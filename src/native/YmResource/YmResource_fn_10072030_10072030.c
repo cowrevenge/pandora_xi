@@ -1,68 +1,79 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072030 */
+#define XI_TYPED
 #include "YmResource_fn_10072030_10072030.h"
 #include "CMoResource_copy_type_from_10071200.h"
 #include "YmResourceFile_SetDvdPos_10074140.h"
 
-uint32_t YmResource_fn_10072030(struct YmResource *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmResource_fn_10072030(struct o_10072030_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax = 0u;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    if ((self->field_0x24) >> 0x1bu & 1u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10004ed0_0 l_4;
+#endif
+    uintptr_t eax = 0u;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    l_4.f_0 = (uintptr_t)self;
+    l_8.f_0 = in_esi;
+    if (((uint32_t)self->f_24 >> 0x1bu) & 1u)
     {
-        eax = (self->field_0x24) >> 0x1bu;
+        eax = (uint32_t)self->f_24 >> 0x1bu;
         edx = in_edx;
     }
     else
     {
-        eax = (self->field_0x24) >> 0x1bu;
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(self));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-        YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_edx));
-        if ((int32_t)((self->field_0x24) & 0x7fu) < 97)
+        eax = (uint32_t)self->f_24 >> 0x1bu;
+        l_c.f_0 = (uintptr_t)self;
+        l_10.f_0 = (uintptr_t)(&l_4);
+        YmResourceFile_SetDvdPos((struct o_10074140_0 *)g_1047d128, &l_4, (struct o_100195c0_0 *)self, out_edx);
+        if (((int32_t)((uint32_t)self->f_24 & 0x7fu)) < 97)
         {
-            edx = (self->field_0x24) & 0x7fu;
+            edx = (uint32_t)self->f_24 & 0x7fu;
         }
         else
         {
             edx = 4u;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + edx * 4u)) != 0u)
+        if (g_1047cf80[(int32_t)((uint32_t)edx)] != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + edx * 4u));
-            xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)(self));
+            eax = g_1047cf80[(int32_t)((uint32_t)edx)];
+            l_c.f_0 = (uintptr_t)self;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            CMoResource_copy_type_from(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 4u), (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx));
+            CMoResource_copy_type_from((struct o_10071200_0 *)(&(*((struct o_n21965 **)eax))->p_4), (struct o_10028850_v123 *)self, (uint32_t)edx, out_edx);
             t1 = (*out_edx);
             edx = t1;
         }
-        t2 = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + edx * 4u));
-        self->field_0x10 = (void *)(uintptr_t)(t2);
-;
-        t3 = (self->field_0x14);
-        xi_st32(XI_PTR(unsigned char *, 0x1047cf80u + edx * 4u), (uint32_t)(t3));
-        self->field_0x2c = (uint32_t)((XI_GLOBAL(uint32_t, 0x1047d124u)));
-;
-        t4 = (self->field_0x14);
-        XI_GLOBAL(uint32_t, 0x1047d124u) = (uint32_t)(t4);
-;
-        t5 = (self->field_0x24) | 0x8000000u;
-        self->field_0x24 = (uint32_t)(t5);
-;
+        t2 = g_1047cf80[(int32_t)((uint32_t)edx)];
+        self->f_10 = (struct o_n21963 *)t2;
+        t3 = self->f_14;
+        g_1047cf80[(int32_t)((uint32_t)edx)] = t3;
+        self->f_2c = (uintptr_t)g_1047d124;
+        t4 = self->f_14;
+        g_1047d124 = (struct o_10028cd0_v255 **)t4;
+        t5 = (uint32_t)self->f_24 | 0x8000000u;
+        self->f_24 = t5;
         eax = t5;
     }
     *out_edx = edx;
-    return (uint32_t)(eax);
+    return eax;
 }
+
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_fn_10072030(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) YmResource_fn_10072030((struct o_10072030_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

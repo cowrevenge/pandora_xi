@@ -22,7 +22,7 @@ void KO_MapLocation_fn_10009780(struct o_10009780_0 *self, uintptr_t in_edx, uin
     t2 = (uintptr_t)self->f_c;
     *out_eax = t2;
     *out_edx = (uint8_t)t1;
-    t3 = *self->f_c;
+    t3 = self->f_c->f_0;
     t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((uint8_t)t1));
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);

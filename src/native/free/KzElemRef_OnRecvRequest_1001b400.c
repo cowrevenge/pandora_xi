@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzElemRef_OnRecvRequest_1001b400.h"
 
-uint32_t KzElemRef_OnRecvRequest(struct o_1001b400_0 *self, uint32_t arg1, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t KzElemRef_OnRecvRequest(struct o_1001b400_0 *self, uintptr_t arg1, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -15,7 +15,7 @@ uint32_t KzElemRef_OnRecvRequest(struct o_1001b400_0 *self, uint32_t arg1, uint3
     {
         goto L_1001b4a8;
     }
-    eax = self->f_28 - 1u;
+    eax = (uint32_t)self->f_28 - 1u;
     if (eax == 1u)
     {
         eax = eax - 1u;
@@ -36,9 +36,9 @@ uint32_t KzElemRef_OnRecvRequest(struct o_1001b400_0 *self, uint32_t arg1, uint3
     }
     d2 = xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg_0x4));
     *(uint32_t *)&self->f_78 = 0u;
-    *(uint32_t *)&self->f_74 = arg1;
+    *(uint32_t *)&self->f_74 = (uint32_t)arg1;
     self->f_70 = (float)((float)d2);
-    return arg1;
+    return (uint32_t)arg1;
 L_1001b443:;
     d3 = xi_fr(pnx_fcw, ((double)g_10329990) - ((double)arg_0x4));
     *(uint32_t *)&self->f_70 = 0u;
@@ -55,7 +55,7 @@ L_1001b467:;
     eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d5, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
     d6 = xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg_0x4));
     *(uint32_t *)&self->f_78 = 0u;
-    *(uint32_t *)&self->f_74 = arg1;
+    *(uint32_t *)&self->f_74 = (uint32_t)arg1;
     self->f_70 = (float)((float)d6);
     *out_edx = arg1;
     return eax;
@@ -74,4 +74,4 @@ L_1001b4b7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzElemRef_OnRecvRequest(a0, a1, a2, a3, a4, a5, a6, a7, a8) KzElemRef_OnRecvRequest((struct o_1001b400_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8))
+#define KzElemRef_OnRecvRequest(a0, a1, a2, a3, a4, a5, a6, a7, a8) KzElemRef_OnRecvRequest((struct o_1001b400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8))

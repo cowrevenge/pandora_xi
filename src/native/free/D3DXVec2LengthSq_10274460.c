@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXVec2LengthSq_10274460.h"
 
-uint32_t D3DXVec2LengthSq(struct o_10026f50_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t D3DXVec2LengthSq(struct o_10021280_v129 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     d1 = (double)arg1->f_4;
@@ -12,4 +12,4 @@ uint32_t D3DXVec2LengthSq(struct o_10026f50_0 *arg1, double *pnx_st, unsigned *p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVec2LengthSq(a0, a1, a2, a3) D3DXVec2LengthSq((struct o_10026f50_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define D3DXVec2LengthSq(a0, a1, a2, a3) D3DXVec2LengthSq((struct o_10021280_v129 *)(uintptr_t)(a0), (a1), (a2), (a3))

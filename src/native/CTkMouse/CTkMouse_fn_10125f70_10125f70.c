@@ -37,13 +37,13 @@ uintptr_t CTkMouse_fn_10125f70(struct o_10125f70_0 *self, uint32_t arg1, uintptr
     *out_edx = t2;
     return t1;
 L_10125f86:;
-    if ((((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u) > 3u)
+    if ((((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u) > 3u)
     {
-        eax = ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u;
+        eax = ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u;
         edx = in_edx;
         goto L_10125fb4;
     }
-    eax = ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u;
+    eax = ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4d - 3u;
     switch ((uint32_t)eax)
     {
         case 1:

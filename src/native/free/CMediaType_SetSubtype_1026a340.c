@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaType_SetSubtype_1026a340.h"
 
-uint32_t CMediaType_SetSubtype(struct o_1026a340_0 *self, struct o_1000f790_1 *arg1, uintptr_t *out_edx)
+uint32_t CMediaType_SetSubtype(struct o_1016fcd0_v1090 *self, struct o_1000f790_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -20,4 +20,4 @@ uint32_t CMediaType_SetSubtype(struct o_1026a340_0 *self, struct o_1000f790_1 *a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_SetSubtype(a0, a1, a2) CMediaType_SetSubtype((struct o_1026a340_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMediaType_SetSubtype(a0, a1, a2) CMediaType_SetSubtype((struct o_1016fcd0_v1090 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CCmdQueue_dtor_eh_unwind_2(struct o_10327fa6_0 *ebp, uint32_t eax, uint32_t edx, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+uint32_t CCmdQueue_dtor_eh_unwind_2(struct o_n22928 **ebp, uint32_t eax, uintptr_t edx, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t in_fs_base);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CCmdQueue_dtor_eh_unwind_2(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CCmdQueue_dtor_eh_unwind_2((struct o_10327fa6_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define CCmdQueue_dtor_eh_unwind_2(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CCmdQueue_dtor_eh_unwind_2((struct o_n22928 **)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7)))
 #endif

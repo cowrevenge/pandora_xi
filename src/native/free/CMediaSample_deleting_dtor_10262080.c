@@ -17,7 +17,7 @@ void CMediaSample_deleting_dtor(struct x_CTkMyRoom2 *param_1, uint32_t param_2, 
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    CMediaSample_release_allocator(0u, (struct o_101de000_0 *)param_1);
+    CMediaSample_release_allocator(0u, (struct o_10112000_v120 *)param_1);
     t1 = 0u;
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);

@@ -177,10 +177,10 @@ L_100ddccd:;
     }
     ebx = (ecx * 0x110u) + (uint32_t)t11;
 L_100ddceb:;
-    ((struct o_100dda60_v236 *)ebx)->f_10c = (uintptr_t)arg1;
-    ((struct o_100dda60_v236 *)ebx)->f_104 = arg4;
+    ((struct o_100ddbb0_v100 *)ebx)->f_10c = (uintptr_t)arg1;
+    ((struct o_100ddbb0_v100 *)ebx)->f_104 = arg4;
     *out_edx = edx;
-    return (uintptr_t)((struct o_100dda60_v236 *)ebx);
+    return (uintptr_t)((struct o_100ddbb0_v100 *)ebx);
 L_100ddc3f:;
     arg1->f_2c = (uint16_t)1u;
     ebx = (uintptr_t)((struct o_100ddbb0_v32 *)eax);

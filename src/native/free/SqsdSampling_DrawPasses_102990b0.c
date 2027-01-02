@@ -3,89 +3,38 @@
 #include "SqsdSampling_DrawPasses_102990b0.h"
 #include "SqgxContext_SetInverseFactor_10283f40.h"
 #include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "Sqgx_CopyBlockToContext_1029bcf0.h"
 #include "Sqgx_SetFloat18_1029bd60.h"
 #include "SqsdGeneric_DrawPasses_shared_step_10282de0.h"
+#include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
 #include "sqDrawableDraw_10285870.h"
 #include "sqgxBlendAdd_102826e0.h"
 #include "sqgxBlendOff_10283240.h"
 #include "sqgxBlendTrsp_10282bb0.h"
+#include "sqgxContext_SelectShaderMode_10284b40.h"
 #include "sqgxPassAdd_10283f90.h"
+#include "sqgxTextureClamp_10281ca0.h"
+#include "sqgxTextureClut_10281d80.h"
+#include "sqgxTextureDecal_10281c70.h"
 #include "sqgxTextureSet_10281c40.h"
 #include "sqgxZMask_10282490.h"
 
-/* not converted yet: sqgxTextureDecal */
-#ifdef XI_JUDGE32
-#include "sqgxTextureDecal_10281c70.h"
-#define sqgxTextureDecal(a0) ((uintptr_t)(uint32_t)(sqgxTextureDecal)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t sqgxTextureDecal(uintptr_t);
-#endif
-/* not converted yet: sqgxTextureClamp */
-#ifdef XI_JUDGE32
-#include "sqgxTextureClamp_10281ca0.h"
-#define sqgxTextureClamp(a0, a1, a2) (sqgxTextureClamp)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void sqgxTextureClamp(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: sqgxTextureClut */
-#ifdef XI_JUDGE32
-#include "sqgxTextureClut_10281d80.h"
-#define sqgxTextureClut(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(sqgxTextureClut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t sqgxTextureClut(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: sqgxContext_SelectShaderMode */
-#ifdef XI_JUDGE32
-#include "sqgxContext_SelectShaderMode_10284b40.h"
-#ifdef XI_STACK
-#define sqgxContext_SelectShaderMode(sp, a0, a2, a3, a4, a5) (sqgxContext_SelectShaderMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define sqgxContext_SelectShaderMode(sp, a0, a2, a3, a4, a5) (sqgxContext_SelectShaderMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void sqgxContext_SelectShaderMode(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxContext_SelectShaderMode(sp, ...) (sqgxContext_SelectShaderMode)(__VA_ARGS__)
-#endif
-/* not converted yet: Sqgx_CopyBlockToContext */
-#ifdef XI_JUDGE32
-#include "Sqgx_CopyBlockToContext_1029bcf0.h"
-#ifdef XI_STACK
-#define Sqgx_CopyBlockToContext(sp, a1) ((uintptr_t)(uint32_t)(Sqgx_CopyBlockToContext)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1)))
-#else
-#define Sqgx_CopyBlockToContext(sp, a1) ((uintptr_t)(uint32_t)(Sqgx_CopyBlockToContext)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1)))
-#endif
-#else
-extern uintptr_t Sqgx_CopyBlockToContext(uintptr_t);
-#define Sqgx_CopyBlockToContext(sp, ...) (Sqgx_CopyBlockToContext)(__VA_ARGS__)
-#endif
-/* not converted yet: SqsdPassTest_TestSeparationHalf */
-#ifdef XI_JUDGE32
-#include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
-#ifdef XI_STACK
-#define SqsdPassTest_TestSeparationHalf(sp, a0, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(SqsdPassTest_TestSeparationHalf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define SqsdPassTest_TestSeparationHalf(sp, a0, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(SqsdPassTest_TestSeparationHalf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define SqsdPassTest_TestSeparationHalf(sp, ...) (SqsdPassTest_TestSeparationHalf)(__VA_ARGS__)
-#endif
-void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, struct o_1005e040_6 **arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t machine_ebx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, struct o_10288e80_v346 **arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t machine_ebx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -98,7 +47,7 @@ void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, stru
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t loc_20;
-    struct o_1005e040_6 *t1;
+    struct o_10288e80_v346 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t12;
@@ -113,13 +62,13 @@ void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, stru
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    uintptr_t t23;
+    struct o_102990b0_v286 *t23;
     uintptr_t t24;
-    uintptr_t t25;
+    void *t25;
     uintptr_t t26;
-    uintptr_t t27;
+    void *t27;
     uintptr_t t28;
-    uintptr_t t29;
+    struct o_10288e80_v346 *t29;
     uintptr_t t3;
     uintptr_t t30;
     void *t31;
@@ -130,7 +79,7 @@ void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, stru
     void *t36;
     uintptr_t t37;
     uint32_t t39;
-    uintptr_t t4;
+    void *t4;
     uintptr_t t40;
     uint32_t t41;
     uintptr_t t42;
@@ -143,19 +92,19 @@ void SqsdSampling_DrawPasses(uint32_t pnx_entry, struct o_102990b0_1 *arg1, stru
     uintptr_t t49;
     uint32_t t5;
     uintptr_t t50;
-    uintptr_t t51;
+    struct o_10288e80_v346 *t51;
     uintptr_t t52;
-    void *t53;
+    struct o_10288e80_v346 *t53;
     uintptr_t t54;
     uintptr_t t55;
     void *t56;
     uintptr_t t57;
     uintptr_t t58;
     void *t59;
-    uintptr_t t6;
+    void *t6;
     uintptr_t t60;
     uint32_t t7;
-    uintptr_t t8;
+    void *t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -926,7 +875,7 @@ E_102990ce:;
 E_102990d6:;
     *out_eax = (uintptr_t)(*arg2);
     t1 = *arg2;
-    t2 = SqsdPassTest_TestSeparationHalf(-24, (*out_esi), (uintptr_t)t1, pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+    t2 = (XI_AT(-24) SqsdPassTest_TestSeparationHalf((*out_esi), (uintptr_t)t1, pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx));
     eax = t2;
 E_102990df:;
     if (eax != 2u)
@@ -945,37 +894,37 @@ E_102990f0:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)(&arg1->a_14[0]);
     t3 = ((XI_AT(-24) SqgxLighting_ApplyLighting((struct o_102a34f0_0 *)(&arg1->a_14[0]), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-    t4 = (*out_ecx);
+    t4 = ((void *)(*out_ecx));
     eax = t3;
-    ecx = t4;
+    ecx = (uintptr_t)t4;
 E_102990f9:;
     t5 = arg1->f_58;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = t5;
     Sqgx_SetFloat18(t5);
-    t6 = (*out_ecx);
+    t6 = ((void *)(*out_ecx));
     t7 = (uint32_t)(*out_edx);
-    ecx = t6;
+    ecx = (uintptr_t)t6;
     edx = t7;
 E_10299102:;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    ((uint32_t)Sqgx_CopyBlockToContext(-32, (uintptr_t)(&arg1->p_5c)));
-    t8 = (*out_ecx);
+    Sqgx_CopyBlockToContext((uintptr_t)(&arg1->p_5c));
+    t8 = ((void *)(*out_ecx));
     t9 = (*out_edx);
-    ecx = t8;
+    ecx = (uintptr_t)t8;
     edx = t9;
 E_1029910b:;
     if (arg1->f_50 == 0)
     {
         eax = (uintptr_t)arg1->f_50;
     E_10299170:;
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
         sqgxTextureSet(0xffffffffu);
-        t25 = (*out_ecx);
+        t25 = ((void *)(*out_ecx));
         t26 = (*out_edx);
-        ecx = t25;
+        ecx = (uintptr_t)t25;
         edx = t26;
     E_10299177:;
         ebx = 0x40000u;
@@ -1046,9 +995,9 @@ E_1029910b:;
         *out_edx = t21;
         t22 = (uintptr_t)arg1->f_50;
         sqgxTextureClut(t21, (*out_eax), out_ecx, out_edx);
-        t23 = (*out_ecx);
+        t23 = ((struct o_102990b0_v286 *)(*out_ecx));
         t24 = (*out_edx);
-        ecx = t23;
+        ecx = (uintptr_t)t23;
         edx = t24;
     E_10299164:;
         ebx = 0x40004u;
@@ -1071,25 +1020,25 @@ E_1029917a:;
         ebx = ((uint32_t)ebx & 0xffff00ffu) | (((uint32_t)((uint8_t)(((uint32_t)ebx >> 8u) | 0x40u))) << 8u);
     }
 E_1029918d:;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    (sqgxContext_SelectShaderMode(-28, ebx, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-    t27 = (*out_ecx);
+    ((XI_AT(-28) sqgxContext_SelectShaderMode(ebx, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t27 = ((void *)(*out_ecx));
     t28 = (*out_edx);
-    ecx = t27;
+    ecx = (uintptr_t)t27;
     edx = t28;
 E_10299194:;
     *out_eax = (uintptr_t)(*arg2);
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t29 = (uintptr_t)(*arg2);
-    t30 = (sqDrawableDraw((struct o_10285870_0 *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    t29 = *arg2;
+    t30 = (sqDrawableDraw(((void *)(*out_ecx)), (*out_eax), (uintptr_t)((void *)(*out_ecx)), &pnx_callee_eax, out_ecx, (uintptr_t)t29), pnx_callee_eax);
     t31 = ((void *)(*out_ecx));
     t32 = (*out_edx);
     eax = t30;
     ecx = (uintptr_t)t31;
     edx = t32;
-    loc_20 = t29;
+    loc_20 = (uintptr_t)t29;
 E_1029919f:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
@@ -1188,7 +1137,7 @@ E_102991ad:;
         E_10299240:;
             *out_eax = eax;
             *out_edx = edx;
-            t49 = (sqgxContext_SelectShaderMode(-28, eax, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+            t49 = ((XI_AT(-28) sqgxContext_SelectShaderMode(eax, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
             t50 = (*out_edx);
             eax = t49;
             edx = t50;
@@ -1196,9 +1145,9 @@ E_102991ad:;
             *out_eax = eax;
             *out_ecx = (uintptr_t)(*arg2);
             *out_edx = edx;
-            t51 = (uintptr_t)(*arg2);
-            t52 = (sqDrawableDraw((struct o_10285870_0 *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
-            t53 = ((void *)(*out_ecx));
+            t51 = *arg2;
+            t52 = (sqDrawableDraw((void *)((struct o_10288e80_v346 *)(*out_ecx)), (*out_eax), (uintptr_t)((struct o_10288e80_v346 *)(*out_ecx)), &pnx_callee_eax, out_ecx, (uintptr_t)t51), pnx_callee_eax);
+            t53 = ((struct o_10288e80_v346 *)(*out_ecx));
             t54 = (*out_edx);
             eax = t52;
             ecx = (uintptr_t)t53;
@@ -1252,12 +1201,6 @@ E_10299239:;
     return;
 }
 
-#undef sqgxTextureDecal
-#undef sqgxTextureClamp
-#undef sqgxTextureClut
-#undef sqgxContext_SelectShaderMode
-#undef Sqgx_CopyBlockToContext
-#undef SqsdPassTest_TestSeparationHalf
 #undef l_10
 #undef l_14
 #undef l_20
@@ -1267,4 +1210,4 @@ E_10299239:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsdSampling_DrawPasses(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a10) SqsdSampling_DrawPasses(((a0) == 0x102990c6u ? 1u : (a0) == 0x102990ceu ? 2u : (a0) == 0x102990d6u ? 3u : (a0) == 0x102990dfu ? 4u : (a0) == 0x102990e8u ? 5u : (a0) == 0x102990f0u ? 6u : (a0) == 0x102990f9u ? 7u : (a0) == 0x10299102u ? 8u : (a0) == 0x1029910bu ? 9u : (a0) == 0x10299115u ? 10u : (a0) == 0x10299120u ? 11u : (a0) == 0x10299125u ? 12u : (a0) == 0x1029912bu ? 13u : (a0) == 0x10299134u ? 14u : (a0) == 0x10299139u ? 15u : (a0) == 0x10299145u ? 16u : (a0) == 0x1029914cu ? 17u : (a0) == 0x10299158u ? 18u : (a0) == 0x10299164u ? 19u : (a0) == 0x10299170u ? 20u : (a0) == 0x10299177u ? 21u : (a0) == 0x1029917au ? 22u : (a0) == 0x10299181u ? 23u : (a0) == 0x10299186u ? 24u : (a0) == 0x1029918au ? 25u : (a0) == 0x1029918du ? 26u : (a0) == 0x10299194u ? 27u : (a0) == 0x1029919fu ? 28u : (a0) == 0x102991a6u ? 29u : (a0) == 0x102991adu ? 30u : (a0) == 0x102991bbu ? 31u : (a0) == 0x102991d4u ? 32u : (a0) == 0x102991e0u ? 33u : (a0) == 0x102991edu ? 34u : (a0) == 0x102991f2u ? 35u : (a0) == 0x102991f4u ? 36u : (a0) == 0x10299200u ? 37u : (a0) == 0x10299203u ? 38u : (a0) == 0x1029920fu ? 39u : (a0) == 0x1029921bu ? 40u : (a0) == 0x1029922du ? 41u : (a0) == 0x10299234u ? 42u : (a0) == 0x10299239u ? 43u : (a0) == 0x1029923eu ? 44u : (a0) == 0x10299240u ? 45u : (a0) == 0x10299247u ? 46u : (a0) == 0x10299252u ? 47u : (a0) == 0x10299255u ? 48u : (a0) == 0x1029925au ? 49u : (a0) == 0x10299261u ? 50u : (a0) == 0x10299268u ? 51u : (a0) == 0x1029926bu ? 52u : 0u), (struct o_102990b0_1 *)(uintptr_t)(a1), (struct o_1005e040_6 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define SqsdSampling_DrawPasses(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a10) SqsdSampling_DrawPasses(((a0) == 0x102990c6u ? 1u : (a0) == 0x102990ceu ? 2u : (a0) == 0x102990d6u ? 3u : (a0) == 0x102990dfu ? 4u : (a0) == 0x102990e8u ? 5u : (a0) == 0x102990f0u ? 6u : (a0) == 0x102990f9u ? 7u : (a0) == 0x10299102u ? 8u : (a0) == 0x1029910bu ? 9u : (a0) == 0x10299115u ? 10u : (a0) == 0x10299120u ? 11u : (a0) == 0x10299125u ? 12u : (a0) == 0x1029912bu ? 13u : (a0) == 0x10299134u ? 14u : (a0) == 0x10299139u ? 15u : (a0) == 0x10299145u ? 16u : (a0) == 0x1029914cu ? 17u : (a0) == 0x10299158u ? 18u : (a0) == 0x10299164u ? 19u : (a0) == 0x10299170u ? 20u : (a0) == 0x10299177u ? 21u : (a0) == 0x1029917au ? 22u : (a0) == 0x10299181u ? 23u : (a0) == 0x10299186u ? 24u : (a0) == 0x1029918au ? 25u : (a0) == 0x1029918du ? 26u : (a0) == 0x10299194u ? 27u : (a0) == 0x1029919fu ? 28u : (a0) == 0x102991a6u ? 29u : (a0) == 0x102991adu ? 30u : (a0) == 0x102991bbu ? 31u : (a0) == 0x102991d4u ? 32u : (a0) == 0x102991e0u ? 33u : (a0) == 0x102991edu ? 34u : (a0) == 0x102991f2u ? 35u : (a0) == 0x102991f4u ? 36u : (a0) == 0x10299200u ? 37u : (a0) == 0x10299203u ? 38u : (a0) == 0x1029920fu ? 39u : (a0) == 0x1029921bu ? 40u : (a0) == 0x1029922du ? 41u : (a0) == 0x10299234u ? 42u : (a0) == 0x10299239u ? 43u : (a0) == 0x1029923eu ? 44u : (a0) == 0x10299240u ? 45u : (a0) == 0x10299247u ? 46u : (a0) == 0x10299252u ? 47u : (a0) == 0x10299255u ? 48u : (a0) == 0x1029925au ? 49u : (a0) == 0x10299261u ? 50u : (a0) == 0x10299268u ? 51u : (a0) == 0x1029926bu ? 52u : 0u), (struct o_102990b0_1 *)(uintptr_t)(a1), (struct o_10288e80_v346 **)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

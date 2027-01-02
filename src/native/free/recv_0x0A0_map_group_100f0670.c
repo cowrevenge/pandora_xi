@@ -6,7 +6,7 @@ uint32_t recv_0x0A0_map_group(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_e
 {
     XI_ENTER
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -21,19 +21,19 @@ uint32_t recv_0x0A0_map_group(uint32_t pnx_entry, uintptr_t arg3, uintptr_t in_e
         case 1:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_100f0670_8 *)(*out_edx));
+            edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_100f0680;
         case 2:
             eax = (*out_eax);
             ecx = (uint32_t)(*out_ecx);
-            edx = (uintptr_t)((struct o_100f0670_8 *)(*out_edx));
+            edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_100f06a8;
         default:
             break;
     }
-    if (((struct o_10014220_v6 *)g_104dfd98)->f_1c794 == 0u)
+    if (((struct o_10014220_v6 *)g_104dfd98)->f_1c794 == 0)
     {
         eax = in_eax;
         edx = g_104dfd98;

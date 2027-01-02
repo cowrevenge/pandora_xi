@@ -1,25 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100af180 */
 #define XI_TYPED
 #include "GetActorNum_FUiPUiPUs_native_100af180.h"
+#include "XiAtelMess_fn_100e8df0_100e8df0.h"
+#include "XiEvent_find_group_member_index_100ae9e0.h"
 #include "gcZoneActIndex_100fc2e0.h"
 #include "gcZoneCharID_100fc510.h"
 
-/* not converted yet: XiEvent_find_group_member_index */
-#ifdef XI_JUDGE32
-#include "XiEvent_find_group_member_index_100ae9e0.h"
-#define XiEvent_find_group_member_index(a0, a1, a2, a3, a4) (XiEvent_find_group_member_index)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void XiEvent_find_group_member_index(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: XiAtelMess_fn_100e8df0 */
-#ifdef XI_JUDGE32
-#include "XiAtelMess_fn_100e8df0_100e8df0.h"
-#define XiAtelMess_fn_100e8df0(a0, a1) (XiAtelMess_fn_100e8df0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiAtelMess_fn_100e8df0(uintptr_t, uintptr_t *);
-#endif
 uint32_t GetActorNum_FUiPUiPUs_native(uint32_t pnx_entry, uintptr_t arg1, struct o_10004ed0_0 *arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = 0u;
     uintptr_t reg_esi = 0u;
@@ -28,7 +17,7 @@ uint32_t GetActorNum_FUiPUiPUs_native(uint32_t pnx_entry, uintptr_t arg1, struct
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
-    struct o_1000be50_v51 *t12;
+    struct o_1000d400_0 *t12;
     uintptr_t t13;
     uintptr_t t14;
     uint32_t t15;
@@ -238,7 +227,7 @@ L_100af1a2:;
 E_100af1a2:;
     *out_eax = arg1;
     *out_edx = edx;
-    t12 = ((struct o_1000be50_v51 *)gcZoneCharID(out_edx));
+    t12 = ((struct o_1000d400_0 *)gcZoneCharID(out_edx));
     t13 = (*out_edx);
     t14 = t12->f_4;
     arg2->f_0 = t14;
@@ -255,7 +244,7 @@ E_100af1bf:;
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uint32_t)arg1 - 0x7fffffc0u;
-        t9 = (XiEvent_find_group_member_index(1u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t9 = ((XI_AT(-64) XiEvent_find_group_member_index(1u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t9;
 L_100af1fa:;
@@ -272,7 +261,7 @@ E_100af1c8:;
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uint32_t)arg1 - 0x7fffffc0u;
-        t7 = (XiEvent_find_group_member_index(2u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t7 = ((XI_AT(-64) XiEvent_find_group_member_index(2u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t7;
 L_100af224:;
@@ -289,7 +278,7 @@ E_100af1d1:;
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uint32_t)arg1 - 0x7fffffc0u;
-        t6 = (XiEvent_find_group_member_index(3u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t6 = ((XI_AT(-64) XiEvent_find_group_member_index(3u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t6;
     goto L_100af1fa;
@@ -299,7 +288,7 @@ E_100af1da:;
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uint32_t)arg1 - 0x7fffffc0u;
-        t5 = (XiEvent_find_group_member_index(4u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t5 = ((XI_AT(-64) XiEvent_find_group_member_index(4u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t5;
     goto L_100af224;
@@ -309,7 +298,7 @@ E_100af1e3:;
     {
         pnx_callee_eax = (*out_eax);
         reg_ecx = (uint32_t)arg1 - 0x7fffffc0u;
-        t4 = (XiEvent_find_group_member_index(5u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t4 = ((XI_AT(-64) XiEvent_find_group_member_index(5u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t4;
     goto L_100af1fa;
@@ -358,8 +347,5 @@ E_100af245:;
     return ((uint32_t)arg1 & 0x300u) | 1u;
 }
 
-#undef XiEvent_find_group_member_index
-#undef XiAtelMess_fn_100e8df0
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GetActorNum_FUiPUiPUs_native(a0, a1, a2, a3, a4, a5, a6) GetActorNum_FUiPUiPUs_native(((a0) == 0x100af193u ? 1u : (a0) == 0x100af1a2u ? 2u : (a0) == 0x100af1bfu ? 3u : (a0) == 0x100af1c8u ? 4u : (a0) == 0x100af1d1u ? 5u : (a0) == 0x100af1dau ? 6u : (a0) == 0x100af1e3u ? 7u : (a0) == 0x100af1ecu ? 8u : (a0) == 0x100af1f1u ? 9u : (a0) == 0x100af1fau ? 10u : (a0) == 0x100af201u ? 11u : (a0) == 0x100af204u ? 12u : (a0) == 0x100af21bu ? 13u : (a0) == 0x100af21eu ? 14u : (a0) == 0x100af224u ? 15u : (a0) == 0x100af22bu ? 16u : (a0) == 0x100af22eu ? 17u : (a0) == 0x100af245u ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define GetActorNum_FUiPUiPUs_native(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) GetActorNum_FUiPUiPUs_native(((a0) == 0x100af193u ? 1u : (a0) == 0x100af1a2u ? 2u : (a0) == 0x100af1bfu ? 3u : (a0) == 0x100af1c8u ? 4u : (a0) == 0x100af1d1u ? 5u : (a0) == 0x100af1dau ? 6u : (a0) == 0x100af1e3u ? 7u : (a0) == 0x100af1ecu ? 8u : (a0) == 0x100af1f1u ? 9u : (a0) == 0x100af1fau ? 10u : (a0) == 0x100af201u ? 11u : (a0) == 0x100af204u ? 12u : (a0) == 0x100af21bu ? 13u : (a0) == 0x100af21eu ? 14u : (a0) == 0x100af224u ? 15u : (a0) == 0x100af22bu ? 16u : (a0) == 0x100af22eu ? 17u : (a0) == 0x100af245u ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

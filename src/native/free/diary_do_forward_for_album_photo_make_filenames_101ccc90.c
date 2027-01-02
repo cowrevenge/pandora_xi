@@ -5,16 +5,16 @@
 #include "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames_101c4c90.h"
 #include "diary_entry_read_101cc720.h"
 
-uintptr_t diary_do_forward_for_album_photo_make_filenames(uint32_t pnx_entry, struct o_101ccc90_1 *self, uintptr_t arg1, struct o_10001e70_v187 *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_101ccc90_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t diary_do_forward_for_album_photo_make_filenames(uint32_t pnx_entry, struct o_101ccc90_1 *self, uintptr_t arg1, struct o_10001520_v178 *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_101ccc90_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -111,7 +111,7 @@ E_101cccb4:;
     *out_edx = (uint32_t)edx;
     {
         pnx_callee_eax = (*out_eax);
-        t3 = (XI_AT(-20) diary_entry_read(0u, (struct o_101cc720_1 *)self, arg1, 0u, reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_esi), (struct o_101cc720_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t3 = (uint32_t)(XI_AT(-20) diary_entry_read(0u, (struct o_101cc720_1 *)self, arg1, 0u, reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_esi), (struct o_101cc720_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t4 = (*out_edx);
     if (t3 != 0u)
@@ -155,4 +155,4 @@ E_101cccde:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define diary_do_forward_for_album_photo_make_filenames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) diary_do_forward_for_album_photo_make_filenames(((a0) == 0x101cccaau ? 1u : (a0) == 0x101cccb4u ? 2u : (a0) == 0x101cccc6u ? 3u : (a0) == 0x101cccdeu ? 4u : 0u), (struct o_101ccc90_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10001e70_v187 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (struct o_101ccc90_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define diary_do_forward_for_album_photo_make_filenames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) diary_do_forward_for_album_photo_make_filenames(((a0) == 0x101cccaau ? 1u : (a0) == 0x101cccb4u ? 2u : (a0) == 0x101cccc6u ? 3u : (a0) == 0x101cccdeu ? 4u : 0u), (struct o_101ccc90_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (struct o_101ccc90_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

@@ -6,10 +6,10 @@ void MenuPanelsSubD_wraps_SetButtonStatus_inner_step(struct o_102306e0_0 *param_
 {
     if ((param_1->f_8 == 0) || (param_1->f_a == 0))
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

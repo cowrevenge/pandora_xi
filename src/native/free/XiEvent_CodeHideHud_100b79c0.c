@@ -59,7 +59,7 @@ void XiEvent_CodeHideHud(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t 
     }
     t13 = (*out_edx);
     CTkSpoolMsgBase_PresetEventMessageMode((struct o_10136870_0 *)t9, 1u, t12, t10);
-    g_10487fc9 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10487f58.a_4[27] + 1)) = (uint8_t)1u;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     return;
 }

@@ -15,12 +15,12 @@ void VCalibrate2_es_anmo_inner_step_c(struct o_1017a6d0_0 *arg1, uint32_t in_edx
     esi = (uintptr_t)arg1;
     edi = 0u;
 L_1017a6db:;
-    if (((struct o_1017a6d0_v2 *)esi)->f_0 != 0u)
+    if (((struct o_1017a6d0_v2 *)esi)->f_0 != 0)
     {
         eax = ((struct o_1017a6d0_v2 *)esi)->f_0;
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         *out_edx = edx;
-        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step((uint32_t)eax, out_eax, out_edx), ((struct o_1017a6d0_v9 *)(*out_eax)));
+        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step(eax, out_eax, out_edx), ((struct o_1017a6d0_v9 *)(*out_eax)));
         t2 = (uint32_t)(*out_edx);
         ((struct o_1017a6d0_v2 *)esi)->f_4 = (uintptr_t)t1;
         if (t1 == 0)

@@ -7,10 +7,10 @@ uintptr_t YkWndItemCtrlPlntSubC_update_cursor_help_shared_step(struct o_101ec2f0
     XI_ENTER
     uintptr_t reg_eax = 0u;
     uintptr_t eax;
-    struct o_100446a0_v233 *t1;
+    struct o_10005a40_v7194 *t1;
     self->f_20 = 0u;
-    self->f_1c_2 = (uint16_t)0xffffu;
-    self->f_1e_2 = (uint16_t)0xffffu;
+    self->f_1c = (uint16_t)0xffffu;
+    self->f_1e = (uint16_t)0xffffu;
     self->f_2c = (uint16_t)((uint16_t)arg_0x4);
     if (self->f_8 == 0)
     {

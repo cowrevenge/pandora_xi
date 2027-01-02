@@ -6,13 +6,13 @@ uintptr_t c_D3DXVec4Cross(struct o_100013c0_t3 *arg1, uint32_t in_df, uint32_t i
 {
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10014390_v713 l_20;
-    struct o_10014390_v713 l_1c;
-    struct o_10014390_v713 l_18;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6653 l_20;
+    struct o_10005a40_v6653 l_1c;
+    struct o_10005a40_v6653 l_18;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
     struct o_100013c0_t3 l_4;
     double d10;
     double d11;
@@ -29,7 +29,7 @@ uintptr_t c_D3DXVec4Cross(struct o_100013c0_t3 *arg1, uint32_t in_df, uint32_t i
     double d8;
     double d9;
     struct o_100013c0_t3 *edi;
-    struct o_10014390_v713 *esi;
+    struct o_10005a40_v6653 *esi;
     struct o_10026ef0_0 *t1;
     struct o_10026ef0_0 *t2;
     struct o_10026ef0_0 *t3;

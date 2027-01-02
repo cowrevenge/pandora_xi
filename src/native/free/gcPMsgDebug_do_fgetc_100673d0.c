@@ -4,14 +4,14 @@
 #include "fn_10313d30_10313d30.h"
 #include "fn_10313f6c_10313f6c.h"
 
-uint32_t gcPMsgDebug_do_fgetc(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t gcPMsgDebug_do_fgetc(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -22,16 +22,16 @@ uint32_t gcPMsgDebug_do_fgetc(uint32_t pnx_entry, void *self, uintptr_t arg1, ui
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uint32_t t17;
     uintptr_t t18;
     uint32_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t20;
     uintptr_t t21;
     uint32_t t22;
@@ -40,18 +40,18 @@ uint32_t gcPMsgDebug_do_fgetc(uint32_t pnx_entry, void *self, uintptr_t arg1, ui
     uintptr_t t25;
     uint32_t t26;
     uint32_t t27;
-    uint32_t t28;
+    uintptr_t t28;
     uint32_t t29;
     uint32_t t3;
     uintptr_t t30;
     uint32_t t31;
     uintptr_t t32;
-    uint32_t t33;
+    uintptr_t t33;
     uint32_t t34;
     uintptr_t t35;
     uint32_t t36;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
@@ -404,7 +404,7 @@ E_100673d6:;
         l_4.f_0 = in_ebx;
         t1 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
-    t2 = (uint32_t)(*out_ecx);
+    t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0x28u)
     {
@@ -425,7 +425,7 @@ E_100673d6:;
             l_4.f_0 = in_ebx;
             t4 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
         }
-        t5 = (uint32_t)(*out_ecx);
+        t5 = (*out_ecx);
         t6 = (uint32_t)(*out_edx);
         if (((uint8_t)t4) != ((uint8_t)ebx))
         {
@@ -463,9 +463,9 @@ E_100673d6:;
         {
             l_8.f_0 = in_esi;
             l_4.f_0 = in_ebx;
-            t10 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+            t10 = (uint32_t)(XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
         }
-        t11 = (uint32_t)(*out_ecx);
+        t11 = (*out_ecx);
         t12 = (uint32_t)(*out_edx);
         if (((uint8_t)t10) == 0x23u)
         {
@@ -534,7 +534,7 @@ E_1006742e:;
         l_4.f_0 = in_ebx;
         t15 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
-    t16 = (uint32_t)(*out_ecx);
+    t16 = (*out_ecx);
     t17 = (uint32_t)(*out_edx);
     if (((uint8_t)t15) == 0xau)
     {
@@ -635,9 +635,9 @@ E_100674ad:;
     {
         l_8.f_0 = in_esi;
         l_4.f_0 = in_ebx;
-        t27 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        t27 = (uint32_t)(XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
-    t28 = (uint32_t)(*out_ecx);
+    t28 = (*out_ecx);
     t29 = (uint32_t)(*out_edx);
     eax = t27;
     ecx = t28;
@@ -686,7 +686,7 @@ E_100674de:;
         l_4.f_0 = in_ebx;
         t32 = (XI_AT(-16) fn_10313f6c((struct o_10313f6c_0 *)arg1, reg_edi, edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
-    t33 = (uint32_t)(*out_ecx);
+    t33 = (*out_ecx);
     t34 = (uint32_t)(*out_edx);
     if (((uint8_t)t32) == 0x20u)
     {
@@ -742,4 +742,4 @@ E_10067524:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDebug_do_fgetc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) gcPMsgDebug_do_fgetc(((a0) == 0x100673d6u ? 1u : (a0) == 0x100673e6u ? 2u : (a0) == 0x100673eeu ? 3u : (a0) == 0x100673f3u ? 4u : (a0) == 0x10067400u ? 5u : (a0) == 0x1006740du ? 6u : (a0) == 0x1006741du ? 7u : (a0) == 0x1006742eu ? 8u : (a0) == 0x1006743eu ? 9u : (a0) == 0x10067443u ? 10u : (a0) == 0x10067448u ? 11u : (a0) == 0x10067456u ? 12u : (a0) == 0x1006745fu ? 13u : (a0) == 0x10067468u ? 14u : (a0) == 0x10067475u ? 15u : (a0) == 0x1006747cu ? 16u : (a0) == 0x10067480u ? 17u : (a0) == 0x1006748du ? 18u : (a0) == 0x10067491u ? 19u : (a0) == 0x1006749eu ? 20u : (a0) == 0x100674adu ? 21u : (a0) == 0x100674bau ? 22u : (a0) == 0x100674cbu ? 23u : (a0) == 0x100674d0u ? 24u : (a0) == 0x100674d5u ? 25u : (a0) == 0x100674deu ? 26u : (a0) == 0x100674ebu ? 27u : (a0) == 0x100674efu ? 28u : (a0) == 0x100674f3u ? 29u : (a0) == 0x10067505u ? 30u : (a0) == 0x10067519u ? 31u : (a0) == 0x1006751eu ? 32u : (a0) == 0x10067524u ? 33u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define gcPMsgDebug_do_fgetc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) gcPMsgDebug_do_fgetc(((a0) == 0x100673d6u ? 1u : (a0) == 0x100673e6u ? 2u : (a0) == 0x100673eeu ? 3u : (a0) == 0x100673f3u ? 4u : (a0) == 0x10067400u ? 5u : (a0) == 0x1006740du ? 6u : (a0) == 0x1006741du ? 7u : (a0) == 0x1006742eu ? 8u : (a0) == 0x1006743eu ? 9u : (a0) == 0x10067443u ? 10u : (a0) == 0x10067448u ? 11u : (a0) == 0x10067456u ? 12u : (a0) == 0x1006745fu ? 13u : (a0) == 0x10067468u ? 14u : (a0) == 0x10067475u ? 15u : (a0) == 0x1006747cu ? 16u : (a0) == 0x10067480u ? 17u : (a0) == 0x1006748du ? 18u : (a0) == 0x10067491u ? 19u : (a0) == 0x1006749eu ? 20u : (a0) == 0x100674adu ? 21u : (a0) == 0x100674bau ? 22u : (a0) == 0x100674cbu ? 23u : (a0) == 0x100674d0u ? 24u : (a0) == 0x100674d5u ? 25u : (a0) == 0x100674deu ? 26u : (a0) == 0x100674ebu ? 27u : (a0) == 0x100674efu ? 28u : (a0) == 0x100674f3u ? 29u : (a0) == 0x10067505u ? 30u : (a0) == 0x10067519u ? 31u : (a0) == 0x1006751eu ? 32u : (a0) == 0x10067524u ? 33u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

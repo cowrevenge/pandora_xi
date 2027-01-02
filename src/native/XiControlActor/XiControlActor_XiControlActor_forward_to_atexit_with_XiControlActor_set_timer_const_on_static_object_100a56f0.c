@@ -8,7 +8,7 @@ void XiControlActor_XiControlActor_forward_to_atexit_with_XiControlActor_set_tim
 {
     XI_ENTER
     *out_eax = (XiControlActor_XiControlActor_construct_static_XiControlActor_compute((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) XiControlActor_fn_100a5710((*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) XiControlActor_fn_100a5710((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

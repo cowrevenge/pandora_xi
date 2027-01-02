@@ -13,7 +13,7 @@ uintptr_t XiActor_fn_100852d0(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    uintptr_t t1;
+    struct o_100817f0_v154 *t1;
     uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)
@@ -45,10 +45,10 @@ E_100852d0:;
     esi = (uintptr_t)g_1047d578;
 L_100852db:;
 E_100852db:;
-    *out_eax = ((struct o_100852d0_v8 *)esi)->f_0;
+    *out_eax = (uintptr_t)((struct o_100852d0_v8 *)esi)->f_0;
     *out_edx = edx;
     t1 = ((struct o_100852d0_v8 *)esi)->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_100817f0_v154 *)t1)->f_180, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_180, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
     t3 = (*out_edx);
     if (((struct o_100852d0_v8 *)esi)->f_54 != 0)
     {

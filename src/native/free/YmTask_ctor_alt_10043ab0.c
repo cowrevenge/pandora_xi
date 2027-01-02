@@ -21,7 +21,7 @@ void YmTask_ctor_alt(struct o_10043ab0_0 *self, uintptr_t in_edx, uintptr_t *out
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    self->f_0 = (struct o_100013c0_v172 *)c_1032af60;
+    self->f_0 = (struct o_10037730_v6 *)c_1032af60;
     self->f_34 = (uintptr_t)c_1032af44;
     *out_edx = in_edx;
     t1 = (XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx));
@@ -37,7 +37,7 @@ void YmTask_ctor_alt(struct o_10043ab0_0 *self, uintptr_t in_edx, uintptr_t *out
         t3 = ((struct o_10043ab0_t3 *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
         t4 = self->f_7c;
         *out_edx = t4;
-        t5 = (XI_AT(-20) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)t3, t4, (struct o_1001e6d0_1 *)(&self->p_8c), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu));
+        t5 = (XI_AT(-20) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)t3, t4, (struct o_1004e360_1 *)(&self->a_80[3]), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

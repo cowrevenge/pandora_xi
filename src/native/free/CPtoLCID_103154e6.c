@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CPtoLCID_103154e6.h"
 
-void CPtoLCID(uint32_t param_1, uintptr_t *out_eax)
+void CPtoLCID(uintptr_t param_1, uintptr_t *out_eax)
 {
     if (param_1 == 0x3a4)
     {
@@ -29,4 +29,4 @@ void CPtoLCID(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CPtoLCID(a0, a1) CPtoLCID((a0), (uintptr_t *)(uintptr_t)(a1))
+#define CPtoLCID(a0, a1) CPtoLCID((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

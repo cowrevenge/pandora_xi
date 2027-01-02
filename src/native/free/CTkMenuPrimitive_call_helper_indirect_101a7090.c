@@ -21,7 +21,7 @@ uintptr_t CTkMenuPrimitive_call_helper_indirect(uint32_t pnx_entry, struct o_100
     *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
     t1 = *arg3;
-    t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)0x11u, (uintptr_t)0u);
+    t2 = XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)0x11u, (uintptr_t)0u);
     t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;

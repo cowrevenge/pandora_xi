@@ -25,19 +25,19 @@ void XiPowerThreadResume(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
     *out_eax = (uintptr_t)g_10578158;
     *out_edx = in_edx;
     t1 = g_10578158;
-    t2 = (XI_AT(-4) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)t1->f_64044, (*out_eax), reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = (uint32_t)(XI_AT(-4) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)t1->f_64044, (*out_eax), reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t4 = (XI_AT(-4) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)g_1057815c->f_64044, (*out_eax), reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
+    t4 = (XI_AT(-4) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)((struct o_10127c00_v518 *)g_1057815c)->f_64044, (*out_eax), reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -46,14 +46,14 @@ void XiPowerThreadResume(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
         pnx_callee_eax = eax;
         t6 = ((XI_AT(-4) TextInputFiles_ResetConfigReturn1((struct o_10195220_0 *)g_106626cc, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     }
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
     *out_eax = eax;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     {
         *out_ecx = g_106626cc;
-        t8 = ((XI_AT(-4) FsConfig_fn_101953c0(0u, 0u, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t8 = ((XI_AT(-4) FsConfig_fn_101953c0(0u, 0u, reg_ebx, reg_edi, (uint32_t)reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t9 = (*out_edx);
     eax = t8;

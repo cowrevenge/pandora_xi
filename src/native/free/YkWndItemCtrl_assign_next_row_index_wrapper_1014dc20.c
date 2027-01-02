@@ -46,14 +46,14 @@ uintptr_t YkWndItemCtrl_assign_next_row_index_wrapper(uint32_t arg1, uint32_t ar
                     else
                     {
                         eax = (uintptr_t)g_10578450;
-                        if (((struct o_100964f0_v81 *)eax)->a_0[0].f_8 == 0)
+                        if (((struct o_100964f0_v81 *)eax)->a_0[0].f_8_4 == 0)
                         {
-                            eax = ((struct o_100964f0_v81 *)eax)->a_0[0].f_8;
+                            eax = ((struct o_100964f0_v81 *)eax)->a_0[0].f_8_4;
                             edx = in_edx;
                         }
                         else
                         {
-                            eax = ((struct o_100964f0_v81 *)eax)->a_0[0].f_8;
+                            eax = ((struct o_100964f0_v81 *)eax)->a_0[0].f_8_4;
                             *out_eax = eax;
                             t1 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), eax, 0u, in_edx, out_edx);
                             t2 = (*out_edx);

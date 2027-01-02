@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiControlActor_Approach_100aa380.h"
 
-void XiControlActor_Approach(struct o_100aa380_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void XiControlActor_Approach(struct o_100aa380_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4)
 {
     param_1->f_110 = param_2;
     param_1->f_108 = param_3;
@@ -13,4 +13,4 @@ void XiControlActor_Approach(struct o_100aa380_0 *param_1, uint32_t param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_Approach(a0, a1, a2, a3) XiControlActor_Approach((struct o_100aa380_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define XiControlActor_Approach(a0, a1, a2, a3) XiControlActor_Approach((struct o_100aa380_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

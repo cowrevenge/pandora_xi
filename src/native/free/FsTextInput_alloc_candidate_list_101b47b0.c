@@ -10,15 +10,15 @@ void FsTextInput_alloc_candidate_list(uint32_t pnx_entry, struct o_101b47b0_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10010020_4 l_8;
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -32,7 +32,7 @@ void FsTextInput_alloc_candidate_list(uint32_t pnx_entry, struct o_101b47b0_1 *s
     uintptr_t t2;
     uintptr_t t3;
     struct o_101b47b0_15 *t4;
-    uintptr_t t5;
+    uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
     switch (pnx_entry)
@@ -198,7 +198,7 @@ E_101b47d8:;
         *out_edx = edx;
         t4 = ((struct o_101b47b0_15 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(t3), &pnx_callee_eax, out_ecx, out_edx)));
     }
-    t5 = (*out_edx);
+    t5 = (uint32_t)(*out_edx);
     if (t4 == 0)
     {
         eax = (uintptr_t)t4;
@@ -227,8 +227,8 @@ E_101b47d8:;
         L_101b4807:;
         E_101b4807:;
             *out_eax = eax;
-            *out_edx = edx;
-            t6 = FsCandidateItem_ctor((struct o_101b45e0_0 *)edx);
+            *out_edx = (uintptr_t)((struct o_101b4710_v2 *)edx);
+            t6 = FsCandidateItem_ctor((struct o_101b45e0_0 *)((struct o_101b4710_v2 *)edx));
             t7 = (*out_edx);
             if (ebp != 1u)
             {
@@ -248,7 +248,7 @@ E_101b4819:;
     {
         l_10.f_0 = (uintptr_t)(&g_1037c72c);
         l_c.f_0 = in_ebx;
-        (XI_AT(-28) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_21d8), arg2, in_df, (*out_eax), (*out_edi), (*out_edx), (*out_esi), (struct o_10001e70_v187 *)(*out_edi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-28) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->a_21d8[0]), arg2, in_df, (*out_eax), (*out_edi), (*out_edx), (*out_esi), (struct x_XiDateTime *)(*out_edi), out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     self->f_21dc = arg2;
     *out_ebx = in_ebx;

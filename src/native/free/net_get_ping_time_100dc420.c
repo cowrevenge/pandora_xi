@@ -4,7 +4,7 @@
 
 uintptr_t net_get_ping_time(void)
 {
-    return ((struct o_n18094 *)g_104ae8ac)->f_1afc0;
+    return ((struct o_n22085 *)g_104ae8ac)->f_1afc0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

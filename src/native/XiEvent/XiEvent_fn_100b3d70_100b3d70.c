@@ -10,34 +10,34 @@ uint32_t XiEvent_fn_100b3d70(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t *t1;
-    t1 = ((uintptr_t *)SearchUniqueID(arg1, (*out_edx), out_edx));
+    struct o_100b39a0_v79 *t1;
+    t1 = ((struct o_100b39a0_v79 *)SearchUniqueID(arg1, (*out_edx), out_edx));
     if (t1 == 0)
     {
         eax = (uintptr_t)t1;
         goto L_100b3db1;
     }
     eax = (uintptr_t)t1;
-    if (g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))] == 0)
+    if (g_10480af0.a_0[(int32_t)((uint32_t)((struct o_100b39a0_v79 *)eax)->a_0[0].f_0_4)] == 0)
     {
-        eax = g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))];
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)((struct o_100b39a0_v79 *)eax)->a_0[0].f_0_4)];
         goto L_100b3db1;
     }
-    ecx = *((uintptr_t *)eax);
-    eax = g_10480af0.a_0[(int32_t)((uint32_t)(*((uintptr_t *)eax)))];
-    if (!(((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 7u) & 1u))
+    ecx = ((struct o_100b39a0_v79 *)eax)->a_0[0].f_0_4;
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)((struct o_100b39a0_v79 *)eax)->a_0[0].f_0_4)];
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 7u) & 1u))
     {
         goto L_100b3db1;
     }
-    edx = (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 7u;
-    if (((int8_t)((struct o_10077cf0_v12 *)eax)->f_120_1) >= 0)
+    edx = (uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 7u;
+    if (((int8_t)((struct o_10077950_v12 *)eax)->f_120_1) >= 0)
     {
         goto L_100b3db1;
     }
     *out_edx = edx;
     {
         pnx_callee_eax = eax;
-        return (XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id((struct o_100b3820_0 *)((struct o_10077cf0_v12 *)eax)->f_d4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        return (XiEvent_XiEvent_store_members_for_event_find_actor_by_unique_id((struct o_100b3820_0 *)((struct o_10077950_v12 *)eax)->f_d4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
 L_100b3db1:;
     return 0xffffffffu;

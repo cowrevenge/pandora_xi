@@ -7,13 +7,13 @@ uint32_t send_0x11A_wrapper(uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
     t1 = send_0x11A(((void *)(*out_ecx)), in_edx, &pnx_callee_eax, out_ecx, out_edx);
-    t2 = (*out_edx);
+    t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
         eax = t1;

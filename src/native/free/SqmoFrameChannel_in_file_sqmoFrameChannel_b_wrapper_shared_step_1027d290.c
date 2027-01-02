@@ -1,40 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027d290.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027d290 */
+#define XI_TYPED
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step_1027d290.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t *out_eax)
+void SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(struct o_1027d290_0 *param_1, struct o_1027d1f0_v10 **param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *param_5, uintptr_t *out_eax)
 {
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar2 = 0;
-      if (0 < param_4) {
-        do {
-          if ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar2 + param_3)) == '\0') {
-            iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_5 + iVar2 * 4));
-            if (iVar1 == 1) {
-              xi_st32(XI_PTR(unsigned char *, param_1 + iVar2 * 4), (uint32_t)(0));
-              xi_st32(XI_PTR(unsigned char *, param_1 + (iVar2 + 1) * 4), (uint32_t)(0));
-              xi_st32(XI_PTR(unsigned char *, param_1 + (iVar2 + 2) * 4), (uint32_t)(0));
-              iVar2 = iVar2 + 3;
+    uintptr_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    struct o_1027d1f0_v10 *t2;
+    if (((int32_t)param_4) > 0)
+    {
+        eax = 0u;
+    L_1027d2ae:;
+        t1 = *(uint8_t *)(param_3 + eax);
+        if (((uint8_t)t1) == 0u)
+        {
+            if (param_5[(int32_t)((uint32_t)eax)] == 1u)
+            {
+                goto L_1027d2ce;
             }
-            else if (iVar1 != 2) {
-              xi_st32(XI_PTR(unsigned char *, param_1 + iVar2 * 4), (uint32_t)(0));
-              goto L_1027d2ed;
+            edx = (uint32_t)(param_5[(int32_t)((uint32_t)eax)] - 1u);
+            if (edx == 1u)
+            {
+                goto L_1027d2e6;
             }
-            xi_st32(XI_PTR(unsigned char *, param_1 + iVar2 * 4), (uint32_t)(0x3f800000));
-          }
-          else {
-            xi_st32(XI_PTR(unsigned char *, param_1 + iVar2 * 4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2 + iVar2 * 4))));
-          }
-    L_1027d2ed:
-          iVar2 = iVar2 + 1;
-        } while (iVar2 < param_4);
-      }
-      return;
-/* COW_LIFTED END */
+            param_1->a_0[(int32_t)((uint32_t)eax)] = 0;
+        }
+        else
+        {
+            t2 = param_2[(int32_t)((uint32_t)eax)];
+            param_1->a_0[(int32_t)((uint32_t)eax)] = t2;
+        }
+    L_1027d2ed:;
+        if (((int32_t)((uint32_t)eax + 1u)) < ((int32_t)param_4))
+        {
+            eax = (uint32_t)eax + 1u;
+            goto L_1027d2ae;
+        }
+    }
+    return;
+L_1027d2ce:;
+    param_1->a_0[(int32_t)((uint32_t)eax)] = 0;
+    param_1->a_4[(int32_t)((uint32_t)eax)] = 0u;
+    param_1->a_8[(int32_t)((uint32_t)eax)] = 0u;
+    eax = (uint32_t)eax + 3u;
+L_1027d2e6:;
+    param_1->a_0[(int32_t)((uint32_t)eax)] = (struct o_1027d1f0_v10 *)(uintptr_t)0x3f800000u;
+    goto L_1027d2ed;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(a0, a1, a2, a3, a4, a5) SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step((struct o_1027d290_0 *)(uintptr_t)(a0), (struct o_1027d1f0_v10 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

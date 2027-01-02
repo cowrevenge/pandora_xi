@@ -1,44 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f43f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f43f0 */
+#define XI_TYPED
 #include "MogLayout1Menu_ctor_101f43f0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t MogLayout1Menu_ctor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t MogLayout1Menu_ctor(struct o_101f43f0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    struct o_101f43f0_t3 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_101f43f0_t3 *t3;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (uint32_t)(uintptr_t)((NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), 0u));
+    *out_eax = (uint32_t)((uint32_t)(NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->a_0[0].f_4_4)), 0u));
     t1 = (*out_ecx);
     t2 = (*out_edx);
-    xi_st16(self + (14), (uint16_t)(0xffffu));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st8(self + (12), (uint8_t)(1u));
-    xi_st32(self + (0), (uint32_t)(0x1033a6d0u));
-    if ((XI_GLOBAL(uint32_t, 0x10663790u)) != 0u) goto L_101f4449;
+    self->a_0[0].f_e_2 = (uint16_t)0xffffu;
+    self->a_0[0].f_8_4 = 0u;
+    self->a_0[0].f_c_1 = (uint8_t)1u;
+    self->a_0[0].f_0_4 = (uintptr_t)c_1033a6d0;
+    if (g_10663790 != 0)
+    {
+        goto L_101f4449;
+    }
     ecx = t1;
     edx = t2;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = Allocator_Generic(0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    if (t3 == 0u) goto L_101f443f;
+    t3 = ((struct o_101f43f0_t3 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), out_eax, out_ecx, out_edx)));
+    if (t3 == 0)
+    {
+        goto L_101f443f;
+    }
     eax = t3;
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x1033a668u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(1u));
-    XI_GLOBAL(uint32_t, 0x10663790u) = (uint32_t)(eax);
-;
-    return (uint32_t)(uintptr_t)(self);
-L_101f443f: ;
-    XI_GLOBAL(uint32_t, 0x10663790u) = (uint32_t)(0u);
-;
-L_101f4449: ;
-    return (uint32_t)(uintptr_t)(self);
-    return eax;
+    eax->f_0 = (struct o_100412b0_v748 *)c_1033a668;
+    eax->f_4 = 1u;
+    g_10663790 = (uintptr_t)eax;
+    return (uintptr_t)self;
+L_101f443f:;
+    g_10663790 = 0u;
+L_101f4449:;
+    return (uintptr_t)self;
+    return (uintptr_t)((uintptr_t)(eax));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout1Menu_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) MogLayout1Menu_ctor((struct o_101f43f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -19,8 +19,8 @@ uintptr_t YkMyroom_set_moogle_flag(uint32_t arg1, uintptr_t in_edx, uintptr_t *o
     {
         eax = (uint32_t)((int16_t)t1);
         edx = t2;
-        t3 = ((arg1 & 1u) << 0xfu) ^ (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 & 0xffff00ffu) | ((((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 >> 8u) & 0x7fu) << 8u));
-        ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 = t3;
+        t3 = ((arg1 & 1u) << 0xfu) ^ (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 & 0xffff00ffu) | ((((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 >> 8u) & 0x7fu) << 8u));
+        ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)eax])->f_120_4 = t3;
     }
     return reg_eax;
 }

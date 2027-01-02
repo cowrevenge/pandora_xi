@@ -22,14 +22,14 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    *out_eax = (uintptr_t)(&self->a_0[3].f_4);
-    *out_ecx = (uintptr_t)(&self->a_c4[0]);
+    *out_eax = (uintptr_t)(&self->a_0[13]);
+    *out_ecx = (uintptr_t)(&self->p_c4);
     *out_edx = in_edx;
-    t1 = fn_10026e90((struct o_10026e90_0 *)(&self->a_c4[0]), (struct o_10026e90_1 *)(&self->a_0[3].f_4), out_edx);
+    t1 = fn_10026e90((struct o_10026e90_0 *)(&self->p_c4), (struct o_10026e90_1 *)(&self->a_0[13]), out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = fn_10026e90((struct o_10026e90_0 *)(&self->a_44_16[0]), (struct o_10026e90_1 *)(&self->a_44_16[0]), out_edx);
-    d5 = (double)self->a_44_16[0].f_0;
+    t4 = fn_10026e90((struct o_10026e90_0 *)(&self->f_44), (struct o_10026e90_1 *)(&self->f_44), out_edx);
+    d5 = (double)self->f_44;
     if ((xi_fsw(d5, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
         eax = xi_fsw(d5, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
@@ -37,10 +37,10 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = xi_fsw(d5, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
-        d6 = xi_fr(pnx_fcw, ((double)self->a_44_16[0].f_0) - ((double)g_10329d2c));
-        self->a_44_16[0].f_0 = (float)((float)d6);
+        d6 = xi_fr(pnx_fcw, ((double)self->f_44) - ((double)g_10329d2c));
+        self->f_44 = (float)((float)d6);
     }
-    d7 = (double)self->a_44_16[0].f_0;
+    d7 = (double)self->f_44;
     if (!(d7 < ((double)g_10329d28)))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx));
@@ -48,10 +48,10 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d7, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx));
-        d8 = xi_fr(pnx_fcw, ((double)self->a_44_16[0].f_0) + ((double)g_10329d2c));
-        self->a_44_16[0].f_0 = (float)((float)d8);
+        d8 = xi_fr(pnx_fcw, ((double)self->f_44) + ((double)g_10329d2c));
+        self->f_44 = (float)((float)d8);
     }
-    d9 = (double)self->f_48_4;
+    d9 = (double)self->f_48;
     if ((xi_fsw(d9, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
         eax = xi_fsw(d9, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
@@ -59,10 +59,10 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = xi_fsw(d9, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
-        d10 = xi_fr(pnx_fcw, ((double)self->f_48_4) - ((double)g_10329d2c));
-        self->f_48_4 = (float)((float)d10);
+        d10 = xi_fr(pnx_fcw, ((double)self->f_48) - ((double)g_10329d2c));
+        self->f_48 = (float)((float)d10);
     }
-    d11 = (double)self->f_48_4;
+    d11 = (double)self->f_48;
     if (!(d11 < ((double)g_10329d28)))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx));
@@ -70,10 +70,10 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx));
-        d12 = xi_fr(pnx_fcw, ((double)self->f_48_4) + ((double)g_10329d2c));
-        self->f_48_4 = (float)((float)d12);
+        d12 = xi_fr(pnx_fcw, ((double)self->f_48) + ((double)g_10329d2c));
+        self->f_48 = (float)((float)d12);
     }
-    d13 = (double)self->f_4c_4;
+    d13 = (double)self->f_4c;
     if ((xi_fsw(d13, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
         eax = xi_fsw(d13, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
@@ -81,10 +81,10 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = xi_fsw(d13, (double)g_10329d30, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
-        d14 = xi_fr(pnx_fcw, ((double)self->f_4c_4) - ((double)g_10329d2c));
-        self->f_4c_4 = (float)((float)d14);
+        d14 = xi_fr(pnx_fcw, ((double)self->f_4c) - ((double)g_10329d2c));
+        self->f_4c = (float)((float)d14);
     }
-    d15 = (double)self->f_4c_4;
+    d15 = (double)self->f_4c;
     if (!(d15 < ((double)g_10329d28)))
     {
         eax = ((eax & 0xffff0000u) | ((uint16_t)xi_fsw(d15, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx))) & 0xffffff00u;
@@ -92,8 +92,8 @@ uint32_t CXiAtelActor_CopyAndWrapAngles(struct o_10086e90_0 *self, uintptr_t in_
     else
     {
         eax = ((eax & 0xffff0000u) | ((uint16_t)xi_fsw(d15, (double)g_10329d28, (*pnx_top), 0u, (uint32_t)in_fswx))) & 0xffffff00u;
-        d16 = xi_fr(pnx_fcw, ((double)self->f_4c_4) + ((double)g_10329d2c));
-        self->f_4c_4 = (float)((float)d16);
+        d16 = xi_fr(pnx_fcw, ((double)self->f_4c) + ((double)g_10329d2c));
+        self->f_4c = (float)((float)d16);
     }
     return eax;
 }

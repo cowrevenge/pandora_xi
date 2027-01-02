@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a00f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a00f0 */
+#define XI_TYPED
 #include "recv_0x05C_pendingnum_100a00f0.h"
 
-uint32_t recv_0x05C_pendingnum(uint32_t arg3, uint32_t *out_edx)
+uint32_t recv_0x05C_pendingnum(uint32_t arg3, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-
-    eax = 0x10488800u;
+    eax = (uintptr_t)(&g_10488800);
     ecx = arg3 + 4u;
-L_100a00fc: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, ecx));
-    xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(t1));
-    if ((int32_t)(eax + 4u) < (int32_t)0x10488820u)
+L_100a00fc:;
+    t1 = *((uint32_t *)ecx);
+    *((uint32_t *)eax) = t1;
+    if ((uintptr_t)(((uint32_t *)eax) + (1)) < (uintptr_t)(&g_10488820))
     {
-        eax = eax + 4u;
-        ecx = ecx + 4u;
+        eax = (uintptr_t)(((uint32_t *)eax) + (1));
+        ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
         goto L_100a00fc;
     }
-    eax = eax + 4u;
+    eax = (uintptr_t)(((uint32_t *)eax) + (1));
     edx = t1;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x05C_pendingnum(a0, a1) recv_0x05C_pendingnum((a0), (uintptr_t *)(uintptr_t)(a1))

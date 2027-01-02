@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102be224 */
 #define XI_TYPED
 #include "png_set_crc_action_native_102be224.h"
-
-/* not converted yet: png_warning */
-#ifdef XI_JUDGE32
 #include "png_warning_102bca0a.h"
-#ifdef XI_STACK
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
-#endif
+
 uintptr_t png_set_crc_action_native(uint32_t pnx_entry, struct o_102be224_1 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -212,7 +201,7 @@ E_102be242:;
 L_102be250:;
 E_102be250:;
     *out_edx = in_edx;
-    png_warning(-16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_103c7f78), reg_eax, (*out_esi), (*out_esi), &reg_ecx, out_edx, &pnx_callee_esi);
+    (XI_AT(-16) png_warning(0u, (uintptr_t)arg1, (struct o_102bc97e_v108 *)(&g_103c7f78), reg_eax, (*out_esi), (*out_esi), &reg_ecx, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     edx = t3;
 E_102be25b:;
@@ -242,7 +231,6 @@ E_102be289:;
     return 0u;
 }
 
-#undef png_warning
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

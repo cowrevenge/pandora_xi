@@ -1,26 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3ed0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3ed0 */
+#define XI_TYPED
 #include "gmtell_close_window_100a3ed0.h"
 #include "CTkMenuMng_DestroyGMTellWindow_1015eb70.h"
 
-void gmtell_close_window(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void gmtell_close_window(uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t reg_ecx = 0u;
-    uint32_t in0_ebx = (*out_ebx);
-    uint32_t in_ebx = in0_ebx;
-    uint32_t eax;
-    uint32_t t1;
-
-    if ((XI_GLOBAL(uint32_t, 0x10487f14u)) != 0u)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10005a40_v6732 l_8;
+#endif
+    uintptr_t reg_ecx = 0u;
+    uintptr_t in0_ebx = (*out_ebx);
+    uintptr_t in_ebx = in0_ebx;
+    uintptr_t eax;
+    uintptr_t t1;
+    if (g_10487f14 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10487f14u));
-        { xi_st32(pnx_sp0 + (-8), (uint32_t)(eax)); reg_ecx = 0x10621838u; CTkMenuMng_DestroyGMTellWindow((pnx_sp0_src - 0xcu), &reg_ecx); }
-        t1 = (XI_GLOBAL(uint32_t, 0x10487f10u));
-        XI_GLOBAL(uint32_t, 0x10487f14u) = (uint32_t)(0u);
-        xi_st8(XI_PTR(unsigned char *, 0x10485bb4u + t1 * 0x140u), (uint8_t)(0u));
+        eax = g_10487f14;
+        {
+            l_8.f_0 = eax;
+            reg_ecx = (uintptr_t)(&g_10621838);
+            (XI_AT(-12) CTkMenuMng_DestroyGMTellWindow(&reg_ecx));
+        }
+        t1 = g_10487f10;
+        g_10487f14 = 0u;
+        ((struct o_10485bb4 *)&g_10485a78.p_13c)->a_0[(int32_t)((uint32_t)t1)].f_0 = (uint8_t)0u;
     }
-    XI_GLOBAL(uint32_t, 0x10487f0cu) = (uint32_t)(0u);
+    g_10487f0c = 0u;
     *out_ebx = in_ebx;
     return;
 }
+
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gmtell_close_window(a0, a1, a2, a3) (XI_SP(a0) gmtell_close_window((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

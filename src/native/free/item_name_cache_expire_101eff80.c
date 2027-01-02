@@ -3,7 +3,7 @@
 #include "item_name_cache_expire_101eff80.h"
 #include "cow_net_clock_seconds_100dc080.h"
 
-void item_name_cache_expire(uint32_t param_1, uintptr_t in_eax, struct x_menu_lnowin *in_ecx, uintptr_t in_edx)
+void item_name_cache_expire(uint32_t param_1, uintptr_t in_eax, struct o_10003640_1 *in_ecx, uintptr_t in_edx)
 {
     uintptr_t reg_eax = in_eax;
     uintptr_t reg_ecx = (uintptr_t)in_ecx;
@@ -56,4 +56,4 @@ L_101eff89:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_name_cache_expire(a0, a1, a2, a3) item_name_cache_expire((a0), (uintptr_t)(uintptr_t)(a1), (struct x_menu_lnowin *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))
+#define item_name_cache_expire(a0, a1, a2, a3) item_name_cache_expire((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003640_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

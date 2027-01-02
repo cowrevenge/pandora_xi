@@ -4,10 +4,10 @@
 
 uintptr_t FsPhraseConstructor_fn_101acf40(struct o_101acf40_0 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-    self->f_0_1 = (uint8_t)((uint8_t)arg1);
-    self->f_1_1 = (uint8_t)((uint8_t)arg2);
-    self->f_2_1 = (uint8_t)((uint8_t)arg3);
-    self->f_3_1 = (uint8_t)((uint8_t)arg4);
+    self->a_0[0].f_0_1 = (uint8_t)((uint8_t)arg1);
+    self->a_0[0].f_1_1 = (uint8_t)((uint8_t)arg2);
+    self->a_0[0].f_2_1 = (uint8_t)((uint8_t)arg3);
+    self->a_0[0].f_3_1 = (uint8_t)((uint8_t)arg4);
     return (uintptr_t)self;
 }
 

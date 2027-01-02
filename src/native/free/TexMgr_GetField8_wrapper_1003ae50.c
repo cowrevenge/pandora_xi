@@ -9,11 +9,11 @@ uintptr_t TexMgr_GetField8_wrapper(void *self, uint32_t arg1, uint32_t in_edx, u
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_n17853 **t1;
+    struct o_n21875 **t1;
     uint32_t t2;
     *out_edx = in_edx;
     TexMgr_GetField8((uintptr_t)self, &pnx_callee_eax);
-    t1 = ((struct o_n17853 **)pnx_callee_eax);
+    t1 = ((struct o_n21875 **)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     if ((*t1) == 0)
     {
@@ -39,7 +39,7 @@ L_1003ae6e:;
     return 0u;
 L_1003ae73:;
     *out_edx = arg1;
-    return ((struct o_10002780_0 *)eax)->f_0;
+    return *((uintptr_t *)eax);
     return eax;
 }
 

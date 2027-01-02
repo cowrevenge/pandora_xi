@@ -34,8 +34,8 @@ uintptr_t FreeMediaType(void *self, struct o_1026a710_1 *arg1, uintptr_t in_edx,
     else
     {
         eax = (uintptr_t)arg1->f_3c;
-        reg_eax = (uintptr_t)((struct o_n18695 **)eax);
-        t3 = XI_CALL_AT(-4, (uintptr_t)(*((struct o_n18695 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_n18695 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_n18695 **)eax));
+        reg_eax = (uintptr_t)((struct o_10269710_v334 **)eax);
+        t3 = XI_CALL_AT(-4, (uintptr_t)(*((struct o_10269710_v334 **)eax))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_10269710_v334 **)eax)), (uintptr_t)0u, 1u, (uintptr_t)((struct o_10269710_v334 **)eax));
         eax = t3;
         arg1->f_3c = 0;
     }

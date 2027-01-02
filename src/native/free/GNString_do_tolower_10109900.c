@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GNString_do_tolower_10109900.h"
 
-uint32_t GNString_do_tolower(uint32_t pnx_entry, uintptr_t self, struct o_10109790_2 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, struct o_10004f10_18 *machine_ebx, struct o_100c2d00_1 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t GNString_do_tolower(uint32_t pnx_entry, uintptr_t self, struct o_10109790_2 *arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, struct o_10004f10_18 *machine_ebx, struct o_10005a40_v6162 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -487,15 +487,15 @@ uint32_t GNString_do_tolower(uint32_t pnx_entry, uintptr_t self, struct o_101097
         default:
             break;
     }
-    if (((struct o_10109900_1 *)self)->f_4 == 0)
+    if (((struct o_10109790_1 *)self)->f_4 == 0)
     {
-        eax = ((struct o_10109900_1 *)self)->f_4;
+        eax = ((struct o_10109790_1 *)self)->f_4;
     E_10109911:;
         ebx = 0u;
     }
     else
     {
-        eax = ((struct o_10109900_1 *)self)->f_4;
+        eax = ((struct o_10109790_1 *)self)->f_4;
     E_1010990c:;
         ebx = (uintptr_t)((struct o_10109600_v198 *)eax)->f_4;
     }
@@ -587,9 +587,9 @@ E_1010996f:;
     if (((int8_t)(*((uint8_t *)ebx))) < 0)
     {
     E_10109974:;
-        if (((struct o_1003e640_0 *)ebx)->f_1 == 0u)
+        if (((struct o_1005e290_0 *)ebx)->f_1 == 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003e640_0 *)ebx)->f_1;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e290_0 *)ebx)->f_1;
         }
         else
         {
@@ -611,19 +611,19 @@ E_10109991:;
         goto L_10109965;
     }
 E_10109995:;
-    if (((struct o_1003e640_0 *)esi)->f_1 == 0u)
+    if (((struct o_1005e290_0 *)esi)->f_1 == 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
         goto L_1010996f;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
 E_1010999c:;
-    if (((struct o_1005e2a0_0 *)edi)->f_2 == 0u)
+    if (((struct o_1003ebf0_v275 *)edi)->f_2 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)edi)->f_2;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)edi)->f_2;
         goto L_1010996f;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)edi)->f_2;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)edi)->f_2;
 E_101099a3:;
     if (((uint8_t)ecx) != ((uint8_t)eax))
     {
@@ -667,4 +667,4 @@ E_101099bf:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_do_tolower(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) GNString_do_tolower(((a0) == 0x1010990cu ? 1u : (a0) == 0x10109911u ? 2u : (a0) == 0x10109913u ? 3u : (a0) == 0x1010991bu ? 4u : (a0) == 0x10109925u ? 5u : (a0) == 0x1010992fu ? 6u : (a0) == 0x10109935u ? 7u : (a0) == 0x1010993bu ? 8u : (a0) == 0x10109941u ? 9u : (a0) == 0x10109943u ? 10u : (a0) == 0x10109947u ? 11u : (a0) == 0x10109965u ? 12u : (a0) == 0x1010996au ? 13u : (a0) == 0x1010996fu ? 14u : (a0) == 0x10109974u ? 15u : (a0) == 0x1010997bu ? 16u : (a0) == 0x10109985u ? 17u : (a0) == 0x10109991u ? 18u : (a0) == 0x10109995u ? 19u : (a0) == 0x1010999cu ? 20u : (a0) == 0x101099a3u ? 21u : (a0) == 0x101099a7u ? 22u : (a0) == 0x101099a9u ? 23u : (a0) == 0x101099b2u ? 24u : (a0) == 0x101099bfu ? 25u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10109790_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (struct o_100c2d00_1 *)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define GNString_do_tolower(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) GNString_do_tolower(((a0) == 0x1010990cu ? 1u : (a0) == 0x10109911u ? 2u : (a0) == 0x10109913u ? 3u : (a0) == 0x1010991bu ? 4u : (a0) == 0x10109925u ? 5u : (a0) == 0x1010992fu ? 6u : (a0) == 0x10109935u ? 7u : (a0) == 0x1010993bu ? 8u : (a0) == 0x10109941u ? 9u : (a0) == 0x10109943u ? 10u : (a0) == 0x10109947u ? 11u : (a0) == 0x10109965u ? 12u : (a0) == 0x1010996au ? 13u : (a0) == 0x1010996fu ? 14u : (a0) == 0x10109974u ? 15u : (a0) == 0x1010997bu ? 16u : (a0) == 0x10109985u ? 17u : (a0) == 0x10109991u ? 18u : (a0) == 0x10109995u ? 19u : (a0) == 0x1010999cu ? 20u : (a0) == 0x101099a3u ? 21u : (a0) == 0x101099a7u ? 22u : (a0) == 0x101099a9u ? 23u : (a0) == 0x101099b2u ? 24u : (a0) == 0x101099bfu ? 25u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10109790_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (struct o_10005a40_v6162 *)(uintptr_t)(a10), (struct o_10004f10_18 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

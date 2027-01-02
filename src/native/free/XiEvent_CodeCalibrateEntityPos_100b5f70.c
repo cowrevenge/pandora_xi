@@ -2,52 +2,13 @@
 #define XI_TYPED
 #include "XiEvent_CodeCalibrateEntityPos_100b5f70.h"
 #include "VCalibrate2_fn_10181290_10181290.h"
-#include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
-#include "XiEvent_getwork_100af4b0.h"
-
-/* not converted yet: XiEvent_update_event_position */
-#ifdef XI_JUDGE32
-#include "XiEvent_update_event_position_10092f90.h"
-#ifdef XI_STACK
-#define XiEvent_update_event_position(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XiEvent_update_event_position)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
-#else
-#define XiEvent_update_event_position(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (XiEvent_update_event_position)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
-#endif
-#else
-extern void XiEvent_update_event_position(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiEvent_update_event_position(sp, ...) (XiEvent_update_event_position)(__VA_ARGS__)
-#endif
-/* not converted yet: XiEvent_XiEvent_get_operand_value */
-#ifdef XI_JUDGE32
-#include "XiEvent_XiEvent_get_operand_value_100afac0.h"
-#define XiEvent_XiEvent_get_operand_value(a0, a1, a2) (XiEvent_XiEvent_get_operand_value)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void XiEvent_XiEvent_get_operand_value(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: XiEvent_GetActorIndex */
-#ifdef XI_JUDGE32
-#include "XiEvent_GetActorIndex_100afb00.h"
-#ifdef XI_STACK
-#define XiEvent_GetActorIndex(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(XiEvent_GetActorIndex)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define XiEvent_GetActorIndex(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(XiEvent_GetActorIndex)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t XiEvent_GetActorIndex(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiEvent_GetActorIndex(sp, ...) (XiEvent_GetActorIndex)(__VA_ARGS__)
-#endif
-/* not converted yet: VCalibrate2_fn_10181300 */
-#ifdef XI_JUDGE32
 #include "VCalibrate2_fn_10181300_10181300.h"
-#ifdef XI_STACK
-#define VCalibrate2_fn_10181300(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181300)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define VCalibrate2_fn_10181300(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(VCalibrate2_fn_10181300)((struct VCalibrate2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t VCalibrate2_fn_10181300(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define VCalibrate2_fn_10181300(sp, ...) (VCalibrate2_fn_10181300)(__VA_ARGS__)
-#endif
+#include "XiAtelBuff_ReqExecHitCheck_1008f2a0.h"
+#include "XiEvent_GetActorIndex_100afb00.h"
+#include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_getwork_100af4b0.h"
+#include "XiEvent_update_event_position_10092f90.h"
+
 void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_ebp, struct o_100afcf0_0 *machine_edi, uintptr_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -55,28 +16,28 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     uintptr_t l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -115,7 +76,7 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
     uintptr_t t28;
     uintptr_t t29;
     uint32_t t3;
-    uint32_t t30;
+    uintptr_t t30;
     uintptr_t t31;
     uintptr_t t4;
     struct o_100b5f70_v91 *t5;
@@ -218,10 +179,10 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
     l_24.f_0 = 1u;
     *out_eax = (uintptr_t)(&l_10);
     *out_edx = in_edx;
-    t1 = (XiEvent_XiEvent_get_operand_value((uintptr_t)self, 1u, &pnx_callee_eax), pnx_callee_eax);
+    t1 = (XiEvent_XiEvent_get_operand_value((struct o_100afac0_0 *)self, 1u, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     l_24.f_0 = t1;
-    t3 = ((uint32_t)XiEvent_GetActorIndex(-40, 0x0u, (uintptr_t)self, t1, (uintptr_t)(&l_4), (uintptr_t)(&l_10), t2, (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi));
+    t3 = (uint32_t)(XI_AT(-40) XiEvent_GetActorIndex(0u, (struct o_100afb00_1 *)self, t1, &l_4, (struct o_100af180_3 *)(&l_10), t2, (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     if (((uint8_t)t3) != 1u)
     {
@@ -299,11 +260,11 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
                 l_c.f_0 = t15;
                 d16 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t15)) * ((double)g_10329d2c)) * ((double)g_10330250));
                 t5->f_154 = (float)((float)d16);
-                t17 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_120_4;
-                if (((((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) | ((uint32_t)t17 >> 0x15u)) | ((uint32_t)t17 >> 0x14u)) & 1u)
+                t17 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_120_4;
+                if (((((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) | ((uint32_t)t17 >> 0x15u)) | ((uint32_t)t17 >> 0x14u)) & 1u)
                 {
                     eax = (uint32_t)t17 >> 0x15u;
-                    edx = (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) & 0xffffff00u) | ((uint8_t)((((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) | ((uint32_t)t17 >> 0x15u)) | ((uint32_t)t17 >> 0x14u)));
+                    edx = (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) & 0xffffff00u) | ((uint8_t)((((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)])->f_128 >> 0xeu) | ((uint32_t)t17 >> 0x15u)) | ((uint32_t)t17 >> 0x14u)));
                 }
                 else
                 {
@@ -324,7 +285,7 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
                         l_2c.f_0 = (uint32_t)t26;
                         *out_eax = t25;
                         *out_edx = t24;
-                        t27 = VCalibrate2_fn_10181300(-48, g_10631f24, (uintptr_t)(&l_10), t26, t24, reg_ebx, (*out_edi), (*out_edx), (*out_esi), xi_as_f32(t25), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &reg_ecx, out_edx);
+                        t27 = (XI_AT(-48) VCalibrate2_fn_10181300((struct o_10181300_0 *)g_10631f24, (float *)(&l_10), t26, t24, reg_ebx, (*out_edi), (*out_edx), (*out_esi), xi_as_f32(t25), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &reg_ecx, out_edx));
                         t28 = (*out_edx);
                         if (((uint8_t)t27) != 1u)
                         {
@@ -356,7 +317,7 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
                         l_30.f_0 = (uint32_t)t20;
                         *out_eax = t18;
                         *out_edx = t20;
-                        t21 = (XI_AT(-52) VCalibrate2_fn_10181290((struct o_10181290_0 *)g_10631f24, 0x42480000u, (float *)(&l_10), t20, t18, xi_as_f32(t19), pnx_st, pnx_top, pnx_fcw, &reg_ecx));
+                        t21 = (XI_AT(-52) VCalibrate2_fn_10181290((void *)g_10631f24, 0x42480000u, (float *)(&l_10), t20, t18, xi_as_f32(t19), pnx_st, pnx_top, pnx_fcw, &reg_ecx));
                         t22 = (uint32_t)(*out_edx);
                         if (((uint8_t)t21) != 1u)
                         {
@@ -378,7 +339,7 @@ void XiEvent_CodeCalibrateEntityPos(uint32_t pnx_entry, struct o_100afcf0_0 *sel
                 *out_edx = edx;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t30 = (XiEvent_update_event_position(-32, 0x0u, g_10480af0.a_0[(int32_t)((uint32_t)ebp)], (*out_ebp), reg_ebx, (*out_edi), (*out_esi), in_fswx, (*out_ebp), reg_ebx, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+                    t30 = ((XI_AT(-32) XiEvent_update_event_position(0u, (struct o_10092f90_1 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)], (*out_ebp), reg_ebx, (*out_edi), (*out_esi), in_fswx, (*out_ebp), reg_ebx, (*out_edi), (struct o_10092f90_1 *)(*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
                 }
                 t31 = (*out_edx);
                 (XI_AT(-32) XiAtelBuff_ReqExecHitCheck((struct o_1008f2a0_0 *)g_10480af0.a_0[(int32_t)((uint32_t)ebp)], out_edx));
@@ -396,10 +357,6 @@ E_100b612e:;
     return;
 }
 
-#undef XiEvent_update_event_position
-#undef XiEvent_XiEvent_get_operand_value
-#undef XiEvent_GetActorIndex
-#undef VCalibrate2_fn_10181300
 #undef l_10
 #undef l_14
 #undef l_18

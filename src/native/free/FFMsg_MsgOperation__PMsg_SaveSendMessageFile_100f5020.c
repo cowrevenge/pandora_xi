@@ -76,11 +76,11 @@ uintptr_t FFMsg_MsgOperation__PMsg_SaveSendMessageFile(uint32_t pnx_entry, struc
     }
 E_100f5044:;
     *out_eax = eax;
-    *out_edx = (uintptr_t)(&arg1->a_0[2]);
+    *out_edx = (uintptr_t)(((unsigned char *)arg1 + 8));
     {
         l_10.f_0 = 0u;
         pnx_callee_eax = (*out_eax);
-        t3 = (XI_AT(-24) FFMsg_MsgOperation_fileWrite(0u, (struct o_100f3f10_1 *)arg1, arg2, (struct o_10002780_0 *)(&arg1->a_0[2]), (*out_edi), (*out_edx), (*out_esi), 0u, (uint32_t)(*out_edi), (struct o_100f3f10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t3 = (XI_AT(-24) FFMsg_MsgOperation_fileWrite(0u, (struct o_100f3f10_1 *)arg1, arg2, (uintptr_t *)(((unsigned char *)arg1 + 8)), (*out_edi), (*out_edx), (*out_esi), 0u, (uint32_t)(*out_edi), (struct o_100f3f10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t4 = (*out_edx);
     eax = t3;

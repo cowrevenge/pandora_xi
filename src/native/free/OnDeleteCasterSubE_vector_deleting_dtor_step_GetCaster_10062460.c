@@ -5,7 +5,7 @@
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmResource_dtor_1003b5c0.h"
 
-void OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(struct o_10061ab0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(struct o_10060b10_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -52,4 +52,4 @@ void OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(struct o_10061ab0_0 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster((struct o_10061ab0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(a0, a1, a2, a3, a4) (XI_SP(a2) OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster((struct o_10060b10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

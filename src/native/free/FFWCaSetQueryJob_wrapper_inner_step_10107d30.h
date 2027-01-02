@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t FFWCaSetQueryJob_wrapper_inner_step(struct o_10107720_0 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx);
+uintptr_t FFWCaSetQueryJob_wrapper_inner_step(struct o_10107860_1 *arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FFWCaSetQueryJob_wrapper_inner_step(a0, a1, a2, a3) FFWCaSetQueryJob_wrapper_inner_step((struct o_10107720_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define FFWCaSetQueryJob_wrapper_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FFWCaSetQueryJob_wrapper_inner_step((struct o_10107860_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3)))
 #endif

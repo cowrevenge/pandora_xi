@@ -3,7 +3,7 @@
 #include "YkWndYesno_OnDrawPrimitive_10211050.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -12,10 +12,10 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10015cb0_v964 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10008020_v122 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
@@ -24,10 +24,10 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10015cb0_v964 l_8;
+    struct o_10008020_v122 l_8;
     uint16_t l_4;
     uint16_t l_2;
 #endif
@@ -39,7 +39,7 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_101a5af0_v595 *t1;
+    struct o_1012ce90_v7 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -52,7 +52,7 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
     l_14.f_0 = (uintptr_t)(&l_8);
     t1 = self->f_8;
     l_8.f_0_2 = (uint16_t)0u;
-    ((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
+    ((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
     l_4 = (uint16_t)0u;
     l_2 = (uint16_t)0u;
     *out_edx = in_edx;
@@ -71,7 +71,7 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
         l_1c.f_0 = (uint32_t)eax;
         t3 = (((uint32_t)((int16_t)l_4)) - ((uint32_t)((int16_t)l_8.f_0_2))) - 8u;
         l_20.f_0 = t3;
-        t4 = (uint32_t)((int16_t)(((struct o_10015cb0_v964 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4 + 4u));
+        t4 = (uint32_t)((int16_t)(((struct o_10008020_v122 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4 + 4u));
         l_24.f_0 = t4;
         t5 = (uint32_t)((int16_t)(l_8.f_0_4 + 4u));
         l_28.f_0 = t5;
@@ -100,4 +100,4 @@ uintptr_t YkWndYesno_OnDrawPrimitive(struct o_10211050_0 *self, uintptr_t in_edi
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndYesno_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndYesno_OnDrawPrimitive((struct o_10211050_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define YkWndYesno_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndYesno_OnDrawPrimitive((struct o_10211050_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

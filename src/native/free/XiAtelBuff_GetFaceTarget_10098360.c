@@ -7,9 +7,9 @@ void XiAtelBuff_GetFaceTarget(struct o_10098360_0 *param_1, uintptr_t *out_eax)
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
     uintptr_t eax;
-    if (param_1->f_1f8 != 0u)
+    if (param_1->f_1f8_2 != 0u)
     {
-        eax = (in_eax & 0xffff0000u) | param_1->f_1f8;
+        eax = (in_eax & 0xffff0000u) | param_1->f_1f8_2;
         goto L_1009836f;
     }
     {
@@ -28,7 +28,7 @@ L_1009836f:;
         return;
     }
 L_10098380:;
-    if (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u)
+    if (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u)
     {
         goto L_10098391;
     }
@@ -38,7 +38,7 @@ L_10098380:;
     }
 L_10098391:;
     {
-        *out_eax = ((struct o_10077cf0_v12 *)eax)->f_a0;
+        *out_eax = ((struct o_10077950_v12 *)eax)->f_a0;
         return;
     }
 }

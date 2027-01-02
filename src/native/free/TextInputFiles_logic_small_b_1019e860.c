@@ -13,7 +13,7 @@ void TextInputFiles_logic_small_b(struct o_1019e860_0 *self)
     uintptr_t pnx_callee_esi = 0u;
     self->f_0 = (uintptr_t)c_1033718c;
     ((XI_AT(-8) credits_logic_small((struct o_1019ea90_0 *)self, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
-    (forward_to_credits_store_members_indirect_stub((struct o_10002780_0 *)(&self->f_4), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (forward_to_credits_store_members_indirect_stub(&self->f_4, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

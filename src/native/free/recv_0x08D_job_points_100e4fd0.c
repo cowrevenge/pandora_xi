@@ -10,13 +10,13 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uint32_t cf;
     uintptr_t eax;
@@ -76,7 +76,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -99,7 +99,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -122,7 +122,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -145,7 +145,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -168,7 +168,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -191,7 +191,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -214,7 +214,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -237,7 +237,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -260,7 +260,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -283,7 +283,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -306,7 +306,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -329,7 +329,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -349,7 +349,7 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
             sf = in_sf;
             of = in_of;
             in_ebp = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_8.f_0;
             goto E_100e50c4;
         default:
@@ -396,10 +396,10 @@ uint32_t recv_0x08D_job_points(uint32_t pnx_entry, uint32_t in_cf, uintptr_t in_
                 }
             E_100e502a:;
                 t2 = *((uint16_t *)edi);
-                t3 = ((struct o_n18101 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)];
-                ((struct o_n18101 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)] = (uint16_t)((uint16_t)((((t2 >> 0xau) ^ t3) & 0x3fu) ^ t3));
+                t3 = ((struct o_n22097 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)];
+                ((struct o_n22097 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)] = (uint16_t)((uint16_t)((((t2 >> 0xau) ^ t3) & 0x3fu) ^ t3));
                 t4 = *((uint16_t *)edi);
-                ((struct o_n18101 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)] = (uint16_t)((uint16_t)(((((t2 >> 0xau) ^ t3) ^ t3) & 0x3fu) ^ (t4 << 6u)));
+                ((struct o_n22097 *)&((struct o_100e4fd0_v191 *)ebp)->a_2d010[(int32_t)ecx])->a_0[(int32_t)((uint32_t)eax)] = (uint16_t)((uint16_t)(((((t2 >> 0xau) ^ t3) ^ t3) & 0x3fu) ^ (t4 << 6u)));
                 t5 = (uint32_t)loc_4 | (1u << (ecx & 0x1fu));
                 edx = (((ecx << 5u) | t3) & 0xffff0000u) | ((uint16_t)(t4 << 6u));
                 ebx = ((((t2 >> 0xau) ^ t3) ^ t3) & 0x3fu) ^ ((((ecx << 5u) | t3) & 0xffff0000u) | ((uint16_t)(t4 << 6u)));

@@ -127,20 +127,20 @@ E_10074238:;
     eax = t1;
     edx = t2;
 E_10074243:;
-    if (((struct o_1004e3a0_0 *)edx)->f_34 == arg2)
+    if (((struct o_1002a3b0_v535 *)edx)->f_34 == arg2)
     {
         goto L_10074267;
     }
 L_10074248:;
 E_10074248:;
-    if (((struct o_1000c050_v5 *)edx)->f_10 == 0u)
+    if (((struct o_100083d0_v160 *)edx)->f_10 == 0u)
     {
     E_10074253:;
         edx = 0u;
     }
     else
     {
-        edx = ((struct o_1000c050_v5 *)edx)->f_10;
+        edx = ((struct o_100083d0_v160 *)edx)->f_10;
     E_1007424f:;
         edx = ((struct o_100013c0_t3 *)edx)->f_0;
     }

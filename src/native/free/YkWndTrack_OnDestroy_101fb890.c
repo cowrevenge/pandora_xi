@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fb890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fb890 */
+#define XI_TYPED
 #include "YkWndTrack_OnDestroy_101fb890.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
@@ -7,53 +7,53 @@
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndTrack_YkWndTrack_free_lists_101fb330.h"
 
-uint32_t YkWndTrack_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t YkWndTrack_OnDestroy(struct o_101fb890_0 *self, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x49u), (uint8_t)(1u));
-    *out_esi = (uint32_t)(uintptr_t)(self);
+    uintptr_t t9;
+    self->f_34 = 0u;
+    self->f_49 = (uint8_t)1u;
+    *out_esi = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = YkWndList_SetItem(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, (*out_edx), (*out_esi), (pnx_sp0_src - 0x14u), &pnx_callee_eax, &reg_ecx, out_edx);
+    t1 = (XI_AT(-20) YkWndList_SetItem((struct o_101f7020_0 *)self, 0u, 0u, 1u, (*out_edx), (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx));
     t2 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x3cu), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u), (uint8_t)(0x20u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x45u), (uint8_t)(0x18u));
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x70u), (uint16_t)(0xffffu));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x64u), (uint8_t)(1u));
-    t3 = YkWndTrack_YkWndTrack_free_lists(XI_CAST(struct YkWndTrack *, (uint32_t)(uintptr_t)(self)), t2, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &reg_ecx, out_edx);
+    self->f_3c = 0u;
+    self->f_44 = (uint8_t)0x20u;
+    self->f_45 = (uint8_t)0x18u;
+    self->f_70 = (uint16_t)0xffffu;
+    self->f_64 = (uint8_t)1u;
+    t3 = (XI_AT(-8) YkWndTrack_YkWndTrack_free_lists((struct o_101fb330_0 *)self, t2, &pnx_callee_eax, &reg_ecx, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385040u, (*out_esi), (pnx_sp0_src - 0xcu), out_edx);
+    (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10385040), (*out_esi), out_edx));
     t5 = (*out_edx);
-    t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663884u)) + 8u));
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t6, 0u, t5, out_edx);
+    t6 = *(uint32_t *)&g_10663884->f_8;
+    CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t6, 0u, t5, out_edx);
     t7 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
+    if (g_105781f8 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        eax = g_105781f8;
         edx = t7;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        eax = g_105781f8;
         edx = t7;
         *out_eax = eax;
         *out_edx = edx;
-        t8 = KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x80u);
+        t8 = (uint32_t)KaHelpMes_ResetLoadMes((struct o_10221270_0 *)(eax + 0x20u), 0x80u);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
@@ -62,3 +62,6 @@ uint32_t YkWndTrack_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t in_
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndTrack_OnDestroy(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndTrack_OnDestroy((struct o_101fb890_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

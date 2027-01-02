@@ -19,20 +19,20 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(uintptr_t arg4, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_101c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4124)))
-#define l_1018 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4120)))
-#define l_1014 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4116)))
-#define l_1010 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4112)))
-#define l_100c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4108)))
+#define l_101c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4124)))
+#define l_1018 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4120)))
+#define l_1014 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4116)))
+#define l_1010 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4112)))
+#define l_100c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4108)))
 #define l_1008 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4104)))
 #define l_1004 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4100)))
 #define l_1000 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-4096)))
 #else
-    struct o_10010020_4 l_101c;
-    struct o_10010020_4 l_1018;
-    struct o_10010020_4 l_1014;
-    struct o_10010020_4 l_1010;
-    struct o_10010020_4 l_100c;
+    struct o_10005a40_v6732 l_101c;
+    struct o_10005a40_v6732 l_1018;
+    struct o_10005a40_v6732 l_1014;
+    struct o_10005a40_v6732 l_1010;
+    struct o_10005a40_v6732 l_100c;
     struct o_100013c0_t3 l_1008;
     struct o_100013c0_t3 l_1004;
     struct x_menu_conf1 l_1000;

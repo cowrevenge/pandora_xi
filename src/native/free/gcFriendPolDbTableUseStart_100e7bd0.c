@@ -11,26 +11,26 @@ uint32_t gcFriendPolDbTableUseStart(uint32_t pnx_entry, uintptr_t *out_eax, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_224 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-548)))
-#define l_220 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-544)))
+#define l_224 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-548)))
+#define l_220 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-544)))
 #define l_21c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-540)))
-#define l_218 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-524)))
-#define l_208 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-520)))
-#define l_204 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-516)))
+#define l_218 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-536)))
+#define l_214 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-524)))
+#define l_208 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-520)))
+#define l_204 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-512)))
 #else
-    struct o_10010020_4 l_224;
-    struct o_10010020_4 l_220;
+    struct o_10005a40_v6732 l_224;
+    struct o_10005a40_v6732 l_220;
     struct o_100013c0_t3 l_21c;
-    struct o_10010020_4 l_218;
-    struct o_10010020_4 l_214;
-    struct o_10010020_4 l_210;
-    struct o_10010020_4 l_20c;
-    struct o_10010020_4 l_208;
-    struct o_10010020_4 l_204;
+    struct o_10005a40_v6732 l_218;
+    struct o_10005a40_v6732 l_214;
+    struct o_10005a40_v6732 l_210;
+    struct o_10005a40_v6732 l_20c;
+    struct o_10005a40_v6732 l_208;
+    struct o_10005a40_v6732 l_204;
     struct x_YmMcb l_200;
 #endif
     uintptr_t pnx_callee_eax = 0u;

@@ -2,30 +2,30 @@
 #define XI_TYPED
 #include "CBaseFilter_Pause_10261590.h"
 
-uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
@@ -55,11 +55,11 @@ uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 
     uint32_t t21;
     uintptr_t t3;
     uint32_t t4;
-    struct o_10161200_4 *t5;
+    struct o_100108b0_v501 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uint32_t t8;
-    struct o_10161200_4 *t9;
+    struct o_100108b0_v501 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -181,10 +181,10 @@ uintptr_t CBaseFilter_Pause(uint32_t pnx_entry, void *self, struct o_10261590_2 
     }
     edx = t4;
 E_102615cf:;
-    *out_eax = (uintptr_t)((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    *out_eax = (uintptr_t)((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
     *out_edx = (uint32_t)edx;
-    t5 = ((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t6 = XI_CALL_AT(-36, (uintptr_t)t5->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)0u, 0u);
+    t5 = ((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t6 = XI_CALL_AT(-36, (uintptr_t)t5->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)0u, 0u);
     t7 = (*out_ecx);
     t8 = (uint32_t)(*out_edx);
     if (((int32_t)t6) <= 0)
@@ -201,9 +201,9 @@ L_102615e0:;
 E_102615e0:;
     l_28.f_0 = edi;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t9 = ((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
-    t10 = (struct o_10261590_v98 *)((struct o_10261590_v98 *)(XI_CALL_AT(-36, (uintptr_t)t9->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n18691 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)0u, 1u, (uintptr_t)edi)));
+    *out_edx = (uintptr_t)((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t9 = ((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))->f_0;
+    t10 = (struct o_10261590_v98 *)XI_CALL_AT(-36, (uintptr_t)t9->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(((struct o_n22617 *)((unsigned char *)arg1 - XI_BY(12, 16)))), (uintptr_t)0u, 1u, (uintptr_t)edi);
     t11 = (*out_edx);
     if (t10->f_18 == 0u)
     {
@@ -286,4 +286,4 @@ E_1026162e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_Pause(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CBaseFilter_Pause(((a0) == 0x102615cfu ? 1u : (a0) == 0x102615e0u ? 2u : (a0) == 0x102615efu ? 3u : (a0) == 0x102615fcu ? 4u : (a0) == 0x10261600u ? 5u : (a0) == 0x10261605u ? 6u : (a0) == 0x10261609u ? 7u : (a0) == 0x10261619u ? 8u : (a0) == 0x1026162eu ? 9u : 0u), (void *)(uintptr_t)(a1), (struct o_10261590_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (struct o_10010020_4 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define CBaseFilter_Pause(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CBaseFilter_Pause(((a0) == 0x102615cfu ? 1u : (a0) == 0x102615e0u ? 2u : (a0) == 0x102615efu ? 3u : (a0) == 0x102615fcu ? 4u : (a0) == 0x10261600u ? 5u : (a0) == 0x10261605u ? 6u : (a0) == 0x10261609u ? 7u : (a0) == 0x10261619u ? 8u : (a0) == 0x1026162eu ? 9u : 0u), (void *)(uintptr_t)(a1), (struct o_10261590_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (struct o_10005a40_v6732 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

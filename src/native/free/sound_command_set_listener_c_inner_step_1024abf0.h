@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sound_command_set_listener_c_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3);
+uint32_t sound_command_set_listener_c_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3);

@@ -1,14 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10164980 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "ZoneMapLoad_ResetFieldsE_10164980.h"
 
-uint32_t ZoneMapLoad_ResetFieldsE(uint32_t *param_1)
+uint32_t ZoneMapLoad_ResetFieldsE(struct o_10164980_0 *param_1)
 {
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x2cu), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x20u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x38u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x24u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x28u), (uint32_t)(0u));
+    param_1->a_0[0].f_2c_4 = 1u;
+    param_1->a_0[0].f_20_4 = 0u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x38, 0x70)) = 0u;
+    param_1->a_0[0].f_1c_4 = 0u;
+    param_1->a_0[0].f_24_4 = 0u;
+    param_1->a_0[0].f_28_4 = 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMapLoad_ResetFieldsE(a0) ZoneMapLoad_ResetFieldsE((struct o_10164980_0 *)(uintptr_t)(a0))

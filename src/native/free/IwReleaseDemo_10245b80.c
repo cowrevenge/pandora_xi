@@ -6,14 +6,14 @@
 void IwReleaseDemo(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_ecx = (uintptr_t)g_10669098;
+    *out_ecx = (uintptr_t)(*((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420));
     *out_eax = ((XI_AT(-4) ThreadPool_Shutdown((struct o_10039550_0 *)((struct o_100108b0_v26 *)(*out_ecx)), 0u, 0u, out_eax, out_edx)), (*out_eax));
-    if ((g_106690a4 != 0) && (g_10669098 != 0))
+    if (((*((uintptr_t *)&g_10668c78.a_0[0].p_42c)) != 0) && ((*((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420)) != 0))
     {
-        XI_CALL_AT(0, (uintptr_t)((struct o_100013c0_v172 *)g_10669098->f_0)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
-        g_10669098 = 0;
+        XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v28 *)(*((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420))->f_0)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        *((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420) = 0;
     }
-    *out_eax = g_106690a4;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_42c);
     return;
 }
 

@@ -5,7 +5,7 @@
 void script_eval_logical_expression_shared_step_b(uintptr_t param_1, uintptr_t *out_eax)
 {
     char cVar1;
-    cVar1 = ((struct o_10064440_0 *)param_1)->f_0;
+    cVar1 = ((struct o_10064440_0 *)param_1)->f_0_1;
     if (((('/' < cVar1) && (cVar1 < ':')) || (cVar1 == '-')) || (cVar1 == '+'))
     {
         while (1)

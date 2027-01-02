@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7710 */
 #define XI_TYPED
 #include "macro_do_gcItemMaxSpaceGet_a_101a7710.h"
-
-/* not converted yet: gcItemMaxSpaceGet */
-#ifdef XI_JUDGE32
 #include "gcItemMaxSpaceGet_100eb940.h"
-#ifdef XI_STACK
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
-#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
-#endif
-uint32_t macro_do_gcItemMaxSpaceGet_a(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, struct o_100c2d00_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t macro_do_gcItemMaxSpaceGet_a(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, struct o_10005a40_v6162 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -100,7 +89,7 @@ uint32_t macro_do_gcItemMaxSpaceGet_a(uint32_t pnx_entry, uintptr_t arg1, uintpt
     *out_ecx = arg1;
     *out_edx = g_104dfd98;
     t1 = g_104dfd98;
-    t2 = gcItemMaxSpaceGet(-16, arg1, out_ecx);
+    t2 = gcItemMaxSpaceGet((struct o_100eb940_1 *)arg1, out_ecx);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((uint8_t)t2) <= 1u)
@@ -117,7 +106,7 @@ E_101a773f:;
     edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)arg2);
 L_101a7748:;
 E_101a7748:;
-    if (((struct o_1005e2a0_0 *)esi)->f_2 != ((uint8_t)edx))
+    if (((struct o_1003ebf0_v275 *)esi)->f_2 != ((uint8_t)edx))
     {
         goto L_101a7752;
     }
@@ -148,9 +137,8 @@ E_101a7760:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef gcItemMaxSpaceGet
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define macro_do_gcItemMaxSpaceGet_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) macro_do_gcItemMaxSpaceGet_a(((a0) == 0x101a773fu ? 1u : (a0) == 0x101a7748u ? 2u : (a0) == 0x101a774du ? 3u : (a0) == 0x101a7752u ? 4u : (a0) == 0x101a775bu ? 5u : (a0) == 0x101a7760u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_100c2d00_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define macro_do_gcItemMaxSpaceGet_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) macro_do_gcItemMaxSpaceGet_a(((a0) == 0x101a773fu ? 1u : (a0) == 0x101a7748u ? 2u : (a0) == 0x101a774du ? 3u : (a0) == 0x101a7752u ? 4u : (a0) == 0x101a775bu ? 5u : (a0) == 0x101a7760u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10005a40_v6162 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

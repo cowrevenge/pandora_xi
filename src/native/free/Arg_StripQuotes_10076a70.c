@@ -1,29 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10076a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10076a70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "Arg_StripQuotes_10076a70.h"
 
-uint32_t Arg_StripQuotes(uint32_t arg1, uint32_t in_df, uint32_t in_ebx)
+struct o_1000d080_v0 *Arg_StripQuotes(struct o_1000d080_v0 *arg1, uintptr_t in_df, uintptr_t in_ebx)
 {
-    unsigned af;
-    unsigned cf;
+    uint32_t af;
+    uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    unsigned zf;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1)) == 0x22u)
+    uintptr_t edi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uint32_t zf;
+    if ((*(uint8_t *)((unsigned char *)arg1)) == 0x22u)
     {
-        ebx = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1));
+        ebx = ((uint32_t)in_ebx & 0xffffff00u) | (*(uint8_t *)((unsigned char *)arg1));
         goto L_10076a81;
     }
-    ebx = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1));
-    if ((uint8_t)ebx != 0x27u) goto L_10076a9f;
-L_10076a81: ;
-    edi = arg1;
+    ebx = ((uint32_t)in_ebx & 0xffffff00u) | (*(uint8_t *)((unsigned char *)arg1));
+    if (((uint8_t)ebx) != 0x27u)
+    {
+        goto L_10076a9f;
+    }
+L_10076a81:;
+    edi = (uintptr_t)arg1;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -32,11 +35,36 @@ L_10076a81: ;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    if ((uint8_t)ebx != xi_ld8(XI_PTR(unsigned char *, arg1 + ~ecx - 2u))) goto L_10076a9f;
-    ecx = ~ecx - 1u;
-    xi_st8(XI_PTR(unsigned char *, arg1 + ecx - 1u), (uint8_t)(0u));
-    return arg1 + 1u;
-L_10076a9f: ;
+    while (ecx)
+    {
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    if (((uint8_t)ebx) != (*(uint8_t *)((unsigned char *)arg1 - 2 + ((int32_t)(~ecx)) * XI_BY(1, 5))))
+    {
+        goto L_10076a9f;
+    }
+    ecx = (~ecx) - 1u;
+    *(uint8_t *)((unsigned char *)arg1 - 1 + ((int32_t)ecx) * XI_BY(1, 5)) = (uint8_t)0u;
+    return (struct o_1000d080_v0 *)(((unsigned char *)arg1 + 1));
+L_10076a9f:;
     return arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Arg_StripQuotes(a0, a1, a2) ((uint32_t)(uintptr_t)Arg_StripQuotes((struct o_1000d080_v0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

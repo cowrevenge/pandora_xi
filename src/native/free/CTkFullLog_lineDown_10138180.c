@@ -42,7 +42,7 @@ uint32_t CTkFullLog_lineDown(struct o_10138180_0 *self, uintptr_t in_df, uintptr
         *out_edx = t2;
         {
             pnx_callee_eax = reg_eax;
-            t4 = (XI_AT(-24) CTkMsgWinData_StoreStrageNextData(0u, (struct o_1012a730_1 *)g_10578158, t3, 0u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_1012a730_1 *)reg_ebp, (struct o_10004eb0_0 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t4 = (XI_AT(-24) CTkMsgWinData_StoreStrageNextData(0u, (struct o_1012a730_1 *)g_10578158, t3, 0u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_1012a730_1 *)reg_ebp, (struct o_10126c60_14 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t5 = (*out_edx);
         if (((uint8_t)t4) == 0u)

@@ -4,7 +4,7 @@
 
 void XiActor_XiActor_GetNormalBoundingBox(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)(&g_1047d640);
+    *out_eax = (uintptr_t)(((struct o_1047d640 *)&g_1047d600.a_18[10]));
     return;
 }
 

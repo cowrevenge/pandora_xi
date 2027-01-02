@@ -22,7 +22,7 @@ uintptr_t KaListBox_SetCursor(struct o_10221b90_0 *self, uintptr_t arg1, uintptr
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_10055780_v93 *t6;
+    struct o_10005a40_v6773 *t6;
     uintptr_t t7;
     uintptr_t t8;
     if (((int32_t)arg1) <= 0)

@@ -16,7 +16,7 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t4;
     uint32_t t5;
@@ -59,18 +59,18 @@ uintptr_t free_dt__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cpp
         default:
             break;
     }
-    self->f_0 = (struct o_100013c0_v172 *)c_1032b8e8;
+    self->f_0 = (struct o_10037730_v6 *)c_1032b8e8;
     if (g_1047bf20 == (uintptr_t)self)
     {
     E_10060462:;
         g_1047bf20 = 0u;
     }
 E_1006046c:;
-    t1 = self->f_3c;
-    ((struct o_10014cf0_v5 *)g_104568fc)->f_32c_4 = t1;
+    t1 = *(uint32_t *)&self->f_3c;
+    *(uint32_t *)&((struct o_10001520_v99 *)g_104568fc)->f_32c_4 = (uint32_t)t1;
     t2 = g_104568fc;
     d3 = (double)self->f_4c;
-    ((struct o_10014cf0_v5 *)t2)->f_330 = (float)((float)d3);
+    ((struct o_10001520_v99 *)t2)->f_330 = (float)((float)d3);
     *out_eax = t1;
     {
         *out_edx = t2;

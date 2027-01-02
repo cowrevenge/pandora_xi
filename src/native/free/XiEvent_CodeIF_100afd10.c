@@ -1,24 +1,18 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100afd10 */
 #define XI_TYPED
 #include "XiEvent_CodeIF_100afd10.h"
+#include "XiEvent_eventgetcode_100afa90.h"
 #include "XiEvent_getwork_100af4b0.h"
 
-/* not converted yet: XiEvent_eventgetcode */
-#ifdef XI_JUDGE32
-#include "XiEvent_eventgetcode_100afa90.h"
-#define XiEvent_eventgetcode(a0, a1, a2) (XiEvent_eventgetcode)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void XiEvent_eventgetcode(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_edi, struct o_100afd10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -65,7 +59,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
     uintptr_t t40;
     uintptr_t t41;
     uintptr_t t42;
-    uintptr_t t43;
+    uint32_t t43;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -80,7 +74,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -92,7 +86,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -104,7 +98,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -116,7 +110,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -128,7 +122,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -140,7 +134,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -152,7 +146,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -164,7 +158,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -176,7 +170,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -188,7 +182,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -200,7 +194,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -212,7 +206,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -224,7 +218,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -236,7 +230,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -248,7 +242,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -260,7 +254,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -272,7 +266,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -284,7 +278,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -296,7 +290,7 @@ void XiEvent_CodeIF(uint32_t pnx_entry, struct o_100afd10_1 *self, uintptr_t in_
             self = machine_esi;
             edi = machine_edi;
             zf = in_zf;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -382,7 +376,7 @@ E_100afd43:;
 L_100afd5f:;
 E_100afd5f:;
     *out_eax = eax;
-    t43 = (XiEvent_eventgetcode((uintptr_t)self, 6u, &pnx_callee_eax), pnx_callee_eax);
+    t43 = (XiEvent_eventgetcode((struct o_100afa90_0 *)self, 6u, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)t43);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -619,7 +613,6 @@ E_100afe60:;
     return;
 }
 
-#undef XiEvent_eventgetcode
 #undef l_4
 #undef l_8
 #undef l_c

@@ -20,7 +20,7 @@ void FsFileThreadManager_FsFileThreadManager_handleErrors(struct o_1019fad0_0 *s
     uintptr_t t3;
     struct o_1019fad0_v5 *t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     struct o_1019fad0_v0 *t8;
     uint32_t t9;
@@ -35,9 +35,9 @@ void FsFileThreadManager_FsFileThreadManager_handleErrors(struct o_1019fad0_0 *s
 L_1019fae2:;
     t4 = self->f_8->f_8;
     t5 = FsFileThreadManager_locked_handle_error((struct o_101a1390_0 *)t4, edx, out_edx);
-    t6 = (*out_ecx);
+    t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
-    ((XI_AT(-12) XiErrDispose(t5, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-12) XiErrDispose(t5, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t8 = self->f_8;
     t9 = FsFileThreadManager_wait_and_get_error((struct o_101a1360_0 *)t8->f_8, (uintptr_t)t8, out_edx);
     t10 = (*out_edx);

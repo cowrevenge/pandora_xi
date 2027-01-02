@@ -47,7 +47,7 @@ uintptr_t Matrix_Copy(struct o_100279f0_0 *self, struct o_100279f0_1 *arg1, uint
     t13 = arg1->f_34;
     self->f_34 = t13;
     t14 = arg1->f_38;
-    self->f_38 = (uint32_t)t14;
+    self->f_38 = t14;
     t15 = arg1->f_3c;
     self->f_3c = t15;
     *out_edx = t14;

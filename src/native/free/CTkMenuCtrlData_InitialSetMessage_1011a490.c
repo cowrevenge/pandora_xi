@@ -1,57 +1,29 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011a490 */
 #define XI_TYPED
 #include "CTkMenuCtrlData_InitialSetMessage_1011a490.h"
-#include "CTkObList_GetHeadPosition_10126500.h"
-#include "Menu_GetFocusedItem_10160c90.h"
-
-/* not converted yet: CTkObList_GetNext */
-#ifdef XI_JUDGE32
-#include "CTkObList_GetNext_10126520.h"
-#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
 #include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
-/* not converted yet: TargetMenu_SetText */
-#ifdef XI_JUDGE32
+#include "CTkObList_GetHeadPosition_10126500.h"
+#include "CTkObList_GetNext_10126520.h"
+#include "Menu_GetFocusedItem_10160c90.h"
 #include "TargetMenu_SetText_10150ce0.h"
-#ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
-#endif
+
 uintptr_t CTkMenuCtrlData_InitialSetMessage(struct o_1011a490_0 *self, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
@@ -77,13 +49,13 @@ uintptr_t CTkMenuCtrlData_InitialSetMessage(struct o_1011a490_0 *self, uintptr_t
     struct o_1011a490_v28 *t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct x_menu_conf1 *t8;
+    struct o_100a3f10_v110 *t8;
     uint32_t t9;
     uint32_t zf;
     l_4.f_0 = (uintptr_t)self;
     l_8.f_0 = in_ebp;
     l_c.f_0 = in_esi;
-    l_10 = in_edi;
+    l_10.f_0 = in_edi;
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
@@ -124,7 +96,7 @@ L_1011a4be:;
     l_14.f_0 = (uintptr_t)(&l_4);
     *out_eax = (uintptr_t)(&l_4);
     *out_ecx = (uintptr_t)(&self->p_14);
-    t5 = ((struct o_1011a490_v28 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
+    t5 = ((struct o_1011a490_v28 *)CTkObList_GetNext((struct o_100016c0_v553 **)(&l_4), edx, out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5->f_0 == 0u)
@@ -141,7 +113,7 @@ L_1011a4be:;
     }
     eax = l_4.f_0;
     *out_esi = l_c.f_0;
-    *out_edi = l_10;
+    *out_edi = l_10.f_0;
     *out_ebp = l_8.f_0;
     return eax;
 L_1011a4df:;
@@ -154,17 +126,17 @@ L_1011a4df:;
     else
     {
         edx = (uintptr_t)t8;
-        eax = (uintptr_t)esi->f_28;
+        eax = esi->f_28;
     }
     if (eax != 0)
     {
-        if (((struct x_menu_conf1 *)edx) != 0)
+        if (((struct o_10076ff0_v2252 *)edx) != 0)
         {
-            edi = (uintptr_t)((struct x_menu_conf1 *)edx);
+            edi = (uintptr_t)((struct o_10076ff0_v2252 *)edx);
         }
         else
         {
-            edi = (uintptr_t)esi->f_28;
+            edi = esi->f_28;
         }
         eax = 0u;
         ecx = 0xffffffffu;
@@ -178,7 +150,7 @@ L_1011a4df:;
         {
             {
                 uint8_t a = (uint8_t)eax;
-                uint8_t b = *((uint8_t *)edi);
+                uint8_t b = ((struct o_100dde40_v19 *)edi)->f_0_1;
                 uint8_t r = (uint8_t)(a - b);
                 cf = a < b;
                 of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -207,16 +179,16 @@ L_1011a4df:;
             else
             {
                 ecx = g_105781f8;
-                if (((struct x_menu_conf1 *)edx) == 0)
+                if (((struct o_10076ff0_v2252 *)edx) == 0)
                 {
-                    edx = (uintptr_t)esi->f_28;
+                    edx = esi->f_28;
                 }
                 l_14.f_0 = 1u;
                 l_18.f_0 = edx;
                 *out_eax = eax;
                 {
                     *out_ecx = ecx;
-                    t9 = ((uint32_t)CTkHelp_SetHelpString(-28, (*out_eax), edx, 1u, out_ecx, out_edx));
+                    t9 = (uint32_t)(XI_AT(-28) CTkHelp_SetHelpString((*out_eax), edx, 1u, out_ecx, out_edx));
                 }
                 t10 = (*out_ecx);
                 self->f_6d = (uint8_t)1u;
@@ -230,7 +202,7 @@ L_1011a4df:;
         loc_4 = l_4.f_0;
         loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
     }
     else
     {
@@ -248,7 +220,7 @@ L_1011a4df:;
         {
             {
                 uint8_t a = (uint8_t)eax;
-                uint8_t b = ((struct o_10104f00_v1251 *)edi)->f_0_1;
+                uint8_t b = ((struct o_100dde40_v19 *)edi)->f_0_1;
                 uint8_t r = (uint8_t)(a - b);
                 cf = a < b;
                 of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -269,7 +241,7 @@ L_1011a4df:;
             loc_4 = l_4.f_0;
             loc_8 = l_8.f_0;
             loc_c = l_c.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
         }
         else
         {
@@ -278,7 +250,7 @@ L_1011a4df:;
                 loc_4 = l_4.f_0;
                 loc_8 = l_8.f_0;
                 loc_c = l_c.f_0;
-                loc_10 = l_10;
+                loc_10 = l_10.f_0;
             }
             else
             {
@@ -294,13 +266,13 @@ L_1011a4df:;
                 l_14.f_0 = 1u;
                 l_18.f_0 = eax;
                 *out_eax = eax;
-                t11 = ((uint32_t)TargetMenu_SetText(-28, ecx, eax, 1u, (*out_eax), (*out_edx), (*out_esi), out_edx));
+                t11 = (uint32_t)(XI_AT(-28) TargetMenu_SetText((struct o_10150cd0_0 *)ecx, eax, 1u, (*out_eax), (*out_edx), (*out_esi), out_edx));
                 self->f_6c = (uint8_t)1u;
                 eax = t11;
                 loc_4 = l_4.f_0;
                 loc_8 = l_8.f_0;
                 loc_c = l_c.f_0;
-                loc_10 = l_10;
+                loc_10 = l_10.f_0;
             }
         }
     }
@@ -311,9 +283,6 @@ L_1011a555:;
     return eax;
 }
 
-#undef CTkObList_GetNext
-#undef CTkHelp_SetHelpString
-#undef TargetMenu_SetText
 #undef l_10
 #undef l_14
 #undef l_18

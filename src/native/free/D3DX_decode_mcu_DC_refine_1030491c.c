@@ -8,25 +8,25 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_103046f3_v95 *)(uintptr_t)(xi_my + (-48)))
+#define l_30 (*(struct o_10303f65_v851 *)(uintptr_t)(xi_my + (-48)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_103046f3_v95 l_30;
+    struct o_10303f65_v851 l_30;
     uint32_t l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -125,8 +125,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_10304989;
@@ -141,8 +141,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_10304997;
@@ -166,8 +166,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_103049b1;
@@ -183,8 +183,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_103049bb;
@@ -200,8 +200,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_103049c2;
@@ -217,8 +217,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_103049d0;
@@ -234,8 +234,8 @@ uintptr_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, struct o_10004f10_18 **a
             loc_38 = l_38.f_0;
             loc_34 = l_34.f_0;
             loc_30 = (uintptr_t)l_30.f_0;
-            loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-            loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+            loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+            loc_28 = (uint32_t)(*(&l_30.a_4[1]));
             loc_8 = l_8;
             loc_4 = l_4.f_0;
             goto E_103049f5;
@@ -271,7 +271,7 @@ E_1030491c:;
     edi = (uintptr_t)((struct o_1030491c_12 *)arg_0x4);
     loc_8 = t1;
 E_10304946:;
-    if (((struct o_1030491c_v94 *)esi)->f_34 != 0u)
+    if (((struct o_103044f6_v317 *)esi)->f_34 != 0u)
     {
         goto L_10304958;
     }
@@ -290,13 +290,13 @@ E_1030494b:;
     loc_8 = l_8;
 L_10304958:;
 E_10304958:;
-    ((struct o_10002780_0 *)&l_30.f_1c)->f_0 = (uintptr_t)((struct o_1030491c_v103 *)edi);
+    *((uintptr_t *)&l_30.f_1c) = (uintptr_t)((struct o_1030491c_v103 *)edi);
     t4 = ((struct o_1030491c_v103 *)edi)->f_14->f_0;
     l_30.f_0 = t4;
     t5 = ((struct o_1030491c_v103 *)edi)->f_14->f_4;
-    ((struct o_10002780_0 *)&l_30.a_4[0])->f_0 = t5;
+    *(&l_30.a_4[0]) = t5;
     t6 = ((struct o_1030491c_v103 *)edi)->f_178;
-    ((struct o_10002780_0 *)&l_30.a_4[1])->f_0 = t6;
+    *(&l_30.a_4[1]) = t6;
     *((uintptr_t *)&l_30.f_20) = (uintptr_t)(&((struct o_1030491c_v110 *)esi)->p_18);
     t7 = ((struct o_1030491c_v110 *)esi)->f_10;
     t8 = ((struct o_1030491c_v110 *)esi)->f_14;
@@ -349,7 +349,7 @@ E_10304997:;
     }
 E_103049ab:;
     eax = *(&l_30.a_4[2]);
-    ecx = ((struct o_10002780_0 *)&l_30.f_18)->f_0;
+    ecx = *(&l_30.f_18);
     cf = 0u;
     loc_4 = l_4.f_0;
     loc_34 = l_34.f_0;
@@ -357,8 +357,8 @@ E_103049ab:;
     loc_3c = l_3c.f_0;
     loc_8 = l_8;
     loc_30 = (uintptr_t)l_30.f_0;
-    loc_2c = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[0])->f_0;
-    loc_28 = (uint32_t)((struct o_10002780_0 *)&l_30.a_4[1])->f_0;
+    loc_2c = (uint32_t)(*(&l_30.a_4[0]));
+    loc_28 = (uint32_t)(*(&l_30.a_4[1]));
 L_103049b1:;
 E_103049b1:;
     if (!(((uint32_t)(((int32_t)eax) >> (((((uint32_t)ecx - 1u) & 0x1fu) < 0x20u) ? (((uint32_t)ecx - 1u) & 0x1fu) : 0x1fu))) & 1u))

@@ -1,15 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011b2a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011b2a0 */
+#define XI_TYPED
 #include "CTkMenuData_GetCommand_1011b2a0.h"
 
-uint32_t CTkMenuData_GetCommand(unsigned char *self, uint32_t arg1)
+uintptr_t CTkMenuData_GetCommand(struct o_1011b2a0_0 *self, uint32_t arg1)
 {
-    uint32_t eax;
-
-    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u)) <= (int32_t)((uint32_t)(int16_t)arg1 - 1u)) goto L_1011b2cf;
-    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u)) + 0x12u)) != (uint16_t)arg1) goto L_1011b2cf;
-    eax = (uint32_t)(int16_t)arg1 * 0x14u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) - 0x14u;
-    return xi_ld32(XI_PTR(unsigned char *, eax + 0x10u));
-L_1011b2cf: ;
+    struct o_1011b2a0_v4 *eax;
+    if (((int16_t)self->f_18) <= ((int32_t)(((uint32_t)((int16_t)arg1)) - 1u)))
+    {
+        goto L_1011b2cf;
+    }
+    if ((*(uint16_t *)XI_NARROW((intptr_t)(int32_t)(*(uint32_t *)((unsigned char *)(self->f_4) - 20 + ((int32_t)((uint32_t)((int16_t)arg1))) * 20)) + 18)) != ((uint16_t)arg1))
+    {
+        goto L_1011b2cf;
+    }
+    eax = (struct o_1011b2a0_v4 *)(((unsigned char *)(self->f_4) - 20 + ((int32_t)((uint32_t)((int16_t)arg1))) * 20));
+    return eax->f_10;
+L_1011b2cf:;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuData_GetCommand(a0, a1) ((uint32_t)(uintptr_t)CTkMenuData_GetCommand((struct o_1011b2a0_0 *)(uintptr_t)(a0), (a1)))

@@ -12,7 +12,7 @@ uint32_t cpu_do_malloc_wrapper_inner_step(struct o_1000da80_0 *arg1, uint32_t in
     uint32_t t1;
     uint32_t t10;
     uintptr_t t2;
-    struct o_1000da80_t3 *t3;
+    struct o_100033c0_v18 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;

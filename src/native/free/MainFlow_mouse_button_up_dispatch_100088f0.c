@@ -15,7 +15,7 @@ void MainFlow_mouse_button_up_dispatch(struct o_100088f0_0 *self, uint32_t in_ed
     uint32_t reg_eax = 0u;
     uint32_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edi;

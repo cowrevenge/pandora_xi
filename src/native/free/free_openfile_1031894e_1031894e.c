@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031894e */
 #define XI_TYPED
 #include "free_openfile_1031894e_1031894e.h"
-
-/* not converted yet: free_sopen_10315ed6 */
-#ifdef XI_JUDGE32
 #include "free_sopen_10315ed6_10315ed6.h"
-#ifdef XI_STACK
-#define free_sopen_10315ed6(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, ...) ((uintptr_t)(uint32_t)(free_sopen_10315ed6)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define free_sopen_10315ed6(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, ...) ((uintptr_t)(uint32_t)(free_sopen_10315ed6)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t free_sopen_10315ed6(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define free_sopen_10315ed6(sp, ...) (free_sopen_10315ed6)(__VA_ARGS__)
-#endif
-uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, uintptr_t arg1, struct o_10064440_0 *arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_sf, uintptr_t in_zf, struct o_10004f10_18 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t free_openfile_1031894e(uint32_t pnx_entry, struct o_1031894e_1 *arg4, uintptr_t arg1, struct o_10067de0_1 *arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_sf, uintptr_t in_zf, struct o_10004f10_18 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -981,7 +970,7 @@ E_10318a81:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = free_sopen_10315ed6(-44, 0x0u, 0x1a4u, ecx, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_sf, (*out_ebx), (*out_edi), (*out_esi), arg1, (uint32_t)arg1 >> 24, arg3, (uint32_t)arg3 >> 24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uint32_t)arg1 >> 24, ecx, (uint32_t)arg3 >> 24, 0x1a4u);
+        t1 = (XI_AT(-44) free_sopen_10315ed6(0u, 0x1a4u, ecx, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_sf, (*out_ebx), (uintptr_t *)(*out_edi), (*out_esi), arg1, (uint32_t)arg1 >> 24, arg3, (uint32_t)arg3 >> 24, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t2 = (uint32_t)(*out_edx);
     eax = t1;
@@ -1017,7 +1006,6 @@ E_10318a9f:;
     return 0u;
 }
 
-#undef free_sopen_10315ed6
 #undef l_10
 #undef l_14
 #undef l_18
@@ -1026,4 +1014,4 @@ E_10318a9f:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_openfile_1031894e(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) free_openfile_1031894e(((a0) == 0x1031896du ? 1u : (a0) == 0x10318971u ? 2u : (a0) == 0x10318979u ? 3u : (a0) == 0x10318980u ? 4u : (a0) == 0x10318987u ? 5u : (a0) == 0x1031898cu ? 6u : (a0) == 0x1031898fu ? 7u : (a0) == 0x10318992u ? 8u : (a0) == 0x1031899eu ? 9u : (a0) == 0x103189a6u ? 10u : (a0) == 0x103189aeu ? 11u : (a0) == 0x103189b0u ? 12u : (a0) == 0x103189b5u ? 13u : (a0) == 0x103189bau ? 14u : (a0) == 0x103189bfu ? 15u : (a0) == 0x103189c6u ? 16u : (a0) == 0x103189cfu ? 17u : (a0) == 0x103189dbu ? 18u : (a0) == 0x103189e4u ? 19u : (a0) == 0x103189f0u ? 20u : (a0) == 0x103189f5u ? 21u : (a0) == 0x103189fau ? 22u : (a0) == 0x103189ffu ? 23u : (a0) == 0x10318a10u ? 24u : (a0) == 0x10318a19u ? 25u : (a0) == 0x10318a20u ? 26u : (a0) == 0x10318a25u ? 27u : (a0) == 0x10318a28u ? 28u : (a0) == 0x10318a2du ? 29u : (a0) == 0x10318a32u ? 30u : (a0) == 0x10318a37u ? 31u : (a0) == 0x10318a3fu ? 32u : (a0) == 0x10318a44u ? 33u : (a0) == 0x10318a56u ? 34u : (a0) == 0x10318a5bu ? 35u : (a0) == 0x10318a6du ? 36u : (a0) == 0x10318a72u ? 37u : (a0) == 0x10318a79u ? 38u : (a0) == 0x10318a81u ? 39u : (a0) == 0x10318a92u ? 40u : (a0) == 0x10318a9bu ? 41u : (a0) == 0x10318a9fu ? 42u : (a0) == 0x10318ab9u ? 43u : 0u), (struct o_1031894e_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10064440_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10004f10_18 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))
+#define free_openfile_1031894e(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) free_openfile_1031894e(((a0) == 0x1031896du ? 1u : (a0) == 0x10318971u ? 2u : (a0) == 0x10318979u ? 3u : (a0) == 0x10318980u ? 4u : (a0) == 0x10318987u ? 5u : (a0) == 0x1031898cu ? 6u : (a0) == 0x1031898fu ? 7u : (a0) == 0x10318992u ? 8u : (a0) == 0x1031899eu ? 9u : (a0) == 0x103189a6u ? 10u : (a0) == 0x103189aeu ? 11u : (a0) == 0x103189b0u ? 12u : (a0) == 0x103189b5u ? 13u : (a0) == 0x103189bau ? 14u : (a0) == 0x103189bfu ? 15u : (a0) == 0x103189c6u ? 16u : (a0) == 0x103189cfu ? 17u : (a0) == 0x103189dbu ? 18u : (a0) == 0x103189e4u ? 19u : (a0) == 0x103189f0u ? 20u : (a0) == 0x103189f5u ? 21u : (a0) == 0x103189fau ? 22u : (a0) == 0x103189ffu ? 23u : (a0) == 0x10318a10u ? 24u : (a0) == 0x10318a19u ? 25u : (a0) == 0x10318a20u ? 26u : (a0) == 0x10318a25u ? 27u : (a0) == 0x10318a28u ? 28u : (a0) == 0x10318a2du ? 29u : (a0) == 0x10318a32u ? 30u : (a0) == 0x10318a37u ? 31u : (a0) == 0x10318a3fu ? 32u : (a0) == 0x10318a44u ? 33u : (a0) == 0x10318a56u ? 34u : (a0) == 0x10318a5bu ? 35u : (a0) == 0x10318a6du ? 36u : (a0) == 0x10318a72u ? 37u : (a0) == 0x10318a79u ? 38u : (a0) == 0x10318a81u ? 39u : (a0) == 0x10318a92u ? 40u : (a0) == 0x10318a9bu ? 41u : (a0) == 0x10318a9fu ? 42u : (a0) == 0x10318ab9u ? 43u : 0u), (struct o_1031894e_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10067de0_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10004f10_18 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))

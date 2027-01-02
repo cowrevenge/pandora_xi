@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CBasePin_dtor_eh_unwind_1(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp);
+void CBasePin_dtor_eh_unwind_1(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBasePin_dtor_eh_unwind_1(a0, a1, a2, a3, a4) (XI_SP(a1) CBasePin_dtor_eh_unwind_1((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4)))
+#define CBasePin_dtor_eh_unwind_1(a0, a1, a2, a3, a4) (XI_SP(a1) CBasePin_dtor_eh_unwind_1((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4)))
 #endif

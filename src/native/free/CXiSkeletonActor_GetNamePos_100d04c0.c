@@ -3,27 +3,27 @@
 #include "CXiSkeletonActor_GetNamePos_100d04c0.h"
 #include "CXiActor_NameCalc_100830c0.h"
 
-void CXiSkeletonActor_GetNamePos(struct o_100d04c0_0 *self, struct o_100277c0_0 *arg1, struct o_10001e70_v187 *arg2, struct o_10004eb0_0 *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+void CXiSkeletonActor_GetNamePos(struct o_100d04c0_0 *self, struct o_10020ba0_v534 *arg1, struct o_10001520_v178 *arg2, struct x_XiDateTime *arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct x_KzFQuat *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_n22043 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct x_KzFQuat l_10;
+    struct o_n22043 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
@@ -39,7 +39,7 @@ void CXiSkeletonActor_GetNamePos(struct o_100d04c0_0 *self, struct o_100277c0_0 
     l_20.f_0 = (uintptr_t)arg1;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-28, (uintptr_t)t1->f_b4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t2 = XI_CALL_AT(-28, (uintptr_t)t1->a_0[1].f_3c_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t3 = (uint32_t)(*out_edx);
     l_20.f_0 = (uint32_t)((uint8_t)t2);
     XI_CALL_AT(-28, (uintptr_t)t1->f_1c4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)((uint8_t)t2));
@@ -70,4 +70,4 @@ void CXiSkeletonActor_GetNamePos(struct o_100d04c0_0 *self, struct o_100277c0_0 
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_GetNamePos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) CXiSkeletonActor_GetNamePos((struct o_100d04c0_0 *)(uintptr_t)(a0), (struct o_100277c0_0 *)(uintptr_t)(a1), (struct o_10001e70_v187 *)(uintptr_t)(a2), (struct o_10004eb0_0 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CXiSkeletonActor_GetNamePos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) CXiSkeletonActor_GetNamePos((struct o_100d04c0_0 *)(uintptr_t)(a0), (struct o_10020ba0_v534 *)(uintptr_t)(a1), (struct o_10001520_v178 *)(uintptr_t)(a2), (struct x_XiDateTime *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a1a00 */
 #define XI_TYPED
 #include "battle_message_find_pc_name_index_100a1a00.h"
+#include "SearthPcNameIndex_100a1770.h"
 #include "chat_sender_is_blacklisted_100e0a50.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-/* not converted yet: SearthPcNameIndex */
-#ifdef XI_JUDGE32
-#include "SearthPcNameIndex_100a1770.h"
-#ifdef XI_STACK
-#define SearthPcNameIndex(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(SearthPcNameIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define SearthPcNameIndex(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(SearthPcNameIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t SearthPcNameIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SearthPcNameIndex(sp, ...) (SearthPcNameIndex)(__VA_ARGS__)
-#endif
 uintptr_t battle_message_find_pc_name_index(void *self, struct o_1009eb10_v258 *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -57,7 +46,7 @@ uintptr_t battle_message_find_pc_name_index(void *self, struct o_1009eb10_v258 *
     edx = t3;
     t4 = ((struct o_10057c20_v82 *)eax)->f_78;
     *out_edx = edx;
-    t5 = SearthPcNameIndex(-20, (uintptr_t)((void *)ecx), t4, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    t5 = (XI_AT(-20) SearthPcNameIndex(((void *)ecx), t4, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t6 = (*out_edx);
     eax = t5;
     ecx = (uintptr_t)arg1;
@@ -186,8 +175,6 @@ L_100a1a94:;
     *out_edx = edx;
     return (uint32_t)eax & 0xffffff00u;
 }
-
-#undef SearthPcNameIndex
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define battle_message_find_pc_name_index(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) battle_message_find_pc_name_index((void *)(uintptr_t)(a0), (struct o_1009eb10_v258 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

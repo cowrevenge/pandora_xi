@@ -15,30 +15,30 @@ void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct 
     uint32_t in0_edi = (uint32_t)(*out_edi);
     uint32_t in_edi = in0_edi;
     uint32_t in_ebp = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t10;
-    uintptr_t t11;
+    uint32_t t1;
+    uint32_t t10;
+    uint32_t t11;
     uint32_t t12;
     uintptr_t t13;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
-    uintptr_t t6;
-    uintptr_t t7;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
     uint32_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     edi = (uintptr_t)(&param_1->f_70);
     eax = 0u;
     ecx = 0x14u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        ((struct o_100013c0_t3 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
@@ -58,12 +58,12 @@ void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct 
     t7 = param_2->f_1c;
     param_1->f_40 = t7;
     t8 = (((param_2->f_4 >> 7u) & 0x7ffffu) * 0x10u) - 0x60u;
-    esi = (uintptr_t)(&param_2->f_60);
+    esi = (uintptr_t)(&param_2->p_60);
     edi = (uintptr_t)(&param_1->p_c0);
     ecx = t8 >> 2u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (0u ? (-4) : 4u);
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
@@ -71,7 +71,7 @@ void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct 
     ecx = t8 & 3u;
     while (ecx)
     {
-        ((struct o_10038720_v130 *)edi)->f_0_1 = (uint8_t)((struct o_10038720_v130 *)esi)->f_0_1;
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
         esi = (uint32_t)esi + (0u ? (-1) : 1u);
         edi = (uint32_t)edi + (0u ? (-1) : 1u);
         ecx--;
@@ -88,7 +88,7 @@ void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct 
     {
         pnx_callee_edi = (uint32_t)(*out_edi);
         pnx_callee_esi = reg_esi;
-        t12 = (YmAttachments_fn_1003b640((uintptr_t)(&param_1->f_30), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+        t12 = (YmAttachments_fn_1003b640((uintptr_t)(&param_1->p_30), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     }
     t13 = (*out_edx);
     eax = t12;
@@ -99,7 +99,7 @@ void CMoGeneratorClone_InitCloneFromSource(struct o_10047c30_0 *param_1, struct 
     reg_ebp = in_ebp;
     *out_edx = edx;
     {
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         return;
     }
 }

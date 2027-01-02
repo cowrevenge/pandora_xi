@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10127f00 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "CTkMsgWinData_fn_10127f00_10127f00.h"
 
@@ -6,7 +7,7 @@ void CTkMsgWinData_fn_10127f00(struct o_10127f00_0 *self, uintptr_t *out_eax, ui
 {
     for (uint32_t i = 0; i < 0x1eu; ++i)
     {
-        self->a_0[(int32_t)i] = 0u;
+        *(uintptr_t *)((unsigned char *)self + ((int32_t)i) * XI_BY(4, 8)) = 0u;
     }
     self->f_78 = 0u;
     *out_eax = 0u;

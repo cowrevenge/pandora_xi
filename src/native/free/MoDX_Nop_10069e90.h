@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t MoDX_Nop(void);
+void MoDX_Nop(void);

@@ -42,7 +42,7 @@ uintptr_t StDancer_SetHead(struct o_10251710_0 *self, uintptr_t arg1, uintptr_t 
             {
                 edx = ((uint32_t)in_edx & 0xffffff00u) | t1;
                 reg_eax = arg1;
-                t2 = (XI_AT(-16) StAvatar_Teardown(0u, arg1, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(&g_10669158), 0xffffffffu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+                t2 = (XI_AT(-16) StAvatar_Teardown(0u, arg1, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0)), 0xffffffffu, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
                 eax = t2;
             }
         }

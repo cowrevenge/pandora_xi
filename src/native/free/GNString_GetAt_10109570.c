@@ -43,17 +43,17 @@ L_101095a3:;
     {
         goto L_101095c3;
     }
-    if (((struct o_10076ab0_v1470 *)eax)->f_1 == ((struct o_10076ab0_v1470 *)edx)->f_1)
+    if (((struct o_10038520_v118 *)eax)->f_1 == ((struct o_10038520_v118 *)edx)->f_1)
     {
-        ecx = (ecx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)eax)->f_1;
-        eax = (uintptr_t)(&((struct o_10076ab0_v1470 *)eax)->f_1);
-        ebx = (ebx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)edx)->f_1;
-        edx = (uintptr_t)(&((struct o_10076ab0_v1470 *)edx)->f_1);
+        ecx = (ecx & 0xffffff00u) | ((struct o_10038520_v118 *)eax)->f_1;
+        eax = (uintptr_t)(&((struct o_10038520_v118 *)eax)->f_1);
+        ebx = (ebx & 0xffffff00u) | ((struct o_10038520_v118 *)edx)->f_1;
+        edx = (uintptr_t)(&((struct o_10038520_v118 *)edx)->f_1);
         goto L_101095a3;
     }
-    eax = (uintptr_t)(&((struct o_10076ab0_v1470 *)eax)->f_1);
-    ebx = (ebx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)edx)->f_1;
-    edx = (uintptr_t)(&((struct o_10076ab0_v1470 *)edx)->f_1);
+    eax = (uintptr_t)(&((struct o_10038520_v118 *)eax)->f_1);
+    ebx = (ebx & 0xffffff00u) | ((struct o_10038520_v118 *)edx)->f_1;
+    edx = (uintptr_t)(&((struct o_10038520_v118 *)edx)->f_1);
 L_101095b3:;
     return ((-((*((uint8_t *)edx)) < (*((uint8_t *)eax)))) & 2u) - 1u;
 L_101095c3:;

@@ -7,11 +7,11 @@ uintptr_t XiString_XiString_clear(struct o_1018d3d0_0 *self, uintptr_t eax, uint
     uintptr_t p = 0u;
     self->f_4 = 0;
     p = (uintptr_t)self->f_0;
-    *out_ecx = (uintptr_t)((uint8_t *)p);
+    *out_ecx = (uintptr_t)((struct o_1018d3d0_v0 *)p);
     *out_edx = edx;
-    if (((uint8_t *)p) != 0)
+    if (((struct o_1018d3d0_v0 *)p) != 0)
     {
-        *((uint8_t *)p) = (uint8_t)0u;
+        ((struct o_1018d3d0_v0 *)p)->f_0_1 = (uint8_t)0u;
     }
     return eax;
     return 0u;

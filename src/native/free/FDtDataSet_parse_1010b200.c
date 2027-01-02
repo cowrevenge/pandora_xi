@@ -8,40 +8,12 @@
 #include "FDtDataSet_wraps__copyData_10109c60.h"
 #include "FDtObject_ctor_10112550.h"
 #include "GNString_GetAt_10109570.h"
+#include "GNString_ctor_PCUc_10109120.h"
+#include "GNString_fn_10109110_10109110.h"
+#include "NetCellFont_RefStringCtor_10109140.h"
 #include "NetCellFont_Release_101090a0.h"
 #include "fn_103128b2_103128b2.h"
 
-/* not converted yet: GNString_fn_10109110 */
-#ifdef XI_JUDGE32
-#include "GNString_fn_10109110_10109110.h"
-#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: GNString_ctor_PCUc */
-#ifdef XI_JUDGE32
-#include "GNString_ctor_PCUc_10109120.h"
-#ifdef XI_STACK
-#define GNString_ctor_PCUc(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_PCUc)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define GNString_ctor_PCUc(sp, a0, a1, a3, a4, a5, a6) (GNString_ctor_PCUc)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void GNString_ctor_PCUc(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString_ctor_PCUc(sp, ...) (GNString_ctor_PCUc)(__VA_ARGS__)
-#endif
-/* not converted yet: NetCellFont_RefStringCtor */
-#ifdef XI_JUDGE32
-#include "NetCellFont_RefStringCtor_10109140.h"
-#ifdef XI_STACK
-#define NetCellFont_RefStringCtor(sp, a0, a1, a3, a4, a5, a6) (NetCellFont_RefStringCtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define NetCellFont_RefStringCtor(sp, a0, a1, a3, a4, a5, a6) (NetCellFont_RefStringCtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void NetCellFont_RefStringCtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define NetCellFont_RefStringCtor(sp, ...) (NetCellFont_RefStringCtor)(__VA_ARGS__)
-#endif
 /* not converted yet: FDtDataSet_do_text_ctor */
 #ifdef XI_JUDGE32
 #include "FDtDataSet_do_text_ctor_101125b0.h"
@@ -58,34 +30,34 @@ uintptr_t FDtDataSet_parse(uint32_t pnx_entry, struct o_1010b200_1 *self, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10cc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4300)))
+#define l_10cc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4300)))
 #define l_10c8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4296)))
-#define l_10c4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4292)))
-#define l_10c0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4288)))
-#define l_10bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4284)))
+#define l_10c4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4292)))
+#define l_10c0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4288)))
+#define l_10bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4284)))
 #define l_10b8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4280)))
 #define l_10b1 (*(uint8_t *)(uintptr_t)(xi_my + (-4273)))
 #define l_10b0 (*(struct o_1010b200_v95 *)(uintptr_t)(xi_my + (-4272)))
-#define l_10a8 (*(struct o_10109430_1 *)(uintptr_t)(xi_my + (-4264)))
+#define l_10a8 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-4264)))
 #define l_10a0 (*(struct o_1010b200_v95 *)(uintptr_t)(xi_my + (-4256)))
 #define l_1098 ((uintptr_t *)(uintptr_t)(xi_my + (-4248)))
 #define l_1094 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4244)))
-#define l_1090 (*(uintptr_t *)(uintptr_t)(xi_my + (-4240)))
+#define l_1090 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4240)))
 #define l_1018 (*(struct o_1010b200_v183 *)(uintptr_t)(xi_my + (-4120)))
 #else
-    struct o_10010020_4 l_10cc;
+    struct o_10005a40_v6732 l_10cc;
     struct o_100013c0_t3 l_10c8;
-    struct o_10010020_4 l_10c4;
-    struct o_10010020_4 l_10c0;
-    struct o_10010020_4 l_10bc;
+    struct o_10005a40_v6732 l_10c4;
+    struct o_10005a40_v6732 l_10c0;
+    struct o_10005a40_v6732 l_10bc;
     struct o_100013c0_t3 l_10b8;
     uint8_t l_10b1;
     struct o_1010b200_v95 l_10b0;
-    struct o_10109430_1 l_10a8;
+    struct x_YmMcb l_10a8;
     struct o_1010b200_v95 l_10a0;
     uintptr_t l_1098[1];
     struct o_100013c0_t3 l_1094;
-    uintptr_t l_1090;
+    struct o_10005a40_v6146 l_1090;
     struct o_1010b200_v183 l_1018;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -123,10 +95,10 @@ uintptr_t FDtDataSet_parse(uint32_t pnx_entry, struct o_1010b200_1 *self, uintpt
     struct o_1010b200_v95 *t28;
     uintptr_t t29;
     uintptr_t t3;
-    uint32_t t30;
-    uint32_t t31;
+    uintptr_t t30;
+    uintptr_t t31;
     uintptr_t t32;
-    uint32_t t33;
+    uintptr_t t33;
     uintptr_t t34;
     uintptr_t t35;
     struct o_10109c60_0 *t36;
@@ -205,8 +177,8 @@ uintptr_t FDtDataSet_parse(uint32_t pnx_entry, struct o_1010b200_1 *self, uintpt
     self->f_1c = 0;
     self->f_24 = 0;
     self->f_20 = 0;
-    self->f_20 = (struct o_1010afc0_v1 *)(&self->f_10);
-    self->f_18 = (struct o_n18139 *)(&self->f_1c);
+    self->f_20 = (struct o_10074e60_v26 *)(&self->f_10);
+    self->f_18 = (struct o_n22128 *)(&self->f_1c);
     self->f_8 = (uintptr_t)c_10332e50;
     self->f_c_1 = (uint8_t)1u;
     self->f_e_2 = (uint16_t)0u;
@@ -216,22 +188,22 @@ uintptr_t FDtDataSet_parse(uint32_t pnx_entry, struct o_1010b200_1 *self, uintpt
     self->f_40 = 0;
     self->f_48 = 0;
     self->f_44 = 0;
-    self->f_44 = (struct o_1010afc0_v1 *)(&self->f_34);
-    self->f_3c = (struct o_n18132 *)(&self->f_40);
+    self->f_44 = (struct o_10074e60_v26 *)(&self->f_34);
+    self->f_3c = (struct o_n22124 *)(&self->f_40);
     self->f_2c = (uintptr_t)c_10332e54;
-    self->f_30 = (uint8_t)1u;
-    self->f_32 = (uint16_t)0u;
+    self->f_30_1 = (uint8_t)1u;
+    self->f_32_2 = (uint16_t)0u;
     self->f_58 = 0;
     self->f_60 = 0;
     self->f_5c = 0u;
     self->f_64 = 0;
     self->f_6c = 0;
     self->f_68 = 0;
-    self->f_68 = (struct o_1010afc0_v1 *)(&self->f_58);
+    self->f_68 = (struct o_10074e60_v26 *)(&self->f_58);
     self->f_60 = (struct o_1010b6d0_v36 *)(&self->f_64);
     self->f_50 = (uintptr_t)c_10332e58;
-    self->f_54 = (uint8_t)1u;
-    self->f_56 = (uint16_t)0u;
+    self->f_54_1 = (uint8_t)1u;
+    self->f_56_2 = (uint16_t)0u;
     l_10c0.f_0 = arg1;
     self->f_0 = (uintptr_t)c_10332e5c;
     *out_eax = arg1;
@@ -287,7 +259,7 @@ E_1010b2e7:;
     *out_edx = edx;
     {
         pnx_callee_esi = (*out_esi);
-        t11 = (GNString_ctor_PCUc(-4292, (uintptr_t)(&l_10a0), t10, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_1010b200_v95 *)pnx_callee_eax));
+        t11 = ((XI_AT(-4292) GNString_ctor_PCUc((struct o_10109120_0 *)(&l_10a0), t10, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_1010b200_v95 *)pnx_callee_eax));
     }
     t12 = (*out_edx);
     l_10c0.f_0 = (uintptr_t)(&g_1036bf24);
@@ -314,7 +286,7 @@ E_1010b317:;
     *out_edx = edx;
     {
         pnx_callee_esi = (*out_esi);
-        t18 = (GNString_ctor_PCUc(-4292, (uintptr_t)(&l_10b0), t17, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_1010b200_v95 *)pnx_callee_eax));
+        t18 = ((XI_AT(-4292) GNString_ctor_PCUc((struct o_10109120_0 *)(&l_10b0), t17, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_1010b200_v95 *)pnx_callee_eax));
     }
     t19 = (*out_edx);
     l_10c0.f_0 = (uintptr_t)(&g_1036bf1c);
@@ -364,7 +336,7 @@ E_1010b3a3:;
     return (uintptr_t)self;
 L_1010b35d:;
 E_1010b35d:;
-    t25 = l_1090;
+    t25 = l_1090.f_0;
     l_10c0.f_0 = t25;
     *out_eax = eax;
     *out_edx = t25;
@@ -378,7 +350,7 @@ E_1010b35d:;
     *out_edx = t27;
     {
         pnx_callee_esi = (*out_esi);
-        t28 = (NetCellFont_RefStringCtor(-4292, (uintptr_t)(&l_10b0), (uintptr_t)(&g_1036bf1c), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_1010b200_v95 *)pnx_callee_eax));
+        t28 = ((XI_AT(-4292) NetCellFont_RefStringCtor((struct o_10109120_0 *)(&l_10b0), (uintptr_t)(&g_1036bf1c), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_1010b200_v95 *)pnx_callee_eax));
     }
     t29 = (*out_edx);
     l_10c0.f_0 = (uintptr_t)t28;
@@ -388,14 +360,14 @@ E_1010b35d:;
     *out_edx = t29;
     {
         pnx_callee_eax = (*out_eax);
-        t30 = ((uint32_t)FDtDataSet_do_text_ctor(-4300, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&l_1018), (uintptr_t)t28, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), reg_ebp, (*out_ebx), reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg2, (uintptr_t)(&l_1018), (uintptr_t)t28));
+        t30 = FDtDataSet_do_text_ctor(-4300, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&l_1018), (uintptr_t)t28, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), reg_ebp, (*out_ebx), reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg2, (uintptr_t)(&l_1018), (uintptr_t)t28);
     }
-    t31 = (uint32_t)(*out_edx);
+    t31 = (*out_edx);
     *out_edx = t31;
     t32 = (XI_AT(-4288) NetCellFont_Release((struct o_101090a0_0 *)(&l_10b0), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
-    t33 = (uint32_t)(*out_edx);
+    t33 = (*out_edx);
     *out_edx = t33;
-    t34 = (FDtDataSet_FDtDataSet_do_GetNode((struct o_1010b6d0_0 *)self, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t34 = (FDtDataSet_FDtDataSet_do_GetNode((struct o_1010b6d0_0 *)self, (*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t35 = (*out_edx);
     eax = t34;
     edx = t35;
@@ -405,9 +377,6 @@ E_1010b35d:;
     return 0u;
 }
 
-#undef GNString_fn_10109110
-#undef GNString_ctor_PCUc
-#undef NetCellFont_RefStringCtor
 #undef FDtDataSet_do_text_ctor
 #undef l_1018
 #undef l_1090

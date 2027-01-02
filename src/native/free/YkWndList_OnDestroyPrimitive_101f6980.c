@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f6980 */
 #define XI_TYPED
 #include "YkWndList_OnDestroyPrimitive_101f6980.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndList_delete_children_101c7d10.h"
 
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
-#include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
 void YkWndList_OnDestroyPrimitive(uint32_t pnx_entry, struct o_101f6980_1 *self, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -23,7 +12,7 @@ void YkWndList_OnDestroyPrimitive(uint32_t pnx_entry, struct o_101f6980_1 *self,
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10055780_v93 *t1;
+    struct o_10005a40_v6773 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -63,7 +52,7 @@ void YkWndList_OnDestroyPrimitive(uint32_t pnx_entry, struct o_101f6980_1 *self,
     *out_edx = t5;
     {
         *out_ecx = g_105781f8;
-        t6 = ((uint32_t)CTkHelp_SetHelpString(-16, (*out_eax), 0u, 2u, out_ecx, out_edx));
+        t6 = (uint32_t)(XI_AT(-16) CTkHelp_SetHelpString((*out_eax), 0u, 2u, out_ecx, out_edx));
     }
     t7 = (*out_edx);
     if (self->f_4c == 0)
@@ -92,8 +81,6 @@ E_101f69cb:;
         return;
     }
 }
-
-#undef CTkHelp_SetHelpString
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndList_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndList_OnDestroyPrimitive(((a0) == 0x101f69c6u ? 1u : (a0) == 0x101f69cbu ? 2u : 0u), (struct o_101f6980_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

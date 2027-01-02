@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
 
-struct o_1018c890_v12 *CXiSchStatus_GetTargetAtelBuf(uint32_t pnx_entry, struct o_1018c8c0_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_1018c8c0_v57 *CXiSchStatus_GetTargetAtelBuf(uint32_t pnx_entry, struct o_1018c8c0_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
@@ -113,7 +113,7 @@ E_1018c8d4:;
     else
     {
     E_1018c8dc:;
-        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)edx)->f_20;
+        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)edx)->f_20;
     }
 E_1018c8ec:;
     if (((struct o_100013c0_t3 *)eax)->f_0 == 0u)
@@ -129,7 +129,7 @@ E_1018c8f1:;
     else
     {
     E_1018c8f9:;
-        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)edx)->f_20;
+        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)edx)->f_20;
     }
 E_1018c909:;
     if (((struct o_100013c0_v109 *)eax)->f_0->f_0 == 0u)
@@ -146,22 +146,22 @@ E_1018c911:;
     else
     {
     E_1018c919:;
-        ecx = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)edx)->f_20;
+        ecx = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)edx)->f_20;
     }
 E_1018c929:;
-    if (((struct o_1009e700_v151 *)eax)->f_78 == ((struct o_1000be50_v51 *)ecx)->f_4)
+    if (((struct o_10056ce0_v68 *)eax)->f_78 == ((struct o_1000d400_0 *)ecx)->f_4)
     {
-        edx = ((struct o_1009e700_v151 *)eax)->f_78;
+        edx = ((struct o_10056ce0_v68 *)eax)->f_78;
         goto L_1018c935;
     }
-    edx = ((struct o_1009e700_v151 *)eax)->f_78;
+    edx = ((struct o_10056ce0_v68 *)eax)->f_78;
 L_1018c933:;
 E_1018c933:;
     eax = 0u;
 L_1018c935:;
 E_1018c935:;
     *out_edx = edx;
-    return ((struct o_1018c890_v12 *)eax);
+    return ((struct o_1018c8c0_v57 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqQuatMul_Mul(uintptr_t arg1, struct o_1027a9f0_2 *arg2, uintptr_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uintptr_t SqQuatMul_Mul(uintptr_t arg1, struct o_1005ed30_2 *arg2, uintptr_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqQuatMul_Mul(a0, a1, a2, a3, a4, a5) SqQuatMul_Mul((uintptr_t)(uintptr_t)(a0), (struct o_1027a9f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5))
+#define SqQuatMul_Mul(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)SqQuatMul_Mul((uintptr_t)(uintptr_t)(a0), (struct o_1005ed30_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5)))
 #endif

@@ -19,19 +19,19 @@ uintptr_t sqmoMixerMotionEntrySize(void *self, uintptr_t in_edx, uintptr_t arg_0
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_1007dd40_10 *t4;
-    struct o_1007dd40_10 **t5;
+    struct x_CEnv *t4;
+    struct x_CEnv **t5;
     if (((int32_t)((struct o_10295670_3 *)arg_0x4)->f_2c->f_1c) >= 1)
     {
         eax = (uintptr_t)((struct o_10295670_3 *)arg_0x4)->f_2c;
@@ -56,7 +56,7 @@ L_102956a1:;
     t4 = ((struct o_10295140_t3 *)eax)->f_20[0];
     t5 = ((struct o_10295140_t3 *)eax)->f_20;
     arg_0x4 = (uintptr_t)t4;
-    return (XI_AT(0) chnBlendBuild_forward_helper((void *)t5, in_edx, (uintptr_t)((struct o_1007dd40_10 *)arg_0x4)));
+    return (XI_AT(0) chnBlendBuild_forward_helper((void *)t5, in_edx, (uintptr_t)((struct x_CEnv *)arg_0x4)));
 }
 
 #undef sq_debug_printf

@@ -18,11 +18,11 @@ uintptr_t RecvGmCommand(uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6146 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -56,7 +56,7 @@ uintptr_t RecvGmCommand(uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_
         reg_edx = edx;
         {
             l_c.f_0 = eax;
-            l_8 = (uintptr_t)(&((struct o_100e88c0_v12 *)esi)->p_14);
+            l_8.f_0 = (uintptr_t)(&((struct o_100e88c0_v12 *)esi)->p_14);
             gcGmPrintSend(-20, (uintptr_t)(&g_10361fe8), 0u, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, &reg_edx, &pnx_callee_esi, (uintptr_t)(&g_10361fe8));
         }
         t3 = (*out_ecx);

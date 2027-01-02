@@ -52,6 +52,9 @@ def text(root, entry, base, header):
         if not m or len(m.group(1).split(',')) != len(mine) or not all(n in it for n in got[0]):
             return None
     d, a, post, x87, ent = [], [], [], False, False
+    ent0 = any(p[1] == 'entry' for p in s['params'])
+    if ent0:
+        d.append('const uint32_t sp0_ = COW_ENTRY_SP0(g);')
     for i, (_n, k, x) in enumerate(s['params']):
         n = 'p%d_' % i
         if k == 'st':
@@ -68,7 +71,8 @@ def text(root, entry, base, header):
             a.append('&out_%s_v' % x)
             post.append('g->%s = out_%s_v;' % (x, x))
         else:
-            v = 'g->%s' % x if k[0] == 'r' else 'rd32(g->esp + 0x%xu)' % x
+            # entered at a block, g->esp is somewhere inside the frame: the words are counted from where the function began
+            v = 'sp0_' if x == 'esp' and ent0 else 'g->%s' % x if k[0] == 'r' else 'rd32(%s + 0x%xu)' % ('sp0_' if ent0 else 'g->esp', x)
             if k[1:] == 'f':
                 d.append('float const %s = cow_bits2f(%s);' % (n, v))
             elif k[1:] == 'p':
@@ -95,6 +99,7 @@ def text(root, entry, base, header):
     o += ['    ' + z for z in post] + (['    return r;'] if r else []) + ['}', '', '/* COW_ADAPTER BEGIN */',
           'void cow_adapter_%s(Guest* g)' % entry, '{',
           '    const uint32_t sp0 = COW_ENTRY_SP0(g);' if ent else '    const uint32_t sp0 = g->esp;',
+          *(['    extern uint32_t pnx_gcall_popped;', '    pnx_gcall_popped = %du;   /* a way out that is no jump through a pointer */' % s['pops']] if s.get('ptail') else []),
           '    %scow_fn_%s(g);' % ('const uint32_t r = ' if r else '', entry), '    g->esp = sp0;',
-          '    rt_return(g, %s, %du);' % ('r' if r else 'g->eax', s['pops']), '}', '/* COW_ADAPTER END */', '']
+          '    rt_return(g, %s, %s);' % ('r' if r else 'g->eax', 'pnx_gcall_popped' if s.get('ptail') else '%du' % s['pops']), '}', '/* COW_ADAPTER END */', '']
     return '\n'.join(o)

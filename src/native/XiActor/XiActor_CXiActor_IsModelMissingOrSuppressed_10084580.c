@@ -1,17 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084580 */
+#define XI_TYPED
 #include "XiActor_CXiActor_IsModelMissingOrSuppressed_10084580.h"
 
-void XiActor_CXiActor_IsModelMissingOrSuppressed(uint32_t param_1, uint32_t *out_eax)
+void XiActor_CXiActor_IsModelMissingOrSuppressed(struct o_10084580_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t eax;
+    struct o_1005e710_0 *eax;
     uint32_t t1;
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u)) == 0u) goto L_1008459d;
-    eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u));
-    t1 = xi_ld8(XI_PTR(unsigned char *, param_1 + 0x88u));
-    if ((t1 & 8u) != 0u) goto L_1008459d;
-    { *out_eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x128u)) >> 4u & 1u; return; }
-L_1008459d: ;
-    { *out_eax = 1u; return; }
+    if (param_1->f_70 == 0)
+    {
+        goto L_1008459d;
+    }
+    eax = param_1->f_70;
+    t1 = param_1->f_88;
+    if ((t1 & 8u) != 0u)
+    {
+        goto L_1008459d;
+    }
+    {
+        *out_eax = (eax->f_128 >> 4u) & 1u;
+        return;
+    }
+L_1008459d:;
+    {
+        *out_eax = 1u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_CXiActor_IsModelMissingOrSuppressed(a0, a1) XiActor_CXiActor_IsModelMissingOrSuppressed((struct o_10084580_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

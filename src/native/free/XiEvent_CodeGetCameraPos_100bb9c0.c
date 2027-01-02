@@ -36,7 +36,7 @@ void XiEvent_CodeGetCameraPos(struct o_100afee0_0 *self, double *pnx_st, unsigne
     uintptr_t t19;
     struct o_100bb9c0_v8 *t2;
     uint32_t t20;
-    struct o_1008f740_v11156 *t21;
+    struct o_100bb9c0_v68 *t21;
     uintptr_t t22;
     uint32_t t23;
     uintptr_t t25;
@@ -137,7 +137,7 @@ L_100bba68:;
 L_100bba1b:;
     *out_ecx = ecx;
     *out_edx = edx;
-    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_1008f740_v11156 *)pnx_callee_eax));
+    t21 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100bb9c0_v68 *)pnx_callee_eax));
     t22 = (*out_ecx);
     t23 = (uint32_t)(*out_edx);
     *out_edx = t23;

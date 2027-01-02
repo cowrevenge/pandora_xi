@@ -6,15 +6,15 @@
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 
-uintptr_t ZoneSetUp_step_GetTableValue_step_ResolveOrExit(struct o_10001e70_v187 **arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t ZoneSetUp_step_GetTableValue_step_ResolveOrExit(struct o_n22021 **arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
     struct o_100013c0_t3 l_c;
-    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -27,7 +27,7 @@ uintptr_t ZoneSetUp_step_GetTableValue_step_ResolveOrExit(struct o_10001e70_v187
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10001e70_v187 *t5;
+    struct o_10003710_t3 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -53,15 +53,15 @@ uintptr_t ZoneSetUp_step_GetTableValue_step_ResolveOrExit(struct o_10001e70_v187
             l_8.f_0 = in_esi;
             pnx_callee_eax = (*out_eax);
             *out_edx = edx;
-            t5 = ((struct o_10001e70_v187 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)esi + 0x5dcu), &pnx_callee_eax, out_ecx, out_edx)));
+            t5 = ((struct o_10003710_t3 *)(XI_AT(-20) Allocator_Generic(XI_ROOM((uint32_t)esi + 0x5dcu), &pnx_callee_eax, out_ecx, out_edx)));
         }
         t6 = (*out_edx);
-        *arg1 = t5;
+        *arg1 = (struct o_n22021 *)t5;
         *out_ebx = arg2;
         *out_edx = t6;
         {
             pnx_callee_eax = (*out_eax);
-            t7 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)g_10662dcc, 0u, arg2, (uintptr_t)t5, esi, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+            t7 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)g_10662dcc, 0u, arg2, (uintptr_t)t5, esi, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
         }
         t8 = (*out_edx);
         if (((uint8_t)arg3) != 1u)
@@ -87,4 +87,4 @@ uintptr_t ZoneSetUp_step_GetTableValue_step_ResolveOrExit(struct o_10001e70_v187
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneSetUp_step_GetTableValue_step_ResolveOrExit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) ZoneSetUp_step_GetTableValue_step_ResolveOrExit((struct o_10001e70_v187 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define ZoneSetUp_step_GetTableValue_step_ResolveOrExit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) ZoneSetUp_step_GetTableValue_step_ResolveOrExit((struct o_n22021 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

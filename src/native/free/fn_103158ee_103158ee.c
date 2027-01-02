@@ -20,7 +20,7 @@ uintptr_t fn_103158ee(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ebx, uin
     uintptr_t in_edx = in0_edx;
     {
         pnx_callee_eax = reg_eax;
-        ((XI_AT(-16) doexit(0u, (void *)self, param_1, 0u, 0u, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10001e70_v187 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-16) doexit(0u, (void *)self, param_1, 0u, 0u, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10001520_v178 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     return reg_eax;
 }

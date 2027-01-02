@@ -1,54 +1,57 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10001000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10001000 */
+#define XI_TYPED
 #include "game_global_state_routine_10001000.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t game_global_state_routine(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t game_global_state_routine(struct o_10001000_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ebp;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    if ((arg1 & 2u) == 0u) goto L_1000104b;
-    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u) < 0)
+    if ((arg1 & 2u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u;
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 3u;
+        goto L_1000104b;
+    }
+    if (((int32_t)((*(uint32_t *)((unsigned char *)self - 4)) - 1u)) < 0)
+    {
+        eax = (*(uint32_t *)((unsigned char *)self - 4)) - 1u;
+        ecx = (*(uint32_t *)((unsigned char *)self - 4)) * 3u;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) - 1u;
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 3u;
-        esi = (uint32_t)(uintptr_t)(self) + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 4u)) * 0xcu;
-        ebp = (XI_GLOBAL(uint32_t, 0x10329310u));
-        edi = eax + 1u;
-L_10001026: ;
-        t1 = xi_ld32(XI_PTR(unsigned char *, esi - 0xcu));
+        eax = (*(uint32_t *)((unsigned char *)self - 4)) - 1u;
+        ecx = (*(uint32_t *)((unsigned char *)self - 4)) * 3u;
+        esi = (uintptr_t)(&self->a_0[(int32_t)(*(uint32_t *)((unsigned char *)self - 4))]);
+        ebp = g_10329310;
+        edi = ((uint32_t)eax) + 1u;
+    L_10001026:;
+        t1 = ((uint32_t *)esi)[-3];
         *out_eax = eax;
         *out_edx = t1;
-        t2 = pnx_gcall_at((pnx_sp0_src - 0x10u), ebp, 0x12u, 0u, ecx, 0u, 1u, t1);
-        t3 = (*out_ecx);
-        t4 = (*out_edx);
+        t2 = XI_CALL_AT(-16, (uintptr_t)ebp, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t1);
+        t3 = (uint32_t)(*out_ecx);
+        t4 = (uint32_t)(*out_edx);
         if (edi != 1u)
         {
             eax = t2;
             ecx = t3;
-            esi = esi - 0xcu;
+            esi = (uintptr_t)(((uint32_t *)esi) + (-3));
             edi = edi - 1u;
             goto L_10001026;
         }
@@ -58,19 +61,19 @@ L_10001026: ;
     }
     if (arg1 & 1u)
     {
-        operator_delete((uint32_t)(uintptr_t)(self) - 4u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx);
-        t5 = (*out_edx);
+        (XI_AT(-16) operator_delete((uintptr_t)(((unsigned char *)self - 4)), &pnx_callee_eax, out_ecx));
+        t5 = (uint32_t)(*out_edx);
         edx = t5;
     }
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self) - 4u;
-L_1000104b: ;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
+    return (uintptr_t)(((unsigned char *)self - 4));
+L_1000104b:;
+    *out_eax = self->a_0[0].f_0_4;
     *out_edx = in_edx;
-    t6 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)));
-    t7 = pnx_gcall_at((pnx_sp0_src - 0x4u), (XI_GLOBAL(uint32_t, 0x10329310u)), 0x12u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, t6);
-    t8 = (*out_ecx);
-    t9 = (*out_edx);
+    t6 = self->a_0[0].f_0_4;
+    t7 = XI_CALL_AT(-4, (uintptr_t)g_10329310, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)t6);
+    t8 = (uint32_t)(*out_ecx);
+    t9 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t9;
@@ -80,10 +83,13 @@ L_1000104b: ;
         eax = t7;
         ecx = t8;
         edx = t9;
-        operator_delete((uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx);
-        t10 = (*out_edx);
+        (XI_AT(-12) operator_delete((uintptr_t)self, &pnx_callee_eax, out_ecx));
+        t10 = (uint32_t)(*out_edx);
         edx = t10;
     }
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_global_state_routine(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) game_global_state_routine((struct o_10001000_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

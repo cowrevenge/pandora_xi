@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndItemBase_ctor(struct o_10166670_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
+void YkWndItemBase_ctor(struct o_101e2b10_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndItemBase_ctor(a0, a1, a2, a3) (XI_SP(a1) YkWndItemBase_ctor((struct o_10166670_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YkWndItemBase_ctor(a0, a1, a2, a3) (XI_SP(a1) YkWndItemBase_ctor((struct o_101e2b10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

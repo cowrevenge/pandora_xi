@@ -7,14 +7,14 @@ uintptr_t sqLocalTime(uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = (uint32_t)arg_0x4;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = 0u;
@@ -57,9 +57,9 @@ uintptr_t sqLocalTime(uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uin
         edx = ((uint32_t)edx) - 1u;
         arg_0x4 = (uint32_t)ecx;
     }
-    l_8.f_0 = (uintptr_t)(&a_4);
+    l_8.f_0 = (uintptr_t)(&arg_at_4);
     *out_edx = edx;
-    t3 = ((struct o_10028cd0_v255 *)(XI_AT(-12) localtime((void *)(*out_ecx), reg_ebp, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&a_4), &pnx_callee_eax, out_ecx, out_edx)));
+    t3 = ((struct o_10028cd0_v255 *)(XI_AT(-12) localtime((void *)(*out_ecx), reg_ebp, reg_edi, (*out_edx), reg_esi, (uintptr_t)(&arg_at_4), &pnx_callee_eax, out_ecx, out_edx)));
     t4 = (*out_edx);
     t5 = esi + t3->f_14;
     t3->f_14 = t5;
@@ -67,7 +67,7 @@ uintptr_t sqLocalTime(uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uin
     return reg_eax;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_4
 #undef l_8
 

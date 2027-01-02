@@ -5,7 +5,6 @@
 
 uintptr_t item_container_is_accessible_wrapper_shared_step(void *self, uintptr_t arg1, struct o_10002760_0 *arg2, struct o_100013c0_t3 *arg3, uint32_t in_df, uintptr_t in_eax)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
@@ -40,14 +39,14 @@ L_101cbad8:;
     {
         {
             reg_ecx = (uintptr_t)self;
-            t1 = ((XI_AT(-20) CTkChat_OnDrawPrimitive_shared_step_c(arg1 + 9u, reg_ebx, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx)), pnx_callee_eax);
+            t1 = (CTkChat_OnDrawPrimitive_shared_step_c(arg1 + 9u, reg_ebx, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), pnx_callee_eax);
         }
         esi = t1;
         edi = (uintptr_t)arg2;
         ecx = 5u;
         while ((uint32_t)ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10147ac0_v622 *)esi)->f_0;
+            *((uintptr_t *)edi) = ((struct o_101c9fa0_v5 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -65,4 +64,4 @@ L_101cbad8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_container_is_accessible_wrapper_shared_step(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a6) item_container_is_accessible_wrapper_shared_step((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10002760_0 *)(uintptr_t)(a2), (struct o_100013c0_t3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5))))
+#define item_container_is_accessible_wrapper_shared_step(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)item_container_is_accessible_wrapper_shared_step((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10002760_0 *)(uintptr_t)(a2), (struct o_100013c0_t3 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5)))

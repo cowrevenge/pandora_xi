@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c6cc0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step_101c6cc0.h"
 
@@ -9,7 +10,7 @@ void YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(struct o_101c6c
     self->f_4 = 0u;
     for (uint32_t i = 0u; i < 100u; ++i)
     {
-        self->a_c[(int32_t)i].f_0 = (uint16_t)0xFFFFu;
+        *(uint16_t *)((unsigned char *)self + XI_BY(0xc, 0x18) + ((int32_t)i) * XI_BY(8, 16)) = (uint16_t)0xFFFFu;
     }
 }
 

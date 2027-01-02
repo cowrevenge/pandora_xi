@@ -1,48 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10134d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10134d00 */
+#define XI_TYPED
 #include "AbilitySortMenuSubC_OnKeyDown_10134d00.h"
 #include "AbilitySortMenuSubC_OnKeyDown_inner_step_10134990.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-uint32_t AbilitySortMenuSubC_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t AbilitySortMenuSubC_OnKeyDown(struct o_1012e6d0_v172 *self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if ((uint32_t)(int16_t)arg1 == 5u) goto L_10134d24;
-    if ((uint32_t)(int16_t)arg1 != 6u)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((uint32_t)((int16_t)arg1)) == 5u)
     {
-        eax = (uint32_t)(int16_t)arg1 - 6u;
+        goto L_10134d24;
+    }
+    if (((uint32_t)((int16_t)arg1)) != 6u)
+    {
+        eax = ((uint32_t)((int16_t)arg1)) - 6u;
         edx = in_edx;
         goto L_10134d40;
     }
-    t1 = xi_ld32(self + (8));
+    t1 = self->a_0[0].f_8_4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_sp0_src - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (XI_AT(-16) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t1, 1u, t1, (*out_edx), out_eax, out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
-L_10134d24: ;
-    *out_eax = (uint32_t)(int16_t)arg1 - 5u;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = AbilitySortMenuSubC_OnKeyDown_inner_step(0u, arg2, (pnx_esp - 0x8u), arg2, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    t5 = xi_ld32(self + (8));
+L_10134d24:;
+    *out_eax = ((uint32_t)((int16_t)arg1)) - 5u;
+    t4 = (XI_AT(-12) AbilitySortMenuSubC_OnKeyDown_inner_step(0u, (struct o_10134990_1 *)arg2, arg2, &pnx_callee_ecx, out_edx));
+    t5 = self->a_0[0].f_8_4;
     *out_edx = t5;
-    t6 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t5, 1u, t4, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (XI_AT(-16) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t5, 1u, t4, (*out_edx), out_eax, out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-L_10134d40: ;
+L_10134d40:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define AbilitySortMenuSubC_OnKeyDown(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) AbilitySortMenuSubC_OnKeyDown((struct o_1012e6d0_v172 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

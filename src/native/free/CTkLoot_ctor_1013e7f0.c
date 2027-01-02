@@ -12,7 +12,7 @@ void CTkLoot_ctor(struct o_1013e7f0_0 *param_1, uintptr_t *out_eax, uintptr_t *o
     uint32_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     param_1->f_e = (uint16_t)0xffffu;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1u;

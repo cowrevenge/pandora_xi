@@ -22,12 +22,12 @@ void XiEvent_CodeSetStatusEvent(struct o_100b3540_0 *param_1, uintptr_t in_esi, 
             t1 = ((XI_AT(-12) XiEvent_getwork(1u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         eax = t1;
-        t2 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_120_1;
+        t2 = ((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_120_1;
         if ((t2 & 4u) == 0u)
         {
             eax = (uint32_t)eax + 0x12u;
             ecx = g_10480af0.a_0[param_1->f_2_2];
-            ((struct o_10077cf0_v12 *)ecx)->f_174 = eax;
+            ((struct o_10077950_v12 *)ecx)->f_174 = eax;
         }
     }
     t3 = param_1->f_256;

@@ -1,17 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007adc0 */
 #define XI_TYPED
 #include "cmdf_COM_ITEM_1007adc0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "YkWndItemUse_wraps_SetFields78D0_101f3570.h"
 #include "item_find_in_bags_by_name_101efd00.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t cmdf_COM_ITEM(void *self, uint32_t arg3, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -23,7 +17,7 @@ uint32_t cmdf_COM_ITEM(void *self, uint32_t arg3, uint32_t in_df, uintptr_t in_e
     uint32_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -491,8 +485,6 @@ L_1007b08b:;
     *out_edx = edx;
     return arg3;
 }
-
-#undef CTkInspect_fn_100eb490
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmdf_COM_ITEM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) cmdf_COM_ITEM((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

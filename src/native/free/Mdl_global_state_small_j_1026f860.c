@@ -17,7 +17,7 @@ uintptr_t Mdl_global_state_small_j(struct o_100013c0_t3 *arg1, uintptr_t *out_ed
         eax = g_1099aedc;
         edx = 0u;
     L_1026f871:;
-        if ((((struct o_1026f550_v0 *)eax)->f_0 & 0x20u) != 0u)
+        if ((((struct o_1026f550_v0 *)eax)->f_0_1 & 0x20u) != 0u)
         {
             edx = edx + 1u;
         }

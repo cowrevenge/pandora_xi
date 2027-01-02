@@ -2,16 +2,10 @@
 #define XI_TYPED
 #include "guild_request_buy_or_sell_list_100eb0b0.h"
 #include "cow_net_clock_seconds_100dc080.h"
+#include "gcGuildGetList_shared_step_100eaeb0.h"
 #include "send_0x0AB_guild_buylist_100eb100.h"
 #include "send_0x0AD_guild_selllist_100eb130.h"
 
-/* not converted yet: gcGuildGetList_shared_step */
-#ifdef XI_JUDGE32
-#include "gcGuildGetList_shared_step_100eaeb0.h"
-#define gcGuildGetList_shared_step(a0, a1) ((uintptr_t)(uint32_t)(gcGuildGetList_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1)))
-#else
-extern uintptr_t gcGuildGetList_shared_step(uintptr_t, uintptr_t *);
-#endif
 uint32_t guild_request_buy_or_sell_list(void *self, uint32_t arg1, uintptr_t in_ecx, uintptr_t in_edx, uintptr_t machine_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -68,8 +62,6 @@ L_100eb0f3:;
     }
     return 0u;
 }
-
-#undef gcGuildGetList_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define guild_request_buy_or_sell_list(a0, a1, a2, a3, a4, a5, a6) guild_request_buy_or_sell_list((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

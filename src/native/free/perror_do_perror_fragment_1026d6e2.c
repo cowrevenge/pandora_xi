@@ -7,26 +7,26 @@ void perror_do_perror_fragment(uint32_t pnx_entry, void *self, struct o_1026d6e2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t loc_4;
     uint32_t loc_8;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     switch (pnx_entry)
     {
         case 1:
@@ -80,14 +80,14 @@ void perror_do_perror_fragment(uint32_t pnx_entry, void *self, struct o_1026d6e2
     else
     {
     E_1026d6ef:;
-        t1 = (uint32_t)arg1->f_1006c;
+        t1 = arg1->f_1006c;
         l_c.f_0 = t1;
         *out_eax = (uintptr_t)arg1;
         *out_ecx = (uintptr_t)arg1;
         *out_edx = t1;
         t2 = XI_CALL_AT(-8, (uintptr_t)g_10329424, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t3 = (*out_ecx);
-        t4 = (uint32_t)(*out_edx);
+        t4 = (*out_edx);
         *out_cf = 0u;
         *out_pf = PARITY(0u);
         *out_af = 0u;
@@ -98,7 +98,7 @@ void perror_do_perror_fragment(uint32_t pnx_entry, void *self, struct o_1026d6e2
         *out_edx = t4;
         t5 = (uint32_t)perror_fragment(0u);
         t6 = (*out_ecx);
-        t7 = (uint32_t)(*out_edx);
+        t7 = (*out_edx);
         if (t5 != 1u)
         {
             eax = t5;

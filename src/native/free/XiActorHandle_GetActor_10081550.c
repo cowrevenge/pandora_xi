@@ -1,74 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10081550 */
+#define XI_TYPED
 #include "XiActorHandle_GetActor_10081550.h"
 #include "ActorHandle_Constructor_100814a0.h"
 #include "ActorHandle_Destructor_100814e0.h"
 #include "ActorHandle_SetFields_10081530.h"
 
-uint32_t XiActorHandle_GetActor(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t XiActorHandle_GetActor(struct o_10081550_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_100013c0_t3 l_c;
+#endif
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) * 4u)) == 0u)
+    l_10.f_0 = in_esi;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)self->f_4)] == 0)
     {
         edx = in_edx;
         goto L_100815cc;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) * 4u));
-    if (!(xi_ld32(XI_PTR(unsigned char *, eax + 0x120u)) >> 9u & 1u)) goto L_10081587;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x78u)) != xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))) goto L_10081587;
-    edx = xi_ld32(XI_PTR(unsigned char *, eax + 0x78u));
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)self->f_4)];
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u))
+    {
+        goto L_10081587;
+    }
+    if (((struct o_10077950_v12 *)eax)->f_78 != self->f_8)
+    {
+        goto L_10081587;
+    }
+    edx = ((struct o_10077950_v12 *)eax)->f_78;
     *out_edx = edx;
-    return xi_ld32(XI_PTR(unsigned char *, eax + 0xa0u));
-L_10081587: ;
+    return ((struct o_10077950_v12 *)eax)->f_a0;
+L_10081587:;
     edx = 0u;
-L_10081589: ;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u)) == 0u)
+L_10081589:;
+    if (g_10480af0.a_0[(int32_t)((uint32_t)edx)] == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u));
+        eax = g_10480af0.a_0[(int32_t)((uint32_t)edx)];
         goto L_100815b1;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u));
-    if (!(xi_ld32(XI_PTR(unsigned char *, eax + 0x120u)) >> 9u & 1u)) goto L_100815b1;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x78u)) == 0x4000000u)
+    eax = g_10480af0.a_0[(int32_t)((uint32_t)edx)];
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x78u));
         goto L_100815b1;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax + 0x78u));
-    if (eax == xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))) goto L_100815d3;
-L_100815b1: ;
-    if ((int32_t)(edx + 1u) < 2304)
+    if (((struct o_10077950_v12 *)eax)->f_78 == 0x4000000u)
     {
-        edx = edx + 1u;
+        eax = ((struct o_10077950_v12 *)eax)->f_78;
+        goto L_100815b1;
+    }
+    eax = ((struct o_10077950_v12 *)eax)->f_78;
+    if (eax == self->f_8)
+    {
+        goto L_100815d3;
+    }
+L_100815b1:;
+    if (((int32_t)(((uint32_t)edx) + 1u)) < 2304)
+    {
+        edx = ((uint32_t)edx) + 1u;
         goto L_10081589;
     }
-    edx = edx + 1u;
+    edx = ((uint32_t)edx) + 1u;
     *out_eax = eax;
-    *out_edx = edx;
-    t3 = ActorHandle_Constructor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    t4 = (*out_edx);
+    *out_edx = (uint32_t)edx;
+    t3 = ActorHandle_Constructor((struct o_100814a0_0 *)(&l_c));
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    t5 = (*out_edx);
+    ActorHandle_Destructor((struct o_10004ed0_0 *)(&l_c));
+    t5 = (uint32_t)(*out_edx);
     edx = t5;
-L_100815cc: ;
+L_100815cc:;
     *out_edx = edx;
     return 0u;
-L_100815d3: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u)) + 0x78u));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edx * 4u)) + 0x74u));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
-    ActorHandle_SetFields(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self)), t2, t1);
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
-    return xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) * 4u)) + 0xa0u));
+L_100815d3:;
+    t1 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)edx)])->f_78;
+    l_14.f_0 = t1;
+    t2 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)edx)])->f_74;
+    l_18.f_0 = t2;
+    ActorHandle_SetFields((struct o_10067a30_1 *)self, t2, t1);
+    *out_edx = self->f_4;
+    return ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)self->f_4)])->f_a0;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActorHandle_GetActor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) XiActorHandle_GetActor((struct o_10081550_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

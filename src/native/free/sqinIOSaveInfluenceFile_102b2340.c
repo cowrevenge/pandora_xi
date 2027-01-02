@@ -2,6 +2,8 @@
 #define XI_TYPED
 #include "sqinIOSaveInfluenceFile_102b2340.h"
 #include "fn_10311f70_10311f70.h"
+#include "mdlview_printf_to_output_10291220.h"
+#include "sqinIOWriteInfluenceObject_102b2420.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -15,18 +17,6 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
 /* not converted yet: sqSQOWriteHeader */
 #ifdef XI_JUDGE32
 #include "sqSQOWriteHeader_1029cd60.h"
@@ -39,37 +29,25 @@ extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintpt
 extern uintptr_t sqSQOWriteHeader(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqSQOWriteHeader(sp, ...) (sqSQOWriteHeader)(__VA_ARGS__)
 #endif
-/* not converted yet: sqinIOWriteInfluenceObject */
-#ifdef XI_JUDGE32
-#include "sqinIOWriteInfluenceObject_102b2420.h"
-#ifdef XI_STACK
-#define sqinIOWriteInfluenceObject(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20) (sqinIOWriteInfluenceObject)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#else
-#define sqinIOWriteInfluenceObject(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20) (sqinIOWriteInfluenceObject)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
-#endif
-#else
-extern void sqinIOWriteInfluenceObject(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqinIOWriteInfluenceObject(sp, ...) (sqinIOWriteInfluenceObject)(__VA_ARGS__)
-#endif
-void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_100013c0_t3 l_c;
-    struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -98,7 +76,7 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -106,9 +84,9 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     uintptr_t t8;
     void *t9;
     *out_edx = in_edx;
-    t1 = mdlview_printf_to_output(-24, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi);
+    t1 = (XI_AT(-24) mdlview_printf_to_output(0u, (uintptr_t)self, arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
     t2 = ((void *)(*out_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t1 != 0)
     {
         ecx = (uintptr_t)t2;
@@ -121,7 +99,7 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     edx = t3;
     *out_eax = eax;
     *out_ecx = ecx;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     {
         l_14.f_0 = (uintptr_t)(&g_103bf904);
         t4 = sq_debug_printf(-28, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
@@ -134,7 +112,7 @@ void sqinIOSaveInfluenceFile(void *self, struct o_102b2340_1 *arg1, uintptr_t ar
     }
     return;
 L_102b2381:;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     t7 = arg1->f_0;
     {
         l_10.f_0 = (uint32_t)t7;
@@ -187,7 +165,7 @@ L_102b23c1:;
     }
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    (sqinIOWriteInfluenceObject(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, esi, in_df, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, reg_ebx, (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-24) sqinIOWriteInfluenceObject(0u, ((void *)(*out_ecx)), (struct o_102b2420_2 *)arg1, esi, in_df, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, reg_ebx, (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     *out_edi = (uintptr_t)arg1;
@@ -211,7 +189,7 @@ L_102b23e0:;
     t20 = arg1->f_0;
     {
         l_1c.f_0 = t20;
-        sq_debug_printf(-36, (uintptr_t)(&g_103bf930), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf930));
+        sq_debug_printf(-36, (uintptr_t)(((struct o_103bf930 *)&g_103bf904.p_2c)), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(((struct o_103bf930 *)&g_103bf904.p_2c)));
     }
     t21 = (*out_ecx);
     t22 = (*out_edx);
@@ -226,9 +204,7 @@ L_102b23e0:;
 }
 
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
 #undef sqSQOWriteHeader
-#undef sqinIOWriteInfluenceObject
 #undef l_10
 #undef l_14
 #undef l_1c
@@ -238,4 +214,4 @@ L_102b23e0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinIOSaveInfluenceFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a15) sqinIOSaveInfluenceFile((void *)(uintptr_t)(a0), (struct o_102b2340_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define sqinIOSaveInfluenceFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a15) sqinIOSaveInfluenceFile((void *)(uintptr_t)(a0), (struct o_102b2340_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

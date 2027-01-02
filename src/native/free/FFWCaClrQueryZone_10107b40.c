@@ -10,9 +10,9 @@ void FFWCaClrQueryZone(struct o_10107b40_0 *param_1, uintptr_t *out_eax)
         return;
     }
     param_1->f_4e = (uint8_t)((uint32_t)(param_1->f_4e & 0xfd));
-    param_1->f_22 = (uint16_t)0xffff;
+    param_1->f_22_2 = (uint16_t)0xffff;
     param_1->f_0 = (uint32_t)((uint32_t)(param_1->f_0 & 0xfffffffd));
-    param_1->f_24 = (uint16_t)0xffff;
+    param_1->f_24_2 = (uint16_t)0xffff;
     *out_eax = 1;
     return;
 }

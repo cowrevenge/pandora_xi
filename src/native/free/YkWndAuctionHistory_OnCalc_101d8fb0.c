@@ -19,15 +19,15 @@ uintptr_t YkWndAuctionHistory_OnCalc(struct o_101d8fb0_0 *self, uint32_t arg1, u
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    if (((struct o_100ae3f0_v552 *)g_10578204)->f_8 != 0)
+    if (((struct o_100b9d90_v220 *)g_10578204)->f_8 != 0)
     {
-        eax = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+        eax = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
         ecx = g_10578204;
         edx = in_edx;
     }
     else
     {
-        eax = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+        eax = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
         ecx = g_10578204;
         {
             *out_edx = in_edx;
@@ -47,7 +47,7 @@ uintptr_t YkWndAuctionHistory_OnCalc(struct o_101d8fb0_0 *self, uint32_t arg1, u
         eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg1);
         t3 = (((uint32_t)eax) & 0xffff0000u) | self->f_898;
         *out_edx = edx;
-        t4 = CTkItemInfo_CTkItemInfo_open_or_reset((struct o_1013e260_0 *)((struct o_10142830_v70 *)ecx), 0u, t3, 0u, 0u, t3, (*out_edx), &pnx_callee_eax);
+        t4 = CTkItemInfo_CTkItemInfo_open_or_reset((struct o_1013e260_0 *)ecx, 0u, t3, 0u, 0u, t3, (*out_edx), &pnx_callee_eax);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

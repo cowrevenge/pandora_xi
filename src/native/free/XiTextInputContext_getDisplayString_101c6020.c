@@ -7,9 +7,9 @@ uintptr_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, uintptr_t self
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uint32_t reg_edx = 0u;
     uintptr_t eax;
@@ -18,19 +18,19 @@ uintptr_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, uintptr_t self
     {
         case 1:
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c6033;
         case 2:
             eax = (*out_eax);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101c6044;
         case 3:
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             self = (uint32_t)(*out_eax) - 0x3a0u;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101c6050;
         default:
             break;

@@ -7,9 +7,9 @@ uint32_t MogLayout2Menu_wraps_CanBePut(struct o_101ce130_0 *self, uint32_t in_ed
 {
     uint32_t ebp;
     uint32_t ebx;
-    struct o_101cd150_v27 *ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    struct o_101cd150_v27 **esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -30,11 +30,11 @@ uint32_t MogLayout2Menu_wraps_CanBePut(struct o_101ce130_0 *self, uint32_t in_ed
         if (((int32_t)self->f_6c) > 0)
         {
             ebx = 0u;
-            esi = &self->a_70[0];
+            esi = (uintptr_t)(&self->p_70);
         L_101ce151:;
-            if ((*esi) != 0)
+            if ((*((uint32_t *)esi)) != 0u)
             {
-                ecx = *esi;
+                ecx = *((uint32_t *)esi);
                 *out_edx = edx;
                 t4 = MogLayout2Menu_wraps_CanBePut((struct o_101ce130_0 *)ecx, (uint32_t)(*out_edx), out_edx);
                 t5 = (uint32_t)(*out_edx);
@@ -44,7 +44,7 @@ uint32_t MogLayout2Menu_wraps_CanBePut(struct o_101ce130_0 *self, uint32_t in_ed
             if (((int32_t)(ebx + 1u)) < ((int32_t)self->f_6c))
             {
                 ebx = ebx + 1u;
-                esi = esi + (1);
+                esi = (uintptr_t)(((uint32_t *)esi) + (1));
                 goto L_101ce151;
             }
         }

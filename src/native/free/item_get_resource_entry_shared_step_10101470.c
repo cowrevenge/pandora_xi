@@ -3,19 +3,19 @@
 #include "item_get_resource_entry_shared_step_10101470.h"
 #include "item_get_resource_entry_shared_step_inner_step_10101950.h"
 
-uint32_t item_get_resource_entry_shared_step(uint32_t arg4, struct o_10101470_1 *arg1, struct o_10028cd0_v170 *arg2, uintptr_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_esi)
+uint32_t item_get_resource_entry_shared_step(uint32_t arg4, struct o_10101470_1 *arg1, struct o_10005a40_v6916 *arg2, uintptr_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1084 (*(struct o_10040220_v766 *)(uintptr_t)(xi_my + (-4228)))
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
+#define l_1084 ((uint16_t *)(uintptr_t)(xi_my + (-4228)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
 #define l_78 (*(uint32_t *)(uintptr_t)(xi_my + (-120)))
 #define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(uint16_t *)(uintptr_t)(xi_my + (-100)))
@@ -30,17 +30,17 @@ uint32_t item_get_resource_entry_shared_step(uint32_t arg4, struct o_10101470_1 
 #define l_52 (*(uint16_t *)(uintptr_t)(xi_my + (-82)))
 #define l_50 (*(uint16_t *)(uintptr_t)(xi_my + (-80)))
 #define l_4e (*(uint16_t *)(uintptr_t)(xi_my + (-78)))
-#define l_4c (*(struct o_10017c20_3 *)(uintptr_t)(xi_my + (-76)))
+#define l_4c (*(struct o_100991f0_r *)(uintptr_t)(xi_my + (-76)))
 #else
-    struct o_10040220_v766 l_1084;
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
+    uint16_t l_1084[2044];
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
     uint32_t l_78;
     struct o_100013c0_t3 l_74;
-    struct o_10010020_4 l_70;
+    struct o_10005a40_v6732 l_70;
     struct o_100013c0_t3 l_6c;
     struct o_100013c0_t3 l_68;
     uint16_t l_64;
@@ -55,7 +55,7 @@ uint32_t item_get_resource_entry_shared_step(uint32_t arg4, struct o_10101470_1 
     uint16_t l_52;
     uint16_t l_50;
     uint16_t l_4e;
-    struct o_10017c20_3 l_4c;
+    struct o_100991f0_r l_4c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -63,24 +63,24 @@ uint32_t item_get_resource_entry_shared_step(uint32_t arg4, struct o_10101470_1 
     uint32_t reg_ebp = in_ebp;
     uint32_t reg_edi = in_edi;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t13;
     uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
     uint32_t t18;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
@@ -201,7 +201,7 @@ L_10101621:;
     {
         goto L_10101671;
     }
-    edx = ecx - 0x803u;
+    edx = (uint32_t)ecx - 0x803u;
     if (edx != 1u)
     {
         goto L_10101834;
@@ -273,7 +273,7 @@ L_10101719:;
     {
         goto L_10101789;
     }
-    edx = ecx - 0x806u;
+    edx = (uint32_t)ecx - 0x806u;
     if (edx != 1u)
     {
         goto L_10101834;
@@ -360,7 +360,7 @@ L_10101834:;
     l_5e = (uint16_t)0x7fdu;
     l_5c = (uint16_t)0x7fbu;
     l_5a = (uint16_t)0x7fau;
-    t12 = l_1084.a_0[(int32_t)ecx];
+    t12 = l_1084[(int32_t)((uint32_t)ecx)];
     arg1->a_0[(int32_t)arg4].f_4 = 1u;
     arg1->a_0[(int32_t)arg4].f_0 = t12;
     l_74.f_0 = in_edi;
@@ -368,7 +368,7 @@ L_10101834:;
     esi = arg3;
     edi = (uintptr_t)(&l_4c);
     ecx = 0x13u;
-    while (ecx)
+    while ((uint32_t)ecx)
     {
         ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
@@ -433,4 +433,4 @@ L_10101914:;
 #undef l_8c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_get_resource_entry_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) item_get_resource_entry_shared_step((a0), (struct o_10101470_1 *)(uintptr_t)(a1), (struct o_10028cd0_v170 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define item_get_resource_entry_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) item_get_resource_entry_shared_step((a0), (struct o_10101470_1 *)(uintptr_t)(a1), (struct o_10005a40_v6916 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

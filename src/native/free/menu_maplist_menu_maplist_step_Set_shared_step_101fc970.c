@@ -1,42 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fc970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fc970 */
+#define XI_TYPED
 #include "menu_maplist_menu_maplist_step_Set_shared_step_101fc970.h"
 
-uint32_t menu_maplist_menu_maplist_step_Set_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t menu_maplist_menu_maplist_step_Set_shared_step(uint32_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3)
 {
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-
-    if ((XI_GLOBAL(uint8_t, 0x103821f5u)) == 0u)
+    if (((struct o_103821f5 *)&g_103821f0.p_5)->a_0[0].f_0 == 0u)
     {
         eax = 0u;
     }
     else
     {
         eax = 0u;
-        ecx = 0x103821f3u;
+        ecx = (uintptr_t)(((struct o_103821f3 *)&g_103821f0.p_3));
         edx = arg3;
-L_101fc997: ;
-        if ((int32_t)eax >= (int32_t)arg4) goto L_101fc9c1;
-        if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ecx - 3u)) == arg1)
+    L_101fc997:;
+        if (((int32_t)eax) >= ((int32_t)arg4))
         {
-            if (xi_ld8(XI_PTR(unsigned char *, ecx)) != 0u)
+            goto L_101fc9c1;
+        }
+        if ((uint32_t)((int16_t)(*(uint16_t *)((unsigned char *)((struct o_101fc970_v3 *)ecx) - 3))) == arg1)
+        {
+            if (((struct o_101fc970_v3 *)ecx)->f_0_1 != 0u)
             {
-                t1 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ecx - 1u));
-                xi_st32(XI_PTR(unsigned char *, arg2 + edx - arg3), (uint32_t)(t1));
-                xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ecx))));
-                eax = eax + 1u;
-                edx = edx + 4u;
+                t1 = (uint32_t)((int8_t)(*(uint8_t *)((unsigned char *)((struct o_101fc970_v3 *)ecx) - 1)));
+                *(uint32_t *)(arg2 + (uintptr_t)((uint32_t *)edx) - arg3) = t1;
+                *((uint32_t *)edx) = (uint32_t)((uint32_t)((int8_t)((struct o_101fc970_v3 *)ecx)->f_0_1));
+                eax = (uint32_t)eax + 1u;
+                edx = (uintptr_t)(((uint32_t *)edx) + (1));
             }
         }
-        if (xi_ld8(XI_PTR(unsigned char *, ecx + 0x10u)) != 0u)
+        if (((struct o_101fc970_v3 *)ecx)[1].f_2 != 0u)
         {
-            ecx = ecx + 0xeu;
+            ecx = (uintptr_t)((((struct o_101fc970_v3 *)ecx) + (1)));
             goto L_101fc997;
         }
     }
-L_101fc9c1: ;
+L_101fc9c1:;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_maplist_menu_maplist_step_Set_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)menu_maplist_menu_maplist_step_Set_shared_step((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

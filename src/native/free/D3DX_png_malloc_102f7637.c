@@ -4,7 +4,7 @@
 #include "D3DX_png_error_102ef234.h"
 #include "fn_10312fd6_10312fd6.h"
 
-uintptr_t D3DX_png_malloc(struct o_102ef267_4 *arg1, void *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DX_png_malloc(struct o_102bc97e_7 *arg1, void *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -49,4 +49,4 @@ L_102f766a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_malloc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) D3DX_png_malloc((struct o_102ef267_4 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))
+#define D3DX_png_malloc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) D3DX_png_malloc((struct o_102bc97e_7 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -1,84 +1,98 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101baed0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101baed0 */
+#define XI_TYPED
 #include "FsWordCompletion_Construct_101baed0.h"
 #include "FsWordCategory_ctor_101ba570.h"
 #include "FsWordEntry_ctor_101bc740.h"
 
-void FsWordCompletion_Construct(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FsWordCompletion_Construct(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uint32_t in_ebx = 0u;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uint32_t in_edi = 0u;
     uint32_t in_ebp = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     *out_edx = in_edx;
-    t1 = FsWordEntry_ctor(XI_CAST(uint32_t *, param_1 + 0x18u));
+    t1 = FsWordEntry_ctor((struct o_101bc740_0 *)(param_1 + 0x18u));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1f8u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1f9u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1fau), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x1fbu), (uint8_t)(0u));
+    ((struct o_101baed0_0 *)param_1)->f_1f8 = (uint8_t)0u;
+    ((struct o_101baed0_0 *)param_1)->f_1f9 = (uint8_t)0u;
+    ((struct o_101baed0_0 *)param_1)->f_1fa = (uint8_t)0u;
+    ((struct o_101baed0_0 *)param_1)->f_1fb = (uint8_t)0u;
     ebp = 0x40u;
     edi = param_1 + 0x22cu;
-L_101baf03: ;
+L_101baf03:;
     *out_eax = eax;
     *out_edx = edx;
-    { pnx_callee_eax = (*out_eax); pnx_callee_esi = (*out_esi); t3 = (FsWordCategory_ctor(edi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        pnx_callee_esi = (*out_esi);
+        t3 = (FsWordCategory_ctor((struct o_101ba570_0 *)((struct o_101baed0_v18 *)edi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
     if (ebp != 1u)
     {
         ebp = ebp - 1u;
-        edi = edi + 0x1f0u;
+        edi = (uintptr_t)((((struct o_101baed0_v18 *)edi) + (1)));
         goto L_101baf03;
     }
-    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0xcu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x200u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x208u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x20cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x210u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x10u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0u));
+    ((struct o_101baed0_0 *)param_1)->f_8 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_c = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_200 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_208 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_20c = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_210 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_0_1 = (uint8_t)0u;
+    ((struct o_101baed0_0 *)param_1)->f_4 = 1u;
+    ((struct o_101baed0_0 *)param_1)->f_10 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_14 = 0u;
     edi = param_1 + 0x30u;
     eax = 0u;
     ecx = 0x70u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st16(XI_PTR(unsigned char *, edi), (uint16_t)((uint16_t)(uint16_t)eax));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1f4u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x214u), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x218u), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x21cu), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x220u), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1fcu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x204u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x224u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x228u), (uint32_t)(0u));
+    while (ecx)
+    {
+        ((struct o_10008020_v122 *)edi)->f_0_4 = (uint32_t)eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)((uint32_t)eax)));
+    ((struct o_101baed0_0 *)param_1)->f_1f4 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_214 = 0xffffffffu;
+    ((struct o_101baed0_0 *)param_1)->f_218 = 0xffffffffu;
+    ((struct o_101baed0_0 *)param_1)->f_21c = 0xffffffffu;
+    ((struct o_101baed0_0 *)param_1)->f_220 = 0xffffffffu;
+    ((struct o_101baed0_0 *)param_1)->f_1fc = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_204 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_224 = 0u;
+    ((struct o_101baed0_0 *)param_1)->f_228 = 0u;
     reg_ebx = in_ebx;
     *out_esi = in_esi;
     reg_edi = in_edi;
     reg_ebp = in_ebp;
-    { *out_eax = param_1; return; }
+    {
+        *out_eax = param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCompletion_Construct(a0, a1, a2, a3, a4) FsWordCompletion_Construct((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -1,48 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ee40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018ee40 */
+#define XI_TYPED
 #include "FsCandidateMenu_ctor_1018ee40.h"
 #include "FsCandidateMenu_init_items_101b4710.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void FsCandidateMenu_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FsCandidateMenu_ctor(struct o_1018ee40_0 *param_1, struct o_1018ee40_1 *param_2, struct o_1018ef30_v58 **param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebx = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uint32_t in_ebx = 0u;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
     *out_edx = in_edx;
-    t1 = NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1 + 4u));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10333360u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0xeu), (uint16_t)(0xffffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0xcu), (uint8_t)(1u));
-    FsCandidateMenu_init_items(XI_CAST(unsigned char *, param_1 + 0x18u), 0u, (*out_eax), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx);
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(param_2));
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x103368f0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x2208u), (uint32_t)(0xfu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x220cu), (uint32_t)(0x114u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x2214u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x221cu), (uint32_t)(param_3));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x2220u), (uint16_t)(0x46u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x21fcu), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x2200u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x2201u), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x2202u), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x2204u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x2210u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x2218u), (uint32_t)(0u));
+    param_1->f_0 = (struct o_100013c0_v172 *)c_10333360;
+    param_1->f_e = (uint16_t)0xffffu;
+    param_1->f_8 = 0;
+    param_1->f_c = (uint8_t)1u;
+    FsCandidateMenu_init_items((struct o_101b4710_0 *)(&param_1->p_18), 0u, (*out_eax), &pnx_callee_eax, out_edx);
+    param_1->f_14 = param_2;
+    param_1->f_0 = (struct o_100013c0_v172 *)c_103368f0;
+    param_1->f_2208 = 0xfu;
+    param_1->f_220c = 0x114u;
+    param_1->f_2214 = 0u;
+    param_1->f_221c = param_3;
+    param_1->f_2220 = (uint16_t)0x46u;
+    param_1->f_21fc = 0u;
+    param_1->f_2200 = (uint8_t)0u;
+    param_1->f_2201 = (uint8_t)0u;
+    param_1->f_2202 = (uint16_t)0u;
+    param_1->f_2204 = 0u;
+    param_1->f_2210 = 0u;
+    param_1->f_2218 = 0;
     reg_ebx = in_ebx;
     *out_esi = in_esi;
-    { *out_eax = param_1; return; }
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsCandidateMenu_ctor(a0, a1, a2, a3, a4, a5, a6, a7) FsCandidateMenu_ctor((struct o_1018ee40_0 *)(uintptr_t)(a0), (struct o_1018ee40_1 *)(uintptr_t)(a1), (struct o_1018ef30_v58 **)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

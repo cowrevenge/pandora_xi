@@ -1,22 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e8930 */
 #define XI_TYPED
 #include "gcGroupInit_100e8930.h"
+#include "RecvPacketControl_100fc370.h"
+#include "fn_10312090_10312090.h"
 #include "gcGroupInit_inner_step_100da570.h"
 
-/* not converted yet: RecvPacketControl */
-#ifdef XI_JUDGE32
-#include "RecvPacketControl_100fc370.h"
-#define RecvPacketControl(a0, a1, a2) ((uintptr_t)(uint32_t)(RecvPacketControl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
-#else
-extern uintptr_t RecvPacketControl(uintptr_t, uintptr_t, uintptr_t);
-#endif
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
-#include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uintptr_t gcGroupInit(uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -219,23 +207,23 @@ L_100e8a33:;
 L_100e8a36:;
     t31 = g_104dfd98 + 0x3c3a4u;
     t32 = g_104dfd98 + 0x57dau;
-    fn_10312090(t32, t31, 0x10u, t32, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t32, t31, 0x10u, t32, (*out_edx), out_edx);
     t33 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_57ec = t33;
     t34 = g_104dfd98 + 0x3c3a4u;
     t35 = g_104dfd98 + 0x609eu;
-    fn_10312090(t35, t34, 0x10u, t35, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t35, t34, 0x10u, t35, (*out_edx), out_edx);
     t36 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_60b0 = t36;
     t37 = g_104dfd98 + 0x3c3a4u;
     t38 = g_104dfd98 + 0x6962u;
-    fn_10312090(t38, t37, 0x10u, t38, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t38, t37, 0x10u, t38, (*out_edx), out_edx);
     t39 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     ((struct o_10014220_v6 *)g_104dfd98)->f_6974 = t39;
     t40 = g_104dfd98 + 0x3c3a4u;
     t41 = g_104dfd98 + 0x7226u;
     *out_ecx = t40;
-    fn_10312090(t41, t40, 0x10u, t41, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t41, t40, 0x10u, t41, (*out_edx), out_edx);
     t42 = (*out_ecx);
     t43 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
     t44 = g_104dfd98;
@@ -257,9 +245,6 @@ L_100e8b13:;
     return 1u;
     return eax;
 }
-
-#undef RecvPacketControl
-#undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcGroupInit(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)gcGroupInit((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

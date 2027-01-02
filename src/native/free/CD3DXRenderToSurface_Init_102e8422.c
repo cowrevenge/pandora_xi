@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXRenderToSurface_Init_102e8422.h"
 
-uintptr_t CD3DXRenderToSurface_Init(uint32_t pnx_entry, struct o_102e8422_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_1019f740_11 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_esi, struct o_102e8422_1 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_esi)
+uintptr_t CD3DXRenderToSurface_Init(uint32_t pnx_entry, struct o_102e8422_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_1000d400_0 **arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_esi, struct o_102e8422_1 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -61,7 +61,7 @@ E_102e8422:;
         {
         E_102e8443:;
             self->f_8 = (uintptr_t)arg1;
-            XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+            XI_CALL_AT(-8, (uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
             self->f_c = arg2;
             self->f_10 = arg3;
             self->f_14 = arg4;
@@ -91,4 +91,4 @@ E_102e846c:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToSurface_Init(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) CD3DXRenderToSurface_Init(((a0) == 0x102e842fu ? 1u : (a0) == 0x102e8436u ? 2u : (a0) == 0x102e843cu ? 3u : (a0) == 0x102e8443u ? 4u : (a0) == 0x102e846cu ? 5u : 0u), (struct o_102e8422_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_1019f740_11 *)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (struct o_102e8422_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define CD3DXRenderToSurface_Init(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) CD3DXRenderToSurface_Init(((a0) == 0x102e842fu ? 1u : (a0) == 0x102e8436u ? 2u : (a0) == 0x102e843cu ? 3u : (a0) == 0x102e8443u ? 4u : (a0) == 0x102e846cu ? 5u : 0u), (struct o_102e8422_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_1000d400_0 **)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (struct o_102e8422_1 *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

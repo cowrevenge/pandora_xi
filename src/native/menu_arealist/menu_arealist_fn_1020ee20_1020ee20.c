@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "menu_arealist_fn_1020ee20_1020ee20.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-
-/* not converted yet: YkWndSearchMenuZone_CloseZone */
-#ifdef XI_JUDGE32
 #include "YkWndSearchMenuZone_CloseZone_1020eed0.h"
-#ifdef XI_STACK
-#define YkWndSearchMenuZone_CloseZone(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchMenuZone_CloseZone)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define YkWndSearchMenuZone_CloseZone(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(YkWndSearchMenuZone_CloseZone)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t YkWndSearchMenuZone_CloseZone(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndSearchMenuZone_CloseZone(sp, ...) (YkWndSearchMenuZone_CloseZone)(__VA_ARGS__)
-#endif
+
 void menu_arealist_fn_1020ee20(struct o_1020ee20_0 *param_1, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -53,7 +42,7 @@ L_1020ee2e:;
         goto L_1020ee46;
     }
     *out_eax = eax;
-    t2 = YkWndSearchMenuZone_CloseZone(-8, (uintptr_t)param_1, in_edx, (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    t2 = (XI_AT(-8) YkWndSearchMenuZone_CloseZone((struct o_1020eed0_0 *)param_1, in_edx, (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -82,8 +71,6 @@ L_1020ee46:;
         return;
     }
 }
-
-#undef YkWndSearchMenuZone_CloseZone
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_arealist_fn_1020ee20(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) menu_arealist_fn_1020ee20((struct o_1020ee20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

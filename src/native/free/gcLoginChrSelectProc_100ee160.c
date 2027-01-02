@@ -2,6 +2,9 @@
 #define XI_TYPED
 #include "gcLoginChrSelectProc_100ee160.h"
 #include "NetCellFont_ResetCounter_100edea0.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "gcLoginSetInfoMationString_100f0000.h"
+#include "gcPolChrIndexGetByIx_100efda0.h"
 #include "gcPolValiHandleGet_100efd20.h"
 #include "net_connection_timeout_poll_100edeb0.h"
 #include "net_set_session_key_md5_and_encrypt_100e1790.h"
@@ -10,6 +13,7 @@
 #include "ntTcpDLLRequestDeleteObject_10115870.h"
 #include "ntTcpDLLRequestGetWork_10115970.h"
 #include "ntTcpDLLRequestSelectChr_10115690.h"
+#include "ntTcpDLLStatus_10115d50.h"
 #include "pol_viewer_api_slot_30c_103100a7.h"
 #include "pol_viewer_api_slot_310_103100b2.h"
 #include "sqPlayOnlineAttachCharacter_10310023.h"
@@ -19,85 +23,42 @@
 #include "sqPlayOnlineStoreCharacterList_1030fff7.h"
 #include "sqPlayOnlineStoreHandleNameList_1031000d.h"
 
-/* not converted yet: gcPolChrIndexGetByIx */
-#ifdef XI_JUDGE32
-#include "gcPolChrIndexGetByIx_100efda0.h"
-#ifdef XI_STACK
-#define gcPolChrIndexGetByIx(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcPolChrIndexGetByIx)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define gcPolChrIndexGetByIx(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcPolChrIndexGetByIx)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t gcPolChrIndexGetByIx(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define gcPolChrIndexGetByIx(sp, ...) (gcPolChrIndexGetByIx)(__VA_ARGS__)
-#endif
-/* not converted yet: gcLoginSetInfoMationString */
-#ifdef XI_JUDGE32
-#include "gcLoginSetInfoMationString_100f0000.h"
-#define gcLoginSetInfoMationString(a0) ((uintptr_t)(uint32_t)(gcLoginSetInfoMationString)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcLoginSetInfoMationString(uintptr_t);
-#endif
-/* not converted yet: ntTcpDLLStatus */
-#ifdef XI_JUDGE32
-#include "ntTcpDLLStatus_10115d50.h"
-#ifdef XI_STACK
-#define ntTcpDLLStatus(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(ntTcpDLLStatus)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define ntTcpDLLStatus(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(ntTcpDLLStatus)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t ntTcpDLLStatus(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ntTcpDLLStatus(sp, ...) (ntTcpDLLStatus)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_8c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(uintptr_t *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(uintptr_t *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
 #define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
+#define l_58 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(uint32_t *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #else
     struct o_100013c0_t3 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    uintptr_t l_78;
-    uintptr_t l_74;
-    uintptr_t l_70;
-    struct o_10010020_4 l_6c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6146 l_78;
+    struct o_10005a40_v6146 l_74;
+    struct o_10005a40_v6146 l_70;
+    struct o_10005a40_v6732 l_6c;
     struct o_100013c0_t3 l_68;
     struct o_100013c0_t3 l_64;
     struct o_100013c0_t3 l_60;
     struct o_100013c0_t3 l_5c;
-    uintptr_t l_58;
+    struct o_10005a40_v6146 l_58;
     uint32_t l_54;
     struct o_100013c0_t3 l_50;
     struct o_100013c0_t3 l_4c;
@@ -246,12 +207,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee170;
         case 2:
             eax = (*out_eax);
@@ -264,12 +225,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee17a;
         case 3:
             eax = (*out_eax);
@@ -282,12 +243,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee184;
         case 4:
             eax = (*out_eax);
@@ -300,12 +261,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee18b;
         case 5:
             eax = (*out_eax);
@@ -318,12 +279,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee190;
         case 6:
             eax = (*out_eax);
@@ -336,12 +297,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee19d;
         case 7:
             eax = (*out_eax);
@@ -354,12 +315,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee1a4;
         case 8:
             eax = (*out_eax);
@@ -372,12 +333,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee1ab;
         case 9:
             eax = (*out_eax);
@@ -390,7 +351,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee1e9;
         case 10:
             eax = (*out_eax);
@@ -403,9 +364,9 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
-            loc_74 = l_74;
-            loc_70 = l_70;
+            loc_78 = l_78.f_0;
+            loc_74 = l_74.f_0;
+            loc_70 = l_70.f_0;
             loc_6c = l_6c.f_0;
             goto E_100ee1eb;
         case 11:
@@ -419,12 +380,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee1f4;
         case 12:
             eax = (*out_eax);
@@ -437,7 +398,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee21f;
         case 13:
             eax = (*out_eax);
@@ -450,12 +411,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee22f;
         case 14:
             eax = (*out_eax);
@@ -468,12 +429,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee253;
         case 15:
             eax = (*out_eax);
@@ -486,12 +447,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee2c5;
         case 16:
             eax = (*out_eax);
@@ -504,12 +465,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee2e4;
         case 17:
             eax = (*out_eax);
@@ -522,12 +483,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee2f3;
         case 18:
             eax = (*out_eax);
@@ -540,13 +501,13 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
-            in_edi = l_74;
-            in_esi = l_70;
+            loc_78 = l_78.f_0;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee2f5;
         case 19:
             eax = (*out_eax);
@@ -559,12 +520,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee313;
         case 20:
             eax = (*out_eax);
@@ -577,12 +538,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee317;
         case 21:
             eax = (*out_eax);
@@ -595,12 +556,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee31b;
         case 22:
             eax = (*out_eax);
@@ -613,12 +574,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee31f;
         case 23:
             eax = (*out_eax);
@@ -631,7 +592,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee348;
         case 24:
             eax = (*out_eax);
@@ -689,12 +650,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee3ad;
         case 29:
             eax = (*out_eax);
@@ -706,7 +667,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee3d8;
         case 30:
             eax = (*out_eax);
@@ -719,7 +680,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee3da;
         case 31:
             eax = (*out_eax);
@@ -732,7 +693,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee3f0;
         case 32:
             eax = (*out_eax);
@@ -745,12 +706,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee3ff;
         case 33:
             eax = (*out_eax);
@@ -763,7 +724,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee424;
         case 34:
             eax = (*out_eax);
@@ -776,7 +737,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee43e;
         case 35:
             eax = (*out_eax);
@@ -789,7 +750,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee449;
         case 36:
             eax = (*out_eax);
@@ -850,12 +811,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee4bf;
         case 41:
             eax = (*out_eax);
@@ -867,7 +828,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee4ea;
         case 42:
             eax = (*out_eax);
@@ -880,7 +841,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee4f0;
         case 43:
             eax = (*out_eax);
@@ -893,12 +854,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee506;
         case 44:
             eax = (*out_eax);
@@ -911,7 +872,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee51d;
         case 45:
             eax = (*out_eax);
@@ -924,7 +885,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee53d;
         case 46:
             eax = (*out_eax);
@@ -937,12 +898,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee54d;
         case 47:
             eax = (*out_eax);
@@ -954,7 +915,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee579;
         case 48:
             eax = (*out_eax);
@@ -967,7 +928,7 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee57f;
         case 49:
             eax = (*out_eax);
@@ -980,12 +941,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee595;
         case 50:
             eax = (*out_eax);
@@ -998,12 +959,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee5a1;
         case 51:
             eax = (*out_eax);
@@ -1052,12 +1013,12 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_74;
-            in_esi = l_70;
+            in_edi = l_74.f_0;
+            in_esi = l_70.f_0;
             in_ebx = l_6c.f_0;
             *out_ebx = l_6c.f_0;
-            *out_edi = l_74;
-            *out_esi = l_70;
+            *out_edi = l_74.f_0;
+            *out_esi = l_70.f_0;
             goto E_100ee5e0;
         case 55:
             eax = (*out_eax);
@@ -1094,14 +1055,14 @@ uintptr_t gcLoginChrSelectProc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_78 = l_78;
+            loc_78 = l_78.f_0;
             goto E_100ee626;
         default:
             break;
     }
     l_6c.f_0 = in_ebx;
-    l_70 = in_esi;
-    l_74 = in_edi;
+    l_70.f_0 = in_esi;
+    l_74.f_0 = in_edi;
     if (g_104df770 != 0)
     {
         edx = g_104df770;
@@ -1215,16 +1176,16 @@ E_100ee190:;
     goto L_100ee19d;
 L_100ee1ab:;
 E_100ee1ab:;
-    l_78 = 0xc4u;
+    l_78.f_0 = 0xc4u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t109 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0xc4u, (*out_edx), 8u, 0xc4u, &pnx_callee_eax, out_ecx, out_edx);
+    t109 = StringPageDestroyAll(((void *)(*out_ecx)), 0xc4u, (*out_edx), 8u, 0xc4u, &pnx_callee_eax, out_ecx, out_edx);
     t110 = (*out_ecx);
     t111 = (*out_edx);
     l_80.f_0 = t109;
-    ((uint32_t)gcLoginSetInfoMationString(t109));
+    gcLoginSetInfoMationString(t109);
     l_84.f_0 = arg2;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = 0u;
     t112 = ((struct o_100e19a0_v0 *)g_104df770)->f_13690;
@@ -1232,15 +1193,15 @@ E_100ee1ab:;
     {
         l_80.f_0 = l_80.f_0;
         l_7c.f_0 = 8u;
-        l_78 = 0xc4u;
-        l_74 = in_edi;
-        l_70 = in_esi;
+        l_78.f_0 = 0xc4u;
+        l_74.f_0 = in_edi;
+        l_70.f_0 = in_esi;
         l_6c.f_0 = in_ebx;
         l_68.f_0 = l_68.f_0;
         l_64.f_0 = l_64.f_0;
         l_60.f_0 = l_60.f_0;
         l_5c.f_0 = l_5c.f_0;
-        l_58 = l_58;
+        l_58.f_0 = l_58.f_0;
         l_54 = l_54;
         l_50.f_0 = l_50.f_0;
         pnx_callee_eax = (*out_eax);
@@ -1250,8 +1211,8 @@ L_100ee1e9:;
 E_100ee1e9:;
     *((uintptr_t *)arg1) = (uint32_t)((uint32_t)(*((uintptr_t *)arg1)) + 1u);
     loc_6c = l_6c.f_0;
-    loc_70 = l_70;
-    loc_74 = l_74;
+    loc_70 = l_70.f_0;
+    loc_74 = l_74.f_0;
 L_100ee1eb:;
 E_100ee1eb:;
     *out_ebx = loc_6c;
@@ -1260,16 +1221,16 @@ E_100ee1eb:;
     return 0u;
 L_100ee1f4:;
 E_100ee1f4:;
-    l_78 = 0xc5u;
+    l_78.f_0 = 0xc5u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t101 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0xc5u, (*out_edx), 8u, 0xc5u, &pnx_callee_eax, out_ecx, out_edx);
+    t101 = StringPageDestroyAll(((void *)(*out_ecx)), 0xc5u, (*out_edx), 8u, 0xc5u, &pnx_callee_eax, out_ecx, out_edx);
     t102 = (*out_ecx);
     t103 = (*out_edx);
     l_80.f_0 = t101;
-    t104 = ((uint32_t)gcLoginSetInfoMationString(t101));
+    t104 = gcLoginSetInfoMationString(t101);
     t105 = ((struct o_100e19a0_v0 *)g_104df770)->f_13690;
     l_84.f_0 = t105;
     {
@@ -1285,18 +1246,18 @@ E_100ee1f4:;
     }
 E_100ee21f:;
     t107 = (uint32_t)(*((uintptr_t *)arg1)) + 2u;
-    t108 = l_74;
+    t108 = l_74.f_0;
     *((uintptr_t *)arg1) = t107;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
+    *out_esi = l_70.f_0;
     *out_edi = t108;
     return 0u;
 L_100ee22f:;
 E_100ee22f:;
-    l_78 = (uintptr_t)(&((struct o_100ee160_v653 *)edx)->p_136dc);
+    l_78.f_0 = (uintptr_t)(&((struct o_100ee160_v653 *)edx)->f_136dc);
     t99 = ((struct o_100ee160_v653 *)edx)->f_13690;
     l_7c.f_0 = (uintptr_t)t99;
-    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t99, (struct o_10001e70_v187 *)(&((struct o_100ee160_v653 *)edx)->p_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t99, (struct o_10002760_0 *)(&((struct o_100ee160_v653 *)edx)->f_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t100 = (uint32_t)(*((uintptr_t *)arg1)) + 1u;
     *((uintptr_t *)arg1) = t100;
     *out_ebx = in_ebx;
@@ -1308,14 +1269,14 @@ E_100ee253:;
     t89 = ((struct o_100ee160_v666 *)edx)->f_13800;
     ((struct o_100ee160_v666 *)edx)->f_0 = (uint32_t)t89;
     t90 = ((uint32_t)edx & 0xffff0000u) | ((struct o_100e19a0_v0 *)g_104df770)->f_13804;
-    l_78 = t90;
+    l_78.f_0 = t90;
     *out_eax = t89;
     *out_edx = t90;
     t91 = XI_CALL_AT(-116, (uintptr_t)g_10329480, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t90);
     t92 = (*out_edx);
     ((struct o_100e19a0_v0 *)g_104df770)->f_c_2 = (uint16_t)((uint16_t)t91);
     t93 = ((uint32_t)t92 & 0xffff0000u) | ((struct o_100e19a0_v0 *)g_104df770)->f_1380c;
-    l_78 = t93;
+    l_78.f_0 = t93;
     t94 = ((struct o_100e19a0_v0 *)g_104df770)->f_13808;
     l_7c.f_0 = t94;
     t95 = ((struct o_100e19a0_v0 *)g_104df770)->f_1369c;
@@ -1355,7 +1316,7 @@ E_100ee2e4:;
     return 0u;
 L_100ee2f3:;
 E_100ee2f3:;
-    l_78 = 0xcu;
+    l_78.f_0 = 0xcu;
     loc_78 = 0xcu;
 L_100ee2f5:;
 E_100ee2f5:;
@@ -1363,11 +1324,11 @@ E_100ee2f5:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t84 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), loc_78, (*out_edx), 8u, loc_78, &pnx_callee_eax, out_ecx, out_edx);
+    t84 = StringPageDestroyAll(((void *)(*out_ecx)), loc_78, (*out_edx), 8u, loc_78, &pnx_callee_eax, out_ecx, out_edx);
     t85 = (*out_ecx);
     t86 = (*out_edx);
     l_80.f_0 = t84;
-    ((uint32_t)gcLoginSetInfoMationString(t84));
+    gcLoginSetInfoMationString(t84);
     t87 = (uint32_t)(*((uintptr_t *)arg1)) + 1u;
     *((uintptr_t *)arg1) = t87;
     *out_ebx = in_ebx;
@@ -1376,36 +1337,36 @@ E_100ee2f5:;
     return 0u;
 L_100ee313:;
 E_100ee313:;
-    l_78 = 0xdu;
+    l_78.f_0 = 0xdu;
     loc_78 = 0xdu;
     goto L_100ee2f5;
 L_100ee317:;
 E_100ee317:;
-    l_78 = 0xeu;
+    l_78.f_0 = 0xeu;
     loc_78 = 0xeu;
     goto L_100ee2f5;
 L_100ee31b:;
 E_100ee31b:;
-    l_78 = 0xfu;
+    l_78.f_0 = 0xfu;
     loc_78 = 0xfu;
     goto L_100ee2f5;
 L_100ee31f:;
 E_100ee31f:;
-    l_78 = 0x10u;
+    l_78.f_0 = 0x10u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t70 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x10u, (*out_edx), 8u, 0x10u, &pnx_callee_eax, out_ecx, out_edx);
+    t70 = StringPageDestroyAll(((void *)(*out_ecx)), 0x10u, (*out_edx), 8u, 0x10u, &pnx_callee_eax, out_ecx, out_edx);
     t71 = (*out_ecx);
     t72 = (*out_edx);
     l_80.f_0 = t70;
-    t73 = ((uint32_t)gcLoginSetInfoMationString(t70));
+    t73 = gcLoginSetInfoMationString(t70);
     t74 = (*out_ecx);
     l_84.f_0 = arg2;
     *out_ecx = t74;
     *out_edx = arg2;
-    t75 = gcPolChrIndexGetByIx(-136, arg2, (*out_eax), (*out_ebx), (*out_edi), (*out_esi), out_ecx, out_edx);
+    t75 = (XI_AT(-136) gcPolChrIndexGetByIx(arg2, (*out_eax), (*out_ebx), (*out_edi), (*out_esi), out_ecx, out_edx));
     t76 = (*out_ecx);
     t77 = (*out_edx);
     if (((int32_t)t75) < 0)
@@ -1418,7 +1379,7 @@ E_100ee31f:;
     edx = t77;
     edi = t75;
 E_100ee348:;
-    l_78 = (uintptr_t)(&l_68);
+    l_78.f_0 = (uintptr_t)(&l_68);
     l_7c.f_0 = edi;
     *out_eax = (uintptr_t)(&l_68);
     t78 = sqPlayOnlineGetCharacterInfo(((void *)(*out_ecx)), (*out_edx));
@@ -1428,7 +1389,7 @@ E_100ee348:;
         goto L_100ee449;
     }
 E_100ee35e:;
-    t79 = l_58;
+    t79 = l_58.f_0;
     if (((uint32_t)t79 & 0x8000u) != 0u)
     {
         eax = (uint32_t)t79 & 0x8000u;
@@ -1445,15 +1406,15 @@ E_100ee36f:;
     }
     eax = *((uintptr_t *)arg1);
 E_100ee37a:;
-    t80 = l_74;
+    t80 = l_74.f_0;
     *((uintptr_t *)arg1) = (uint32_t)((uint32_t)eax + 2u);
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
+    *out_esi = l_70.f_0;
     *out_edi = t80;
     return 0u;
 L_100ee388:;
 E_100ee388:;
-    l_78 = 1u;
+    l_78.f_0 = 1u;
     t81 = l_54;
     edx = t81;
     cf = 0u;
@@ -1495,25 +1456,25 @@ E_100ee51d:;
     eax = ((struct o_100e19a0_v0 *)g_104df770)->f_136a8;
     ecx = g_104df770;
 E_100ee53d:;
-    t83 = l_74;
+    t83 = l_74.f_0;
     ((struct o_100ee160_v807 *)ecx)->f_136ac = eax;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
+    *out_esi = l_70.f_0;
     *out_edi = t83;
     return 0xffffffffu;
 L_100ee3ad:;
 E_100ee3ad:;
-    l_78 = 0x11u;
+    l_78.f_0 = 0x11u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t60 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x11u, (*out_edx), 8u, 0x11u, &pnx_callee_eax, out_ecx, out_edx);
+    t60 = StringPageDestroyAll(((void *)(*out_ecx)), 0x11u, (*out_edx), 8u, 0x11u, &pnx_callee_eax, out_ecx, out_edx);
     t61 = (uintptr_t)((void *)(*out_ecx));
     t62 = (*out_edx);
     l_80.f_0 = t60;
     *out_edx = t62;
-    ((uint32_t)gcLoginSetInfoMationString(t60));
+    gcLoginSetInfoMationString(t60);
     t63 = (*out_edx);
     t64 = ((struct o_100e19a0_v0 *)g_104df770)->f_136a8;
     l_84.f_0 = t64;
@@ -1536,8 +1497,8 @@ E_100ee3d8:;
     }
 E_100ee3da:;
     t67 = l_6c.f_0;
-    t68 = l_70;
-    t69 = l_74;
+    t68 = l_70.f_0;
+    t69 = l_74.f_0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = eax;
     *out_ebx = t67;
     *out_esi = t68;
@@ -1547,29 +1508,29 @@ L_100ee3f0:;
 E_100ee3f0:;
     *((uintptr_t *)arg1) = 0x16u;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
-    *out_edi = l_74;
+    *out_esi = l_70.f_0;
+    *out_edi = l_74.f_0;
     return 0u;
 L_100ee3ff:;
 E_100ee3ff:;
-    l_78 = 0x12u;
+    l_78.f_0 = 0x12u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t36 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x12u, (*out_edx), 8u, 0x12u, &pnx_callee_eax, out_ecx, out_edx);
+    t36 = StringPageDestroyAll(((void *)(*out_ecx)), 0x12u, (*out_edx), 8u, 0x12u, &pnx_callee_eax, out_ecx, out_edx);
     t37 = (*out_ecx);
     t38 = (*out_edx);
     l_80.f_0 = t36;
     *out_edx = t38;
-    ((uint32_t)gcLoginSetInfoMationString(t36));
+    gcLoginSetInfoMationString(t36);
     t39 = (*out_ecx);
     t40 = (*out_edx);
     l_84.f_0 = arg2;
     *out_eax = arg2;
     *out_ecx = t39;
     *out_edx = t40;
-    t41 = gcPolChrIndexGetByIx(-136, arg2, (*out_eax), (*out_ebx), (*out_edi), (*out_esi), out_ecx, out_edx);
+    t41 = (XI_AT(-136) gcPolChrIndexGetByIx(arg2, (*out_eax), (*out_ebx), (*out_edi), (*out_esi), out_ecx, out_edx));
     t42 = (*out_ecx);
     t43 = (*out_edx);
     if (((int32_t)t41) >= 0)
@@ -1582,8 +1543,8 @@ E_100ee3ff:;
     }
     eax = t41;
 E_100ee424:;
-    t44 = l_70;
-    t45 = l_74;
+    t44 = l_70.f_0;
+    t45 = l_74.f_0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = 0xffffffffu;
     *out_ebx = l_6c.f_0;
     *out_esi = t44;
@@ -1614,12 +1575,12 @@ L_100ee449:;
 E_100ee449:;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = edi;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
-    *out_edi = l_74;
+    *out_esi = l_70.f_0;
+    *out_edi = l_74.f_0;
     return 0xffffffffu;
 L_100ee45f:;
 E_100ee45f:;
-    l_78 = edi;
+    l_78.f_0 = edi;
     l_7c.f_0 = ebx;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
@@ -1644,8 +1605,8 @@ E_100ee45f:;
     eax = t52;
 E_100ee474:;
     t55 = l_6c.f_0;
-    t56 = l_70;
-    t57 = l_74;
+    t56 = l_70.f_0;
+    t57 = l_74.f_0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = eax;
     *out_ebx = t55;
     *out_esi = t56;
@@ -1663,25 +1624,25 @@ E_100ee48a:;
     eax = ((struct o_100e19a0_v0 *)g_104df770)->f_136a8;
     ecx = g_104df770;
 E_100ee4af:;
-    t59 = l_74;
+    t59 = l_74.f_0;
     ((struct o_100ee160_v807 *)ecx)->f_136ac = eax;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
+    *out_esi = l_70.f_0;
     *out_edi = t59;
     return 0xffffffffu;
 L_100ee4bf:;
 E_100ee4bf:;
-    l_78 = 0x13u;
+    l_78.f_0 = 0x13u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t26 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x13u, (*out_edx), 8u, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
+    t26 = StringPageDestroyAll(((void *)(*out_ecx)), 0x13u, (*out_edx), 8u, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
     t27 = (uintptr_t)((void *)(*out_ecx));
     t28 = (*out_edx);
     l_80.f_0 = t26;
     *out_edx = t28;
-    ((uint32_t)gcLoginSetInfoMationString(t26));
+    gcLoginSetInfoMationString(t26);
     t29 = (*out_edx);
     t30 = ((struct o_100e19a0_v0 *)g_104df770)->f_136a8;
     l_84.f_0 = t30;
@@ -1704,8 +1665,8 @@ E_100ee4ea:;
     }
 E_100ee4f0:;
     t33 = l_6c.f_0;
-    t34 = l_70;
-    t35 = l_74;
+    t34 = l_70.f_0;
+    t35 = l_74.f_0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = eax;
     *out_ebx = t33;
     *out_esi = t34;
@@ -1713,17 +1674,17 @@ E_100ee4f0:;
     return 0xffffffffu;
 L_100ee506:;
 E_100ee506:;
-    l_78 = 0x14u;
+    l_78.f_0 = 0x14u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t19 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x14u, (*out_edx), 8u, 0x14u, &pnx_callee_eax, out_ecx, out_edx);
+    t19 = StringPageDestroyAll(((void *)(*out_ecx)), 0x14u, (*out_edx), 8u, 0x14u, &pnx_callee_eax, out_ecx, out_edx);
     t20 = (uintptr_t)((void *)(*out_ecx));
     t21 = (*out_edx);
     l_80.f_0 = t19;
     *out_edx = t21;
-    t22 = ((uint32_t)gcLoginSetInfoMationString(t19));
+    t22 = gcLoginSetInfoMationString(t19);
     t23 = (uintptr_t)((void *)(*out_ecx));
     t24 = (*out_edx);
     t25 = sqPlayOnlineStoreHandleNameList(((void *)(*out_ecx)), (*out_edx));
@@ -1731,16 +1692,16 @@ E_100ee506:;
     goto L_100ee51d;
 L_100ee54d:;
 E_100ee54d:;
-    l_78 = 0x15u;
+    l_78.f_0 = 0x15u;
     l_7c.f_0 = 8u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t10 = StringPageDestroyAll(-128, (uintptr_t)((void *)(*out_ecx)), 0x15u, (*out_edx), 8u, 0x15u, &pnx_callee_eax, out_ecx, out_edx);
+    t10 = StringPageDestroyAll(((void *)(*out_ecx)), 0x15u, (*out_edx), 8u, 0x15u, &pnx_callee_eax, out_ecx, out_edx);
     t11 = (uintptr_t)((void *)(*out_ecx));
     t12 = (*out_edx);
     l_80.f_0 = t10;
-    ((uint32_t)gcLoginSetInfoMationString(t10));
+    gcLoginSetInfoMationString(t10);
     t13 = (uintptr_t)((void *)(*out_ecx));
     t14 = ((struct o_100e19a0_v0 *)g_104df770)->f_136a8;
     l_84.f_0 = t14;
@@ -1762,8 +1723,8 @@ E_100ee579:;
     }
 E_100ee57f:;
     t16 = l_6c.f_0;
-    t17 = l_70;
-    t18 = l_74;
+    t17 = l_70.f_0;
+    t18 = l_74.f_0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = eax;
     *out_ebx = t16;
     *out_esi = t17;
@@ -1777,22 +1738,22 @@ E_100ee595:;
     return 1u;
 L_100ee5a1:;
 E_100ee5a1:;
-    l_78 = (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698);
+    l_78.f_0 = (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698);
     t9 = ((struct o_100ee160_v1005 *)edx)->f_13690;
     l_7c.f_0 = (uintptr_t)t9;
     {
-        l_74 = in_edi;
-        l_70 = in_esi;
+        l_74.f_0 = in_edi;
+        l_70.f_0 = in_esi;
         l_6c.f_0 = in_ebx;
         l_68.f_0 = l_68.f_0;
         l_64.f_0 = l_64.f_0;
         l_60.f_0 = l_60.f_0;
         l_5c.f_0 = l_5c.f_0;
-        l_58 = l_58;
+        l_58.f_0 = l_58.f_0;
         l_54 = l_54;
         l_50.f_0 = l_50.f_0;
         l_4c.f_0 = l_4c.f_0;
-        ((uint32_t)ntTcpDLLStatus(-128, 0x0u, (uintptr_t)t9, (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t9, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-128) ntTcpDLLStatus(0u, (uintptr_t)t9, (struct o_100013c0_t3 *)(&((struct o_100ee160_v1005 *)edx)->p_13698), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)(*out_ebx), (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t9, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
     {
@@ -1807,27 +1768,27 @@ E_100ee5c9:;
     }
 E_100ee5d7:;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
-    *out_edi = l_74;
+    *out_esi = l_70.f_0;
+    *out_edi = l_74.f_0;
     return 0u;
 L_100ee5e0:;
 E_100ee5e0:;
-    l_78 = (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698);
+    l_78.f_0 = (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698);
     t7 = ((struct o_100ee160_v1005 *)edx)->f_13690;
     l_7c.f_0 = (uintptr_t)t7;
     {
-        l_74 = in_edi;
-        l_70 = in_esi;
+        l_74.f_0 = in_edi;
+        l_70.f_0 = in_esi;
         l_6c.f_0 = in_ebx;
         l_68.f_0 = l_68.f_0;
         l_64.f_0 = l_64.f_0;
         l_60.f_0 = l_60.f_0;
         l_5c.f_0 = l_5c.f_0;
-        l_58 = l_58;
+        l_58.f_0 = l_58.f_0;
         l_54 = l_54;
         l_50.f_0 = l_50.f_0;
         l_4c.f_0 = l_4c.f_0;
-        ((uint32_t)ntTcpDLLStatus(-128, 0x0u, (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698), (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-128) ntTcpDLLStatus(0u, (uintptr_t)(&((struct o_100ee160_v1005 *)edx)->p_13698), (struct o_100013c0_t3 *)(&((struct o_100ee160_v1005 *)edx)->p_13698), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)(*out_ebx), (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 != 0u)
     {
@@ -1846,22 +1807,18 @@ E_100ee619:;
     if (((struct o_100ee160_v1061 *)eax)->f_13698 != 0xffffffffu)
     {
         loc_6c = l_6c.f_0;
-        loc_70 = l_70;
-        loc_74 = l_74;
+        loc_70 = l_70.f_0;
+        loc_74 = l_74.f_0;
         goto L_100ee1eb;
     }
 L_100ee626:;
 E_100ee626:;
     *out_ebx = l_6c.f_0;
-    *out_esi = l_70;
-    *out_edi = l_74;
+    *out_esi = l_70.f_0;
+    *out_edi = l_74.f_0;
     return 0xffffffffu;
 }
 
-#undef gcPolChrIndexGetByIx
-#undef gcLoginSetInfoMationString
-#undef ntTcpDLLStatus
-#undef StringPageDestroyAll
 #undef l_4c
 #undef l_50
 #undef l_54

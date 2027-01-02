@@ -7,7 +7,7 @@ void CTkPostSubB_wraps_assign_next_row_index(struct o_1014db50_0 *param_1, uintp
 {
     uintptr_t t1;
     param_1->f_5c = (uint16_t)((uint16_t)param_2);
-    t1 = g_10578450->a_0[0].f_8;
+    t1 = g_10578450->a_0[0].f_8_4;
     CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t1, 0u, t1, out_edx);
     return;
 }

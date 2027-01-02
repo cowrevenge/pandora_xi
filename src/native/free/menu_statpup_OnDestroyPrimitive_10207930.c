@@ -1,31 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10207930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10207930 */
+#define XI_TYPED
 #include "menu_statpup_OnDestroyPrimitive_10207930.h"
 #include "BlueMagicSetListMenu_close_list_101ebfd0.h"
 #include "BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101ec2d0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-uint32_t menu_statpup_OnDestroyPrimitive(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t menu_statpup_OnDestroyPrimitive(uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = 0u;
-    uint32_t reg_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (BlueMagicSetListMenu_close_list((XI_GLOBAL(uint32_t, 0x1066369cu)), (pnx_sp0_src - 0x4u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t1 = ((XI_AT(-4) BlueMagicSetListMenu_close_list((struct o_101ebfd0_0 *)g_1066369c, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(reg_eax, (pnx_sp0_src - 0x4u), out_edx); t3 = 0u;
+    t3 = (XI_AT(-4) BlueMagicSetListMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(reg_eax, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385554u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    t5 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10385554), reg_esi, out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_statpup_OnDestroyPrimitive(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) menu_statpup_OnDestroyPrimitive((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))))

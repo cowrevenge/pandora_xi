@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10308d6d */
 #define XI_TYPED
 #include "D3DX_inflate_blocks_free_10308d6d.h"
-
-/* not converted yet: D3DX_inflate_blocks_reset */
-#ifdef XI_JUDGE32
 #include "D3DX_inflate_blocks_reset_103084da.h"
-#ifdef XI_STACK
-#define D3DX_inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (D3DX_inflate_blocks_reset)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#else
-#define D3DX_inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (D3DX_inflate_blocks_reset)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#endif
-#else
-extern void D3DX_inflate_blocks_reset(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define D3DX_inflate_blocks_reset(sp, ...) (D3DX_inflate_blocks_reset)(__VA_ARGS__)
-#endif
+
 uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308d6d_2 *arg1, struct o_10308d6d_3 *arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -92,7 +81,7 @@ uint32_t D3DX_inflate_blocks_free(uint32_t pnx_entry, void *self, struct o_10308
         l_8.f_0 = in_edi;
         l_4.f_0 = in_esi;
         pnx_callee_eax = (*out_eax);
-        t1 = (D3DX_inflate_blocks_reset(-24, 0x0u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)arg2, 0u, reg_ebx, (*out_edi), in_edx, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t1 = ((XI_AT(-24) D3DX_inflate_blocks_reset(0u, self, (struct o_103084da_2 *)arg1, (struct o_103084da_3 *)arg2, 0, reg_ebx, (*out_edi), in_edx, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -134,7 +123,6 @@ E_10308d99:;
     return 0u;
 }
 
-#undef D3DX_inflate_blocks_reset
 #undef l_4
 #undef l_8
 

@@ -7,23 +7,23 @@ void sqxfXformMNew_shared_step(uintptr_t param1, uintptr_t param2, uintptr_t arg
 {
     XI_ENTER
 #ifdef XI_STACK
-#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
-#define a_8 (*(uintptr_t *)(uintptr_t)(xi_my + (8)))
+#define arg_at_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define arg_at_8 (*(uintptr_t *)(uintptr_t)(xi_my + (8)))
 #else
-    uintptr_t a_4;
-    uintptr_t a_8;
-    a_4 = arg_0x4;
-    a_8 = arg_0x8;
+    uintptr_t arg_at_4;
+    uintptr_t arg_at_8;
+    arg_at_4 = arg_0x4;
+    arg_at_8 = arg_0x8;
 #endif
     uintptr_t a1 = (uint32_t)param1 + 0x1Cu;
     uintptr_t a2 = (uint32_t)param2 + 0x1Cu;
-    a_4 = a1;
-    a_8 = a2;
+    arg_at_4 = a1;
+    arg_at_8 = a2;
     (sq_matrix44_copy(a1, a2, 0u), 0u);
 }
 
-#undef a_4
-#undef a_8
+#undef arg_at_4
+#undef arg_at_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqxfXformMNew_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) sqxfXformMNew_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4)))

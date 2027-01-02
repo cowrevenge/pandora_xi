@@ -18,12 +18,12 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_g(struct x_XiFileMa
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebp = 0u;
     uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t reg_edi = 0u;
     uintptr_t reg_edx = in_edx;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     {
         reg_edx = in_edx;
         return ((uint32_t)XiFileImpl_XiFileImpl_get_file_name_buffer(0, (uintptr_t)self->m_fileImpl, arg_0x4, arg_0x8, arg_0xc, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, arg_0x4, arg_0x8, arg_0xc));

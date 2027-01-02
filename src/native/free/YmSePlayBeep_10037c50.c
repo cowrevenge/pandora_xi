@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10037c50 */
 #define XI_TYPED
 #include "YmSePlayBeep_10037c50.h"
+#include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "SqsSePlay_10072290.h"
 
-/* not converted yet: SoundVolume_SetVolumeScalar */
-#ifdef XI_JUDGE32
-#include "SoundVolume_SetVolumeScalar_10036f00.h"
-#ifdef XI_STACK
-#define SoundVolume_SetVolumeScalar(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SoundVolume_SetVolumeScalar)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define SoundVolume_SetVolumeScalar(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(SoundVolume_SetVolumeScalar)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t SoundVolume_SetVolumeScalar(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define SoundVolume_SetVolumeScalar(sp, ...) (SoundVolume_SetVolumeScalar)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -26,17 +15,17 @@ uintptr_t YmSePlayBeep(void **self, uintptr_t in_edx, uintptr_t in_esi, double *
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10037b90_v12 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10037b90_v12 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t reg_ebp = 0u;
     uintptr_t reg_ebx = 0u;
@@ -48,14 +37,14 @@ uintptr_t YmSePlayBeep(void **self, uintptr_t in_edx, uintptr_t in_esi, double *
     uintptr_t edx;
     void *esi;
     uintptr_t t1;
-    struct o_10037b90_v12 *t2;
+    uintptr_t *t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    l_4.f_0 = (uintptr_t)self;
+    l_4 = (uintptr_t)self;
     l_8.f_0 = in_esi;
     if (g_10462588 != 0)
     {
@@ -67,12 +56,12 @@ uintptr_t YmSePlayBeep(void **self, uintptr_t in_edx, uintptr_t in_esi, double *
     l_c.f_0 = 0x34303030u;
     l_10.f_0 = 0x3du;
     l_14.f_0 = (uintptr_t)(&l_4);
-    t1 = g_1047d128->f_40008->f_0;
+    t1 = *((struct o_100108b0_v467 *)g_1047d128)->f_40008;
     *out_edx = in_edx;
-    t2 = ((struct o_10037b90_v12 *)(XI_AT(-24) SqsSePlay((void *)t1, (struct x_XiDateTime *)(&l_4), 0x3du, 0x34303030u, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx)));
+    t2 = ((uintptr_t *)(XI_AT(-24) SqsSePlay((void *)t1, (struct x_XiDateTime *)(&l_4), 0x3du, 0x34303030u, reg_ebp, reg_ebx, reg_edi, reg_esi, out_edx)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    t5 = t2->f_0;
+    t5 = *t2;
     g_10462588 = (void **)t5;
     if (t5 == 0)
     {
@@ -93,14 +82,13 @@ L_10037c86:;
         t8 = (uint32_t)(*out_edx);
         l_c.f_0 = t7;
         l_10.f_0 = 0x40u;
-        t9 = SoundVolume_SetVolumeScalar(-20, (uintptr_t)esi, t7, 0x40u, out_edx);
+        t9 = (XI_AT(-20) SoundVolume_SetVolumeScalar(esi, t7, 0x40u, out_edx));
         eax = t9;
     }
 L_10037ca7:;
     return eax;
 }
 
-#undef SoundVolume_SetVolumeScalar
 #undef free_ftol_10311c6c
 #undef l_10
 #undef l_14

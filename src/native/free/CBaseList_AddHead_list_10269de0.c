@@ -151,7 +151,7 @@ E_10269e0a:;
     if (esi != 0)
     {
     E_10269e13:;
-        esi = (uintptr_t)(*((struct o_n18692 **)esi));
+        esi = (uintptr_t)(*((struct o_n22618 **)esi));
     }
     else
     {

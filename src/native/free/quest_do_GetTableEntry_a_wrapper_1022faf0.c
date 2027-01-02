@@ -13,7 +13,7 @@ void quest_do_GetTableEntry_a_wrapper(uint32_t param_1, struct o_101170f0_0 *par
     uintptr_t t2;
     *out_eax = param_4;
     *out_edx = (uintptr_t)param_2;
-    t1 = ((XI_AT(-16) quest_do_GetTableEntry_a((struct o_1022f5c0_1 *)param_2, param_3, param_4, (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    t1 = ((XI_AT(-16) quest_do_GetTableEntry_a((struct o_1022a8b0_v221 *)param_2, param_3, param_4, (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

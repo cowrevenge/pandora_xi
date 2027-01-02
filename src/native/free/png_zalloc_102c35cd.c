@@ -1,25 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c35cd */
 #define XI_TYPED
 #include "png_zalloc_102c35cd.h"
+#include "fn_10316dd0_10316dd0.h"
 #include "png_malloc_102c43fc.h"
 
-/* not converted yet: fn_10316dd0 */
-#ifdef XI_JUDGE32
-#include "fn_10316dd0_10316dd0.h"
-#define fn_10316dd0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(fn_10316dd0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t fn_10316dd0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uintptr_t png_zalloc(uint32_t pnx_entry, void *self, struct o_102c35cd_2 *arg1, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -126,7 +120,7 @@ uintptr_t png_zalloc(uint32_t pnx_entry, void *self, struct o_102c35cd_2 *arg1, 
     *out_eax = (uint32_t)t2 | 0x100000u;
     {
         l_10.f_0 = in_edi;
-        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_eax = (*out_eax);
         t3 = (uint32_t)(XI_AT(-28) png_malloc(0u, self, (struct o_102c43fc_2 *)arg1, t1, (*out_ebx), (*out_edi), in_edx, (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t4 = (*out_edx);
@@ -170,7 +164,6 @@ E_102c363d:;
     return eax;
 }
 
-#undef fn_10316dd0
 #undef l_10
 #undef l_4
 #undef l_8

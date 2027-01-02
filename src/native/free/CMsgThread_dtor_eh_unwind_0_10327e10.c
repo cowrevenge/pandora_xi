@@ -3,18 +3,15 @@
 #include "CMsgThread_dtor_eh_unwind_0_10327e10.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-uint32_t CMsgThread_dtor_eh_unwind_0(struct o_1000c050_v5 *ebp, uintptr_t edx_in, uint32_t edx, uintptr_t *out_edx)
+uint32_t CMsgThread_dtor_eh_unwind_0(struct o_n22925 **ebp, uintptr_t edx_in, uint32_t edx, uintptr_t *out_edx, uintptr_t in_fs_base)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t ecx = 0u;
-    ecx = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(ebp->f_10 + 0xCu))));
-    uint32_t result = ((XI_AT(-4) CGenericList_dtor((struct o_10269ac0_0 *)ecx, edx_in, 0u, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
-    *out_edx = edx_in;
-    return result;
-    return 0u;
+    uintptr_t reg_ecx = 0u;
+    uint32_t reg_esi = 0u;
+    uint32_t in_eax = 0u;
+    return ((XI_AT(0) CGenericList_dtor((struct o_10269ac0_0 *)(&ebp[-4]->f_c), edx_in, reg_esi, (struct o_10005a40_v6732 *)in_fs_base, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMsgThread_dtor_eh_unwind_0(a0, a1, a2, a3, a4) (XI_SP(a3) CMsgThread_dtor_eh_unwind_0((struct o_1000c050_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CMsgThread_dtor_eh_unwind_0(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CMsgThread_dtor_eh_unwind_0((struct o_n22925 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5)))

@@ -9,7 +9,7 @@ uint32_t CTkMenuData_find_ctrl_by_id(struct o_1011b620_0 *self, uint32_t arg1)
     uint32_t edx;
     uintptr_t esi;
     uint32_t t1;
-    struct o_1007dd40_10 *t2;
+    struct x_CEnv *t2;
     t1 = self->f_0->f_14;
     if (((int32_t)t1) <= 0)
     {

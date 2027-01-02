@@ -6,8 +6,8 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
 {
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
     uintptr_t cf;
     uintptr_t eax;
     uintptr_t ebp;
@@ -27,7 +27,7 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            *out_ebp = l_8;
+            *out_ebp = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e965;
@@ -39,9 +39,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e96c;
@@ -53,9 +53,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e970;
@@ -67,9 +67,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e978;
@@ -81,9 +81,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e97c;
@@ -95,9 +95,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e986;
@@ -109,9 +109,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e990;
@@ -123,9 +123,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e994;
@@ -137,9 +137,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e999;
@@ -151,9 +151,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e99d;
@@ -165,9 +165,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e9aa;
@@ -179,9 +179,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e9b1;
@@ -192,9 +192,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e9f0;
@@ -205,9 +205,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e9fa;
@@ -218,9 +218,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015e9fd;
@@ -231,9 +231,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015ea06;
@@ -244,9 +244,9 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015ea14;
@@ -258,18 +258,18 @@ uintptr_t CTkMenuMng_MenuPrimitiveLink(uint32_t pnx_entry, uintptr_t self, struc
             esi = in_esi;
             edi = in_edi;
             cf = in_cf;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1015ea1a;
         default:
             break;
     }
-    if (g_103722d8.f_0 == 0u)
+    if (g_103722d8.a_0[0].f_0 == 0u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | g_103722d8.f_0;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | g_103722d8.a_0[0].f_0;
         goto L_1015ea1a;
     }
 E_1015e965:;
@@ -298,15 +298,15 @@ E_1015e978:;
         goto L_1015e990;
     }
 E_1015e97c:;
-    if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+    if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-        cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+        cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
         goto L_1015e994;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-    ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+    ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
 E_1015e986:;
     if (((uint8_t)ecx) != 0u)
     {
@@ -340,21 +340,21 @@ E_1015e994:;
     goto L_1015e999;
 L_1015e9b1:;
 E_1015e9b1:;
-    t1 = ((struct o_10372300 *)&g_103722d8.f_28)->a_0[(int32_t)((uint32_t)ebp)].f_0_1;
+    t1 = ((struct o_10372300 *)&g_103722d8.a_0[0].f_28)->a_0[(int32_t)((uint32_t)ebp)].f_0_1;
     arg1->f_30 = (uint8_t)((uint8_t)t1);
-    t2 = ((struct o_103722fc *)&g_103722d8.p_24)->a_0[(int32_t)((uint32_t)ebp)].f_0;
+    t2 = ((struct o_103722fc *)&g_103722d8.a_0[0].p_24)->a_0[(int32_t)((uint32_t)ebp)].f_0;
     arg1->f_34 = t2;
-    arg1->f_60 = (uint8_t)((struct o_10372301 *)((unsigned char *)&g_103722d8.f_28 + 1))->a_0[(int32_t)((uint32_t)ebp)].f_0;
-    arg1->f_38 = (uint16_t)((struct o_10372302 *)((unsigned char *)&g_103722d8.f_28 + 2))->a_0[(int32_t)((uint32_t)ebp)].f_0;
-    if (((struct o_103722f8 *)&g_103722d8.f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0 == 0)
+    arg1->f_60 = (uint8_t)((struct o_10372301 *)((unsigned char *)&g_103722d8.a_0[0].f_28 + 1))->a_0[(int32_t)((uint32_t)ebp)].f_0;
+    arg1->f_38 = (uint16_t)((struct o_10372302 *)((unsigned char *)&g_103722d8.a_0[0].f_28 + 2))->a_0[(int32_t)((uint32_t)ebp)].f_0;
+    if (((struct o_103722f8 *)&g_103722d8.a_0[0].f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0 == 0)
     {
-        eax = ((struct o_103722f8 *)&g_103722d8.f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0;
+        eax = ((struct o_103722f8 *)&g_103722d8.a_0[0].f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0;
     E_1015e9fa:;
         arg1->f_c = 0u;
     }
     else
     {
-        eax = ((struct o_103722f8 *)&g_103722d8.f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0;
+        eax = ((struct o_103722f8 *)&g_103722d8.a_0[0].f_20)->a_0[(int32_t)((uint32_t)ebp)].f_0;
     E_1015e9f0:;
         t3 = *((uintptr_t *)eax);
         arg1->f_c = t3;

@@ -19,7 +19,7 @@ L_1021e83d:;
     {
         eax = (uintptr_t)self->f_4;
         ecx = self->f_4[(int32_t)edi];
-        XI_CALL_AT(-8, (uintptr_t)(*ecx)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)(*ecx) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         self->f_4[(int32_t)edi] = 0;
     }
     if (((int32_t)(edi + 1u)) < ((int32_t)self->f_24))

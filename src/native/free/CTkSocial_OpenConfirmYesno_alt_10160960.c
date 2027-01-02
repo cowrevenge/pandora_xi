@@ -2,39 +2,26 @@
 #define XI_TYPED
 #include "CTkSocial_OpenConfirmYesno_alt_10160960.h"
 #include "Acter_NoneOfIdsInTable_10096270.h"
-
-/* not converted yet: KmItem_fn_100fc160 */
-#ifdef XI_JUDGE32
 #include "KmItem_fn_100fc160_100fc160.h"
-#define KmItem_fn_100fc160() ((uintptr_t)(uint32_t)(KmItem_fn_100fc160)())
-#else
-extern uintptr_t KmItem_fn_100fc160(void);
-#endif
-/* not converted yet: menu_holdtime_fn_10210e30 */
-#ifdef XI_JUDGE32
+#include "StringPageDestroyAll_10152f20.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
-#ifdef XI_STACK
-#define menu_holdtime_fn_10210e30(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22) ((uintptr_t)(uint32_t)(menu_holdtime_fn_10210e30)((struct menu_holdtime *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define menu_holdtime_fn_10210e30(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22) ((uintptr_t)(uint32_t)(menu_holdtime_fn_10210e30)((struct menu_holdtime *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define menu_holdtime_fn_10210e30(sp, ...) (menu_holdtime_fn_10210e30)(__VA_ARGS__)
-#endif
+
 void CTkSocial_OpenConfirmYesno_alt(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uint32_t t1;
     uintptr_t t10;
     uint32_t t11;
@@ -80,13 +67,13 @@ void CTkSocial_OpenConfirmYesno_alt(uint32_t pnx_entry, void *self, uintptr_t in
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_10160993;
         case 7:
             eax = (uint32_t)(*out_eax);
             ecx = (uint32_t)(*out_ecx);
             edx = (*out_edx);
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_101609b8;
         default:
             break;
@@ -153,16 +140,14 @@ E_10160960:;
     E_10160993:;
         *out_eax = eax;
         *out_edx = edx;
-        t13 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xeu, (uintptr_t)loc_4);
+        t13 = StringPageDestroyAll(0, loc_4, 0u, 0xeu, loc_4, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         t14 = (*out_edx);
-        menu_holdtime_fn_10210e30(-32, g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101608b0, 0u, t13, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx);
+        (XI_AT(-32) menu_holdtime_fn_10210e30((struct o_10210e30_0 *)g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_101608b0, 0u, t13, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx));
     }
 E_101609b8:;
     return;
 }
 
-#undef KmItem_fn_100fc160
-#undef menu_holdtime_fn_10210e30
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

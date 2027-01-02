@@ -1,18 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326f1e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10326f1e */
+#define XI_TYPED
 #include "std_logic_error_what_10326f1e.h"
 
-void std_logic_error_what(uint32_t *param_1, uint32_t *out_eax)
+void std_logic_error_what(struct o_10326f1e_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t eax;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x10u)) != 0u)
+    uintptr_t eax;
+    if (param_1->a_c[0].f_4 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x10u));
+        eax = param_1->a_c[0].f_4;
     }
     else
     {
-        eax = 0x1033ce70u;
+        eax = (uintptr_t)(&g_1033ce70);
     }
-    { *out_eax = eax; return; }
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define std_logic_error_what(a0, a1) std_logic_error_what((struct o_10326f1e_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

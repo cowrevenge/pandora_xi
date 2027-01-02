@@ -4,7 +4,7 @@
 
 void YmPointLightProgElem_GetCameraDistance(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)((struct o_100563e0_2 *)(*out_edx))->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
+    XI_CALL((uintptr_t)((struct o_10046070_v371 *)(*out_edx))->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
     return;
 }
 

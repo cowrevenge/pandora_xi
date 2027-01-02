@@ -2,22 +2,11 @@
 #define XI_TYPED
 #include "LobbyUiSubA_OnKey_step_EnableDrawButtonALL_10238a10.h"
 #include "CIwPassMenu_wraps_GetCurPos_1023da70.h"
+#include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_EnableDrawButtonALL_1011a400.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 
-/* not converted yet: CTkMenuCtrlData_DisableDrawButton */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_DisableDrawButton(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_DisableDrawButton)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkMenuCtrlData_DisableDrawButton(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_DisableDrawButton)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_DisableDrawButton(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_DisableDrawButton(sp, ...) (CTkMenuCtrlData_DisableDrawButton)(__VA_ARGS__)
-#endif
 uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -35,7 +24,7 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t2;
-    struct o_10140270_v156 *t3;
+    struct o_101a3b20_17 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -56,25 +45,25 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
         eax = ((uint32_t)((int16_t)arg1)) - 6u;
         goto L_10238a8d;
     }
-    if (((struct o_10164b80_v76 *)g_10668fc4)->f_8 == 0)
+    if (((struct o_10164b80_v76 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_34c)))->f_8 == 0)
     {
-        eax = g_10668fc4;
-        ecx = (uintptr_t)((struct o_10164b80_v76 *)g_10668fc4)->f_8;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_34c);
+        ecx = (uintptr_t)((struct o_10164b80_v76 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_34c)))->f_8;
         edx = in_edx;
     }
     else
     {
-        eax = g_10668fc4;
-        ecx = (uintptr_t)((struct o_10164b80_v76 *)g_10668fc4)->f_8;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_34c);
+        ecx = (uintptr_t)((struct o_10164b80_v76 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_34c)))->f_8;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = (XI_AT(-12) CTkMenuCtrlData_EnableDrawButtonALL((struct o_101187a0_1 *)((struct o_10140270_v156 *)ecx), (*out_eax), reg_edi, (*out_edx), &pnx_callee_edi, out_edx));
+        t1 = (XI_AT(-12) CTkMenuCtrlData_EnableDrawButtonALL((struct o_101187a0_1 *)((struct o_101a3b20_17 *)ecx), (*out_eax), reg_edi, (*out_edx), &pnx_callee_edi, out_edx));
         t2 = (*out_edx);
-        *out_ecx = (uintptr_t)((struct o_10164b80_v76 *)g_10668fc4)->f_8;
+        *out_ecx = (uintptr_t)((struct o_10164b80_v76 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_34c)))->f_8;
         *out_edx = t2;
-        t3 = ((struct o_10164b80_v76 *)g_10668fc4)->f_8;
-        t4 = CTkMenuCtrlData_DisableDrawButton(-20, (uintptr_t)((struct o_10140270_v156 *)(*out_ecx)), 2u, 0u, (*out_edx), out_edx);
-        t5 = (uintptr_t)((struct o_10140270_v156 *)(*out_ecx));
+        t3 = ((struct o_10164b80_v76 *)(*((uintptr_t *)&g_10668c78.a_0[0].p_34c)))->f_8;
+        t4 = (XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)((struct o_101a3b20_17 *)(*out_ecx)), 2u, 0u, (*out_edx), out_edx));
+        t5 = (uintptr_t)((struct o_101a3b20_17 *)(*out_ecx));
         t6 = (*out_edx);
         eax = t4;
         ecx = t5;
@@ -88,7 +77,7 @@ uint32_t LobbyUiSubA_OnKey_step_EnableDrawButtonALL(struct o_10238a10_0 *self, u
 L_10238a64:;
     *out_eax = ((uint32_t)((int16_t)arg1)) - 5u;
     *out_edx = in_edx;
-    t8 = g_1066901c;
+    t8 = *((struct o_10164b80_v226 **)&g_10668c78.a_0[0].p_3a4);
     t9 = (uintptr_t)CIwPassMenu_wraps_GetCurPos((struct o_1023da70_0 *)t8, (*out_edx), &pnx_callee_eax, out_edx);
     t10 = (uint32_t)(*out_ecx);
     t11 = (*out_edx);
@@ -102,7 +91,7 @@ L_10238a64:;
     eax = t9;
     ecx = t10;
     edx = t11;
-    if (((int32_t)(*((uintptr_t *)eax))) >= 0)
+    if (((int32_t)(*((uint32_t *)eax))) >= 0)
     {
         goto L_10238a82;
     }
@@ -117,8 +106,6 @@ L_10238a82:;
 L_10238a8d:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
-
-#undef CTkMenuCtrlData_DisableDrawButton
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define LobbyUiSubA_OnKey_step_EnableDrawButtonALL(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) LobbyUiSubA_OnKey_step_EnableDrawButtonALL((struct o_10238a10_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

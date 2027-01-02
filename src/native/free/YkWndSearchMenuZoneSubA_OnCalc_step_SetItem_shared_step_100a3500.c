@@ -1,38 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3500.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3500 */
+#define XI_TYPED
 #include "YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step_100a3500.h"
 
-uint32_t YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
+struct o_10001520_v178 *YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
 {
-    uint32_t eax;
-
-    if ((int32_t)(arg1 * 0x24u) < 0)
+    uintptr_t eax;
+    if (((int32_t)(arg1 * 0x24u)) < 0)
     {
         eax = 0u;
     }
     else
     {
-        if ((int32_t)(arg1 * 0x24u) >= (int32_t)(XI_GLOBAL(uint32_t, 0x10480ab4u)))
+        if (((int32_t)(arg1 * 0x24u)) >= ((int32_t)(*(&g_10480aa8.a_4[2]))))
         {
             eax = 0u;
         }
         else
         {
-            if ((int32_t)(arg1 * 0x24u) >= (int32_t)(XI_GLOBAL(uint32_t, 0x10480ab0u)))
+            if (((int32_t)(arg1 * 0x24u)) >= ((int32_t)(*(&g_10480aa8.a_4[1]))))
             {
                 eax = 0u;
             }
             else
             {
-                if ((int32_t)(arg1 * 0x24u) >= (int32_t)(XI_GLOBAL(uint32_t, 0x10480ab8u)))
+                if (((int32_t)(arg1 * 0x24u)) >= ((int32_t)(*((uint32_t *)&g_10480aa8.p_10))))
                 {
                     eax = 0u;
                 }
                 else
                 {
-                    if (xi_ld8(XI_PTR(unsigned char *, arg1 * 0x24u + (XI_GLOBAL(uint32_t, 0x10480abcu)) + 0x20u)) != 0u)
+                    if ((*(uint8_t *)((unsigned char *)(*(&g_10480aa8.f_14)) + 32 + ((int32_t)arg1) * 36)) != 0u)
                     {
-                        eax = arg1 * 0x24u + (XI_GLOBAL(uint32_t, 0x10480abcu));
+                        eax = (uintptr_t)(((unsigned char *)(*(&g_10480aa8.f_14)) + ((int32_t)arg1) * 36));
                     }
                     else
                     {
@@ -42,5 +41,8 @@ uint32_t YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(uint32_t arg1)
             }
         }
     }
-    return eax;
+    return ((struct o_10001520_v178 *)eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(a0) ((uint32_t)(uintptr_t)YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step((a0)))

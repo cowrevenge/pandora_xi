@@ -8,5 +8,4 @@ uint32_t fdiv_fix_dispatch_case_e(uint32_t in_eax, double *pnx_st, unsigned *pnx
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 / xin0));
     return in_eax;
-    return 0u;
 }

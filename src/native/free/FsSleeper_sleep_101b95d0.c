@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSleeper_sleep_101b95d0.h"
 
-uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_1000be50_v51 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1004e8d0_v14007 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_1004e8d0_v14007 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -12,12 +12,12 @@ uint32_t FsSleeper_sleep(uint32_t pnx_entry, struct o_1000be50_v51 *self, uint32
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     switch (pnx_entry)
     {
@@ -59,7 +59,7 @@ E_101b95e8:;
     *out_eax = eax;
     *out_edx = t4;
     t5 = XI_CALL_AT(-4, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)arg1);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     t7 = ((t5 != 0xffffffffu) * 2u) - 1u;
     *out_esi = in_esi;
     *out_edx = t6;
@@ -69,4 +69,4 @@ E_101b95e8:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSleeper_sleep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsSleeper_sleep(((a0) == 0x101b95e1u ? 1u : (a0) == 0x101b95e8u ? 2u : 0u), (struct o_1000be50_v51 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_1000be50_v51 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FsSleeper_sleep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsSleeper_sleep(((a0) == 0x101b95e1u ? 1u : (a0) == 0x101b95e8u ? 2u : 0u), (struct o_1004e8d0_v14007 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_1004e8d0_v14007 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

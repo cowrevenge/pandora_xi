@@ -9,15 +9,15 @@ uint32_t Acter_CanClearPendingState(struct o_10095850_0 *self, uintptr_t in_eax)
     uintptr_t reg_eax = in_eax;
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t reg_edx = 0u;
-    uintptr_t eax;
-    uintptr_t t1;
-    uintptr_t t2;
-    if (self->f_ee == 7u)
+    uint32_t eax;
+    uint32_t t1;
+    uint32_t t2;
+    if (self->f_ee_1 == 7u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee_1;
         goto L_100958f9;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_ee_1;
     if (((uint8_t)eax) == 6u)
     {
         goto L_100958f9;
@@ -26,35 +26,35 @@ uint32_t Acter_CanClearPendingState(struct o_10095850_0 *self, uintptr_t in_eax)
     {
         goto L_100958f9;
     }
-    if (((uint32_t)self->f_130 >> 0x11u) & 1u)
+    if ((self->f_130 >> 0x11u) & 1u)
     {
-        eax = (uint32_t)self->f_130 >> 0x11u;
+        eax = self->f_130 >> 0x11u;
         goto L_100958f9;
     }
-    eax = (uint32_t)self->f_130 >> 0x11u;
-    if (self->f_11c != 0u)
+    eax = self->f_130 >> 0x11u;
+    if (self->f_11c_2 != 0u)
     {
         goto L_100958f5;
     }
-    if (((int16_t)self->f_f2) > 0)
+    if (((int16_t)self->f_f2_2) > 0)
     {
         goto L_100958f5;
     }
     t1 = self->f_120;
-    if (((uint32_t)t1 >> 8u) & 1u)
+    if ((t1 >> 8u) & 1u)
     {
         eax = t1;
         goto L_100958f5;
     }
     eax = t1;
-    if (((uint32_t)eax >> 7u) & 1u)
+    if ((eax >> 7u) & 1u)
     {
-        eax = (uint32_t)eax >> 7u;
+        eax = eax >> 7u;
         goto L_100958f5;
     }
     {
         pnx_callee_eax = reg_eax;
-        t2 = (XiAtelBuff_fn_100956c0((struct o_100845f0_v0 *)self, &pnx_callee_eax, &reg_ecx, &reg_edx), pnx_callee_eax);
+        t2 = (XiAtelBuff_fn_100956c0((struct o_100845f0_v0 *)self, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
     }
     if (((uint8_t)t2) != 0u)
     {
@@ -99,14 +99,14 @@ uint32_t Acter_CanClearPendingState(struct o_10095850_0 *self, uintptr_t in_eax)
     {
         goto L_100958f5;
     }
-    if ((self->f_12c & 0x20u) == 0u)
+    if ((self->f_12c_1 & 0x20u) == 0u)
     {
         goto L_100958f9;
     }
 L_100958f5:;
-    return (uint32_t)eax & 0xffffff00u;
+    return eax & 0xffffff00u;
 L_100958f9:;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (eax & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

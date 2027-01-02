@@ -3,46 +3,46 @@
 #include "c_D3DXMatrixInverse_102d745b.h"
 #include "free_finite_10314508_10314508.h"
 
-uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10028170_0 *arg1, struct o_10014390_v713 *arg2, uint32_t in_edx, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10027e90_1 *arg1, struct o_10005a40_v6653 *arg2, uint32_t in_edx, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_60 (*(double *)(uintptr_t)(xi_my + (-96)))
-#define l_58 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-64)))
-#define l_38 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-36)))
-#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_58 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-64)))
+#define l_38 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-36)))
+#define l_14 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     double l_60;
-    struct o_10014390_v713 l_58;
-    struct o_10014390_v713 l_54;
-    struct o_10014390_v713 l_50;
-    struct o_10014390_v713 l_4c;
-    struct o_10014390_v713 l_48;
-    struct o_10014390_v713 l_44;
-    struct o_10014390_v713 l_40;
-    struct o_10014390_v713 l_38;
-    struct o_10014390_v713 l_34;
-    struct o_10014390_v713 l_30;
-    struct o_10014390_v713 l_2c;
-    struct o_10014390_v713 l_28;
-    struct o_10014390_v713 l_24;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6653 l_58;
+    struct o_10005a40_v6653 l_54;
+    struct o_10005a40_v6653 l_50;
+    struct o_10005a40_v6653 l_4c;
+    struct o_10005a40_v6653 l_48;
+    struct o_10005a40_v6653 l_44;
+    struct o_10005a40_v6653 l_40;
+    struct o_10005a40_v6653 l_38;
+    struct o_10005a40_v6653 l_34;
+    struct o_10005a40_v6653 l_30;
+    struct o_10005a40_v6653 l_2c;
+    struct o_10005a40_v6653 l_28;
+    struct o_10005a40_v6653 l_24;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     double d10;
@@ -244,7 +244,6 @@ uintptr_t c_D3DXMatrixInverse(uint32_t pnx_entry, struct o_10028170_0 *arg1, str
         default:
             break;
     }
-E_102d745b:;
     t1 = ((struct o_102d745b_5 *)arg_0xc)->f_10;
     t2 = *(uint32_t *)&((struct o_102d745b_5 *)arg_0xc)->f_14;
     t3 = ((struct o_102d745b_5 *)arg_0xc)->f_20;
@@ -315,15 +314,15 @@ E_102d745b:;
     pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d47 * d43);
     d48 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d35 * d42) - xi_fr(pnx_fcw, d34 * cow_bits2f(t38))) - xi_fr(pnx_fcw, d47 * d43)));
     pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d46 * d42);
-    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d34 * ((double)((uint32_t)arg_0xc)));
-    d49 = (double)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d45 * d43) - xi_fr(pnx_fcw, d46 * d42)), xi_fr(pnx_fcw, d34 * ((double)((uint32_t)arg_0xc))))));
-    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d35 * ((double)((uint32_t)arg_0xc)));
+    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d34 * ((double)xi_as_f32((uint32_t)arg_0xc)));
+    d49 = (double)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d45 * d43) - xi_fr(pnx_fcw, d46 * d42)), xi_fr(pnx_fcw, d34 * ((double)xi_as_f32((uint32_t)arg_0xc))))));
+    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d35 * ((double)xi_as_f32((uint32_t)arg_0xc)));
     pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d44 * d43);
-    d50 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d46 * cow_bits2f(t38)) - xi_fr(pnx_fcw, d35 * ((double)((uint32_t)arg_0xc)))) - xi_fr(pnx_fcw, d44 * d43)));
+    d50 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d46 * cow_bits2f(t38)) - xi_fr(pnx_fcw, d35 * ((double)xi_as_f32((uint32_t)arg_0xc)))) - xi_fr(pnx_fcw, d44 * d43)));
     pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d45 * cow_bits2f(t38));
-    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d47 * ((double)((uint32_t)arg_0xc)));
-    d51 = (double)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d44 * d42) - xi_fr(pnx_fcw, d45 * cow_bits2f(t38))), xi_fr(pnx_fcw, d47 * ((double)((uint32_t)arg_0xc))))));
-    arg_0xc = (float)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d47 * cow_bits2f(t41)) - xi_fr(pnx_fcw, d35 * cow_bits2f(t36))), xi_fr(pnx_fcw, d34 * cow_bits2f(t37)))));
+    pnx_st[(*pnx_top) & 7u] = xi_fr(pnx_fcw, d47 * ((double)xi_as_f32((uint32_t)arg_0xc)));
+    d51 = (double)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d44 * d42) - xi_fr(pnx_fcw, d45 * cow_bits2f(t38))), xi_fr(pnx_fcw, d47 * ((double)xi_as_f32((uint32_t)arg_0xc))))));
+    arg_0xc = xi_as_u32((float)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d47 * cow_bits2f(t41)) - xi_fr(pnx_fcw, d35 * cow_bits2f(t36))), xi_fr(pnx_fcw, d34 * cow_bits2f(t37))))));
     d52 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d46 * cow_bits2f(t36)) - xi_fr(pnx_fcw, d34 * cow_bits2f(t39))) - xi_fr(pnx_fcw, d45 * cow_bits2f(t41))));
     d53 = (double)((float)xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, cow_bits2f(t41) * d44) - xi_fr(pnx_fcw, d46 * cow_bits2f(t37))), xi_fr(pnx_fcw, d35 * cow_bits2f(t39)))));
     d54 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d45 * cow_bits2f(t37)) - xi_fr(pnx_fcw, d47 * cow_bits2f(t39))) - xi_fr(pnx_fcw, d44 * cow_bits2f(t36))));
@@ -373,7 +372,7 @@ E_102d773d:;
     d55 = (double)((float)xi_fr(pnx_fcw, 1.0 / x0));
     *out_eax = (uintptr_t)arg2;
     *out_edx = in_edx;
-    t56 = free_finite_10314508(cow_dlo(d55));
+    t56 = free_finite_10314508(cow_dhi(d55) >> 16);
     t57 = (uint32_t)(*out_edx);
     eax = t56;
     edx = t57;
@@ -390,7 +389,7 @@ E_102d7753:;
         arg1->f_10 = (float)((float)xi_fr(pnx_fcw, loc_34_f * loc_c_f));
         arg1->f_14 = (float)((float)xi_fr(pnx_fcw, loc_24_f * loc_c_f));
         arg1->f_18 = (float)((float)xi_fr(pnx_fcw, loc_8_f * loc_c_f));
-        d58 = xi_fr(pnx_fcw, ((double)arg_0xc) * loc_c_f);
+        d58 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0xc)) * loc_c_f);
         arg1->f_1c = (float)((float)d58);
         arg1->f_20 = (float)((float)xi_fr(pnx_fcw, loc_30_f * loc_c_f));
         arg1->f_24 = (float)((float)xi_fr(pnx_fcw, loc_40_f * loc_c_f));
@@ -427,4 +426,4 @@ E_102d77e4:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a4) c_D3DXMatrixInverse(((a0) == 0x102d773bu ? 1u : (a0) == 0x102d773du ? 2u : (a0) == 0x102d7753u ? 3u : (a0) == 0x102d775du ? 4u : (a0) == 0x102d77e4u ? 5u : 0u), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10014390_v713 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))
+#define c_D3DXMatrixInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a4) c_D3DXMatrixInverse(((a0) == 0x102d773bu ? 1u : (a0) == 0x102d773du ? 2u : (a0) == 0x102d7753u ? 3u : (a0) == 0x102d775du ? 4u : (a0) == 0x102d77e4u ? 5u : 0u), (struct o_10027e90_1 *)(uintptr_t)(a1), (struct o_10005a40_v6653 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

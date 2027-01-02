@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d771 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "ntTcpServerInit_step_nt_queue_push_1026d771.h"
 #include "ntTcpServerInit_do_perror_fragment_1026ccc5.h"
@@ -9,18 +10,18 @@ uint32_t ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_1026cfc0_buf *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_1026be74_v2653 *)(uintptr_t)(xi_my + (-20)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     uint32_t l_18;
-    struct o_1026cfc0_buf l_14;
+    struct o_1026be74_v2653 l_14;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_af = 0u;
@@ -54,7 +55,7 @@ uint32_t ntTcpServerInit_step_nt_queue_push(uint32_t arg4, uint32_t arg5, uint32
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;
-    struct o_1026cd99_v43 *t9;
+    struct o_1026a8cd_v2810 *t9;
     l_4.f_0 = in_ebp;
     l_1c.f_0 = 0xccccccccu;
     l_18 = 0xccccccccu;
@@ -74,7 +75,7 @@ L_1026d7a0:;
     }
     ecx = loc_18;
     l_20.f_0 = 0u;
-    t1 = &arg1->a_0[(int32_t)loc_18];
+    t1 = (struct o_1026d771_v9 *)(((unsigned char *)arg1 + ((int32_t)loc_18) * 65624));
     l_24.f_0 = (uintptr_t)t1;
     (XI_AT(-40) ntTcpServerInit_do_perror_fragment((struct o_1026ccc5_0 *)t1, 0u, (uint32_t)(*out_ebp)));
     t2 = arg_0x8;
@@ -91,10 +92,10 @@ L_1026d7ea:;
         goto L_1026d823;
     }
     l_20.f_0 = (uintptr_t)(&l_14);
-    t4 = (uintptr_t)(&arg1->a_0[(int32_t)l_18].p_803c);
+    t4 = (uintptr_t)(((unsigned char *)arg1 + XI_BY(0x803c, 0x8864) + ((int32_t)l_18) * 65624));
     l_24.f_0 = t4;
     *out_edx = t4;
-    ((XI_AT(-40) nt_queue_push((void *)arg1, t4, (struct o_1026d1d4_2 *)(&l_14), (uint32_t)(*out_ebp), reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+    ((XI_AT(-40) nt_queue_push((void *)arg1, t4, (struct o_1026d1d4_2 *)(&l_14), (*out_ebp), reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
     t5 = (*out_edx);
     edx = t5;
     t6 = arg4 + (uint32_t)arg_0x8;
@@ -120,9 +121,9 @@ L_1026d835:;
         goto L_1026d86e;
     }
     l_20.f_0 = (uintptr_t)(&l_14);
-    t9 = (struct o_1026cd99_v43 *)(&arg1->a_0[(int32_t)l_18].p_4034);
+    t9 = (struct o_1026a8cd_v2810 *)(((unsigned char *)arg1 + XI_BY(0x4034, 0x4454) + ((int32_t)l_18) * 65624));
     l_24.f_0 = (uintptr_t)t9;
-    ((XI_AT(-40) nt_queue_push((void *)t9, (uintptr_t)t9, (struct o_1026d1d4_2 *)(&l_14), (uint32_t)(*out_ebp), reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
+    ((XI_AT(-40) nt_queue_push((void *)t9, (uintptr_t)t9, (struct o_1026d1d4_2 *)(&l_14), (*out_ebp), reg_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), pnx_callee_eax);
     t10 = arg4 + (uint32_t)arg_0x8;
     arg_0x8 = t10;
     t11 = (uint32_t)arg_0x8;

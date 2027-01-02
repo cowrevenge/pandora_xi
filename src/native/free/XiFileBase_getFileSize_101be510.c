@@ -14,17 +14,17 @@
 extern uintptr_t free_stat_103124c7(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define free_stat_103124c7(sp, ...) (free_stat_103124c7)(__VA_ARGS__)
 #endif
-uint32_t XiFileBase_getFileSize(uintptr_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiFileBase_getFileSize(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-36)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct x_YmMcb l_24;
     uint32_t l_10;
 #endif
@@ -64,4 +64,4 @@ L_101be532:;
 #undef l_2c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileBase_getFileSize(a0, a1, a2, a3, a4) (XI_SP(a2) XiFileBase_getFileSize((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define XiFileBase_getFileSize(a0, a1, a2, a3, a4) (XI_SP(a2) XiFileBase_getFileSize((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

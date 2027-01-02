@@ -66,10 +66,10 @@ L_1015955d:;
         eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_10159540_0 *)param_1)->f_21;
         goto L_101595b3;
     }
-    if ((((struct o_10159540_v36 *)((struct o_10159540_0 *)param_1)->f_c)->f_b2 & 2u) != 2u)
+    if ((((struct o_10159540_v36 *)((struct o_10159540_0 *)param_1)->f_c)->f_b2_1 & 2u) != 2u)
     {
         eax = ((struct o_10159540_0 *)param_1)->f_c;
-        ecx = ((uint32_t)ecx & 0xffffff00u) | (((struct o_10159540_v36 *)((struct o_10159540_0 *)param_1)->f_c)->f_b2 & 2u);
+        ecx = ((uint32_t)ecx & 0xffffff00u) | (((struct o_10159540_v36 *)((struct o_10159540_0 *)param_1)->f_c)->f_b2_1 & 2u);
         goto L_10159579;
     }
     eax = ((struct o_10159540_0 *)param_1)->f_c;
@@ -88,7 +88,7 @@ L_10159579:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t6 = (CKaTarget_IsTargetMonster((struct o_101595d0_0 *)param_1, (struct o_10083430_v291 *)eax, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        t6 = (CKaTarget_IsTargetMonster((struct o_101595d0_0 *)param_1, (struct o_10083430_v436 *)eax, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
     t7 = (*out_edx);
     eax = t6;

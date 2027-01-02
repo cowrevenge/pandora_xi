@@ -6,7 +6,7 @@
 void CD3DXCodecDXT_dtor_eh_unwind(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_ebp)
 {
     XI_ENTER
-    (XI_AT(0) CD3DXCodec_dtor((struct o_102e1799_0 *)((struct o_102e54fa_0 *)(*out_ecx)), in_eax, out_edx));
+    (XI_AT(0) CD3DXCodec_dtor(((struct o_102e1799_0 *)(*out_ecx)), in_eax, out_edx));
     return;
     return;
 }

@@ -14,7 +14,7 @@ void XiActor_GetNext(struct o_10085270_0 *param_1, uintptr_t *out_eax, uintptr_t
     uint32_t in_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
-    uintptr_t esi;
+    struct o_10085270_v8 *esi;
     uintptr_t t1;
     uintptr_t t2;
     if (param_1->f_54 == 0)
@@ -24,10 +24,10 @@ void XiActor_GetNext(struct o_10085270_0 *param_1, uintptr_t *out_eax, uintptr_t
     }
     eax = in_eax;
     edx = in_edx;
-    esi = (uintptr_t)param_1->f_54;
+    esi = param_1->f_54;
 L_10085278:;
     *out_eax = eax;
-    t1 = CYyObject_IsKindOf((uintptr_t *)((struct o_10085270_v8 *)esi), (uintptr_t)(&g_1032f910), edx, &pnx_callee_eax, out_edx);
+    t1 = CYyObject_IsKindOf((uintptr_t *)esi, (uintptr_t)(&g_1032f910), edx, &pnx_callee_eax, out_edx);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -35,9 +35,9 @@ L_10085278:;
     {
         goto L_10085293;
     }
-    if (((struct o_10085270_v8 *)esi)->f_54 != 0)
+    if (esi->f_54 != 0)
     {
-        esi = (uintptr_t)((struct o_10085270_v8 *)esi)->f_54;
+        esi = esi->f_54;
         goto L_10085278;
     }
 L_1008528f:;
@@ -51,7 +51,7 @@ L_10085293:;
     reg_esi = in_esi;
     *out_edx = edx;
     {
-        *out_eax = (uintptr_t)((struct o_10085270_v8 *)esi);
+        *out_eax = (uintptr_t)esi;
         return;
     }
 }

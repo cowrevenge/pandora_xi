@@ -4,7 +4,7 @@
 
 void XiSkeletonActor_XiSkeletonActor_empty_vslot46(struct o_100a4ad0_0 *param_1, uint32_t param_2)
 {
-    param_1->f_8a7 = (uint8_t)param_2;
+    param_1->f_8a7_1 = (uint8_t)param_2;
     return;
 }
 

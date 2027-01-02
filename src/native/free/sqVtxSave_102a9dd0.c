@@ -19,29 +19,29 @@ uint32_t sqVtxSave(uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     uint32_t l_8;
     uint32_t l_4;
-    struct o_10001e70_v187 a_4;
-    struct o_10001e70_v187 a_8;
-    a_4.f_0_4 = (uint32_t)arg_0x4;
-    a_8.f_0_4 = (uint32_t)arg_0x8;
+    struct o_10001520_v178 arg_at_4;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_4.f_0_4 = (uint32_t)arg_0x4;
+    arg_at_8.f_0_4 = (uint32_t)arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -103,7 +103,7 @@ uint32_t sqVtxSave(uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_
     l_4 = t1;
     *out_ecx = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-    t2 = (XI_AT(-36) sqIOWrite(0u, (void *)((uint32_t *)(*out_ecx)), edi, (uintptr_t)(&l_4), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_100da750_v752 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-36) sqIOWrite(0u, (void *)((uint32_t *)(*out_ecx)), edi, (uintptr_t)(&l_4), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_1027d6e0_3 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 1u)
@@ -165,7 +165,7 @@ L_102a9e3a:;
     l_20.f_0 = (uintptr_t)(&l_8);
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = (uintptr_t)(&l_8);
-    t7 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), edi, (uintptr_t)(&l_8), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_100da750_v752 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t7 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), edi, (uintptr_t)(&l_8), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_1027d6e0_3 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 1u)
@@ -193,10 +193,10 @@ L_102a9e78:;
     l_14.f_0 = edi;
     l_18.f_0 = 1u;
     l_1c.f_0 = 4u;
-    l_20.f_0 = (uintptr_t)(&a_8);
+    l_20.f_0 = (uintptr_t)(&arg_at_8);
     *out_ecx = ecx;
     *out_edx = edx;
-    t12 = (XI_AT(-36) sqIOWrite(0u, (void *)(*out_ecx), edi, (uintptr_t)(&a_8), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_100da750_v752 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t12 = (XI_AT(-36) sqIOWrite(0u, (void *)(*out_ecx), edi, (uintptr_t)(&arg_at_8), 4u, 1u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_1027d6e0_3 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 != 1u)
@@ -211,10 +211,10 @@ L_102a9e78:;
     l_14.f_0 = edi;
     l_18.f_0 = eax;
     l_1c.f_0 = 4u;
-    l_20.f_0 = (uintptr_t)(&a_4);
-    *out_ecx = (uintptr_t)(&a_4);
+    l_20.f_0 = (uintptr_t)(&arg_at_4);
+    *out_ecx = (uintptr_t)(&arg_at_4);
     *out_edx = edx;
-    t15 = (XI_AT(-36) sqIOWrite(0u, (void *)((struct o_10001e70_v187 *)(*out_ecx)), edi, (uintptr_t)(&a_4), 4u, eax, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_100da750_v752 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t15 = (XI_AT(-36) sqIOWrite(0u, (void *)((struct o_10001520_v178 *)(*out_ecx)), edi, (uintptr_t)(&arg_at_4), 4u, eax, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_1027d6e0_3 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if (t15 != 1u)
@@ -231,7 +231,7 @@ L_102a9e78:;
     t19 = esi->a_54[(int32_t)((uint32_t)arg_0x8)];
     l_20.f_0 = t19;
     *out_ecx = t18;
-    t20 = (XI_AT(-36) sqIOWrite(0u, (void *)(*out_ecx), edi, t19, 4u, t18, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_100da750_v752 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t20 = (XI_AT(-36) sqIOWrite(0u, (void *)(*out_ecx), edi, t19, 4u, t18, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (struct o_1027d6e0_3 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t21 = (*out_ecx);
     if (t20 != (uint32_t)arg_0x4 * l_4)
     {
@@ -266,8 +266,8 @@ L_102a9f06:;
 }
 
 #undef sq_debug_printf
-#undef a_4
-#undef a_8
+#undef arg_at_4
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

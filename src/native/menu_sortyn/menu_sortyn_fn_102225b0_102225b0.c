@@ -1,24 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102225b0 */
 #define XI_TYPED
 #include "menu_sortyn_fn_102225b0_102225b0.h"
+#include "YmTask_dtor_forward_helper_inner_step_inner_step_1022f540.h"
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_a_1022d9f0.h"
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_b_1022b1a0.h"
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_c_102294d0.h"
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_d_10222ad0.h"
 #include "YmTask_dtor_forward_helper_inner_step_step_file_request_list_dtor_wrapper_102277e0.h"
 
-/* not converted yet: YmTask_dtor_forward_helper_inner_step_inner_step */
-#ifdef XI_JUDGE32
-#include "YmTask_dtor_forward_helper_inner_step_inner_step_1022f540.h"
-#ifdef XI_STACK
-#define YmTask_dtor_forward_helper_inner_step_inner_step(sp, a0, a1, a3, a4) (YmTask_dtor_forward_helper_inner_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-#define YmTask_dtor_forward_helper_inner_step_inner_step(sp, a0, a1, a3, a4) (YmTask_dtor_forward_helper_inner_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#endif
-#else
-extern void YmTask_dtor_forward_helper_inner_step_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YmTask_dtor_forward_helper_inner_step_inner_step(sp, ...) (YmTask_dtor_forward_helper_inner_step_inner_step)(__VA_ARGS__)
-#endif
 uintptr_t menu_sortyn_fn_102225b0(void *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -49,7 +38,7 @@ uintptr_t menu_sortyn_fn_102225b0(void *self, uint32_t in_eax, uintptr_t in_edx,
     uintptr_t t8;
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
-    t1 = (YmTask_dtor_forward_helper_inner_step_inner_step(-4, (uint32_t)reg_eax, in_edx, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t1 = ((XI_AT(-4) YmTask_dtor_forward_helper_inner_step_inner_step((uint32_t)reg_eax, in_edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -103,8 +92,6 @@ uintptr_t menu_sortyn_fn_102225b0(void *self, uint32_t in_eax, uintptr_t in_edx,
     }
     return eax;
 }
-
-#undef YmTask_dtor_forward_helper_inner_step_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_sortyn_fn_102225b0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_sortyn_fn_102225b0((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -14,9 +14,9 @@ uintptr_t KzOSM_fn_10022fa0(uint32_t arg1, uintptr_t *out_eax)
         goto L_10022fcd;
     }
     ecx = g_10456e4c;
-    t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    t1 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
     *out_eax = t1;
-    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)ecx);
+    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t1)->f_0)->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)ecx);
     return t2;
 L_10022fcd:;
     return 0u;

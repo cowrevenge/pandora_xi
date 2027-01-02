@@ -30,21 +30,21 @@ uintptr_t YkCommon_ActorPairTest1FF(struct o_101cc220_0 *arg1, uintptr_t in_eax)
         goto L_101cc318;
     }
     edi = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))];
-    if (((uint32_t)((struct o_10077cf0_v12 *)edi)->f_1d0 & 0x400u) == 0u)
+    if (((uint32_t)((struct o_10077950_v12 *)edi)->f_1d0 & 0x400u) == 0u)
     {
         goto L_101cc2c9;
     }
-    ecx = ((struct o_10077cf0_v12 *)edi)->f_1d0;
+    ecx = ((struct o_10077950_v12 *)edi)->f_1d0;
     if (((uint32_t)arg1->f_1d0 & 0x400u) == 0u)
     {
         goto L_101cc2c9;
     }
-    if (((struct o_10077cf0_v12 *)edi)->f_1ff == 0x28u)
+    if (((struct o_10077950_v12 *)edi)->f_1ff == 0x28u)
     {
-        eax = ((struct o_10077cf0_v12 *)edi)->f_1ff | 0x400u;
+        eax = ((struct o_10077950_v12 *)edi)->f_1ff | 0x400u;
         goto L_101cc274;
     }
-    eax = ((struct o_10077cf0_v12 *)edi)->f_1ff | 0x400u;
+    eax = ((struct o_10077950_v12 *)edi)->f_1ff | 0x400u;
     if (((uint8_t)eax) != 0x2au)
     {
         goto L_101cc28c;

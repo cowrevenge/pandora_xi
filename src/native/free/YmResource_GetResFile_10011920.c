@@ -1,13 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10011920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10011920 */
+#define XI_TYPED
 #include "YmResource_GetResFile_10011920.h"
 
-void YmResource_GetResFile()
+void YmResource_GetResFile(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     return;
-/* COW_LIFTED END */
 }

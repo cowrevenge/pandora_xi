@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_a_10107fd0.h"
 
-uint32_t YkWndSearchMenuMain_OnKeyDown_shared_step_a(uint32_t *arg1)
+uintptr_t YkWndSearchMenuMain_OnKeyDown_shared_step_a(uint32_t *arg1)
 {
     uint32_t eax;
     uint32_t t1;
@@ -20,4 +20,4 @@ L_10107fe6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuMain_OnKeyDown_shared_step_a(a0) YkWndSearchMenuMain_OnKeyDown_shared_step_a((uint32_t *)(uintptr_t)(a0))
+#define YkWndSearchMenuMain_OnKeyDown_shared_step_a(a0) ((uint32_t)(uintptr_t)YkWndSearchMenuMain_OnKeyDown_shared_step_a((uint32_t *)(uintptr_t)(a0)))

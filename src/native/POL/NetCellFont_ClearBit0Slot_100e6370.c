@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_ClearBit0Slot_100e6370.h"
 
-uintptr_t NetCellFont_ClearBit0Slot(uint32_t param)
+uintptr_t NetCellFont_ClearBit0Slot(uintptr_t param)
 {
     uintptr_t eax = (uint32_t)((int32_t)((int16_t)param));
     uintptr_t ecx = g_104df770;
@@ -15,4 +15,4 @@ uintptr_t NetCellFont_ClearBit0Slot(uint32_t param)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_ClearBit0Slot(a0) ((uint32_t)(uintptr_t)NetCellFont_ClearBit0Slot((a0)))
+#define NetCellFont_ClearBit0Slot(a0) ((uint32_t)(uintptr_t)NetCellFont_ClearBit0Slot((uintptr_t)(uintptr_t)(a0)))

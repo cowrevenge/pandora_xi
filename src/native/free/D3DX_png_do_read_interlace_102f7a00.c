@@ -5,13 +5,13 @@
 void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_ecx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x8, uint32_t arg_0xb, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10001e70_v187 l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10001520_v178 l_1c;
+    struct o_10005a40_v6146 l_18;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
     uint32_t l_c;
     uint32_t l_8;
     struct o_100013c0_t3 l_4;
@@ -116,7 +116,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -138,7 +138,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -160,7 +160,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -182,7 +182,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -212,7 +212,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             goto E_102f7a91;
         case 9:
             eax = in_eax;
@@ -256,7 +256,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -278,9 +278,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -300,9 +300,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -319,7 +319,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_8 = l_8;
             goto E_102f7b1d;
         case 15:
@@ -337,9 +337,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -399,9 +399,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -421,9 +421,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -443,9 +443,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -465,9 +465,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -487,9 +487,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -509,7 +509,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -531,9 +531,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -553,9 +553,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -572,7 +572,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_8 = l_8;
             goto E_102f7bc4;
         case 28:
@@ -590,9 +590,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -652,9 +652,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -674,9 +674,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -696,9 +696,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -718,9 +718,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -740,9 +740,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -762,7 +762,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             in_esi = l_28.f_0;
             in_ebx = l_24.f_0;
             in_edi = l_20.f_0;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_ebx = l_24.f_0;
@@ -784,9 +784,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -806,9 +806,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -825,7 +825,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_8 = l_8;
             goto E_102f7c63;
         case 41:
@@ -843,9 +843,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -905,9 +905,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -927,9 +927,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -949,9 +949,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -971,9 +971,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -993,9 +993,9 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             loc_28 = l_28.f_0;
             loc_24 = l_24.f_0;
             loc_20 = l_20.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             loc_c = l_c;
             loc_8 = l_8;
             loc_4 = l_4.f_0;
@@ -1061,7 +1061,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
             l_24.f_0 = in_ebx;
             l_28.f_0 = in_esi;
             t1 = g_10348928[(int32_t)arg3];
-            l_10 = t1;
+            l_10.f_0 = t1;
             t2 = ((struct o_102f7a00_1 *)arg1)->f_b;
             if (t2 == 1u)
             {
@@ -1069,8 +1069,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                 edx = (uint32_t)((struct o_102f7a00_1 *)arg1)->f_0 * (uint32_t)g_10348928[(int32_t)arg3];
                 loc_10 = t1;
             E_102f7c17:;
-                t25 = l_14;
-                l_14 = 0u;
+                t25 = l_14.f_0;
+                l_14.f_0 = 0u;
                 l_2c.f_0 = 7u;
                 t26 = 7u - (((uint32_t)eax - 1u) & 7u);
                 l_c = t26;
@@ -1109,7 +1109,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                     eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t28 >> (loc_c & 0x1fu)) : t28) & 1u);
                     ecx = loc_10;
                 E_102f7c5e:;
-                    l_18 = ecx;
+                    l_18.f_0 = ecx;
                     loc_18 = ecx;
                 L_102f7c66:;
                 E_102f7c66:;
@@ -1133,8 +1133,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         loc_8 = 0u;
                     }
                 E_102f7c8d:;
-                    t31 = l_18;
-                    l_18 = (uint32_t)((uint32_t)t31 - 1u);
+                    t31 = l_18.f_0;
+                    l_18.f_0 = (uint32_t)((uint32_t)t31 - 1u);
                     if (t31 != 1u)
                     {
                         loc_18 = (uint32_t)t31 - 1u;
@@ -1144,8 +1144,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                     loc_20 = l_20.f_0;
                     loc_24 = l_24.f_0;
                     loc_28 = l_28.f_0;
-                    loc_10 = l_10;
-                    loc_14 = l_14;
+                    loc_10 = l_10.f_0;
+                    loc_14 = l_14.f_0;
                     loc_c = l_c;
                 }
             E_102f7c92:;
@@ -1163,7 +1163,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                     loc_c = 0u;
                 }
             E_102f7ca2:;
-                l_14 = (uint32_t)((uint32_t)loc_14 + 1u);
+                l_14.f_0 = (uint32_t)((uint32_t)loc_14 + 1u);
                 if (((uint32_t)loc_14 + 1u) < (uint32_t)((struct o_102f7a00_1 *)arg1)->f_0)
                 {
                     eax = arg1;
@@ -1188,8 +1188,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                 if (edi == 1u)
                 {
                 E_102f7b70:;
-                    t18 = l_14;
-                    l_14 = 0u;
+                    t18 = l_14.f_0;
+                    l_14.f_0 = 0u;
                     l_2c.f_0 = 3u;
                     t19 = (-((((uint32_t)eax - 1u) & 3u) * 2u)) + 6u;
                     l_c = t19;
@@ -1228,7 +1228,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t21 >> (loc_c & 0x1fu)) : t21) & 3u);
                         ecx = loc_10;
                     E_102f7bbf:;
-                        l_18 = ecx;
+                        l_18.f_0 = ecx;
                         loc_18 = ecx;
                     L_102f7bc7:;
                     E_102f7bc7:;
@@ -1252,8 +1252,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             loc_8 = 0u;
                         }
                     E_102f7bef:;
-                        t24 = l_18;
-                        l_18 = (uint32_t)((uint32_t)t24 - 1u);
+                        t24 = l_18.f_0;
+                        l_18.f_0 = (uint32_t)((uint32_t)t24 - 1u);
                         if (t24 != 1u)
                         {
                             loc_18 = (uint32_t)t24 - 1u;
@@ -1263,8 +1263,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         loc_20 = l_20.f_0;
                         loc_24 = l_24.f_0;
                         loc_28 = l_28.f_0;
-                        loc_10 = l_10;
-                        loc_14 = l_14;
+                        loc_10 = l_10.f_0;
+                        loc_14 = l_14.f_0;
                         loc_c = l_c;
                     }
                 E_102f7bf4:;
@@ -1282,7 +1282,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         loc_c = 0u;
                     }
                 E_102f7c05:;
-                    l_14 = (uint32_t)((uint32_t)loc_14 + 1u);
+                    l_14.f_0 = (uint32_t)((uint32_t)loc_14 + 1u);
                     if (((uint32_t)loc_14 + 1u) < (uint32_t)((struct o_102f7a00_1 *)arg1)->f_0)
                     {
                         eax = arg1;
@@ -1304,8 +1304,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                     if (edi == 2u)
                     {
                     E_102f7ac5:;
-                        t11 = l_14;
-                        l_14 = 0u;
+                        t11 = l_14.f_0;
+                        l_14.f_0 = 0u;
                         t12 = (((uint32_t)eax - 1u) & 1u) << 2u;
                         l_2c.f_0 = 4u;
                         l_c = (uint32_t)(4u - t12);
@@ -1344,7 +1344,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             eax = ((uint32_t)eax & 0xffffff00u) | ((((loc_c & 0x1fu) != 0u) ? (t14 >> (loc_c & 0x1fu)) : t14) & 0xfu);
                             ecx = loc_10;
                         E_102f7b18:;
-                            l_18 = ecx;
+                            l_18.f_0 = ecx;
                             loc_18 = ecx;
                         L_102f7b20:;
                         E_102f7b20:;
@@ -1368,8 +1368,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                                 loc_8 = 0u;
                             }
                         E_102f7b48:;
-                            t17 = l_18;
-                            l_18 = (uint32_t)((uint32_t)t17 - 1u);
+                            t17 = l_18.f_0;
+                            l_18.f_0 = (uint32_t)((uint32_t)t17 - 1u);
                             if (t17 != 1u)
                             {
                                 loc_18 = (uint32_t)t17 - 1u;
@@ -1379,8 +1379,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             loc_20 = l_20.f_0;
                             loc_24 = l_24.f_0;
                             loc_28 = l_28.f_0;
-                            loc_10 = l_10;
-                            loc_14 = l_14;
+                            loc_10 = l_10.f_0;
+                            loc_14 = l_14.f_0;
                             loc_c = l_c;
                         }
                     E_102f7b4d:;
@@ -1398,7 +1398,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             loc_c = 0u;
                         }
                     E_102f7b5e:;
-                        l_14 = (uint32_t)((uint32_t)loc_14 + 1u);
+                        l_14.f_0 = (uint32_t)((uint32_t)loc_14 + 1u);
                         if (((uint32_t)loc_14 + 1u) < (uint32_t)((struct o_102f7a00_1 *)arg1)->f_0)
                         {
                             eax = arg1;
@@ -1438,7 +1438,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         loc_c = (uint32_t)esi >> 3u;
                     L_102f7a71:;
                     E_102f7a71:;
-                        esi = (uintptr_t)((struct o_10001e70_v187 *)ebx);
+                        esi = (uintptr_t)((struct o_10001520_v178 *)ebx);
                         edi = (uintptr_t)(&l_1c);
                         ecx = loc_c >> 2u;
                         while ((uint32_t)ecx)
@@ -1448,7 +1448,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                             ecx--;
                         }
-                        t5 = l_10;
+                        t5 = l_10.f_0;
                         ecx = loc_c & 3u;
                         while ((uint32_t)ecx)
                         {
@@ -1461,7 +1461,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                         {
                             eax = t5;
                         E_102f7a8e:;
-                            l_14 = eax;
+                            l_14.f_0 = eax;
                             loc_14 = eax;
                         L_102f7a91:;
                         E_102f7a91:;
@@ -1479,8 +1479,8 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
                                 ecx--;
                             }
-                            t9 = l_14;
-                            l_14 = (uint32_t)((uint32_t)t9 - 1u);
+                            t9 = l_14.f_0;
+                            l_14.f_0 = (uint32_t)((uint32_t)t9 - 1u);
                             ecx = t6 & 3u;
                             while ((uint32_t)ecx)
                             {
@@ -1491,7 +1491,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             }
                             if (t9 != 1u)
                             {
-                                loc_14 = l_14;
+                                loc_14 = l_14.f_0;
                                 goto L_102f7a91;
                             }
                         }
@@ -1505,7 +1505,7 @@ void D3DX_png_do_read_interlace(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg
                             loc_20 = l_20.f_0;
                             loc_24 = l_24.f_0;
                             loc_28 = l_28.f_0;
-                            loc_10 = l_10;
+                            loc_10 = l_10.f_0;
                             loc_8 = t10 + 1u;
                             loc_c = l_c;
                             goto L_102f7a71;
@@ -1546,8 +1546,8 @@ E_102f7b1d:;
     loc_20 = l_20.f_0;
     loc_24 = l_24.f_0;
     loc_28 = l_28.f_0;
-    loc_10 = l_10;
-    loc_14 = l_14;
+    loc_10 = l_10.f_0;
+    loc_14 = l_14.f_0;
     loc_c = l_c;
     goto L_102f7b20;
 L_102f7bc4:;
@@ -1557,8 +1557,8 @@ E_102f7bc4:;
     loc_20 = l_20.f_0;
     loc_24 = l_24.f_0;
     loc_28 = l_28.f_0;
-    loc_10 = l_10;
-    loc_14 = l_14;
+    loc_10 = l_10.f_0;
+    loc_14 = l_14.f_0;
     loc_c = l_c;
     goto L_102f7bc7;
 L_102f7c63:;
@@ -1568,8 +1568,8 @@ E_102f7c63:;
     loc_20 = l_20.f_0;
     loc_24 = l_24.f_0;
     loc_28 = l_28.f_0;
-    loc_10 = l_10;
-    loc_14 = l_14;
+    loc_10 = l_10.f_0;
+    loc_14 = l_14.f_0;
     loc_c = l_c;
     goto L_102f7c66;
     return;

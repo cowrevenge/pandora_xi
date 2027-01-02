@@ -4,7 +4,7 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "operator_delete_10311bf0.h"
 
-void free_EventDataReadCallBack_100aec20(void *self, struct o_10004eb0_0 *arg1, uint32_t arg2, uint8_t *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void free_EventDataReadCallBack_100aec20(void *self, struct x_XiDateTime *arg1, uint32_t arg2, uint8_t *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,7 +32,7 @@ void free_EventDataReadCallBack_100aec20(void *self, struct o_10004eb0_0 *arg1, 
     }
 L_100aec47:;
     *arg3 = (uint8_t)1u;
-    *(&g_10489108.f_7fc) = (struct o_100a12a0_v388 *)arg1;
+    g_10489904 = (struct o_100a12a0_v388 *)arg1;
     *out_edx = (uintptr_t)arg3;
     {
         *out_eax = (uintptr_t)arg1;
@@ -41,4 +41,4 @@ L_100aec47:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_EventDataReadCallBack_100aec20(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) free_EventDataReadCallBack_100aec20((void *)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (a2), (uint8_t *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define free_EventDataReadCallBack_100aec20(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) free_EventDataReadCallBack_100aec20((void *)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (uint8_t *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

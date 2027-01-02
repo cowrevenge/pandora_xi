@@ -26,12 +26,12 @@ extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 extern uintptr_t fn_10313683(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
 #define fn_10313683(sp, ...) (fn_10313683)(__VA_ARGS__)
 #endif
-uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx)
+uintptr_t guid_parse_or_format(uintptr_t arg1, struct o_100fd910_1 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_174 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-372)))
-#define l_170 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-368)))
+#define l_174 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-372)))
+#define l_170 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-368)))
 #define l_16c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-364)))
 #define l_168 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-360)))
 #define l_164 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-356)))
@@ -39,18 +39,18 @@ uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr
 #define l_15c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-348)))
 #define l_158 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-344)))
 #define l_154 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-340)))
-#define l_150 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-336)))
-#define l_14c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-332)))
-#define l_148 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-328)))
-#define l_144 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-324)))
-#define l_140 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-320)))
-#define l_13c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-308)))
-#define l_130 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-304)))
-#define l_12c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
+#define l_150 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-336)))
+#define l_14c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-332)))
+#define l_148 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-328)))
+#define l_144 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-324)))
+#define l_140 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-320)))
+#define l_13c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-316)))
+#define l_138 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-312)))
+#define l_134 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-308)))
+#define l_130 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-304)))
+#define l_12c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-300)))
+#define l_128 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
 #define l_120 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-288)))
 #define l_11c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-284)))
 #define l_118 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-280)))
@@ -61,8 +61,8 @@ uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr
 #define l_104 (*(uint32_t *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_174;
-    struct o_10010020_4 l_170;
+    struct o_10005a40_v6732 l_174;
+    struct o_10005a40_v6732 l_170;
     struct o_100013c0_t3 l_16c;
     struct o_100013c0_t3 l_168;
     struct o_100013c0_t3 l_164;
@@ -70,18 +70,18 @@ uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr
     struct o_100013c0_t3 l_15c;
     struct o_100013c0_t3 l_158;
     struct o_100013c0_t3 l_154;
-    struct o_10010020_4 l_150;
-    struct o_10010020_4 l_14c;
-    struct o_10010020_4 l_148;
-    struct o_10010020_4 l_144;
-    struct o_10010020_4 l_140;
-    struct o_10010020_4 l_13c;
-    struct o_10010020_4 l_138;
-    struct o_10010020_4 l_134;
-    struct o_10010020_4 l_130;
-    struct o_100013c0_t3 l_12c;
-    struct o_10010020_4 l_128;
-    struct o_10010020_4 l_124;
+    struct o_10005a40_v6732 l_150;
+    struct o_10005a40_v6732 l_14c;
+    struct o_10005a40_v6732 l_148;
+    struct o_10005a40_v6732 l_144;
+    struct o_10005a40_v6732 l_140;
+    struct o_10005a40_v6732 l_13c;
+    struct o_10005a40_v6732 l_138;
+    struct o_10005a40_v6732 l_134;
+    struct o_10005a40_v6732 l_130;
+    struct o_10005a40_v6732 l_12c;
+    struct o_10005a40_v6732 l_128;
+    struct o_10005a40_v6732 l_124;
     struct o_100013c0_t3 l_120;
     struct o_100013c0_t3 l_11c;
     struct o_100013c0_t3 l_118;
@@ -129,8 +129,8 @@ uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr
     t6 = l_110.f_0;
     arg2->f_10 = t6;
     t7 = l_10c.f_0;
-    arg2->f_0 = (uint16_t)((uint16_t)t2);
-    arg2->f_2 = (uint16_t)((uint16_t)t3);
+    arg2->f_0_2 = (uint16_t)((uint16_t)t2);
+    arg2->f_2_2 = (uint16_t)((uint16_t)t3);
     arg2->f_4 = t5;
     arg2->f_8 = t4;
     arg2->f_14 = t7;
@@ -186,4 +186,4 @@ uint32_t guid_parse_or_format(uintptr_t arg1, struct o_100fd8d0_1 *arg2, uintptr
 #undef l_174
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define guid_parse_or_format(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) guid_parse_or_format((uintptr_t)(uintptr_t)(a0), (struct o_100fd8d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define guid_parse_or_format(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) guid_parse_or_format((uintptr_t)(uintptr_t)(a0), (struct o_100fd910_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

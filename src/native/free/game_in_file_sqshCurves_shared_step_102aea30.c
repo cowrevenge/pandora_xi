@@ -31,8 +31,8 @@ uintptr_t game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, u
     uint32_t t15;
     uintptr_t t16;
     struct o_102aea30_v7 *t17;
-    struct o_10001e70_v187 *t18;
-    struct o_10001e70_v187 *t2;
+    struct o_10001520_v178 *t18;
+    struct o_10001520_v178 *t2;
     uint32_t t3;
     struct o_102aea30_3 *t4;
     uint32_t t5;
@@ -114,7 +114,7 @@ L_102aeaf2:;
     reg_ebp = in_ebp;
     return eax;
 L_102aea82:;
-    ebp = (uintptr_t)((struct o_10001e70_v187 *)loc_4);
+    ebp = (uintptr_t)((struct o_10001520_v178 *)loc_4);
     goto L_102aea86;
     return 0u;
 }

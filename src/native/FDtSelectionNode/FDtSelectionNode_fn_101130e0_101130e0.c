@@ -8,13 +8,13 @@ uint32_t FDtSelectionNode_fn_101130e0(uint32_t pnx_entry, struct o_101130e0_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -29,7 +29,7 @@ uint32_t FDtSelectionNode_fn_101130e0(uint32_t pnx_entry, struct o_101130e0_1 *s
     uint32_t t12;
     uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -136,9 +136,9 @@ uint32_t FDtSelectionNode_fn_101130e0(uint32_t pnx_entry, struct o_101130e0_1 *s
         default:
             break;
     }
-    if (((int32_t)(self->f_97c - self->f_980)) > 0)
+    if (((int32_t)((uint32_t)self->f_97c - self->f_980)) > 0)
     {
-        edi = self->f_97c - self->f_980;
+        edi = (uint32_t)self->f_97c - self->f_980;
         goto L_10113102;
     }
 E_101130f7:;
@@ -160,13 +160,13 @@ E_1011310f:;
     }
 E_1011311b:;
     t1 = self->f_978;
-    *out_ebx = (uintptr_t)(&self->a_8e8[0]);
+    *out_ebx = (uintptr_t)(&self->a_8e0[2]);
     *out_eax = t1;
     *out_edx = in_edx;
     {
         l_14.f_0 = 0u;
         l_10.f_0 = 0u;
-        reg_ecx = (uintptr_t)(&self->a_8e8[0]);
+        reg_ecx = (uintptr_t)(&self->a_8e0[2]);
         (XI_AT(-28) TextInputFiles_FileMngFindFileNumKind1((*out_eax), t1, &reg_ecx, out_edx));
         t2 = 0u;
     }
@@ -186,15 +186,12 @@ L_1011313e:;
 E_1011313e:;
     t4 = self->f_980;
     t5 = self->f_978;
-    *out_ebx = (uintptr_t)(&self->a_8e8[0]);
+    *out_ebx = (uintptr_t)(&self->a_8e0[2]);
     *out_eax = t5;
     *out_edx = (uintptr_t)(&self->a_0[1]);
     {
-        l_14.f_0 = edi;
-        l_10.f_0 = t4;
-        reg_ecx = (uintptr_t)(&self->a_8e8[0]);
-        (XI_AT(-32) XiFileManager_readFile((*out_eax), t5, (uintptr_t)(&self->a_0[1]), &reg_ecx, out_edx));
-        t6 = 0u;
+        reg_ecx = (uintptr_t)(&self->a_8e0[2]);
+        t6 = (uint32_t)(XI_AT(-32) XiFileManager_readFile((*out_eax), t5, (uintptr_t)(&self->a_0[1]), &reg_ecx, out_edx, edi, t4));
     }
     t7 = (*out_edx);
     t8 = ((((int32_t)t6) >= 0) - 1u) & 3u;
@@ -211,7 +208,7 @@ L_1011316b:;
     {
         l_14.f_0 = 0u;
         l_10.f_0 = 0u;
-        reg_ecx = (uintptr_t)(&self->a_8e8[0]);
+        reg_ecx = (uintptr_t)(&self->a_8e0[2]);
         (XI_AT(-28) TextInputFiles_FileMngFindFileNumKind1((*out_eax), t9, &reg_ecx, out_edx));
         t10 = 0u;
     }
@@ -231,8 +228,8 @@ E_10113181:;
 L_10113189:;
 E_10113189:;
     t12 = self->f_980;
-    self->f_804 = edi;
-    self->f_980 = (uint32_t)((uint32_t)edi + t12);
+    self->f_804 = (uint32_t)edi;
+    self->f_980 = (uint32_t)(((uint32_t)edi) + t12);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

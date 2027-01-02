@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "sqmdDMBAnisoSave_10287540.h"
 #include "fn_10313de9_10313de9.h"
+#include "sqmdDMBAnisoSave_shared_step_10287240.h"
 #include "sqmdDMBMaterialSave_10287300.h"
 #include "sqmdDMBObjectSlotsSave_102860e0.h"
 #include "sqmdDMBWordSave_10285fb0.h"
@@ -17,13 +18,6 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdDMBAnisoSave_shared_step */
-#ifdef XI_JUDGE32
-#include "sqmdDMBAnisoSave_shared_step_10287240.h"
-#define sqmdDMBAnisoSave_shared_step(a0, a1, a2) (sqmdDMBAnisoSave_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void sqmdDMBAnisoSave_shared_step(uintptr_t, uintptr_t, uintptr_t *);
 #endif
 /* not converted yet: fn_10314d95 */
 #ifdef XI_JUDGE32
@@ -41,39 +35,39 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -117,7 +111,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
     uint32_t t36;
     uintptr_t t37;
     uintptr_t t38;
-    uint32_t t39;
+    uintptr_t t39;
     void *t4;
     uintptr_t t40;
     uintptr_t t41;
@@ -128,7 +122,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
     uint32_t t5;
     uintptr_t t6;
     void *t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     if (g_109a2788 == 0)
     {
@@ -168,7 +162,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
         t6 = ((XI_AT(-24) fn_10313de9(arg3, (*out_ebx), reg_edi, reg_esi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t7 = ((void *)(*out_ecx));
-    t8 = (uint32_t)(*out_edx);
+    t8 = (*out_edx);
     *out_ebx = t6;
     *out_ecx = (uintptr_t)t7;
     {
@@ -253,7 +247,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
     *out_edx = t23;
     {
         pnx_callee_eax = (*out_eax);
-        t24 = (sqmdDMBAnisoSave_shared_step((uintptr_t)arg1, t23, &pnx_callee_eax), pnx_callee_eax);
+        t24 = (sqmdDMBAnisoSave_shared_step((struct o_10287240_0 *)arg1, t23, &pnx_callee_eax), pnx_callee_eax);
     }
     t25 = ((void *)(*out_ecx));
     t26 = (*out_edx);
@@ -267,7 +261,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
     *out_edx = t28;
     {
         pnx_callee_eax = (*out_eax);
-        t30 = (sqmdDMBAnisoSave_shared_step((uintptr_t)arg1, t29, &pnx_callee_eax), pnx_callee_eax);
+        t30 = (sqmdDMBAnisoSave_shared_step((struct o_10287240_0 *)arg1, t29, &pnx_callee_eax), pnx_callee_eax);
     }
     t31 = (uintptr_t)((void *)(*out_ecx));
     t32 = (uint32_t)(*out_edx);
@@ -296,7 +290,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
         t37 = ((XI_AT(-40) fn_10313de9(arg3, (*out_ebx), reg_edi, reg_esi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t38 = (*out_ecx);
-    t39 = (uint32_t)(*out_edx);
+    t39 = (*out_edx);
     if (((uint32_t)t37 - (uint32_t)t6) == 0x6cu)
     {
         eax = (uint32_t)t37 - (uint32_t)t6;
@@ -307,7 +301,7 @@ uint32_t sqmdDMBAnisoSave(void *self, struct o_10286fb0_2 *arg1, struct o_102875
     edx = t39;
     ebx = t6;
     *out_ecx = ecx;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     {
         l_10.f_0 = in_edi;
         sq_debug_printf(-24, (uintptr_t)(&g_103b879c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b879c));
@@ -337,7 +331,6 @@ L_10287634:;
 }
 
 #undef sq_debug_printf
-#undef sqmdDMBAnisoSave_shared_step
 #undef fn_10314d95
 #undef l_10
 #undef l_14

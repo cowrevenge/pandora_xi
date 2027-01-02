@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "atrac3_enc_sum_doubled_102d0e70.h"
 
-void atrac3_enc_sum_doubled(struct o_1000bb90_1 *param_1, uintptr_t *out_eax)
+void atrac3_enc_sum_doubled(struct o_10002130_13 *param_1, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uint32_t uVar2;
@@ -40,4 +40,4 @@ void atrac3_enc_sum_doubled(struct o_1000bb90_1 *param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_sum_doubled(a0, a1) atrac3_enc_sum_doubled((struct o_1000bb90_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define atrac3_enc_sum_doubled(a0, a1) atrac3_enc_sum_doubled((struct o_10002130_13 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

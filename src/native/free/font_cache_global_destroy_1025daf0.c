@@ -10,14 +10,14 @@ uintptr_t font_cache_global_destroy(uint32_t eax, uint32_t edx, uintptr_t *out_e
     struct o_1025daf0_v5 *t1;
     uintptr_t t2;
     uint32_t t3;
-    if (g_10669470 == 0)
+    if ((*((struct o_1025daf0_v5 ***)&g_10668c78.a_0[0].p_7f8)) == 0)
     {
         v_eax = eax;
         v_edx = edx;
     }
     else
     {
-        ecx = g_10669470;
+        ecx = *((struct o_1025daf0_v5 ***)&g_10668c78.a_0[0].p_7f8);
         *out_eax = (uintptr_t)(*ecx);
         *out_edx = edx;
         t1 = *ecx;

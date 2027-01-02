@@ -1,53 +1,31 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10253040 */
 #define XI_TYPED
 #include "StTriggerItemResolve_10253040.h"
+#include "MeshResourceMng_ResolveTree_10073430.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_AddRef_10071e90.h"
-
-/* not converted yet: MeshResourceMng_ResolveTree */
-#ifdef XI_JUDGE32
-#include "MeshResourceMng_ResolveTree_10073430.h"
-#ifdef XI_STACK
-#define MeshResourceMng_ResolveTree(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, ...) (MeshResourceMng_ResolveTree)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#else
-#define MeshResourceMng_ResolveTree(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, ...) (MeshResourceMng_ResolveTree)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#endif
-#else
-extern void MeshResourceMng_ResolveTree(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define MeshResourceMng_ResolveTree(sp, ...) (MeshResourceMng_ResolveTree)(__VA_ARGS__)
-#endif
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-uint32_t StTriggerItemResolve(void *self, struct o_10029240_0 *arg1, uintptr_t arg2, struct o_10253040_3 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t StTriggerItemResolve(void *self, struct o_10072a70_v216 *arg1, uintptr_t arg2, struct o_10253040_3 *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_100013c0_t3 **)(uintptr_t)(xi_my + (8)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10253040_v20 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_100013c0_t3 *a_8;
-    a_8 = (struct o_100013c0_t3 *)arg2;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10253040_v20 arg_at_8;
+    arg_at_8.f_0 = (struct o_100013c0_t3 *)arg2;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -56,19 +34,19 @@ uint32_t StTriggerItemResolve(void *self, struct o_10029240_0 *arg1, uintptr_t a
     struct o_100013c0_t3 *eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
-    struct o_100108b0_v467 *t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    struct o_100013c0_t3 **t2;
+    struct o_10071270_v407 *t2;
     uintptr_t t3;
     uintptr_t t4;
     struct o_100013c0_t3 *t5;
     uint32_t t6;
-    struct o_1004e3a0_0 *t7;
+    struct o_1002a3b0_v535 *t7;
     uintptr_t t8;
     uintptr_t t9;
     l_4.f_0 = in_ebx;
@@ -85,14 +63,14 @@ uint32_t StTriggerItemResolve(void *self, struct o_10029240_0 *arg1, uintptr_t a
     l_10.f_0 = (uintptr_t)self;
     l_14.f_0 = (uintptr_t)arg1;
     l_10.f_0 = 0u;
-    l_18.f_0 = (uintptr_t)(&a_8);
-    *out_eax = (uintptr_t)(&a_8);
+    l_18.f_0 = (uintptr_t)(&arg_at_8);
+    *out_eax = (uintptr_t)(&arg_at_8);
     *out_edx = in_edx;
     t1 = g_1047d128;
-    t2 = (MeshResourceMng_ResolveTree(-28, 0x0u, (uintptr_t)t1, (uintptr_t)(&a_8), (uintptr_t)arg1, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_8), (uintptr_t)arg1, 0u), ((struct o_100013c0_t3 **)(*out_eax)));
+    t2 = ((XI_AT(-28) MeshResourceMng_ResolveTree(0u, (struct o_10073430_1 *)t1, (struct o_10010d20_v859 *)(&arg_at_8), (struct o_10073430_3 *)arg1, 0, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, (struct o_10073430_1 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), ((struct o_10071270_v407 *)(*out_eax)));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    t5 = *t2;
+    t5 = t2->f_0;
     arg3->f_14 = t5;
     if (t5 == 0)
     {
@@ -108,7 +86,7 @@ uint32_t StTriggerItemResolve(void *self, struct o_10029240_0 *arg1, uintptr_t a
         {
             l_10.f_0 = (uintptr_t)eax;
             t6 = arg3->f_c;
-            t7 = (YmResourceFile_fn_10072fb0(eax, out_eax), ((struct o_1004e3a0_0 *)(*out_eax)));
+            t7 = (YmResourceFile_fn_10072fb0(eax, out_eax), ((struct o_1002a3b0_v535 *)(*out_eax)));
             t7->f_34 = t6;
             *out_edx = (uintptr_t)arg3->f_14;
             t8 = arg3->f_14->f_0;
@@ -126,7 +104,7 @@ uint32_t StTriggerItemResolve(void *self, struct o_10029240_0 *arg1, uintptr_t a
         l_14.f_0 = (uintptr_t)(&g_10389ca0);
         l_18.f_0 = (uintptr_t)arg1;
         *out_edx = edx;
-        ((uint32_t)sqMemFree(-28, (uintptr_t)arg1, (uintptr_t)(&g_10389ca0), 0x5du, 0u, out_eax, out_ecx, out_edx));
+        (XI_AT(-28) sqMemFree((uintptr_t)arg1, (uintptr_t)(&g_10389ca0), 0x5du, 0u, out_eax, out_ecx, out_edx));
         t12 = (uint32_t)(*out_edx);
         edx = t12;
     }
@@ -148,7 +126,7 @@ L_102530bc:;
         l_14.f_0 = (uintptr_t)(&g_10389ca0);
         l_18.f_0 = (uintptr_t)arg1;
         *out_edx = in_edx;
-        ((uint32_t)sqMemFree(-28, (uintptr_t)arg1, (uintptr_t)(&g_10389ca0), 0x47u, 0u, out_eax, out_ecx, out_edx));
+        (XI_AT(-28) sqMemFree((uintptr_t)arg1, (uintptr_t)(&g_10389ca0), 0x47u, 0u, out_eax, out_ecx, out_edx));
         t14 = (uint32_t)(*out_edx);
         edx = t14;
     }
@@ -158,9 +136,7 @@ L_102530bc:;
     return t15;
 }
 
-#undef MeshResourceMng_ResolveTree
-#undef sqMemFree
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18
@@ -169,4 +145,4 @@ L_102530bc:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StTriggerItemResolve(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) StTriggerItemResolve((void *)(uintptr_t)(a0), (struct o_10029240_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10253040_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define StTriggerItemResolve(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) StTriggerItemResolve((void *)(uintptr_t)(a0), (struct o_10072a70_v216 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10253040_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

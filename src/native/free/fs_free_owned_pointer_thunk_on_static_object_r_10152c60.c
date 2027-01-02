@@ -11,7 +11,7 @@ uintptr_t fs_free_owned_pointer_thunk_on_static_object_r(void *self, uint32_t ec
     uintptr_t in_eax = in0_eax;
     {
         reg_edx = entry_edx;
-        return (XI_AT(-64) fs_free_owned_pointer((struct o_1007a1c0_v542 *)(&g_105786a8), in_eax, &reg_edx));
+        return (XI_AT(-64) fs_free_owned_pointer((struct o_10010d20_v859 *)(&g_105786a8), in_eax, &reg_edx));
     }
 }
 

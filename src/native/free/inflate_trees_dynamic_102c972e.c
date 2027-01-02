@@ -1,54 +1,43 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c972e */
 #define XI_TYPED
 #include "inflate_trees_dynamic_102c972e.h"
-
-/* not converted yet: huft_build */
-#ifdef XI_JUDGE32
 #include "huft_build_102c93a5.h"
-#ifdef XI_STACK
-#define huft_build(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a24, a25, a26, a27, a28, a29, a30) ((uintptr_t)(uint32_t)(huft_build)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)(a22), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a24), (uint32_t)(uintptr_t)(a25), (uint32_t)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30)))
-#else
-#define huft_build(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a24, a25, a26, a27, a28, a29, a30) ((uintptr_t)(uint32_t)(huft_build)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)(a22), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a24), (uint32_t)(uintptr_t)(a25), (uint32_t)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30)))
-#endif
-#else
-extern uintptr_t huft_build(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define huft_build(sp, ...) (huft_build)(__VA_ARGS__)
-#endif
-uintptr_t inflate_trees_dynamic(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102c972e_13 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *arg_0xc, uintptr_t *arg_0x10, uintptr_t *arg_0x14, struct o_10002760_0 *arg_0x18, struct o_10002760_0 *arg_0x1c, uint32_t arg_0x20, uintptr_t arg_0x24, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t inflate_trees_dynamic(uint32_t pnx_entry, void *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_102c972e_13 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, struct o_102c71e6_v1696 *arg_0xc, struct o_102c972e_18 *arg_0x10, struct o_102c972e_18 *arg_0x14, struct o_10002760_0 *arg_0x18, struct o_10002760_0 *arg_0x1c, uint32_t arg_0x20, uintptr_t arg_0x24, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_10004ed0_0 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -63,18 +52,18 @@ uintptr_t inflate_trees_dynamic(uint32_t pnx_entry, void *self, uintptr_t in_ebp
     uintptr_t loc_4;
     uintptr_t loc_c;
     uintptr_t t1;
-    uintptr_t *t10;
+    struct o_102c71e6_v1696 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     struct o_102c71e6_v1787 *t15;
     uint32_t t16;
-    uintptr_t *t17;
+    struct o_102c972e_18 *t17;
     struct o_10002760_0 *t18;
     uintptr_t t19;
     struct o_102c972e_23 *t2;
-    uintptr_t *t20;
+    struct o_1021e4d0_v11 *t20;
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
@@ -85,7 +74,7 @@ uintptr_t inflate_trees_dynamic(uint32_t pnx_entry, void *self, uintptr_t in_ebp
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uintptr_t *t7;
+    struct o_102c972e_18 *t7;
     struct o_10002760_0 *t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -311,7 +300,7 @@ uintptr_t inflate_trees_dynamic(uint32_t pnx_entry, void *self, uintptr_t in_ebp
     l_18.f_0 = t1;
     *out_edx = in_edx;
     t2 = ((struct o_102c972e_23 *)arg_0x24);
-    t3 = (struct o_102c71e6_v1787 *)((struct o_102c71e6_v1787 *)(XI_CALL_AT(-12, (uintptr_t)t2->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x120u, (uintptr_t)4u)));
+    t3 = (struct o_102c71e6_v1787 *)XI_CALL_AT(-12, (uintptr_t)t2->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x120u, (uintptr_t)4u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = (uintptr_t)t3;
@@ -343,7 +332,7 @@ E_102c9747:;
         *out_eax = (uintptr_t)(&l_8);
         *out_ecx = ecx;
         *out_edx = edx;
-        t11 = huft_build(-64, 0x0u, (uintptr_t)(&g_10343460), (uintptr_t)(&g_103434e0), (uintptr_t)t8, t6, (uintptr_t)(&l_8), (uintptr_t)((struct o_102c71e6_v1787 *)eax), 0x101u, 0u, (*out_eax), (*out_ebp), (*out_ebx), (*out_ecx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t10, t9, (uintptr_t)t7, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t11 = huft_build(0u, (uintptr_t)(&g_10343460), (uintptr_t)(&g_103434e0), (uintptr_t *)t8, t6, (uintptr_t *)(&l_8), (uintptr_t)((struct o_102c71e6_v1787 *)eax), 0x101u, 0u, (*out_eax), (*out_ebp), (*out_ebx), (*out_ecx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t10, t9, (uintptr_t)t7, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -356,7 +345,7 @@ E_102c9747:;
             goto L_102c9800;
         }
     E_102c978c:;
-        t14 = *arg_0x10;
+        t14 = arg_0x10->a_0[0].f_0;
         if (t14 == 0)
         {
             goto L_102c9813;
@@ -376,12 +365,12 @@ E_102c9747:;
         l_34.f_0 = 0u;
         t19 = arg_0x8;
         l_38.f_0 = t19;
-        t20 = &arg_0xc[(int32_t)((uint32_t)ebx)];
+        t20 = &arg_0xc->a_0[(int32_t)((uint32_t)ebx)];
         l_3c.f_0 = (uintptr_t)t20;
         *out_eax = (uintptr_t)t20;
         *out_ecx = ecx;
         *out_edx = edx;
-        t21 = huft_build(-64, 0x0u, (uintptr_t)(&g_10343560), (uintptr_t)(&g_103435d8), (uintptr_t)t18, t16, (uintptr_t)(&l_8), (uintptr_t)t15, 0u, 0u, (*out_eax), (*out_ebp), (*out_ebx), (*out_ecx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t20, t19, (uintptr_t)t17, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t21 = huft_build(0u, (uintptr_t)(&g_10343560), (uintptr_t)(&g_103435d8), (uintptr_t *)t18, t16, (uintptr_t *)(&l_8), (uintptr_t)t15, 0u, 0u, (*out_eax), (*out_ebp), (*out_ebx), (*out_ecx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t20, t19, (uintptr_t)t17, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         eax = t21;
@@ -393,7 +382,7 @@ E_102c9747:;
             goto L_102c97d6;
         }
     E_102c97c6:;
-        t24 = *arg_0x14;
+        t24 = arg_0x14->a_0[0].f_0;
         if (t24 != 0)
         {
             eax = (uintptr_t)arg_0x14;
@@ -495,7 +484,6 @@ E_102c9813:;
     return 0u;
 }
 
-#undef huft_build
 #undef l_10
 #undef l_14
 #undef l_18
@@ -513,4 +501,4 @@ E_102c9813:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define inflate_trees_dynamic(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30) ((uint32_t)(uintptr_t)(XI_SP(a14) inflate_trees_dynamic(((a0) == 0x102c9747u ? 1u : (a0) == 0x102c9751u ? 2u : (a0) == 0x102c9759u ? 3u : (a0) == 0x102c9785u ? 4u : (a0) == 0x102c978cu ? 5u : (a0) == 0x102c9794u ? 6u : (a0) == 0x102c97bfu ? 7u : (a0) == 0x102c97c6u ? 8u : (a0) == 0x102c97ceu ? 9u : (a0) == 0x102c97d2u ? 10u : (a0) == 0x102c97d6u ? 11u : (a0) == 0x102c97dbu ? 12u : (a0) == 0x102c97e4u ? 13u : (a0) == 0x102c97e9u ? 14u : (a0) == 0x102c97f2u ? 15u : (a0) == 0x102c97f7u ? 16u : (a0) == 0x102c9800u ? 17u : (a0) == 0x102c9805u ? 18u : (a0) == 0x102c980eu ? 19u : (a0) == 0x102c9813u ? 20u : (a0) == 0x102c981au ? 21u : (a0) == 0x102c981du ? 22u : (a0) == 0x102c981fu ? 23u : (a0) == 0x102c9828u ? 24u : (a0) == 0x102c982eu ? 25u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (struct o_102c972e_13 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (struct o_10002760_0 *)(uintptr_t)(a20), (struct o_10002760_0 *)(uintptr_t)(a21), (a22), (uintptr_t)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29), (uintptr_t *)(uintptr_t)(a30))))
+#define inflate_trees_dynamic(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30) ((uint32_t)(uintptr_t)(XI_SP(a14) inflate_trees_dynamic(((a0) == 0x102c9747u ? 1u : (a0) == 0x102c9751u ? 2u : (a0) == 0x102c9759u ? 3u : (a0) == 0x102c9785u ? 4u : (a0) == 0x102c978cu ? 5u : (a0) == 0x102c9794u ? 6u : (a0) == 0x102c97bfu ? 7u : (a0) == 0x102c97c6u ? 8u : (a0) == 0x102c97ceu ? 9u : (a0) == 0x102c97d2u ? 10u : (a0) == 0x102c97d6u ? 11u : (a0) == 0x102c97dbu ? 12u : (a0) == 0x102c97e4u ? 13u : (a0) == 0x102c97e9u ? 14u : (a0) == 0x102c97f2u ? 15u : (a0) == 0x102c97f7u ? 16u : (a0) == 0x102c9800u ? 17u : (a0) == 0x102c9805u ? 18u : (a0) == 0x102c980eu ? 19u : (a0) == 0x102c9813u ? 20u : (a0) == 0x102c981au ? 21u : (a0) == 0x102c981du ? 22u : (a0) == 0x102c981fu ? 23u : (a0) == 0x102c9828u ? 24u : (a0) == 0x102c982eu ? 25u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (struct o_102c972e_13 *)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (struct o_102c71e6_v1696 *)(uintptr_t)(a17), (struct o_102c972e_18 *)(uintptr_t)(a18), (struct o_102c972e_18 *)(uintptr_t)(a19), (struct o_10002760_0 *)(uintptr_t)(a20), (struct o_10002760_0 *)(uintptr_t)(a21), (a22), (uintptr_t)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29), (uintptr_t *)(uintptr_t)(a30))))

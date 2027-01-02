@@ -1,19 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a4a70 */
+#define XI_TYPED
 #include "XiSkeletonActor_CXiSkeletonActor_IsConstrain2_Set_100a4a70.h"
 
-uint32_t XiSkeletonActor_CXiSkeletonActor_IsConstrain2_Set(uint32_t ecx, uint32_t param2, uint32_t param3, uint32_t eax_in, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_CXiSkeletonActor_IsConstrain2_Set(uintptr_t ecx, uint32_t param2, uintptr_t param3, uint32_t eax_in, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-const uint32_t al = param2 & 0xFFu;
-    const uint32_t sete = (al == 1u) ? 1u : 0u;
-    const uint32_t eax = (eax_in & 0xFFFFFF00u) | sete;
-    const uint32_t edx = param3;
-
-    *out_eax = eax;
-    *out_edx = edx;
-
-    xi_st8(XI_PTR(unsigned char *, edx + ecx + 0x83Eu), (uint8_t)((uint8_t)sete));
-
-    return eax;
-    return eax;
+    *(uint8_t *)(param3 + ecx + 2110) = (uint8_t)(((uint8_t)param2) == 1u);
+    *out_edx = param3;
+    return (eax_in & 0xffffff00u) | (((uint8_t)param2) == 1u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_CXiSkeletonActor_IsConstrain2_Set(a0, a1, a2, a3, a4, a5) XiSkeletonActor_CXiSkeletonActor_IsConstrain2_Set((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

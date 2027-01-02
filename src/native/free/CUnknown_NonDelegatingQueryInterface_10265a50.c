@@ -3,7 +3,7 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-void CUnknown_NonDelegatingQueryInterface(struct o_1000be50_v51 **param_1, struct o_10004eb0_0 *param_2, struct o_10004ed0_0 *param_3, uintptr_t *out_eax)
+void CUnknown_NonDelegatingQueryInterface(struct o_1000d400_0 **param_1, struct x_XiDateTime *param_2, struct o_10004ed0_0 *param_3, uintptr_t *out_eax)
 {
     XI_ENTER
     uint32_t reg_ecx = 0u;
@@ -83,4 +83,4 @@ L_10265a88:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CUnknown_NonDelegatingQueryInterface(a0, a1, a2, a3, a4) (XI_SP(a3) CUnknown_NonDelegatingQueryInterface((struct o_1000be50_v51 **)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CUnknown_NonDelegatingQueryInterface(a0, a1, a2, a3, a4) (XI_SP(a3) CUnknown_NonDelegatingQueryInterface((struct o_1000d400_0 **)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (struct o_10004ed0_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

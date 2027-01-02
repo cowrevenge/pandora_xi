@@ -9,7 +9,7 @@ uintptr_t fs_free_owned_pointer_thunk_on_static_object_q(uint32_t edx_val, uintp
     uintptr_t reg_edx = edx_val;
     {
         reg_edx = edx_val;
-        return (XI_AT(-64) fs_free_owned_pointer((struct o_1007a1c0_v542 *)(&g_105786b8), in_eax, &reg_edx));
+        return (XI_AT(-64) fs_free_owned_pointer((struct o_10010d20_v859 *)(&g_105786b8), in_eax, &reg_edx));
     }
 }
 

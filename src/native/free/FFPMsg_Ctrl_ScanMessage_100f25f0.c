@@ -26,7 +26,7 @@ L_100f2601:;
     }
     t1 = ((uint32_t)arg1 & 0xffff0000u) | self->f_8;
     *out_eax = (uintptr_t)self;
-    t2 = (XI_AT(-28) FFMsg_MsgOperation_InitMessageScanOperation((struct o_100f3bb0_0 *)ecx, arg2, arg3, arg4, (uintptr_t)self, t1, (struct o_100f3bb0_6 *)arg1, reg_edi, reg_esi, &pnx_callee_eax));
+    t2 = (XI_AT(-28) FFMsg_MsgOperation_InitMessageScanOperation((struct o_100f3bb0_0 *)ecx, arg2, arg3, arg4, (uintptr_t)self, t1, (struct o_100679e0_0 *)arg1, reg_edi, reg_esi, &pnx_callee_eax));
     return t2;
 }
 

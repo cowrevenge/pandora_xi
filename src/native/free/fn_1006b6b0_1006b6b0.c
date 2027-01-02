@@ -3,9 +3,9 @@
 #include "fn_1006b6b0_1006b6b0.h"
 #include "fn_1006b630_1006b630.h"
 
-void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_1006b6b0(struct o_1006b6b0_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_ebx = (uintptr_t)((struct o_10004f10_18 *)(*out_ecx));
+    *out_ebx = (uintptr_t)((struct o_1006b6b0_4 *)(*out_ecx));
     char cVar1;
     uint32_t iVar2;
     uint32_t uVar3;
@@ -13,7 +13,7 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
     uintptr_t pcVar5;
     uintptr_t pcVar6;
     uintptr_t pcVar7;
-    if ((*param_1) != '\0')
+    if (param_1->f_0_1 != '\0')
     {
         iVar2 = -1;
         pcVar5 = (uintptr_t)param_1;
@@ -30,7 +30,7 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
             pcVar5 = pcVar7;
         }
         while (cVar1 != '\0');
-        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)g_1034f8e0;
+        *((uint16_t *)((unsigned char *)((void *)pcVar7) - 1)) = (uint16_t)g_1034f8e0.f_0_4;
     }
     uVar3 = 0xffffffff;
     do
@@ -76,10 +76,10 @@ void fn_1006b6b0(uint8_t *param_1, uintptr_t param_2, uintptr_t *out_eax, uintpt
         pcVar5 = (uintptr_t)(((uint8_t *)pcVar5) + (1));
         pcVar7 = (uintptr_t)(((uint8_t *)pcVar7) + (1));
     }
-    (fn_1006b630((struct o_1006b630_0 *)((struct o_10004f10_18 *)(*out_ecx))), 0u);
+    (fn_1006b630((struct o_1006b630_0 *)((struct o_1006b6b0_4 *)(*out_ecx))), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_1006b6b0(a0, a1, a2, a3, a4, a5) fn_1006b6b0((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define fn_1006b6b0(a0, a1, a2, a3, a4, a5) fn_1006b6b0((struct o_1006b6b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

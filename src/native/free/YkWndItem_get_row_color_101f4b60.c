@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItem_get_row_color_101f4b60.h"
 
-void YkWndItem_get_row_color(struct o_101f4b60_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void YkWndItem_get_row_color(struct o_101e0340_v308 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     if ((param_2 < 0) || (7 < param_2))
     {
@@ -14,4 +14,4 @@ void YkWndItem_get_row_color(struct o_101f4b60_0 *param_1, uint32_t param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItem_get_row_color(a0, a1, a2) YkWndItem_get_row_color((struct o_101f4b60_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define YkWndItem_get_row_color(a0, a1, a2) YkWndItem_get_row_color((struct o_101e0340_v308 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

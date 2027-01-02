@@ -8,7 +8,7 @@ void MenuPanels_ConstructAllocEntries(struct o_102271b0_0 *param_1, uintptr_t in
 {
     XI_ENTER
     *out_esi = (*out_ecx);
-    *out_eax = (rect_clear((struct o_10257880_0 *)param_1), 0u);
+    *out_eax = (rect_clear((struct o_100132b0_v275 *)param_1), 0u);
     *out_eax = ((XI_AT(-8) TextInputFiles_EntriesCtorEmpty((uint32_t)in_esi + 20u, 0u, out_eax, out_edx)), (uint32_t)(*out_eax));
     param_1->f_10 = 0;
     *out_eax = (uintptr_t)param_1;

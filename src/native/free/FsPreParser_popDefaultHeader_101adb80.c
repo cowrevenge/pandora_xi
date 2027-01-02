@@ -1,25 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101adb80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101adb80 */
+#define XI_TYPED
 #include "FsPreParser_popDefaultHeader_101adb80.h"
 
-void FsPreParser_popDefaultHeader(uint32_t param_1)
+void FsPreParser_popDefaultHeader(uintptr_t param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    uint32_t pcVar2;
-    int iVar3;
-    if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (264)) == 8) || (xi_ld32(XI_PTR(unsigned char *, param_1) + (264)) == 3)) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (264), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (268))));
-        pcVar2 = (uint32_t)(param_1 + 0x88);
-        iVar3 = (param_1 + 8) - (int)pcVar2;
-        do {
-          cVar1 = xi_ld8(XI_PTR(unsigned char *, pcVar2) + (0));
-          xi_st8(XI_PTR(unsigned char *, pcVar2 + 1u * (uint32_t)(iVar3)), (uint8_t)(cVar1));
-          pcVar2 = pcVar2 + 1;
-        } while (cVar1 != '\0');
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    uint32_t t2;
+    if (((struct o_101adb80_0 *)param_1)->f_108 == 8u)
+    {
+        goto L_101adb90;
+    }
+    eax = ((struct o_101adb80_0 *)param_1)->f_108;
+    if (eax != 3u)
+    {
+        goto L_101adbb1;
+    }
+L_101adb90:;
+    t1 = ((struct o_101adb80_0 *)param_1)->f_10c;
+    ((struct o_101adb80_0 *)param_1)->f_108 = t1;
+    eax = param_1 + 0x88u;
+    ecx = param_1;
+L_101adba7:;
+    t2 = *((uint8_t *)eax);
+    ((uint8_t *)eax)[-128] = (uint8_t)((uint8_t)t2);
+    if (((uint8_t)t2) != 0u)
+    {
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | t2;
+        goto L_101adba7;
+    }
+L_101adbb1:;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPreParser_popDefaultHeader(a0) FsPreParser_popDefaultHeader((uintptr_t)(uintptr_t)(a0))

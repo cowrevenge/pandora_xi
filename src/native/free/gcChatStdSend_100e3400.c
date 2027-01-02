@@ -2,62 +2,33 @@
 #define XI_TYPED
 #include "gcChatStdSend_100e3400.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: system_message_show_formatted */
-#ifdef XI_JUDGE32
-#include "system_message_show_formatted_100a1ab0.h"
-#ifdef XI_STACK
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
-#endif
-/* not converted yet: gcGroupNumGet */
-#ifdef XI_JUDGE32
-#include "gcGroupNumGet_100e8f70.h"
-#define gcGroupNumGet(a0, a1) ((uintptr_t)(uint32_t)(gcGroupNumGet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t gcGroupNumGet(uintptr_t, uintptr_t);
-#endif
-/* not converted yet: gcGroupComlinkActiveGet */
-#ifdef XI_JUDGE32
 #include "gcGroupComlinkActiveGet_100e9730.h"
-#define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
+#include "gcGroupNumGet_100e8f70.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-uintptr_t gcChatStdSend(uintptr_t arg1, uintptr_t arg2, struct o_10067bf0_v13 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+#include "system_message_show_formatted_100a1ab0.h"
+
+uintptr_t gcChatStdSend(uintptr_t arg1, uintptr_t arg2, struct o_100e3400_2 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(uintptr_t *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_1020f960_v511 *)(uintptr_t)(xi_my + (-88)))
+#define l_68 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_100669d0_v1636 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_10077ed0_v105 *)(uintptr_t)(xi_my + (-84)))
 #else
     struct o_100013c0_t3 l_74;
-    struct o_10010020_4 l_70;
+    struct o_10005a40_v6732 l_70;
     struct o_100013c0_t3 l_6c;
-    uintptr_t l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_1020f960_v511 l_58;
+    struct o_10005a40_v6146 l_68;
+    struct o_10005a40_v6146 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_100669d0_v1636 l_58;
     struct o_10077ed0_v105 l_54;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -107,7 +78,7 @@ uintptr_t gcChatStdSend(uintptr_t arg1, uintptr_t arg2, struct o_10067bf0_v13 *a
     {
         goto L_100e34eb;
     }
-    if (arg3->f_0 == 0u)
+    if (arg3->f_0_1 == 0u)
     {
         goto L_100e34eb;
     }
@@ -183,7 +154,7 @@ uintptr_t gcChatStdSend(uintptr_t arg1, uintptr_t arg2, struct o_10067bf0_v13 *a
     }
     return 0;
 L_100e3453:;
-    l_68 = 5u;
+    l_68.f_0 = 5u;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = in_edx;
     t7 = gcGroupNumGet(5u, ((uint8_t)arg1) - 4u);
@@ -199,11 +170,11 @@ L_100e3453:;
     eax = t7;
     ecx = (uintptr_t)t8;
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x24u;
-    l_68 = (uintptr_t)(&l_54);
+    l_68.f_0 = (uintptr_t)(&l_54);
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t10 = system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t10 = (XI_AT(-108) system_message_show_formatted(0u, (struct o_100a1ab0_1 *)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_ebx = l_5c.f_0;
     *out_esi = l_60.f_0;
@@ -229,13 +200,13 @@ L_100e347e:;
         }
     }
     t2 = l_58.f_0_4;
-    l_68 = t2;
+    l_68.f_0 = t2;
     l_6c.f_0 = 0u;
     l_70.f_0 = 0u;
     l_74.f_0 = 0u;
     *out_eax = t2;
     *out_edx = in_edx;
-    t3 = gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), t2, 0u, 0u, 0u, (*out_eax), out_edx);
+    t3 = gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), t2, 0, 0, 0u, (*out_eax), out_edx);
     t4 = ((void *)(*out_ecx));
     t5 = (*out_edx);
     if (((uint8_t)t3) == 1u)
@@ -248,23 +219,23 @@ L_100e347e:;
     eax = t3;
     edx = t5;
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x25u;
-    l_68 = (uintptr_t)(&l_54);
+    l_68.f_0 = (uintptr_t)(&l_54);
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t6 = system_message_show_formatted(-108, 0x0u, (uintptr_t)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t6 = (XI_AT(-108) system_message_show_formatted(0u, (struct o_100a1ab0_1 *)(&l_54), in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_ebx = l_5c.f_0;
     *out_esi = l_60.f_0;
     *out_edi = l_64.f_0;
     return ((uint32_t)t6 & 0xffffff00u) | 1u;
 L_100e34d4:;
-    l_68 = 0u;
+    l_68.f_0 = 0u;
     l_6c.f_0 = 0u;
     l_70.f_0 = 0xb5u;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t11 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), (*out_edi), (*out_edx), (*out_edx), 0xb5u, &pnx_callee_eax, out_ecx, out_edx, 0xb5u, 0u, 0u);
+    t11 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), (*out_edi), (*out_edx), (*out_edx), 0xb5u, &pnx_callee_eax, out_ecx, out_edx);
     t12 = (*out_ecx);
     if (t11 != 0)
     {
@@ -292,7 +263,7 @@ L_100e34f4:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_10078260_v118 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -322,7 +293,7 @@ L_100e34f4:;
     ecx = ((uint32_t)eax) >> 2u;
     while ((uint32_t)ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_100784a0_v136 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -330,13 +301,13 @@ L_100e34f4:;
     ecx = ((uint32_t)eax) & 3u;
     while ((uint32_t)ecx)
     {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        ((struct o_100091b0_v1021 *)edi)->f_0_1 = (uint8_t)((struct o_10078260_v118 *)esi)->f_0_1;
         esi = (uint32_t)esi + (in_df ? (-1) : 1u);
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
     }
     ((struct o_100e3400_v88 *)edx)->a_6[(int32_t)((uint32_t)eax)] = (uint8_t)0u;
-    l_68 = (uint32_t)(((uint32_t)eax) - 1u);
+    l_68.f_0 = (uint32_t)(((uint32_t)eax) - 1u);
     l_6c.f_0 = 8u;
     l_70.f_0 = edx;
     *out_eax = ((uint32_t)eax) - 1u;
@@ -347,10 +318,6 @@ L_100e34f4:;
     return ((uint32_t)t14 & 0xffffff00u) | 1u;
 }
 
-#undef system_message_show_formatted
-#undef gcGroupNumGet
-#undef gcGroupComlinkActiveGet
-#undef gcZoneSendQueSearch
 #undef l_54
 #undef l_58
 #undef l_5c
@@ -362,4 +329,4 @@ L_100e34f4:;
 #undef l_74
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcChatStdSend(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) gcChatStdSend((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10067bf0_v13 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define gcChatStdSend(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) gcChatStdSend((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100e3400_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

@@ -34,7 +34,10 @@ uint32_t Entry_ReleaseField4_wrapper(struct o_10154d70_0 *self, uintptr_t in_edx
     edx = t4;
     reg_esi = in_esi;
     *out_edx = edx;
-    return CTkMenuPrimitive_set_base_vtable((struct o_10002780_0 *)self);
+    {
+        CTkMenuPrimitive_set_base_vtable((struct o_10004ed0_0 *)self);
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

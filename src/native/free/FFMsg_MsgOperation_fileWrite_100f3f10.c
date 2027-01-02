@@ -7,22 +7,22 @@
 #include "pol_viewer_api_slot_e80_10310f0c.h"
 #include "pol_viewer_api_slot_e84_10310f17.h"
 
-uint32_t FFMsg_MsgOperation_fileWrite(uint32_t pnx_entry, struct o_100f3f10_1 *self, uint32_t arg1, struct o_10002780_0 *arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, struct o_100f3f10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFMsg_MsgOperation_fileWrite(uint32_t pnx_entry, struct o_100f3f10_1 *self, uint32_t arg1, uintptr_t *arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t machine_edi, struct o_100f3f10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg1;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg1;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -422,7 +422,7 @@ E_100f3f6e:;
         goto L_100f4052;
     }
 E_100f3f7a:;
-    arg3->f_0 = eax;
+    *arg3 = eax;
     *out_esi = l_4.f_0;
     *out_edi = edi;
     return 0x13u;
@@ -470,7 +470,7 @@ E_100f3fc0:;
     if (arg3 != 0)
     {
     E_100f3fc8:;
-        arg3->f_0 = eax;
+        *arg3 = eax;
     }
 E_100f3fca:;
     t6 = self->f_208;
@@ -532,7 +532,7 @@ E_100f402f:;
     if (arg3 != 0)
     {
     E_100f4037:;
-        arg3->f_0 = eax;
+        *arg3 = eax;
     }
 E_100f4039:;
     t18 = self->f_208;
@@ -542,7 +542,7 @@ E_100f4039:;
     goto L_100f4040;
 L_100f400c:;
 E_100f400c:;
-    l_8.f_0 = (uintptr_t)(&a_4);
+    l_8.f_0 = (uintptr_t)(&arg_at_4);
     t15 = self->f_208;
     l_c.f_0 = t15;
     *out_eax = eax;
@@ -595,11 +595,11 @@ E_100f40a3:;
     return 0x15u;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_MsgOperation_fileWrite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) FFMsg_MsgOperation_fileWrite(((a0) == 0x100f3f20u ? 1u : (a0) == 0x100f3f27u ? 2u : (a0) == 0x100f3f30u ? 3u : (a0) == 0x100f3f43u ? 4u : (a0) == 0x100f3f47u ? 5u : (a0) == 0x100f3f51u ? 6u : (a0) == 0x100f3f6eu ? 7u : (a0) == 0x100f3f7au ? 8u : (a0) == 0x100f3f85u ? 9u : (a0) == 0x100f3f98u ? 10u : (a0) == 0x100f3fa2u ? 11u : (a0) == 0x100f3fb5u ? 12u : (a0) == 0x100f3fbeu ? 13u : (a0) == 0x100f3fc0u ? 14u : (a0) == 0x100f3fc8u ? 15u : (a0) == 0x100f3fcau ? 16u : (a0) == 0x100f3fd3u ? 17u : (a0) == 0x100f3fe6u ? 18u : (a0) == 0x100f3fefu ? 19u : (a0) == 0x100f400au ? 20u : (a0) == 0x100f400cu ? 21u : (a0) == 0x100f4024u ? 22u : (a0) == 0x100f402du ? 23u : (a0) == 0x100f402fu ? 24u : (a0) == 0x100f4037u ? 25u : (a0) == 0x100f4039u ? 26u : (a0) == 0x100f4040u ? 27u : (a0) == 0x100f4052u ? 28u : (a0) == 0x100f405bu ? 29u : (a0) == 0x100f4062u ? 30u : (a0) == 0x100f407du ? 31u : (a0) == 0x100f4087u ? 32u : (a0) == 0x100f409au ? 33u : (a0) == 0x100f40a3u ? 34u : 0u), (struct o_100f3f10_1 *)(uintptr_t)(a1), (a2), (struct o_10002780_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (struct o_100f3f10_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define FFMsg_MsgOperation_fileWrite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) FFMsg_MsgOperation_fileWrite(((a0) == 0x100f3f20u ? 1u : (a0) == 0x100f3f27u ? 2u : (a0) == 0x100f3f30u ? 3u : (a0) == 0x100f3f43u ? 4u : (a0) == 0x100f3f47u ? 5u : (a0) == 0x100f3f51u ? 6u : (a0) == 0x100f3f6eu ? 7u : (a0) == 0x100f3f7au ? 8u : (a0) == 0x100f3f85u ? 9u : (a0) == 0x100f3f98u ? 10u : (a0) == 0x100f3fa2u ? 11u : (a0) == 0x100f3fb5u ? 12u : (a0) == 0x100f3fbeu ? 13u : (a0) == 0x100f3fc0u ? 14u : (a0) == 0x100f3fc8u ? 15u : (a0) == 0x100f3fcau ? 16u : (a0) == 0x100f3fd3u ? 17u : (a0) == 0x100f3fe6u ? 18u : (a0) == 0x100f3fefu ? 19u : (a0) == 0x100f400au ? 20u : (a0) == 0x100f400cu ? 21u : (a0) == 0x100f4024u ? 22u : (a0) == 0x100f402du ? 23u : (a0) == 0x100f402fu ? 24u : (a0) == 0x100f4037u ? 25u : (a0) == 0x100f4039u ? 26u : (a0) == 0x100f4040u ? 27u : (a0) == 0x100f4052u ? 28u : (a0) == 0x100f405bu ? 29u : (a0) == 0x100f4062u ? 30u : (a0) == 0x100f407du ? 31u : (a0) == 0x100f4087u ? 32u : (a0) == 0x100f409au ? 33u : (a0) == 0x100f40a3u ? 34u : 0u), (struct o_100f3f10_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (struct o_100f3f10_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

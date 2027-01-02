@@ -5,22 +5,22 @@
 #include "TextInputFiles_FormatPathByKind_101c3e90.h"
 #include "XiFileImpl__getSysFileName_101c3de0.h"
 
-uint32_t TextInputFiles_FindPath3F4Kind3(struct o_101c1460_0 *self, uintptr_t arg1, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t TextInputFiles_FindPath3F4Kind3(struct o_101c1460_0 *self, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_238 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-568)))
-#define l_234 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-564)))
-#define l_230 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-560)))
-#define l_22c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-556)))
+#define l_238 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-568)))
+#define l_234 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-564)))
+#define l_230 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-560)))
+#define l_22c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-556)))
 #define l_228 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-552)))
 #define l_224 (*(struct o_101beca0_0 *)(uintptr_t)(xi_my + (-548)))
 #define l_100 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_238;
-    struct o_10010020_4 l_234;
-    struct o_10010020_4 l_230;
-    struct o_10010020_4 l_22c;
+    struct o_10005a40_v6732 l_238;
+    struct o_10005a40_v6732 l_234;
+    struct o_10005a40_v6732 l_230;
+    struct o_10005a40_v6732 l_22c;
     struct o_100013c0_t3 l_228;
     struct o_101beca0_0 l_224;
     struct x_menu_conf1 l_100;
@@ -40,12 +40,12 @@ uint32_t TextInputFiles_FindPath3F4Kind3(struct o_101c1460_0 *self, uintptr_t ar
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     l_228.f_0 = in_esi;
     l_22c.f_0 = in_edi;
     l_224.a_0[0].f_0 = (uintptr_t)c_10337200;
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_4)->f_0 = 0u;
-    edi = (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8));
+    ((struct o_100013c0_t3 *)&l_224.a_0[0].f_4)->f_0 = 0u;
+    edi = (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8));
     eax = 0u;
     ecx = 0x40u;
     while (ecx)
@@ -56,15 +56,15 @@ uint32_t TextInputFiles_FindPath3F4Kind3(struct o_101c1460_0 *self, uintptr_t ar
     }
     l_230.f_0 = (uintptr_t)(&l_100);
     l_234.f_0 = arg1;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[0])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[1])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[2])->f_0 = 0u;
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_114)->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[0])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[1])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[2])->f_0 = 0u;
+    *(&l_224.a_0[0].f_108) = 0u;
+    *(&l_224.a_0[0].f_10c) = 0u;
+    *(&l_224.a_0[0].f_110) = 0u;
+    *(&l_224.a_0[0].f_114) = 0u;
+    *(&l_224.a_0[0].f_118) = 0u;
+    *(&l_224.a_0[0].f_11c) = 0u;
+    *(&l_224.a_0[0].f_120) = 0u;
     *out_eax = (uintptr_t)(&l_100);
-    t1 = ((XI_AT(-568) XiFileImpl__getSysFileName((uintptr_t)self, arg1, (uintptr_t)(&l_100), reg_ebp, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-568) XiFileImpl__getSysFileName((uintptr_t)self, arg1, (uintptr_t)(&l_100), (uint32_t)reg_ebp, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     if (((int32_t)t1) >= 0)
     {
         goto L_101c195e;
@@ -74,18 +74,16 @@ uint32_t TextInputFiles_FindPath3F4Kind3(struct o_101c1460_0 *self, uintptr_t ar
 L_101c195e:;
     l_230.f_0 = (uintptr_t)(&l_100);
     l_234.f_0 = 0x100u;
-    l_238.f_0 = (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8));
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_4)->f_0 = 3u;
-    *out_eax = (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8));
+    l_238.f_0 = (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8));
+    ((struct o_100013c0_t3 *)&l_224.a_0[0].f_4)->f_0 = 3u;
+    *out_eax = (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8));
     *out_edx = (uintptr_t)(&l_100);
-    t2 = (XI_AT(-572) TextInputFiles_FormatPathByKind(0u, (uintptr_t)self, (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8)), 0x100u, &l_100, in_af, in_cf, in_df, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-572) TextInputFiles_FormatPathByKind(0u, (uintptr_t)self, (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8)), 0x100u, &l_100, in_af, in_cf, in_df, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
     l_230.f_0 = (uintptr_t)(&l_224);
     {
-        l_230.f_0 = (uintptr_t)(&l_224);
         reg_ecx = self->f_1f0;
-        (XI_AT(-564) FsFileThreadManager_FsFileThreadManager_checkFileEvent((*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, &reg_ecx, out_edx));
-        t4 = 0u;
+        t4 = (XI_AT(-564) FsFileThreadManager_FsFileThreadManager_checkFileEvent((struct o_10004f10_18 *)(*out_eax), reg_ebp, reg_ebx, reg_edi, reg_esi, (uint32_t)in_zf, &reg_ecx, out_edx, (struct o_1019f930_9 *)(&l_224)));
     }
     return t4;
 }
@@ -99,4 +97,4 @@ L_101c195e:;
 #undef l_238
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_FindPath3F4Kind3(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a13) TextInputFiles_FindPath3F4Kind3((struct o_101c1460_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define TextInputFiles_FindPath3F4Kind3(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a13) TextInputFiles_FindPath3F4Kind3((struct o_101c1460_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

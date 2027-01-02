@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e06c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e06c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "menu_tskill2_fn_101e06c0_101e06c0.h"
 
-uint32_t menu_tskill2_fn_101e06c0(uint32_t param_1)
+uintptr_t menu_tskill2_fn_101e06c0(struct o_101e06c0_0 *param_1)
 {
-    uint32_t eax;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t esi;
-
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x14u), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x20u), (uint16_t)(0u));
-    eax = param_1 + 0x36u;
-    edx = param_1 + 0x22u;
-L_101e06da: ;
-    xi_st8(XI_PTR(unsigned char *, eax - 0x21u), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, edx), (uint16_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)(0u));
-    if ((int32_t)(eax - param_1 - 0x35u) < 10)
+    param_1->f_14_1 = (uint8_t)0u;
+    param_1->f_20_2 = (uint16_t)0u;
+    eax = (uintptr_t)(&param_1->p_36);
+    edx = (uintptr_t)(((unsigned char *)param_1 + XI_BY(0x22, 0x42)));
+L_101e06da:;
+    ((uint8_t *)eax)[-33] = (uint8_t)0u;
+    *((uint16_t *)edx) = (uint16_t)0u;
+    *((uint8_t *)eax) = (uint8_t)0u;
+    if (((int32_t)(((uint32_t)(((uintptr_t)((uint8_t *)eax) - (uintptr_t)param_1) / XI_BY(1, 8) * XI_BY(1, 4))) - 0x35u)) < 10)
     {
-        eax = eax + 1u;
-        edx = edx + 2u;
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        edx = (uintptr_t)(((uint16_t *)edx) + (1));
         goto L_101e06da;
     }
-    eax = eax + 1u;
+    eax = (uintptr_t)(((uint8_t *)eax) + (1));
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_tskill2_fn_101e06c0(a0) ((uint32_t)(uintptr_t)menu_tskill2_fn_101e06c0((struct o_101e06c0_0 *)(uintptr_t)(a0)))

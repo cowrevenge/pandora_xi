@@ -109,7 +109,7 @@ E_100c329f:;
     {
     E_100c32a3:;
         t1 = ((struct o_100c3290_v28 *)eax)->f_5c;
-        self->f_0 = (struct o_n18060 *)t1;
+        self->f_0 = (struct o_n22063 *)t1;
         edx = in_edx;
     }
 E_100c32b3:;

@@ -13,7 +13,7 @@ void XiString_XiString_ctor(struct o_1018d280_0 *self, uintptr_t in_eax, uintptr
     self->f_8 = 0x40u;
     t1 = ((uint8_t *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x40u), &pnx_callee_eax, &pnx_callee_ecx, out_edx)));
     t2 = (*out_edx);
-    self->f_0 = (struct x_menu_conf1 *)t1;
+    self->f_0 = (struct o_101548d0_t3 *)t1;
     self->f_4 = 0;
     *t1 = (uint8_t)0u;
     *out_edx = t2;

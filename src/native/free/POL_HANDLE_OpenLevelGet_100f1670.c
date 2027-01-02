@@ -8,13 +8,13 @@ uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
     uint32_t l_28;
     uint32_t l_10;
 #endif

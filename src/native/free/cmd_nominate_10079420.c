@@ -2,61 +2,39 @@
 #define XI_TYPED
 #include "cmd_nominate_10079420.h"
 #include "FsPreParser_get_currentIndex_101ad830.h"
-#include "gcSwitchProposal_100f8cc0.h"
-
-/* not converted yet: system_message_show_formatted */
-#ifdef XI_JUDGE32
-#include "system_message_show_formatted_100a1ab0.h"
-#ifdef XI_STACK
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
-#endif
-/* not converted yet: cmd_chat_prepare_text */
-#ifdef XI_JUDGE32
 #include "cmd_chat_prepare_text_1018fb30.h"
-#ifdef XI_STACK
-#define cmd_chat_prepare_text(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(cmd_chat_prepare_text)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define cmd_chat_prepare_text(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(cmd_chat_prepare_text)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t cmd_chat_prepare_text(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define cmd_chat_prepare_text(sp, ...) (cmd_chat_prepare_text)(__VA_ARGS__)
-#endif
+#include "gcSwitchProposal_100f8cc0.h"
+#include "system_message_show_formatted_100a1ab0.h"
+
 uint32_t cmd_nominate(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_478 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1144)))
-#define l_474 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1140)))
-#define l_470 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1136)))
-#define l_46c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-1132)))
+#define l_474 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-1140)))
+#define l_470 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-1136)))
+#define l_46c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-1132)))
 #define l_468 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1128)))
 #define l_464 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1124)))
 #define l_460 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-1120)))
-#define l_45c (*(struct o_1020f960_v511 *)(uintptr_t)(xi_my + (-1116)))
-#define l_458 (*(struct o_n17891 *)(uintptr_t)(xi_my + (-1112)))
+#define l_45c (*(struct o_100669d0_v1636 *)(uintptr_t)(xi_my + (-1116)))
+#define l_458 (*(struct o_1004e8d0_v8795 *)(uintptr_t)(xi_my + (-1112)))
 #define l_454 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-1108)))
 #define l_44c (*(uint16_t *)(uintptr_t)(xi_my + (-1100)))
-#define l_400 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-1024)))
+#define l_400 ((struct o_100e3070_v95 **)(uintptr_t)(xi_my + (-1024)))
 #else
     struct o_100013c0_t3 l_478;
-    struct o_10010020_4 l_474;
-    struct o_10010020_4 l_470;
-    struct o_10010020_4 l_46c;
+    struct o_10005a40_v6732 l_474;
+    struct o_10005a40_v6732 l_470;
+    struct o_10005a40_v6732 l_46c;
     struct o_100013c0_t3 l_468;
     struct o_100013c0_t3 l_464;
     struct o_100013c0_t3 l_460;
-    struct o_1020f960_v511 l_45c;
-    struct o_n17891 l_458;
+    struct o_100669d0_v1636 l_45c;
+    struct o_1004e8d0_v8795 l_458;
     struct x_YmMcb l_454;
     uint16_t l_44c;
-    struct x_YmMcb l_400;
+    struct o_100e3070_v95 *l_400[256];
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -1650,32 +1628,32 @@ E_10079463:;
     l_45c.f_0_1 = (uint8_t)5u;
 L_10079468:;
 E_10079468:;
-    if (g_103551e4->a_0[(uint8_t)l_458.f_0_4] == 0u)
+    if (((struct o_10078260_v91 *)g_103551e4)->a_0[(uint8_t)l_458.f_0_4] == 0)
     {
-        eax = (uintptr_t)(&g_103551e4->a_0[(uint8_t)l_458.f_0_4]);
-        edx = (uintptr_t)g_103551e4;
+        eax = (uintptr_t)(&((struct o_10078260_v91 *)g_103551e4)->a_0[(uint8_t)l_458.f_0_4]);
+        edx = g_103551e4;
         goto L_10079790;
     }
-    ecx = g_103551e4->a_0[(uint8_t)l_458.f_0_4];
-    edx = (uintptr_t)g_103551e4;
+    ecx = (uintptr_t)((struct o_10078260_v91 *)g_103551e4)->a_0[(uint8_t)l_458.f_0_4];
+    edx = g_103551e4;
 E_10079486:;
-    l_46c.f_0 = (uintptr_t)((struct o_10078260_v104 *)ecx);
-    l_470.f_0 = (uintptr_t)(&l_400);
+    l_46c.f_0 = (uintptr_t)((struct o_100e3070_v95 **)ecx);
+    l_470.f_0 = (uintptr_t)(l_400);
     {
         l_468.f_0 = loc_468;
         l_464.f_0 = loc_464;
         l_460.f_0 = loc_460;
         l_45c.f_0_4 = l_45c.f_0_4;
         l_458.f_0_4 = l_458.f_0_4;
-        *out_ecx = (uintptr_t)(&l_400);
-        ((uint32_t)cmd_chat_prepare_text(-1140, (uintptr_t)(&l_400), in_df, (*out_edx), (uintptr_t)((struct o_10078260_v104 *)ecx), out_ecx, out_edx));
+        *out_ecx = (uintptr_t)(l_400);
+        cmd_chat_prepare_text((uintptr_t)(l_400), in_df, (*out_edx), (uintptr_t)((struct o_100e3070_v95 **)ecx), out_ecx, out_edx);
     }
-    t6 = (uintptr_t)((void *)(*out_ecx));
-    l_474.f_0 = (uintptr_t)(&l_400);
+    t6 = (uintptr_t)((struct o_100e3070_v95 **)(*out_ecx));
+    l_474.f_0 = (uintptr_t)(l_400);
     t7 = l_45c.f_0_4;
     l_478.f_0 = (uint32_t)t7;
-    *out_edx = (uintptr_t)(&l_400);
-    gcSwitchProposal(((void *)(*out_ecx)), t7, (uintptr_t)(&l_400), in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    *out_edx = (uintptr_t)(l_400);
+    gcSwitchProposal((void *)((struct o_100e3070_v95 **)(*out_ecx)), t7, (uintptr_t)(l_400), in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
     t8 = (*out_edx);
     *out_ebx = l_460.f_0;
     *out_esi = l_464.f_0;
@@ -2551,7 +2529,7 @@ E_100797c2:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        system_message_show_formatted(-1136, 0x0u, 0u, in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-1136) system_message_show_formatted(0u, 0, in_df, reg_ebp, (*out_edi), (*out_edx), (*out_esi), (*out_edi), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t5 = (*out_edx);
     *out_ebx = l_460.f_0;
@@ -2740,8 +2718,6 @@ E_100797b0:;
     return 0u;
 }
 
-#undef system_message_show_formatted
-#undef cmd_chat_prepare_text
 #undef l_400
 #undef l_44c
 #undef l_454

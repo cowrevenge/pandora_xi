@@ -8,7 +8,7 @@ uintptr_t reset_global_state_small_a(float arg_0x4)
     uintptr_t t1;
     t1 = g_1099d200;
     d2 = (double)arg_0x4;
-    ((struct o_1024d2e0_v104 *)t1)->a_72c[9] = (float)((float)d2);
+    ((struct o_1024d2e0_v104 *)t1)->f_750_4 = (float)((float)d2);
     g_109a2730.a_0[0].f_0_4 = 1u;
     return t1;
 }

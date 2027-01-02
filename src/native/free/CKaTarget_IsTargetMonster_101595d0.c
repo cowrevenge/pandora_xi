@@ -3,7 +3,7 @@
 #include "CKaTarget_IsTargetMonster_101595d0.h"
 #include "Acter_IsBytes1FFBothIn89NotEqual_1008e8d0.h"
 
-void CKaTarget_IsTargetMonster(struct o_101595d0_0 *param_1, struct o_10083430_v291 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CKaTarget_IsTargetMonster(struct o_101595d0_0 *param_1, struct o_10083430_v436 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     char cVar1;
     if (param_1->f_8 == 0)
@@ -22,4 +22,4 @@ void CKaTarget_IsTargetMonster(struct o_101595d0_0 *param_1, struct o_10083430_v
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CKaTarget_IsTargetMonster(a0, a1, a2, a3, a4) CKaTarget_IsTargetMonster((struct o_101595d0_0 *)(uintptr_t)(a0), (struct o_10083430_v291 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CKaTarget_IsTargetMonster(a0, a1, a2, a3, a4) CKaTarget_IsTargetMonster((struct o_101595d0_0 *)(uintptr_t)(a0), (struct o_10083430_v436 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

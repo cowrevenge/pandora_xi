@@ -11,7 +11,7 @@ uintptr_t gcFriendChrUpdateTimingNextSet(void)
     uintptr_t t3;
     t1 = cow_net_clock_seconds();
     eax = t1;
-    t2 = (uint32_t)eax + ((struct o_100e19a0_v0 *)g_104df770)->f_138;
+    t2 = (uint32_t)eax + (uint32_t)((struct o_100e19a0_v0 *)g_104df770)->f_138;
     t3 = g_104df770;
     ((struct o_100e19a0_v0 *)t3)->f_13c = t2;
     return t3;

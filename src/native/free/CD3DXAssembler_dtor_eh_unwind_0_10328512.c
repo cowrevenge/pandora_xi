@@ -7,7 +7,7 @@ void CD3DXAssembler_dtor_eh_unwind_0(uint32_t in_eax, uintptr_t *out_ecx, uintpt
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    ((XI_AT(0) CD3DXSzStack_dtor((struct o_102f52f0_0 *)((struct o_103284b3_2 *)(*out_ecx)), in_eax, (*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(0) CD3DXSzStack_dtor((struct o_102f52f0_0 *)((struct o_10328512_2 *)(*out_ecx)), in_eax, (*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     return;
     return;
 }

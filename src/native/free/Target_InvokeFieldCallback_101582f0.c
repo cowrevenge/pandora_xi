@@ -21,7 +21,7 @@ void Target_InvokeFieldCallback(uint32_t pnx_entry, struct o_101582f0_1 *self, u
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_101582f0_v78 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_1008f2f0_0 **)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
@@ -30,7 +30,7 @@ void Target_InvokeFieldCallback(uint32_t pnx_entry, struct o_101582f0_1 *self, u
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
-    struct o_101582f0_v78 *l_4;
+    struct o_1008f2f0_0 *l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -43,7 +43,7 @@ void Target_InvokeFieldCallback(uint32_t pnx_entry, struct o_101582f0_1 *self, u
     uintptr_t loc_4;
     uint32_t loc_8;
     uint32_t loc_c;
-    struct o_101582f0_v78 *t1;
+    struct o_1008f2f0_0 *t1;
     uint32_t t10;
     struct o_100fcf30_7 *t11;
     uintptr_t t12;
@@ -284,7 +284,7 @@ void Target_InvokeFieldCallback(uint32_t pnx_entry, struct o_101582f0_1 *self, u
             break;
     }
     *out_edx = in_edx;
-    t1 = ((struct o_101582f0_v78 *)menu_fulllog_fn_101cc4f0());
+    t1 = ((struct o_1008f2f0_0 *)menu_fulllog_fn_101cc4f0());
     t2 = (*out_edx);
     if (t1 != 0)
     {
@@ -399,7 +399,7 @@ void Target_InvokeFieldCallback(uint32_t pnx_entry, struct o_101582f0_1 *self, u
         eax = 1u;
     L_101583ab:;
     E_101583ab:;
-        (XI_AT(-60) Target_InvokeFieldCallback_step_ReleaseSlotCC((struct o_1009ade0_0 *)((struct o_101582f0_v78 *)loc_4), (uint8_t)loc_c, (uint32_t)((int16_t)ebp), edi, eax, (uint8_t)loc_8, (uint8_t)loc_10, (*out_esi), out_edx));
+        (XI_AT(-60) Target_InvokeFieldCallback_step_ReleaseSlotCC((struct o_1009ade0_0 *)((struct o_1008f2f0_0 *)loc_4), (uint8_t)loc_c, (uint32_t)((int16_t)ebp), edi, eax, (uint8_t)loc_8, (uint8_t)loc_10, (*out_esi), out_edx));
     }
 E_101583de:;
     *out_ebx = in_ebx;

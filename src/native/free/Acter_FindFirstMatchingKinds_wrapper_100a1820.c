@@ -25,23 +25,23 @@ uint32_t Acter_FindFirstMatchingKinds_wrapper(uintptr_t in_edx, uintptr_t *out_e
         goto L_100a1858;
     }
     eax = (uint32_t)((int16_t)t1);
-    if (((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0 == 0)
+    if (((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0 == 0)
     {
-        edx = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0;
+        edx = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0;
         eax = g_10480af0.a_0[(int32_t)((uint32_t)eax)];
         goto L_100a1858;
     }
-    edx = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0;
+    edx = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)eax)])->f_1f0;
     eax = g_10480af0.a_0[(int32_t)((uint32_t)eax)];
-    if (((struct o_10077cf0_v12 *)eax)->f_a0 == 0)
+    if (((struct o_10077950_v12 *)eax)->f_a0 == 0)
     {
         goto L_100a1858;
     }
-    ecx = ((struct o_10077cf0_v12 *)eax)->f_a0;
+    ecx = ((struct o_10077950_v12 *)eax)->f_a0;
     *out_eax = ((struct o_100983a0_v17 *)ecx)->f_0;
     *out_edx = edx;
     t3 = ((struct o_100983a0_v17 *)ecx)->f_0;
-    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_10021680_v44 *)t3)->f_2a0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)edx, (uintptr_t)ecx);
+    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_10021680_v44 *)t3)->a_0[5].f_48_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)edx, (uintptr_t)ecx);
     t5 = (*out_edx);
     if (((uint8_t)t4) != 1u)
     {

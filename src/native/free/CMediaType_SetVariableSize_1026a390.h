@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMediaType_SetVariableSize(struct o_1000fe50_1 *param_1);
+void CMediaType_SetVariableSize(struct o_10005a40_v6463 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMediaType_SetVariableSize(a0) CMediaType_SetVariableSize((struct o_1000fe50_1 *)(uintptr_t)(a0))
+#define CMediaType_SetVariableSize(a0) CMediaType_SetVariableSize((struct o_10005a40_v6463 *)(uintptr_t)(a0))
 #endif

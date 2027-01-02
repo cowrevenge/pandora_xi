@@ -26,7 +26,7 @@ uintptr_t sqshQuadMeshCalcVertexIndices_logic_small_k(struct o_102bc520_2 *param
     ecx = t2;
     edx = t3;
     reg_eax = eax;
-    t4 = sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_101d9640_0 *)param);
+    t4 = sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_102bc4c0_0 *)param);
     eax = t4;
     *out_esi = in_esi;
     return eax;

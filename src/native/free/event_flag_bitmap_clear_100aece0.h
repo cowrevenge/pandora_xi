@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t event_flag_bitmap_clear(void);
+uintptr_t event_flag_bitmap_clear(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define event_flag_bitmap_clear() ((uint32_t)(uintptr_t)event_flag_bitmap_clear())
+#endif

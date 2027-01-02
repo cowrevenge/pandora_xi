@@ -12,7 +12,7 @@ void YkWndItemCtrlPlntSubE_deleting_dtor_inner_step(struct o_102093f0_0 *self, u
     struct o_100013c0_t3 *t1;
     uintptr_t t2;
     uint32_t t3;
-    self->f_0 = (uintptr_t)c_1033b340;
+    self->a_0[0].f_0_4 = (uintptr_t)c_1033b340;
     if (g_10664440 == 0)
     {
         eax = in_eax;
@@ -30,7 +30,7 @@ void YkWndItemCtrlPlntSubE_deleting_dtor_inner_step(struct o_102093f0_0 *self, u
         eax = t2;
         edx = t3;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;

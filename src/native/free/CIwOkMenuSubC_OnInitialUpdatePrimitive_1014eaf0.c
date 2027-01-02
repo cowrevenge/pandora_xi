@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "CIwOkMenuSubC_OnInitialUpdatePrimitive_1014eaf0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
+#include "gcItemMaxSpaceGet_100eb940.h"
 #include "menu_itmstora_fn_100ec470_100ec470.h"
 #include "menu_roomlist_fn_100f97a0_100f97a0.h"
 
-/* not converted yet: gcItemMaxSpaceGet */
-#ifdef XI_JUDGE32
-#include "gcItemMaxSpaceGet_100eb940.h"
-#ifdef XI_STACK
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
-#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
-#endif
 uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -113,7 +102,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             eax = t1;
             edx = t3;
             *out_edx = edx;
-            t4 = self->a_0[0].f_8;
+            t4 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t4, 5u, 4u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -123,7 +112,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         t7 = g_10666e44->f_0;
         *out_eax = t7;
         *out_edx = edx;
-        t8 = ((uint32_t)gcItemMaxSpaceGet(-12, t7, out_ecx));
+        t8 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t7, out_ecx);
         t9 = (*out_edx);
         if (((uint8_t)t8) != 0u)
         {
@@ -136,7 +125,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             edx = t9;
             *out_eax = (uint32_t)eax;
             *out_edx = edx;
-            t10 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 5u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t10 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 5u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t11 = (*out_edx);
             eax = t10;
             edx = t11;
@@ -159,7 +148,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         {
             eax = t13;
             edx = t15;
-            t16 = self->a_0[0].f_8;
+            t16 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t16, 5u, 8u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t17 = (*out_ecx);
             ecx = t17;
@@ -169,7 +158,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         *out_ecx = ecx;
         *out_edx = t18;
         t19 = g_10666e50;
-        t20 = ((uint32_t)gcItemMaxSpaceGet(-12, t18, out_ecx));
+        t20 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t18, out_ecx);
         t21 = (*out_ecx);
         t22 = (*out_edx);
         if (((uint8_t)t20) != 0u)
@@ -182,7 +171,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             eax = t20;
             edx = t22;
             *out_edx = edx;
-            t23 = self->a_0[0].f_8;
+            t23 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t23, 5u, 9u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t24 = (*out_ecx);
             t25 = (*out_edx);
@@ -192,7 +181,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         t26 = ((struct o_10010370_v28 *)g_10666e54)->f_0;
         *out_eax = t26;
         *out_edx = edx;
-        t27 = ((uint32_t)gcItemMaxSpaceGet(-12, t26, out_ecx));
+        t27 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t26, out_ecx);
         t28 = (*out_edx);
         if (((uint8_t)t27) != 0u)
         {
@@ -203,7 +192,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             eax = t27;
             edx = t28;
             *out_edx = edx;
-            (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 0xau, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 0xau, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t29 = (*out_edx);
             edx = t29;
         }
@@ -212,7 +201,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         *out_ecx = t30;
         *out_edx = edx;
         t31 = (uintptr_t)g_10666e58;
-        t32 = ((uint32_t)gcItemMaxSpaceGet(-12, t30, out_ecx));
+        t32 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t30, out_ecx);
         t33 = (*out_ecx);
         t34 = (*out_edx);
         if (((uint8_t)t32) != 0u)
@@ -223,7 +212,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         {
             eax = t32;
             edx = t34;
-            t35 = self->a_0[0].f_8;
+            t35 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t35, 5u, 0xbu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t36 = (*out_ecx);
             ecx = t36;
@@ -233,7 +222,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         *out_ecx = ecx;
         *out_edx = t37;
         t38 = g_10666e5c;
-        t39 = ((uint32_t)gcItemMaxSpaceGet(-12, t37, out_ecx));
+        t39 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t37, out_ecx);
         t40 = (*out_ecx);
         t41 = (*out_edx);
         if (((uint8_t)t39) != 0u)
@@ -246,7 +235,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             eax = t39;
             edx = t41;
             *out_edx = edx;
-            t42 = self->a_0[0].f_8;
+            t42 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t42, 5u, 0xcu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t43 = (*out_ecx);
             t44 = (*out_edx);
@@ -256,7 +245,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         t45 = ((struct o_10010370_v28 *)g_10666e60)->f_0;
         *out_eax = t45;
         *out_edx = edx;
-        t46 = ((uint32_t)gcItemMaxSpaceGet(-12, t45, out_ecx));
+        t46 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t45, out_ecx);
         t47 = (*out_edx);
         if (((uint8_t)t46) != 0u)
         {
@@ -267,7 +256,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             eax = t46;
             edx = t47;
             *out_edx = edx;
-            (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 0xdu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 0xdu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t48 = (*out_edx);
             edx = t48;
         }
@@ -276,7 +265,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         *out_ecx = t49;
         *out_edx = edx;
         t50 = (uintptr_t)g_10666e64;
-        t51 = ((uint32_t)gcItemMaxSpaceGet(-12, t49, out_ecx));
+        t51 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t49, out_ecx);
         t52 = (*out_ecx);
         t53 = (*out_edx);
         if (((uint8_t)t51) != 0u)
@@ -287,7 +276,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         {
             eax = t51;
             edx = t53;
-            t54 = self->a_0[0].f_8;
+            t54 = self->a_0[0].f_8_4;
             (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t54, 5u, 0xeu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t55 = (*out_ecx);
             ecx = t55;
@@ -296,7 +285,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
         *out_eax = g_10666e68;
         *out_edx = t56;
         t57 = g_10666e68;
-        t58 = ((uint32_t)gcItemMaxSpaceGet(-12, t56, out_ecx));
+        t58 = (uint32_t)gcItemMaxSpaceGet((struct o_100eb940_1 *)t56, out_ecx);
         t59 = (*out_edx);
         if (((uint8_t)t58) != 0u)
         {
@@ -309,7 +298,7 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
             edx = t59;
             *out_eax = (uint32_t)eax;
             *out_edx = edx;
-            t60 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 0xfu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t60 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 0xfu, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t61 = (*out_edx);
             eax = t60;
             edx = t61;
@@ -318,8 +307,6 @@ uintptr_t CIwOkMenuSubC_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, u
     *out_edx = edx;
     return eax;
 }
-
-#undef gcItemMaxSpaceGet
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CIwOkMenuSubC_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CIwOkMenuSubC_OnInitialUpdatePrimitive((struct o_1012e6d0_v172 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

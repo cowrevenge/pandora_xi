@@ -3,10 +3,13 @@
 #include "NT_SYS_Proc_100daf30.h"
 #include "App_SetGlobalAndClearCamera_10017670.h"
 #include "CApp_get_instance_10016410.h"
+#include "CliLocalTask_1008abe0.h"
 #include "KmItem_fn_100fc160_100fc160.h"
+#include "NT_SYS_ProcBase_100da750.h"
 #include "NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk_100f7960.h"
 #include "NetCellFont_IsInitialized_100dc2c0.h"
 #include "POLSTAT_OnlineStatGet_100f7a80.h"
+#include "PolSysComAllRepeat_100f10f0.h"
 #include "gcConfSet2_100e46a0.h"
 #include "gcPolMessageTerm_100f76d0.h"
 #include "gcZoneBackUpPos_100f9d70.h"
@@ -15,54 +18,18 @@
 #include "pol_viewer_api_slot_b04_10310bbd.h"
 #include "pol_viewer_api_slot_d18_10310dd8.h"
 
-/* not converted yet: CliLocalTask */
-#ifdef XI_JUDGE32
-#include "CliLocalTask_1008abe0.h"
-#ifdef XI_STACK
-#define CliLocalTask(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CliLocalTask)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define CliLocalTask(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CliLocalTask)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t CliLocalTask(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CliLocalTask(sp, ...) (CliLocalTask)(__VA_ARGS__)
-#endif
-/* not converted yet: NT_SYS_ProcBase */
-#ifdef XI_JUDGE32
-#include "NT_SYS_ProcBase_100da750.h"
-#ifdef XI_STACK
-#define NT_SYS_ProcBase(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(NT_SYS_ProcBase)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define NT_SYS_ProcBase(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(NT_SYS_ProcBase)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t NT_SYS_ProcBase(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define NT_SYS_ProcBase(sp, ...) (NT_SYS_ProcBase)(__VA_ARGS__)
-#endif
-/* not converted yet: PolSysComAllRepeat */
-#ifdef XI_JUDGE32
-#include "PolSysComAllRepeat_100f10f0.h"
-#ifdef XI_STACK
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t PolSysComAllRepeat(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define PolSysComAllRepeat(sp, ...) (PolSysComAllRepeat)(__VA_ARGS__)
-#endif
-uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_10;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_8;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -183,8 +150,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf68;
         case 4:
@@ -194,8 +161,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf71;
         case 5:
@@ -205,8 +172,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf7a;
         case 6:
@@ -216,8 +183,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf83;
         case 7:
@@ -227,8 +194,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf8d;
         case 8:
@@ -238,8 +205,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100daf97;
         case 9:
@@ -249,8 +216,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100dafa5;
         case 10:
@@ -260,8 +227,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100dafb3;
         case 11:
@@ -280,8 +247,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100dafe4;
         case 13:
@@ -290,9 +257,9 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             self = l_4;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100dafe7;
         case 14:
@@ -311,8 +278,8 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ebx = machine_ebx;
             self = machine_esi;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100db018;
         case 16:
@@ -321,10 +288,10 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
-            *out_ebx = l_8;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100db029;
         case 17:
@@ -359,7 +326,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             in_ebx = machine_ebx;
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             *out_esi = l_c.f_0;
             goto E_100db087;
@@ -369,7 +336,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             in_ebx = machine_ebx;
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             *out_esi = l_c.f_0;
             goto E_100db08a;
@@ -379,7 +346,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             in_ebx = machine_ebx;
             self = machine_esi;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             *out_esi = l_c.f_0;
             goto E_100db08c;
@@ -388,7 +355,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             self = l_4;
             *out_esi = l_c.f_0;
@@ -398,7 +365,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             self = l_4;
             *out_esi = l_c.f_0;
@@ -408,7 +375,7 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ecx = (*out_ecx);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
             self = l_4;
             *out_esi = l_c.f_0;
@@ -455,9 +422,9 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             self = l_4;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100db0dc;
         case 31:
@@ -474,11 +441,11 @@ uint32_t NT_SYS_Proc(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uintpt
             ecx = (*out_ecx);
             edx = (*out_edx);
             ebx = machine_ebx;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             self = l_4;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_esi = l_c.f_0;
             goto E_100db0e6;
         default:
@@ -510,7 +477,7 @@ E_100daf41:;
 L_100daf48:;
 E_100daf48:;
     *out_edx = in_edx;
-    t62 = ((uint32_t)NT_SYS_ProcBase(-16, 0x0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t62 = (XI_AT(-16) NT_SYS_ProcBase(0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t63 = ((void *)(*out_ecx));
     t64 = (*out_edx);
     *out_ecx = (uintptr_t)t63;
@@ -610,7 +577,7 @@ E_100dafb3:;
 L_100dafc7:;
 E_100dafc7:;
     *out_edx = in_edx;
-    t55 = ((uint32_t)NT_SYS_ProcBase(-16, 0x0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t55 = (XI_AT(-16) NT_SYS_ProcBase(0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t56 = ((void *)(*out_ecx));
     t57 = (*out_edx);
     *out_ecx = (uintptr_t)t56;
@@ -636,14 +603,14 @@ E_100dafc7:;
         ((struct o_100daf30_1 *)self)->f_8 = (uint32_t)((uint32_t)((struct o_100daf30_1 *)self)->f_8 + 1u);
     }
 E_100dafe7:;
-    t61 = CliLocalTask(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_fswx, reg_ebp, reg_edi, (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t61 = (XI_AT(-16) CliLocalTask(0u, ((void *)(*out_ecx)), eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_fswx, (struct o_1008abe0_9 *)reg_ebp, (struct o_1008abe0_10 *)reg_edi, (struct o_1008abe0_11 *)(*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return ((uint32_t)t61 & 0xffffff00u) | ((uint8_t)ebx);
 L_100daff2:;
 E_100daff2:;
     *out_edx = in_edx;
-    t41 = ((uint32_t)NT_SYS_ProcBase(-16, 0x0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t41 = (XI_AT(-16) NT_SYS_ProcBase(0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t42 = ((void *)(*out_ecx));
     t43 = (*out_edx);
     *out_ecx = (uintptr_t)t42;
@@ -654,14 +621,14 @@ E_100daff2:;
     ((struct o_100daf30_1 *)self)->f_b8 = t44;
     *out_ecx = (uintptr_t)t45;
     *out_edx = t46;
-    t47 = CliLocalTask(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), t44, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_fswx, reg_ebp, reg_edi, (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t47 = (XI_AT(-16) CliLocalTask(0u, ((void *)(*out_ecx)), t44, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_fswx, (struct o_1008abe0_9 *)reg_ebp, (struct o_1008abe0_10 *)reg_edi, (struct o_1008abe0_11 *)(*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t48 = ((void *)(*out_ecx));
     t49 = (*out_edx);
     *out_ecx = (uintptr_t)t48;
     *out_edx = t49;
     {
         pnx_callee_eax = (*out_eax);
-        t50 = PolSysComAllRepeat(-16, 0x0u, (uintptr_t)((void *)(*out_ecx)), (*out_ebx), reg_edi, (*out_edx), (*out_esi), (*out_ebx), reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t50 = (XI_AT(-16) PolSysComAllRepeat(0u, ((void *)(*out_ecx)), (*out_ebx), reg_edi, (*out_edx), (*out_esi), (*out_ebx), reg_edi, (struct o_100f10f0_8 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t51 = (*out_ecx);
     t52 = (*out_edx);
@@ -691,7 +658,7 @@ E_100db029:;
 L_100db036:;
 E_100db036:;
     *out_edx = in_edx;
-    t36 = ((uint32_t)NT_SYS_ProcBase(-16, 0x0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t36 = (XI_AT(-16) NT_SYS_ProcBase(0u, self, in_cf, eax, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t37 = (*out_ecx);
     t38 = (*out_edx);
     t39 = (uint32_t)((struct o_100daf30_1 *)self)->f_8 + 1u;
@@ -876,13 +843,10 @@ E_100db0e6:;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
 }
 
-#undef CliLocalTask
-#undef NT_SYS_ProcBase
-#undef PolSysComAllRepeat
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_SYS_Proc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a15) NT_SYS_Proc(((a0) == 0x100daf41u ? 1u : (a0) == 0x100daf48u ? 2u : (a0) == 0x100daf68u ? 3u : (a0) == 0x100daf71u ? 4u : (a0) == 0x100daf7au ? 5u : (a0) == 0x100daf83u ? 6u : (a0) == 0x100daf8du ? 7u : (a0) == 0x100daf97u ? 8u : (a0) == 0x100dafa5u ? 9u : (a0) == 0x100dafb3u ? 10u : (a0) == 0x100dafc7u ? 11u : (a0) == 0x100dafe4u ? 12u : (a0) == 0x100dafe7u ? 13u : (a0) == 0x100daff2u ? 14u : (a0) == 0x100db018u ? 15u : (a0) == 0x100db029u ? 16u : (a0) == 0x100db036u ? 17u : (a0) == 0x100db051u ? 18u : (a0) == 0x100db05au ? 19u : (a0) == 0x100db087u ? 20u : (a0) == 0x100db08au ? 21u : (a0) == 0x100db08cu ? 22u : (a0) == 0x100db09du ? 23u : (a0) == 0x100db0a6u ? 24u : (a0) == 0x100db0b0u ? 25u : (a0) == 0x100db0b8u ? 26u : (a0) == 0x100db0c1u ? 27u : (a0) == 0x100db0cau ? 28u : (a0) == 0x100db0d3u ? 29u : (a0) == 0x100db0dcu ? 30u : (a0) == 0x100db0e2u ? 31u : (a0) == 0x100db0e6u ? 32u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define NT_SYS_Proc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a15) NT_SYS_Proc(((a0) == 0x100daf41u ? 1u : (a0) == 0x100daf48u ? 2u : (a0) == 0x100daf68u ? 3u : (a0) == 0x100daf71u ? 4u : (a0) == 0x100daf7au ? 5u : (a0) == 0x100daf83u ? 6u : (a0) == 0x100daf8du ? 7u : (a0) == 0x100daf97u ? 8u : (a0) == 0x100dafa5u ? 9u : (a0) == 0x100dafb3u ? 10u : (a0) == 0x100dafc7u ? 11u : (a0) == 0x100dafe4u ? 12u : (a0) == 0x100dafe7u ? 13u : (a0) == 0x100daff2u ? 14u : (a0) == 0x100db018u ? 15u : (a0) == 0x100db029u ? 16u : (a0) == 0x100db036u ? 17u : (a0) == 0x100db051u ? 18u : (a0) == 0x100db05au ? 19u : (a0) == 0x100db087u ? 20u : (a0) == 0x100db08au ? 21u : (a0) == 0x100db08cu ? 22u : (a0) == 0x100db09du ? 23u : (a0) == 0x100db0a6u ? 24u : (a0) == 0x100db0b0u ? 25u : (a0) == 0x100db0b8u ? 26u : (a0) == 0x100db0c1u ? 27u : (a0) == 0x100db0cau ? 28u : (a0) == 0x100db0d3u ? 29u : (a0) == 0x100db0dcu ? 30u : (a0) == 0x100db0e2u ? 31u : (a0) == 0x100db0e6u ? 32u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

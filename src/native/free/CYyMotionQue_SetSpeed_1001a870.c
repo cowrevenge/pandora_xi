@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CYyMotionQue_SetSpeed_1001a870.h"
 
-void CYyMotionQue_SetSpeed(struct o_1001a870_0 *param_1, uint32_t param_2)
+void CYyMotionQue_SetSpeed(struct o_1001a870_0 *param_1, uintptr_t param_2)
 {
     param_1->f_28 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyMotionQue_SetSpeed(a0, a1) CYyMotionQue_SetSpeed((struct o_1001a870_0 *)(uintptr_t)(a0), (a1))
+#define CYyMotionQue_SetSpeed(a0, a1) CYyMotionQue_SetSpeed((struct o_1001a870_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

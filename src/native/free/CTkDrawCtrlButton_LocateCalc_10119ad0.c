@@ -14,20 +14,20 @@ uintptr_t CTkDrawCtrlButton_LocateCalc(struct o_10119ad0_0 *self, uintptr_t arg2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (12)))
+#define arg_at_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    float l_8;
     struct o_100013c0_t3 l_4;
-    struct o_10001e70_v187 a_c;
-    a_c.f_0_4 = (uint32_t)arg_0xc;
+    struct o_10001520_v178 arg_at_c;
+    arg_at_c.f_0_4 = (uint32_t)arg_0xc;
 #endif
     double d15;
     double d21;
@@ -73,9 +73,9 @@ uintptr_t CTkDrawCtrlButton_LocateCalc(struct o_10119ad0_0 *self, uintptr_t arg2
         goto L_10119b82;
     }
     l_10.f_0 = (uintptr_t)(&l_8);
-    l_14.f_0 = (uintptr_t)(&a_c);
+    l_14.f_0 = (uintptr_t)(&arg_at_c);
     *out_eax = (uintptr_t)(&l_8);
-    t1 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_8), (uintptr_t)(&a_c), pnx_st, pnx_top, pnx_fcw, out_edx);
+    t1 = (uint32_t)CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&l_8), (uintptr_t)(&arg_at_c), pnx_st, pnx_top, pnx_fcw, out_edx);
     t2 = (*out_ecx);
     t3 = (uint32_t)((int16_t)self->f_32);
     l_4.f_0 = t3;
@@ -90,7 +90,7 @@ uintptr_t CTkDrawCtrlButton_LocateCalc(struct o_10119ad0_0 *self, uintptr_t arg2
     t8 = (uint32_t)((int16_t)self->f_34);
     arg_0x4 = t8;
     *out_ecx = t6;
-    d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8.f_0));
+    d9 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8));
     xi_fpush(pnx_st, pnx_top, d9);
     t10 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t11 = (*out_ecx);
@@ -110,7 +110,7 @@ uintptr_t CTkDrawCtrlButton_LocateCalc(struct o_10119ad0_0 *self, uintptr_t arg2
     t20 = self->f_34;
     arg_0xc = t18;
     *out_edx = t17;
-    d21 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0xc))) * ((double)l_8.f_0));
+    d21 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0xc))) * ((double)l_8));
     xi_fpush(pnx_st, pnx_top, d21);
     t22 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t23 = (*out_edx);
@@ -135,7 +135,7 @@ L_10119bb4:;
 }
 
 #undef free_ftol_10311c6c
-#undef a_c
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_4

@@ -1,48 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021e4d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021e4d0 */
+#define XI_TYPED
 #include "ShapeMng_FindShapes_1021e4d0.h"
 #include "ShapeMng_FindShape_10120450.h"
 
-uint32_t ShapeMng_FindShapes(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t ShapeMng_FindShapes(struct o_1021e4d0_0 *arg1, struct o_10001520_v178 *arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    uintptr_t t2;
+    if (arg1->a_0[0].f_0 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = arg1->a_0[0].f_0;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = arg1->a_0[0].f_0;
         edx = in_edx;
-        esi = arg1;
-        edi = arg2;
-L_1021e4e0: ;
+        esi = (uintptr_t)arg1;
+        edi = (uintptr_t)arg2;
+    L_1021e4e0:;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), eax, eax, 0u, 0u, edi, edx, esi, (pnx_sp0_src - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t1 = (uint32_t)(XI_AT(-16) ShapeMng_FindShape((struct o_101203f0_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), eax, eax, 0u, 0u, (uintptr_t)((uint32_t *)edi), edx, (uintptr_t)((struct o_1021e4d0_v11 *)esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t1));
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+        *((uint32_t *)edi) = t1;
+        if (((struct o_1021e4d0_v11 *)esi)[1].f_0 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+            eax = ((struct o_1021e4d0_v11 *)esi)[1].f_0;
             edx = t2;
-            esi = esi + 4u;
-            edi = edi + 4u;
+            esi = (uintptr_t)((((struct o_1021e4d0_v11 *)esi) + (1)));
+            edi = (uintptr_t)(((uint32_t *)edi) + (1));
             goto L_1021e4e0;
         }
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+        eax = ((struct o_1021e4d0_v11 *)esi)[1].f_0;
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ShapeMng_FindShapes(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) ShapeMng_FindShapes((struct o_1021e4d0_0 *)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

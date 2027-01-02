@@ -11,10 +11,10 @@ uintptr_t EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_e
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -147,7 +147,7 @@ uintptr_t EventMess_file_load(uint32_t pnx_entry, uintptr_t arg1, uintptr_t in_e
             break;
     }
 E_100ae1e0:;
-    ((struct o_104896e4 *)&g_10489108.a_0[375])->f_0_1 = (uint8_t)0u;
+    g_104896e4 = (uint8_t)0u;
     g_104886d8 = (uint16_t)((uint16_t)arg1);
     if (((uint16_t)arg1) < 0x7d0u)
     {
@@ -205,7 +205,7 @@ E_100ae268:;
 E_100ae270:;
     t9 = g_10487e84;
     g_10489908 = t9;
-    ((struct o_104896e4 *)&g_10489108.a_0[375])->f_0_1 = (uint8_t)2u;
+    g_104896e4 = (uint8_t)2u;
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (uintptr_t)t9;
@@ -216,9 +216,9 @@ E_100ae284:;
     t10 = (XI_AT(-16) FileMng_ResolveOrExit(0u, (struct o_101c4af0_1 *)g_10662dcc, edi, eax, edx, in_esi, out_ecx, out_edx, &pnx_callee_esi));
     t11 = (*out_edx);
     t12 = g_10662dcc;
-    *(&g_10489108.a_5e0[66]) = t10;
+    g_104897f0 = t10;
     *out_edx = t11;
-    t13 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t12, edi, edi, 0u, 0u, (uintptr_t)(((struct o_104896e4 *)&g_10489108.a_0[375])), (uintptr_t)c_100ae2d0, 0u));
+    t13 = (XI_AT(-72) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t12, edi, edi, 0u, 0u, (uintptr_t)(&g_104896e4), (uintptr_t)c_100ae2d0, 0u));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) >= 0)
@@ -233,7 +233,7 @@ E_100ae284:;
     E_100ae2b5:;
         *out_eax = eax;
         t16 = (ErrorReport_NoOpVarargsA(), 0u);
-        ((struct o_104896e4 *)&g_10489108.a_0[375])->f_0_1 = (uint8_t)0xffu;
+        g_104896e4 = (uint8_t)0xffu;
         eax = t16;
     }
 E_100ae2ca:;

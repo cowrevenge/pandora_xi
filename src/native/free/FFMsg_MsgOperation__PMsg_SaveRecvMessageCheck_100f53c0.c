@@ -9,11 +9,11 @@ uint32_t FFMsg_MsgOperation__PMsg_SaveRecvMessageCheck(uint32_t pnx_entry, struc
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -141,10 +141,10 @@ uint32_t FFMsg_MsgOperation__PMsg_SaveRecvMessageCheck(uint32_t pnx_entry, struc
     E_100f53f6:;
     }
 E_100f53f9:;
-    *out_eax = (uintptr_t)(&arg1->a_0[2]);
+    *out_eax = (uintptr_t)(&arg1->p_8);
     *out_edx = edx;
     {
-        l_c.f_0 = (uintptr_t)(&arg1->a_0[2]);
+        l_c.f_0 = (uintptr_t)(&arg1->p_8);
         pnx_callee_eax = (*out_eax);
         t4 = (XI_AT(-20) FFMsg_do_pol_viewer_api_slot_e64(0u, (struct o_100f3e20_1 *)arg1, arg2, (*out_edx), (*out_esi), 0u, (struct o_100f3e20_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }

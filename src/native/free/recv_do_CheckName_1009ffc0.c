@@ -48,7 +48,7 @@ L_1009ffd0:;
                     eax = t1;
                     edx = t2;
                     *out_edx = edx;
-                    t3 = XiEvent_StepTimedMessage_shared_step((struct o_10087df0_0 *)(*((uintptr_t *)esi)), arg2, eax);
+                    t3 = (uint32_t)XiEvent_StepTimedMessage_shared_step((struct o_10087df0_0 *)(*((uintptr_t *)esi)), arg2, eax);
                     t4 = (*out_edx);
                     eax = t3;
                     edx = t4;

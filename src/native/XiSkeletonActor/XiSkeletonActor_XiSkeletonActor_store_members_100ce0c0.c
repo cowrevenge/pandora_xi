@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_store_members_100ce0c0.h"
 
-void XiSkeletonActor_XiSkeletonActor_store_members(struct o_100ce0c0_0 *param_1)
+void XiSkeletonActor_XiSkeletonActor_store_members(struct o_100ce0b0_0 *param_1)
 {
     char cVar1;
     cVar1 = (uint32_t)((uint32_t)(param_1->f_8aa + (-1)));
@@ -15,4 +15,4 @@ void XiSkeletonActor_XiSkeletonActor_store_members(struct o_100ce0c0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_store_members(a0) XiSkeletonActor_XiSkeletonActor_store_members((struct o_100ce0c0_0 *)(uintptr_t)(a0))
+#define XiSkeletonActor_XiSkeletonActor_store_members(a0) XiSkeletonActor_XiSkeletonActor_store_members((struct o_100ce0b0_0 *)(uintptr_t)(a0))

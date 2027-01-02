@@ -3,7 +3,7 @@
 #include "DmsgTextSubF_wraps_dtor_10258930.h"
 #include "XiString_dtor_1018d250.h"
 
-void DmsgTextSubF_wraps_dtor(struct o_10028640_v16 *self, uint32_t in_edx)
+void DmsgTextSubF_wraps_dtor(struct o_10258930_0 *self, uint32_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -16,4 +16,4 @@ void DmsgTextSubF_wraps_dtor(struct o_10028640_v16 *self, uint32_t in_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgTextSubF_wraps_dtor(a0, a1, a2) (XI_SP(a2) DmsgTextSubF_wraps_dtor((struct o_10028640_v16 *)(uintptr_t)(a0), (a1)))
+#define DmsgTextSubF_wraps_dtor(a0, a1, a2) (XI_SP(a2) DmsgTextSubF_wraps_dtor((struct o_10258930_0 *)(uintptr_t)(a0), (a1)))

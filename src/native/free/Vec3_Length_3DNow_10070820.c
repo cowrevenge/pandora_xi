@@ -3,7 +3,7 @@
 #include "Vec3_Length_3DNow_10070820.h"
 #include "pnx_simd.h"
 
-void Vec3_Length_3DNow(uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
+void Vec3_Length_3DNow(uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi, uint32_t arg_0x4)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];

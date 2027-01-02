@@ -3,14 +3,14 @@
 #include "menu_do_C_10214760.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 
-void menu_do_C(struct o_10214760_0 *self, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uintptr_t in_edx)
+void menu_do_C(struct o_10214760_0 *self, uint32_t arg1, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
@@ -56,4 +56,4 @@ L_102147b7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_C(a0, a1, a2, a3, a4, a5) (XI_SP(a5) menu_do_C((struct o_10214760_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4)))
+#define menu_do_C(a0, a1, a2, a3, a4, a5) (XI_SP(a5) menu_do_C((struct o_10214760_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4)))

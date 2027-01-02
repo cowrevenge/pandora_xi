@@ -5,15 +5,9 @@
 #include "CApp_start_worker_thread_10001c40.h"
 #include "CEnv_ctor_1000d380.h"
 #include "Mem_AllocDefault_1002c890.h"
-
-/* not converted yet: XiFileManager_getVersionString */
-#ifdef XI_JUDGE32
 #include "XiFileManager_getVersionString_101c46b0.h"
-#define XiFileManager_getVersionString(a0, a1) (XiFileManager_getVersionString)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiFileManager_getVersionString(uintptr_t, uintptr_t *);
-#endif
-uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001240_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, struct o_10001240_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001240_1 *self, uint32_t arg4, uint32_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, struct o_10001240_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -498,8 +492,8 @@ uintptr_t check_file_version_and_install_hook(uint32_t pnx_entry, struct o_10001
     }
 E_10001240:;
     self->f_0 = (uintptr_t)c_103295a0;
-    self->f_1d = (uint8_t)0u;
-    self->f_1c = (uint8_t)1u;
+    self->f_1d_1 = (uint8_t)0u;
+    self->f_1c_1 = (uint8_t)1u;
     edi = arg4;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -533,9 +527,9 @@ E_10001240:;
     t1 = (XI_AT(-24) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
     eax = t1;
 E_10001269:;
-    self->f_4 = (uint32_t)eax;
+    self->f_4 = eax;
     ecx = arg4;
-    edx = (uint32_t)eax;
+    edx = eax;
 L_10001273:;
 E_10001273:;
     t2 = ((struct o_10001240_v247 *)ecx)->f_0;
@@ -583,9 +577,9 @@ E_1000127d:;
     t3 = (XI_AT(-24) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
     eax = t3;
 E_10001292:;
-    self->f_8 = (uint32_t)eax;
+    self->f_8 = eax;
     ecx = arg5;
-    edx = (uint32_t)eax;
+    edx = eax;
 L_1000129c:;
 E_1000129c:;
     t4 = ((struct o_10001240_v247 *)ecx)->f_0;
@@ -601,7 +595,7 @@ E_1000129c:;
     ecx = (uintptr_t)(&((struct o_10001240_v247 *)ecx)->p_1);
     edx = (uintptr_t)(&((struct o_10001240_v247 *)edx)->p_1);
 E_100012a6:;
-    *out_eax = (uint32_t)eax;
+    *out_eax = eax;
     *out_edx = edx;
     t5 = XI_CALL_AT(-16, (uintptr_t)g_103293ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0xdu, (uintptr_t)c_10001100, (uintptr_t)arg2, (uintptr_t)0u);
     t6 = (*out_edx);
@@ -612,16 +606,16 @@ E_100012ba:;
     g_103d3c68 = eax;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = (XiFileManager_getVersionString(t7, out_eax), (uint32_t)(*out_eax));
+    t8 = (XiFileManager_getVersionString((struct o_101c46b0_0 *)t7, out_eax), (uint32_t)(*out_eax));
     t9 = (uint32_t)(*out_ecx);
     t10 = (*out_edx);
     eax = t8;
     ecx = t9;
     edx = t10;
 E_100012ca:;
-    if (((uint32_t)eax) != 0u)
+    if (eax != 0)
     {
-        ebp = (uint32_t)eax;
+        ebp = eax;
     }
     else
     {
@@ -662,9 +656,9 @@ E_100012d5:;
     t11 = (XI_AT(-24) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
     eax = t11;
 E_100012e6:;
-    self->f_c = (uint32_t)eax;
+    self->f_c = eax;
     ecx = ebp;
-    edx = (uint32_t)eax;
+    edx = eax;
 L_100012f0:;
 E_100012f0:;
     t12 = ((struct o_10001240_v247 *)ecx)->f_0;
@@ -700,9 +694,9 @@ E_1000132b:;
     else
     {
     E_10001332:;
-        *out_eax = (uintptr_t)((struct x_CEnv *)eax);
+        *out_eax = (uintptr_t)((struct o_10001240_v336 *)eax);
         *out_edx = (uint32_t)edx;
-        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct x_CEnv *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        t17 = (CEnv_ctor((struct o_1000d380_0 *)((struct o_10001240_v336 *)eax), out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         t18 = (uint32_t)(*out_edx);
         eax = t17;
         edx = t18;
@@ -714,7 +708,7 @@ E_10001346:;
     {
     E_1000134e:;
         t19 = self->f_18;
-        ((XI_AT(-24) CApp_start_worker_thread(0u, (struct o_10001c40_1 *)self, (uint32_t)t19, in_esi, in_esi, t19, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
+        ((XI_AT(-24) CApp_start_worker_thread(0u, (struct o_10001c40_1 *)self, t19, in_esi, in_esi, t19, out_eax, out_ecx, out_edx, &pnx_callee_esi)), 0u);
     }
 E_10001359:;
     *out_ebx = in_ebx;
@@ -725,11 +719,10 @@ E_10001359:;
     return eax;
 }
 
-#undef XiFileManager_getVersionString
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define check_file_version_and_install_hook(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) ((uint32_t)(uintptr_t)(XI_SP(a22) check_file_version_and_install_hook(((a0) == 0x10001269u ? 1u : (a0) == 0x10001273u ? 2u : (a0) == 0x1000127du ? 3u : (a0) == 0x10001292u ? 4u : (a0) == 0x1000129cu ? 5u : (a0) == 0x100012a6u ? 6u : (a0) == 0x100012bau ? 7u : (a0) == 0x100012cau ? 8u : (a0) == 0x100012d0u ? 9u : (a0) == 0x100012d5u ? 10u : (a0) == 0x100012e6u ? 11u : (a0) == 0x100012f0u ? 12u : (a0) == 0x100012fau ? 13u : (a0) == 0x1000132bu ? 14u : (a0) == 0x10001332u ? 15u : (a0) == 0x10001339u ? 16u : (a0) == 0x10001340u ? 17u : (a0) == 0x10001346u ? 18u : (a0) == 0x1000134eu ? 19u : (a0) == 0x10001359u ? 20u : 0u), (struct o_10001240_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (a19), (a20), (struct o_10001240_1 *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29))))
+#define check_file_version_and_install_hook(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) ((uint32_t)(uintptr_t)(XI_SP(a22) check_file_version_and_install_hook(((a0) == 0x10001269u ? 1u : (a0) == 0x10001273u ? 2u : (a0) == 0x1000127du ? 3u : (a0) == 0x10001292u ? 4u : (a0) == 0x1000129cu ? 5u : (a0) == 0x100012a6u ? 6u : (a0) == 0x100012bau ? 7u : (a0) == 0x100012cau ? 8u : (a0) == 0x100012d0u ? 9u : (a0) == 0x100012d5u ? 10u : (a0) == 0x100012e6u ? 11u : (a0) == 0x100012f0u ? 12u : (a0) == 0x100012fau ? 13u : (a0) == 0x1000132bu ? 14u : (a0) == 0x10001332u ? 15u : (a0) == 0x10001339u ? 16u : (a0) == 0x10001340u ? 17u : (a0) == 0x10001346u ? 18u : (a0) == 0x1000134eu ? 19u : (a0) == 0x10001359u ? 20u : 0u), (struct o_10001240_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (a19), (a20), (struct o_10001240_1 *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29))))

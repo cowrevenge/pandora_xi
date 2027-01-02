@@ -11,8 +11,8 @@ uint32_t YmAttachments_GetCaster_wrapper(struct o_100abfe0_0 *self, uintptr_t in
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10062830_v29 **t3;
-    struct o_10062830_v29 *t4;
+    struct o_10057d60_v64 **t3;
+    struct o_10057d60_v64 *t4;
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
@@ -26,7 +26,7 @@ uint32_t YmAttachments_GetCaster_wrapper(struct o_100abfe0_0 *self, uintptr_t in
     else
     {
         edx = t2;
-        t3 = ((struct o_10062830_v29 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_c4[0]), (*out_edx), out_edx)));
+        t3 = ((struct o_10057d60_v64 **)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_c4[0]), (*out_edx), out_edx)));
         *out_edx = (uintptr_t)(*t3);
         t4 = *t3;
         t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_168, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 0u);

@@ -4,7 +4,7 @@
 
 void XiControlActor_fn_100026c0(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(g_103d3c8c == g_1034f2c4);
+    *out_eax = (uint32_t)(*((uintptr_t *)&g_103d3c84.a_0_4[2]) == *(&g_1034f2b8.a_4[2]));
     return;
 }
 

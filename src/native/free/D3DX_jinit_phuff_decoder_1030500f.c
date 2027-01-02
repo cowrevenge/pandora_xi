@@ -20,7 +20,7 @@ void D3DX_jinit_phuff_decoder(void *self, struct o_1030500f_1 *arg1, uint32_t in
     *out_eax = (uintptr_t)arg1->f_4;
     *out_edx = in_edx;
     t1 = arg1->f_4;
-    t2 = (struct o_1030500f_v7 *)((struct o_1030500f_v7 *)(XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x50u)));
+    t2 = (struct o_1030500f_v7 *)XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x50u);
     t3 = (uint32_t)(*out_edx);
     arg1->f_194 = (uintptr_t)t2;
     t2->f_0 = (uintptr_t)c_10304d6c;
@@ -37,7 +37,7 @@ void D3DX_jinit_phuff_decoder(void *self, struct o_1030500f_1 *arg1, uint32_t in
     t4 = arg1->f_20 << 8u;
     *out_eax = (uintptr_t)arg1->f_4;
     t5 = arg1->f_4;
-    t6 = (struct o_100f1f00_v251 *)((struct o_100f1f00_v251 *)(XI_CALL_AT(-12, (uintptr_t)t5->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t4, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)t4)));
+    t6 = (struct o_100f1f00_v251 *)XI_CALL_AT(-12, (uintptr_t)t5->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t4, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)t4);
     t7 = arg1->f_20;
     arg1->f_8c = (uintptr_t)t6;
     if (((int32_t)t7) <= 0)

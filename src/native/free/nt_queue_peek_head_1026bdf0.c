@@ -5,10 +5,10 @@
 uintptr_t nt_queue_peek_head(struct o_1026bdf0_0 *arg1)
 {
     uintptr_t eax;
-    struct o_10073ba0_v61 *loc_8;
-    uintptr_t loc_c;
+    struct o_1026a8cd_v1514 *loc_8;
+    struct o_1026bdf0_v2 *loc_c;
     struct o_1026bdf0_v2 *t1;
-    struct o_10073ba0_v61 *t2;
+    struct o_1026a8cd_v1514 *t2;
     t1 = arg1->f_14;
     t2 = arg1->f_18;
     t1->f_18 = (uintptr_t)t2;
@@ -18,7 +18,7 @@ uintptr_t nt_queue_peek_head(struct o_1026bdf0_0 *arg1)
     }
     else
     {
-        loc_c = (uintptr_t)t1;
+        loc_c = t1;
         loc_8 = t2;
         loc_8->f_14 = loc_c;
         eax = (uintptr_t)loc_8;

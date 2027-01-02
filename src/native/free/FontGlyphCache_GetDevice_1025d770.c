@@ -4,7 +4,7 @@
 
 void FontGlyphCache_GetDevice(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    *out_eax = ((struct o_10002040_t3 *)g_1045666c)->f_c;
     return;
 }
 

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b6e40 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsTextInput_onFinish_101b6e40.h"
 #include "FsPhraseConstructor_resolveHistory_101ac580.h"
@@ -21,7 +22,7 @@ void FsTextInput_onFinish(struct o_101b6e40_0 *self, uintptr_t arg1, uintptr_t a
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t1 = ((XI_AT(-64) FsPhraseConstructor_resolveHistory((struct o_101ac580_0 *)(&self->f_7e30), eax, edx, out_eax)), (*out_eax));
+        t1 = ((XI_AT(-64) FsPhraseConstructor_resolveHistory((struct o_101ac580_0 *)(&self->a_7e30[0]), eax, edx, out_eax)), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -34,9 +35,9 @@ void FsTextInput_onFinish(struct o_101b6e40_0 *self, uintptr_t arg1, uintptr_t a
         }
         else
         {
-            t3 = self->f_8c7c;
+            t3 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x8c7c, 0x9acc));
             *out_eax = t3;
-            t4 = XI_CALL_AT(-4, (uintptr_t)self->f_8c78, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t3);
+            t4 = XI_CALL_AT(-4, (uintptr_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x8c78, 0x9ac4))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t3);
             eax = t4;
         }
         XI_CALL_AT(-4, (uintptr_t)self->f_0->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);

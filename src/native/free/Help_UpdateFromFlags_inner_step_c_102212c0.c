@@ -4,7 +4,7 @@
 
 void Help_UpdateFromFlags_inner_step_c(struct o_102212c0_0 *param_1, uint32_t param_2)
 {
-    param_1->f_6c = (uint32_t)((uint32_t)(param_1->f_6c & (~param_2)));
+    param_1->f_6c = (uint32_t)((uint32_t)((uint32_t)param_1->f_6c & (~param_2)));
     return;
 }
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TestDefaultCountry_103232da.h"
 
-uint32_t TestDefaultCountry(uintptr_t self, uint32_t arg1)
+uint32_t TestDefaultCountry(uintptr_t self, uintptr_t arg1)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -26,4 +26,4 @@ L_103232f6:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TestDefaultCountry(a0, a1) TestDefaultCountry((uintptr_t)(uintptr_t)(a0), (a1))
+#define TestDefaultCountry(a0, a1) TestDefaultCountry((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

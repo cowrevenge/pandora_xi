@@ -1,22 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fbc30 */
 #define XI_TYPED
 #include "send_do_DebugReqCharSend_100fbc30.h"
-
-/* not converted yet: DebugReqCharSend */
-#ifdef XI_JUDGE32
 #include "DebugReqCharSend_100fc830.h"
-#ifdef XI_STACK
-#define DebugReqCharSend(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(DebugReqCharSend)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define DebugReqCharSend(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(DebugReqCharSend)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t DebugReqCharSend(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define DebugReqCharSend(sp, ...) (DebugReqCharSend)(__VA_ARGS__)
-#endif
+
 uint32_t send_do_DebugReqCharSend(uint32_t arg1, struct o_100fbc30_1 *arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uint32_t eax;
     uintptr_t ebp;
     uint32_t ebx;
@@ -32,8 +20,8 @@ uint32_t send_do_DebugReqCharSend(uint32_t arg1, struct o_100fbc30_1 *arg3, uint
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
-    uint32_t t8;
+    uint32_t t7;
+    uintptr_t t8;
     uint32_t t9;
     if (arg3->f_8 < 0x900u)
     {
@@ -47,11 +35,11 @@ L_100fbc44:;
     if ((arg3->f_30 & 7u) == 1u)
     {
         ebx = in_ebx;
-        esi = (arg1 + (((uint16_t)((uint32_t)edx)) * 8u)) + 0x3c43cu;
+        esi = (arg1 + (((uint16_t)edx) * 8u)) + 0x3c43cu;
         goto L_100fbc69;
     }
     eax = (arg3->f_30 & 7u) - 1u;
-    esi = (arg1 + (((uint16_t)((uint32_t)edx)) * 8u)) + 0x3c43cu;
+    esi = (arg1 + (((uint16_t)edx) * 8u)) + 0x3c43cu;
     if (eax != 6u)
     {
         ebx = (in_ebx & 0xffffff00u) | 7u;
@@ -94,7 +82,7 @@ L_100fbc6b:;
                     t2 = (t1 & 0xffff0000u) | ((struct o_100fbc30_v18 *)esi)->f_4;
                     *out_eax = eax;
                     *out_ecx = t2;
-                    t3 = ((uint32_t)DebugReqCharSend(-40, (*out_ecx), t2, t1, (uint32_t)edx, ebp, eax, (uint32_t)edx, out_eax, out_ecx, out_edx));
+                    t3 = DebugReqCharSend((void *)(*out_ecx), t2, t1, edx, (uint32_t)ebp, eax, edx, out_eax, out_ecx, out_edx);
                     t4 = (*out_ecx);
                     eax = t3;
                     ecx = t4;
@@ -128,7 +116,7 @@ L_100fbc6b:;
                 *out_eax = ((struct o_100fbc30_v18 *)esi)->f_0;
                 *out_edx = t8;
                 t9 = ((struct o_100fbc30_v18 *)esi)->f_0;
-                t10 = ((uint32_t)DebugReqCharSend(-40, (uintptr_t)((void *)(*out_ecx)), ebp, t6, t8, t7, t9, edx, out_eax, out_ecx, out_edx));
+                t10 = DebugReqCharSend(((void *)(*out_ecx)), ebp, t6, t8, t7, t9, edx, out_eax, out_ecx, out_edx);
                 t11 = (*out_edx);
                 eax = t10;
                 edx = t11;
@@ -154,7 +142,5 @@ L_100fbcef:;
     return eax;
 }
 
-#undef DebugReqCharSend
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_do_DebugReqCharSend(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) send_do_DebugReqCharSend((a0), (struct o_100fbc30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define send_do_DebugReqCharSend(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_do_DebugReqCharSend((a0), (struct o_100fbc30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

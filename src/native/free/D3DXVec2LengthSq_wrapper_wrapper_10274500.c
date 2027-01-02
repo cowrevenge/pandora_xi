@@ -3,23 +3,23 @@
 #include "D3DXVec2LengthSq_wrapper_wrapper_10274500.h"
 #include "D3DXVec2LengthSq_wrapper_10274480.h"
 
-uint32_t D3DXVec2LengthSq_wrapper_wrapper(struct o_10026f50_0 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t D3DXVec2LengthSq_wrapper_wrapper(struct o_10021280_v129 *arg1, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     double d5;
     double d6;
     double d7;
     uint32_t eax = 0u;
-    struct o_10026f50_0 *ecx;
+    struct o_10021280_v129 *ecx;
     uint32_t edx;
     uint32_t t1;
-    struct o_10026f50_0 *t2;
+    struct o_10021280_v129 *t2;
     uint32_t t3;
     double x0;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = in_edx;
     t1 = D3DXVec2LengthSq_wrapper((struct o_10003710_t3 *)arg1, pnx_st, pnx_top, 0u);
-    t2 = ((struct o_10026f50_0 *)(*out_ecx));
+    t2 = ((struct o_10021280_v129 *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (d4 == ((double)g_103295d8))
@@ -46,4 +46,4 @@ uint32_t D3DXVec2LengthSq_wrapper_wrapper(struct o_10026f50_0 *arg1, uint32_t in
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVec2LengthSq_wrapper_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) D3DXVec2LengthSq_wrapper_wrapper((struct o_10026f50_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define D3DXVec2LengthSq_wrapper_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) D3DXVec2LengthSq_wrapper_wrapper((struct o_10021280_v129 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

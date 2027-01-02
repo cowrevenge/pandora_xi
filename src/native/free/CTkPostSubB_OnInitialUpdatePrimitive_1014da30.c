@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "CTkPostSubB_OnInitialUpdatePrimitive_1014da30.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
-
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uint32_t CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -35,14 +29,14 @@ uint32_t CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_
     self->f_1c = (uint16_t)((uint16_t)(t4 + 0x14u));
     self->f_1e = (uint16_t)((uint16_t)(t5 + 0x1eu));
     *out_ecx = ((uint32_t)t3 & 0xffff0000u) | ((uint16_t)(t5 + 0x1eu));
-    t6 = fn_10312090((uintptr_t)(&self->p_44), (uintptr_t)(&g_103d3c84), 0xfu, ((uint32_t)t2 & 0xffff0000u) | ((uint16_t)(t4 + 0x14u)), (*out_edx), out_edx);
+    t6 = fn_10312090((struct o_10001520_v178 *)(&self->p_44), (uintptr_t)(&g_103d3c84), 0xfu, ((uint32_t)t2 & 0xffff0000u) | ((uint16_t)(t4 + 0x14u)), (*out_edx), out_edx);
     t7 = (uint32_t)(*out_ecx);
     t8 = self->f_54;
     t9 = self->f_56;
     self->f_14 = (uint16_t)((uint16_t)(t8 + 0x12u));
     self->f_16 = (uint16_t)((uint16_t)(t9 + 8u));
     *out_edx = (uintptr_t)(&self->p_24);
-    fn_10312090((uintptr_t)(&self->p_24), (uintptr_t)(&g_103d3c84), 0x1fu, ((uint32_t)t6 & 0xffff0000u) | ((uint16_t)(t8 + 0x12u)), (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)(&self->p_24), (uintptr_t)(&g_103d3c84), 0x1fu, ((uint32_t)t6 & 0xffff0000u) | ((uint16_t)(t8 + 0x12u)), (*out_edx), out_edx);
     t10 = (uint32_t)(*out_edx);
     t11 = self->f_8;
     self->f_5c = (uint16_t)5u;
@@ -51,8 +45,6 @@ uint32_t CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_
     *out_edx = t10;
     return 0u;
 }
-
-#undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkPostSubB_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) CTkPostSubB_OnInitialUpdatePrimitive((struct o_1014da30_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

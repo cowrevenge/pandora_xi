@@ -7,22 +7,22 @@ uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100da750_v752 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_1027d6e0_3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint8_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_100da750_v752 l_8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_1027d6e0_3 l_8;
     uint8_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -103,7 +103,7 @@ uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, u
     while ((uint32_t)ecx)
     {
         {
-            uint8_t a = ((struct o_10038720_v130 *)esi)->f_0_1;
+            uint8_t a = ((struct o_1027d810_v44 *)esi)->f_0_1;
             uint8_t b = *((uint8_t *)edi);
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
@@ -144,7 +144,7 @@ E_1027d85f:;
     while ((uint32_t)ecx)
     {
         {
-            uint8_t a = ((struct o_10038720_v130 *)esi)->f_0_1;
+            uint8_t a = ((struct o_1027d810_v44 *)esi)->f_0_1;
             uint8_t b = *((uint8_t *)edi);
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;

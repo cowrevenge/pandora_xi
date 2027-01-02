@@ -2,35 +2,27 @@
 #define XI_TYPED
 #include "TargetMenu_do_GetTableValue_101548d0.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "DmsgText_GetRowInfo_10257ca0.h"
 #include "Scene_GetTableValue_1025b580.h"
 #include "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h"
 #include "XiAtelMess_do_InvertBytes_10257d00.h"
 #include "XiFileManager_readFile_101c46d0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: DmsgText_GetRowInfo */
-#ifdef XI_JUDGE32
-#include "DmsgText_GetRowInfo_10257ca0.h"
-#define DmsgText_GetRowInfo(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(DmsgText_GetRowInfo)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t DmsgText_GetRowInfo(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uintptr_t TargetMenu_do_GetTableValue(uint32_t pnx_entry, struct o_101548d0_1 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_101548d0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -254,7 +246,7 @@ E_10154918:;
         t8 = self->f_80;
         t9 = self->f_7c;
         *out_edx = t9;
-        (XI_AT(-16) XiAtelMess_do_InvertBytes((struct o_10257d00_0 *)(&self->f_64), (struct o_101548d0_t3 *)t9, t8, (*out_eax), out_ecx, out_edx));
+        XiAtelMess_do_InvertBytes((struct o_10257d00_0 *)(&self->f_64), (struct o_101548d0_t3 *)t9, t8, (*out_eax), out_ecx, out_edx);
         t10 = (*out_edx);
         self->f_78 = 2u;
         edx = t10;
@@ -271,7 +263,7 @@ L_10154967:;
 E_10154967:;
     *out_eax = (uint16_t)arg1;
     *out_edx = in_edx;
-    t11 = DmsgText_GetRowInfo((uintptr_t)(&self->f_64), (uintptr_t)(&self->f_84), (uint16_t)arg1, out_edx);
+    t11 = DmsgText_GetRowInfo((struct o_10257ca0_0 *)(&self->f_64), &self->f_84, (uint16_t)arg1, out_edx);
     t12 = (*out_edx);
     t13 = self->f_7c;
     self->f_80 = t11;
@@ -293,11 +285,8 @@ E_10154967:;
     *out_ebx = (uintptr_t)(&self->f_84);
     *out_edx = t21;
     {
-        l_18.f_0 = t11;
-        l_14.f_0 = t19;
         *out_ecx = g_10662dcc;
-        (XI_AT(-36) XiFileManager_readFile((*out_eax), t20, (uintptr_t)t17, out_ecx, out_edx));
-        t22 = 0u;
+        t22 = (uint32_t)(XI_AT(-36) XiFileManager_readFile((*out_eax), t20, (uintptr_t)t17, out_ecx, out_edx, t11, t19));
     }
     t23 = (*out_edx);
     if (t22 == 0u)
@@ -323,10 +312,8 @@ E_101549d6:;
     return 0u;
 }
 
-#undef DmsgText_GetRowInfo
 #undef l_10
 #undef l_14
-#undef l_18
 #undef l_4
 #undef l_8
 #undef l_c

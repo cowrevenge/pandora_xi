@@ -21,17 +21,17 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-struct o_10279c10_v66 *sqmdModelFindObjectByName(void *self, struct o_10004ed0_0 *arg4, struct o_10279c10_2 *arg1, struct o_100da750_v752 *arg2, uintptr_t arg3, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+struct o_10279c10_v66 *sqmdModelFindObjectByName(void *self, struct o_10004ed0_0 *arg4, struct o_10279c10_2 *arg1, struct o_100384b0_1 *arg2, uintptr_t arg3, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #else
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_18;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -81,7 +81,7 @@ L_10279c2d:;
     t1 = arg1->f_70[(int32_t)((uint32_t)edi)];
     *out_ebx = arg3;
     t2 = arg1->f_70;
-    t3 = (uint32_t)(XI_AT(-28) sqScript_TokenEquals((uintptr_t)t2, (struct o_1010c590_v74 *)t1, (*out_eax), (*out_ebx), (uintptr_t)t1, (uintptr_t)arg2, out_ecx, out_edx));
+    t3 = (uint32_t)(XI_AT(-28) sqScript_TokenEquals((uintptr_t)t2, (struct o_10108b50_v680 *)t1, (*out_eax), (*out_ebx), (uintptr_t)t1, (uintptr_t)arg2, out_ecx, out_edx));
     t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -213,4 +213,4 @@ L_10279ce4:;
 #undef l_28
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdModelFindObjectByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmdModelFindObjectByName((void *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (struct o_10279c10_2 *)(uintptr_t)(a2), (struct o_100da750_v752 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define sqmdModelFindObjectByName(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) sqmdModelFindObjectByName((void *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (struct o_10279c10_2 *)(uintptr_t)(a2), (struct o_100384b0_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

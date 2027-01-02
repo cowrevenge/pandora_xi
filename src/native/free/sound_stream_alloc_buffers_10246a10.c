@@ -20,7 +20,7 @@ void sound_stream_alloc_buffers(struct o_10246a10_0 *self, uint32_t arg1, uint32
     t4 = (uint32_t)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x1000u), &pnx_callee_eax, out_ecx, out_edx));
     t5 = (uint32_t)(*out_edx);
     self->f_c = t4;
-    ((XI_AT(-12) sound_stream_alloc_buffers_inner_step((struct o_10028b90_0 *)self, arg1, in_eax, 0u, t5, in_esi)), 0u);
+    ((XI_AT(-12) sound_stream_alloc_buffers_inner_step((struct o_10074e60_v26 *)self, arg1, in_eax, 0u, t5, in_esi)), 0u);
     return;
 }
 

@@ -1,31 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226b20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226b20 */
+#define XI_TYPED
 #include "KaLBoxNormalDraw_10226b20.h"
 #include "menu_abisortw_fn_102269a0_102269a0.h"
 #include "menu_abisortw_fn_10226a70_10226a70.h"
 #include "menu_abisortw_fn_10226ae0_10226ae0.h"
 
-uint32_t KaLBoxNormalDraw(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+uintptr_t KaLBoxNormalDraw(uintptr_t self, uint32_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x64u)) == 0u) goto L_10226b58;
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x64u));
-    if (eax == 1u) goto L_10226b43;
-    eax = eax - 1u;
-    if (eax != 1u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    if (((struct o_10226b20_0 *)self)->f_64 == 0)
     {
-        eax = eax - 1u;
+        goto L_10226b58;
+    }
+    eax = ((struct o_10226b20_0 *)self)->f_64;
+    if (eax == 1u)
+    {
+        goto L_10226b43;
+    }
+    eax = (uint32_t)eax - 1u;
+    if (((uint32_t)eax) != 1u)
+    {
+        eax = ((uint32_t)eax) - 1u;
         goto L_10226b6d;
     }
     t1 = arg_0x8;
@@ -33,21 +39,31 @@ uint32_t KaLBoxNormalDraw(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0
     arg_0x8 = t1;
     arg_0x4 = t2;
     *out_edx = t2;
-    { menu_abisortw_fn_10226ae0(XI_CAST(struct menu_abisortw *, (uint32_t)(uintptr_t)(self)), arg_0x4, arg_0x8, (pnx_sp0_src - 0x0u)); return 0u; }
-L_10226b43: ;
+    return (XI_AT(0) menu_abisortw_fn_10226ae0(self, arg_0x4, arg_0x8));
+L_10226b43:;
     t3 = arg_0x8;
     t4 = arg_0x4;
     arg_0x8 = t3;
     arg_0x4 = t4;
     *out_edx = t4;
-    { menu_abisortw_fn_10226a70(XI_CAST(struct menu_abisortw *, (uint32_t)(uintptr_t)(self)), (pnx_sp0_src - 0x0u), arg_0x4, arg_0x8, out_edx); return 0u; }
-L_10226b58: ;
+    {
+        *out_edx = t4;
+        return (XI_AT(0) menu_abisortw_fn_10226a70(self, arg_0x4, arg_0x8, out_edx));
+    }
+L_10226b58:;
     t5 = arg_0x8;
     t6 = arg_0x4;
     arg_0x8 = t5;
     arg_0x4 = t6;
     *out_edx = t6;
-    { pnx_callee_eax = t5; *out_edx = t6; return (menu_abisortw_fn_102269a0(0u, XI_CAST(struct menu_abisortw *, (uint32_t)(uintptr_t)(self)), arg_0x4, arg_0x8, reg_esi, reg_esi, (pnx_sp0_src - 0x0u), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
-L_10226b6d: ;
-    return eax;
+    {
+        pnx_callee_eax = t5;
+        *out_edx = t6;
+        return ((XI_AT(0) menu_abisortw_fn_102269a0(0u, (struct o_102269a0_1 *)self, arg_0x4, arg_0x8, reg_esi, (struct o_102269a0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
+L_10226b6d:;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaLBoxNormalDraw(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) KaLBoxNormalDraw((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

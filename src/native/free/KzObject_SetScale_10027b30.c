@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "KzObject_SetScale_10027b30.h"
 
-uint32_t KzObject_SetScale(struct o_100279b0_0 *param_1, struct o_1000d950_0 *param_2)
+uintptr_t KzObject_SetScale(struct o_10027b30_0 *param_1, struct o_1000d950_0 *param_2)
 {
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     param_1->f_4 = 0u;
     param_1->f_8 = 0u;
     param_1->f_c = 0u;
@@ -28,4 +28,4 @@ uint32_t KzObject_SetScale(struct o_100279b0_0 *param_1, struct o_1000d950_0 *pa
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_SetScale(a0, a1) KzObject_SetScale((struct o_100279b0_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1))
+#define KzObject_SetScale(a0, a1) ((uint32_t)(uintptr_t)KzObject_SetScale((struct o_10027b30_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "friend_do_ClearBit0Slot_inner_step_100e6760.h"
 
-uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, struct o_10001e70_v187 *arg2, uint32_t in_df)
+uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, struct o_10001520_v178 *arg2, uint32_t in_df)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -21,4 +21,4 @@ uint32_t friend_do_ClearBit0Slot_inner_step(uint32_t arg1, struct o_10001e70_v18
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define friend_do_ClearBit0Slot_inner_step(a0, a1, a2) friend_do_ClearBit0Slot_inner_step((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2))
+#define friend_do_ClearBit0Slot_inner_step(a0, a1, a2) friend_do_ClearBit0Slot_inner_step((a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2))

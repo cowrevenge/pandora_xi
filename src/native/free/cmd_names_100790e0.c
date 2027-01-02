@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100790e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "cmd_names_100790e0.h"
 #include "cmd_parse_on_off_10079170.h"
@@ -61,7 +62,7 @@ L_10079124:;
     }
     eax = 2u;
 L_10079146:;
-    t8 = (uintptr_t)((struct o_10078260_v92 *)g_103551e0)->a_0[(int32_t)((uint32_t)eax)];
+    t8 = *(uintptr_t *)((unsigned char *)g_103551e0 + ((int32_t)((uint32_t)eax)) * XI_BY(4, 8));
     t9 = g_103551e0;
     t10 = XI_CALL_AT(0, (uintptr_t)c_10314060, 0x7u, (uintptr_t)reg_eax, (uintptr_t)ecx, (uintptr_t)t9, 2u, (uintptr_t)t8, (uintptr_t)(&g_103580a0));
     t11 = (uint32_t)(*out_edx);

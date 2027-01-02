@@ -12,7 +12,7 @@ uint32_t Acter_call_helper_indirect_b(uint32_t in_edx, uintptr_t *out_eax, uintp
     *out_eax = (uintptr_t)g_10487e5c;
     *out_edx = in_edx;
     t1 = g_10487e5c;
-    Acter_OffsetTableLastIndex((struct o_1000be50_v51 *)t1, &pnx_callee_eax);
+    Acter_OffsetTableLastIndex((struct o_1000d400_0 *)t1, &pnx_callee_eax);
     t2 = (uint32_t)pnx_callee_eax;
     *out_eax = (uint32_t)pnx_callee_eax;
     t3 = (uint32_t)(*out_edx);

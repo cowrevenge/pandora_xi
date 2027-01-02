@@ -12,7 +12,7 @@ uint32_t FsFileQueue_clearRemainingEvents(struct o_101a0cc0_0 *self, uintptr_t i
     uintptr_t edx;
     uintptr_t t1;
     struct o_101a0cc0_v13 *t2;
-    Event_Wait((struct o_1001b0f0_v31 *)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
+    Event_Wait((struct o_1001af60_v5 *)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
     if (self->f_c == 0u)
     {
@@ -64,7 +64,7 @@ uint32_t FsFileQueue_clearRemainingEvents(struct o_101a0cc0_0 *self, uintptr_t i
             edx = (uintptr_t)t2;
         }
     }
-    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)self->f_1c, reg_eax);
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)self->f_1c, reg_eax);
     return 1u;
 }
 

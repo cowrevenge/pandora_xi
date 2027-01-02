@@ -4,7 +4,7 @@
 
 void YmResource_fn_10047fc0(struct o_10047fc0_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_14->f_0 = param_2;
+    param_1->f_14->f_0 = (struct o_1000d080_v0 *)param_2;
     return;
 }
 

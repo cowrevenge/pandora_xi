@@ -441,6 +441,8 @@ def by_source(entry, name, params):
 
 def _is_int_type(ctype):
     c = ctype.replace('const', '').strip()
+    if WHO and c.endswith('*'):
+        return True
     if 'float' in c or 'double' in c or '__int64' in c or re.search(r'\b\d{2}\b', c):
         return False
     if c.endswith('*'):
@@ -453,6 +455,7 @@ def classify(params):
     words, reg_in, reg_out, self_name = [], [], [], None
     state_in = []                                 # PASS 226: in_<scalar Guest field>
     ecx_from = None
+    parts = []
     for (ctype, pname) in params:
         pointer = ctype.endswith('*')
         if re.fullmatch(r'self|this', pname):
@@ -475,6 +478,11 @@ def classify(params):
         m = re.fullmatch(r'arg_0x([0-9a-fA-F]+)', pname)
         if m:
             off = int(m.group(1), 16)
+            if WHO and off > 4 and off % 4:
+                # one byte or half of a stack word, taken on its own: the word itself goes to the original when the
+                # signature has it, and is put together from its pieces when it does not
+                parts.append((off, pname))
+                continue
             if off < 4 or off % 4:
                 return None, 'arg_0x%x is not a word above the return address' % off
             if not _is_int_type(ctype) and not (WHO and ctype.replace('const', '').strip() == 'float'):
@@ -537,7 +545,15 @@ def classify(params):
                 if _t232 in X87_VIEW_TYPES232[pname]:
                     continue
             return None, 'x87/frame parameter %s' % pname
+        if WHO and pname in GPR and pname != 'esp' and _is_int_type(ctype):
+            if not any(pname == r for (r, _n) in reg_in):
+                reg_in.append((pname, pname))     # a parameter that carries a register's own name is that register
+            continue
         return None, 'parameter %s is outside the vocabulary' % pname
+    for (off, pname) in parts:
+        if (off & ~3) not in [o for (o, _n) in words]:
+            words.append((off & ~3, '(%s)' % ' | '.join('((uint32_t)%s << %d)' % (n, 8 * (o & 3))
+                                                        for (o, n) in parts if o & ~3 == off & ~3)))
     if len(words) > MAX_WORDS:
         return None, '%d stack words exceeds the vendor helper limit' % len(words)
     offs = [o for (o, _n) in words]
@@ -756,6 +772,19 @@ def stub_for(entry, want_name=None, force=False):
     # more words than the callee pops is safe because the helper lays the frame and the target's own `ret N` pops
     # it. The reverse is not: if the callee pops MORE than we can hand it, some word is missing and the call would
     # silently read garbage, so that shape stays unstubbed.
+    if WHO:
+        # A word the original never reads is missing from our signature. It is on the stack all the same: the words
+        # after it keep their place and the callee pops it. What lies there is nobody's business (PNX_UNREAD is equal
+        # to anything when the two sides' argument words are compared).
+        _have = [o for (o, _n) in words]
+        _gap = [o for o in range(4, max([cleanup] + _have) + 4, 4) if o not in _have and o <= max([cleanup] + _have)]
+        if _gap:
+            _lt = re.sub(r'/\*.*?\*/', '', lifted_text(entry) or '', flags=re.S)
+            for o in _gap:
+                if re.search(r'\bsp0\s*\+\s*0x%xu?\s*\)' % o, _lt, re.I):
+                    return None, 'original reads the word at +0x%x which our callee does not take' % o
+            if max([cleanup] + _have) // 4 <= MAX_WORDS:
+                words = sorted(words + [(o, 'PNX_UNREAD') for o in _gap])
     if cleanup > 4 * len(words):
         return None, 'callee pops %d but only %d word(s) are available' % (cleanup, len(words))
     if self_name:
@@ -763,7 +792,7 @@ def stub_for(entry, want_name=None, force=False):
     else:
         helper = 'cow_stdcall' if cleanup else 'cow_cdecl'
     # the callee reads ecx: from `self` for a thiscall, from g->ecx otherwise (which we set above)
-    lines = []
+    lines = ['#undef PNX_UNREAD', '#define PNX_UNREAD 0xDEADA26Eu'] if any(n == 'PNX_UNREAD' for (_o, n) in words) else []
     prot = ', '.join('%s %s' % (c, n) for (c, n) in params) or 'void'
     retctype = 'unsigned __int64' if ret == 'u64' else 'uint32_t' if ret != 'void' else 'void'
     typed_ret = return_type(idx.get('h')) if ret != 'void' else None

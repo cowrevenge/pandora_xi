@@ -17,9 +17,9 @@ uint32_t FaqWndMainW_scroll_by(struct o_102180b0_0 *self, uint32_t arg1, uintptr
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    t1 = self->f_5c;
-    t2 = self->f_50;
-    self->f_50 = (uint16_t)((uint16_t)(arg1 + (((uint32_t)in_edx & 0xffff0000u) | t2)));
+    t1 = self->a_0[0].f_5c_2;
+    t2 = self->a_0[0].f_50_2;
+    self->a_0[0].f_50_2 = (uint16_t)((uint16_t)(arg1 + (((uint32_t)in_edx & 0xffff0000u) | t2)));
     if (((int32_t)arg2) <= ((int32_t)t1))
     {
         edx = arg1 + (((uint32_t)in_edx & 0xffff0000u) | t2);
@@ -33,11 +33,11 @@ uint32_t FaqWndMainW_scroll_by(struct o_102180b0_0 *self, uint32_t arg1, uintptr
     {
         goto L_102180e8;
     }
-    self->f_50 = (uint16_t)((uint16_t)(eax - (uint32_t)arg2));
+    self->a_0[0].f_50_2 = (uint16_t)((uint16_t)(eax - (uint32_t)arg2));
 L_102180f3:;
-    if (edi != ((uint32_t)((int16_t)self->f_50)))
+    if (edi != ((uint32_t)((int16_t)self->a_0[0].f_50_2)))
     {
-        eax = (uint32_t)((int16_t)self->f_50);
+        eax = (uint32_t)((int16_t)self->a_0[0].f_50_2);
         (XI_AT(-4) CTkMouse_fn_10037b30((void *)self, reg_edx, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &reg_ecx, &reg_edx));
     }
     return reg_eax;
@@ -47,7 +47,7 @@ L_102180e8:;
         goto L_102180f3;
     }
 L_102180ed:;
-    self->f_50 = (uint16_t)0u;
+    self->a_0[0].f_50_2 = (uint16_t)0u;
     goto L_102180f3;
     return 0u;
 }

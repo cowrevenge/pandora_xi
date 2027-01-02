@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007a6c0 */
 #define XI_TYPED
 #include "cmd_targetopp_1007a6c0.h"
+#include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
 #include "CXiActor_FindNearestToTarget_Mode0_10083ec0.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
 
-/* not converted yet: CTkInputCtrl_SetTarget_P10CTkXiActorc */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_SetTarget_P10CTkXiActorc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(CTkInputCtrl_SetTarget_P10CTkXiActorc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define CTkInputCtrl_SetTarget_P10CTkXiActorc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(CTkInputCtrl_SetTarget_P10CTkXiActorc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_SetTarget_P10CTkXiActorc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_SetTarget_P10CTkXiActorc(sp, ...) (CTkInputCtrl_SetTarget_P10CTkXiActorc)(__VA_ARGS__)
-#endif
 uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -61,7 +50,7 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
             edx = t5;
             if (((struct o_1007a600_v12 *)eax) != 0)
             {
-                ((uint32_t)CTkInputCtrl_SetTarget_P10CTkXiActorc(-16, ecx, (uintptr_t)((struct o_1007a600_v12 *)eax), 1u, 0u, 0u, 0u, edx, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                (XI_AT(-16) CTkInputCtrl_SetTarget_P10CTkXiActorc((struct o_10157b40_0 *)ecx, (uintptr_t)((struct o_1007a600_v12 *)eax), 1u, 0u, 0u, 0u, edx, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t6 = (*out_edx);
                 edx = t6;
             }
@@ -71,8 +60,6 @@ uint32_t cmd_targetopp(void *self, uint32_t arg3, uintptr_t in_eax, uintptr_t in
     return arg3;
     return (uint32_t)eax;
 }
-
-#undef CTkInputCtrl_SetTarget_P10CTkXiActorc
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmd_targetopp(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) cmd_targetopp((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

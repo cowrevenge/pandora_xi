@@ -7,7 +7,7 @@
 #include "ntGameInit_main_work_return_true_helper_100f02a0.h"
 #include "ntGameTimeGet_101039e0.h"
 
-uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
@@ -25,7 +25,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     uintptr_t t16;
     uint32_t t17;
     uint32_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -36,7 +36,7 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     t2 = (XI_AT(-12) ntGameInit_main_work_inner_step(in_df, in_edx, in_esi, out_eax, out_ecx, out_edx));
-    t3 = (*out_ecx);
+    t3 = (uint32_t)(*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) != 1u)
     {
@@ -54,13 +54,13 @@ uint32_t ntGameInit_main_work(void *self, struct o_101033c0_1 *arg1, uint32_t in
         arg1->f_28 = t5;
     }
     t6 = arg1->f_d0;
-    t7 = (uintptr_t)(&g_104e0af0->f_140);
+    t7 = g_104e0af0 + 0x140u;
     t8 = ((uint32_t)((uintptr_t)(&arg1->p_80) & 0xffff0000u)) | arg1->f_1e;
     t9 = arg1->f_28;
     t10 = arg1->f_c;
     *out_ecx = t10;
     *out_edx = t8;
-    t11 = (XI_AT(-36) gcMainWorkInit(0u, t7, (uintptr_t)(&arg1->p_30), (uintptr_t)(&arg1->p_80), t6, t10, t9, t8, in_df, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = (XI_AT(-36) gcMainWorkInit(0u, t7, (uintptr_t)(&arg1->p_30), (uintptr_t)(&arg1->p_80), t6, t10, t9, t8, in_df, t9, in_ebp, in_ebx, in_edi, (*out_edx), (uint32_t)in_esi, in_edi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (((uint8_t)t11) != 1u)
@@ -89,10 +89,10 @@ L_10103425:;
 L_10103429:;
     *out_eax = (uint32_t)eax;
     t17 = ((XI_AT(-8) ntGameTimeGet(out_eax, out_ecx, out_edx)), (uint32_t)(*out_eax));
-    g_104e0af0->f_79c = t17;
+    ((struct o_100f9cc0_t3 *)g_104e0af0)->f_79c = t17;
     return (t17 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntGameInit_main_work(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) ntGameInit_main_work((void *)(uintptr_t)(a0), (struct o_101033c0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define ntGameInit_main_work(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) ntGameInit_main_work((void *)(uintptr_t)(a0), (struct o_101033c0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

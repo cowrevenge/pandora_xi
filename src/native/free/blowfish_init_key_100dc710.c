@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dc710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dc710 */
+#define XI_TYPED
 #include "blowfish_init_key_100dc710.h"
 
-uint32_t blowfish_init_key(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t arg_0x10)
+uint32_t blowfish_init_key(uintptr_t arg_0x4, uintptr_t arg_0xc, uint32_t arg_0x10)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_4;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uint32_t *t13;
     uint32_t t14;
     uint32_t t15;
     uint32_t t16;
@@ -27,52 +27,57 @@ uint32_t blowfish_init_key(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    eax = 0x10360388u;
+    eax = (uintptr_t)(&g_10360388);
     ecx = arg_0x4;
     edx = arg_0x4 + 0x48u;
-L_100dc721: ;
+L_100dc721:;
     esi = 0x100u;
-L_100dc726: ;
-    xi_st32(XI_PTR(unsigned char *, edx), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax))));
-    if (esi != 1u)
+L_100dc726:;
+    *((uint32_t *)edx) = *((uint32_t *)eax);
+    if (((uint32_t)esi) != 1u)
     {
-        eax = eax + 4u;
-        edx = edx + 4u;
-        esi = esi - 1u;
+        eax = (uintptr_t)(((uint32_t *)eax) + (1));
+        edx = (uintptr_t)(((uint32_t *)edx) + (1));
+        esi = ((uint32_t)esi) - 1u;
         goto L_100dc726;
     }
-    eax = eax + 4u;
-    edx = edx + 4u;
-    if ((int32_t)eax < (int32_t)0x10361388u) goto L_100dc721;
+    eax = (uintptr_t)(((uint32_t *)eax) + (1));
+    edx = (uintptr_t)(((uint32_t *)edx) + (1));
+    if (eax < (uintptr_t)(&g_10361388))
+    {
+        goto L_100dc721;
+    }
     eax = 0u;
     ebx = arg_0x10;
     esi = ecx;
-    edi = 0x10360340u - ecx;
+    edi = (uint32_t)((uintptr_t)(&g_10360340) - ecx);
     loc_4 = 0x12u;
-L_100dc751: ;
+L_100dc751:;
     arg_0x4 = 4u;
     edx = 0u;
-L_100dc75b: ;
-    if ((int32_t)(eax + 1u) < (int32_t)ebx)
+L_100dc75b:;
+    if (((int32_t)((uint32_t)eax + 1u)) < ((int32_t)ebx))
     {
-        edx = edx << 8u | (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + arg_0xc));
-        eax = eax + 1u;
+        edx = (((uint32_t)edx) << 8u) | ((uint32_t)((int8_t)(*(uint8_t *)(eax + arg_0xc))));
+        eax = (uint32_t)eax + 1u;
     }
     else
     {
-        edx = edx << 8u | (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax + arg_0xc));
+        edx = (((uint32_t)edx) << 8u) | ((uint32_t)((int8_t)(*(uint8_t *)(eax + arg_0xc))));
         eax = 0u;
     }
-    t1 = arg_0x4 - 1u;
-    t2 = arg_0x4;
+    t1 = ((uint32_t)arg_0x4) - 1u;
+    t2 = (uint32_t)arg_0x4;
     arg_0x4 = t1;
-    if (t2 != 1u) goto L_100dc75b;
-    t3 = xi_ld32(XI_PTR(unsigned char *, edi + esi)) ^ edx;
-    xi_st32(XI_PTR(unsigned char *, esi), (uint32_t)(t3));
+    if (t2 != 1u)
+    {
+        goto L_100dc75b;
+    }
+    t3 = (*(uint32_t *)&(*(uint8_t *)((unsigned char *)((uint32_t *)esi) + ((int32_t)((uint32_t)edi))))) ^ ((uint32_t)edx);
+    *((uint32_t *)esi) = t3;
     if (loc_4 != 1u)
     {
-        esi = esi + 4u;
+        esi = (uintptr_t)(((uint32_t *)esi) + (1));
         loc_4 = loc_4 - 1u;
         goto L_100dc751;
     }
@@ -80,73 +85,79 @@ L_100dc75b: ;
     arg_0x4 = 0u;
     eax = 0u;
     edx = 0u;
-L_100dc798: ;
+L_100dc798:;
     esi = 0u;
-L_100dc79a: ;
-    t4 = eax ^ xi_ld32(XI_PTR(unsigned char *, ecx + esi * 4u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)t4 * 4u + 0x48u)) + xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)(t4 >> 0x10u) * 4u + 0x848u)) + ((xi_ld32(XI_PTR(unsigned char *, ecx + (t4 >> 0x18u) * 4u + 0xc48u)) & 1u) ^ 0x20u) + ((xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)(t4 >> 8u) * 4u + 0x448u)) & 1u) ^ 0x20u);
-    if ((int32_t)(esi + 1u) < 16)
+L_100dc79a:;
+    t4 = ((uint32_t)eax) ^ ((struct o_100dc710_1 *)ecx)->a_0[(int32_t)((uint32_t)esi)];
+    t5 = ((((struct o_100dc710_1 *)ecx)->a_48[(uint8_t)t4] + ((struct o_100dc710_1 *)ecx)->a_848[(uint8_t)(t4 >> 0x10u)]) + ((((struct o_100dc710_1 *)ecx)->a_c48[(int32_t)(t4 >> 0x18u)] & 1u) ^ 0x20u)) + ((((struct o_100dc710_1 *)ecx)->a_448[(uint8_t)(t4 >> 8u)] & 1u) ^ 0x20u);
+    if (((int32_t)(((uint32_t)esi) + 1u)) < 16)
     {
-        eax = t5 ^ edx;
+        eax = t5 ^ ((uint32_t)edx);
         edx = t4;
-        esi = esi + 1u;
+        esi = ((uint32_t)esi) + 1u;
         goto L_100dc79a;
     }
-    eax = t5 ^ edx;
+    eax = t5 ^ ((uint32_t)edx);
     edx = t4;
-    t6 = edx ^ xi_ld32(XI_PTR(unsigned char *, ecx + 0x44u));
-    t7 = xi_ld32(XI_PTR(unsigned char *, ecx + 0x40u));
-    t8 = arg_0x4;
-    xi_st32(XI_PTR(unsigned char *, ecx + t8 * 4u), (uint32_t)(t6));
-    xi_st32(XI_PTR(unsigned char *, ecx + t8 * 4u + 4u), (uint32_t)(t7 ^ eax));
+    t6 = ((uint32_t)edx) ^ ((struct o_100dc710_1 *)ecx)->f_44_4;
+    t7 = ((struct o_100dc710_1 *)ecx)->f_40_4;
+    t8 = (uint32_t)arg_0x4;
+    ((struct o_100dc710_1 *)ecx)->a_0[(int32_t)t8] = t6;
+    ((struct o_100dc710_1 *)ecx)->a_4_4[(int32_t)t8] = (uint32_t)(t7 ^ ((uint32_t)eax));
     arg_0x4 = t8 + 2u;
-    if ((int32_t)(t8 + 2u) < 18)
+    if (((int32_t)(t8 + 2u)) < 18)
     {
-        edx = t7 ^ eax;
+        edx = t7 ^ ((uint32_t)eax);
         eax = t6;
         goto L_100dc798;
     }
-    edx = t7 ^ eax;
+    edx = t7 ^ ((uint32_t)eax);
     eax = t6;
     arg_0xc = 4u;
     esi = ecx + 0x4cu;
-L_100dc828: ;
-    arg_0x4 = esi;
+L_100dc828:;
+    arg_0x4 = (uintptr_t)((void *)esi);
     arg_0x10 = 0x80u;
-L_100dc834: ;
+L_100dc834:;
     esi = 0u;
-L_100dc836: ;
-    t9 = eax ^ xi_ld32(XI_PTR(unsigned char *, ecx + esi * 4u));
-    t10 = xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)t9 * 4u + 0x48u)) + xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)(t9 >> 0x10u) * 4u + 0x848u)) + ((xi_ld32(XI_PTR(unsigned char *, ecx + (t9 >> 0x18u) * 4u + 0xc48u)) & 1u) ^ 0x20u) + ((xi_ld32(XI_PTR(unsigned char *, ecx + (uint8_t)(t9 >> 8u) * 4u + 0x448u)) & 1u) ^ 0x20u);
-    if ((int32_t)(esi + 1u) < 16)
+L_100dc836:;
+    t9 = ((uint32_t)eax) ^ ((struct o_100dc710_1 *)ecx)->a_0[(int32_t)((uint32_t)esi)];
+    t10 = ((((struct o_100dc710_1 *)ecx)->a_48[(uint8_t)t9] + ((struct o_100dc710_1 *)ecx)->a_848[(uint8_t)(t9 >> 0x10u)]) + ((((struct o_100dc710_1 *)ecx)->a_c48[(int32_t)(t9 >> 0x18u)] & 1u) ^ 0x20u)) + ((((struct o_100dc710_1 *)ecx)->a_448[(uint8_t)(t9 >> 8u)] & 1u) ^ 0x20u);
+    if (((int32_t)(((uint32_t)esi) + 1u)) < 16)
     {
-        eax = t10 ^ edx;
+        eax = t10 ^ ((uint32_t)edx);
         edx = t9;
-        esi = esi + 1u;
+        esi = ((uint32_t)esi) + 1u;
         goto L_100dc836;
     }
-    eax = t10 ^ edx;
+    eax = t10 ^ ((uint32_t)edx);
     edx = t9;
-    t11 = edx ^ xi_ld32(XI_PTR(unsigned char *, ecx + 0x44u));
-    t12 = xi_ld32(XI_PTR(unsigned char *, ecx + 0x40u));
-    t13 = arg_0x4;
+    t11 = ((uint32_t)edx) ^ ((struct o_100dc710_1 *)ecx)->f_44_4;
+    t12 = ((struct o_100dc710_1 *)ecx)->f_40_4;
+    t13 = ((uint32_t *)arg_0x4);
     t14 = arg_0x10;
-    xi_st32(XI_PTR(unsigned char *, t13 - 4u), (uint32_t)(t11));
-    xi_st32(XI_PTR(unsigned char *, t13), (uint32_t)(t12 ^ eax));
-    arg_0x4 = t13 + 8u;
+    t13[-1] = t11;
+    *t13 = (uint32_t)(t12 ^ ((uint32_t)eax));
+    arg_0x4 = (uintptr_t)(t13 + (2));
     arg_0x10 = t14 - 1u;
     if (t14 != 1u)
     {
-        edx = t12 ^ eax;
+        edx = t12 ^ ((uint32_t)eax);
         eax = t11;
         goto L_100dc834;
     }
-    edx = t12 ^ eax;
+    edx = t12 ^ ((uint32_t)eax);
     eax = t11;
-    esi = t13 + 8u;
-    t15 = arg_0xc - 1u;
-    t16 = arg_0xc;
+    esi = (uintptr_t)(t13 + (2));
+    t15 = ((uint32_t)arg_0xc) - 1u;
+    t16 = (uint32_t)arg_0xc;
     arg_0xc = t15;
-    if (t16 != 1u) goto L_100dc828;
-    return eax & 0xffffff00u;
+    if (t16 != 1u)
+    {
+        goto L_100dc828;
+    }
+    return ((uint32_t)eax) & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define blowfish_init_key(a0, a1, a2, a3) blowfish_init_key((uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3))

@@ -3,7 +3,7 @@
 #include "Time_FromHours_1018bf50.h"
 #include "Time_Normalize_1018bc40.h"
 
-uintptr_t Time_FromHours(struct o_10037b30_v12 *self, uintptr_t arg1)
+uintptr_t Time_FromHours(uintptr_t *self, uintptr_t arg1)
 {
     uintptr_t reg_eax = 0u;
     uint32_t reg_edi = 0u;
@@ -18,13 +18,13 @@ uintptr_t Time_FromHours(struct o_10037b30_v12 *self, uintptr_t arg1)
     uint32_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    q1 = (int64_t)cow_muls(0x679024d1u, (uint32_t)self->f_0);
+    q1 = (int64_t)cow_muls(0x679024d1u, (uint32_t)(*self));
     t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 0x15u);
-    t3 = xi_divs((uint32_t)self->f_0, 0x34bc0u);
-    t4 = xi_mods((uint32_t)self->f_0, 0x34bc0u);
+    t3 = xi_divs((uint32_t)(*self), 0x34bc0u);
+    t4 = xi_mods((uint32_t)(*self), 0x34bc0u);
     t5 = ((((uint32_t)arg1 * 0x34bc0u) + (t2 * 0x4f1a00u)) + t4) + ((t2 >> 0x1fu) * 0x4f1a00u);
     reg_eax = t3;
-    t6 = Time_Normalize((struct o_10037ef0_v12 *)self, t5, reg_eax, reg_edx, &reg_edx);
+    t6 = Time_Normalize((struct o_10005a40_v6732 *)self, t5, reg_eax, reg_edx, &reg_edx);
     eax = t6;
     reg_esi = in_esi;
     reg_edi = in_edi;
@@ -32,4 +32,4 @@ uintptr_t Time_FromHours(struct o_10037b30_v12 *self, uintptr_t arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Time_FromHours(a0, a1, a2) ((uint32_t)(uintptr_t)Time_FromHours((struct o_10037b30_v12 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define Time_FromHours(a0, a1, a2) ((uint32_t)(uintptr_t)Time_FromHours((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

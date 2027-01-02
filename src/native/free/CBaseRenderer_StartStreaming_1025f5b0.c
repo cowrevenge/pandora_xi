@@ -2,24 +2,24 @@
 #define XI_TYPED
 #include "CBaseRenderer_StartStreaming_1025f5b0.h"
 
-uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_1c;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
@@ -52,7 +52,7 @@ uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint3
     {
         case 1:
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10178610_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1022c070_16 *)(*out_edx));
             self = machine_esi;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
@@ -62,23 +62,23 @@ uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint3
         case 2:
             eax = (*out_eax);
             self = (*out_ecx);
-            edx = (uintptr_t)((struct o_10178610_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1022c070_16 *)(*out_edx));
             goto E_1025f60b;
         case 3:
             eax = (*out_eax);
             self = (*out_ecx);
-            edx = (uintptr_t)((struct o_10178610_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1022c070_16 *)(*out_edx));
             goto E_1025f62a;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10178610_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1022c070_16 *)(*out_edx));
             self = machine_esi;
             goto E_1025f632;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10178610_9 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1022c070_16 *)(*out_edx));
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             self = machine_edi - 0x94u;
@@ -91,11 +91,11 @@ uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint3
     l_c.f_0 = in_fs_base->f_0;
     t1 = in_fs_base->f_0;
     in_fs_base->f_0 = (uintptr_t)(&l_c);
-    l_10 = self;
+    l_10.f_0 = self;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
-    l_1c = self + 0x94u;
-    l_10 = self + 0x94u;
+    l_1c.f_0 = self + 0x94u;
+    l_10.f_0 = self + 0x94u;
     *out_edx = in_edx;
     XI_CALL_AT(-24, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
     t2 = (uint32_t)(*out_edx);
@@ -112,7 +112,7 @@ uintptr_t CBaseRenderer_StartStreaming(uint32_t pnx_entry, uintptr_t self, uint3
     ecx = ((struct o_1025f5b0_1 *)self)->f_64;
     edx = t2;
 E_1025f5ef:;
-    l_1c = 1u;
+    l_1c.f_0 = 1u;
     ((struct o_1025f5b0_1 *)self)->f_64 = 1u;
     *out_edx = edx;
     XI_CALL_AT(-24, (uintptr_t)g_1032940c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
@@ -132,7 +132,7 @@ E_1025f60b:;
     t4 = XI_CALL_AT(-24, (uintptr_t)((struct o_1005f820_v110 *)edx)->f_60, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    l_1c = self + 0x94u;
+    l_1c.f_0 = self + 0x94u;
     *out_edx = t6;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
     t7 = (*out_edx);
@@ -146,10 +146,10 @@ E_1025f60b:;
     return t4;
 L_1025f62a:;
 E_1025f62a:;
-    l_1c = eax;
+    l_1c.f_0 = eax;
     *out_eax = eax;
-    *out_edx = (uintptr_t)((struct o_10055780_v108 *)edx);
-    t11 = XI_CALL_AT(-24, (uintptr_t)((struct o_10055780_v108 *)edx)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)eax);
+    *out_edx = (uintptr_t)((struct o_1002dc10_v2434 *)edx);
+    t11 = XI_CALL_AT(-24, (uintptr_t)((struct o_1002dc10_v2434 *)edx)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)eax);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t11 != 0)
@@ -166,7 +166,7 @@ E_1025f62a:;
         edx = t13;
     E_1025f632:;
         t14 = ((struct o_1025f5b0_1 *)self)->f_54;
-        l_1c = t14;
+        l_1c.f_0 = t14;
         *out_eax = t14;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -181,7 +181,7 @@ E_1025f62a:;
     }
 L_1025f63c:;
 E_1025f63c:;
-    l_1c = self + 0x94u;
+    l_1c.f_0 = self + 0x94u;
     *out_edx = edx;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0x94u));
     t18 = (*out_edx);
@@ -204,4 +204,4 @@ E_1025f63c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_StartStreaming(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_StartStreaming(((a0) == 0x1025f5efu ? 1u : (a0) == 0x1025f60bu ? 2u : (a0) == 0x1025f62au ? 3u : (a0) == 0x1025f632u ? 4u : (a0) == 0x1025f63cu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10010020_4 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define CBaseRenderer_StartStreaming(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) CBaseRenderer_StartStreaming(((a0) == 0x1025f5efu ? 1u : (a0) == 0x1025f60bu ? 2u : (a0) == 0x1025f62au ? 3u : (a0) == 0x1025f632u ? 4u : (a0) == 0x1025f63cu ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (struct o_10005a40_v6732 *)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

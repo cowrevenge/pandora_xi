@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10127280 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "CTkMsgWinData_fn_10127280_10127280.h"
 
@@ -19,7 +20,7 @@ uintptr_t CTkMsgWinData_fn_10127280(struct o_10127280_0 *self, uintptr_t in_df, 
     {
         esi = 0u;
     }
-    t1 = &self->a_20[(int32_t)((uint32_t)esi)];
+    t1 = (struct o_10127280_v4 *)(((unsigned char *)self + XI_BY(0x20, 0x34) + ((int32_t)((uint32_t)esi)) * XI_BY(2048, 2120)));
     if ((uint32_t)((int16_t)((uintptr_t)self->f_16)) != esi)
     {
         eax = esi;
@@ -45,11 +46,11 @@ uintptr_t CTkMsgWinData_fn_10127280(struct o_10127280_0 *self, uintptr_t in_df, 
             {
                 eax = 0u;
             }
-            if (((struct o_10127280_v4 *)edi)->f_c == self->a_20[(int32_t)((uint32_t)eax)].f_c)
+            if (((struct o_10127280_v4 *)edi)->f_c == (*(void **)((unsigned char *)self + XI_BY(0x2c, 0x40) + ((int32_t)((uint32_t)eax)) * XI_BY(2048, 2120))))
             {
                 goto L_101272b6;
             }
-            ecx = (uintptr_t)(&self->a_20[(int32_t)((uint32_t)eax)]);
+            ecx = (uintptr_t)(((unsigned char *)self + XI_BY(0x20, 0x34) + ((int32_t)((uint32_t)eax)) * XI_BY(2048, 2120)));
         L_101272d6:;
             self->f_16 = (uint16_t)((uint16_t)eax);
             t2 = ((struct o_10127280_v14 *)ecx)->f_c;
@@ -69,7 +70,7 @@ uintptr_t CTkMsgWinData_fn_10127280(struct o_10127280_0 *self, uintptr_t in_df, 
         self->f_16 = (uint16_t)((uint16_t)esi);
     }
     self->f_1a = (uint16_t)((uint16_t)(((uint32_t)eax) + 1u));
-    edi = (uintptr_t)(&self->a_20[(int32_t)((uint32_t)((int16_t)esi))]);
+    edi = (uintptr_t)(((unsigned char *)self + XI_BY(0x20, 0x34) + ((int32_t)((uint32_t)((int16_t)esi))) * XI_BY(2048, 2120)));
     eax = 0u;
     ecx = 0x200u;
     while ((uint32_t)ecx)
@@ -79,7 +80,7 @@ uintptr_t CTkMsgWinData_fn_10127280(struct o_10127280_0 *self, uintptr_t in_df, 
         ecx--;
     }
     *out_edx = (uintptr_t)self;
-    return (uintptr_t)(&self->a_20[(int32_t)((uint32_t)((int16_t)((uintptr_t)self->f_14)))]);
+    return (uintptr_t)(((unsigned char *)self + XI_BY(0x20, 0x34) + ((int32_t)((uint32_t)((int16_t)((uintptr_t)self->f_14)))) * XI_BY(2048, 2120)));
     return eax;
 }
 

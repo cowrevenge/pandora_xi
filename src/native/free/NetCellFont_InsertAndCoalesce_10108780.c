@@ -1,168 +1,174 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10108780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10108780 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "NetCellFont_InsertAndCoalesce_10108780.h"
 #include "NetCellFont_LinkAfter_10108e80.h"
 #include "NetCellFont_LinkBefore_10108f40.h"
 #include "NetCellFont_UnlinkBlock_10108d80.h"
 
-uint32_t NetCellFont_InsertAndCoalesce(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t NetCellFont_InsertAndCoalesce(struct o_10108780_0 *self, struct o_10108700_2 *arg1, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-
-    if (xi_ld16(XI_PTR(unsigned char *, arg1 + 8u)) == 0u)
+    if (arg1->f_8 == 0u)
     {
         ebp = 0u;
     }
     else
     {
-        ebp = (in_ebp & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 8u));
-        ebp = (uint32_t)(uintptr_t)(self) + (uint16_t)ebp;
+        ebp = (in_ebp & 0xffff0000u) | arg1->f_8;
+        ebp = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)ebp)) * XI_BY(1, 5)));
     }
-    if (xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau)) == 0u)
+    if (arg1->f_a == 0u)
     {
         eax = in_eax;
         goto L_101087ef;
     }
-    ebx = (in_ebx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau));
-    if ((uint32_t)(uintptr_t)(self) + (uint16_t)ebx == 0u)
+    ebx = ((uint32_t)in_ebx & 0xffff0000u) | arg1->f_a;
+    if (((uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)ebx)) * XI_BY(1, 5)))) == 0)
     {
         eax = in_eax;
         goto L_101087ef;
     }
-    ebx = (uint32_t)(uintptr_t)(self) + (uint16_t)ebx;
-    if (xi_ld16(XI_PTR(unsigned char *, ebx + 6u)) >= xi_ld16(XI_PTR(unsigned char *, arg1 + 6u)))
+    ebx = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)ebx)) * XI_BY(1, 5)));
+    if (((struct o_10108780_v11 *)ebx)->f_6 >= arg1->f_6)
     {
-        eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx + 6u));
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((struct o_10108780_v11 *)ebx)->f_6;
         goto L_101087ef;
     }
-    eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx + 6u));
+    eax = ((uint32_t)in_eax & 0xffff0000u) | ((struct o_10108780_v11 *)ebx)->f_6;
     edx = in_edx;
-L_101087be: ;
+L_101087be:;
     *out_edx = edx;
-    t1 = NetCellFont_UnlinkBlock(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, eax, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx);
+    t1 = NetCellFont_UnlinkBlock((struct o_10108d80_0 *)self, (struct o_10108d80_1 *)arg1, eax, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = NetCellFont_LinkAfter(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, ebx, t1, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx);
+    t3 = (uint32_t)NetCellFont_LinkAfter((struct o_10108e80_0 *)self, arg1, (uintptr_t)((struct o_10017520_4 *)ebx), t1, &pnx_callee_eax, out_ecx, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    if (xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau)) == 0u)
+    if (arg1->f_a == 0u)
     {
-        eax = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau));
+        eax = (t3 & 0xffff0000u) | arg1->f_a;
         ecx = t4;
         edx = t5;
         goto L_10108843;
     }
-    eax = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau));
+    eax = (t3 & 0xffff0000u) | arg1->f_a;
     ecx = t4;
     edx = t5;
-    t6 = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
-    if ((uint32_t)(uintptr_t)(self) + (uint16_t)eax == 0u)
+    t6 = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
+    if (((uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)))) == 0)
     {
         eax = t6;
         goto L_10108843;
     }
     eax = t6;
     ebx = t6;
-    if (xi_ld16(XI_PTR(unsigned char *, ebx + 6u)) < xi_ld16(XI_PTR(unsigned char *, arg1 + 6u))) goto L_101087be;
-    ecx = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebx + 6u));
-L_10108843: ;
-    if (xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau)) == 0u)
+    if (((struct o_10108780_v11 *)ebx)->f_6 < arg1->f_6)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau));
+        goto L_101087be;
+    }
+    ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10108780_v11 *)ebx)->f_6;
+L_10108843:;
+    if (arg1->f_a == 0u)
+    {
+        eax = ((uint32_t)eax & 0xffff0000u) | arg1->f_a;
         goto L_10108857;
     }
-    eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 0xau));
-    if ((uint32_t)(uintptr_t)(self) + (uint16_t)eax != 0u)
+    eax = ((uint32_t)eax & 0xffff0000u) | arg1->f_a;
+    if (((uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)))) != 0)
     {
-        eax = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
+        eax = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
         goto L_1010885f;
     }
-    eax = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
-L_10108857: ;
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1 + 6u))));
-L_1010885f: ;
+    eax = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
+L_10108857:;
+    self->f_8 = (uint16_t)arg1->f_6;
+L_1010885f:;
     *out_edx = edx;
     return eax;
-L_101087ef: ;
-    if (ebp == 0u)
+L_101087ef:;
+    if (((struct o_10103fa0_0 *)ebp) == 0)
     {
-        ecx = (uint32_t)(uintptr_t)(self);
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        if (xi_ld16(XI_PTR(unsigned char *, ebp + 6u)) <= xi_ld16(XI_PTR(unsigned char *, arg1 + 6u)))
+        if (((struct o_10103fa0_0 *)ebp)->f_6 <= arg1->f_6)
         {
-            ecx = (uint32_t)(uintptr_t)(self);
-            edx = (in_edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 6u));
+            ecx = (uintptr_t)self;
+            edx = ((uint32_t)in_edx & 0xffff0000u) | ((struct o_10103fa0_0 *)ebp)->f_6;
             goto L_10108843;
         }
-        edx = (in_edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 6u));
-L_101087fd: ;
-        if (xi_ld16(XI_PTR(unsigned char *, ebp + 8u)) == 0u)
+        edx = ((uint32_t)in_edx & 0xffff0000u) | ((struct o_10103fa0_0 *)ebp)->f_6;
+    L_101087fd:;
+        if (((struct o_10108780_v69 *)ebp)->f_8 == 0u)
         {
-            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 8u));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10108780_v69 *)ebp)->f_8;
             goto L_10108811;
         }
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 8u));
-        if ((uint32_t)(uintptr_t)(self) + (uint16_t)eax != 0u)
+        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10108780_v69 *)ebp)->f_8;
+        if (((uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)))) != 0)
         {
-            eax = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
+            eax = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
             goto L_10108814;
         }
-        eax = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
-L_10108811: ;
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u), (uint32_t)(arg1));
-L_10108814: ;
+        eax = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
+    L_10108811:;
+        self->f_10 = (uintptr_t)arg1;
+    L_10108814:;
         *out_edx = edx;
-        t7 = NetCellFont_UnlinkBlock(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, eax, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx);
+        t7 = NetCellFont_UnlinkBlock((struct o_10108d80_0 *)self, (struct o_10108d80_1 *)arg1, eax, &pnx_callee_eax, out_ecx, out_edx);
         t8 = (*out_edx);
         *out_edx = t8;
-        t9 = NetCellFont_LinkBefore(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), arg1, ebp, t7, (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx);
+        t9 = (uint32_t)NetCellFont_LinkBefore((struct o_10108e80_0 *)self, arg1, (uintptr_t)((struct o_10108780_v69 *)ebp), t7, &pnx_callee_eax, out_ecx, out_edx);
         t10 = (*out_ecx);
         t11 = (*out_edx);
-        if (xi_ld16(XI_PTR(unsigned char *, arg1 + 8u)) == 0u)
+        if (arg1->f_8 == 0u)
         {
-            eax = (t9 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 8u));
+            eax = (t9 & 0xffff0000u) | arg1->f_8;
             ecx = t10;
             edx = t11;
             goto L_10108843;
         }
-        eax = (t9 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 + 8u));
+        eax = (t9 & 0xffff0000u) | arg1->f_8;
         ecx = t10;
         edx = t11;
-        t12 = (uint32_t)(uintptr_t)(self) + (uint16_t)eax;
-        if ((uint32_t)(uintptr_t)(self) + (uint16_t)eax == 0u)
+        t12 = (uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)));
+        if (((uintptr_t)(((unsigned char *)self + ((uint16_t)((uint32_t)eax)) * XI_BY(1, 5)))) == 0)
         {
             eax = t12;
             goto L_10108843;
         }
         eax = t12;
         ebp = t12;
-        if (xi_ld16(XI_PTR(unsigned char *, ebp + 6u)) > xi_ld16(XI_PTR(unsigned char *, arg1 + 6u)))
+        if (((struct o_10108780_v11 *)ebp)->f_6 > arg1->f_6)
         {
-            eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 6u));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10108780_v11 *)ebp)->f_6;
             goto L_101087fd;
         }
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp + 6u));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_10108780_v11 *)ebp)->f_6;
     }
     goto L_10108843;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_InsertAndCoalesce(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)NetCellFont_InsertAndCoalesce((struct o_10108780_0 *)(uintptr_t)(a0), (struct o_10108700_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

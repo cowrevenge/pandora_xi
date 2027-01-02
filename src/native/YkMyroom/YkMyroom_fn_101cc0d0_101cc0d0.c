@@ -91,7 +91,7 @@ L_101cc192:;
         {
             *out_ebx = ebx;
             *out_edx = edx;
-            t27 = (XI_AT(-16) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, esi, (uint32_t)esi >> 8, (uint32_t)esi >> 16, &pnx_callee_eax, out_edx));
+            t27 = (XI_AT(-16) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, esi, (uint32_t)esi >> 8, (uint32_t)esi >> 16, &pnx_callee_eax, out_edx));
             t28 = (*out_edx);
             eax = t27;
             edx = t28;

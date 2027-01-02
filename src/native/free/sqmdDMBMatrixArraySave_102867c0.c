@@ -33,33 +33,33 @@ uint32_t sqmdDMBMatrixArraySave(struct o_102867c0_0 *arg1, uintptr_t arg2, uintp
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
-#define a_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (12)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_8;
-    struct o_10001e70_v187 a_c;
-    a_8.f_0_4 = (uint32_t)arg2;
-    a_c.f_0_4 = (uint32_t)arg3;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_8;
+    struct o_10001520_v178 arg_at_c;
+    arg_at_8.f_0_4 = (uint32_t)arg2;
+    arg_at_c.f_0_4 = (uint32_t)arg3;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -188,17 +188,17 @@ L_1028683e:;
     if ((arg1->f_54->a_0[(int32_t)((uint32_t)edi)].f_0_1 & 0x20u) == 0u)
     {
         eax = (uintptr_t)arg1->f_54;
-        l_14.f_0 = (uintptr_t)(&a_8);
-        l_18.f_0 = (uintptr_t)(&a_c);
+        l_14.f_0 = (uintptr_t)(&arg_at_8);
+        l_18.f_0 = (uintptr_t)(&arg_at_c);
         l_1c.f_0 = edi;
         l_20.f_0 = (uintptr_t)arg1;
         *out_eax = eax;
-        *out_ecx = (uintptr_t)(&a_8);
-        *out_edx = (uintptr_t)(&a_c);
+        *out_ecx = (uintptr_t)(&arg_at_8);
+        *out_edx = (uintptr_t)(&arg_at_c);
         {
             pnx_callee_eax = (*out_eax);
             pnx_callee_esi = (*out_esi);
-            t9 = (uint32_t)(sqmdDMBMatrixArraySave_inner_step((struct o_10286900_0 *)arg1, edi, (struct o_100013c0_t3 *)(&a_c), (struct o_100013c0_t3 *)(&a_8), &pnx_callee_eax, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            t9 = (uint32_t)(sqmdDMBMatrixArraySave_inner_step((struct o_10286900_0 *)arg1, edi, (struct o_100013c0_t3 *)(&arg_at_c), (struct o_100013c0_t3 *)(&arg_at_8), &pnx_callee_eax, out_edx, &pnx_callee_esi), pnx_callee_eax);
         }
         t10 = (*out_ecx);
         t11 = (*out_edx);
@@ -341,8 +341,8 @@ L_102868f0:;
 
 #undef sq_debug_printf
 #undef fn_10314d95
-#undef a_8
-#undef a_c
+#undef arg_at_8
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18

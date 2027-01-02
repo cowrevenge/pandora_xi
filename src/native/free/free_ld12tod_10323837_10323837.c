@@ -15,7 +15,7 @@ void free_ld12tod_10323837(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_
     uintptr_t reg_ebx = 0u;
     uintptr_t reg_edi = 0u;
     uintptr_t reg_esi = 0u;
-    (XI_AT(-16) free_ld12cvt_103236cb((struct o_1000da80_t3 *)param_2, (struct o_103236cb_1 *)(&g_103d3778), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, param_1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-16) free_ld12cvt_103236cb((struct o_100033c0_v18 *)param_2, (struct o_103236cb_1 *)(&g_103d3778), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, param_1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

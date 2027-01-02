@@ -5,9 +5,9 @@
 void png_set_packswap(struct o_102c311e_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    if (param_1->f_127 < 8)
+    if (param_1->f_127_1 < 8)
     {
-        param_1->f_72 = (uint8_t)(param_1->f_72 | 1);
+        param_1->f_72_1 = (uint8_t)(param_1->f_72_1 | 1);
     }
     return;
 }

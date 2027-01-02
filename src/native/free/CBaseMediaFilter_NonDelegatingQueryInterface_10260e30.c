@@ -4,20 +4,20 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-uint32_t CBaseMediaFilter_NonDelegatingQueryInterface(struct o_10260e30_0 *arg1, struct o_10004eb0_0 *arg3, uint32_t in_df, uint32_t arg_0x4, struct o_10004eb0_0 *arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CBaseMediaFilter_NonDelegatingQueryInterface(struct o_10260e30_0 *arg1, struct x_XiDateTime *arg3, uint32_t in_df, uint32_t arg_0x4, struct x_XiDateTime *arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
     uint32_t cf;
-    struct o_10004eb0_0 *eax;
+    struct x_XiDateTime *eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10004eb0_0 *t1;
+    struct x_XiDateTime *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -123,8 +123,8 @@ L_10260e75:;
 L_10260ea2:;
     arg_0x8 = eax;
     *out_edx = 0u;
-    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface((struct o_1000be50_v51 **)arg1, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
+    return ((XI_AT(0) CUnknown_NonDelegatingQueryInterface((struct o_1000d400_0 **)arg1, arg_0x8, (struct o_10004ed0_0 *)arg3, &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseMediaFilter_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a3) CBaseMediaFilter_NonDelegatingQueryInterface((struct o_10260e30_0 *)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (a2), (a4), (struct o_10004eb0_0 *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CBaseMediaFilter_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a3) CBaseMediaFilter_NonDelegatingQueryInterface((struct o_10260e30_0 *)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (a4), (struct x_XiDateTime *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

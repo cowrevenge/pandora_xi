@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "dbg_draw_1016c060.h"
 
-uint32_t dbg_draw(struct o_100d59a0_1 *arg1, struct x_KzFQuat *arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t dbg_draw(struct o_1016c060_0 *arg1, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    struct o_10010020_4 l_54;
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
     struct o_100013c0_t3 l_44;
-    float l_40;
+    struct o_10005a40_v6653 l_40;
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
@@ -30,30 +30,30 @@ uint32_t dbg_draw(struct o_100d59a0_1 *arg1, struct x_KzFQuat *arg3, uintptr_t i
     double d2;
     uintptr_t eax;
     uint32_t ebp;
-    uintptr_t ebx;
+    uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uint32_t edx;
     uintptr_t esi;
     uint32_t loc_44;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t20;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t20;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     double x0;
     l_48.f_0 = in_ebx;
     l_4c.f_0 = in_ebp;
@@ -66,35 +66,35 @@ uint32_t dbg_draw(struct o_100d59a0_1 *arg1, struct x_KzFQuat *arg3, uintptr_t i
     esi = (uintptr_t)(&l_40);
     loc_44 = t1;
 L_1016c087:;
-    ebx = ((uint32_t)ebx) + (uint32_t)esi;
+    ebx = ebx + (uint32_t)esi;
     ebp = 4u;
-    edi = (uintptr_t)arg3;
+    edi = arg3;
 L_1016c092:;
     d2 = (double)g_103295d8;
-    *(uint32_t *)&(*((float *)esi)) = 0u;
-    eax = (uintptr_t)((struct o_100283c0_v7 *)edi);
-    ecx = (uintptr_t)((struct o_10001e70_v187 *)ebx);
+    *(uint32_t *)&((struct o_1003d220_v269 *)esi)->f_0 = 0u;
+    eax = edi;
+    ecx = ebx;
     edx = 4u;
     x0 = d2;
 L_1016c0a7:;
     if (edx != 1u)
     {
         edx = edx - 1u;
-        x0 = xi_fr(pnx_fcw, x0 + xi_fr(pnx_fcw, ((double)(*((float *)ecx))) * ((double)((struct o_10045800_v30 *)eax)->f_0)));
-        eax = (uintptr_t)((((struct o_10045800_v30 *)eax) + (1)));
-        ecx = (uintptr_t)(((float *)ecx) + (1));
+        x0 = xi_fr(pnx_fcw, x0 + xi_fr(pnx_fcw, ((double)((struct o_1003d220_v269 *)ecx)->f_0) * ((double)((struct o_1016c060_v17 *)eax)->f_0)));
+        eax = (uintptr_t)(&((struct o_1016c060_v17 *)eax)->p_10);
+        ecx = (uintptr_t)(&((struct o_1003d220_v269 *)ecx)->p_4);
         goto L_1016c0a7;
     }
-    x0 = xi_fr(pnx_fcw, x0 + xi_fr(pnx_fcw, ((double)(*((float *)ecx))) * ((double)((struct o_10045800_v30 *)eax)->f_0)));
-    *((float *)esi) = (float)((float)x0);
+    x0 = xi_fr(pnx_fcw, x0 + xi_fr(pnx_fcw, ((double)((struct o_1003d220_v269 *)ecx)->f_0) * ((double)((struct o_1016c060_v17 *)eax)->f_0)));
+    ((struct o_1003d220_v269 *)esi)->f_0 = (float)((float)x0);
     if (ebp != 1u)
     {
         ebp = ebp - 1u;
-        esi = (uintptr_t)(((float *)esi) + (1));
-        edi = (uintptr_t)((((struct o_100283c0_v7 *)edi) + (1)));
+        esi = (uintptr_t)(&((struct o_1003d220_v269 *)esi)->p_4);
+        edi = (uint32_t)edi + 4u;
         goto L_1016c092;
     }
-    esi = (uintptr_t)(((float *)esi) + (1));
+    esi = (uintptr_t)(&((struct o_1003d220_v269 *)esi)->p_4);
     t3 = ((uint32_t)arg_0x8) - 1u;
     t4 = (uint32_t)arg_0x8;
     arg_0x8 = t3;
@@ -118,7 +118,7 @@ L_1016c0a7:;
     t12 = l_20.f_0;
     arg1->f_1c = t11;
     t13 = l_1c.f_0;
-    d14 = (double)l_40;
+    d14 = (double)l_40.f_0;
     arg1->f_20 = t12;
     t15 = l_18.f_0;
     arg1->f_24 = t13;
@@ -142,4 +142,4 @@ L_1016c083:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define dbg_draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) dbg_draw((struct o_100d59a0_1 *)(uintptr_t)(a0), (struct x_KzFQuat *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10))
+#define dbg_draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) dbg_draw((struct o_1016c060_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10))

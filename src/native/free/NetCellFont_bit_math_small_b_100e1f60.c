@@ -1,45 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e1f60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e1f60 */
+#define XI_TYPED
 #include "NetCellFont_bit_math_small_b_100e1f60.h"
 #include "net_global_state_routine_100d8ee0.h"
 
-uint32_t NetCellFont_bit_math_small_b(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t NetCellFont_bit_math_small_b(uintptr_t arg1, struct o_100e1f20_1 *arg2, uintptr_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_eax = in_eax;
-    uint32_t reg_ecx = 0u;
+    uintptr_t reg_ecx = 0u;
     uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
-    if (arg3 == 0u)
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_100d9130_0 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (arg3 == 0)
     {
         eax = arg3;
         edx = in_edx;
         goto L_100e1f97;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3));
-    { pnx_callee_eax = reg_eax; t2 = net_global_state_routine(0u, XI_CAST(unsigned char *, arg2 + 0x20u), t1, arg2 + 0x20u, reg_edi, t1, reg_esi, reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    t1 = *((struct o_100d9130_0 **)arg3);
+    {
+        pnx_callee_eax = reg_eax;
+        t2 = (XI_AT(-16) net_global_state_routine(0u, (void *)(&arg2->p_20), (struct o_100d8ee0_2 *)t1, (struct o_1007fcc0_v751 *)(&arg2->p_20), reg_edi, (uintptr_t)t1, reg_esi, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t3 = (*out_edx);
-    if (t2 != 0u)
+    if (t2 != 0)
     {
         eax = t2;
         edx = t3;
         goto L_100e1f97;
     }
     edx = t3;
-    xi_st16(XI_PTR(unsigned char *, arg1), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1)) + 1u)));
-    xi_st16(XI_PTR(unsigned char *, arg1 + 2u), (uint16_t)(1u));
-    xi_st16(XI_PTR(unsigned char *, arg2 + 0x1eu), (uint16_t)(0u));
+    ((struct o_100224d0_v747 *)arg1)->f_0 = (uint16_t)((uint16_t)(((struct o_100224d0_v747 *)arg1)->f_0 + 1u));
+    ((struct o_100224d0_v747 *)arg1)->f_2 = (uint16_t)1u;
+    arg2->f_1e = (uint16_t)0u;
     *out_edx = edx;
-    return (arg1 & 0xffffff00u) | 1u;
-L_100e1f97: ;
+    return ((uint32_t)arg1 & 0xffffff00u) | 1u;
+L_100e1f97:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_bit_math_small_b(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a7) NetCellFont_bit_math_small_b((uintptr_t)(uintptr_t)(a0), (struct o_100e1f20_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8)))

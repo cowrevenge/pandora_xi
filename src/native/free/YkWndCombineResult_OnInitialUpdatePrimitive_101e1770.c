@@ -3,20 +3,9 @@
 #include "YkWndCombineResult_OnInitialUpdatePrimitive_101e1770.h"
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "CTkItemInfo_Open_1013e3b0.h"
+#include "CTkMenuMng_CTkMenuMng_IsAreaWindow_1015ed10.h"
 #include "TargetMenu_DockWindowLeft_1013e4f0.h"
 
-/* not converted yet: CTkMenuMng_CTkMenuMng_IsAreaWindow */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_CTkMenuMng_IsAreaWindow_1015ed10.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CTkMenuMng_IsAreaWindow(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsAreaWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define CTkMenuMng_CTkMenuMng_IsAreaWindow(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsAreaWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CTkMenuMng_IsAreaWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_CTkMenuMng_IsAreaWindow(sp, ...) (CTkMenuMng_CTkMenuMng_IsAreaWindow)(__VA_ARGS__)
-#endif
 uintptr_t YkWndCombineResult_OnInitialUpdatePrimitive(struct o_101e1770_0 *self, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -47,7 +36,7 @@ uintptr_t YkWndCombineResult_OnInitialUpdatePrimitive(struct o_101e1770_0 *self,
         goto L_101e17f1;
     }
     eax = g_10578204;
-    if (((struct o_100ae3f0_v552 *)eax)->f_8 != 0)
+    if (((struct o_100b9d90_v220 *)eax)->f_8 != 0)
     {
         edx = in_edx;
         goto L_101e17f1;
@@ -65,7 +54,7 @@ uintptr_t YkWndCombineResult_OnInitialUpdatePrimitive(struct o_101e1770_0 *self,
 L_101e1795:;
     *out_ebx = 0u;
     *out_edx = in_edx;
-    t1 = ((uint32_t)CTkMenuMng_CTkMenuMng_IsAreaWindow(-24, (uintptr_t)(&g_10621838), 8u, 0u, 0u, (*out_ebx), reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(XI_AT(-24) CTkMenuMng_CTkMenuMng_IsAreaWindow((void *)(&g_10621838), 8u, 0u, 0u, (*out_ebx), reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) != 0u)
     {
@@ -75,7 +64,7 @@ L_101e1795:;
     }
     eax = t1;
     edx = t2;
-    if (g_106644c0->f_8 != 0)
+    if (g_106644c0->f_8 != 0u)
     {
         goto L_101e17f1;
     }
@@ -104,8 +93,6 @@ L_101e17f1:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkMenuMng_CTkMenuMng_IsAreaWindow
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndCombineResult_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndCombineResult_OnInitialUpdatePrimitive((struct o_101e1770_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

@@ -1,53 +1,36 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dd8a0 */
 #define XI_TYPED
 #include "net_do_MD5Init_100dd8a0.h"
+#include "MD5Final_100ddf60.h"
+#include "MD5Init_100dde90.h"
 #include "MD5Update_100ddec0.h"
 
-/* not converted yet: MD5Init */
-#ifdef XI_JUDGE32
-#include "MD5Init_100dde90.h"
-#define MD5Init(a0) ((uintptr_t)(uint32_t)(MD5Init)((uint32_t *)(uintptr_t)(a0)))
-#else
-extern uintptr_t MD5Init(uintptr_t);
-#endif
-/* not converted yet: MD5Final */
-#ifdef XI_JUDGE32
-#include "MD5Final_100ddf60.h"
-#ifdef XI_STACK
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define MD5Final(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(MD5Final)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t MD5Final(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MD5Final(sp, ...) (MD5Final)(__VA_ARGS__)
-#endif
 uint32_t net_do_MD5Init(uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uint8_t *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_n18095 *)(uintptr_t)(xi_my + (-104)))
+#define l_68 (*(struct o_n22086 *)(uintptr_t)(xi_my + (-104)))
 #define l_10 ((uint8_t *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    struct o_10010020_4 l_78;
-    struct o_10010020_4 l_74;
-    struct o_10010020_4 l_70;
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6732 l_78;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6732 l_70;
     struct o_100013c0_t3 l_6c;
-    struct o_n18095 l_68;
+    struct o_n22086 l_68;
     uint8_t l_10[16];
 #endif
     uintptr_t pnx_callee_edi = 0u;
@@ -70,7 +53,7 @@ L_100dd8ad:;
     return eax & 0xffffff00u;
 L_100dd8b4:;
     l_70.f_0 = (uintptr_t)(&l_68);
-    (MD5Init((uintptr_t)(&l_68)), 0u);
+    (MD5Init((struct o_10022fd0_0 *)(&l_68)), 0u);
     l_74.f_0 = arg4;
     l_78.f_0 = arg3;
     l_7c.f_0 = (uintptr_t)(&l_68);
@@ -84,7 +67,7 @@ L_100dd8b4:;
     t2 = (*out_edx);
     l_8c.f_0 = (uintptr_t)(&l_68);
     *out_edx = t2;
-    (MD5Final(-144, (uintptr_t)(&l_68), 0u, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-144) MD5Final((struct o_100ddf60_0 *)(&l_68), 0u, 0u, &pnx_callee_edi, out_edx, &pnx_callee_esi)), 0u);
     t3 = (*out_edx);
     eax = 0xfu;
     edx = t3;
@@ -109,8 +92,6 @@ L_100dd908:;
     return eax;
 }
 
-#undef MD5Init
-#undef MD5Final
 #undef l_10
 #undef l_68
 #undef l_6c

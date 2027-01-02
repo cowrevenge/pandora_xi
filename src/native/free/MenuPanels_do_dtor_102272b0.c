@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102272b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102272b0 */
+#define XI_TYPED
 #include "MenuPanels_do_dtor_102272b0.h"
 #include "KaListBox_dtor_102270b0.h"
 #include "MenuPanels_do_RotateBytesByBitCount_10227140.h"
@@ -7,32 +7,30 @@
 #include "XiAtelMess_do_FileMngFindFileNumKind1_101c5b30.h"
 #include "XiAtelMess_do_readFile_101c5a70.h"
 
-uint32_t MenuPanels_do_dtor(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t MenuPanels_do_dtor(struct o_102272b0_0 *self, struct o_102272b0_1 *arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    uintptr_t t8;
+    *out_eax = (uintptr_t)arg1->a_0[0].f_0;
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((MenuPanels_do_dtor_inner_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), t1, out_eax), (*out_eax)));
+    t1 = (uintptr_t)arg1->a_0[0].f_0;
+    t2 = (MenuPanels_do_dtor_inner_step((struct o_101c5bb0_0 *)(&self->f_14), t1, out_eax), (*out_eax));
     t3 = (*out_edx);
-    if ((int32_t)t2 >= 0)
+    if (((int32_t)t2) >= 0)
     {
         eax = t2;
         edx = t3;
@@ -41,21 +39,22 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t2;
     edx = t3;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = (KaListBox_dtor(arg1, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    t5 = arg2 * 3u << 0xbu;
-    t6 = (uint32_t)(uintptr_t)(XiAtelMess_do_readFile(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), t5, 0x1800u, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
-    if ((int32_t)t6 >= 0) goto L_102272f6;
+    t4 = (KaListBox_dtor((struct o_102270b0_0 *)arg1, eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    t5 = ((uint32_t)arg2 * 3u) << 0xbu;
+    t6 = (XI_AT(-28) XiAtelMess_do_readFile(0u, (struct o_101c5a70_1 *)(&self->f_14), (uintptr_t)arg1->a_0[0].f_0, t5, 0x1800u, in_ebp, in_ebx, in_edi, in_esi, (struct o_101c5a70_1 *)in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    if (((int32_t)t6) >= 0)
+    {
+        goto L_102272f6;
+    }
     eax = t6;
     return 0xffffffffu;
-L_102272f6: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(arg2));
+L_102272f6:;
+    arg1->a_0[0].f_c = arg2;
     return 0u;
-L_10227301: ;
+L_10227301:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (uint32_t)(uintptr_t)(XiAtelMess_do_FileMngFindFileNumKind1(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), eax, in_edi, in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t7 = (XI_AT(-20) XiAtelMess_do_FileMngFindFileNumKind1(0u, (struct o_101c5b30_1 *)(&self->f_14), eax, in_edi, in_esi, (struct o_101c5b30_1 *)in_esi, out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = (*out_edx);
     if (t7 != 0u)
     {
@@ -64,10 +63,12 @@ L_10227301: ;
         goto L_10227313;
     }
     eax = t7;
-    return eax;
-L_10227313: ;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    (MenuPanels_do_RotateBytesByBitCount(XI_CAST(unsigned char *, arg1), edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    return (uint32_t)eax;
+L_10227313:;
+    ((XI_AT(-16) MenuPanels_do_RotateBytesByBitCount((struct o_10227140_0 *)arg1, edx, out_eax, out_edx)), (*out_eax));
     return 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_do_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) MenuPanels_do_dtor((struct o_102272b0_0 *)(uintptr_t)(a0), (struct o_102272b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

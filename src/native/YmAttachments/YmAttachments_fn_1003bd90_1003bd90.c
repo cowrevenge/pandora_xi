@@ -2,62 +2,62 @@
 #define XI_TYPED
 #include "YmAttachments_fn_1003bd90_1003bd90.h"
 
-uintptr_t YmAttachments_fn_1003bd90(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, struct o_1003bd90_v24 **arg3, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmAttachments_fn_1003bd90(uint32_t pnx_entry, uintptr_t arg1, uintptr_t arg2, uintptr_t *arg3, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
-    struct o_1003bd90_v24 *t2;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bd9c;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bda3;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdaa;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdb1;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdb8;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdbf;
         case 7:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdc6;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdcd;
         case 9:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             in_esi = machine_esi;
             goto E_1003bdd2;
         default:
             break;
     }
-    if ((arg2 - 0x36u) > 6u)
+    if (((uint32_t)arg2 - 0x36u) > 6u)
     {
         eax = arg2;
         goto L_1003bdd2;
     }
 E_1003bd9c:;
-    switch (arg2 - 54u)
+    switch ((uint32_t)arg2 - 54u)
     {
         case 0:
             goto L_1003bda3;
@@ -83,9 +83,9 @@ E_1003bda3:;
 L_1003bdd2:;
 E_1003bdd2:;
     *out_eax = eax;
-    *out_edx = (uintptr_t)(*arg3);
+    *out_edx = *arg3;
     t2 = *arg3;
-    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_1d0, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)arg1);
+    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003bd90_v24 *)t2)->f_1d0, 0x12u, (uintptr_t)0u, (uintptr_t)arg3, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)arg1);
     t4 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t4;
@@ -118,4 +118,4 @@ E_1003bdcd:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmAttachments_fn_1003bd90(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) YmAttachments_fn_1003bd90(((a0) == 0x1003bd9cu ? 1u : (a0) == 0x1003bda3u ? 2u : (a0) == 0x1003bdaau ? 3u : (a0) == 0x1003bdb1u ? 4u : (a0) == 0x1003bdb8u ? 5u : (a0) == 0x1003bdbfu ? 6u : (a0) == 0x1003bdc6u ? 7u : (a0) == 0x1003bdcdu ? 8u : (a0) == 0x1003bdd2u ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_1003bd90_v24 **)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define YmAttachments_fn_1003bd90(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) YmAttachments_fn_1003bd90(((a0) == 0x1003bd9cu ? 1u : (a0) == 0x1003bda3u ? 2u : (a0) == 0x1003bdaau ? 3u : (a0) == 0x1003bdb1u ? 4u : (a0) == 0x1003bdb8u ? 5u : (a0) == 0x1003bdbfu ? 6u : (a0) == 0x1003bdc6u ? 7u : (a0) == 0x1003bdcdu ? 8u : (a0) == 0x1003bdd2u ? 9u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

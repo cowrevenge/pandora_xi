@@ -13,7 +13,7 @@ uintptr_t player_get_sub_job_level(uintptr_t *out_eax)
     }
     eax = g_104dfd98;
     *out_eax = eax;
-    t1 = player_get_sub_job_level_inner_step((struct o_100f9880_0 *)eax);
+    t1 = player_get_sub_job_level_inner_step(eax);
     return (uint8_t)t1;
 L_101cc5e8:;
     return *((uint8_t *)((unsigned char *)&g_10485640.f_0_4 + 1));

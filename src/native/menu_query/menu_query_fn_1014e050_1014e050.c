@@ -12,7 +12,7 @@ uintptr_t menu_query_fn_1014e050(struct o_10002760_0 *arg1, uint32_t in_df)
     ecx = 8u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

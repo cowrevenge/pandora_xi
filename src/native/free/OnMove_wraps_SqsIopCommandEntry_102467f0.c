@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102467f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102467f0 */
+#define XI_TYPED
 #include "OnMove_wraps_SqsIopCommandEntry_102467f0.h"
 #include "SqsIopCommandEntry_1024c080.h"
 
-void OnMove_wraps_SqsIopCommandEntry(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void OnMove_wraps_SqsIopCommandEntry(uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106690b0u));
-*out_eax = SqsIopCommandEntry(0u, 0u, 0u, 0u, 0u, 0u, 10u, 0u, 0u, 0u, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_ecx = *((uintptr_t *)&g_10668c78.a_0[0].p_438);
+    *out_eax = SqsIopCommandEntry(0u, 0u, 0u, 0u, 0u, 0u, 10u, 0, 0u, 0u, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define OnMove_wraps_SqsIopCommandEntry(a0, a1, a2, a3, a4, a5, a6) OnMove_wraps_SqsIopCommandEntry((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

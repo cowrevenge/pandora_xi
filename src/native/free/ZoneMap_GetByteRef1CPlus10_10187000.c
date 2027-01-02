@@ -4,7 +4,7 @@
 
 void ZoneMap_GetByteRef1CPlus10(struct o_10187000_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)param_1->f_1c->f_10;
+    *out_eax = (uint32_t)param_1->f_1c->a_0[0].f_10_1;
     return;
 }
 

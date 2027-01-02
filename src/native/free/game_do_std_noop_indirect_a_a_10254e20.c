@@ -8,7 +8,7 @@
 #include "operator_delete_10311bf0.h"
 #include "std_noop_indirect_a_10255430.h"
 
-uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10001e70_v187 *machine_ebp, struct o_10254e20_1 *machine_ebx, struct o_10254e20_9 *machine_edi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, struct o_10001520_v178 *machine_ebp, struct o_10254e20_1 *machine_ebx, struct o_10254e20_9 *machine_edi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -44,25 +44,25 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    struct o_10001e70_v187 *t21;
+    struct o_10001520_v178 *t21;
     uintptr_t t22;
     struct o_10023290_v5 *t23;
     uintptr_t t24;
-    struct o_10001e70_v187 *t25;
+    struct o_10001520_v178 *t25;
     uintptr_t t26;
     uint32_t t3;
-    struct o_10001e70_v187 *t4;
+    struct o_10001520_v178 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_10001e70_v187 *t9;
+    struct o_10001520_v178 *t9;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            in_edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            in_edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -76,8 +76,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e5a;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            in_edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            in_edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -91,8 +91,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e61;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -106,8 +106,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e6b;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -122,8 +122,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e74;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -138,8 +138,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e82;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -153,8 +153,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e84;
         case 7:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -169,8 +169,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254e8b;
         case 8:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -185,8 +185,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ea0;
         case 9:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            in_edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            in_edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -200,8 +200,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ebb;
         case 10:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -217,8 +217,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ebf;
         case 11:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -234,8 +234,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ec7;
         case 12:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -251,8 +251,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ed5;
         case 13:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -268,8 +268,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254ee5;
         case 14:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -285,8 +285,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254eec;
         case 15:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -302,8 +302,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254efd;
         case 16:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = (uintptr_t)machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -319,8 +319,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f04;
         case 17:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            in_edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            in_edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -334,8 +334,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f19;
         case 18:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -349,8 +349,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f22;
         case 19:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -364,8 +364,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f2b;
         case 20:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             edi = (uintptr_t)machine_edi;
             in_edi = l_14.f_0;
@@ -379,8 +379,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f35;
         case 21:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -395,8 +395,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f39;
         case 22:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -411,8 +411,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f3b;
         case 23:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -427,8 +427,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f48;
         case 24:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -443,8 +443,8 @@ uintptr_t game_do_std_noop_indirect_a_a(uint32_t pnx_entry, struct o_10254e20_1 
             goto E_10254f5e;
         case 25:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             self = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             edi = (uintptr_t)machine_edi;
@@ -484,9 +484,9 @@ E_10254e5a:;
     }
     eax = ((struct o_10254e20_v148 *)edi)->f_4;
 E_10254e61:;
-    if (((uint32_t)(((int32_t)(((struct o_10254e20_v151 *)edi)->f_8 - (uint32_t)eax)) >> 2u)) != 0u)
+    if (((uint32_t)(((int32_t)(((struct o_1010beb0_v205 *)edi)->f_8 - (uint32_t)eax)) >> 2u)) != 0u)
     {
-        ecx = (uint32_t)(((int32_t)(((struct o_10254e20_v151 *)edi)->f_8 - (uint32_t)eax)) >> 2u);
+        ecx = (uint32_t)(((int32_t)(((struct o_1010beb0_v205 *)edi)->f_8 - (uint32_t)eax)) >> 2u);
         goto L_10254ebb;
     }
 L_10254e6b:;
@@ -509,15 +509,15 @@ E_10254e74:;
 E_10254e82:;
 L_10254e84:;
 E_10254e84:;
-    if (((struct o_10063b80_v85 *)edi)->f_4 != 0)
+    if (((struct o_1004e8d0_v14007 *)edi)->f_4 != 0)
     {
-        eax = ((struct o_10063b80_v85 *)edi)->f_4;
+        eax = ((struct o_1004e8d0_v14007 *)edi)->f_4;
         goto L_10254ea0;
     }
 E_10254e8b:;
     t23 = self->f_14;
     t24 = (uintptr_t)self->f_14;
-    self->f_18 = (struct o_10001e70_v187 *)t23;
+    self->f_18 = (struct o_10001520_v178 *)t23;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -526,7 +526,7 @@ E_10254e8b:;
     return (uintptr_t)self;
 L_10254ea0:;
 E_10254ea0:;
-    t25 = &self->f_14->a_0[(int32_t)((uint32_t)(((int32_t)(((struct o_10254e20_v151 *)edi)->f_8 - (uint32_t)eax)) >> 2u))];
+    t25 = &self->f_14->a_0[(int32_t)((uint32_t)(((int32_t)(((struct o_1010beb0_v205 *)edi)->f_8 - (uint32_t)eax)) >> 2u))];
     t26 = (uintptr_t)self->f_14;
     self->f_18 = t25;
     *out_ebx = in_ebx;
@@ -547,7 +547,7 @@ E_10254ebf:;
         edx = 0u;
         goto L_10254ed5;
     }
-    ecx = (uintptr_t)((struct o_10001e70_v187 *)eax);
+    ecx = (uintptr_t)((struct o_10001520_v178 *)eax);
     edx = 0u;
 L_10254ec7:;
 E_10254ec7:;
@@ -565,12 +565,12 @@ E_10254ed5:;
     t4 = self->f_18;
     t5 = ((struct o_10063b80_v94 *)edi)->f_8;
     arg_0x4 = t3;
-    if ((uintptr_t)((struct o_10001e70_v187 *)eax) == t5)
+    if ((uintptr_t)((struct o_10001520_v178 *)eax) == t5)
     {
         goto L_10254efd;
     }
     ecx = t3;
-    ebx = (uintptr_t)((struct o_10001e70_v187 *)eax);
+    ebx = (uintptr_t)((struct o_10001520_v178 *)eax);
     ebp = (uintptr_t)t4;
 L_10254ee5:;
 E_10254ee5:;
@@ -578,7 +578,7 @@ E_10254ee5:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        (game_do_std_noop_indirect_a_shared_step((struct o_100013c0_t3 *)((struct o_10001e70_v187 *)ebp), (struct o_100013c0_t3 *)((struct o_10001e70_v187 *)ebx), &pnx_callee_eax), pnx_callee_eax);
+        (game_do_std_noop_indirect_a_shared_step((struct o_100013c0_t3 *)((struct o_10001520_v178 *)ebp), (struct o_100013c0_t3 *)((struct o_10001520_v178 *)ebx), &pnx_callee_eax), pnx_callee_eax);
     }
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -596,7 +596,7 @@ E_10254eec:;
 L_10254efd:;
 E_10254efd:;
     *out_eax = eax;
-    t8 = game_do_std_noop_indirect_a_a_inner_step((struct o_10255240_0 *)((struct o_10063b50_r *)edi));
+    t8 = game_do_std_noop_indirect_a_a_inner_step((struct o_10255240_0 *)((struct o_1004e8d0_v10615 *)edi));
     eax = t8;
 E_10254f04:;
     t9 = &self->f_14->a_0[(int32_t)((uint32_t)eax)];
@@ -626,7 +626,7 @@ E_10254f22:;
 E_10254f2b:;
     *out_eax = eax;
     *out_edx = edx;
-    t15 = game_do_std_noop_indirect_a_a_inner_step((struct o_10255240_0 *)((struct o_10063b50_r *)edi));
+    t15 = game_do_std_noop_indirect_a_a_inner_step((struct o_10255240_0 *)((struct o_1004e8d0_v10615 *)edi));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -657,8 +657,8 @@ E_10254f48:;
     eax = (uintptr_t)t21;
     edx = t22;
 E_10254f5e:;
-    self->f_1c = (uintptr_t)((struct o_10001e70_v187 *)eax);
-    self->f_18 = ((struct o_10001e70_v187 *)eax);
+    self->f_1c = (uintptr_t)((struct o_10001520_v178 *)eax);
+    self->f_18 = ((struct o_10001520_v178 *)eax);
 L_10254f64:;
 E_10254f64:;
     *out_ebx = in_ebx;
@@ -676,4 +676,4 @@ E_10254f64:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_std_noop_indirect_a_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a10) game_do_std_noop_indirect_a_a(((a0) == 0x10254e5au ? 1u : (a0) == 0x10254e61u ? 2u : (a0) == 0x10254e6bu ? 3u : (a0) == 0x10254e74u ? 4u : (a0) == 0x10254e82u ? 5u : (a0) == 0x10254e84u ? 6u : (a0) == 0x10254e8bu ? 7u : (a0) == 0x10254ea0u ? 8u : (a0) == 0x10254ebbu ? 9u : (a0) == 0x10254ebfu ? 10u : (a0) == 0x10254ec7u ? 11u : (a0) == 0x10254ed5u ? 12u : (a0) == 0x10254ee5u ? 13u : (a0) == 0x10254eecu ? 14u : (a0) == 0x10254efdu ? 15u : (a0) == 0x10254f04u ? 16u : (a0) == 0x10254f19u ? 17u : (a0) == 0x10254f22u ? 18u : (a0) == 0x10254f2bu ? 19u : (a0) == 0x10254f35u ? 20u : (a0) == 0x10254f39u ? 21u : (a0) == 0x10254f3bu ? 22u : (a0) == 0x10254f48u ? 23u : (a0) == 0x10254f5eu ? 24u : (a0) == 0x10254f64u ? 25u : 0u), (struct o_10254e20_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_10001e70_v187 *)(uintptr_t)(a7), (struct o_10254e20_1 *)(uintptr_t)(a8), (struct o_10254e20_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))
+#define game_do_std_noop_indirect_a_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) ((uint32_t)(uintptr_t)(XI_SP(a10) game_do_std_noop_indirect_a_a(((a0) == 0x10254e5au ? 1u : (a0) == 0x10254e61u ? 2u : (a0) == 0x10254e6bu ? 3u : (a0) == 0x10254e74u ? 4u : (a0) == 0x10254e82u ? 5u : (a0) == 0x10254e84u ? 6u : (a0) == 0x10254e8bu ? 7u : (a0) == 0x10254ea0u ? 8u : (a0) == 0x10254ebbu ? 9u : (a0) == 0x10254ebfu ? 10u : (a0) == 0x10254ec7u ? 11u : (a0) == 0x10254ed5u ? 12u : (a0) == 0x10254ee5u ? 13u : (a0) == 0x10254eecu ? 14u : (a0) == 0x10254efdu ? 15u : (a0) == 0x10254f04u ? 16u : (a0) == 0x10254f19u ? 17u : (a0) == 0x10254f22u ? 18u : (a0) == 0x10254f2bu ? 19u : (a0) == 0x10254f35u ? 20u : (a0) == 0x10254f39u ? 21u : (a0) == 0x10254f3bu ? 22u : (a0) == 0x10254f48u ? 23u : (a0) == 0x10254f5eu ? 24u : (a0) == 0x10254f64u ? 25u : 0u), (struct o_10254e20_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_10001520_v178 *)(uintptr_t)(a7), (struct o_10254e20_1 *)(uintptr_t)(a8), (struct o_10254e20_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18))))

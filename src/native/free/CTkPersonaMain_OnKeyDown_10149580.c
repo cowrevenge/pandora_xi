@@ -87,7 +87,7 @@ uintptr_t CTkPersonaMain_OnKeyDown(struct o_10149580_0 *self, uintptr_t in_ebx, 
     }
     *out_eax = eax;
     *out_edx = edx;
-    t13 = ((XI_AT(-8) CTkPersonaMain_read_file(g_106218fc, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    t13 = ((XI_AT(-8) CTkPersonaMain_read_file((struct o_10160e40_0 *)g_106218fc, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t14 = (*out_edx);
     t15 = (XI_AT(-24) CTkPersonaMain_menu_bluehelp((struct o_101ec220_0 *)g_106636a0, 0u, 0xfffffc19u, 0xfffffc19u, 0u, reg_ebx, reg_edi, t14, in_zf, out_edx));
     t16 = (*out_edx);

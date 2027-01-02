@@ -161,7 +161,7 @@ L_100fe3f6:;
         eax = arg1 - 1u;
         goto L_100fe42c;
     }
-    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, (uintptr_t)(&arg4->f_a), (uintptr_t)(&arg4->f_a), arg6);
+    t2 = (uint32_t)item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg7, arg6, (uintptr_t)(&arg4->f_a), (uintptr_t)(&arg4->f_a), arg6);
     return t2;
 L_100fe41d:;
     return arg4->f_a != 0u;

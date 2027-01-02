@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f2a70 */
 #define XI_TYPED
 #include "FFMsg_MsgOperation_Clear_100f2a70.h"
-
-/* not converted yet: fn_10312eed */
-#ifdef XI_JUDGE32
 #include "fn_10312eed_10312eed.h"
-#ifdef XI_STACK
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
-#endif
+
 void FFMsg_MsgOperation_Clear(uint32_t pnx_entry, struct o_100f2a70_1 *self, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, struct o_100f2a70_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -257,7 +246,7 @@ E_100f2aee:;
         eax = t12;
     E_100f2b1e:;
         *out_ebx = 0u;
-        *out_eax = fn_10312eed(-16, ecx, eax, 0u, 0u, 0u, edx, 0u, 0u, out_eax, out_ecx, out_edx);
+        *out_eax = (XI_AT(-16) fn_10312eed((void *)ecx, eax, 0u, 0u, 0u, edx, 0u, 0, out_eax, out_ecx, out_edx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         self->f_9c = 0u;
@@ -267,27 +256,26 @@ E_100f2aee:;
         edx = t14;
     }
 E_100f2b39:;
-    if (self->f_ac != 0u)
+    if (self->f_ac != 0)
     {
         eax = self->f_ac;
     E_100f2b43:;
         *out_ebx = 0u;
-        *out_eax = fn_10312eed(-16, ecx, eax, 0u, 0u, 0u, edx, 0u, 0u, out_eax, out_ecx, out_edx);
+        *out_eax = (XI_AT(-16) fn_10312eed((void *)ecx, eax, 0u, 0u, 0u, edx, 0u, 0, out_eax, out_ecx, out_edx));
         self->f_ac = 0u;
         self->f_b0 = 0u;
         self->f_b4 = 0u;
     }
 E_100f2b5e:;
     self->f_d0 = 0u;
-    self->f_68_1 = (uint8_t)0u;
-    self->f_78_1 = (uint8_t)0u;
+    self->f_68 = (uint8_t)0u;
+    self->f_78 = (uint8_t)0u;
     self->f_88 = (uint8_t)0u;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return;
 }
 
-#undef fn_10312eed
 #undef l_4
 #undef l_8
 

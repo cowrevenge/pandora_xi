@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiActor_GetRenderFlags4_Bit1(struct o_10083360_0 *param_1, uintptr_t *out_eax);
+void XiActor_GetRenderFlags4_Bit1(struct o_10084a10_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_GetRenderFlags4_Bit1(a0, a1) XiActor_GetRenderFlags4_Bit1((struct o_10083360_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiActor_GetRenderFlags4_Bit1(a0, a1) XiActor_GetRenderFlags4_Bit1((struct o_10084a10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

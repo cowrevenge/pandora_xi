@@ -2,42 +2,31 @@
 #define XI_TYPED
 #include "ZoneMap_GetTargetGroundKindByte_10181930.h"
 #include "VCalibrate2_fn_10181210_10181210.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "ZoneMap_GetTargetGroundKindByte_get_member_helper_10168fc0.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 uintptr_t ZoneMap_GetTargetGroundKindByte(uint32_t pnx_entry, struct o_10181930_1 *self, uintptr_t in_esi, struct o_10181930_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(float *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     float l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10004eb0_0 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct x_XiDateTime l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -82,7 +71,7 @@ uintptr_t ZoneMap_GetTargetGroundKindByte(uint32_t pnx_entry, struct o_10181930_
             break;
     }
     l_14.f_0 = in_esi;
-    t1 = XiActorHandle_GetActor(-24, (uintptr_t)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx);
+    t1 = (XI_AT(-24) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx));
     if (t1 != 0)
     {
         eax = t1;
@@ -95,7 +84,7 @@ E_10181944:;
 L_1018194b:;
 E_1018194b:;
     *out_eax = (uintptr_t)((struct o_10014390_v530 **)eax);
-    t2 = (struct o_10181930_v23 *)((struct o_10181930_v23 *)(XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)eax))->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)eax), (uintptr_t)0u, 0u)));
+    t2 = (struct o_10181930_v23 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)eax)) + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)eax), (uintptr_t)0u, 0u);
     d3 = xi_fr(pnx_fcw, ((double)t2->f_4) - ((double)g_1032961c));
     l_c.f_0 = t2->f_0;
     l_18.f_0 = (uintptr_t)(&l_10);
@@ -126,13 +115,12 @@ E_10181991:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t8 = (ZoneMap_GetTargetGroundKindByte_get_member_helper((struct o_10168fc0_0 *)(&self->a_0[94]), &pnx_callee_eax), pnx_callee_eax);
+        t8 = (ZoneMap_GetTargetGroundKindByte_get_member_helper((struct o_10168fc0_0 *)(&self->a_14[22].f_4_4), &pnx_callee_eax), pnx_callee_eax);
     }
     *out_esi = l_14.f_0;
     return ((uint32_t)t8 & 0xffffff00u) | g_10377328[(int32_t)((uint32_t)t8)];
 }
 
-#undef XiActorHandle_GetActor
 #undef l_10
 #undef l_14
 #undef l_18

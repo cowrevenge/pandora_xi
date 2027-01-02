@@ -10,25 +10,25 @@
 #include "YmResource_dtor_1003b5c0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-void YmGenerater_dtor(struct o_10048000_0 *self, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YmGenerater_dtor(struct o_10048000_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_n17878 *)(uintptr_t)(xi_my + (-28)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_n21897 *)(uintptr_t)(xi_my + (-28)))
 #else
-    struct o_10010020_4 l_34;
+    struct o_10005a40_v6732 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_100013c0_t3 l_20;
-    struct o_n17878 l_1c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_n21897 l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -61,16 +61,16 @@ void YmGenerater_dtor(struct o_10048000_0 *self, uintptr_t in_ebp, uint32_t in_e
     uintptr_t t9;
     l_20.f_0 = in_ebx;
     l_24.f_0 = in_esi;
-    self->f_0 = (struct o_n17894 *)c_1032b114;
+    self->f_0 = (uintptr_t)c_1032b114;
     self->f_30 = (uintptr_t)c_1032b140;
     edx = in_edx;
 L_10048016:;
     l_28.f_0 = 0xffffffffu;
     l_2c.f_0 = 0u;
     l_30.f_0 = 5u;
-    l_34.f_0 = (uintptr_t)g_1047d128;
+    l_34.f_0 = g_1047d128;
     *out_edx = edx;
-    (XI_AT(-56) ResourceIter_Start((uintptr_t)(&l_1c), 0xffffffffu, (uintptr_t)g_1047d128, 5u, 0u, reg_ebp, (*out_ebx), (*out_esi), &pnx_callee_eax, out_edx));
+    (XI_AT(-56) ResourceIter_Start((uintptr_t)(&l_1c), 0xffffffffu, g_1047d128, 5u, 0u, reg_ebp, (*out_ebx), (*out_esi), &pnx_callee_eax, out_edx));
     t1 = (*out_edx);
     edx = t1;
 L_1004802b:;
@@ -131,9 +131,9 @@ L_10048060:;
         eax = t9;
         ecx = (uintptr_t)self->f_a8;
         l_28.f_0 = 1u;
-        *out_edx = ((struct o_10048000_v72 *)ecx)->f_0;
-        t11 = ((struct o_10048000_v72 *)ecx)->f_0;
-        XI_CALL_AT(-36, (uintptr_t)((struct o_100013c0_v172 *)t11)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10048000_v72 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        *out_edx = *((uintptr_t *)ecx);
+        t11 = *((uintptr_t *)ecx);
+        XI_CALL_AT(-36, (uintptr_t)(*(uint32_t *)((unsigned char *)t11 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t12 = (uintptr_t)((void *)(*out_ecx));
         t13 = (*out_edx);
         self->f_a8 = 0;
@@ -175,4 +175,4 @@ L_10048060:;
 #undef l_34
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) YmGenerater_dtor((struct o_10048000_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define YmGenerater_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) YmGenerater_dtor((struct o_10048000_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

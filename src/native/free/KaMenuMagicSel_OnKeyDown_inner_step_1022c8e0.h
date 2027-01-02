@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t KaMenuMagicSel_OnKeyDown_inner_step(struct o_1022c8e0_0 *self, uintptr_t in_df, uint32_t in_esi);
+uint32_t KaMenuMagicSel_OnKeyDown_inner_step(struct o_1022c8e0_0 *self, uintptr_t in_df, uintptr_t in_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KaMenuMagicSel_OnKeyDown_inner_step(a0, a1, a2, a3) KaMenuMagicSel_OnKeyDown_inner_step((struct o_1022c8e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define KaMenuMagicSel_OnKeyDown_inner_step(a0, a1, a2, a3) KaMenuMagicSel_OnKeyDown_inner_step((struct o_1022c8e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
 #endif

@@ -5,29 +5,29 @@
 #include "sqPlayOnlineGetFriendInfo_1030ff73.h"
 #include "sqPlayOnlineGetMyPolId_10310417.h"
 
-uint32_t gcFriendRegistPossibleCheck(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t gcFriendRegistPossibleCheck(uint32_t pnx_entry, void *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-200)))
-#define l_c4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-196)))
+#define l_c8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-200)))
+#define l_c4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-196)))
 #define l_c0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-192)))
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
+#define l_bc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-188)))
 #define l_b8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-180)))
+#define l_b4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-180)))
 #define l_b0 (*(void **)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(uintptr_t *)(uintptr_t)(xi_my + (-172)))
+#define l_ac (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-172)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #else
-    struct o_10010020_4 l_c8;
-    struct o_10010020_4 l_c4;
+    struct o_10005a40_v6732 l_c8;
+    struct o_10005a40_v6732 l_c4;
     struct o_100013c0_t3 l_c0;
-    struct o_10010020_4 l_bc;
+    struct o_100013c0_t3 l_bc;
     struct o_100013c0_t3 l_b8;
-    struct o_10010020_4 l_b4;
+    struct o_10005a40_v6732 l_b4;
     void *l_b0;
-    uintptr_t l_ac;
+    struct o_10005a40_v6146 l_ac;
     uint32_t l_18;
     uint32_t l_14;
 #endif
@@ -38,7 +38,7 @@ uint32_t gcFriendRegistPossibleCheck(uint32_t pnx_entry, void *self, uint32_t ar
     uintptr_t edx;
     uintptr_t loc_b4;
     uint32_t loc_b8;
-    uintptr_t loc_bc;
+    uint32_t loc_bc;
     uint32_t loc_c0;
     uintptr_t t1;
     void *t2;
@@ -331,9 +331,9 @@ E_100e690e:;
     }
     ecx = (uintptr_t)l_b0;
 E_100e691d:;
-    if (l_ac != arg3)
+    if (l_ac.f_0 != arg3)
     {
-        edx = l_ac;
+        edx = l_ac.f_0;
         goto L_100e694a;
     }
 E_100e692c:;
@@ -402,9 +402,9 @@ E_100e6986:;
     }
     ecx = (uintptr_t)l_b0;
 E_100e6995:;
-    if (l_ac != arg3)
+    if (l_ac.f_0 != arg3)
     {
-        edx = l_ac;
+        edx = l_ac.f_0;
         goto L_100e69be;
     }
 E_100e69a4:;
@@ -443,4 +443,4 @@ E_100e69d1:;
 #undef l_c8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcFriendRegistPossibleCheck(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) gcFriendRegistPossibleCheck(((a0) == 0x100e68b8u ? 1u : (a0) == 0x100e68c1u ? 2u : (a0) == 0x100e68d1u ? 3u : (a0) == 0x100e68e8u ? 4u : (a0) == 0x100e68fau ? 5u : (a0) == 0x100e690au ? 6u : (a0) == 0x100e690eu ? 7u : (a0) == 0x100e691du ? 8u : (a0) == 0x100e692cu ? 9u : (a0) == 0x100e6942u ? 10u : (a0) == 0x100e694au ? 11u : (a0) == 0x100e6953u ? 12u : (a0) == 0x100e6960u ? 13u : (a0) == 0x100e6972u ? 14u : (a0) == 0x100e6982u ? 15u : (a0) == 0x100e6986u ? 16u : (a0) == 0x100e6995u ? 17u : (a0) == 0x100e69a4u ? 18u : (a0) == 0x100e69bau ? 19u : (a0) == 0x100e69beu ? 20u : (a0) == 0x100e69c4u ? 21u : (a0) == 0x100e69d1u ? 22u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define gcFriendRegistPossibleCheck(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) gcFriendRegistPossibleCheck(((a0) == 0x100e68b8u ? 1u : (a0) == 0x100e68c1u ? 2u : (a0) == 0x100e68d1u ? 3u : (a0) == 0x100e68e8u ? 4u : (a0) == 0x100e68fau ? 5u : (a0) == 0x100e690au ? 6u : (a0) == 0x100e690eu ? 7u : (a0) == 0x100e691du ? 8u : (a0) == 0x100e692cu ? 9u : (a0) == 0x100e6942u ? 10u : (a0) == 0x100e694au ? 11u : (a0) == 0x100e6953u ? 12u : (a0) == 0x100e6960u ? 13u : (a0) == 0x100e6972u ? 14u : (a0) == 0x100e6982u ? 15u : (a0) == 0x100e6986u ? 16u : (a0) == 0x100e6995u ? 17u : (a0) == 0x100e69a4u ? 18u : (a0) == 0x100e69bau ? 19u : (a0) == 0x100e69beu ? 20u : (a0) == 0x100e69c4u ? 21u : (a0) == 0x100e69d1u ? 22u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

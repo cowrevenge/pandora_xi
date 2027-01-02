@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsTextInput_virtual_call_routine_101ad1d0.h"
 
-uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, struct o_1000c050_v5 **arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, struct o_100083d0_v160 **arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -13,8 +13,8 @@ uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, str
     uintptr_t eax;
     uint32_t ecx;
     uint32_t esi;
-    struct o_1000c050_v5 *t1;
-    struct o_10064440_0 *t2;
+    struct o_100083d0_v160 *t1;
+    struct o_10067de0_1 *t2;
     uint32_t t3;
     switch (pnx_entry)
     {
@@ -52,7 +52,7 @@ uint32_t FsTextInput_virtual_call_routine(uint32_t pnx_entry, uint32_t arg1, str
 E_101ad1d0:;
     *out_eax = (uintptr_t)(*arg2);
     t1 = *arg2;
-    t2 = (struct o_10064440_0 *)((struct o_10064440_0 *)(XI_CALL_AT(-4, (uintptr_t)t1->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg2)));
+    t2 = (struct o_10067de0_1 *)XI_CALL_AT(-4, (uintptr_t)t1->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg2);
     t3 = (uint32_t)(*out_ecx);
     if (t2->f_0 == 0u)
     {
@@ -87,4 +87,4 @@ E_101ad1f0:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) FsTextInput_virtual_call_routine(((a0) == 0x101ad1e2u ? 1u : (a0) == 0x101ad1e7u ? 2u : (a0) == 0x101ad1e8u ? 3u : (a0) == 0x101ad1f0u ? 4u : 0u), (a1), (struct o_1000c050_v5 **)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define FsTextInput_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) FsTextInput_virtual_call_routine(((a0) == 0x101ad1e2u ? 1u : (a0) == 0x101ad1e7u ? 2u : (a0) == 0x101ad1e8u ? 3u : (a0) == 0x101ad1f0u ? 4u : 0u), (a1), (struct o_100083d0_v160 **)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

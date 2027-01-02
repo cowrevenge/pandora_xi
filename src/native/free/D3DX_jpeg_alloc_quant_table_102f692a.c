@@ -6,7 +6,7 @@ void D3DX_jpeg_alloc_quant_table(struct o_102f692a_0 *arg1, uintptr_t *out_eax)
 {
     struct o_101eb0d0_v615 *t1;
     *out_eax = (uintptr_t)arg1;
-    t1 = (struct o_101eb0d0_v615 *)((struct o_101eb0d0_v615 *)(XI_CALL((uintptr_t)arg1->f_4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x82u)));
+    t1 = (struct o_101eb0d0_v615 *)XI_CALL((uintptr_t)arg1->f_4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_4, (uintptr_t)arg1, (uintptr_t)0u, (uintptr_t)0x82u);
     t1->f_80 = (uint8_t)0u;
     return;
 }

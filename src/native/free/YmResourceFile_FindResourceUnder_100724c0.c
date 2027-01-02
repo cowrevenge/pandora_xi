@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 
-void YmResourceFile_FindResourceUnder(struct o_10072430_1 *param_1, struct o_10037ef0_v12 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
+void YmResourceFile_FindResourceUnder(struct o_10072430_1 *param_1, uintptr_t *param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -12,7 +12,7 @@ void YmResourceFile_FindResourceUnder(struct o_10072430_1 *param_1, struct o_100
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = (((uint8_t)((param_1->f_24 & 0x7fu) - 1u)) != 0u) - 1u;
+    t1 = (((uint8_t)((param_1->f_24_1 & 0x7fu) - 1u)) != 0u) - 1u;
     ecx = (uintptr_t)param_1;
     edi = t1;
 L_100724da:;
@@ -35,7 +35,7 @@ L_100724da:;
     }
     edi = edi - 1u;
 L_100724ed:;
-    if (param_3 != 0u)
+    if (param_3 != 0)
     {
         goto L_10072504;
     }
@@ -46,7 +46,7 @@ L_100724ed:;
     }
 L_100724f6:;
     t5 = ((struct o_10072430_v3 *)ecx)->f_14;
-    param_2->f_0 = t5;
+    *param_2 = t5;
     {
         *out_eax = (uintptr_t)param_2;
         return;
@@ -73,21 +73,21 @@ L_10072511:;
     else
     {
         ecx = (uintptr_t)((struct o_10072430_v3 *)ecx)->f_8;
-        ecx = (uintptr_t)(*((struct o_n17941 **)ecx));
+        ecx = (uintptr_t)(*((struct o_n21966 **)ecx));
     }
     if (ecx != 0)
     {
         goto L_100724da;
     }
 L_10072522:;
-    param_2->f_0 = 0u;
+    *param_2 = 0u;
     {
         *out_eax = (uintptr_t)param_2;
         return;
     }
 L_10072531:;
     t4 = ((struct o_10072430_v3 *)ecx)->f_14;
-    param_2->f_0 = t4;
+    *param_2 = t4;
     {
         *out_eax = (uintptr_t)param_2;
         return;
@@ -95,4 +95,4 @@ L_10072531:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_FindResourceUnder(a0, a1, a2, a3, a4, a5) YmResourceFile_FindResourceUnder((struct o_10072430_1 *)(uintptr_t)(a0), (struct o_10037ef0_v12 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YmResourceFile_FindResourceUnder(a0, a1, a2, a3, a4, a5) YmResourceFile_FindResourceUnder((struct o_10072430_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -4,7 +4,7 @@
 
 void XiSkeletonActor_XiSkeletonActor_return_false_vslot45(struct o_100a4ad0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_8a7) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)param_1->f_8a7_1) & 0xffu))));
     return;
 }
 

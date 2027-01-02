@@ -90,9 +90,8 @@ uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct o_100545a0_1 *
         default:
             break;
     }
-E_100545a0:;
     d1 = (double)self->f_34;
-    self->f_34 = arg2;
+    *(uint32_t *)&self->f_34 = arg2;
     d2 = (double)self->f_38;
     d3 = (double)arg_0x4;
     if (!(d2 < d3))
@@ -108,31 +107,31 @@ E_100545a0:;
     x0 = d1;
 L_100545be:;
 E_100545be:;
-    if (!(((double)((struct o_10034c70_v274 *)edx)->f_0) < ((double)g_1032961c)))
+    if (!(((double)((struct o_100545a0_v33 *)edx)->f_0) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10034c70_v274 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
-        esi = (uintptr_t)((struct o_10034c70_v274 *)edx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_100545a0_v33 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
+        esi = (uintptr_t)((struct o_100545a0_v33 *)edx);
     E_100545d4:;
         edx = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10034c70_v274 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
-        esi = (uintptr_t)((struct o_10034c70_v274 *)edx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_100545a0_v33 *)edx)->f_0, (double)g_1032961c, (*pnx_top), 1u, in_fswx));
+        esi = (uintptr_t)((struct o_100545a0_v33 *)edx);
     E_100545cf:;
         edx = (uint32_t)edx + 8u;
     }
 E_100545d6:;
     d4 = (double)arg_0x4;
-    if (((double)((struct o_10014390_v713 *)edx)->f_0) < d4)
+    if (((double)((struct o_10005a40_v6653 *)edx)->f_0) < d4)
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10005a40_v6653 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
         goto L_100545be;
     }
-    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10014390_v713 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10005a40_v6653 *)edx)->f_0, d4, (*pnx_top), 1u, in_fswx));
 L_100545e3:;
 E_100545e3:;
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((struct o_10014390_v713 *)esi)->f_0)) / xi_fr(pnx_fcw, ((double)((struct o_10014390_v713 *)edx)->f_0) - ((double)((struct o_10014390_v713 *)esi)->f_0)));
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) - ((double)((struct o_10005a40_v6653 *)esi)->f_0)) / xi_fr(pnx_fcw, ((double)((struct o_10005a40_v6653 *)edx)->f_0) - ((double)((struct o_10005a40_v6653 *)esi)->f_0)));
     if (!(d5 < ((double)g_10329a08)))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d5, (double)g_10329a08, (*pnx_top), 2u, in_fswx));
@@ -143,20 +142,19 @@ E_100545e3:;
     x1 = d5;
 E_100545fc:;
     d6 = xi_fr(pnx_fcw, x1 * x1);
-    d7 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d6, d6))) * ((double)((struct o_100277c0_0 *)esi)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_100277c0_0 *)edx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d6, d6)))));
+    d7 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d6, d6))) * ((double)((struct o_10020ba0_v534 *)esi)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_10020ba0_v534 *)edx)->f_4) * xi_fr(pnx_fcw, xi_faddp(d6, d6)))));
     self->f_34 = (float)((float)x0);
-    *out_edx = (uintptr_t)((struct o_100277c0_0 *)edx);
+    *out_edx = (uintptr_t)((struct o_10020ba0_v534 *)edx);
     xi_fpush(pnx_st, pnx_top, d7);
     return eax;
 L_1005461f:;
 E_1005461f:;
     d8 = xi_fr(pnx_fcw, ((double)g_1032961c) - x1);
     d9 = xi_fr(pnx_fcw, d8 * d8);
-    d10 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d9, d9))) * ((double)((struct o_100277c0_0 *)edx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_100277c0_0 *)esi)->f_4) * xi_fr(pnx_fcw, xi_faddp(d9, d9)))));
+    d10 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, xi_faddp(d9, d9))) * ((double)((struct o_10020ba0_v534 *)edx)->f_4)), xi_fr(pnx_fcw, ((double)((struct o_10020ba0_v534 *)esi)->f_4) * xi_fr(pnx_fcw, xi_faddp(d9, d9)))));
     self->f_34 = (float)((float)x0);
-    *out_edx = (uintptr_t)((struct o_100277c0_0 *)edx);
+    *out_edx = (uintptr_t)((struct o_10020ba0_v534 *)edx);
     xi_fpush(pnx_st, pnx_top, d10);
-    return eax;
     return eax;
 }
 

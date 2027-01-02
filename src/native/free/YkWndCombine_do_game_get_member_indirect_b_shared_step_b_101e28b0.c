@@ -12,8 +12,8 @@ void YkWndCombine_do_game_get_member_indirect_b_shared_step_b(struct o_101e28b0_
     uintptr_t s = (uintptr_t)(&src->a_4[0]);
     for (uint32_t i = 0u; i < 7u; ++i)
     {
-        v = ((struct o_101e1a70_v33 *)s)->a_0[0].f_0;
-        ((struct o_101e1a70_v33 *)dst)->a_0[0].f_0 = v;
+        v = ((struct o_101e1a70_v33 *)s)->a_0[0].f_0_4;
+        ((struct o_101e1a70_v33 *)dst)->a_0[0].f_0_4 = (uint32_t)v;
         dst = (uint32_t)dst + (4u);
         s = (uint32_t)s + (4u);
     }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TargetMenu_copy_block_routine_101572c0.h"
 
-void TargetMenu_copy_block_routine(struct o_101572c0_0 *param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TargetMenu_copy_block_routine(struct o_101572c0_0 *param_1, struct o_10001520_v178 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -37,4 +37,4 @@ void TargetMenu_copy_block_routine(struct o_101572c0_0 *param_1, struct o_10001e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_copy_block_routine(a0, a1, a2, a3, a4) TargetMenu_copy_block_routine((struct o_101572c0_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define TargetMenu_copy_block_routine(a0, a1, a2, a3, a4) TargetMenu_copy_block_routine((struct o_101572c0_0 *)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

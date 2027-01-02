@@ -3,16 +3,16 @@
 #include "CXiSkeletonActor_ComputeCameraFade_inner_step_10087890.h"
 #include "Acter_touch_globals_indirect_10087680.h"
 
-void CXiSkeletonActor_ComputeCameraFade_inner_step(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void CXiSkeletonActor_ComputeCameraFade_inner_step(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_ecx = param_1;
-    uint32_t in0_eax = (uint32_t)(*out_eax);
-    uint32_t in_eax = in0_eax;
+    uintptr_t reg_ecx = param_1;
+    uintptr_t in0_eax = (*out_eax);
+    uintptr_t in_eax = in0_eax;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     reg_ecx = param_1;
     {
         pnx_callee_eax = in_eax;
@@ -28,4 +28,4 @@ void CXiSkeletonActor_ComputeCameraFade_inner_step(uint32_t param_1, uintptr_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_ComputeCameraFade_inner_step(a0, a1, a2) CXiSkeletonActor_ComputeCameraFade_inner_step((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CXiSkeletonActor_ComputeCameraFade_inner_step(a0, a1, a2) CXiSkeletonActor_ComputeCameraFade_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

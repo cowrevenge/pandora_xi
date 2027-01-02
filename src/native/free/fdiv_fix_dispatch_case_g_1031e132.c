@@ -1,42 +1,39 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031e132.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fdiv_fix_dispatch_case_g_1031e132.h"
+#include "fdiv_main_routine_1031dfe0.h"
 
 uint32_t fdiv_fix_dispatch_case_g(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-double d3;
+    uint32_t reg_ecx = 0u;
+    double d3;
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     double x0;
-    ;
     double xin0 = xi_st(pnx_st, pnx_top, 0);
     double xin1 = xi_st(pnx_st, pnx_top, 1);
-;
     switch (pnx_entry)
     {
     case 0x1031e144u: eax = in_eax; edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); goto E_1031e144;
     default: break;
     }
-E_1031e132:
-    xi_st80(pnx_sp0 + (-32), (double)(xin0));
-    xi_st80(pnx_sp0 + (-44), (double)(xin1));
-    xi_st80(pnx_sp0 + (-12), (double)(xin1));
-    *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t1 = pnx_gcall_at(pnx_esp, 0x1031dfe0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))));
+    xi_st80(XI_PTR(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), xin0);
+    xi_st80(XI_PTR(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-44))), xin1);
+    xi_st80(XI_PTR(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), xin1);
+    *out_edx = in_edx;
+    t1 = fdiv_main_routine_1031dfe0(xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), 0u, 0u, (pnx_sp0_src - 0x30u), pnx_st, pnx_top, pnx_fcw, &reg_ecx, out_edx);
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     eax = t1;
     edx = t2;
     x0 = d3;
-E_1031e144:
+    E_1031e144: ;
     *out_edx = edx;
-    (*pnx_top) = ((*pnx_top) + 1u) & 7u;
+    *pnx_top = (*pnx_top + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;
 }

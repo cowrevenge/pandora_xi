@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
-uint32_t CYySoundElem_IsHandleInFrameList(uintptr_t arg1, uintptr_t in_eax)
+uintptr_t CYySoundElem_IsHandleInFrameList(uintptr_t arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -33,8 +33,8 @@ L_10036812:;
     return (uint32_t)eax & 0xffffff00u;
 L_10036815:;
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYySoundElem_IsHandleInFrameList(a0, a1) CYySoundElem_IsHandleInFrameList((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define CYySoundElem_IsHandleInFrameList(a0, a1) ((uint32_t)(uintptr_t)CYySoundElem_IsHandleInFrameList((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

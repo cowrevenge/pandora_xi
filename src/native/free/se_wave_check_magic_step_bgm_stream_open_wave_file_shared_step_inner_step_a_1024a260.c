@@ -5,7 +5,7 @@
 void se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uintptr_t uVar1;
-    uVar1 = g_106690c8;
+    uVar1 = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
     do
     {
         if ((((((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) != 0) || (((int32_t)((struct o_10246180_v4 *)uVar1)->f_3c) != 0)) && (((int32_t)((int32_t)((struct o_10246180_v4 *)uVar1)->f_cc)) <= ((int32_t)param_1))) && ((((struct o_10246180_v4 *)uVar1)->f_d0_4 & (uint32_t)param_2) != 0))
@@ -16,7 +16,7 @@ void se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_a
         }
         uVar1 = (uintptr_t)((((struct o_10246180_v4 *)uVar1) + (1)));
     }
-    while ((uint32_t)uVar1 < (uint32_t)(g_106690c8 + 0x1310));
+    while ((uint32_t)uVar1 < (uint32_t)((*((uintptr_t *)&g_10668c78.a_0[0].p_450)) + 0x1310));
     *out_eax = 1;
     return;
 }

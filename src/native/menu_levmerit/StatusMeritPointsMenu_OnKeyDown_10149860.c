@@ -91,7 +91,7 @@ uintptr_t StatusMeritPointsMenu_OnKeyDown(void *self, uint32_t arg1, uint32_t ar
     return t9;
 L_101498bc:;
     *out_edx = edx;
-    t11 = (XI_AT(-8) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0xbbu, 0xbbu >> 8, 0xbbu >> 16, &pnx_callee_eax, out_edx));
+    t11 = (XI_AT(-8) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0xbbu, 0xbbu >> 8, 0xbbu >> 16, &pnx_callee_eax, out_edx));
     t12 = (*out_edx);
     *out_edx = t12;
     return t11;

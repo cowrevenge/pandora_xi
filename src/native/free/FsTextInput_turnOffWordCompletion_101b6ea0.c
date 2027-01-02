@@ -1,19 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b6ea0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b6ea0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "FsTextInput_turnOffWordCompletion_101b6ea0.h"
 
-void FsTextInput_turnOffWordCompletion(uint32_t *param_1, uint32_t *out_eax)
+void FsTextInput_turnOffWordCompletion(struct o_101b6ea0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 35969u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 60464u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 35972u) = (uint32_t)(0);
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    param_1->f_8c81_1 = (uint8_t)0;
+    param_1->f_ec30 = 0;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x8c84, 0x9adc)) = 0;
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_turnOffWordCompletion(a0, a1) FsTextInput_turnOffWordCompletion((struct o_101b6ea0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

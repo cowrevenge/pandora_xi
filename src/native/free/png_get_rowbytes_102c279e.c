@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_get_rowbytes_102c279e.h"
 
-void png_get_rowbytes(uint32_t param_1, struct o_100057d0_v234 *param_2, uintptr_t *out_eax)
+void png_get_rowbytes(uintptr_t param_1, struct o_10191930_0 *param_2, uintptr_t *out_eax)
 {
     if ((param_1 == 0) || (param_2 == 0))
     {
@@ -14,4 +14,4 @@ void png_get_rowbytes(uint32_t param_1, struct o_100057d0_v234 *param_2, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_rowbytes(a0, a1, a2) png_get_rowbytes((a0), (struct o_100057d0_v234 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define png_get_rowbytes(a0, a1, a2) png_get_rowbytes((uintptr_t)(uintptr_t)(a0), (struct o_10191930_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

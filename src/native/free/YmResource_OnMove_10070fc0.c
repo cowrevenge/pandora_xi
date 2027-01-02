@@ -9,7 +9,7 @@ uintptr_t YmResource_OnMove(struct o_10070fc0_0 *self, uint32_t in_edx, uintptr_
     XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10062ed0_10 *t1;
+    struct o_1001a660_10 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t2;
@@ -52,7 +52,7 @@ L_10070fe8:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = t8;
     t9 = self->f_0;
-    t10 = XI_CALL_AT(-8, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+    t10 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t9 + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t11 = (*out_edx);
     *out_edx = t11;
     return ((uint32_t)t10 & 0xffffff00u) | 1u;

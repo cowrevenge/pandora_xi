@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "GeneratorClone_IsFirstDwordNotEqual_1004e3b0.h"
 
-void GeneratorClone_IsFirstDwordNotEqual(struct o_100013c0_t3 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void GeneratorClone_IsFirstDwordNotEqual(uintptr_t *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_0 != param_2)));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(*param_1 != param_2)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_IsFirstDwordNotEqual(a0, a1, a2) GeneratorClone_IsFirstDwordNotEqual((struct o_100013c0_t3 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define GeneratorClone_IsFirstDwordNotEqual(a0, a1, a2) GeneratorClone_IsFirstDwordNotEqual((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

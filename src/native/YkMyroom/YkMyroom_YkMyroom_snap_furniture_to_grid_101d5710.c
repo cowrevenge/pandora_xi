@@ -7,75 +7,64 @@
 #include "YkFurniture_GetY_101cead0.h"
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 #include "YkFurniture_store_members_indirect_101ce0e0.h"
+#include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
 #include "YkMyroom_wraps_GetXSize_101ceb90.h"
 #include "YkMyroom_wraps_GetZSize_101cebb0.h"
 
-/* not converted yet: YkMyroom_YkMyroom_find_furniture_by_actor */
-#ifdef XI_JUDGE32
-#include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
-#ifdef XI_STACK
-#define YkMyroom_YkMyroom_find_furniture_by_actor(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YkMyroom_YkMyroom_find_furniture_by_actor)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define YkMyroom_YkMyroom_find_furniture_by_actor(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YkMyroom_YkMyroom_find_furniture_by_actor)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t YkMyroom_YkMyroom_find_furniture_by_actor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define YkMyroom_YkMyroom_find_furniture_by_actor(sp, ...) (YkMyroom_YkMyroom_find_furniture_by_actor)(__VA_ARGS__)
-#endif
-uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_101d5710_1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, struct o_101d5710_1 *machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_101d5710_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, struct o_101d5710_1 *machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-48)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(float *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(float *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (12)))
+#define arg_at_c (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_5c;
-    struct o_100013c0_t3 l_58;
-    struct o_100013c0_t3 l_54;
-    struct o_100013c0_t3 l_50;
-    struct o_100013c0_t3 l_4c;
-    struct o_10014390_v713 l_48;
-    struct o_10014390_v713 l_44;
-    struct o_10014390_v713 l_40;
-    struct o_10014390_v713 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10014390_v713 l_34;
-    struct o_10014390_v713 l_30;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6146 l_50;
+    struct o_10005a40_v6146 l_4c;
+    struct o_10005a40_v6653 l_48;
+    struct o_10005a40_v6653 l_44;
+    struct o_10005a40_v6653 l_40;
+    struct o_10005a40_v6653 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6653 l_34;
+    struct o_10005a40_v6653 l_30;
     float l_2c;
     float l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
-    uintptr_t l_1c;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6146 l_1c;
     uint32_t l_18;
     uint32_t l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     uintptr_t l_4;
-    struct o_10004eb0_0 a_c;
-    a_c.f_0 = (uint32_t)arg_0xc;
+    struct x_XiDateTime arg_at_c;
+    arg_at_c.tick_count = (uint32_t)arg_0xc;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -132,17 +121,17 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
     uint32_t loc_14;
     uint32_t loc_18;
     uint32_t loc_24;
-    uint32_t loc_28;
+    uintptr_t loc_28;
     uintptr_t loc_2c;
     double loc_34_f;
     double loc_3c_f;
     double loc_40_f;
     double loc_44_f;
     uint32_t loc_48;
-    uint32_t loc_4c;
-    uint32_t loc_50;
-    uint32_t loc_54;
-    uint32_t loc_58;
+    uintptr_t loc_4c;
+    uintptr_t loc_50;
+    uintptr_t loc_54;
+    uintptr_t loc_58;
     uintptr_t loc_8;
     uintptr_t loc_c;
     uintptr_t t1;
@@ -167,7 +156,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
     uintptr_t t33;
     uintptr_t t34;
     uintptr_t t37;
-    uint32_t t38;
+    uintptr_t t38;
     uintptr_t t39;
     uintptr_t t40;
     uintptr_t t41;
@@ -513,7 +502,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5904;
         case 28:
@@ -530,7 +519,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5916;
         case 29:
@@ -547,7 +536,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d591e;
         case 30:
@@ -564,7 +553,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5928;
         case 31:
@@ -1263,7 +1252,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c1f;
         case 98:
@@ -1280,7 +1269,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c34;
         case 99:
@@ -1297,7 +1286,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c54;
         case 100:
@@ -1314,7 +1303,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -1333,7 +1322,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -1352,7 +1341,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c78;
         case 103:
@@ -1369,7 +1358,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c80;
         case 104:
@@ -1386,7 +1375,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c84;
         case 105:
@@ -1403,7 +1392,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c88;
         case 106:
@@ -1420,7 +1409,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c8f;
         case 107:
@@ -1437,7 +1426,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_2c = *(uint32_t *)&l_2c;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5c9d;
         case 108:
@@ -1460,7 +1449,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
             loc_24 = l_24.f_0;
             loc_18 = l_18;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             goto E_101d5ca0;
         default:
@@ -1475,7 +1464,7 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
     l_c.f_0 = 0u;
     *(uint32_t *)&l_28 = 0x4e6e6b28u;
     *(uint32_t *)&l_2c = 0x4e6e6b28u;
-    l_1c = 0u;
+    l_1c.f_0 = 0u;
     l_38.f_0 = 0u;
     *(uint32_t *)&l_48.f_0 = 0u;
     *(uint32_t *)&l_44.f_0 = 0u;
@@ -1491,9 +1480,9 @@ uintptr_t YkMyroom_YkMyroom_snap_furniture_to_grid(uint32_t pnx_entry, struct o_
     eax = t1;
     ecx = g_10480af0.a_0[(uint16_t)t1];
 E_101d575e:;
-    t2 = ((struct o_1005e540_0 *)ecx)->f_a0;
+    t2 = ((struct o_1004e8d0_v14810 *)ecx)->f_a0;
     l_24.f_0 = t2;
-    if (((struct o_1005e540_0 *)ecx)->f_a0 == 0u)
+    if (((struct o_1004e8d0_v14810 *)ecx)->f_a0 == 0u)
     {
         loc_4c = in_ebx;
         loc_50 = in_ebp;
@@ -1524,9 +1513,9 @@ E_101d577c:;
 L_101d5784:;
 E_101d5784:;
     l_8.f_0 = edi;
-    if (self->f_24 != 2u)
+    if (self->f_24_1 != 2u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_24;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_24_1;
         loc_8 = edi;
     E_101d57a9:;
         d4 = (double)((float)((double)((int32_t)arg_0x8)));
@@ -1536,7 +1525,7 @@ E_101d5784:;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_24;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_24_1;
         loc_8 = edi;
     E_101d578f:;
         arg_0x8 = -(uint32_t)ecx;
@@ -1549,25 +1538,25 @@ E_101d5784:;
 E_101d57b5:;
     l_30.f_0 = (float)((float)((double)((float)x0)));
     *out_eax = eax;
-    t5 = XI_CALL_AT(-88, (uintptr_t)(*((struct o_10014390_v530 **)edi))->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)edi), (uintptr_t)0u, 0u);
+    t5 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)edi)) + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)edi), (uintptr_t)0u, 0u);
     eax = t5;
 E_101d57c3:;
-    t6 = *((uintptr_t *)eax);
+    t6 = ((struct o_10005a40_v6146 *)eax)->f_0;
     t7 = *((uintptr_t *)edi);
     arg_0x4 = t6;
     *out_eax = t6;
     *out_edx = t7;
-    t8 = XI_CALL_AT(-88, (uintptr_t)((struct o_10014390_v530 *)t7)->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)edi), (uintptr_t)0u, 0u);
+    t8 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)t7 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)edi), (uintptr_t)0u, 0u);
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_101d57d3:;
     l_5c.f_0 = edi;
-    t10 = *(uint32_t *)&((struct o_1000be50_v31 *)eax)->f_8;
+    t10 = *(uint32_t *)&((struct o_10036c70_v370 *)eax)->f_8;
     *(uint32_t *)&l_40.f_0 = t10;
     *out_eax = t10;
     *out_edx = edx;
-    t11 = YkMyroom_YkMyroom_find_furniture_by_actor(-96, (uintptr_t)self, edi, (*out_edx), out_edx);
+    t11 = (uintptr_t)YkMyroom_YkMyroom_find_furniture_by_actor((struct o_101d3e70_0 *)self, edi, (*out_edx), out_edx);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -1583,16 +1572,16 @@ E_101d57ec:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t13 = (YkFurniture_GetY((struct o_101cead0_0 *)((struct o_101cf0a0_6 *)esi), &pnx_callee_eax), pnx_callee_eax);
+        t13 = (YkFurniture_GetY((struct o_101cead0_0 *)((struct o_1001ac50_8 *)esi), &pnx_callee_eax), pnx_callee_eax);
     }
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
 E_101d57f3:;
-    l_1c = eax;
+    l_1c.f_0 = eax;
     *out_eax = eax;
     *out_edx = edx;
-    t15 = YkFurniture_CanHang(((struct x_YkFurniture *)esi));
+    t15 = YkFurniture_CanHang((struct o_101cd3b0_v381 *)((struct x_YkFurniture *)esi));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -1602,21 +1591,21 @@ E_101d57fe:;
         goto L_101d58c2;
     }
 E_101d5806:;
-    l_5c.f_0 = (uintptr_t)(&a_c);
+    l_5c.f_0 = (uintptr_t)(&arg_at_c);
     *out_eax = eax;
-    t17 = YkFurniture_store_members_indirect((struct o_1000fe50_1 *)((struct o_1003f440_13 *)esi), (struct o_10004ed0_0 *)(&a_c), out_ecx);
+    t17 = YkFurniture_store_members_indirect((struct o_10005a40_v6463 *)((struct o_10008020_16 *)esi), (struct o_10004ed0_0 *)(&arg_at_c), out_ecx);
     eax = t17;
 E_101d5812:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)edi);
     t18 = *((uintptr_t *)edi);
-    t19 = XI_CALL_AT(-88, (uintptr_t)((struct o_10014390_v530 *)t18)->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)edi), (uintptr_t)0u, 0u);
+    t19 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)t18 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)edi), (uintptr_t)0u, 0u);
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
 E_101d581c:;
     t21 = arg_0xc;
-    d22 = (double)((struct o_100277c0_0 *)eax)->f_4;
+    d22 = (double)((struct o_10020ba0_v534 *)eax)->f_4;
     arg_0x8 = xi_as_u32((float)((float)(-d22)));
     if ((uint32_t)t21 > 3u)
     {
@@ -1650,13 +1639,13 @@ E_101d5845:;
     *(uint32_t *)&l_48.f_0 = 0u;
     *(uint32_t *)&l_44.f_0 = 0u;
     l_14 = 0u;
-    l_10 = (uintptr_t)(&self->f_4c);
+    l_10.f_0 = (uintptr_t)(&self->p_4c);
     l_18 = 0u;
-    ebx = (uintptr_t)(&self->f_4c);
+    ebx = (uintptr_t)(&self->p_4c);
     ebp = (uintptr_t)self;
     loc_48 = 0u;
     loc_14 = 0u;
-    loc_10 = (uintptr_t)(&self->f_4c);
+    loc_10 = (uintptr_t)(&self->p_4c);
     loc_18 = 0u;
     loc_c = l_c.f_0;
     loc_2c = *(uint32_t *)&l_2c;
@@ -1673,7 +1662,7 @@ E_101d5928:;
         pnx_callee_eax = eax;
         t37 = (YkFurniture_YkFurniture_get_third_actor_model((struct o_101190f0_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
     }
-    t38 = (uint32_t)(*out_ecx);
+    t38 = (*out_ecx);
     t39 = (*out_edx);
     eax = t37;
     ecx = t38;
@@ -1683,7 +1672,7 @@ E_101d592d:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -1696,7 +1685,7 @@ E_101d5937:;
     {
         pnx_callee_eax = (*out_eax);
         *out_edx = edx;
-        pnx_callee_esi = (uint32_t)(*out_esi);
+        pnx_callee_esi = (*out_esi);
         t40 = (XiActor_GetHead(&pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     t41 = (*out_edx);
@@ -1707,7 +1696,7 @@ E_101d593c:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -1738,7 +1727,7 @@ E_101d594f:;
 E_101d5953:;
     loc_48 = *(uint32_t *)&l_48.f_0;
     loc_14 = l_14;
-    loc_10 = l_10;
+    loc_10 = l_10.f_0;
     loc_18 = l_18;
     loc_40_f = (double)l_40.f_0;
     loc_c = l_c.f_0;
@@ -1755,7 +1744,7 @@ E_101d5c1f:;
     }
 E_101d5c34:;
     l_14 = (uint32_t)(loc_14 + 1u);
-    l_10 = (uint32_t)((uint32_t)loc_10 + 0x144u);
+    l_10.f_0 = (uint32_t)((uint32_t)loc_10 + 0x144u);
     if (((int32_t)(loc_14 + 1u)) < 2)
     {
         eax = loc_14 + 1u;
@@ -1814,21 +1803,21 @@ E_101d5c8f:;
     *out_esi = l_54.f_0;
     *out_edi = l_58.f_0;
     *out_ebp = l_50.f_0;
-    return ((uint32_t)eax & 0xffff0000u) | ((struct o_1008e130_0 *)eax)->f_74;
+    return ((uint32_t)eax & 0xffff0000u) | ((struct o_1008e130_0 *)eax)->f_74_2;
 L_101d5871:;
 E_101d5871:;
     d26 = xi_fr(pnx_fcw, ((double)l_40.f_0) - ((double)xi_as_f32((uint32_t)arg_0x8)));
     *(uint32_t *)&l_48.f_0 = 0u;
     *(uint32_t *)&l_44.f_0 = 0u;
     l_14 = 0u;
-    l_10 = (uintptr_t)(&self->f_4c);
+    l_10.f_0 = (uintptr_t)(&self->p_4c);
     l_18 = 0u;
     l_40.f_0 = (float)((float)((double)((float)d26)));
-    ebx = (uintptr_t)(&self->f_4c);
+    ebx = (uintptr_t)(&self->p_4c);
     ebp = (uintptr_t)self;
     loc_48 = 0u;
     loc_14 = 0u;
-    loc_10 = (uintptr_t)(&self->f_4c);
+    loc_10 = (uintptr_t)(&self->p_4c);
     loc_18 = 0u;
     loc_40_f = (double)((float)d26);
     loc_c = l_c.f_0;
@@ -1848,7 +1837,7 @@ E_101d58b4:;
     goto L_101d5845;
 L_101d58c2:;
 E_101d58c2:;
-    t28 = ((struct o_101d5710_v928 *)esi)->f_6c;
+    t28 = ((struct o_101d5710_v928 *)esi)->a_0[0].f_6c;
     l_38.f_0 = t28;
     *out_eax = t28;
     *out_edx = edx;
@@ -1863,7 +1852,7 @@ E_101d58d0:;
     l_48.f_0 = (float)((float)((double)((float)d32)));
     *out_eax = eax;
     *out_edx = edx;
-    t33 = YkMyroom_wraps_GetZSize((uintptr_t)((struct o_101d2b10_v217 *)esi), pnx_st, pnx_top, pnx_fcw);
+    t33 = YkMyroom_wraps_GetZSize((uintptr_t)((struct x_YkFurniture *)esi), pnx_st, pnx_top, pnx_fcw);
     t34 = (*out_edx);
     d35 = xi_fpop(pnx_st, pnx_top);
     eax = t33;
@@ -1876,13 +1865,13 @@ E_101d58e1:;
 L_101d58eb:;
 E_101d58eb:;
     l_14 = 0u;
-    l_10 = (uintptr_t)(&self->f_4c);
+    l_10.f_0 = (uintptr_t)(&self->p_4c);
     l_18 = 0u;
-    ebx = (uintptr_t)(&self->f_4c);
+    ebx = (uintptr_t)(&self->p_4c);
     ebp = (uintptr_t)self;
     loc_48 = *(uint32_t *)&l_48.f_0;
     loc_14 = 0u;
-    loc_10 = (uintptr_t)(&self->f_4c);
+    loc_10 = (uintptr_t)(&self->p_4c);
     loc_18 = 0u;
     loc_40_f = (double)l_40.f_0;
     loc_c = l_c.f_0;
@@ -1906,7 +1895,7 @@ E_101d5958:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -1917,27 +1906,27 @@ E_101d5960:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)esi);
     t44 = *((uintptr_t *)esi);
-    t45 = XI_CALL_AT(-88, (uintptr_t)((struct o_10014390_v530 *)t44)->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
+    t45 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)t44 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
     t46 = (*out_edx);
     eax = t45;
     edx = t46;
 E_101d596a:;
     t47 = *((struct o_10014390_v530 **)esi);
-    d48 = xi_fr(pnx_fcw, ((double)((struct o_10014390_v713 *)eax)->f_0) - ((double)xi_as_f32((uint32_t)arg_0x4)));
+    d48 = xi_fr(pnx_fcw, ((double)((struct o_10005a40_v6653 *)eax)->f_0) - ((double)xi_as_f32((uint32_t)arg_0x4)));
     arg_0xc = xi_as_u32((float)((float)d48));
     *out_eax = (uintptr_t)t47;
     *out_edx = edx;
-    t49 = XI_CALL_AT(-88, (uintptr_t)t47->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
+    t49 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)t47 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
 E_101d597e:;
-    d51 = xi_fr(pnx_fcw, ((double)((struct o_1000be50_v31 *)eax)->f_8) - ((double)l_40.f_0));
+    d51 = xi_fr(pnx_fcw, ((double)((struct o_10036c70_v370 *)eax)->f_8) - ((double)l_40.f_0));
     l_5c.f_0 = esi;
     arg_0x8 = xi_as_u32((float)((float)d51));
-    *out_eax = (uintptr_t)((struct o_1000be50_v31 *)eax);
+    *out_eax = (uintptr_t)((struct o_10036c70_v370 *)eax);
     *out_edx = edx;
-    t52 = YkMyroom_YkMyroom_find_furniture_by_actor(-96, ebp, esi, (*out_edx), out_edx);
+    t52 = (uintptr_t)YkMyroom_YkMyroom_find_furniture_by_actor((struct o_101d3e70_0 *)ebp, esi, (*out_edx), out_edx);
     t53 = (*out_edx);
     eax = t52;
     edx = t53;
@@ -1950,7 +1939,7 @@ E_101d5991:;
 E_101d5997:;
     *out_eax = eax;
     *out_edx = edx;
-    t54 = YkFurniture_CanHang(((struct x_YkFurniture *)edi));
+    t54 = YkFurniture_CanHang((struct o_101cd3b0_v381 *)((struct x_YkFurniture *)edi));
     t55 = (*out_edx);
     eax = t54;
     edx = t55;
@@ -1962,18 +1951,18 @@ E_101d599e:;
 E_101d59a2:;
     l_5c.f_0 = (uintptr_t)(&l_4);
     *out_eax = eax;
-    t56 = YkFurniture_store_members_indirect((struct o_1000fe50_1 *)((struct o_1003f440_13 *)edi), (struct o_10004ed0_0 *)(&l_4), out_ecx);
+    t56 = YkFurniture_store_members_indirect((struct o_10005a40_v6463 *)((struct o_10008020_16 *)edi), (struct o_10004ed0_0 *)(&l_4), out_ecx);
     eax = t56;
 E_101d59ae:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)esi);
     t57 = *((uintptr_t *)esi);
-    t58 = XI_CALL_AT(-88, (uintptr_t)((struct o_10014390_v530 *)t57)->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
+    t58 = XI_CALL_AT(-88, (uintptr_t)(*(uint32_t *)((unsigned char *)t57 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
     t59 = (*out_edx);
     eax = t58;
     edx = t59;
 E_101d59b8:;
-    d60 = (double)((float)(-((double)((struct o_100277c0_0 *)eax)->f_4)));
+    d60 = (double)((float)(-((double)((struct o_10020ba0_v534 *)eax)->f_4)));
     l_3c.f_0 = (float)((float)d60);
     if ((uint32_t)l_4 > 3u)
     {
@@ -2002,12 +1991,12 @@ E_101d59d1:;
     arg_0x8 = xi_as_u32((float)((float)d63));
 L_101d5a03:;
 E_101d5a03:;
-    if (l_1c != 0)
+    if (l_1c.f_0 != 0)
     {
-        eax = l_1c;
+        eax = l_1c.f_0;
         goto L_101d5a4e;
     }
-    eax = l_1c;
+    eax = l_1c.f_0;
 E_101d5a0b:;
     d64 = (double)xi_as_f32((uint32_t)arg_0xc);
     if (!(d64 < ((double)g_103295d8)))
@@ -2066,7 +2055,7 @@ E_101d5a67:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2099,7 +2088,7 @@ E_101d5b16:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2127,7 +2116,7 @@ E_101d5b3a:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2170,7 +2159,7 @@ E_101d5bbf:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2199,14 +2188,14 @@ E_101d5bcc:;
         *(uint32_t *)&l_28 = (uint32_t)t88;
         eax = t88;
         loc_8 = esi;
-        loc_28 = (uint32_t)t88;
+        loc_28 = t88;
     }
 E_101d5bf9:;
     *out_eax = eax;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t89 = (YkFurniture_GetY((struct o_101cead0_0 *)(*((struct o_101cf0a0_6 **)ebx)), &pnx_callee_eax), pnx_callee_eax);
+        t89 = (YkFurniture_GetY((struct o_101cead0_0 *)(*((struct o_1001ac50_8 **)ebx)), &pnx_callee_eax), pnx_callee_eax);
     }
     t90 = (*out_edx);
     eax = t89;
@@ -2216,7 +2205,7 @@ E_101d5c00:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2231,7 +2220,7 @@ E_101d5c00:;
         {
             loc_48 = *(uint32_t *)&l_48.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_18 = l_18;
             loc_40_f = (double)l_40.f_0;
             loc_c = l_c.f_0;
@@ -2245,7 +2234,7 @@ E_101d5c00:;
             *(uint32_t *)&l_2c = (uint32_t)t93;
             loc_48 = *(uint32_t *)&l_48.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
+            loc_10 = l_10.f_0;
             loc_18 = l_18;
             loc_40_f = (double)l_40.f_0;
             loc_c = esi;
@@ -2277,7 +2266,7 @@ E_101d5a84:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2321,7 +2310,7 @@ E_101d5ad1:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2348,7 +2337,7 @@ E_101d5ad9:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2365,7 +2354,7 @@ E_101d5b53:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2395,7 +2384,7 @@ E_101d5b7a:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2411,7 +2400,7 @@ E_101d5b82:;
     {
         loc_48 = *(uint32_t *)&l_48.f_0;
         loc_14 = l_14;
-        loc_10 = l_10;
+        loc_10 = l_10.f_0;
         loc_18 = l_18;
         loc_40_f = (double)l_40.f_0;
         loc_c = l_c.f_0;
@@ -2436,8 +2425,7 @@ E_101d5ca0:;
     return eax;
 }
 
-#undef YkMyroom_YkMyroom_find_furniture_by_actor
-#undef a_c
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18
@@ -2463,4 +2451,4 @@ E_101d5ca0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_YkMyroom_snap_furniture_to_grid(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a11) YkMyroom_YkMyroom_snap_furniture_to_grid(((a0) == 0x101d575eu ? 1u : (a0) == 0x101d5770u ? 2u : (a0) == 0x101d577cu ? 3u : (a0) == 0x101d5784u ? 4u : (a0) == 0x101d578fu ? 5u : (a0) == 0x101d57a9u ? 6u : (a0) == 0x101d57b5u ? 7u : (a0) == 0x101d57c3u ? 8u : (a0) == 0x101d57d3u ? 9u : (a0) == 0x101d57e2u ? 10u : (a0) == 0x101d57ecu ? 11u : (a0) == 0x101d57f3u ? 12u : (a0) == 0x101d57feu ? 13u : (a0) == 0x101d5806u ? 14u : (a0) == 0x101d5812u ? 15u : (a0) == 0x101d581cu ? 16u : (a0) == 0x101d5832u ? 17u : (a0) == 0x101d5839u ? 18u : (a0) == 0x101d5845u ? 19u : (a0) == 0x101d5871u ? 20u : (a0) == 0x101d58a6u ? 21u : (a0) == 0x101d58b4u ? 22u : (a0) == 0x101d58c2u ? 23u : (a0) == 0x101d58d0u ? 24u : (a0) == 0x101d58e1u ? 25u : (a0) == 0x101d58ebu ? 26u : (a0) == 0x101d5904u ? 27u : (a0) == 0x101d5916u ? 28u : (a0) == 0x101d591eu ? 29u : (a0) == 0x101d5928u ? 30u : (a0) == 0x101d592du ? 31u : (a0) == 0x101d5937u ? 32u : (a0) == 0x101d593cu ? 33u : (a0) == 0x101d5944u ? 34u : (a0) == 0x101d5948u ? 35u : (a0) == 0x101d594fu ? 36u : (a0) == 0x101d5953u ? 37u : (a0) == 0x101d5958u ? 38u : (a0) == 0x101d5960u ? 39u : (a0) == 0x101d596au ? 40u : (a0) == 0x101d597eu ? 41u : (a0) == 0x101d5991u ? 42u : (a0) == 0x101d5997u ? 43u : (a0) == 0x101d599eu ? 44u : (a0) == 0x101d59a2u ? 45u : (a0) == 0x101d59aeu ? 46u : (a0) == 0x101d59b8u ? 47u : (a0) == 0x101d59cau ? 48u : (a0) == 0x101d59d1u ? 49u : (a0) == 0x101d59dfu ? 50u : (a0) == 0x101d59edu ? 51u : (a0) == 0x101d59f7u ? 52u : (a0) == 0x101d59ffu ? 53u : (a0) == 0x101d5a03u ? 54u : (a0) == 0x101d5a0bu ? 55u : (a0) == 0x101d5a20u ? 56u : (a0) == 0x101d5a22u ? 57u : (a0) == 0x101d5a37u ? 58u : (a0) == 0x101d5a39u ? 59u : (a0) == 0x101d5a4eu ? 60u : (a0) == 0x101d5a63u ? 61u : (a0) == 0x101d5a67u ? 62u : (a0) == 0x101d5a7eu ? 63u : (a0) == 0x101d5a84u ? 64u : (a0) == 0x101d5a99u ? 65u : (a0) == 0x101d5aaau ? 66u : (a0) == 0x101d5ab0u ? 67u : (a0) == 0x101d5ab6u ? 68u : (a0) == 0x101d5ac9u ? 69u : (a0) == 0x101d5ad1u ? 70u : (a0) == 0x101d5ad9u ? 71u : (a0) == 0x101d5ae8u ? 72u : (a0) == 0x101d5afdu ? 73u : (a0) == 0x101d5affu ? 74u : (a0) == 0x101d5b14u ? 75u : (a0) == 0x101d5b16u ? 76u : (a0) == 0x101d5b25u ? 77u : (a0) == 0x101d5b36u ? 78u : (a0) == 0x101d5b3au ? 79u : (a0) == 0x101d5b51u ? 80u : (a0) == 0x101d5b53u ? 81u : (a0) == 0x101d5b5fu ? 82u : (a0) == 0x101d5b72u ? 83u : (a0) == 0x101d5b7au ? 84u : (a0) == 0x101d5b82u ? 85u : (a0) == 0x101d5b91u ? 86u : (a0) == 0x101d5ba6u ? 87u : (a0) == 0x101d5ba8u ? 88u : (a0) == 0x101d5bbdu ? 89u : (a0) == 0x101d5bbfu ? 90u : (a0) == 0x101d5bccu ? 91u : (a0) == 0x101d5bedu ? 92u : (a0) == 0x101d5bf9u ? 93u : (a0) == 0x101d5c00u ? 94u : (a0) == 0x101d5c04u ? 95u : (a0) == 0x101d5c13u ? 96u : (a0) == 0x101d5c1fu ? 97u : (a0) == 0x101d5c34u ? 98u : (a0) == 0x101d5c54u ? 99u : (a0) == 0x101d5c69u ? 100u : (a0) == 0x101d5c6bu ? 101u : (a0) == 0x101d5c78u ? 102u : (a0) == 0x101d5c80u ? 103u : (a0) == 0x101d5c84u ? 104u : (a0) == 0x101d5c88u ? 105u : (a0) == 0x101d5c8fu ? 106u : (a0) == 0x101d5c9du ? 107u : (a0) == 0x101d5ca0u ? 108u : 0u), (struct o_101d5710_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_101d5710_1 *)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define YkMyroom_YkMyroom_snap_furniture_to_grid(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a11) YkMyroom_YkMyroom_snap_furniture_to_grid(((a0) == 0x101d575eu ? 1u : (a0) == 0x101d5770u ? 2u : (a0) == 0x101d577cu ? 3u : (a0) == 0x101d5784u ? 4u : (a0) == 0x101d578fu ? 5u : (a0) == 0x101d57a9u ? 6u : (a0) == 0x101d57b5u ? 7u : (a0) == 0x101d57c3u ? 8u : (a0) == 0x101d57d3u ? 9u : (a0) == 0x101d57e2u ? 10u : (a0) == 0x101d57ecu ? 11u : (a0) == 0x101d57f3u ? 12u : (a0) == 0x101d57feu ? 13u : (a0) == 0x101d5806u ? 14u : (a0) == 0x101d5812u ? 15u : (a0) == 0x101d581cu ? 16u : (a0) == 0x101d5832u ? 17u : (a0) == 0x101d5839u ? 18u : (a0) == 0x101d5845u ? 19u : (a0) == 0x101d5871u ? 20u : (a0) == 0x101d58a6u ? 21u : (a0) == 0x101d58b4u ? 22u : (a0) == 0x101d58c2u ? 23u : (a0) == 0x101d58d0u ? 24u : (a0) == 0x101d58e1u ? 25u : (a0) == 0x101d58ebu ? 26u : (a0) == 0x101d5904u ? 27u : (a0) == 0x101d5916u ? 28u : (a0) == 0x101d591eu ? 29u : (a0) == 0x101d5928u ? 30u : (a0) == 0x101d592du ? 31u : (a0) == 0x101d5937u ? 32u : (a0) == 0x101d593cu ? 33u : (a0) == 0x101d5944u ? 34u : (a0) == 0x101d5948u ? 35u : (a0) == 0x101d594fu ? 36u : (a0) == 0x101d5953u ? 37u : (a0) == 0x101d5958u ? 38u : (a0) == 0x101d5960u ? 39u : (a0) == 0x101d596au ? 40u : (a0) == 0x101d597eu ? 41u : (a0) == 0x101d5991u ? 42u : (a0) == 0x101d5997u ? 43u : (a0) == 0x101d599eu ? 44u : (a0) == 0x101d59a2u ? 45u : (a0) == 0x101d59aeu ? 46u : (a0) == 0x101d59b8u ? 47u : (a0) == 0x101d59cau ? 48u : (a0) == 0x101d59d1u ? 49u : (a0) == 0x101d59dfu ? 50u : (a0) == 0x101d59edu ? 51u : (a0) == 0x101d59f7u ? 52u : (a0) == 0x101d59ffu ? 53u : (a0) == 0x101d5a03u ? 54u : (a0) == 0x101d5a0bu ? 55u : (a0) == 0x101d5a20u ? 56u : (a0) == 0x101d5a22u ? 57u : (a0) == 0x101d5a37u ? 58u : (a0) == 0x101d5a39u ? 59u : (a0) == 0x101d5a4eu ? 60u : (a0) == 0x101d5a63u ? 61u : (a0) == 0x101d5a67u ? 62u : (a0) == 0x101d5a7eu ? 63u : (a0) == 0x101d5a84u ? 64u : (a0) == 0x101d5a99u ? 65u : (a0) == 0x101d5aaau ? 66u : (a0) == 0x101d5ab0u ? 67u : (a0) == 0x101d5ab6u ? 68u : (a0) == 0x101d5ac9u ? 69u : (a0) == 0x101d5ad1u ? 70u : (a0) == 0x101d5ad9u ? 71u : (a0) == 0x101d5ae8u ? 72u : (a0) == 0x101d5afdu ? 73u : (a0) == 0x101d5affu ? 74u : (a0) == 0x101d5b14u ? 75u : (a0) == 0x101d5b16u ? 76u : (a0) == 0x101d5b25u ? 77u : (a0) == 0x101d5b36u ? 78u : (a0) == 0x101d5b3au ? 79u : (a0) == 0x101d5b51u ? 80u : (a0) == 0x101d5b53u ? 81u : (a0) == 0x101d5b5fu ? 82u : (a0) == 0x101d5b72u ? 83u : (a0) == 0x101d5b7au ? 84u : (a0) == 0x101d5b82u ? 85u : (a0) == 0x101d5b91u ? 86u : (a0) == 0x101d5ba6u ? 87u : (a0) == 0x101d5ba8u ? 88u : (a0) == 0x101d5bbdu ? 89u : (a0) == 0x101d5bbfu ? 90u : (a0) == 0x101d5bccu ? 91u : (a0) == 0x101d5bedu ? 92u : (a0) == 0x101d5bf9u ? 93u : (a0) == 0x101d5c00u ? 94u : (a0) == 0x101d5c04u ? 95u : (a0) == 0x101d5c13u ? 96u : (a0) == 0x101d5c1fu ? 97u : (a0) == 0x101d5c34u ? 98u : (a0) == 0x101d5c54u ? 99u : (a0) == 0x101d5c69u ? 100u : (a0) == 0x101d5c6bu ? 101u : (a0) == 0x101d5c78u ? 102u : (a0) == 0x101d5c80u ? 103u : (a0) == 0x101d5c84u ? 104u : (a0) == 0x101d5c88u ? 105u : (a0) == 0x101d5c8fu ? 106u : (a0) == 0x101d5c9du ? 107u : (a0) == 0x101d5ca0u ? 108u : 0u), (struct o_101d5710_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_101d5710_1 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

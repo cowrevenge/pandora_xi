@@ -10,9 +10,9 @@ uintptr_t CTkEventMsgData_ctor(struct o_10136900_0 *self, uintptr_t in_df, uintp
     uintptr_t edi;
     uintptr_t t1;
     *out_edx = in_edx;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)self);
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)self);
     t1 = (*out_edx);
-    edi = (uintptr_t)(&self->f_4);
+    edi = (uintptr_t)(&self->a_0[0].f_4_4);
     eax = 0u;
     ecx = 0x80u;
     while (ecx)
@@ -22,8 +22,8 @@ uintptr_t CTkEventMsgData_ctor(struct o_10136900_0 *self, uintptr_t in_df, uintp
         ecx--;
     }
     ((struct o_1012b2d0_v12 *)edi)->f_0_2 = (uint16_t)((uint16_t)((uint16_t)eax));
-    self->f_206 = (uint8_t)0u;
-    self->f_207 = (uint8_t)0u;
+    self->a_0[64].f_6_1 = (uint8_t)0u;
+    self->a_0[64].f_7_1 = (uint8_t)0u;
     self->f_208 = (uint16_t)0u;
     *out_edx = t1;
     return (uintptr_t)self;

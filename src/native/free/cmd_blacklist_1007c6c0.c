@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "cmd_blacklist_1007c6c0.h"
 #include "YkWndBlackMain_YkWndBlackMain_OpenBlack_101def10.h"
-
-/* not converted yet: cmd_query_player_by_name */
-#ifdef XI_JUDGE32
 #include "cmd_query_player_by_name_1007c740.h"
-#ifdef XI_STACK
-#define cmd_query_player_by_name(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(cmd_query_player_by_name)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define cmd_query_player_by_name(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(cmd_query_player_by_name)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t cmd_query_player_by_name(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define cmd_query_player_by_name(sp, ...) (cmd_query_player_by_name)(__VA_ARGS__)
-#endif
+
 uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -83,7 +72,7 @@ uint32_t cmd_blacklist(uint32_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_
     edx = t2;
     t3 = ((struct o_10078260_v92 *)edx)->f_8;
     *out_edx = edx;
-    ((uint32_t)cmd_query_player_by_name(-20, (uintptr_t)((void *)(*out_ecx)), t3, (uintptr_t)c_1007c7c0, edx, &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-20) cmd_query_player_by_name(((void *)(*out_ecx)), t3, (void *)c_1007c7c0, edx, &pnx_callee_eax, out_ecx, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     return arg3;
@@ -124,7 +113,7 @@ L_1007c701:;
     }
     t5 = ((struct o_10078260_v92 *)edx)->f_8;
     *out_edx = edx;
-    ((uint32_t)cmd_query_player_by_name(-20, (uintptr_t)((void *)(*out_ecx)), t5, (uintptr_t)c_1007c920, edx, &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-20) cmd_query_player_by_name(((void *)(*out_ecx)), t5, (void *)c_1007c920, edx, &pnx_callee_eax, out_ecx, out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return arg3;
@@ -138,8 +127,6 @@ L_1007c736:;
     return arg3;
     return (uint32_t)eax;
 }
-
-#undef cmd_query_player_by_name
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define cmd_blacklist(a0, a1, a2, a3, a4, a5) (XI_SP(a3) cmd_blacklist((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

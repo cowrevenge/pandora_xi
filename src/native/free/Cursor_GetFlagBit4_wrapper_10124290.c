@@ -28,7 +28,7 @@ void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t 
         case 0x51:
             ;
         case 0x52:
-            cVar1 = (Cursor_GetFlagBit4((uint8_t *)((struct x_menu_conf1 *)(*out_ecx)), 69u, &pnx_callee_eax), 0u);
+            cVar1 = (Cursor_GetFlagBit4((struct o_10123f40_0 *)((struct o_100384b0_1 *)(*out_ecx)), 69u, &pnx_callee_eax), 0u);
             *out_eax = (uint32_t)(cVar1 == '\0');
             return;
         default:

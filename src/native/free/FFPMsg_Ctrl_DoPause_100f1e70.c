@@ -1,31 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1e70 */
 #define XI_TYPED
 #include "FFPMsg_Ctrl_DoPause_100f1e70.h"
+#include "FFMsg_MsgOperation_AbortStep_100f2b80.h"
 #include "FFMsg_MsgOperation_Clear_100f2a70.h"
 #include "FFMsg_MsgOperation_IsAbortable_100f2c40.h"
 #include "pol_viewer_api_slot_480_1031044e.h"
 
-/* not converted yet: FFMsg_MsgOperation_AbortStep */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_AbortStep_100f2b80.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_AbortStep(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FFMsg_MsgOperation_AbortStep)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#else
-#define FFMsg_MsgOperation_AbortStep(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FFMsg_MsgOperation_AbortStep)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#endif
-#else
-extern void FFMsg_MsgOperation_AbortStep(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FFMsg_MsgOperation_AbortStep(sp, ...) (FFMsg_MsgOperation_AbortStep)(__VA_ARGS__)
-#endif
 uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_100f1e70_1 *machine_edi, struct o_100f1e70_7 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -54,8 +43,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1e7a;
         case 2:
             eax = (*out_eax);
@@ -63,8 +52,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1e8a;
         case 3:
             eax = (*out_eax);
@@ -72,8 +61,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1e8f;
         case 4:
             eax = (*out_eax);
@@ -81,8 +70,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1e99;
         case 5:
             eax = (*out_eax);
@@ -90,8 +79,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1e9e;
         case 6:
             eax = (*out_eax);
@@ -100,8 +89,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
             in_esi = l_8.f_0;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100f1ea6;
         case 7:
@@ -111,8 +100,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
             in_esi = l_8.f_0;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100f1eab;
         case 8:
@@ -122,8 +111,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
             in_esi = l_8.f_0;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100f1eb5;
         case 9:
@@ -133,8 +122,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
             in_esi = l_8.f_0;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100f1ebc;
         case 10:
@@ -144,8 +133,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             esi = (uintptr_t)machine_esi;
             self = machine_edi;
             in_esi = l_8.f_0;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100f1ec3;
         case 11:
@@ -154,8 +143,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ecb;
         case 12:
             eax = (*out_eax);
@@ -163,8 +152,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ed0;
         case 13:
             eax = (*out_eax);
@@ -172,8 +161,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ed5;
         case 14:
             eax = (*out_eax);
@@ -181,8 +170,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1eda;
         case 15:
             eax = (*out_eax);
@@ -190,8 +179,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ede;
         case 16:
             eax = (*out_eax);
@@ -199,8 +188,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ee5;
         case 17:
             eax = (*out_eax);
@@ -208,8 +197,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1eed;
         case 18:
             eax = (*out_eax);
@@ -217,8 +206,8 @@ uintptr_t FFPMsg_Ctrl_DoPause(uint32_t pnx_entry, struct o_100f1e70_1 *self, uin
             edx = (*out_edx);
             in_esi = (uintptr_t)machine_esi;
             self = machine_edi;
-            in_edi = l_4;
-            *out_edi = l_4;
+            in_edi = l_4.f_0;
+            *out_edi = l_4.f_0;
             goto E_100f1ef4;
         default:
             break;
@@ -311,10 +300,10 @@ E_100f1ec3:;
                     {
                         eax = ((uint32_t)eax & 0xffffff00u) | self->f_6;
                     E_100f1ee5:;
-                        *out_eax = (uintptr_t)((uintptr_t *)eax);
+                        *out_eax = (uintptr_t)((uintptr_t **)eax);
                         {
-                            pnx_callee_eax = (uintptr_t)((uintptr_t *)(*out_eax));
-                            t10 = (FFMsg_MsgOperation_AbortStep(-8, 0x0u, self->f_28, reg_ebx, (*out_edi), edx, (*out_esi), reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+                            pnx_callee_eax = (uintptr_t)((uintptr_t **)(*out_eax));
+                            t10 = ((XI_AT(-8) FFMsg_MsgOperation_AbortStep(0u, (struct o_100f2b80_1 *)self->f_28, reg_ebx, (*out_edi), edx, (*out_esi), reg_ebx, (*out_edi), (struct o_100f2b80_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
                         }
                         eax = t10;
                     E_100f1eed:;
@@ -331,7 +320,6 @@ E_100f1ef4:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef FFMsg_MsgOperation_AbortStep
 #undef l_4
 #undef l_8
 

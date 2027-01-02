@@ -18,7 +18,7 @@ void FsErrorQueue_hasError(struct o_101a09d0_0 *param_1, uintptr_t *out_eax, uin
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
-    t1 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)param_1->f_18, (*out_eax));
+    t1 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)param_1->f_18, (*out_eax));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -34,7 +34,7 @@ void FsErrorQueue_hasError(struct o_101a09d0_0 *param_1, uintptr_t *out_eax, uin
     }
 L_101a09e4:;
     *out_eax = (uint32_t)eax;
-    t3 = Event_Wait((struct o_1001b0f0_v31 *)param_1->f_18, 0xffffffffu, &pnx_callee_eax, out_edx);
+    t3 = Event_Wait((struct o_1001af60_v5 *)param_1->f_18, 0xffffffffu, &pnx_callee_eax, out_edx);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

@@ -3,7 +3,7 @@
 #include "SqConnector_CreateFromFields_1028d890.h"
 #include "SqcoConnector_Create_1028d6f0.h"
 
-struct o_102505a0_v123 *SqConnector_CreateFromFields(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqConnector_CreateFromFields(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,7 +23,7 @@ struct o_102505a0_v123 *SqConnector_CreateFromFields(uintptr_t param_1, uintptr_
         eax->f_28 = param_4;
         eax->f_2c = param_5;
     }
-    return (struct o_102505a0_v123 *)eax;
+    return (uintptr_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

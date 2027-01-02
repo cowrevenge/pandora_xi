@@ -7,13 +7,13 @@ uint32_t ntTcpDLLGetError_wrapper(uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
-#define l_100 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (-256)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-260)))
+#define l_100 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_108;
-    struct o_10010020_4 l_104;
-    struct o_10004eb0_0 l_100;
+    struct o_10005a40_v6732 l_108;
+    struct o_10005a40_v6732 l_104;
+    struct x_XiDateTime l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t t1;

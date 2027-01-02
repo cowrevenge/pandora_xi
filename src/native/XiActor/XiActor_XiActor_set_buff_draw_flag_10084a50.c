@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_set_buff_draw_flag_10084a50.h"
 
-uint32_t XiActor_XiActor_set_buff_draw_flag(struct o_10084a30_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t XiActor_XiActor_set_buff_draw_flag(struct o_10083260_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
     struct o_10083260_v3 *ecx;
@@ -28,4 +28,4 @@ uint32_t XiActor_XiActor_set_buff_draw_flag(struct o_10084a30_0 *self, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_set_buff_draw_flag(a0, a1, a2, a3, a4) XiActor_XiActor_set_buff_draw_flag((struct o_10084a30_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiActor_XiActor_set_buff_draw_flag(a0, a1, a2, a3, a4) XiActor_XiActor_set_buff_draw_flag((struct o_10083260_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

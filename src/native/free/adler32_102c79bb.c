@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "adler32_102c79bb.h"
 
-uint32_t adler32(uint32_t arg1, struct x_KzFQuat *arg2, uint32_t arg_0xc)
+uint32_t adler32(uint32_t arg1, struct o_10003710_v59 *arg2, uint32_t arg_0xc)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -107,4 +107,4 @@ uint32_t adler32(uint32_t arg1, struct x_KzFQuat *arg2, uint32_t arg_0xc)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define adler32(a0, a1, a2, a3) adler32((a0), (struct x_KzFQuat *)(uintptr_t)(a1), (a3))
+#define adler32(a0, a1, a2, a3) adler32((a0), (struct o_10003710_v59 *)(uintptr_t)(a1), (a3))

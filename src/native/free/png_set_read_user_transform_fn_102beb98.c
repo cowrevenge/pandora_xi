@@ -2,12 +2,14 @@
 #define XI_TYPED
 #include "png_set_read_user_transform_fn_102beb98.h"
 
-void png_set_read_user_transform_fn(struct o_102beb98_0 *param_1, uint32_t param_2)
+uintptr_t png_set_read_user_transform_fn(struct o_102beb98_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_72 = (uint8_t)((uint32_t)(param_1->f_72 | 0x10));
+    uint32_t t1;
+    t1 = param_1->f_72_1;
+    param_1->f_72_1 = (uint8_t)((uint8_t)(t1 | 0x10u));
     param_1->f_58 = param_2;
-    return;
+    return (uintptr_t)param_1;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_read_user_transform_fn(a0, a1) png_set_read_user_transform_fn((struct o_102beb98_0 *)(uintptr_t)(a0), (a1))
+#define png_set_read_user_transform_fn(a0, a1) ((uint32_t)(uintptr_t)png_set_read_user_transform_fn((struct o_102beb98_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

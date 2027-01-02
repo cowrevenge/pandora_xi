@@ -15,7 +15,7 @@ void CBaseList_AddTailI(uint32_t pnx_entry, struct o_10269cb0_1 *self, uintptr_t
     uintptr_t ecx;
     struct o_10269cb0_v20 *t1;
     uint32_t t2;
-    struct o_1003b4e0_4 *t3;
+    struct o_100ab9a0_v6 *t3;
     uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
@@ -88,7 +88,7 @@ E_10269cba:;
 L_10269ccb:;
 E_10269ccb:;
     *out_eax = eax;
-    t3 = ((struct o_1003b4e0_4 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
+    t3 = ((struct o_100ab9a0_v6 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), out_eax, out_ecx, out_edx)));
     if (t3 != 0)
     {
         eax = (uintptr_t)t3;
@@ -99,10 +99,10 @@ E_10269cd9:;
     return;
 L_10269cdd:;
 E_10269cdd:;
-    ((struct o_10038a20_0 *)eax)->f_4 = 0u;
-    ((struct o_10038a20_0 *)eax)->f_8 = arg1;
+    ((struct o_100abc70_0 *)eax)->f_4 = 0u;
+    ((struct o_100abc70_0 *)eax)->f_8 = arg1;
     t4 = (uintptr_t)self->f_4;
-    ((struct o_10038a20_0 *)eax)->f_0 = t4;
+    ((struct o_100abc70_0 *)eax)->f_0 = t4;
     if (self->f_4 != 0)
     {
         ecx = (uintptr_t)self->f_4;
@@ -117,7 +117,7 @@ E_10269cf7:;
     return;
 L_10269d07:;
 E_10269d07:;
-    ((struct o_1003b210_v268 *)ecx)->f_4 = (uintptr_t)((struct o_100bbd80_v181 *)eax);
+    ((struct o_10039410_0 *)ecx)->f_4 = (uintptr_t)((struct o_100bbd80_v181 *)eax);
     t6 = self->f_8;
     self->f_4 = ((struct o_100bbd80_v181 *)eax);
     self->f_8 = (uint32_t)(t6 + 1u);

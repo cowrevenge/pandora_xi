@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "EncodePremult_102f2279.h"
 
-uint32_t EncodePremult(struct x_KzFQuat *self, struct x_KzFQuat *in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t EncodePremult(struct o_10003710_v59 *self, struct o_10003710_v59 *in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -35,4 +35,4 @@ L_102f227d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EncodePremult(a0, a1, a2, a3, a4) EncodePremult((struct x_KzFQuat *)(uintptr_t)(a0), (struct x_KzFQuat *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define EncodePremult(a0, a1, a2, a3, a4) EncodePremult((struct o_10003710_v59 *)(uintptr_t)(a0), (struct o_10003710_v59 *)(uintptr_t)(a1), (a2), (a3), (a4))

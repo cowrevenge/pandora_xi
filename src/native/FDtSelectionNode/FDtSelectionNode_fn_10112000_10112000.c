@@ -3,20 +3,9 @@
 #include "FDtSelectionNode_fn_10112000_10112000.h"
 #include "FDtQuestionNode_wraps_free_10112240.h"
 #include "FDtQuestionNode_wraps_free_a_10112150.h"
+#include "GNHeap_free_filled_10108600.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: GNHeap_free_filled */
-#ifdef XI_JUDGE32
-#include "GNHeap_free_filled_10108600.h"
-#ifdef XI_STACK
-#define GNHeap_free_filled(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(GNHeap_free_filled)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define GNHeap_free_filled(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16) ((uintptr_t)(uint32_t)(GNHeap_free_filled)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t GNHeap_free_filled(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNHeap_free_filled(sp, ...) (GNHeap_free_filled)(__VA_ARGS__)
-#endif
 uintptr_t FDtSelectionNode_fn_10112000(uint32_t pnx_entry, struct o_10112000_1 *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10112000_1 *machine_ebp, struct o_10112000_9 *machine_edi, struct o_10112000_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -40,10 +29,10 @@ uintptr_t FDtSelectionNode_fn_10112000(uint32_t pnx_entry, struct o_10112000_1 *
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_1006baf0_1 *t1;
+    struct o_100030c0_v5 *t1;
     uintptr_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
@@ -51,8 +40,8 @@ uintptr_t FDtSelectionNode_fn_10112000(uint32_t pnx_entry, struct o_10112000_1 *
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
-    struct o_10111f10_v117 *t2;
-    uint32_t t20;
+    struct o_10112000_9 *t2;
+    uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
@@ -361,10 +350,10 @@ uintptr_t FDtSelectionNode_fn_10112000(uint32_t pnx_entry, struct o_10112000_1 *
         eax = (uintptr_t)self->f_10;
     L_10112022:;
     E_10112022:;
-        ((struct o_10110ca0_v206 *)eax)->f_0 = 0u;
-        if (((struct o_10110ca0_v206 *)eax)->f_8 != 0)
+        ((struct o_10112000_v104 *)eax)->f_0 = 0u;
+        if (((struct o_10112000_v104 *)eax)->f_8 != 0)
         {
-            eax = (uintptr_t)((struct o_10110ca0_v206 *)eax)->f_8;
+            eax = (uintptr_t)((struct o_10112000_v104 *)eax)->f_8;
             goto L_10112022;
         }
     }
@@ -400,8 +389,8 @@ E_10112033:;
         edx = t4;
     }
 E_10112048:;
-    t5 = ((struct o_10111f10_v127 *)esi)->f_8;
-    ((struct o_10111f10_v127 *)esi)->f_0 = 0xefefefefu;
+    t5 = ((struct o_10112000_v120 *)esi)->f_8;
+    ((struct o_10112000_v120 *)esi)->f_0 = 0xefefefefu;
     if (t5 == 0)
     {
         ecx = t5;
@@ -416,7 +405,7 @@ E_10112048:;
         *out_eax = eax;
         {
             pnx_callee_eax = (*out_eax);
-            t6 = (uint32_t)(XI_AT(-24) FDtQuestionNode_wraps_free(0u, (struct o_1006ae30_v97 *)ecx, 1u, edx, (*out_esi), (struct o_1006ae30_v97 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+            t6 = (uint32_t)(XI_AT(-24) FDtQuestionNode_wraps_free(0u, (struct o_1010b790_v114 *)ecx, 1u, edx, (*out_esi), (struct o_1010b790_v114 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
         }
         t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
@@ -429,7 +418,7 @@ E_1011205c:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        GNHeap_free_filled(-24, 0x0u, esi, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-24) GNHeap_free_filled(0u, esi, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -444,8 +433,8 @@ E_1011205c:;
     edx = t10;
 L_1011206b:;
 E_1011206b:;
-    self->f_10 = (struct o_10112000_12 *)(&self->f_14);
-    self->f_18 = (struct o_1006baf0_1 *)(&self->f_8);
+    self->f_10 = (struct o_10110f00_v224 *)(&self->f_14);
+    self->f_18 = (struct o_100030c0_v5 *)(&self->f_8);
     self->f_6 = (uint16_t)0u;
     self->f_10 = 0;
     if (self->f_14 == 0)
@@ -458,7 +447,7 @@ E_1011206b:;
     E_10112084:;
         *out_eax = eax;
         t11 = (XI_AT(-24) operator_delete(eax, &pnx_callee_eax, out_ecx));
-        t12 = (uint32_t)(*out_ecx);
+        t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
         ecx = t12;
@@ -474,14 +463,14 @@ E_1011208d:;
         *out_edi = (uintptr_t)(&self->f_8);
         *out_ebp = (uintptr_t)self;
         *out_eax = eax;
-        t14 = ((XI_AT(-20) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)((struct o_10112000_12 *)esi), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t14 = ((XI_AT(-20) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)((struct o_1000f5a0_v229 *)esi), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t15 = (*out_ecx);
         t16 = (*out_edx);
         *out_ecx = t15;
         *out_edx = t16;
         {
             pnx_callee_eax = (*out_eax);
-            GNHeap_free_filled(-24, 0x0u, (uintptr_t)((struct o_10112000_12 *)esi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            (XI_AT(-24) GNHeap_free_filled(0u, (uintptr_t)((struct o_1000f5a0_v229 *)esi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t17 = (*out_ecx);
         t18 = (*out_edx);
@@ -499,7 +488,7 @@ E_101120aa:;
     E_101120b1:;
         *out_eax = eax;
         t19 = (XI_AT(-20) operator_delete(eax, &pnx_callee_eax, out_ecx));
-        t20 = (uint32_t)(*out_ecx);
+        t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
         ecx = t20;
@@ -512,17 +501,17 @@ E_101120ba:;
         edi = (uintptr_t)self->f_10;
     E_101120c7:;
         *out_ebx = 0u;
-        *out_edi = (uintptr_t)((struct o_10112000_12 *)edi);
+        *out_edi = (uintptr_t)((struct o_1000f5a0_v229 *)edi);
         *out_ebp = (uintptr_t)self;
         *out_eax = eax;
-        t22 = ((XI_AT(-16) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)((struct o_10112000_12 *)edi), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t22 = ((XI_AT(-16) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)((struct o_1000f5a0_v229 *)edi), edx, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t23 = (*out_ecx);
         t24 = (*out_edx);
         *out_ecx = t23;
         *out_edx = t24;
         {
             pnx_callee_eax = (*out_eax);
-            t25 = GNHeap_free_filled(-20, 0x0u, (uintptr_t)((struct o_10112000_12 *)edi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t25 = (XI_AT(-20) GNHeap_free_filled(0u, (uintptr_t)((struct o_1000f5a0_v229 *)edi), 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t26 = (*out_ecx);
         t27 = (*out_edx);
@@ -537,7 +526,7 @@ E_101120d7:;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            GNHeap_free_filled(-20, 0x0u, (uintptr_t)self, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            (XI_AT(-20) GNHeap_free_filled(0u, (uintptr_t)self, 0u, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t28 = (*out_edx);
         edx = t28;
@@ -551,7 +540,6 @@ E_101120e7:;
     return (uintptr_t)self;
 }
 
-#undef GNHeap_free_filled
 #undef l_10
 #undef l_4
 #undef l_8

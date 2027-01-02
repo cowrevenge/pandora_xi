@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtXi_fn_10114620_10114620.h"
 
-uint32_t FDtXi_fn_10114620(uintptr_t *arg1, uint32_t arg2)
+uintptr_t FDtXi_fn_10114620(struct o_1004e8d0_v14858 *arg1, uint32_t arg2)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -33,4 +33,4 @@ uint32_t FDtXi_fn_10114620(uintptr_t *arg1, uint32_t arg2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtXi_fn_10114620(a0, a1) FDtXi_fn_10114620((uintptr_t *)(uintptr_t)(a0), (a1))
+#define FDtXi_fn_10114620(a0, a1) ((uint32_t)(uintptr_t)FDtXi_fn_10114620((struct o_1004e8d0_v14858 *)(uintptr_t)(a0), (a1)))

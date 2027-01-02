@@ -8,6 +8,7 @@ def kind(t):
     if t.obj is None: return 'word' if t.cp else 'u32'
     return 'word' if t.num else 'ptr'
 # ---------------------------------------------------------------- names and layouts
+FLG=open('/tmp/fl').read() if os.path.exists('/tmp/fl') else 'ABC'
 HINT={}; LAY={}; GN={}; ALI={}
 def hints(live):
     for u in UN.values(): u.st={}
@@ -88,6 +89,7 @@ def ptype(o):
     o=fo(o)
     if not o.cells and not o.idx and not o.subs and not o.imgs and not o.siz and not o.wm and not o.step: return 'void *'
     s=simple(o)
+    if not s and RAWM[0]: OPQ.setdefault(id(o),o)
     return (s+' *' if not s.endswith('*') else s+'*') if s else 'struct %s *'%oname(o)
 def scal(t,w):
     c=ctype(t,w); return not c.endswith('*') and c!='uintptr_t'
@@ -162,19 +164,23 @@ def _layout(o):
             out.append((run[0],4,'cell',WT) if len(run)==1 else (run[0],4*len(run),'arr',(4,len(run),WOBJ,'uintptr_t'))); run=[]
         if fr: run.append(a)
         elif a is not None: out.append((a,4,'cell',WT))
-    num=lambda v: scal(v[3],v[1]) if v[2]=='cell' else v[3][3] is not None and not v[3][3].endswith('*') and v[3][3]!='uintptr_t'
-    big=[v for v in out if not num(v)]; cf=CONF[id(o)]=set((b,-st) for b,st in lost); keep=[]
-    big.sort(key=lambda x:(x[0],x[2]!='cell',-x[1])); at_=-1
-    for v in big:                                                 # pointers stay, what overlaps them cannot be read
-        if v[0]<at_:
-            cf.add((v[0],v[1] if v[2]=='cell' else -v[3][0])); continue
-        keep.append(v); at_=v[0]+v[1]
-    iv=[(v[0],v[0]+v[1]) for v in keep]; big_=list(keep)
-    for v in out:
-        if num(v):
-            if v[2]=='cell' and (lambda h: len(h)==1 and h[0][0]<=v[0] and (h[0][2]=='cell' and v[0]+v[1]<=h[0][0]+4 or h[0][2]=='arr' and v[0]+v[1]<=h[0][0]+h[0][1] and gr(v[0])==gr(v[0]+v[1]-1)))([z for z in big_ if z[0]<v[0]+v[1] and v[0]<z[0]+z[1]]): keep.append(v)     # low bytes of the pointer: they lie the same in 64-bit
-            elif any(a<v[0]+v[1] and v[0]<b for a,b in iv): cf.add((v[0],v[1]) if v[2]=='cell' else (v[0],-v[3][0]))
-            else: keep.append(v)
+    num=lambda v: scal(v[3],v[1]) if v[2]=='cell' else (v[3][3] is not None and not v[3][3].endswith('*') and v[3][3]!='uintptr_t' if v[3][3] is not None or 'C' not in FLG else not haswide(v[3][2]))
+    while 1:
+        big=[v for v in out if not num(v)]; cf=CONF[id(o)]=set((b,-st) for b,st in lost); keep=[]
+        big.sort(key=lambda x:(x[0],x[2]!='cell',-x[1])); at_=-1
+        for v in big:                                                 # pointers stay, what overlaps them cannot be read
+            if v[0]<at_:
+                cf.add((v[0],v[1] if v[2]=='cell' else -v[3][0])); continue
+            keep.append(v); at_=v[0]+v[1]
+        iv=[(v[0],v[0]+v[1]) for v in keep]; big_=list(keep)
+        for v in out:
+            if num(v):
+                if v[2]=='cell' and (lambda h: len(h)==1 and h[0][0]<=v[0] and (h[0][2]=='cell' and v[0]+v[1]<=h[0][0]+4 or h[0][2]=='arr' and v[0]+v[1]<=h[0][0]+h[0][1] and gr(v[0])==gr(v[0]+v[1]-1)))([z for z in big_ if z[0]<v[0]+v[1] and v[0]<z[0]+z[1]]): keep.append(v)     # low bytes of the pointer: they lie the same in 64-bit
+                elif any(a<v[0]+v[1] and v[0]<b for a,b in iv): cf.add((v[0],v[1]) if v[2]=='cell' else (v[0],-v[3][0]))
+                else: keep.append(v)
+        kept=set((v[0],v[3][0]) for v in keep if v[2]=='arr'); mv=[k_ for k_,v in ali.items() if v[0] not in kept]
+        if not mv: break
+        for k_ in mv: del ali[k_]; out.append((k_[0],k_[1],'cell',o.cells[k_]))     # its array is not there: a field of its own
     out=keep; out.sort(key=lambda x:(x[0],-x[1])); res=[]
     for a in out:
         if res and res[-1][0]+res[-1][1]>a[0]:
@@ -259,11 +265,11 @@ def grown(o,a):
     return 4*(pmof(o)&((1<<a-3)-1)).bit_count() if a>3 else 0
 def ptrs(o): return bits_(pmof(o))
 def punned(x): return x[2]=='uni' and any(y[2]=='cell' and y[1]==4 and wide(y[3]) or y[2]=='arr' and haswide(y[3][2]) for y in x[3])
-SAME={}
+SAME={}; RAWM=[0]; RGL={}      # RAWM: this unit is written with places given by their offset in both builds (XI_BY)
 def same_bytes(s_,off,v):
     """what is read through v must lie, in the 64-bit layout too, where s_ has it"""
     s_,v=fo(s_),fo(v)
-    if s_ is v and not off: return
+    if s_ is v and not off or RAWM[0]: return
     k=(id(s_),off,id(v))
     if k not in SAME:
         SAMEO[k]=(s_,off,v)
@@ -376,16 +382,45 @@ def pmaps():
     print('    pointer map: %d objects, %d places more than their own view knew, %d steps, %d links cut'%(len(PM),new,n,len(CUT)),flush=True)
 PS={}; WN=collections.Counter(); WX=collections.Counter(); WP={}
 O_=lambda k: PS['O'][k]
-def join(pairs,limit=96):
+def inner():
+    """what the program reads inside an element by way of the whole object is a field of the element too; and an array whose one
+    element is longer than all that is known of the object came from some other kind that shares a method: it is no part of this one"""
+    n=k=0
+    for o in {id(q):q for q in (fo(q) for q in C.ALLO)}.values():
+        if o.bad or not o.idx: continue
+        end=max([a+w for a,w in o.cells if a>=0]+[0])
+        for (b,st),e in list(o.idx.items()):
+            if b<0: continue
+            if 'B' in FLG and st>=2048 and st>end and len(o.cells)+len(o.idx)>2: del o.idx[(b,st)]; k+=1; continue
+            e=fo(e)
+            if 'A' not in FLG or e is o or e.bad or st<8 or len(o.cells)>4000 or C.ext0(e)>st: continue
+            one=(1<<st)-1; P=pmof(e)&one; m=pmof(o); q=0
+            while q<256 and (m>>(b+q*st))&one==P and b+q*st<max(end,1): q+=1
+            for (a,w),t in list(o.cells.items()):
+                if a<b or a>=b+q*st: continue
+                d=(a-b)%st
+                if d+w<=st and (d,w) not in e.cells and len(e.cells)<2000: e.cells[(d,w)]=t; n+=1
+    C.EXT.clear(); fresh_(); print('      inside elements: %d fields, %d arrays of another kind dropped'%(n,k),flush=True)
+def join(pairs,limit=2048):
     """views the text brings together that the map never linked: linked now, one by one, where nothing known anywhere contradicts
     it and it stays a small matter"""
     from collections import deque
+    def lo_(o):                                                   # the low four bytes of a slot lie the same in both builds: small fields there are no evidence
+        r=0
+        for (a,w),t in o.cells.items():
+            if a<0: continue
+            if w==4 and not a&3 and f(t).flt and not f(t).num: r|=1<<a
+            elif w==8 or (a&3)+w>4: r|=1<<(a&~3)|1<<((a&~3)+4)
+        return r
     R,M,X,NO,adj,CUT=(PS[k] for k in('R','M','X','NO','adj','CUT')); ok=no=0
     for a,d,b in pairs:
         a,b=fo(a),fo(b)
         if a is b or a.bad or b.bad or d&3 or d<0: no+=1; WN['odd']+=1; continue
-        if a.step or b.step: no+=1; WN['step']+=1; continue
-        PS['put'](a); PS['put'](b); i=len(R); R.append((id(a),d,id(b),0,0)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
+        if 'D' not in FLG and (a.step or b.step): no+=1; WN['step']+=1; continue
+        if (a.step or b.step)&3 or b.step&3 or b.step and b.step!=a.step and b.step<8: no+=1; WN['step']+=1; continue
+        if a.step: d%=a.step
+        NL={id(a):lo_(a)&~M.get(id(a),0),id(b):lo_(b)&~M.get(id(b),0)} if 'E' in FLG else {}
+        PS['put'](a); PS['put'](b); i=len(R); R.append((id(a),d,id(b),a.step,0)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
         old={}; q=deque([i]); n=0; good=True
         while q and good:
             j=q.popleft()
@@ -397,14 +432,15 @@ def join(pairs,limit=96):
                 if e>64*st: continue
                 y=C.spreadout((ma>>dd)|(ma<<(st-dd))&((1<<st)-1),st,e)&one; x=C.fold((mb&one)<<dd,st)
             else: y=ma>>dd&one; x=(mb&one)<<dd
-            if y&NO[kb] or x&NO[ka]:
-                good=False; WN['direct' if j==i else 'further on']+=1; k_,z_=(kb,y&NO[kb]) if y&NO[kb] else (ka,x&NO[ka]); WX[(oname(O_(k_)),(z_&-z_).bit_length()-1)]+=1; WP.setdefault((oname(O_(k_)),(z_&-z_).bit_length()-1),(a,d,b)); break
+            nb_,na_=(NL.get(kb,NO[kb]),NL.get(ka,NO[ka])) if j==i else (NO[kb] if kb not in NL else NL[kb],NO[ka] if ka not in NL else NL[ka])
+            if y&nb_ or x&na_:
+                good=False; WN['direct' if j==i else 'further on']+=1; k_,z_=(kb,y&nb_) if y&nb_ else (ka,x&na_); WX[(oname(O_(k_)),(z_&-z_).bit_length()-1)]+=1; WP.setdefault((oname(O_(k_)),(z_&-z_).bit_length()-1),(a,d,b)); break
             nb,na=mb|y,ma|x
             if el: nb,na=mb,ma
             for k,v,w in((ka,na&CAPM,ma),(kb,nb&CAPM,mb)):
                 if v!=w:
                     old.setdefault(k,w); n+=(v^w).bit_count(); M[k]=v; q.extend(adj[k])
-            if n>limit: good=False; WN['too wide']+=1
+            if n>(limit if 'L' in FLG else 96): good=False; WN['too wide']+=1
         if good: ok+=1; continue
         for k,v in old.items(): M[k]=v
         R.pop(); adj[id(a)].pop(); adj[id(b)].pop() if id(a)!=id(b) else None; no+=1
@@ -522,6 +558,7 @@ def inner_():
     return INNER
 def gvar(a):
     """(name, 'scalar'|'array'|'struct', Obj) of the variable at image address a"""
+    if a<0: raise No('constant address')
     if a in BADG: raise No('one spot seen in two ways')
     o=img(a); sm=simple(o) if a not in inner_() else None
     if sm is None:
@@ -545,7 +582,9 @@ def pstor(c,pn):
 class G:
     __slots__=('s','k','t','c','lin','p','w')
     def __init__(x,s,k='u32',t=None,c=None,lin=None,p=0): x.s=s;x.k=k;x.t=t;x.c=c;x.lin=lin;x.p=p;x.w=None   # p: 1 = needs brackets
-def br(g): return '(%s)'%g.s if g.p and not isinstance(g.p,str) else g.s
+def br(g):
+    if g.s=='?' and RAWM[0] and CURG: return '(%s)'%CURG[0].co(g,'word')
+    return '(%s)'%g.s if g.p and not isinstance(g.p,str) else g.s
 def lab(u,c):
     if not c: return 0
     if c not in u.entries: raise No('entry label not known')
@@ -601,7 +640,8 @@ def pending(c,old=False):
     if st: pf='#ifdef XI_STACK\n%s\n#else\n%s\n#endif'%(m('xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4)' if up else '(xi_my + (sp))'),pf)
     stem=os.path.basename(c.path)[:-2]
     return '/* not converted yet: %s */\n#ifdef XI_JUDGE32\n#include "%s.h"\n%s\n#else\nextern %s %s(%s);\n%s#endif\n'%(c.name,stem,pf,'uintptr_t' if r in('uint32_t','int32_t') else r,c.name,', '.join([t for t in ts if t]+['...']*up) or 'void','#define %s(sp, ...) (%s)(__VA_ARGS__)\n'%(c.name,c.name) if st else '')
-RAWN=TV(); RAWN.num=1
+RAWN=TV(); RAWN.num=1; CURG=[]; U32P=collections.Counter(); NARROW=set()      # NARROW: units in which a 32-bit number is taken for an address
+def pt_(t): return ptype(f(t).obj)
 class Gen:
     def __init__(s,u): s.u=u; s.calls=set(); s.pend=set(); s.upx={}; s.esp=None; s.stk=set(); s.need=0; s.anyc=0
     def co(s,g,want,t=None,poly=False):
@@ -610,6 +650,8 @@ class Gen:
         if g.c is not None and not g.lin:
             if want=='ptr':
                 if g.c==0: return '0'
+                if g.c<0x10000 or 0xffff0000<=g.c<=0xffffffff: return '(%s)(intptr_t)%s'%(ptype(f(t).obj),'(int32_t)%s'%br(g) if g.c>=0x10000 else br(g))     # a mark, no place
+                if RAWM[0]: return '(%s)(uintptr_t)%s'%(pt_(t),br(g))
                 raise No('number as pointer')
             return g.s
         if want=='ptr' and isinstance(g.p,str): return '%s(%s)0)'%(g.p,ptype(f(t).obj))
@@ -619,11 +661,16 @@ class Gen:
             if k in('addr','off'):
                 x,ty,o_,d_=s.addrof(g); same_bytes(o_,d_,v_); return x if ty==pt else '(%s)(%s)'%(pt,x)
             if g.t is not None and f(g.t).obj is not None: same_bytes(f(g.t).obj,0,v_)
-            if k=='ptr': return '(%s)%s'%(pt,br(g)) if g.t is None or f(g.t).obj is None or ptype(f(g.t).obj)!=pt else g.s
+            if k=='ptr': return '(%s)%s'%(pt,br(g)) if g.t is None or f(g.t).obj is None or ptype(f(g.t).obj)!=pt or g.s.startswith('XI_CALL') else g.s
             if k=='word': return '(%s)%s'%(pt,br(g))
+            if RAWM[0] and g.s.startswith('*(uint32_t *)('): return '(%s)*(uintptr_t *)%s'%(pt,g.s[13:])      # it is used as an address: that is what lies there
+            if RAWM[0] and re.match(r'^[\w.\[\]>-]+$',g.s) and '->' in g.s: return '(%s)XI_WIDE(%s)'%(pt,g.s)
+            U32P[(s.u.e,g.s[:60])]+=1
+            if RAWM[0]>1: NARROW.add(s.u.e); return '(%s)XI_NARROW(%s)'%(pt,g.s)
             raise No('32-bit number as pointer')
         if k=='code':
             if want=='word': return '(uintptr_t)'+g.s
+            if RAWM[0]: return '(uint32_t)(uintptr_t)'+g.s
             raise No('code address used as a number')
         if k in('addr','off'):
             g=G(s.addrof(g)[0],'ptr',p=1); k='ptr'
@@ -633,12 +680,12 @@ class Gen:
         if want=='u32':
             if k in('u32',): return g.s
             if k=='word': return '(uint32_t)%s'%br(g)
-            if k=='ptr': raise No('pointer used as a number')
+            if k=='ptr': return '(uint32_t)(uintptr_t)%s'%br(g)           # nobody takes it for a pointer again: that is known of the whole program
         return g.s
     def root(s,b,off):
         """(name, kind, Obj, offset) of the variable the fixed address lies in"""
         if b=='F':
-            r,d=s.u.fown.get(off,(off,0)); o=fo(C.frame(s.u,r)); n='l_%x'%-r if r<0 else 'a_%x'%r; sm=simple(o) if not any(q[0]==r and q[1] for q in s.u.fown.values()) else None
+            r,d=s.u.fown.get(off,(off,0)); o=fo(C.frame(s.u,r)); n='l_%x'%-r if r<0 else 'arg_at_%x'%r; sm=simple(o) if not any(q[0]==r and q[1] for q in s.u.fown.values()) else None
             if sm is None:
                 need(o); kd='struct'
             else: kd='array' if o.idx else 'scalar'
@@ -653,6 +700,54 @@ class Gen:
         r,ty=at(o,d); same_bytes(o,d,w); x='&%s%s'%(n,r) if ty[0]!='+' else '((unsigned char *)&%s%s + %s)'%(n,r,ty[1:])
         return ('((%s)%s)'%(ptype(w),x) if ptype(w)!=ty else '(%s)'%x),w
     def addrof(s,g):
+        if not RAWM[0]: return s.addrof_(g)
+        try: return s.addrof_(g)
+        except No:
+            x,o,d=s.rawat(g.lin); return x,'unsigned char *',o,d
+    def rawat(s,lin):
+        """a place by its distance from a pointer or a variable, in bytes: one number for the 32-bit layout and one for the 64-bit layout"""
+        (b,bt),off,idx=lin
+        if b=='F':
+            try: n,kd,o,d=s.root(b,off); base='(unsigned char *)%s'%(n if kd=='array' else '&'+n); off=d
+            except No:
+                r_,d=s.u.fown.get(off,(off,0)); o=fo(C.frame(s.u,r_)); base='l_%x'%-r_ if r_<0 else 'arg_at_%x'%r_
+                if r_ in s.locs and s.locs[r_][1]!='raw': raise
+                s.locs[r_]=(base,'raw',o); off=d
+        elif gfx(b):
+            a=b+off
+            if a<0: raise No('constant address')
+            r_,d=OWN.get(a,(a,0)); o=img(r_); RGL[r_]=o; base='r_%x'%r_; off=d
+        else:
+            k=kind(bt)
+            if k=='u32': raise No('32-bit number as pointer')
+            o=fo(f(bt).obj); base='(unsigned char *)%s'%(b if re.match(r'^\w+$',b) or b[0]=='(' and b[-1]==')' else '(%s)'%b)
+        pm=pmof(o); S=o.step
+        def wide_(a): return (pm&((1<<a-3)-1)).bit_count()*4 if a>3 else 0
+        if S and (off>=S or off<0): q,d=divmod(off,S); o64=q*(S+4*(pm&((1<<S)-1)).bit_count())+d+wide_(d)
+        else: o64=off+(wide_(off) if off>0 else 0)
+        if off: base+=' + %s'%(off if o64==off else 'XI_BY(0x%x, 0x%x)'%(off,o64) if off>0 else 'XI_BY(%d, %d)'%(off,o64)) if off>0 else ' - %s'%(-off if o64==off else 'XI_BY(%d, %d)'%(-off,-o64))
+        for ix,st in idx:
+            if S and st%S==0: w_=st//S*4*(pm&((1<<S)-1)).bit_count()
+            else:
+                at_=next((z for z,x in sorted(o.idx) if x==st and 0<=z<=max(off,0)<z+st),None)
+                e=fo(o.idx[(at_,st)]) if at_ is not None else None
+                w_=4*max(((pm>>(at_ if at_ is not None else max(off,0)))&((1<<st)-1)).bit_count(),(pmof(e)&((1<<st)-1)).bit_count() if e is not None and e is not o else 0) if 0<st<1<<16 else 0
+            base+=' + (%s)%s'%(ix,'' if st==1 and not w_ else ' * %d'%st if not w_ else ' * XI_BY(%d, %d)'%(st,st+w_))
+        return '(%s)'%base,o,off
+    def rawplace(s,lin,w,fk):
+        x,o,off=s.rawat(lin); idx=lin[2]; t=None; d=off%o.step if o.step else off
+        for z in [d]+([(d-b)%st+b for b,st in o.idx for _i,q in idx if q==st and b<=d] if idx else []):
+            if t is None: t=o.cells.get((z,w))
+        if t is None:
+            for (b,st),e in o.idx.items():
+                if 0<=b<=d and (any(q==st for _i,q in idx) or not idx) and ((d-b)%st,w) in fo(e).cells: t=fo(e).cells[((d-b)%st,w)]; break
+        if w!=4: return '*(%s *)%s'%({1:'uint8_t',2:'uint16_t',8:'double' if fk=='d' else 'uint64_t'}[w],x),fk,t or RAWN
+        if fk=='f': return '*(float *)%s'%x,fk,t or RAWN
+        k=kind(t) if t is not None else 'u32'
+        if k=='u32' and not d&3 and d>=0 and pmof(o)>>d&1: t=t or RAWN; return '*(uintptr_t *)%s'%x,'word',t
+        if k=='u32': return '*(uint32_t *)%s'%x,'u32',t or RAWN
+        return '*(%s)%s'%(star(ctype(t,4)) if k=='ptr' else 'uintptr_t *',x),k,t
+    def addrof_(s,g):
         """(the address g stands for, its type, object, offset)"""
         g=G(g.s,g.k,g.t,g.c,s.outer(g.lin)); b,off,idx=g.lin; ix=st=None; q=None
         if idx: ix,st=idx[0]
@@ -705,6 +800,10 @@ class Gen:
             if d: b='((%s)(%s))'%('unsigned char *',x); raise No('two indexes')
         return (b,bt),off,q[-1:]
     def place(s,lin,w,fk):
+        if not RAWM[0]: return s.place_(lin,w,fk)
+        try: return s.place_(lin,w,fk)
+        except No: return s.rawplace(lin,w,fk)
+    def place_(s,lin,w,fk):
         """(lvalue text, kind, tv)"""
         lin=s.outer(lin); (b,bt),off,idx=lin; v_=s.inner(b,off) if gfx(b) else None
         if idx and w>idx[0][1]:                                  # a word out of an array of bytes
@@ -771,7 +870,9 @@ class Gen:
         if n.type=='char': return G(x,c=eval(x).encode('latin1')[0])
         c=int(re.sub('[uUlL]+$','',x),0)
         if IMG_LO<=c<TEXT_HI and re.match('0[xX]',x):
-            if c not in C.ENTRY: raise No('a number that looks like a code address')
+            if c not in C.ENTRY:
+                if RAWM[0]: return G(x,c=c)
+                raise No('a number that looks like a code address')
             CODE.add(c); return G('c_%x'%c,'code',c=None)
         if c in C.VT and re.match('0[xX]',x): CODE.add(c); return G('c_%x'%c,'code',c=None)
         if isimg(c): return G(x,'addr',c=c,lin=((c,None),0,[]))
@@ -799,27 +900,57 @@ class Gen:
             if sg and g.k in('ptr','addr','off','code'): return g
             if sg and g.k=='word': q=G('(%s)%s'%(ty,br(g)),'u32',p=1); q.w=g; return q
             return G('(%s)%s'%(ty,br(g)),'u32',None,g.c,None,1)
-        if g.k in('ptr','addr','off','code'): raise No('pointer cut to a narrow number')
+        if g.k in('ptr','addr','off'): x=s.co(g,'word'); return G('(%s)(%s)'%(ty,x),k,p=1)      # the low bytes of an address
+        if g.k=='code': raise No('pointer cut to a narrow number')
         return G('(%s)%s'%(ty,br(g)),k,c=g.c,p=1)
     def lin(s,g):
         if g.lin: return g.lin
         if g.t is not None: return ((br(g),g.t),0,[])
         raise No('computed address')
-    def load(s,g,w,k):
-        r,kk,t=s.place(s.lin(g),w,k)
+    def wsum(s,n,top=1):
+        """an address nobody can name the start of, as plain arithmetic in words as wide as an address"""
+        while isinstance(n,c_ast.Cast) and (width_of(re.sub(r'\s+',' ',tystr(n.to_type)).replace('const ','').replace('volatile ','').strip() if '*' not in tystr(n.to_type) else 'uint32_t')[1]=='u32') or isinstance(n,c_ast.FuncCall) and isinstance(n.name,c_ast.ID) and n.name.name in('__p','__g'):
+            n=n.expr if isinstance(n,c_ast.Cast) else n.args.exprs[0]
+        if isinstance(n,c_ast.BinaryOp) and n.op in('+','-') and C.ptrw(s.u,n.left)==1 and C.ptrw(s.u,n.right)==1:
+            a,wa=s.wsum(n.left,0); b,wb=s.wsum(n.right,0); r=('%s %s %s'%(a,n.op,b if n.op=='+' or ' ' not in b else '(%s)'%b),wa or wb)
+        else:
+            g=s.ev(n)
+            if g.k in('f','d','q','x','v','o','s','e'): raise No('computed address')
+            if g.c is not None and not g.lin: r=('%d'%(g.c-(g.c>>31<<32)) if not top else '(uintptr_t)%s'%g.s,0)
+            elif g.k in('word','ptr','addr','off','code'): r=(s.co(g,'word'),1)
+            else:
+                m=re.match(r'^\*\(uint32_t \*\)(\(.*)$',g.s)
+                r=('*(uintptr_t *)'+m.group(1),1) if m and 0 else ('(intptr_t)(int32_t)%s'%br(g),0)
+        if not top: return r
+        if not r[1]: NARROW.add(s.u.e); return 'XI_NARROW(%s)'%r[0]
+        return '(%s)'%r[0]
+    def far(s,n,w,k):
+        x=s.wsum(n); m=n
+        while isinstance(m,c_ast.Cast) or isinstance(m,c_ast.FuncCall) and isinstance(m.name,c_ast.ID) and m.name.name in('__p','__g'): m=m.expr if isinstance(m,c_ast.Cast) else m.args.exprs[0]
+        t=KEEP.get(id(m)); o=fo(f(t).obj) if t is not None and f(t).obj is not None else None; t=o.cells.get((0,w)) if o is not None else None
+        ty={1:'uint8_t',2:'uint16_t',8:'double' if k=='d' else 'uint64_t',4:'float'}[w] if w!=4 or k=='f' else None
+        if ty: return '*(%s *)%s'%(ty,x),k,t or RAWN
+        q=kind(t) if t is not None else 'u32'
+        return '*(%s)%s'%('uint32_t *' if q=='u32' else 'uintptr_t *' if q=='word' else star(ctype(t,4)),x),q,t or RAWN
+    def spot(s,g,w,k,n):
+        if not RAWM[0] or n is None: return s.place(s.lin(g),w,k)
+        try: return s.place(s.lin(g),w,k)
+        except (No,AttributeError): return s.far(n,w,k)
+    def load(s,g,w,k,n=None):
+        r,kk,t=s.spot(g,w,k,n)
         if w==4 and k!='f': return G(r,kk,t,lin=((r if r[0]!='*' else '(%s)'%r,t),0,[]),p=int(r[0]=='*'))
         return G(r,k,p=int(r[0]=='*'))
-    def store(s,g,w,k,v):
-        r,kk,t=s.place(s.lin(g),w,k)
+    def store(s,g,w,k,v,n=None):
+        r,kk,t=s.spot(g,w,k,n)
         if w==4 and k!='f': return '%s = %s'%(r,s.co(v,kk,t))
         if v.k in('ptr','addr','word','off','code'): raise No('pointer stored narrow')
         return '%s = %s'%(r,v.s if v.p==0 or w!=1 and w!=2 else v.s)
     def e_FuncCall(s,n):
         nm=n.name.name; args=n.args.exprs if n.args else []
         if nm in('__p','__g'): return s.ev(args[0])
-        if nm in LD: w,k=LD[nm]; return s.load(s.ev(args[0]),w,k)
+        if nm in LD: w,k=LD[nm]; return s.load(s.ev(args[0]),w,k,args[0])
         if nm=='xi_st32' and s.espval(args[0]) is not None: s.stk.add(s.espval(args[0]))
-        if nm in ST: w,k=ST[nm]; return G(s.store(s.ev(args[0]),w,k,s.ev(args[1])),'v',p=1)
+        if nm in ST: w,k=ST[nm]; return G(s.store(s.ev(args[0]),w,k,s.ev(args[1]),args[0]),'v',p=1)
         oc=UN[NAMES[nm][0]] if nm in NAMES else None; an_=An(s.u)
         gs=[]
         for i,a in enumerate(args):
@@ -869,7 +1000,11 @@ class Gen:
                 if width_of(pt)[1]=='u32' and g.k in('u32','word','ptr','addr','off','code'):
                     k,t=pstor(c,pn)
                     if '*' in pt and k=='u32': raise No('untyped pointer')
-                    a.append(sized(c,pn,s.co(g,k,t,(c.e,pn) in C.POLY)))
+                    try: x=s.co(g,k,t,(c.e,pn) in C.POLY)
+                    except (No,AttributeError):
+                        if not RAWM[0]: raise
+                        x=s.wsum(args[[q for q,_t in c.params].index(pn)]); x='(%s)%s'%(ptype(f(t).obj),x) if k=='ptr' else x if k=='word' else '(uint32_t)'+x
+                    a.append(sized(c,pn,x))
                 else: a.append(g.s)
             s.anyc=1; k_=next((x for x,(pn,_t) in zip(args,c.params) if STK.match(pn)),None)
             r='\1%s,%d\2%s(%s)\3'%(c.e,s.at_(k_),nm,', '.join(a))
@@ -918,7 +1053,7 @@ class Gen:
         if n.op=='*' and s.u.flow.cell(n): return s.rd(s.u.flow.cell(n),utv(s.u,n))
         if n.op=='*' and C.pnxp(s.u,n.expr): return G('(*%s)'%strip(n.expr).name,C.pnxp(s.u,n.expr))
         if n.op=='*':
-            w,k=width_of(s.ptype(n.expr)); return s.load(s.ev(n.expr),w,k)
+            w,k=width_of(s.ptype(n.expr)); return s.load(s.ev(n.expr),w,k,n.expr)
         if n.op=='&':
             v=s.u.vars[n.expr.name]
             if len(v)<4: return G('&'+n.expr.name,'x')
@@ -929,7 +1064,7 @@ class Gen:
             return G(x+n.op[1:] if n.op[0]=='p' else n.op+x,k,utv(s.u,n.expr))
         g=s.ev(n.expr)
         if n.op=='!':
-            if g.k=='addr': raise No('not of address')
+            if g.k=='addr' and not RAWM[0]: raise No('not of address')
             return G('!'+br(g),'u32')
         if n.op in('p++','p--'): return G(br(g)+n.op[1:],g.k,g.t)
         if n.op in('++','--'): return G(n.op+br(g),g.k,g.t)
@@ -997,6 +1132,10 @@ class Gen:
                 if op=='-' and x is b: break
                 isp=gfx(x.lin[0][0]) or f(x.lin[0][1]).obj is not None
                 if not isp: continue
+                two=s.u.b2.get(id(n)) if op=='+' else None
+                if two is not None and y.c is None:
+                    if (two==0)!=(x is a): continue
+                    return G('?','off',lin=(x.lin[0],x.lin[1],x.lin[2]+[(br(G(s.co(y,'u32'),'u32',p=1)),pw if x is a else 1)]))
                 if y.c is not None and not y.lin:
                     c=y.c if op=='+' else -y.c
                     if c>=0x80000000: c-=0x100000000
@@ -1017,12 +1156,23 @@ class Gen:
             for z in(a,b):                                       # how many bytes apart: the same in both builds only without pointers between
                 if z.k in('off','addr'): o_=s.addrof(z)[2]
                 else: o_=f(z.t).obj if z.t is not None else None
-                if o_ is not None and haswide(o_): raise No('distance between pointers')
+                if o_ is not None and haswide(o_):
+                    if not RAWM[0]: raise No('distance between pointers')
+                    o_=fo(o_); q_=o_.step or next((st for (b,st) in sorted(o_.idx) if b==0),0) or (4 if pmof(o_)&0xff==0x11 or pmof(o_)==1 else 0)
+                    if not q_: return G('(uint32_t)(%s - %s)'%(s.co(a,'word'),s.co(b,'word')),'u32',p=1)
+                    w_=q_+4*((pmof(o_) if o_.step else pmof(fo(o_.idx[(0,q_)])) if (0,q_) in o_.idx else 1)&((1<<q_)-1)).bit_count()
+                    return G('(uint32_t)((%s - %s) / XI_BY(1, %d) * XI_BY(1, %d))'%(s.co(a,'word'),s.co(b,'word'),w_,q_),'u32',p=1)
             if C.ptrw(s.u,n.left)>1 and C.ptrw(s.u,n.right)>1: raise No('distance between pointers')
             return G('(uint32_t)(%s - %s)'%(s.co(a,'word'),s.co(b,'word')),'u32',p=1)
         if op=='&' and (b.c or 0) in(0xffffff00,0xffff0000) and a.k in('off','addr','ptr'): return G('(uint32_t)(%s & 0x%xu)'%(s.co(a,'word'),b.c),'u32',p=1)      # what is left over in the rest of a register
-        if a.k in('off','addr','code','e') or b.k in('off','addr','code','e'): raise No('address used as a number')
-        if a.k=='ptr' or b.k=='ptr': raise No('pointer used as a number')
+        if RAWM[0] and 'e' not in(a.k,b.k) and op in('+','-','&','|','^') and any(z.k in('code','off','addr','ptr') for z in(a,b)) and not any(z.k in('f','d','q') for z in(a,b)):
+            return G('(%s %s %s)'%tuple(s.co(z,'word') if i!=1 else z for i,z in enumerate((a,op,b))),'word',p=0)
+        if a.k in('code','e') or b.k in('code','e') or op in('+','-') and (a.k in('off','addr') or b.k in('off','addr')): raise No('address used as a number')
+        if op in('+','-') and (a.k=='ptr' or b.k=='ptr'): raise No('pointer used as a number')
+        if a.k in('off','addr','ptr') or b.k in('off','addr','ptr'):   # bits of an address, or where it lies against a fixed mark
+            if op=='&' and not((b.c or 0)<0x10000 and b.c is not None or (a.c or 0)<0x10000 and a.c is not None): raise No('address used as a number')
+            q=lambda g: s.co(g,'word') if g.k in('off','addr','ptr') else br(g)
+            return G('%s %s %s'%(q(a),op,q(b)) if op in('<','>','<=','>=') else '(uint32_t)((%s) %s %s)'%(q(a),op,q(b)),'u32',p=1)
         x=s.co(a,'u32') if a.k=='word' else br(a); y=s.co(b,'u32') if b.k=='word' else br(b)
         fl=[z.k for z in(a,b) if z.k in('f','d','q')]
         c=None
@@ -1031,9 +1181,9 @@ class Gen:
         return G('%s %s %s'%(x,op,y),('d' if 'd' in fl else fl[0]) if fl else 'u32',c=c,p=1)
     # statements
     def out(s,x,d): s.o.append('    '*d+x)
-    def es(s,n):
+    def es(s,n,cond=0):
         g=s.ev(n)
-        if g.k in('off','addr'): return '(void)0'
+        if g.k in('off','addr'): return br(g) if RAWM[0] and g.s=='?' and cond else '(void)0'
         return g.s
     def st(s,n,d):
         t=type(n).__name__
@@ -1048,10 +1198,10 @@ class Gen:
             for x in n.block_items or []: s.st(x,d+1)
             s.out('}',d)
         elif t=='If':
-            s.out('if (%s)'%s.es(n.cond),d); s.blk(n.iftrue,d)
+            s.out('if (%s)'%s.es(n.cond,1),d); s.blk(n.iftrue,d)
             if n.iffalse is not None and type(n.iffalse).__name__!='EmptyStatement': s.out('else',d); s.blk(n.iffalse,d)
-        elif t=='While': s.out('while (%s)'%s.es(n.cond),d); s.blk(n.stmt,d)
-        elif t=='DoWhile': s.out('do',d); s.blk(n.stmt,d); s.out('while (%s);'%s.es(n.cond),d)
+        elif t=='While': s.out('while (%s)'%s.es(n.cond,1),d); s.blk(n.stmt,d)
+        elif t=='DoWhile': s.out('do',d); s.blk(n.stmt,d); s.out('while (%s);'%s.es(n.cond,1),d)
         elif t=='For':
             if isinstance(n.init,c_ast.DeclList) and len(n.init.decls)==1: i=s.dc(n.init.decls[0])
             else: i=s.es(n.init) if n.init is not None else ''
@@ -1102,9 +1252,12 @@ class Gen:
         g=s.ev(n.init)
         return '%s%s%s = %s'%(ct,sp,n.name,s.co(g,kind(v[1]),v[1]) if k=='u32' and (g.k in('u32','word','ptr','addr','off','code') or kind(v[1])=='ptr') else g.s)
     def body(s):
-        s.u.st={}; s.o=[]; s.locs={}; s.upx={}; s.esp=None; s.stk=set(); s.need=0; s.anyc=0; s.sw=0; s.st(s.u.fn.body,0)
-        s.ldecl=s.locals(); 
-        dl=['    '+x for x in s.ldecl+s.init]
+        s.u.st={}; s.o=[]; s.locs={}; s.upx={}; s.esp=None; s.stk=set(); s.need=0; s.anyc=0; s.sw=0; s.ovl=0; CURG[:]=[s]; s.st(s.u.fn.body,0)
+        try: s.ldecl=s.locals(); s.ovl=0
+        except No as x:
+            if not RAWM[0] or str(x)!='locals overlap': raise
+            s.ovl=1; s.ldecl=s.locals()
+        dl=[x if x[0]=='#' else '    '+x for x in s.ldecl+s.init]
         if s.locs and s.anyc:                                     # what is handed on lies on the game's stack in the judge, where the original has it
             s.need=1; dl=['#ifdef XI_STACK']+s.lmac+['#else']+dl+['#endif']
         return '\n'.join([s.o[0],'\4']+dl+s.o[1:])
@@ -1118,18 +1271,25 @@ class Gen:
         for a in ks:
             n,kd,o=s.locs[a]; nx=min([k for k in top if k>a]+([0] if a<0 else [a+0x80]))
             if a>=0: s.homes(a,n,kd,o)
+            if kd=='raw':
+                s.lmac.append('#define %s ((unsigned char *)(uintptr_t)(xi_my + (%d)))'%(n,a)); w_=max(min(nx-a,max(C.extent(o),4)),4); r.append('_Alignas(8) unsigned char %s[XI_BY(%d, %d)];'%(n,w_,2*w_)); continue
             t_='struct %s '%oname(o) if kd=='struct' else simple(o); t_+='' if t_.endswith(('*',' ')) else ' '
             s.lmac.append('#define %s (%s(%s*)(uintptr_t)(xi_my + (%d)))'%(n,'' if kd=='array' else '*',t_,a))
             if kd=='struct':
-                if a+max(C.extent(o),1)>nx: raise No('locals overlap')
+                if a+max(C.extent(o),1)>nx and not s.ovl: raise No('locals overlap')
                 r.append('struct %s %s;'%(oname(o),n)); continue
             ct=simple(o); sp='' if ct.endswith('*') else ' '
             if kd=='array':
                 st=min(x for _z,x in o.idx); r.append('%s%s%s[%d];'%(ct,sp,n,(nx-a)//st))
-                if (nx-a)//st<1: raise No('locals overlap')
+                if (nx-a)//st<1 and not s.ovl: raise No('locals overlap')
             else:
-                if a+C.extent(o)>nx: raise No('locals overlap')
+                if a+C.extent(o)>nx and not s.ovl: raise No('locals overlap')
                 r.append('%s%s%s;'%(ct,sp,n))
+        if s.ovl:                                                 # some of them share bytes: all of them lie in one block, as far apart as they were
+            lo=min(ks); hi=max(a+max(C.extent(s.locs[a][2]),4) for a in ks)
+            r=['_Alignas(16) unsigned char xi_block[%d];'%(2*(hi-lo)+64)]
+            for z in s.lmac:
+                m=re.search(r'\(xi_my \+ \((-?\d+)\)\)',z); k=int(m.group(1))-lo; r.append(z[:m.start()]+'(xi_block + XI_BY(%d, %d))'%(k,2*k)+z[m.end():])
         return r
     def homes(s,a,n,kd,o):
         """an argument that is read or changed where the caller had put it starts with its value"""
@@ -1240,6 +1400,8 @@ def globals_():
         n='g_%x'%a; ct='struct %s '%oname(o) if kd=='struct' else simple(o); ct=ct if ct.endswith(('*',' ')) else ct+' '
         d.append(('#define %s ((%s*)(uintptr_t)0x%xu)' if kd=='array' else '#define %s (*(%s*)(uintptr_t)0x%xu)')%(n,ct,a))
         v.append(('extern unsigned char s_%x[];\n#define %s ((%s*)s_%x)' if kd=='array' else 'extern unsigned char s_%x[];\n#define %s (*(%s*)s_%x)')%(a,n,ct,a))
+    for a in sorted(RGL):
+        d.append('#define r_%x ((unsigned char *)(uintptr_t)0x%xu)'%(a,a)); v.append('extern unsigned char s_%x[];\n#define r_%x s_%x'%(a,a,a))
     return d,v
 class Old(cg.CGenerator):
     """the OLD text again, for the proof: the bytes it kept on the old stack are the same locals the new text uses, so

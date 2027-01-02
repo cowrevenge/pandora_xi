@@ -46,10 +46,10 @@ uintptr_t sqgxZMask(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t *i
 E_102824a2:;
     if (arg1 == 0)
     {
-        eax = *(&g_10669158.f_2c4);
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
         goto L_102824c5;
     }
-    eax = *(&g_10669158.f_2c4);
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
 E_102824ab:;
     XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)eax)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)eax)), (uintptr_t)0u, 3u, (uintptr_t)((uintptr_t *)eax), (uintptr_t)0xeu, (uintptr_t)1u);
     ((struct o_1024d2e0_v104 *)g_1099d200)->f_914 = arg1;

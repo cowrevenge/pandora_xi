@@ -36,7 +36,7 @@ L_10064771:;
         *out_edi = (uintptr_t)((uint32_t *)edi);
         *out_eax = eax;
         *out_edx = edx;
-        t1 = ((XI_AT(-4) script_file_close_and_free((struct o_1006b820_0 *)esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
+        t1 = ((XI_AT(-4) script_file_close_and_free((struct o_10005a40_v6615 *)esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         t4 = (uint32_t)(XI_AT(-24) operator_delete(esi, out_eax, out_ecx));

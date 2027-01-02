@@ -9,30 +9,30 @@ uint32_t sqopSystemLoad_step_sqop_read_u32(uint32_t pnx_entry, uintptr_t self, s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_28 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_102895d0_v12 *)(uintptr_t)(xi_my + (8)))
 #else
-    uintptr_t l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6146 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10002760_0 a_8;
-    a_8.f_0 = (uint32_t)arg2;
+    struct o_10005a40_v6732 l_4;
+    struct o_102895d0_v12 arg_at_8;
+    arg_at_8.f_0 = (uint32_t)arg2;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -110,22 +110,22 @@ uint32_t sqopSystemLoad_step_sqop_read_u32(uint32_t pnx_entry, uintptr_t self, s
     t1 = (*out_ecx);
     t2 = (*out_edx);
     l_1c.f_0 = arg2;
-    l_20.f_0 = (uintptr_t)(&a_8);
-    *out_eax = (uintptr_t)(&a_8);
+    l_20.f_0 = (uintptr_t)(&arg_at_8);
+    *out_eax = (uintptr_t)(&arg_at_8);
     *out_ecx = t1;
     {
         l_18.f_0 = (uintptr_t)arg1;
         pnx_callee_eax = (*out_eax);
         *out_edx = t2;
-        t3 = ((XI_AT(-36) sqop_read_u32((uintptr_t)(&a_8), arg2, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t3 = ((XI_AT(-36) sqop_read_u32((uintptr_t)(&arg_at_8), arg2, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
     t4 = (*out_ecx);
     t5 = (*out_edx);
     l_24.f_0 = arg2;
-    l_28 = (uintptr_t)(&arg1->f_8);
+    l_28.f_0 = (uintptr_t)(&arg1->f_8);
     *out_ecx = t4;
     {
-        l_20.f_0 = (uintptr_t)(&a_8);
+        l_20.f_0 = (uintptr_t)(&arg_at_8);
         pnx_callee_eax = (*out_eax);
         *out_edx = t5;
         ((XI_AT(-44) sqop_read_u32((uintptr_t)(&arg1->f_8), arg2, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
@@ -211,7 +211,7 @@ E_10289d70:;
     return 0u;
 }
 
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

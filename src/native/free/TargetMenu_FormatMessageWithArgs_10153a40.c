@@ -1,57 +1,36 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10153a40 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "TargetMenu_FormatMessageWithArgs_10153a40.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "TargetMenu_ExpandMessageCodes_10153310.h"
 #include "TargetMenu_GetEntryWord3E_10153100.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: TargetMenu_ExpandMessageCodes */
-#ifdef XI_JUDGE32
-#include "TargetMenu_ExpandMessageCodes_10153310.h"
-#ifdef XI_STACK
-#define TargetMenu_ExpandMessageCodes(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30) ((uintptr_t)(uint32_t)(TargetMenu_ExpandMessageCodes)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)(a22), (uint32_t)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30)))
-#else
-#define TargetMenu_ExpandMessageCodes(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30) ((uintptr_t)(uint32_t)(TargetMenu_ExpandMessageCodes)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)(a22), (uint32_t)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30)))
-#endif
-#else
-extern uintptr_t TargetMenu_ExpandMessageCodes(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define TargetMenu_ExpandMessageCodes(sp, ...) (TargetMenu_ExpandMessageCodes)(__VA_ARGS__)
-#endif
-uint32_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, struct o_10001e70_v187 *arg6, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10001e70_v187 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg5, struct o_10001520_v178 *arg6, void *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_10001520_v178 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_a4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-156)))
-#define l_98 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-152)))
-#define l_94 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-148)))
-#define l_90 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-144)))
-#define l_8c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-132)))
+#define l_a4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-152)))
+#define l_94 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-144)))
+#define l_8c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 ((uint32_t *)(uintptr_t)(xi_my + (-128)))
 #define l_40 ((uint32_t *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_a4;
-    struct o_100013c0_t3 l_a0;
-    struct o_10010020_4 l_9c;
-    struct o_10010020_4 l_98;
-    struct o_10010020_4 l_94;
-    struct o_10010020_4 l_90;
-    struct o_100013c0_t3 l_8c;
-    struct o_100013c0_t3 l_88;
-    struct o_100013c0_t3 l_84;
+    struct o_10005a40_v6732 l_a4;
+    struct o_10005a40_v6732 l_a0;
+    struct o_10005a40_v6732 l_9c;
+    struct o_10005a40_v6732 l_98;
+    struct o_10005a40_v6732 l_94;
+    struct o_10005a40_v6732 l_90;
+    struct o_10005a40_v6146 l_8c;
+    struct o_10005a40_v6146 l_88;
+    struct o_10005a40_v6146 l_84;
     uint32_t l_80[16];
     uint32_t l_40[16];
 #endif
@@ -71,13 +50,13 @@ uint32_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uintptr_t arg4, ui
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     switch (pnx_entry)
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_edi = l_8c.f_0;
@@ -110,25 +89,25 @@ uint32_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uintptr_t arg4, ui
             *out_esi = l_88.f_0;
             goto E_10153a89;
         case 4:
-            ecx = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             goto E_10153aa3;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             goto E_10153aa6;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             goto E_10153ab5;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_10003710_t3 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_edi = l_8c.f_0;
             in_esi = l_88.f_0;
@@ -146,7 +125,7 @@ uint32_t TargetMenu_FormatMessageWithArgs(uint32_t pnx_entry, uintptr_t arg4, ui
     l_90.f_0 = arg4;
     l_94.f_0 = arg3;
     *out_edx = in_edx;
-    t1 = StringPageDestroyAll(-152, (uintptr_t)((struct o_10003710_t3 *)(*out_ecx)), arg4, (*out_edx), arg3, arg4, &pnx_callee_eax, out_ecx, out_edx);
+    t1 = StringPageDestroyAll((void *)(*out_ecx), arg4, (*out_edx), arg3, arg4, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -177,7 +156,7 @@ E_10153a7b:;
 L_10153a89:;
 E_10153a89:;
     l_90.f_0 = arg4;
-    t4 = g_10578548[(int32_t)((uint32_t)arg3)];
+    t4 = (uintptr_t)(*(struct o_10153310_v1909 **)(r_10578548 + ((int32_t)((uint32_t)arg3)) * XI_BY(4, 8)));
     l_94.f_0 = t4;
     *out_eax = t4;
     t5 = (TargetMenu_GetEntryWord3E((struct o_10153100_0 *)t4, arg4, &pnx_callee_eax), pnx_callee_eax);
@@ -189,12 +168,12 @@ E_10153a89:;
         ecx = (uint32_t)esi - 4u;
     L_10153aa6:;
     E_10153aa6:;
-        t6 = ((struct o_100ca9b0_v33 *)ecx)[1].f_0;
+        t6 = ((struct o_100c41f0_v25 *)ecx)[1].f_0;
         l_80[(int32_t)eax] = t6;
         if (((int32_t)(eax + 1u)) < ((int32_t)((uint32_t)edx)))
         {
             eax = eax + 1u;
-            ecx = (uintptr_t)((((struct o_100ca9b0_v33 *)ecx) + (1)));
+            ecx = (uintptr_t)((((struct o_100c41f0_v25 *)ecx) + (1)));
             goto L_10153aa6;
         }
     }
@@ -204,11 +183,11 @@ E_10153ab5:;
     l_98.f_0 = arg4;
     l_9c.f_0 = arg3;
     l_a0.f_0 = arg2;
-    l_a4.f_0 = arg1;
+    l_a4.f_0 = (uintptr_t)arg1;
     *out_eax = arg2;
     *out_edx = (uintptr_t)(l_40);
-    t7 = ((uint32_t)TargetMenu_ExpandMessageCodes(-168, 0x0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), arg1, arg2, arg3, arg4, (uintptr_t)(l_40), (uintptr_t)(l_80), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    t8 = (uint32_t)(*out_edx);
+    t7 = (XI_AT(-168) TargetMenu_ExpandMessageCodes(0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), (struct o_100ed590_v62 *)arg1, arg2, arg3, arg4, l_40, (void *)(l_80), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t8 = (*out_edx);
     *out_ebx = l_84.f_0;
     *out_esi = l_88.f_0;
     *out_edi = l_8c.f_0;
@@ -223,8 +202,6 @@ E_10153ae3:;
     return 0u;
 }
 
-#undef StringPageDestroyAll
-#undef TargetMenu_ExpandMessageCodes
 #undef l_40
 #undef l_80
 #undef l_84
@@ -238,4 +215,4 @@ E_10153ae3:;
 #undef l_a4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_FormatMessageWithArgs(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a17) TargetMenu_FormatMessageWithArgs(((a0) == 0x10153a67u ? 1u : (a0) == 0x10153a7bu ? 2u : (a0) == 0x10153a89u ? 3u : (a0) == 0x10153aa3u ? 4u : (a0) == 0x10153aa6u ? 5u : (a0) == 0x10153ab5u ? 6u : (a0) == 0x10153ae3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10001e70_v187 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (struct o_10001e70_v187 *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define TargetMenu_FormatMessageWithArgs(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) ((uint32_t)(uintptr_t)(XI_SP(a17) TargetMenu_FormatMessageWithArgs(((a0) == 0x10153a67u ? 1u : (a0) == 0x10153a7bu ? 2u : (a0) == 0x10153a89u ? 3u : (a0) == 0x10153aa3u ? 4u : (a0) == 0x10153aa6u ? 5u : (a0) == 0x10153ab5u ? 6u : (a0) == 0x10153ae3u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (struct o_10001520_v178 *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23))))

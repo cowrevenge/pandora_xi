@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, struct o_100013c0_t3 *arg1, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SkyDome_ScaleBytesByVec4(struct o_1000c900_v111 *self, struct o_100013c0_t3 *arg1, uint32_t in_edx, uint32_t in_fswx, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d15;
@@ -59,7 +59,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, struct o_100013c0_t3 *a
     }
     t5 = self->f_1;
     arg_0x8 = t5;
-    d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_4));
+    d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_4));
     if (!(d6 < ((double)g_103295d8)))
     {
         ecx = t5;
@@ -82,7 +82,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, struct o_100013c0_t3 *a
     }
     t9 = self->f_0;
     arg_0x8 = t9;
-    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_8));
+    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_8));
     if (!(d10 < ((double)g_103295d8)))
     {
         edx = t9;
@@ -108,7 +108,7 @@ void SkyDome_ScaleBytesByVec4(struct o_1003df90_0 *self, struct o_100013c0_t3 *a
     }
     t14 = self->f_3;
     arg_0x8 = t14;
-    d15 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1000be50_v41 *)edi)->f_c));
+    d15 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)((struct o_1003e0d0_v15 *)edi)->f_c));
     if (!(d15 < ((double)g_103295d8)))
     {
         loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);
@@ -131,4 +131,4 @@ L_1003e1a3:;
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_ScaleBytesByVec4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SkyDome_ScaleBytesByVec4((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define SkyDome_ScaleBytesByVec4(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SkyDome_ScaleBytesByVec4((struct o_1000c900_v111 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

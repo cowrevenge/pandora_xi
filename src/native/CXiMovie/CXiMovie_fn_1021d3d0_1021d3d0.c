@@ -71,7 +71,7 @@ void CXiMovie_fn_1021d3d0(struct o_1021d3d0_0 *param_1, uintptr_t in_edi, uintpt
         goto L_1021d420;
     }
     *out_eax = eax;
-    t9 = (XI_AT(-8) CXiMovie_CXiMovie_ctor(0u, (struct o_1021d7f0_1 *)eax, (struct o_1021d7f0_v35 **)(*out_eax), reg_edi, (uint32_t)edx, reg_esi, (struct o_1021d7f0_1 *)reg_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-8) CXiMovie_CXiMovie_ctor(0u, (struct o_1021d7f0_1 *)eax, (struct o_1021d7f0_2 *)(*out_eax), reg_edi, (uint32_t)edx, reg_esi, (struct o_1021d7f0_1 *)reg_esi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;

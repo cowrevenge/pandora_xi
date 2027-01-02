@@ -15,27 +15,27 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqshDrawObject(struct o_102b38d0_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshDrawObject(struct o_102b38d0_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -47,7 +47,7 @@ void sqshDrawObject(struct o_102b38d0_0 *param_1, uint32_t param_2, uintptr_t *o
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -99,15 +99,15 @@ L_102b390c:;
     *out_eax = param_2;
     *out_edx = in_edx;
     {
-        pnx_callee_eax = (uint32_t)(*out_eax);
-        t6 = ((XI_AT(-16) sqshSuQuadMeshSubdivide(param_1, param_2, 1u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        pnx_callee_eax = (*out_eax);
+        t6 = ((XI_AT(-16) sqshSuQuadMeshSubdivide(param_1, param_2, 1u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
     *out_edx = edx;
     {
-        *out_eax = (uint32_t)eax;
+        *out_eax = eax;
         return;
     }
 L_102b3919:;
@@ -146,4 +146,4 @@ L_102b3919:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshDrawObject(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqshDrawObject((struct o_102b38d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqshDrawObject(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqshDrawObject((struct o_102b38d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

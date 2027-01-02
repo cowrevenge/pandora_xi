@@ -3,16 +3,16 @@
 #include "BINDATAtoMenber_10159970.h"
 #include "CTkItemDataMenber_Init_10159a20.h"
 
-uint32_t BINDATAtoMenber(struct o_10158ae0_3 *self, uintptr_t arg1, uintptr_t *out_edx)
+uint32_t BINDATAtoMenber(struct o_10159970_0 *self, uintptr_t arg1, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_1006bb60_0 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10245d50_v1 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_1006bb60_0 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10245d50_v1 l_10;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -68,4 +68,4 @@ L_101599f3:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BINDATAtoMenber(a0, a1, a2, a3) (XI_SP(a2) BINDATAtoMenber((struct o_10158ae0_3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define BINDATAtoMenber(a0, a1, a2, a3) (XI_SP(a2) BINDATAtoMenber((struct o_10159970_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

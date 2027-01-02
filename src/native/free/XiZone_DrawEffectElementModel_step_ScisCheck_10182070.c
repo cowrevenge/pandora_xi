@@ -4,51 +4,51 @@
 #include "ScisCheck_10182400.h"
 #include "ZoneMap_MulPointXyz_10181f60.h"
 
-uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_101768a0_v76 *)(uintptr_t)(xi_my + (-72)))
-#define l_3c (*(struct x_menu_lnowin *)(uintptr_t)(xi_my + (-60)))
-#define l_30 (*(struct x_menu_lnowin *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct x_menu_lnowin *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct x_menu_lnowin *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct x_menu_lnowin *)(uintptr_t)(xi_my + (-12)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_100c63d0_v5265 *)(uintptr_t)(xi_my + (-72)))
+#define l_3c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-60)))
+#define l_30 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-36)))
+#define l_18 (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10003640_1 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    struct o_10010020_4 l_78;
-    struct o_10010020_4 l_74;
-    struct o_10010020_4 l_70;
-    struct o_100013c0_t3 l_6c;
-    struct o_100013c0_t3 l_68;
-    struct o_100013c0_t3 l_64;
-    struct o_10014390_v713 l_60;
-    struct o_10014390_v713 l_5c;
-    struct o_10014390_v713 l_58;
-    struct o_10014390_v713 l_54;
-    struct o_10014390_v713 l_50;
-    struct o_10014390_v713 l_4c;
-    struct o_101768a0_v76 l_48;
-    struct x_menu_lnowin l_3c;
-    struct x_menu_lnowin l_30;
-    struct x_menu_lnowin l_24;
-    struct x_menu_lnowin l_18;
-    struct x_menu_lnowin l_c;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6732 l_78;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6146 l_70;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6146 l_64;
+    struct o_10005a40_v6653 l_60;
+    struct o_10005a40_v6653 l_5c;
+    struct o_10005a40_v6653 l_58;
+    struct o_10005a40_v6653 l_54;
+    struct o_10005a40_v6653 l_50;
+    struct o_10005a40_v6653 l_4c;
+    struct o_100c63d0_v5265 l_48;
+    struct o_10003640_1 l_3c;
+    struct o_10003640_1 l_30;
+    struct o_10003640_1 l_24;
+    struct o_10003640_1 l_18;
+    struct o_10003640_1 l_c;
 #endif
     double d1;
     double d10;
@@ -109,16 +109,16 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
     l_64.f_0 = in_ebx;
     l_68.f_0 = in_esi;
     l_6c.f_0 = in_edi;
-    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_0) * ((double)arg2->f_0)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_20) * ((double)arg2->f_8))) + xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_10))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_30)));
+    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_0) * ((double)((struct o_10181bb0_0 *)arg2)->f_0)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_20) * ((double)((struct o_10181bb0_0 *)arg2)->f_8))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_10))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_30)));
     l_60.f_0 = (float)((float)d1);
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_14)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_4) * ((double)arg2->f_0))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_24) * ((double)arg2->f_8))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_34));
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_14)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_4) * ((double)((struct o_10181bb0_0 *)arg2)->f_0))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_24) * ((double)((struct o_10181bb0_0 *)arg2)->f_8))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_34));
     l_5c.f_0 = (float)((float)((double)((float)d2)));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_18)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_28) * ((double)arg2->f_8))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_8) * ((double)arg2->f_0))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_38));
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_18)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_28) * ((double)((struct o_10181bb0_0 *)arg2)->f_8))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_8) * ((double)((struct o_10181bb0_0 *)arg2)->f_0))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_38));
     l_58.f_0 = (float)((float)((double)((float)d3)));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_1c)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_c) * ((double)arg2->f_0))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_2c) * ((double)arg2->f_8))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_3c));
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_4) * ((double)((struct o_10181bb0_7 *)arg_0x4)->f_1c)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_c) * ((double)((struct o_10181bb0_0 *)arg2)->f_0))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_7 *)arg_0x4)->f_2c) * ((double)((struct o_10181bb0_0 *)arg2)->f_8))) + ((double)((struct o_10181bb0_7 *)arg_0x4)->f_3c));
     if (!(d4 < ((double)g_103295d8)))
     {
-        eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
         esi = (uintptr_t)((struct o_10181bb0_7 *)arg_0x4);
         loc_60_f = d1;
         loc_58_f = (double)((float)d3);
@@ -127,7 +127,7 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
+        eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
         esi = (uintptr_t)((struct o_10181bb0_7 *)arg_0x4);
         loc_60_f = d1;
         loc_58_f = (double)((float)d3);
@@ -192,20 +192,20 @@ uint32_t XiZone_DrawEffectElementModel_step_ScisCheck(struct o_10181bb0_0 *arg2,
     }
     return 0u;
 L_1018216a:;
-    d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_10)) + xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_20))) + xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)((struct o_10028170_0 *)esi)->f_0))) + ((double)((struct o_10028170_0 *)esi)->f_30)));
+    d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_10)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_20))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_c) * ((double)((struct o_10027e90_1 *)esi)->f_0))) + ((double)((struct o_10027e90_1 *)esi)->f_30)));
     l_54.f_0 = (float)((float)d8);
-    d9 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)((struct o_10028170_0 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_14))) + ((double)((struct o_10028170_0 *)esi)->f_34)));
+    d9 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_c) * ((double)((struct o_10027e90_1 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_14))) + ((double)((struct o_10027e90_1 *)esi)->f_34)));
     l_50.f_0 = (float)((float)d9);
-    d10 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_28)) + xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_18))) + xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_8) * ((double)arg2->f_c))) + ((double)((struct o_10028170_0 *)esi)->f_38)));
+    d10 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_28)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_18))) + xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_8) * ((double)((struct o_10181bb0_0 *)arg2)->f_c))) + ((double)((struct o_10027e90_1 *)esi)->f_38)));
     l_4c.f_0 = (float)((float)d10);
-    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)((struct o_10028170_0 *)esi)->f_c)) + xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_2c))) + xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_1c))) + ((double)((struct o_10028170_0 *)esi)->f_3c));
+    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_c) * ((double)((struct o_10027e90_1 *)esi)->f_c)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_2c))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_1c))) + ((double)((struct o_10027e90_1 *)esi)->f_3c));
     if (!(d11 < ((double)g_103295d8)))
     {
         eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d11, (double)g_103295d8, (*pnx_top), 2u, in_fswx));
         loc_54_f = d8;
         loc_4c_f = d10;
         x1 = d11;
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)((struct o_10028170_0 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_14))) + ((double)((struct o_10028170_0 *)esi)->f_34));
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_c) * ((double)((struct o_10027e90_1 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_14))) + ((double)((struct o_10027e90_1 *)esi)->f_34));
     }
     else
     {
@@ -213,7 +213,7 @@ L_1018216a:;
         loc_54_f = d8;
         loc_4c_f = d10;
         x1 = d11;
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)((struct o_10028170_0 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)arg2->f_14) * ((double)((struct o_10028170_0 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)arg2->f_10) * ((double)((struct o_10028170_0 *)esi)->f_14))) + ((double)((struct o_10028170_0 *)esi)->f_34));
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_c) * ((double)((struct o_10027e90_1 *)esi)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_14) * ((double)((struct o_10027e90_1 *)esi)->f_24))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_10) * ((double)((struct o_10027e90_1 *)esi)->f_14))) + ((double)((struct o_10027e90_1 *)esi)->f_34));
         x1 = -x1;
     }
     if ((xi_fsw(loc_54_f, x1, (*pnx_top), 2u, in_fswx) & 0x4100u) != 0u)
@@ -268,19 +268,19 @@ L_1018216a:;
     }
     return 0u;
 L_10182257:;
-    d15 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_20) * ((double)arg2->f_20)) + xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_10) * ((double)arg2->f_1c))) + xi_fr(pnx_fcw, ((double)arg2->f_18) * ((double)((struct o_10028170_0 *)esi)->f_0))) + ((double)((struct o_10028170_0 *)esi)->f_30)));
+    d15 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_20) * ((double)((struct o_10181bb0_0 *)arg2)->f_20)) + xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_10) * ((double)((struct o_10181bb0_0 *)arg2)->f_1c))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_18) * ((double)((struct o_10027e90_1 *)esi)->f_0))) + ((double)((struct o_10027e90_1 *)esi)->f_30)));
     l_48.f_0 = (float)((float)d15);
-    d16 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_20) * ((double)((struct o_10028170_0 *)esi)->f_24)) + xi_fr(pnx_fcw, ((double)arg2->f_1c) * ((double)((struct o_10028170_0 *)esi)->f_14))) + xi_fr(pnx_fcw, ((double)arg2->f_18) * ((double)((struct o_10028170_0 *)esi)->f_4))) + ((double)((struct o_10028170_0 *)esi)->f_34)));
-    ((struct o_10014390_v713 *)&l_48.p_4)->f_0 = (float)((float)d16);
-    d17 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_8) * ((double)arg2->f_18)) + xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_28) * ((double)arg2->f_20))) + xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)esi)->f_18) * ((double)arg2->f_1c))) + ((double)((struct o_10028170_0 *)esi)->f_38)));
-    ((struct o_10014390_v713 *)&l_48.p_8)->f_0 = (float)((float)d17);
-    d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_20) * ((double)((struct o_10028170_0 *)esi)->f_2c)) + xi_fr(pnx_fcw, ((double)arg2->f_1c) * ((double)((struct o_10028170_0 *)esi)->f_1c))) + xi_fr(pnx_fcw, ((double)arg2->f_18) * ((double)((struct o_10028170_0 *)esi)->f_c))) + ((double)((struct o_10028170_0 *)esi)->f_3c));
+    d16 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_20) * ((double)((struct o_10027e90_1 *)esi)->f_24)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_1c) * ((double)((struct o_10027e90_1 *)esi)->f_14))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_18) * ((double)((struct o_10027e90_1 *)esi)->f_4))) + ((double)((struct o_10027e90_1 *)esi)->f_34)));
+    ((struct o_10005a40_v6653 *)&l_48.p_4)->f_0 = (float)((float)d16);
+    d17 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_8) * ((double)((struct o_10181bb0_0 *)arg2)->f_18)) + xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_28) * ((double)((struct o_10181bb0_0 *)arg2)->f_20))) + xi_fr(pnx_fcw, ((double)((struct o_10027e90_1 *)esi)->f_18) * ((double)((struct o_10181bb0_0 *)arg2)->f_1c))) + ((double)((struct o_10027e90_1 *)esi)->f_38)));
+    ((struct o_10005a40_v6653 *)&l_48.p_8)->f_0 = (float)((float)d17);
+    d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_20) * ((double)((struct o_10027e90_1 *)esi)->f_2c)) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_1c) * ((double)((struct o_10027e90_1 *)esi)->f_1c))) + xi_fr(pnx_fcw, ((double)((struct o_10181bb0_0 *)arg2)->f_18) * ((double)((struct o_10027e90_1 *)esi)->f_c))) + ((double)((struct o_10027e90_1 *)esi)->f_3c));
     arg_0x4 = xi_as_u32((float)((float)d18));
     t19 = arg_0x4;
     l_70.f_0 = t19;
     l_74.f_0 = (uintptr_t)(&l_48);
     *out_ecx = (uintptr_t)(&l_48);
-    t20 = ScisCheck((struct o_1001e6d0_1 *)(&l_48), t19, in_fswx, xi_as_f32((uint32_t)t19), pnx_st, pnx_top, pnx_fcw);
+    t20 = ScisCheck((struct o_10003890_v392 *)(&l_48), t19, in_fswx, xi_as_f32((uint32_t)t19), pnx_st, pnx_top, pnx_fcw);
     t21 = (*out_ecx);
     if ((ebx & t20) != 0u)
     {
@@ -293,17 +293,17 @@ L_10182257:;
     *out_edi = l_6c.f_0;
     return 0u;
 L_101822eb:;
-    l_70.f_0 = (uintptr_t)(&arg2->p_24);
-    l_74.f_0 = (uintptr_t)((struct o_10028170_0 *)esi);
+    l_70.f_0 = arg2 + 0x24u;
+    l_74.f_0 = (uintptr_t)((struct o_10027e90_1 *)esi);
     l_78.f_0 = (uintptr_t)(&l_3c);
-    t22 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_3c), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_24), pnx_st, pnx_top, pnx_fcw);
+    t22 = ZoneMap_MulPointXyz((struct o_10003890_v392 *)(&l_3c), ((struct o_10027e90_1 *)esi), arg2 + 0x24u, pnx_st, pnx_top, pnx_fcw);
     d23 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d23));
     t24 = arg_0x4;
     l_7c.f_0 = t24;
     l_80.f_0 = (uintptr_t)(&l_3c);
     *out_edx = (uintptr_t)(&l_3c);
-    t25 = ScisCheck((struct o_1001e6d0_1 *)(&l_3c), t22, in_fswx, xi_as_f32((uint32_t)t24), pnx_st, pnx_top, pnx_fcw);
+    t25 = ScisCheck((struct o_10003890_v392 *)(&l_3c), t22, in_fswx, xi_as_f32((uint32_t)t24), pnx_st, pnx_top, pnx_fcw);
     t26 = (*out_edx);
     if ((ebx & t25) != 0u)
     {
@@ -316,18 +316,18 @@ L_101822eb:;
     *out_edi = l_6c.f_0;
     return 0u;
 L_1018231f:;
-    l_70.f_0 = (uintptr_t)(&arg2->p_30);
-    l_74.f_0 = (uintptr_t)((struct o_10028170_0 *)esi);
+    l_70.f_0 = arg2 + 0x30u;
+    l_74.f_0 = (uintptr_t)((struct o_10027e90_1 *)esi);
     l_78.f_0 = (uintptr_t)(&l_30);
     *out_ecx = (uintptr_t)(&l_30);
-    ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_30), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_30), pnx_st, pnx_top, pnx_fcw);
+    ZoneMap_MulPointXyz((struct o_10003890_v392 *)(&l_30), ((struct o_10027e90_1 *)esi), arg2 + 0x30u, pnx_st, pnx_top, pnx_fcw);
     t27 = (*out_ecx);
     d28 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d28));
     t29 = arg_0x4;
     l_7c.f_0 = t29;
     l_80.f_0 = (uintptr_t)(&l_30);
-    t30 = ScisCheck((struct o_1001e6d0_1 *)(&l_30), (uintptr_t)(&l_30), in_fswx, xi_as_f32((uint32_t)t29), pnx_st, pnx_top, pnx_fcw);
+    t30 = ScisCheck((struct o_10003890_v392 *)(&l_30), (uintptr_t)(&l_30), in_fswx, xi_as_f32((uint32_t)t29), pnx_st, pnx_top, pnx_fcw);
     if ((ebx & t30) != 0u)
     {
         ebx = ebx & t30;
@@ -338,11 +338,11 @@ L_1018231f:;
     *out_edi = l_6c.f_0;
     return 0u;
 L_10182353:;
-    l_70.f_0 = (uintptr_t)(&arg2->p_3c);
-    l_74.f_0 = (uintptr_t)((struct o_10028170_0 *)esi);
+    l_70.f_0 = arg2 + 0x3cu;
+    l_74.f_0 = (uintptr_t)((struct o_10027e90_1 *)esi);
     l_78.f_0 = (uintptr_t)(&l_24);
     *out_edx = (uintptr_t)(&l_24);
-    ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_24), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_3c), pnx_st, pnx_top, pnx_fcw);
+    ZoneMap_MulPointXyz((struct o_10003890_v392 *)(&l_24), ((struct o_10027e90_1 *)esi), arg2 + 0x3cu, pnx_st, pnx_top, pnx_fcw);
     t31 = (*out_edx);
     d32 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d32));
@@ -350,7 +350,7 @@ L_10182353:;
     l_7c.f_0 = t33;
     l_80.f_0 = (uintptr_t)(&l_24);
     *out_ecx = (uintptr_t)(&l_24);
-    t34 = ScisCheck((struct o_1001e6d0_1 *)(&l_24), t33, in_fswx, xi_as_f32((uint32_t)t33), pnx_st, pnx_top, pnx_fcw);
+    t34 = ScisCheck((struct o_10003890_v392 *)(&l_24), t33, in_fswx, xi_as_f32((uint32_t)t33), pnx_st, pnx_top, pnx_fcw);
     t35 = (*out_ecx);
     if ((ebx & t34) != 0u)
     {
@@ -363,10 +363,10 @@ L_10182353:;
     *out_edi = l_6c.f_0;
     return 0u;
 L_10182387:;
-    l_70.f_0 = (uintptr_t)(&arg2->p_48);
-    l_74.f_0 = (uintptr_t)((struct o_10028170_0 *)esi);
+    l_70.f_0 = arg2 + 0x48u;
+    l_74.f_0 = (uintptr_t)((struct o_10027e90_1 *)esi);
     l_78.f_0 = (uintptr_t)(&l_18);
-    t36 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_18), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_48), pnx_st, pnx_top, pnx_fcw);
+    t36 = ZoneMap_MulPointXyz((struct o_10003890_v392 *)(&l_18), ((struct o_10027e90_1 *)esi), arg2 + 0x48u, pnx_st, pnx_top, pnx_fcw);
     d37 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d37));
     t38 = arg_0x4;
@@ -374,7 +374,7 @@ L_10182387:;
     l_80.f_0 = (uintptr_t)(&l_18);
     *out_ecx = t38;
     *out_edx = (uintptr_t)(&l_18);
-    t39 = ScisCheck((struct o_1001e6d0_1 *)(&l_18), t36, in_fswx, xi_as_f32((uint32_t)t38), pnx_st, pnx_top, pnx_fcw);
+    t39 = ScisCheck((struct o_10003890_v392 *)(&l_18), t36, in_fswx, xi_as_f32((uint32_t)t38), pnx_st, pnx_top, pnx_fcw);
     t40 = (uint32_t)(*out_ecx);
     t41 = (*out_edx);
     if ((ebx & t39) != 0u)
@@ -389,16 +389,16 @@ L_10182387:;
     *out_edi = l_6c.f_0;
     return 0u;
 L_101823bb:;
-    l_70.f_0 = (uintptr_t)(&arg2->p_54);
-    l_74.f_0 = (uintptr_t)((struct o_10028170_0 *)esi);
+    l_70.f_0 = arg2 + 0x54u;
+    l_74.f_0 = (uintptr_t)((struct o_10027e90_1 *)esi);
     l_78.f_0 = (uintptr_t)(&l_c);
-    t42 = ZoneMap_MulPointXyz((struct o_1001e6d0_1 *)(&l_c), ((struct o_10028170_0 *)esi), (struct o_1001e6d0_1 *)(&arg2->p_54), pnx_st, pnx_top, pnx_fcw);
+    t42 = ZoneMap_MulPointXyz((struct o_10003890_v392 *)(&l_c), ((struct o_10027e90_1 *)esi), arg2 + 0x54u, pnx_st, pnx_top, pnx_fcw);
     d43 = xi_fpop(pnx_st, pnx_top);
     arg_0x4 = xi_as_u32((float)((float)d43));
     t44 = arg_0x4;
     l_7c.f_0 = t44;
     l_80.f_0 = (uintptr_t)(&l_c);
-    t45 = ScisCheck((struct o_1001e6d0_1 *)(&l_c), t42, in_fswx, xi_as_f32((uint32_t)t44), pnx_st, pnx_top, pnx_fcw);
+    t45 = ScisCheck((struct o_10003890_v392 *)(&l_c), t42, in_fswx, xi_as_f32((uint32_t)t44), pnx_st, pnx_top, pnx_fcw);
     *out_ebx = l_64.f_0;
     *out_esi = l_68.f_0;
     *out_edi = l_6c.f_0;
@@ -427,4 +427,4 @@ L_101823bb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiZone_DrawEffectElementModel_step_ScisCheck(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a6) XiZone_DrawEffectElementModel_step_ScisCheck((struct o_10181bb0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define XiZone_DrawEffectElementModel_step_ScisCheck(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a6) XiZone_DrawEffectElementModel_step_ScisCheck((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

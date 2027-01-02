@@ -15,7 +15,7 @@ uint32_t TargetMenu_ResetState(struct o_1015afa0_0 *self, uint32_t in_df, uintpt
     if (self->f_14cc != 0)
     {
         ecx = (uintptr_t)self->f_14cc;
-        XI_CALL_AT(-20, (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-20, (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
     }
     edi = (uintptr_t)(&self->a_4[172]);
     eax = 0u;

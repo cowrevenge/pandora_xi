@@ -1,29 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020b930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020b930 */
+#define XI_TYPED
 #include "YkWndSearchMenuName_OnDestroyPrimitive_1020b930.h"
 #include "YkWndSearchMenuName_DisableEdit_1020e290.h"
 
-uint32_t YkWndSearchMenuName_OnDestroyPrimitive(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YkWndSearchMenuName_OnDestroyPrimitive(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ecx = param_1;
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ecx = param_1;
     uint32_t reg_esi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u)) == 0u)
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((struct o_1020b930_0 *)param_1)->a_0[0].f_14_4 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u));
+        eax = ((struct o_1020b930_0 *)param_1)->a_0[0].f_14_4;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x14u));
-        { *out_edx = in_edx; pnx_callee_esi = reg_esi; t1 = YkWndSearchMenuName_DisableEdit(param_1, 0u, eax, (pnx_sp0_src - 0x8u), &reg_ecx, out_edx, &pnx_callee_esi); }
+        eax = ((struct o_1020b930_0 *)param_1)->a_0[0].f_14_4;
+        {
+            *out_edx = in_edx;
+            pnx_callee_esi = reg_esi;
+            t1 = (XI_AT(-8) YkWndSearchMenuName_DisableEdit((struct o_1020e290_0 *)param_1, 0u, eax, &reg_ecx, out_edx, &pnx_callee_esi));
+        }
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -31,3 +35,6 @@ uint32_t YkWndSearchMenuName_OnDestroyPrimitive(uint32_t param_1, uint32_t in_ea
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenuName_OnDestroyPrimitive(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) YkWndSearchMenuName_OnDestroyPrimitive((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))

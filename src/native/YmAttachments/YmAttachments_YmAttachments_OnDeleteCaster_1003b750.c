@@ -29,7 +29,7 @@ uintptr_t YmAttachments_YmAttachments_OnDeleteCaster(struct o_1003b750_0 *self, 
     self->f_c = 0u;
     reg_eax = g_10351d0c;
     t2 = g_10351d0c;
-    t3 = ActorHandle_SetFields((struct o_10081530_0 *)(&self->a_14[0]), g_10351d08, t2);
+    t3 = ActorHandle_SetFields((struct o_10067a30_1 *)(&self->a_14[0]), g_10351d08, t2);
     eax = t3;
     reg_esi = in_esi;
     return eax;

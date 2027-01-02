@@ -1,45 +1,34 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010db10 */
 #define XI_TYPED
 #include "text_do_char_equals_nonzero_1010db10.h"
+#include "FDtHistIter__fixCurrentPos_shared_step_1010d8e0.h"
 #include "char_equals_nonzero_1010e680.h"
 
-/* not converted yet: FDtHistIter__fixCurrentPos_shared_step */
-#ifdef XI_JUDGE32
-#include "FDtHistIter__fixCurrentPos_shared_step_1010d8e0.h"
-#ifdef XI_STACK
-#define FDtHistIter__fixCurrentPos_shared_step(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(FDtHistIter__fixCurrentPos_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a3)))
-#else
-#define FDtHistIter__fixCurrentPos_shared_step(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(FDtHistIter__fixCurrentPos_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t FDtHistIter__fixCurrentPos_shared_step(uintptr_t, uintptr_t, uintptr_t);
-#define FDtHistIter__fixCurrentPos_shared_step(sp, ...) (FDtHistIter__fixCurrentPos_shared_step)(__VA_ARGS__)
-#endif
-uintptr_t text_do_char_equals_nonzero(uint32_t pnx_entry, struct o_1010a420_v4 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10001e70_v187 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t text_do_char_equals_nonzero(uint32_t pnx_entry, struct o_1010a420_v4 *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, struct o_10001520_v178 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_38 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_1010a420_v4 **)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct x_YmMcb l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
     uint32_t l_20;
     struct o_1010a420_v4 *l_1c;
-    struct o_10001e70_v187 l_18;
-    struct o_10001e70_v187 l_c;
+    struct o_10001520_v178 l_18;
+    struct o_10001520_v178 l_c;
 #endif
     uintptr_t eax;
     uint32_t ebx;
@@ -56,7 +45,7 @@ uintptr_t text_do_char_equals_nonzero(uint32_t pnx_entry, struct o_1010a420_v4 *
     uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uintptr_t t13;
+    uint32_t t13;
     uintptr_t t14;
     uintptr_t t2;
     uint32_t t3;
@@ -746,15 +735,15 @@ E_1010db10:;
     l_28.f_0 = in_esi;
     l_2c.f_0 = in_edi;
     l_1c = self;
-    if (((struct o_10109900_1 *)arg_0x4)->f_4 == 0)
+    if (((struct o_10109790_1 *)arg_0x4)->f_4 == 0)
     {
-        eax = ((struct o_10109900_1 *)arg_0x4)->f_4;
+        eax = ((struct o_10109790_1 *)arg_0x4)->f_4;
     E_1010db2a:;
         esi = 0u;
     }
     else
     {
-        eax = ((struct o_10109900_1 *)arg_0x4)->f_4;
+        eax = ((struct o_10109790_1 *)arg_0x4)->f_4;
     E_1010db25:;
         esi = (uintptr_t)((struct o_10109600_v198 *)eax)->f_4;
     }
@@ -907,15 +896,15 @@ E_1010dbc4:;
         goto L_1010db69;
     }
 E_1010dbd2:;
-    if (((struct o_10109900_1 *)arg_0x4)->f_4 == 0)
+    if (((struct o_10109790_1 *)arg_0x4)->f_4 == 0)
     {
-        eax = ((struct o_10109900_1 *)arg_0x4)->f_4;
+        eax = ((struct o_10109790_1 *)arg_0x4)->f_4;
     E_1010dbe2:;
         esi = 0u;
     }
     else
     {
-        eax = ((struct o_10109900_1 *)arg_0x4)->f_4;
+        eax = ((struct o_10109790_1 *)arg_0x4)->f_4;
     E_1010dbdd:;
         esi = (uintptr_t)((struct o_10109600_v198 *)eax)->f_4;
     }
@@ -1075,7 +1064,7 @@ E_1010dc95:;
     l_34.f_0 = (uintptr_t)(&l_18);
     *out_eax = (uintptr_t)(&l_18);
     *out_edx = (uintptr_t)(&l_c);
-    t13 = FDtHistIter__fixCurrentPos_shared_step(-120, (uintptr_t)((struct o_1010a420_v4 *)loc_1c), (uintptr_t)(&l_18), (uintptr_t)(&l_38));
+    t13 = (uint32_t)FDtHistIter__fixCurrentPos_shared_step((struct o_1010d8e0_0 *)((struct o_1010a420_v4 *)loc_1c), (uintptr_t)(&l_18), (uintptr_t)(&l_38));
     t14 = (*out_edx);
     *out_ebx = l_24.f_0;
     *out_esi = l_28.f_0;
@@ -1100,7 +1089,6 @@ E_1010dc07:;
     goto L_1010dc0d;
 }
 
-#undef FDtHistIter__fixCurrentPos_shared_step
 #undef l_18
 #undef l_1c
 #undef l_20
@@ -1113,4 +1101,4 @@ E_1010dc07:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_do_char_equals_nonzero(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a9) text_do_char_equals_nonzero(((a0) == 0x1010db25u ? 1u : (a0) == 0x1010db2au ? 2u : (a0) == 0x1010db2cu ? 3u : (a0) == 0x1010db30u ? 4u : (a0) == 0x1010db35u ? 5u : (a0) == 0x1010db37u ? 6u : (a0) == 0x1010db3cu ? 7u : (a0) == 0x1010db42u ? 8u : (a0) == 0x1010db46u ? 9u : (a0) == 0x1010db4eu ? 10u : (a0) == 0x1010db50u ? 11u : (a0) == 0x1010db55u ? 12u : (a0) == 0x1010db56u ? 13u : (a0) == 0x1010db5du ? 14u : (a0) == 0x1010db69u ? 15u : (a0) == 0x1010db73u ? 16u : (a0) == 0x1010db79u ? 17u : (a0) == 0x1010db7du ? 18u : (a0) == 0x1010db82u ? 19u : (a0) == 0x1010db8fu ? 20u : (a0) == 0x1010db9fu ? 21u : (a0) == 0x1010dba5u ? 22u : (a0) == 0x1010dbafu ? 23u : (a0) == 0x1010dbb7u ? 24u : (a0) == 0x1010dbc1u ? 25u : (a0) == 0x1010dbc4u ? 26u : (a0) == 0x1010dbd2u ? 27u : (a0) == 0x1010dbddu ? 28u : (a0) == 0x1010dbe2u ? 29u : (a0) == 0x1010dbe4u ? 30u : (a0) == 0x1010dbe8u ? 31u : (a0) == 0x1010dbedu ? 32u : (a0) == 0x1010dbefu ? 33u : (a0) == 0x1010dbf3u ? 34u : (a0) == 0x1010dbf9u ? 35u : (a0) == 0x1010dbfdu ? 36u : (a0) == 0x1010dc05u ? 37u : (a0) == 0x1010dc07u ? 38u : (a0) == 0x1010dc0cu ? 39u : (a0) == 0x1010dc0du ? 40u : (a0) == 0x1010dc14u ? 41u : (a0) == 0x1010dc20u ? 42u : (a0) == 0x1010dc2au ? 43u : (a0) == 0x1010dc30u ? 44u : (a0) == 0x1010dc40u ? 45u : (a0) == 0x1010dc45u ? 46u : (a0) == 0x1010dc52u ? 47u : (a0) == 0x1010dc62u ? 48u : (a0) == 0x1010dc68u ? 49u : (a0) == 0x1010dc72u ? 50u : (a0) == 0x1010dc7au ? 51u : (a0) == 0x1010dc84u ? 52u : (a0) == 0x1010dc87u ? 53u : (a0) == 0x1010dc95u ? 54u : 0u), (struct o_1010a420_v4 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10001e70_v187 *)(uintptr_t)(a7), (struct o_10004f10_18 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define text_do_char_equals_nonzero(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a9) text_do_char_equals_nonzero(((a0) == 0x1010db25u ? 1u : (a0) == 0x1010db2au ? 2u : (a0) == 0x1010db2cu ? 3u : (a0) == 0x1010db30u ? 4u : (a0) == 0x1010db35u ? 5u : (a0) == 0x1010db37u ? 6u : (a0) == 0x1010db3cu ? 7u : (a0) == 0x1010db42u ? 8u : (a0) == 0x1010db46u ? 9u : (a0) == 0x1010db4eu ? 10u : (a0) == 0x1010db50u ? 11u : (a0) == 0x1010db55u ? 12u : (a0) == 0x1010db56u ? 13u : (a0) == 0x1010db5du ? 14u : (a0) == 0x1010db69u ? 15u : (a0) == 0x1010db73u ? 16u : (a0) == 0x1010db79u ? 17u : (a0) == 0x1010db7du ? 18u : (a0) == 0x1010db82u ? 19u : (a0) == 0x1010db8fu ? 20u : (a0) == 0x1010db9fu ? 21u : (a0) == 0x1010dba5u ? 22u : (a0) == 0x1010dbafu ? 23u : (a0) == 0x1010dbb7u ? 24u : (a0) == 0x1010dbc1u ? 25u : (a0) == 0x1010dbc4u ? 26u : (a0) == 0x1010dbd2u ? 27u : (a0) == 0x1010dbddu ? 28u : (a0) == 0x1010dbe2u ? 29u : (a0) == 0x1010dbe4u ? 30u : (a0) == 0x1010dbe8u ? 31u : (a0) == 0x1010dbedu ? 32u : (a0) == 0x1010dbefu ? 33u : (a0) == 0x1010dbf3u ? 34u : (a0) == 0x1010dbf9u ? 35u : (a0) == 0x1010dbfdu ? 36u : (a0) == 0x1010dc05u ? 37u : (a0) == 0x1010dc07u ? 38u : (a0) == 0x1010dc0cu ? 39u : (a0) == 0x1010dc0du ? 40u : (a0) == 0x1010dc14u ? 41u : (a0) == 0x1010dc20u ? 42u : (a0) == 0x1010dc2au ? 43u : (a0) == 0x1010dc30u ? 44u : (a0) == 0x1010dc40u ? 45u : (a0) == 0x1010dc45u ? 46u : (a0) == 0x1010dc52u ? 47u : (a0) == 0x1010dc62u ? 48u : (a0) == 0x1010dc68u ? 49u : (a0) == 0x1010dc72u ? 50u : (a0) == 0x1010dc7au ? 51u : (a0) == 0x1010dc84u ? 52u : (a0) == 0x1010dc87u ? 53u : (a0) == 0x1010dc95u ? 54u : 0u), (struct o_1010a420_v4 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10001520_v178 *)(uintptr_t)(a7), (struct o_10004f10_18 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "send_0x0B6_chat_name_100e3570.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
+
 uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, struct o_10067bf0_v13 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -17,12 +11,12 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
@@ -57,8 +51,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e357b;
@@ -75,8 +69,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e3581;
@@ -93,8 +87,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e3589;
@@ -111,8 +105,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e358f;
@@ -129,8 +123,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e359b;
@@ -147,8 +141,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e359f;
@@ -165,8 +159,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e35a3;
@@ -183,8 +177,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e35a7;
@@ -202,8 +196,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e35be;
@@ -222,8 +216,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e35df;
@@ -241,8 +235,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             of = in_of;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_100e35e5;
@@ -262,8 +256,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             in_ebx = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_ebx = l_10.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
@@ -284,8 +278,8 @@ uint32_t send_0x0B6_chat_name(uint32_t pnx_entry, struct o_10067bf0_v13 *arg4, s
             in_ebx = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            in_ebp = l_4;
-            *out_ebp = l_4;
+            in_ebp = l_4.f_0;
+            *out_ebp = l_4.f_0;
             *out_ebx = l_10.f_0;
             *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
@@ -338,7 +332,7 @@ E_100e358f:;
 E_100e35a7:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, (*out_ebp), (uintptr_t)((void *)(*out_ecx)), (*out_edi), (uintptr_t)((struct x_KmItemBase *)(*out_edx)), (uintptr_t)((struct x_KmItemBase *)(*out_edx)), 0xb6u, &pnx_callee_eax, out_ecx, out_edx, 0xb6u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, (*out_ebp), (uintptr_t)((void *)(*out_ecx)), (*out_edi), (uintptr_t)((struct x_KmItemBase *)(*out_edx)), (uintptr_t)((struct x_KmItemBase *)(*out_edx)), 0xb6u, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     if (t1 == 0)
     {
@@ -485,7 +479,6 @@ E_100e3619:;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
 }
 
-#undef gcZoneSendQueSearch
 #undef l_10
 #undef l_4
 #undef l_8

@@ -37,7 +37,7 @@ uint32_t recv_0x105_bazaar_list(struct o_100e0370_0 *arg1, struct o_100e0370_1 *
     ((struct o_100e0370_v2 *)t1)->f_0 = (uint16_t)arg3->f_e;
     ((struct o_100e0370_v2 *)t1)->f_8 = (uint8_t)0u;
     t2 = arg3->f_8;
-    ((struct o_100e0370_v2 *)t1)->f_4 = t2;
+    ((struct o_100e0370_v2 *)t1)->f_4_4 = t2;
     t3 = arg3->f_4;
     ((struct o_100e0370_v2 *)t1)->f_c = t3;
     ((struct o_100e0370_v2 *)t1)->f_2c = (uint16_t)arg3->f_c;

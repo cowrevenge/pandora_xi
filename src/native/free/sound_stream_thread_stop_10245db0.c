@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sound_stream_thread_stop_10245db0.h"
 
-void sound_stream_thread_stop(uint32_t pnx_entry, void *self, struct o_1006ae30_v97 *arg1, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sound_stream_thread_stop(uint32_t pnx_entry, void *self, struct o_10245db0_2 *arg1, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -131,13 +131,12 @@ void sound_stream_thread_stop(uint32_t pnx_entry, void *self, struct o_1006ae30_
         default:
             break;
     }
-E_10245db0:;
-    t1 = arg1->f_0;
+    t1 = (uint32_t)arg1->f_0;
     t2 = g_103291c8;
     arg1->f_8 = 0u;
     *out_eax = t1;
     *out_edx = in_edx;
-    t3 = XI_CALL_AT(-8, (uintptr_t)t2, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)0u);
+    t3 = XI_CALL_AT(-8, (uintptr_t)t2, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -153,15 +152,15 @@ E_10245dca:;
     E_10245dd5:;
         *out_eax = eax;
         *out_edx = edx;
-        t6 = XI_CALL_AT(-12, (uintptr_t)ebx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t6 = XI_CALL_AT(-12, (uintptr_t)ebx, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
     E_10245dd9:;
         *out_eax = eax;
         *out_edx = edx;
-        t8 = arg1->f_0;
-        t9 = XI_CALL_AT(-12, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t8, (uintptr_t)t8, (uintptr_t)0u);
+        t8 = (uint32_t)arg1->f_0;
+        t9 = XI_CALL_AT(-12, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)0u);
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;
@@ -189,4 +188,4 @@ E_10245dee:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_stream_thread_stop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) sound_stream_thread_stop(((a0) == 0x10245dcau ? 1u : (a0) == 0x10245dceu ? 2u : (a0) == 0x10245dd5u ? 3u : (a0) == 0x10245dd9u ? 4u : (a0) == 0x10245de0u ? 5u : (a0) == 0x10245de4u ? 6u : (a0) == 0x10245de5u ? 7u : (a0) == 0x10245deeu ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_1006ae30_v97 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define sound_stream_thread_stop(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a9) sound_stream_thread_stop(((a0) == 0x10245dcau ? 1u : (a0) == 0x10245dceu ? 2u : (a0) == 0x10245dd5u ? 3u : (a0) == 0x10245dd9u ? 4u : (a0) == 0x10245de0u ? 5u : (a0) == 0x10245de4u ? 6u : (a0) == 0x10245de5u ? 7u : (a0) == 0x10245deeu ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_10245db0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

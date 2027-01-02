@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b91c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsTextInputDisplay_deleting_dtor_outer_101b91c0.h"
 #include "CTkObject_dtor_10126330.h"
@@ -9,9 +10,9 @@ void FsTextInputDisplay_deleting_dtor_outer(struct o_101b91c0_0 *param_1, uint32
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->f_14 = (uintptr_t)c_10337a30;
-    param_1->f_18 = (uintptr_t)c_10337a2c;
-    param_1->f_0 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_14_4 = (uintptr_t)c_10337a30;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = (uintptr_t)c_10337a2c;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_eax = (CTkObject_dtor(), 0u);
     if ((param_2 & 1) != 0)
     {

@@ -10,7 +10,7 @@ uintptr_t gmtell_next_token(uintptr_t self, uintptr_t in_ebx, uintptr_t arg_0x4)
     uint32_t edx;
     uint32_t sf;
     uint32_t zf;
-    if (((struct o_100a3fe0_3 *)arg_0x4)->f_0 != 0x22u)
+    if (((struct o_100a3fe0_3 *)arg_0x4)->f_0_1 != 0x22u)
     {
         eax = (uintptr_t)((struct o_100a3fe0_3 *)arg_0x4);
         edx = 0u;
@@ -18,8 +18,8 @@ uintptr_t gmtell_next_token(uintptr_t self, uintptr_t in_ebx, uintptr_t arg_0x4)
     else
     {
         eax = (uintptr_t)((struct o_100a3fe0_3 *)arg_0x4);
-        ((struct o_100a3fe0_3 *)eax)->f_0 = (uint8_t)0x20u;
-        eax = (uintptr_t)(&((struct o_100a3fe0_3 *)eax)->p_1);
+        ((struct o_100a3fe0_3 *)eax)->f_0_1 = (uint8_t)0x20u;
+        eax = (uintptr_t)(((unsigned char *)((struct o_100a3fe0_3 *)eax) + 1));
         edx = 1u;
     }
     ecx = self;

@@ -4,7 +4,7 @@
 
 void XiActor_GetTurnSpeedHead(struct o_10084b60_0 *param_1, uintptr_t *out_eax)
 {
-    struct o_10084b60_v3 *eax;
+    struct o_10009120_t3 *eax;
     if (param_1->f_70 == 0)
     {
         goto L_10084b8e;

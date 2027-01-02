@@ -7,8 +7,8 @@
 void OnMove_OnMove_deleting_dtor(struct o_100ab270_0 *param_1, uint32_t param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
     uintptr_t in0_edx = (*out_edx);
@@ -21,7 +21,7 @@ void OnMove_OnMove_deleting_dtor(struct o_100ab270_0 *param_1, uint32_t param_2,
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    (XI_AT(-8) OnMove_dtor((struct o_100ab810_0 *)param_1, (uintptr_t)param_1, (*out_esi), reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u));
+    (XI_AT(-8) OnMove_dtor((struct o_100ab6c0_0 *)param_1, (uintptr_t)param_1, (*out_esi), reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u));
     t1 = 0u;
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);

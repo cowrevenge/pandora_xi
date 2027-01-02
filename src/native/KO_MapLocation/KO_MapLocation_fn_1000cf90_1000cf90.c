@@ -17,9 +17,9 @@ void KO_MapLocation_fn_1000cf90(uint32_t pnx_entry, struct o_1000cf90_1 *self, u
             break;
     }
     t1 = (uintptr_t)self->f_c;
-    *out_edx = *self->f_c;
-    t2 = *self->f_c;
-    XI_CALL((uintptr_t)((struct o_1000cf90_t3 *)t2)->f_94, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->p_9bc), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)3u, (uintptr_t)(&self->p_9bc));
+    *out_edx = self->f_c->f_0;
+    t2 = self->f_c->f_0;
+    XI_CALL((uintptr_t)((struct o_1000cf20_v27 *)t2)->f_94, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->p_9bc), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)3u, (uintptr_t)(&self->p_9bc));
     t3 = (*out_edx);
     edx = t3;
 E_1000cfa5:;

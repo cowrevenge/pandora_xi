@@ -25,7 +25,7 @@ void DmsgText_SelectTableByLanguage(uintptr_t arg1)
     }
     return;
 L_1025b520:;
-    g_10669464 = g_1038ab08;
+    *((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec) = g_1038ab08;
     return;
 L_1025b52b:;
     if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
@@ -33,17 +33,17 @@ L_1025b52b:;
         goto L_1025b542;
     }
 L_1025b537:;
-    g_10669464 = g_1038a548;
+    *((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec) = g_1038a548;
     return;
 L_1025b542:;
-    g_10669464 = g_1038a388;
+    *((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec) = g_1038a388;
     return;
 L_1025b54d:;
     t2 = ((struct o_10001240_v326 *)g_10456a28)->f_18_1;
-    g_10669464 = g_1038a548;
+    *((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec) = g_1038a548;
     if (((int8_t)t2) >= 0)
     {
-        g_10669464 = g_1038a708;
+        *((struct x_XiDateTime ***)&g_10668c78.a_0[0].p_7ec) = g_1038a708;
     }
 L_1025b56e:;
     return;

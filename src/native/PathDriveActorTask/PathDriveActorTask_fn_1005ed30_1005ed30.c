@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "PathDriveActorTask_fn_1005ed30_1005ed30.h"
 
-uintptr_t PathDriveActorTask_fn_1005ed30(struct o_10026ef0_0 *param_1, struct o_1000f790_1 *param_2, struct o_10026ef0_0 *param_3)
+uintptr_t PathDriveActorTask_fn_1005ed30(struct o_1005ed30_0 *param_1, struct o_1005ed30_1 *param_2, struct o_1005ed30_2 *param_3)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ uintptr_t PathDriveActorTask_fn_1005ed30(struct o_10026ef0_0 *param_1, struct o_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PathDriveActorTask_fn_1005ed30(a0, a1, a2) ((uint32_t)(uintptr_t)PathDriveActorTask_fn_1005ed30((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2)))
+#define PathDriveActorTask_fn_1005ed30(a0, a1, a2) ((uint32_t)(uintptr_t)PathDriveActorTask_fn_1005ed30((struct o_1005ed30_0 *)(uintptr_t)(a0), (struct o_1005ed30_1 *)(uintptr_t)(a1), (struct o_1005ed30_2 *)(uintptr_t)(a2)))

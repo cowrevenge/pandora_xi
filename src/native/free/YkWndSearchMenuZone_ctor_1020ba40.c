@@ -4,7 +4,7 @@
 
 void YkWndSearchMenuZone_ctor(struct o_1020b500_v462 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = (*out_ecx);
+    *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = param_2;
     *out_ecx = 0u;
     param_1->f_4 = param_2;

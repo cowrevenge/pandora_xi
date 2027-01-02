@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-struct o_10004f10_18 *tkstrncmp_inner_step(uintptr_t self, struct o_10064440_0 *arg1);
+struct o_10004f10_18 *tkstrncmp_inner_step(uintptr_t self, struct o_10067de0_1 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define tkstrncmp_inner_step(a0, a1) ((uint32_t)(uintptr_t)tkstrncmp_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10064440_0 *)(uintptr_t)(a1)))
+#define tkstrncmp_inner_step(a0, a1) ((uint32_t)(uintptr_t)tkstrncmp_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1)))
 #endif

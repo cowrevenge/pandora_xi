@@ -8,47 +8,47 @@ uintptr_t KO_MapLocation_fn_1000c7c0(struct o_1000c7c0_0 *self, uintptr_t in_edx
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100030c0_v5 *t1;
-    struct o_100030c0_v5 *t10;
+    struct o_1000c7c0_v3 *t1;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    struct o_1000c7c0_v37 *t13;
+    struct o_100030c0_v5 *t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_100030c0_v5 *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_100030c0_v5 *t7;
+    struct o_1000c7c0_v3 *t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (self->a_1ac[102].f_8 == 0)
+    if (self->f_814 == 0)
     {
         ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = (uintptr_t)self->a_1ac[102].f_8;
+        eax = (uintptr_t)self->f_814;
         *out_edx = in_edx;
-        t1 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t1 = *((struct o_1000c7c0_v3 **)eax);
+        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)((struct o_1000c7c0_v3 **)eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        self->a_1ac[102].f_8 = 0;
+        self->f_814 = 0;
         ecx = t2;
         edx = t3;
     }
-    if (self->a_1ac[102].f_c != 0)
+    if (self->f_818 != 0)
     {
-        eax = (uintptr_t)self->a_1ac[102].f_c;
-        *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
-        t4 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        eax = (uintptr_t)self->f_818;
+        *out_edx = *((uintptr_t *)eax);
+        t4 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v5 *)t4)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        self->a_1ac[102].f_c = 0;
+        self->f_818 = 0;
         ecx = t5;
         edx = t6;
     }
@@ -56,8 +56,8 @@ uintptr_t KO_MapLocation_fn_1000c7c0(struct o_1000c7c0_0 *self, uintptr_t in_edx
     {
         eax = (uintptr_t)self->f_81c;
         *out_edx = edx;
-        t7 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t7 = *((struct o_1000c7c0_v3 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)((struct o_1000c7c0_v3 **)eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         self->f_81c = 0;
@@ -67,9 +67,9 @@ uintptr_t KO_MapLocation_fn_1000c7c0(struct o_1000c7c0_0 *self, uintptr_t in_edx
     if (self->f_820 != 0)
     {
         eax = (uintptr_t)self->f_820;
-        *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
-        t10 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        *out_edx = *((uintptr_t *)eax);
+        t10 = *((uintptr_t *)eax);
+        XI_CALL_AT(-8, (uintptr_t)((struct o_100030c0_v5 *)t10)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((uintptr_t *)eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         self->f_820 = 0;
@@ -79,22 +79,22 @@ uintptr_t KO_MapLocation_fn_1000c7c0(struct o_1000c7c0_0 *self, uintptr_t in_edx
     if (self->f_824 != 0)
     {
         eax = (uintptr_t)self->f_824;
-        t13 = *((struct o_1000c7c0_v37 **)eax);
-        XI_CALL_AT(-8, (uintptr_t)t13->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)((struct o_1000c7c0_v37 **)eax));
+        t13 = *((struct o_100030c0_v5 **)eax);
+        XI_CALL_AT(-8, (uintptr_t)t13->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)((struct o_100030c0_v5 **)eax));
         t14 = (*out_ecx);
         self->f_824 = 0;
         ecx = t14;
     }
     if (self->f_82c == 0)
     {
-        eax = (uintptr_t)self->f_82c;
+        eax = self->f_82c;
     }
     else
     {
-        eax = (uintptr_t)self->f_82c;
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        t15 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
-        self->f_82c = 0;
+        eax = self->f_82c;
+        *out_eax = eax;
+        t15 = XI_CALL_AT(-8, (uintptr_t)(*((struct o_n21805 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        self->f_82c = 0u;
         eax = t15;
     }
     return eax;

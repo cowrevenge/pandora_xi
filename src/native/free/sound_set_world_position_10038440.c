@@ -10,7 +10,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t sound_set_world_position(struct o_10035fb0_v13 *arg1, struct o_10014390_v713 *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t in_eax)
+uintptr_t sound_set_world_position(struct o_10035fb0_v13 *arg1, float *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t in_eax)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
@@ -30,7 +30,7 @@ uint32_t sound_set_world_position(struct o_10035fb0_v13 *arg1, struct o_10014390
     else
     {
         esi = (uintptr_t)g_1046393c;
-        d1 = (double)arg2->f_0;
+        d1 = (double)(*arg2);
         xi_fpush(pnx_st, pnx_top, d1);
         t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
         eax = t2;
@@ -42,10 +42,10 @@ uint32_t sound_set_world_position(struct o_10035fb0_v13 *arg1, struct o_10014390
         eax = t3;
     }
     reg_esi = in_esi;
-    return (uint32_t)eax;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) sound_set_world_position((struct o_10035fb0_v13 *)(uintptr_t)(a0), (struct o_10014390_v713 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (a9))
+#define sound_set_world_position(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)sound_set_world_position((struct o_10035fb0_v13 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9)))

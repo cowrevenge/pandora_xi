@@ -4,26 +4,26 @@
 #include "CMediaType_InitMediaType_1026a510.h"
 #include "CopyMediaType_1026a6a0.h"
 
-uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t arg_0x8, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
+uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t arg_0x8, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    uintptr_t l_1c;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -69,7 +69,7 @@ uint32_t CBasePin_ConnectionMediaType(void *self, uintptr_t arg1, uint32_t in_eb
     return 0x80004003u;
 L_10262d09:;
     t2 = ((struct o_10262cd0_1 *)arg1)->f_14;
-    l_1c = t2;
+    l_1c.f_0 = t2;
     arg_0x8 = t2;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
@@ -88,7 +88,7 @@ L_10262d09:;
     ecx = t3;
     edx = t4;
     esi = t2;
-    l_1c = arg1 + 0x28u;
+    l_1c.f_0 = arg1 + 0x28u;
     l_20.f_0 = (uintptr_t)ebx;
     *out_cf = (uint32_t)(arg1 + 0x28u) < (uint32_t)arg1;
     *out_pf = PARITY((uint8_t)(arg1 + 0x28u));
@@ -101,7 +101,7 @@ L_10262d09:;
     t5 = (XI_AT(-36) CopyMediaType((struct o_1026a6a0_0 *)ebx, arg1 + 0x28u, 0u, edx, &pnx_callee_eax, out_edx));
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
-    l_1c = esi;
+    l_1c.f_0 = esi;
     *out_edx = t7;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     t8 = (uint32_t)(*out_edx);
@@ -118,7 +118,7 @@ L_10262d51:;
     t10 = (CMediaType_InitMediaType((struct o_1026a510_0 *)ebx, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (uint32_t)(*out_edx);
-    l_1c = esi;
+    l_1c.f_0 = esi;
     *out_edx = t12;
     XI_CALL_AT(-24, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     t13 = (uint32_t)(*out_edx);
@@ -143,4 +143,4 @@ L_10262d51:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ConnectionMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) CBasePin_ConnectionMediaType((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10010020_4 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define CBasePin_ConnectionMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) CBasePin_ConnectionMediaType((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10005a40_v6732 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))

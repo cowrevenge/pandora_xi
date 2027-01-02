@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "CMoD3bElem_RebuildBlendWeights_1003fbb0.h"
 #include "CMoD3bElem_wraps_GetGlobalByte_10002d80.h"
-
-/* not converted yet: YmDistVumElem_fn_1003f440 */
-#ifdef XI_JUDGE32
 #include "YmDistVumElem_fn_1003f440_1003f440.h"
-#ifdef XI_STACK
-#define YmDistVumElem_fn_1003f440(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (YmDistVumElem_fn_1003f440)((a0), (struct YmDistVumElem *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26))
-#else
-#define YmDistVumElem_fn_1003f440(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (YmDistVumElem_fn_1003f440)((a0), (struct YmDistVumElem *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26))
-#endif
-#else
-extern void YmDistVumElem_fn_1003f440(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmDistVumElem_fn_1003f440(sp, ...) (YmDistVumElem_fn_1003f440)(__VA_ARGS__)
-#endif
+
 uintptr_t CMoD3bElem_RebuildBlendWeights(uint32_t pnx_entry, uintptr_t self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uintptr_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -141,7 +130,7 @@ uintptr_t CMoD3bElem_RebuildBlendWeights(uint32_t pnx_entry, uintptr_t self, uin
         default:
             break;
     }
-    if (((struct o_1003fbb0_1 *)self)->f_fc == 0u)
+    if (((struct o_1003fbb0_1 *)self)->f_fc == 0)
     {
     E_1003fbc1:;
         eax = 0u;
@@ -161,7 +150,7 @@ E_1003fbc3:;
     ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_1003fbb0_v58 *)eax)->f_de;
 E_1003fbcd:;
     *out_edx = in_edx;
-    t1 = CMoD3bElem_wraps_GetGlobalByte(eax, (*out_edx), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+    t1 = (uint32_t)CMoD3bElem_wraps_GetGlobalByte(eax, (*out_edx), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     if (d3 == ((double)g_103295d8))
@@ -173,7 +162,7 @@ E_1003fbcd:;
     edx = t2;
 L_1003fbdf:;
 E_1003fbdf:;
-    if (((struct o_1003fbb0_1 *)self)->f_104 == 0u)
+    if (((struct o_1003fbb0_1 *)self)->f_104 == 0)
     {
         eax = ((struct o_1003fbb0_1 *)self)->f_104;
     }
@@ -193,7 +182,7 @@ E_1003fbdf:;
         }
     E_1003fbf3:;
         t4 = ((struct o_1003fbb0_1 *)self)->f_1bc;
-        t5 = (YmDistVumElem_fn_1003f440(-40, 0x0u, (uintptr_t)((struct x_YmDistVumElem *)ecx), self, (uintptr_t)(&g_1047bc0c), t4, reg_ebp, (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), self + 0x194u, self + 0x1a8u, t4, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t5 = ((XI_AT(-40) YmDistVumElem_fn_1003f440(0u, (uintptr_t)((struct x_YmKeyFrame *)ecx), (struct o_1003f440_2 *)self, (struct o_10004ed0_0 *)(&g_1047bc0c), t4, reg_ebp, (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, reg_ebp, (*out_ebx), (struct o_10008020_16 *)(*out_edi), (struct o_10004f10_18 *)(*out_esi), self + 0x194u, self + 0x1a8u, t4, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t6 = (*out_edx);
         ((struct o_1003fbb0_1 *)self)->f_1bc = 0u;
         esi = self + 0x194u;
@@ -218,7 +207,6 @@ E_1003fc2a:;
     return eax;
 }
 
-#undef YmDistVumElem_fn_1003f440
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

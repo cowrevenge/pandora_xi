@@ -4,7 +4,7 @@
 
 void menu_cmbhwin_fn_101ec090(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)((struct o_1000fe50_1 *)(*out_edx))->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)param_2);
+    XI_CALL((uintptr_t)((struct o_10005a40_v6463 *)(*out_edx))->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)param_2);
     return;
 }
 

@@ -4,7 +4,7 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void BlueMagicSetListMenuSubA_menu_bluehelp(struct o_101ec270_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void BlueMagicSetListMenuSubA_menu_bluehelp(struct o_101ec270_0 *param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -16,12 +16,12 @@ void BlueMagicSetListMenuSubA_menu_bluehelp(struct o_101ec270_0 *param_1, uintpt
     uintptr_t reg_edi = in_edi;
     uint32_t eax;
     uintptr_t edx;
-    struct o_101424e0_v57 *esi;
+    struct o_10134250_v558 *esi;
     uint32_t t1;
     uintptr_t t2;
     param_1->f_14 = param_2;
     param_1->f_18 = param_3;
-    param_1->f_24_2 = (uint16_t)0u;
+    param_1->f_24 = (uint16_t)0u;
     param_1->f_40 = (uint8_t)0u;
     param_1->f_44 = (uint8_t)1u;
     param_1->f_48 = param_4;
@@ -45,4 +45,4 @@ void BlueMagicSetListMenuSubA_menu_bluehelp(struct o_101ec270_0 *param_1, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BlueMagicSetListMenuSubA_menu_bluehelp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) BlueMagicSetListMenuSubA_menu_bluehelp((struct o_101ec270_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define BlueMagicSetListMenuSubA_menu_bluehelp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) BlueMagicSetListMenuSubA_menu_bluehelp((struct o_101ec270_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

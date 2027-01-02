@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007d5b0 */
 #define XI_TYPED
 #include "cmdf_do_gcGroupSolicitReqSet_1007d5b0.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "gcGroupSolicitReqSet_100e8fd0.h"
 
 /* not converted yet: ChatLog_AddFormattedMessage */
 #ifdef XI_JUDGE32
@@ -13,30 +15,6 @@
 #else
 extern uintptr_t ChatLog_AddFormattedMessage(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define ChatLog_AddFormattedMessage(sp, ...) (ChatLog_AddFormattedMessage)(__VA_ARGS__)
-#endif
-/* not converted yet: gcGroupSolicitReqSet */
-#ifdef XI_JUDGE32
-#include "gcGroupSolicitReqSet_100e8fd0.h"
-#ifdef XI_STACK
-#define gcGroupSolicitReqSet(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcGroupSolicitReqSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define gcGroupSolicitReqSet(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(gcGroupSolicitReqSet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t gcGroupSolicitReqSet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define gcGroupSolicitReqSet(sp, ...) (gcGroupSolicitReqSet)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
 #endif
 uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struct o_10004f10_18 *arg1, struct o_1007d5b0_3 *arg2, uint32_t in_cf, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, struct o_1007d5b0_10 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
@@ -53,7 +31,7 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebp = 0u;
     uint32_t cf;
     uintptr_t eax;
     uint32_t ebx;
@@ -318,16 +296,16 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
                 goto L_1007d5ee;
             }
         E_1007d5d8:;
-            if (((struct o_1003e640_0 *)eax)->f_1 != ((struct o_1003e640_0 *)esi)->f_1)
+            if (((struct o_1005e290_0 *)eax)->f_1 != ((struct o_1005e290_0 *)esi)->f_1)
             {
-                ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-                cf = ((struct o_1003e640_0 *)eax)->f_1 < ((struct o_1003e640_0 *)esi)->f_1;
+                ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+                edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+                cf = ((struct o_1005e290_0 *)eax)->f_1 < ((struct o_1005e290_0 *)esi)->f_1;
                 goto L_1007d5f2;
             }
-            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1003e640_0 *)eax)->f_1;
-            ebx = (ebx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+            ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+            edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1005e290_0 *)eax)->f_1;
+            ebx = (ebx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
         E_1007d5e4:;
             if (((uint8_t)ecx) != 0u)
             {
@@ -364,7 +342,7 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
                 *out_eax = eax;
                 *out_ecx = (uintptr_t)((void *)ecx);
                 *out_edx = edx;
-                t3 = ((uint32_t)gcGroupSolicitReqSet(-20, (uintptr_t)((void *)(*out_ecx)), loc_10, 0u, loc_8, (*out_edx), out_ecx, out_edx));
+                t3 = gcGroupSolicitReqSet(((void *)(*out_ecx)), loc_10, 0u, loc_8, (*out_edx), out_ecx, out_edx);
                 t4 = ((void *)(*out_ecx));
                 t5 = (*out_edx);
                 if (((uint8_t)t3) != 0u)
@@ -381,7 +359,7 @@ uintptr_t cmdf_do_gcGroupSolicitReqSet(uint32_t pnx_entry, uintptr_t self, struc
                     *out_eax = eax;
                     *out_ecx = (uintptr_t)((void *)ecx);
                     *out_edx = edx;
-                    t6 = StringPageDestroyAll(-16, (uintptr_t)((void *)(*out_ecx)), 0x78u, (*out_edx), 9u, 0x78u, &pnx_callee_eax, out_ecx, out_edx);
+                    t6 = StringPageDestroyAll(((void *)(*out_ecx)), 0x78u, (*out_edx), 9u, 0x78u, &pnx_callee_eax, out_ecx, out_edx);
                     t7 = (*out_ecx);
                     t8 = (*out_edx);
                     *out_edx = t8;
@@ -410,8 +388,6 @@ E_1007d5f2:;
 }
 
 #undef ChatLog_AddFormattedMessage
-#undef gcGroupSolicitReqSet
-#undef StringPageDestroyAll
 #undef l_10
 #undef l_4
 #undef l_8

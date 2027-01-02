@@ -45,10 +45,10 @@ void parse_uniq_argument(struct o_10039830_0 *param_1, uint32_t in_ebp, uintptr_
     param_1->f_0 = (uintptr_t)c_1032aa4c;
     param_1->f_4 = 0u;
     param_1->f_8 = 0u;
-    param_1->f_24 = (uint16_t)0u;
-    param_1->f_26 = (uint16_t)0u;
-    param_1->f_28 = (uint8_t)0u;
-    param_1->f_29 = (uint8_t)0u;
+    param_1->f_24_2 = (uint16_t)0u;
+    param_1->f_26_2 = (uint16_t)0u;
+    param_1->f_28_1 = (uint8_t)0u;
+    param_1->f_29_1 = (uint8_t)0u;
     *out_edx = in_edx;
     t1 = Camera_GetByte0B();
     t2 = (*out_edx);
@@ -56,7 +56,7 @@ void parse_uniq_argument(struct o_10039830_0 *param_1, uint32_t in_ebp, uintptr_
     edx = t2;
     param_1->f_20 = 0u;
     param_1->f_1c = 0u;
-    param_1->f_2a = (uint8_t)((uint8_t)(((eax & 0xffffff00u) | ((uint8_t)(-(((uint8_t)(((uint8_t)eax) - 1u)) != 0u)))) + 2u));
+    param_1->f_2a_1 = (uint8_t)((uint8_t)(((eax & 0xffffff00u) | ((uint8_t)(-(((uint8_t)(((uint8_t)eax) - 1u)) != 0u)))) + 2u));
     t3 = (uint32_t)param_1->f_2c & 0xfffffe00u;
     param_1->f_2c = t3;
     t4 = g_1047b96c + 1u;

@@ -7,7 +7,7 @@ uintptr_t SqMatrixConnect_UpdateRange(struct o_1027e470_0 *arg1, double *pnx_st,
     double d3;
     double d5;
     uint32_t t1;
-    struct o_1001e4d0_v2 *t2;
+    struct o_1001ad00_v459 *t2;
     uint32_t t4;
     t1 = arg1->f_0;
     if ((t1 & 4u) != 0u)

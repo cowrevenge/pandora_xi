@@ -6,12 +6,12 @@ void PostCapture_ReleaseTextures(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t
 {
     if (g_1047b958 != 0)
     {
-        XI_CALL((uintptr_t)(*((struct o_1000c7c0_v37 **)g_1047b958))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
+        XI_CALL((uintptr_t)(*((struct o_100030c0_v5 **)g_1047b958))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
         g_1047b958 = 0x0;
     }
     if (g_1047b95c != 0)
     {
-        XI_CALL((uintptr_t)(*((struct o_1000c7c0_v37 **)g_1047b95c))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_1047b95c);
+        XI_CALL((uintptr_t)(*((struct o_100030c0_v5 **)g_1047b95c))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_1047b95c);
         g_1047b95c = 0x0;
     }
     if (g_1047b960 != 0)

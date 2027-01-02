@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_GetResFile_1006d380.h"
 
-void CMoProcessor_GetResFile(struct o_1001e6d0_1 *param_1, float param_2, uintptr_t *out_eax)
+void CMoProcessor_GetResFile(struct o_10003890_v392 *param_1, float param_2, uintptr_t *out_eax)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ void CMoProcessor_GetResFile(struct o_1001e6d0_1 *param_1, float param_2, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_GetResFile(a0, a1, a2) CMoProcessor_GetResFile((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMoProcessor_GetResFile(a0, a1, a2) CMoProcessor_GetResFile((struct o_10003890_v392 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

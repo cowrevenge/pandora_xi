@@ -1,37 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072180 */
+#define XI_TYPED
 #include "YmResource_YmResource_GetActivateTime_10072180.h"
 #include "Time_FromHours_1018bf50.h"
 #include "XiDateTime_SetMinute_1018bf00.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-uint32_t YmResource_YmResource_GetActivateTime(struct YmResource *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src)
+uintptr_t YmResource_YmResource_GetActivateTime(struct o_10072180_0 *self, struct o_10004ed0_0 *arg1, uintptr_t in_ebx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t reg_ebx = in_ebx;
-    uint32_t ebx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    XiDateTime_ctor_v(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10004ed0_0 l_8;
+    struct o_10005a40_v6732 l_4;
+#endif
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t ebx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_10004ed0_0 *t5;
+    uintptr_t t6;
+    l_c.f_0 = in_ebx;
+    t1 = self->f_20;
+    l_4.f_0 = t1;
+    XiDateTime_ctor_v((struct o_100013c0_t3 *)(&l_8));
     ebx = t1;
-    t2 = (uint8_t)ebx * 0xau + (uint8_t)(ebx >> 8u) - 0x210u;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(t2));
-    Time_FromHours(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t2, (pnx_sp0_src - 0x14u));
-    t3 = (ebx >> 0x18u) + xi_ld8(pnx_sp0 + (-2)) * 0xau - 0x210u;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
-    XiDateTime_SetMinute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t3, (pnx_sp0_src - 0x14u));
-    t4 = xi_ld32(pnx_sp0 + (-8));
+    t2 = ((((uint8_t)ebx) * 0xau) + ((uint8_t)((uint32_t)ebx >> 8u))) - 0x210u;
+    l_10.f_0 = t2;
+    Time_FromHours((uintptr_t *)(&l_8), t2);
+    t3 = (((uint32_t)ebx >> 0x18u) + ((*((uint8_t *)((unsigned char *)&l_4.f_0 + 2))) * 0xau)) - 0x210u;
+    l_10.f_0 = t3;
+    XiDateTime_SetMinute((uintptr_t *)(&l_8), t3);
+    t4 = l_8.f_0;
     t5 = arg1;
-    t6 = xi_ld32(pnx_sp0 + (-12));
-    xi_st32(XI_PTR(unsigned char *, t5), (uint32_t)(t4));
+    t6 = l_c.f_0;
+    t5->f_0 = t4;
     reg_ebx = t6;
-    return t5;
+    return (uintptr_t)t5;
 }
+
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_YmResource_GetActivateTime(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a3) YmResource_YmResource_GetActivateTime((struct o_10072180_0 *)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))))

@@ -30,17 +30,17 @@ uintptr_t Gfx_SetAdditiveBlend(uint32_t pnx_entry, uintptr_t *out_eax, uintptr_t
         default:
             break;
     }
-    t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
+    t1 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+    XI_CALL_AT(0, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t1)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t1)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
 E_1011bdd5:;
-    t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t2)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0x13u, (uintptr_t)2u);
+    t2 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+    XI_CALL_AT(0, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t2)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t2)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0x13u, (uintptr_t)2u);
 E_1011bdeb:;
-    t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    t3 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
     *out_eax = t3;
     *out_edx = g_1045666c;
     t4 = g_1045666c;
-    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t3)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t3)), (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0x14u, (uintptr_t)2u);
+    t5 = XI_CALL_AT(0, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t3)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t3)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0x14u, (uintptr_t)2u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

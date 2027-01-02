@@ -33,7 +33,7 @@ void XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b(uintptr_t self, uintpt
         {
             pnx_callee_eax = (*out_eax);
             pnx_callee_esi = reg_esi;
-            t1 = ((XI_AT(-8) KaBuffData_ctor_wrapper_b((struct o_10004ed0_0 *)(&g_10667194), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            t1 = ((XI_AT(-8) KaBuffData_ctor_wrapper_b((uintptr_t *)(&g_10667194), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
@@ -43,7 +43,7 @@ void XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b(uintptr_t self, uintpt
         edx = t4;
     }
     *out_eax = arg1;
-    t5 = (XI_AT(-16) XiAtelMess_do_GetCell((struct o_10076ff0_v2238 *)self, (uintptr_t)(&g_10667194), arg1, edx, reg_esi, out_edx));
+    t5 = (XI_AT(-16) XiAtelMess_do_GetCell((struct o_10076ff0_v2238 *)self, (void *)(&g_10667194), arg1, edx, reg_esi, out_edx));
     t6 = (*out_edx);
     {
         *out_ecx = (uintptr_t)(&g_10667194);

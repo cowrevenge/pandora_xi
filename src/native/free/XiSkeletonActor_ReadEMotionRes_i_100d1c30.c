@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d1c30 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiSkeletonActor_ReadEMotionRes_i_100d1c30.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
@@ -56,7 +57,7 @@ uintptr_t XiSkeletonActor_ReadEMotionRes_i(struct o_100d1c30_0 *param_1, uintptr
     }
     return 0;
 L_100d1c56:;
-    param_1->f_8a0 = param_2;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x8a0, 0x1134)) = param_2;
     param_1->f_8a4 = (uint8_t)3u;
 L_100d1c63:;
     *out_esi = in_esi;

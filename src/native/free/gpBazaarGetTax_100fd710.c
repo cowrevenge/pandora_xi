@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "gpBazaarGetTax_100fd710.h"
 
-uint32_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0xc)
+uintptr_t gpBazaarGetTax(uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t arg_0xc)
 {
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_n18121 l_10;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_n22114 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -136,10 +136,10 @@ L_100fd7e0:;
     {
         eax = 1u;
     }
-    return (uint32_t)eax;
+    return eax;
 L_100fd80d:;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gpBazaarGetTax(a0, a1, a2, a3, a4, a5, a6, a7) gpBazaarGetTax((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7))
+#define gpBazaarGetTax(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)gpBazaarGetTax((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7)))

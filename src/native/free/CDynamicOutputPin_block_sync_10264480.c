@@ -4,38 +4,38 @@
 #include "AmGetLastErrorToHResult_10266ad0.h"
 #include "CDynamicOutputPin_BlockOutputPin_102645a0.h"
 
-uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10010020_4 *in_fs_base, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_10005a40_v6732 *in_fs_base, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     uint32_t l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     uint32_t l_1c;
-    struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
-    uintptr_t l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -46,7 +46,7 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uintptr_t t13;
     uint32_t t14;
@@ -62,9 +62,9 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
     uint32_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    uint32_t t26;
+    uintptr_t t26;
     uintptr_t t27;
-    struct o_100e87c0_v230 *t28;
+    struct o_1003ba20_v296 *t28;
     uintptr_t t29;
     uint32_t t3;
     uintptr_t t30;
@@ -74,12 +74,12 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
     uintptr_t t34;
     uintptr_t t35;
     uintptr_t t36;
-    uint32_t t37;
+    uintptr_t t37;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -180,7 +180,7 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            self = machine_edi - 0xa4u;
+            self = (uint32_t)machine_edi - 0xa4u;
             goto E_10264534;
         case 13:
             eax = (*out_eax);
@@ -188,7 +188,7 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            self = machine_edi - 0xa4u;
+            self = (uint32_t)machine_edi - 0xa4u;
             goto E_10264539;
         case 14:
             eax = (*out_eax);
@@ -231,7 +231,7 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            self = machine_edi - 0xa4u;
+            self = (uint32_t)machine_edi - 0xa4u;
             goto E_1026457f;
         case 20:
             eax = (*out_eax);
@@ -248,11 +248,11 @@ uintptr_t CDynamicOutputPin_block_sync(uint32_t pnx_entry, uintptr_t self, uintp
     l_c.f_0 = in_fs_base->f_0;
     t1 = in_fs_base->f_0;
     in_fs_base->f_0 = (uintptr_t)(&l_c);
-    l_10 = self;
+    l_10.f_0 = self;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
     l_1c = (uint32_t)(self + 0xa4u);
-    l_10 = self + 0xa4u;
+    l_10.f_0 = self + 0xa4u;
     *out_ecx = self;
     *out_edx = in_edx;
     XI_CALL_AT(-24, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0xa4u));
@@ -429,4 +429,4 @@ E_10264586:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_block_sync(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a11) CDynamicOutputPin_block_sync(((a0) == 0x102644abu ? 1u : (a0) == 0x102644bdu ? 2u : (a0) == 0x102644c3u ? 3u : (a0) == 0x102644ceu ? 4u : (a0) == 0x102644d4u ? 5u : (a0) == 0x102644ecu ? 6u : (a0) == 0x102644f2u ? 7u : (a0) == 0x1026450au ? 8u : (a0) == 0x10264520u ? 9u : (a0) == 0x10264528u ? 10u : (a0) == 0x1026452fu ? 11u : (a0) == 0x10264534u ? 12u : (a0) == 0x10264539u ? 13u : (a0) == 0x10264542u ? 14u : (a0) == 0x10264557u ? 15u : (a0) == 0x10264567u ? 16u : (a0) == 0x10264574u ? 17u : (a0) == 0x10264578u ? 18u : (a0) == 0x1026457fu ? 19u : (a0) == 0x10264586u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10010020_4 *)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define CDynamicOutputPin_block_sync(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a11) CDynamicOutputPin_block_sync(((a0) == 0x102644abu ? 1u : (a0) == 0x102644bdu ? 2u : (a0) == 0x102644c3u ? 3u : (a0) == 0x102644ceu ? 4u : (a0) == 0x102644d4u ? 5u : (a0) == 0x102644ecu ? 6u : (a0) == 0x102644f2u ? 7u : (a0) == 0x1026450au ? 8u : (a0) == 0x10264520u ? 9u : (a0) == 0x10264528u ? 10u : (a0) == 0x1026452fu ? 11u : (a0) == 0x10264534u ? 12u : (a0) == 0x10264539u ? 13u : (a0) == 0x10264542u ? 14u : (a0) == 0x10264557u ? 15u : (a0) == 0x10264567u ? 16u : (a0) == 0x10264574u ? 17u : (a0) == 0x10264578u ? 18u : (a0) == 0x1026457fu ? 19u : (a0) == 0x10264586u ? 20u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (struct o_10005a40_v6732 *)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

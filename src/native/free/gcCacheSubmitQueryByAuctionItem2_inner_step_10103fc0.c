@@ -5,7 +5,7 @@
 void gcCacheSubmitQueryByAuctionItem2_inner_step(struct o_10103fc0_0 *dst, uintptr_t val)
 {
     dst->f_6 = (uint16_t)((uint16_t)0);
-    dst->f_2 = (uint16_t)((uint16_t)val);
+    dst->f_2_2 = (uint16_t)((uint16_t)val);
     dst->f_5 = (uint8_t)((uint8_t)0);
 }
 

@@ -4,6 +4,6 @@
 
 uint32_t YmSchedulerTask_YmSchedulerTask_clear_global_a(uint32_t in_eax)
 {
-    g_1047bcbc.a_0[0].f_0 = 0u;
+    g_1047bcbc.f_0 = 0u;
     return in_eax;
 }

@@ -9,7 +9,7 @@ void forward_to_call_atexit_stub_j_stub(uintptr_t *out_eax, uintptr_t *out_ecx, 
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = ((XI_AT(-4) TargetMenu_Init_wrapper((uint32_t)(*out_eax), out_edx, &pnx_callee_esi)), 0u);
-    (XI_AT(0) call_atexit_stub_j((*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) call_atexit_stub_j((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

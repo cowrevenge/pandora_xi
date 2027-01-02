@@ -3,6 +3,7 @@
 #include "game_in_file_sqmoStreamChannel_a_102a46f0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Create_10293fa0.h"
+#include "free_lseek_1031f0f0_1031f0f0.h"
 #include "sqmoUtilOpenFile_1027d920.h"
 #include "sqmoUtilReadFromFile_1027d6e0.h"
 
@@ -18,70 +19,58 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: free_lseek_1031f0f0 */
-#ifdef XI_JUDGE32
-#include "free_lseek_1031f0f0_1031f0f0.h"
-#ifdef XI_STACK
-#define free_lseek_1031f0f0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(free_lseek_1031f0f0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define free_lseek_1031f0f0(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) ((uintptr_t)(uint32_t)(free_lseek_1031f0f0)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t free_lseek_1031f0f0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_lseek_1031f0f0(sp, ...) (free_lseek_1031f0f0)(__VA_ARGS__)
-#endif
-uintptr_t game_in_file_sqmoStreamChannel_a(void *self, struct o_10002780_0 *arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t game_in_file_sqmoStreamChannel_a(void *self, struct o_1027d1f0_v10 **arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(uintptr_t *)(uintptr_t)(xi_my + (-52)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_102895d0_v12 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_58;
-    struct o_10010020_4 l_54;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
     struct o_100013c0_t3 l_50;
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
     struct o_100013c0_t3 l_44;
-    struct o_10010020_4 l_40;
+    struct o_10005a40_v6732 l_40;
     struct o_100013c0_t3 l_3c;
-    struct o_10010020_4 l_38;
-    uintptr_t l_34;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6146 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
-    uintptr_t l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6146 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10002760_0 a_8;
-    a_8.f_0 = (uint32_t)arg2;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_102895d0_v12 arg_at_8;
+    arg_at_8.f_0 = (uint32_t)arg2;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -162,16 +151,16 @@ uintptr_t game_in_file_sqmoStreamChannel_a(void *self, struct o_10002780_0 *arg1
 L_102a473b:;
     l_10.f_0 = 1u;
     l_14.f_0 = 4u;
-    l_18.f_0 = (uintptr_t)(&a_8);
-    l_1c.f_0 = arg1->f_0;
-    *out_ecx = (uintptr_t)(&a_8);
-    *out_edx = arg1->f_0;
-    t9 = arg1->f_0;
+    l_18.f_0 = (uintptr_t)(&arg_at_8);
+    l_1c.f_0 = (uintptr_t)(*arg1);
+    *out_ecx = (uintptr_t)(&arg_at_8);
+    *out_edx = (uintptr_t)(*arg1);
+    t9 = (uintptr_t)(*arg1);
     {
         l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         pnx_callee_eax = (*out_eax);
-        (XI_AT(-32) sqmoUtilReadFromFile(0u, 1u, t9, (uintptr_t)(&a_8), 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-32) sqmoUtilReadFromFile(0u, 1u, t9, (uintptr_t)(&arg_at_8), 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -221,16 +210,16 @@ L_102a477e:;
     }
     l_10.f_0 = 1u;
     l_14.f_0 = 0x50u;
-    l_18.f_0 = arg1->f_0;
-    t18 = arg1->f_0;
-    ((uint32_t)free_lseek_1031f0f0(-28, (*out_ecx), t18, 0x50u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+    l_18.f_0 = (uintptr_t)(*arg1);
+    t18 = (uintptr_t)(*arg1);
+    (XI_AT(-28) free_lseek_1031f0f0((void *)(*out_ecx), t18, 0x50u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     l_1c.f_0 = 1u;
     l_20.f_0 = 4u;
-    l_24 = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[0]);
-    l_28.f_0 = arg1->f_0;
+    l_24.f_0 = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[0]);
+    l_28.f_0 = (uintptr_t)(*arg1);
     *out_ecx = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[0]);
-    *out_edx = arg1->f_0;
-    t19 = arg1->f_0;
+    *out_edx = (uintptr_t)(*arg1);
+    t19 = (uintptr_t)(*arg1);
     {
         l_18.f_0 = l_18.f_0;
         l_14.f_0 = 0x50u;
@@ -241,13 +230,13 @@ L_102a477e:;
     t21 = (*out_edx);
     l_2c.f_0 = 1u;
     l_30.f_0 = 4u;
-    l_34 = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->f_1c);
-    l_38.f_0 = arg1->f_0;
+    l_34.f_0 = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->f_1c);
+    l_38.f_0 = (uintptr_t)(*arg1);
     *out_edx = t21;
-    t22 = arg1->f_0;
+    t22 = (uintptr_t)(*arg1);
     {
         l_28.f_0 = l_28.f_0;
-        l_24 = l_24;
+        l_24.f_0 = l_24.f_0;
         pnx_callee_eax = (*out_eax);
         (XI_AT(-60) sqmoUtilReadFromFile(0u, 1u, t22, (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->f_1c), 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
@@ -269,22 +258,22 @@ L_102a477e:;
     l_4c.f_0 = t27;
     l_50.f_0 = 4u;
     l_54.f_0 = t25;
-    l_58.f_0 = arg1->f_0;
+    l_58.f_0 = (uintptr_t)(*arg1);
     {
         l_48.f_0 = l_48.f_0;
         l_44.f_0 = 4u;
         pnx_callee_eax = (*out_eax);
-        (XI_AT(-92) sqmoUtilReadFromFile(0u, t27, arg1->f_0, t25, 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-92) sqmoUtilReadFromFile(0u, t27, (uintptr_t)(*arg1), t25, 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     l_10.f_0 = 1u;
     l_14.f_0 = 4u;
     l_18.f_0 = (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[1]);
-    l_1c.f_0 = arg1->f_0;
+    l_1c.f_0 = (uintptr_t)(*arg1);
     {
         l_c.f_0 = l_c.f_0;
         l_8.f_0 = l_8.f_0;
         pnx_callee_eax = (*out_eax);
-        (XI_AT(-32) sqmoUtilReadFromFile(0u, 1u, arg1->f_0, (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[1]), 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-32) sqmoUtilReadFromFile(0u, 1u, (uintptr_t)(*arg1), (uintptr_t)(&((struct o_102a46f0_v96 *)edi)->a_20[1]), 4u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebx), (*out_edi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_ebx = l_4.f_0;
     *out_esi = l_8.f_0;
@@ -293,8 +282,7 @@ L_102a477e:;
 }
 
 #undef sq_debug_printf
-#undef free_lseek_1031f0f0
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18
@@ -319,4 +307,4 @@ L_102a477e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqmoStreamChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a7) game_in_file_sqmoStreamChannel_a((void *)(uintptr_t)(a0), (struct o_10002780_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define game_in_file_sqmoStreamChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a7) game_in_file_sqmoStreamChannel_a((void *)(uintptr_t)(a0), (struct o_1027d1f0_v10 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

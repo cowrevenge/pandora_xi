@@ -18,7 +18,7 @@ uint32_t SetLocate_ii(struct o_1011c850_0 *self, uintptr_t eax, uintptr_t edx, u
         goto L_1011c86a;
     }
     v_eax = self->f_78;
-    if (((struct o_1003b4e0_1 *)v_eax)->f_8 == 0)
+    if (((struct o_1000f790_v123 *)v_eax)->f_8 == 0)
     {
         goto L_1011c86a;
     }

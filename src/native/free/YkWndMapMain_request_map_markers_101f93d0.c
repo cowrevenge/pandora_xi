@@ -47,11 +47,11 @@ uintptr_t YkWndMapMain_request_map_markers(struct o_101f93d0_0 *param_1, uintptr
             reg_eax = (uint32_t)eax;
             t1 = send_0x114_map_markers_wrapper();
             eax = t1;
-            t2 = param_1->f_104;
+            t2 = param_1->a_0[1].f_70_2;
             if (((uint16_t)t2) == 6u)
             {
-                param_1->f_b8 = 0xffffffffu;
-                param_1->f_b4 = 0xffffffffu;
+                param_1->a_0[1].f_24_4 = 0xffffffffu;
+                param_1->a_0[1].f_20_4 = 0xffffffffu;
                 eax = 0xffffffffu;
             }
         }

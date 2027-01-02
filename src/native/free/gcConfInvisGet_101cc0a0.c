@@ -9,13 +9,13 @@ void gcConfInvisGet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     *out_eax = g_104dfd98;
     char cVar1;
     uint32_t iVar2;
-    cVar1 = (CTkSocial_OnKeyDown_shared_step((struct o_100f9620_0 *)(*out_eax), out_eax), (*out_eax));
+    cVar1 = (CTkSocial_OnKeyDown_shared_step((*out_eax), out_eax), (*out_eax));
     if (cVar1 == '\0')
     {
         *out_eax = 0;
         return;
     }
-    iVar2 = (uint32_t)(mog_house_visiting_owner_get((struct o_100f9600_0 *)g_104dfd98, out_eax), (*out_eax));
+    iVar2 = (uint32_t)(mog_house_visiting_owner_get(g_104dfd98, out_eax), (*out_eax));
     *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(iVar2 == 0)) & 0xffu));
     return;
 }

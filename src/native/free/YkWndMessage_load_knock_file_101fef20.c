@@ -6,7 +6,7 @@
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -21,7 +21,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ebx;
-    uintptr_t ecx;
+    uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
@@ -29,12 +29,12 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    uintptr_t t14;
+    uint32_t t14;
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -51,7 +51,7 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     *out_edx = in_edx;
     t2 = g_10662dcc;
     t3 = (XI_AT(-20) FileMng_ResolveOrExit(0u, (struct o_101c4af0_1 *)t2, t1, (*out_eax), (*out_edx), reg_esi, out_ecx, out_edx, &pnx_callee_esi));
-    t4 = (*out_ecx);
+    t4 = (uint32_t)(*out_ecx);
     t5 = (*out_edx);
     if (self->f_204 == t3)
     {
@@ -100,9 +100,9 @@ uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, 
     t12 = g_10662dcc;
     {
         pnx_callee_eax = (*out_eax);
-        t13 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)t12, 0u, edi, t11, t10, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t13 = (XI_AT(-32) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)t12, 0u, edi, t11, t10, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
-    t14 = (*out_ecx);
+    t14 = (uint32_t)(*out_ecx);
     t15 = (*out_edx);
     if (((int32_t)t13) >= 0)
     {
@@ -138,4 +138,4 @@ L_101feff5:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMessage_load_knock_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndMessage_load_knock_file((struct o_101fef20_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define YkWndMessage_load_knock_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) YkWndMessage_load_knock_file((struct o_101fef20_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

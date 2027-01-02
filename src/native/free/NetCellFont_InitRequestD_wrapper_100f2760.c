@@ -7,7 +7,7 @@ uintptr_t NetCellFont_InitRequestD_wrapper(struct o_100f2760_0 *self, uintptr_t 
 {
     XI_ENTER
     struct x_FFMsg *ecx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     if (self->f_24 != 0)

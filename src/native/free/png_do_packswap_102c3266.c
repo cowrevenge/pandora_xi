@@ -1,43 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c3266.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c3266 */
+#define XI_TYPED
 #include "png_do_packswap_102c3266.h"
 
-void png_do_packswap(unsigned char *self, uint32_t arg1, uint32_t arg2)
+void png_do_packswap(uintptr_t self, uintptr_t arg1, uintptr_t arg2)
 {
     uint32_t eax;
-    uint32_t ecx;
-    uint32_t esi;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1 + 9u)) < 8u)
+    uintptr_t ecx;
+    uintptr_t esi;
+    if (((struct o_102c3266_1 *)arg1)->f_9 < 8u)
     {
-        ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + 9u));
-        if ((uint8_t)ecx != 1u)
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_102c3266_1 *)arg1)->f_9;
+        if (((uint8_t)((uint32_t)ecx)) != 1u)
         {
-            eax = arg2 + xi_ld32(XI_PTR(unsigned char *, arg1 + 4u));
+            eax = (uint32_t)(uintptr_t)(((unsigned char *)arg2 + ((int32_t)(((struct o_102c3266_1 *)arg1)->f_4))));
             goto L_102c3286;
         }
-        eax = arg2 + xi_ld32(XI_PTR(unsigned char *, arg1 + 4u));
-        esi = 0x103c8108u;
-L_102c329c: ;
-        if (arg2 >= eax) goto L_102c32b1;
-        ecx = arg2;
-L_102c32a4: ;
-        xi_st8(XI_PTR(unsigned char *, ecx), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi + xi_ld8(XI_PTR(unsigned char *, ecx))))));
-        if (ecx + 1u < eax)
+        eax = (uint32_t)(uintptr_t)(((unsigned char *)arg2 + ((int32_t)(((struct o_102c3266_1 *)arg1)->f_4))));
+        esi = (uintptr_t)(&g_103c8108);
+    L_102c329c:;
+        if ((uint32_t)arg2 >= eax)
         {
-            ecx = ecx + 1u;
+            goto L_102c32b1;
+        }
+        ecx = arg2;
+    L_102c32a4:;
+        *((uint8_t *)ecx) = (uint8_t)((uint8_t *)esi)[*((uint8_t *)ecx)];
+        if ((uintptr_t)(((uint8_t *)ecx) + (1)) < eax)
+        {
+            ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
             goto L_102c32a4;
         }
     }
-L_102c32b1: ;
+L_102c32b1:;
     return;
-L_102c3286: ;
-    if ((uint8_t)ecx != 2u) goto L_102c3292;
-    esi = 0x103c8208u;
+L_102c3286:;
+    if (((uint8_t)((uint32_t)ecx)) != 2u)
+    {
+        goto L_102c3292;
+    }
+    esi = (uintptr_t)(&g_103c8208);
     goto L_102c329c;
-L_102c3292: ;
-    if ((uint8_t)ecx != 4u) goto L_102c32b1;
-    esi = 0x103c8308u;
+L_102c3292:;
+    if (((uint8_t)((uint32_t)ecx)) != 4u)
+    {
+        goto L_102c32b1;
+    }
+    esi = (uintptr_t)(&g_103c8308);
     goto L_102c329c;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_do_packswap(a0, a1, a2) png_do_packswap((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

@@ -10,7 +10,7 @@ uint32_t YkWndCombine_fn_101e15c0(struct o_101e15c0_0 *self, uintptr_t ecx, uint
     t1 = XI_CALL_AT(-4, (uintptr_t)c_100dc130, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     eax = t1;
     *out_esi = esi;
-    return (((uint32_t)eax - self->f_74) & 0xffffff00u) | (((uint32_t)eax - self->f_74) <= 0x16u);
+    return (((uint32_t)eax - (uint32_t)self->f_74) & 0xffffff00u) | (((uint32_t)eax - (uint32_t)self->f_74) <= 0x16u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

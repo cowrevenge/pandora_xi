@@ -9,7 +9,7 @@ void TextInputFilesSubA_deleting_dtor_forward_helper(struct o_1018e9f0_0 *param_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
     uintptr_t reg_ebx = 0u;
-    uintptr_t reg_esi = 0u;
+    uint32_t reg_esi = 0u;
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uintptr_t in_edx = in0_edx;
     param_1->f_0 = (uintptr_t)c_103368c8;

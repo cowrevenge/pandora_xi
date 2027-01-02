@@ -1,16 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10163e60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10163e60 */
+#define XI_TYPED
 #include "CIwPatchSub1_OnInitialUpdatePrimitive_10163e60.h"
 
-uint32_t CIwPatchSub1_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax)
+uint32_t CIwPatchSub1_OnInitialUpdatePrimitive(struct o_10163e60_0 *param_1, uint32_t in_eax)
 {
-    uint32_t reg_edx = 0u;
-    uint32_t t1;
-
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x85u), (uint8_t)(0u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-    xi_st8(XI_PTR(unsigned char *, t1 + 0x86u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x84u), (uint8_t)(0u));
-    reg_edx = t1;
+    uintptr_t reg_edx = 0u;
+    struct o_10163e60_v2 *t1;
+    param_1->f_8->f_85 = (uint8_t)0u;
+    t1 = param_1->f_8;
+    t1->f_86 = (uint8_t)0u;
+    param_1->f_8->f_84 = (uint8_t)0u;
+    reg_edx = (uintptr_t)t1;
     return in_eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwPatchSub1_OnInitialUpdatePrimitive(a0, a1) CIwPatchSub1_OnInitialUpdatePrimitive((struct o_10163e60_0 *)(uintptr_t)(a0), (a1))

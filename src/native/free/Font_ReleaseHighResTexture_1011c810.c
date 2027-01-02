@@ -29,7 +29,7 @@ void Font_ReleaseHighResTexture(struct o_1011c810_0 *param_1, uintptr_t in_eax, 
     {
         ecx = param_1->f_78;
         *out_edx = in_edx;
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100108b0_v485 *)((struct o_1011bae0_v19 *)ecx)->f_0)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)(((struct o_1011bae0_v19 *)ecx)->f_0) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         ecx = t1;

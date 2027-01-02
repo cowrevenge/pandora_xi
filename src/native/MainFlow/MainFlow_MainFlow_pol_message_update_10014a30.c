@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10014a30 */
 #define XI_TYPED
 #include "MainFlow_MainFlow_pol_message_update_10014a30.h"
+#include "PolSysComAllRepeat_100f10f0.h"
 #include "WinMain_ShutdownActorsAndTables_10014c90.h"
 #include "gcPolMessageTerm_100f76d0.h"
 
-/* not converted yet: PolSysComAllRepeat */
-#ifdef XI_JUDGE32
-#include "PolSysComAllRepeat_100f10f0.h"
-#ifdef XI_STACK
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t PolSysComAllRepeat(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define PolSysComAllRepeat(sp, ...) (PolSysComAllRepeat)(__VA_ARGS__)
-#endif
 uint32_t MainFlow_MainFlow_pol_message_update(struct o_10014a30_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -55,7 +44,7 @@ uint32_t MainFlow_MainFlow_pol_message_update(struct o_10014a30_0 *self, uintptr
     }
     return 0;
 L_10014a43:;
-    t8 = ((XI_AT(-8) WinMain_ShutdownActorsAndTables((uintptr_t)self, 0u, in_ebx, (uint32_t)in_edi, in_esi, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    t8 = ((XI_AT(-8) WinMain_ShutdownActorsAndTables((uintptr_t)self, 0u, in_ebx, in_edi, in_esi, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     if (((uint8_t)t8) == 0u)
     {
         eax = t8;
@@ -99,7 +88,7 @@ L_10014a87:;
         goto L_10014a55;
     }
     edx = t2;
-    t4 = PolSysComAllRepeat(-8, 0x0u, (uintptr_t)((void *)(*out_ecx)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t4 = (XI_AT(-8) PolSysComAllRepeat(0u, ((void *)(*out_ecx)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, (struct o_100f10f0_8 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (t4 != 0)
     {
         eax = t4;
@@ -114,8 +103,6 @@ L_10014aa5:;
     return (((uint32_t)eax) & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef PolSysComAllRepeat
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define MainFlow_MainFlow_pol_message_update(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) MainFlow_MainFlow_pol_message_update((struct o_10014a30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

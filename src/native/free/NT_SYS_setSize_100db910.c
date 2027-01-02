@@ -7,7 +7,7 @@ void NT_SYS_setSize(struct o_1008edc0_3 *param_1, uintptr_t param_2, uintptr_t *
 {
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    (matsui_setsize((struct o_100e3ee0_0 *)((struct o_1008edc0_3 *)(*out_ecx)), (*out_eax)), 0u);
+    (matsui_setsize((struct o_100d2220_v29 *)((struct o_1008edc0_3 *)(*out_ecx)), (*out_eax)), 0u);
     *out_eax = 1;
     return;
 }

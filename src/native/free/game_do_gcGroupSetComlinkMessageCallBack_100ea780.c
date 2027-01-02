@@ -14,22 +14,22 @@ uint32_t game_do_gcGroupSetComlinkMessageCallBack(struct o_100ea780_0 *arg1, uin
     uintptr_t reg_ecx = 0u;
     uintptr_t eax;
     uint32_t ecx;
-    uintptr_t edx;
+    uint32_t edx;
     uint32_t esi;
     uint32_t loc_c;
     uintptr_t t1;
     uint32_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     t1 = arg_0xc;
     t2 = ((struct o_100e5340_v14 *)arg_0xc)->f_4;
     arg_0xc = ((uint32_t)arg_0xc & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)t2))) << 0);
-    t3 = arg_0xc;
+    t3 = (uint32_t)arg_0xc;
     t4 = ((struct o_100e5340_v14 *)t1)->f_6;
     arg1->a_980f[(uint8_t)t3] = (uint8_t)((uint8_t)t4);
     t5 = ((struct o_100e5340_v14 *)t1)->f_5;
@@ -66,7 +66,7 @@ uint32_t game_do_gcGroupSetComlinkMessageCallBack(struct o_100ea780_0 *arg1, uin
             l_8.f_0 = in_edi;
             t8 = gcGroupSetComlinkMessageCallBack(edx, t7, t6, loc_c, &reg_ecx, out_edx);
         }
-        t9 = (*out_edx);
+        t9 = (uint32_t)(*out_edx);
         eax = t8;
         edx = t9;
     }

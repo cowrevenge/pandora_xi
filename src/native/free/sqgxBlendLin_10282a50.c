@@ -54,26 +54,26 @@ uintptr_t sqgxBlendLin(uintptr_t in_eax, uintptr_t in_edx, float arg_0x4, double
     }
     if (((struct o_1024d2e0_v104 *)g_1099d200)->f_b18 != 0u)
     {
-        eax = *(&g_10669158.f_2c4);
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
         ecx = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
         goto L_10282ad1;
     }
-    eax = *(&g_10669158.f_2c4);
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     t4 = *((uintptr_t *)eax);
     XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)t4)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x1bu, (uintptr_t)1u);
     t5 = (*out_ecx);
     ecx = t5;
-    *out_edx = *((uintptr_t *)(*(&g_10669158.f_2c4)));
-    t6 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)t6)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0xabu, (uintptr_t)1u);
+    *out_edx = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
+    t6 = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)t6)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0xabu, (uintptr_t)1u);
     t7 = (*out_edx);
     edx = t7;
-    t8 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)t8)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)0u, 3u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0x13u, (uintptr_t)2u);
+    t8 = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)t8)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t8, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0x13u, (uintptr_t)2u);
     t9 = (*out_ecx);
     ecx = t9;
-    reg_eax = *(&g_10669158.f_2c4);
-    t10 = *(&g_10669158.f_2c4);
+    reg_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
+    t10 = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)t10)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t10, (uintptr_t)0x14u, (uintptr_t)2u);
     eax = t11;
     reg_esi = in_esi;
@@ -81,18 +81,18 @@ uintptr_t sqgxBlendLin(uintptr_t in_eax, uintptr_t in_edx, float arg_0x4, double
 L_10282ad1:;
     XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)eax)))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)((uint32_t)ecx), (uintptr_t)0u, 4u, (uintptr_t)eax, (uintptr_t)((uint32_t)ecx), (uintptr_t)1u, (uintptr_t)0xeu);
     t12 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*(&g_10669158.f_2c4)))), (uintptr_t)0u, 4u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)t12, (uintptr_t)2u, (uintptr_t)2u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))), (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)t12, (uintptr_t)2u, (uintptr_t)2u);
     t13 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*(&g_10669158.f_2c4)))), (uintptr_t)0u, 4u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)t13, (uintptr_t)3u, (uintptr_t)1u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))), (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)t13, (uintptr_t)3u, (uintptr_t)1u);
     t14 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*(&g_10669158.f_2c4)))), (uintptr_t)0u, 4u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)t14, (uintptr_t)4u, (uintptr_t)2u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))), (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)t14, (uintptr_t)4u, (uintptr_t)2u);
     t15 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*(&g_10669158.f_2c4)))), (uintptr_t)0u, 4u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)t15, (uintptr_t)5u, (uintptr_t)2u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))), (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)t15, (uintptr_t)5u, (uintptr_t)2u);
     t16 = ((struct o_1024d2e0_v104 *)g_1099d200)->f_b18;
-    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*(&g_10669158.f_2c4)))), (uintptr_t)0u, 4u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)t16, (uintptr_t)6u, (uintptr_t)1u);
+    XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))), (uintptr_t)0u, 4u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)t16, (uintptr_t)6u, (uintptr_t)1u);
     t17 = (((((esi << 8u) | ((uint8_t)esi)) << 8u) | ((uint8_t)esi)) << 8u) | ((uint8_t)esi);
     reg_eax = (uint8_t)esi;
-    t18 = XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0u, 3u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0x3cu, (uintptr_t)t17);
+    t18 = XI_CALL_AT(-4, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0x3cu, (uintptr_t)t17);
     eax = t18;
     reg_esi = in_esi;
     return eax;

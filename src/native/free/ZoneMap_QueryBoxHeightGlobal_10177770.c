@@ -3,7 +3,7 @@
 #include "ZoneMap_QueryBoxHeightGlobal_10177770.h"
 #include "ZoneMap_IsBoxHeightHitByRadius_101819b0.h"
 
-uint32_t ZoneMap_QueryBoxHeightGlobal(struct o_10004eb0_0 *arg4, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax)
+uint32_t ZoneMap_QueryBoxHeightGlobal(struct x_XiDateTime *arg4, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,4 +23,4 @@ L_10177794:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_QueryBoxHeightGlobal(a0, a1, a2, a3, a4, a5) (XI_SP(a5) ZoneMap_QueryBoxHeightGlobal((struct o_10004eb0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4)))
+#define ZoneMap_QueryBoxHeightGlobal(a0, a1, a2, a3, a4, a5) (XI_SP(a5) ZoneMap_QueryBoxHeightGlobal((struct x_XiDateTime *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4)))

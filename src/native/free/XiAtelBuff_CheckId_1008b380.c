@@ -6,7 +6,7 @@ void XiAtelBuff_CheckId(struct o_1008b380_0 *param_1, uintptr_t param_2, uintptr
 {
     if (param_1->f_78 == param_2)
     {
-        *out_eax = (uintptr_t)(&param_1->f_74);
+        *out_eax = (uintptr_t)(&param_1->a_60[5]);
         return;
     }
     *out_eax = 0;

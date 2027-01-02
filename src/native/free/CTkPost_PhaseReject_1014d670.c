@@ -1,38 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d670 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkPost_PhaseReject_1014d670.h"
 #include "SendReqPost_reject_100f7e40.h"
 
-void CTkPost_PhaseReject(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPost_PhaseReject(struct o_1014d4d0_0 *param_1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = in_eax;
-    uint32_t reg_edi = in_edi;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uint32_t eax;
-    uint32_t edi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t edi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-
-    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x4cu)) - 1u;
-    reg_eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-    { pnx_callee_eax = reg_eax; t3 = (SendReqPost_reject(1u, t1, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    t1 = ((uint32_t)((int16_t)(*(struct o_1012fb90_v18 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_4c)) - 1u;
+    reg_eax = (uintptr_t)(*(struct o_1012fb90_v18 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)));
+    t2 = (uintptr_t)(*(struct o_1012fb90_v18 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)));
+    {
+        pnx_callee_eax = reg_eax;
+        t3 = (SendReqPost_reject(1u, t1, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    }
     eax = t3;
     edi = t1;
-    if ((uint8_t)eax == 0u) goto L_1014d6a6;
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x5du), (uint8_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(edi));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x1cu), (uint32_t)(0x12cu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0xdu));
+    if (((uint8_t)eax) == 0u)
+    {
+        goto L_1014d6a6;
+    }
+    (*(struct o_1012fb90_v18 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_5d = (uint8_t)1u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = edi;
+    param_1->a_0[0].f_1c_4 = 0x12cu;
+    param_1->a_0[0].f_14_4 = 0xdu;
     *out_esi = in_esi;
     reg_edi = in_edi;
     return;
-L_1014d6a6: ;
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0x13u));
+L_1014d6a6:;
+    param_1->a_0[0].f_14_4 = 0x13u;
     *out_esi = in_esi;
     reg_edi = in_edi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_PhaseReject(a0, a1, a2, a3, a4, a5, a6) CTkPost_PhaseReject((struct o_1014d4d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

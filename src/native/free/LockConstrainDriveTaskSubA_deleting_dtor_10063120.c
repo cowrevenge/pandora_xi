@@ -1,59 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10063120 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "LockConstrainDriveTaskSubA_deleting_dtor_10063120.h"
-#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster_10061db0.h"
+#include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 
-uint32_t LockConstrainDriveTaskSubA_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t LockConstrainDriveTaskSubA_deleting_dtor(struct o_10063120_0 *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uintptr_t edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = eax;
     uint32_t reg_ebp = ebp;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_edi = edi;
     uint32_t reg_esi = 0u;
     uint32_t in_ebx = 0u;
     uint32_t in_esi = 0u;
-    uint32_t v_eax;
-    uint32_t v_ecx;
+    uintptr_t v_eax;
+    uintptr_t v_ecx;
     uint32_t v_edi;
-    uint32_t v_edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    if ((flag & 2u) == 0u) goto L_10061ee9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x38u));
-    if ((int32_t)(t1 - 1u) < 0)
+    uintptr_t v_edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if ((flag & 2u) == 0u)
     {
-        v_eax = t1 - 1u;
-        v_ecx = (t1 << 5u) - t1;
+        goto L_10061ee9;
+    }
+    t1 = ((struct o_n21935 *)((unsigned char *)self - XI_BY(56, 60)))->f_0;
+    if (((int32_t)((uint32_t)t1 - 1u)) < 0)
+    {
+        v_eax = (uint32_t)t1 - 1u;
+        v_ecx = ((uint32_t)t1 << 5u) - (uint32_t)t1;
         v_edx = edx;
     }
     else
     {
-        v_eax = t1 - 1u;
-        esi = (uint32_t)(uintptr_t)(self) + t1 * 0x7cu - 0x34u;
+        v_eax = (uint32_t)t1 - 1u;
+        esi = (uintptr_t)(((unsigned char *)self - 52 + ((int32_t)((uint32_t)t1)) * XI_BY(124, 248)));
         v_edx = edx;
-        v_edi = v_eax + 1u;
-L_10061ec5: ;
+        v_edi = ((uint32_t)v_eax) + 1u;
+    L_10061ec5:;
         reg_eax = v_eax;
         *out_edx = v_edx;
-        t2 = (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi - 0x7cu), (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t2 = ((XI_AT(-20) LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster((struct o_10061db0_0 *)(((struct o_10057fb0_v28707 *)((unsigned char *)((void *)esi) - XI_BY(124, 248)))), (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
         t3 = reg_ecx;
         t4 = (*out_edx);
         v_eax = t2;
         v_ecx = t3;
         v_edx = t4;
-        esi = esi - 0x7cu;
+        esi = (uintptr_t)(((struct o_10057fb0_v28707 *)((unsigned char *)((void *)esi) - XI_BY(124, 248))));
         if (v_edi != 1u)
         {
             v_edi = v_edi - 1u;
@@ -63,7 +67,7 @@ L_10061ec5: ;
     if (flag & 1u)
     {
         *out_edx = v_edx;
-        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x14u), (uint32_t)(uintptr_t)(self) - 0x38u, out_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)(((struct o_n21935 *)((unsigned char *)self - XI_BY(56, 60)))), out_edx);
         t5 = (*out_edx);
         v_edx = t5;
     }
@@ -72,11 +76,11 @@ L_10061ec5: ;
     reg_edi = edi;
     reg_ebp = ebp;
     *out_edx = v_edx;
-    return (uint32_t)(uintptr_t)(self) - 0x38u;
-L_10061ee9: ;
+    return (uintptr_t)(((struct o_n21935 *)((unsigned char *)self - XI_BY(56, 60))));
+L_10061ee9:;
     reg_eax = eax;
     *out_edx = edx;
-    t6 = (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) - 0x34u), (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t6 = ((XI_AT(-12) LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster((struct o_10061db0_0 *)(((struct o_n23065 *)((unsigned char *)self - XI_BY(52, 104)))), (*out_edx), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t7 = reg_ecx;
     t8 = (*out_edx);
     v_eax = t6;
@@ -85,7 +89,7 @@ L_10061ee9: ;
     if (flag & 1u)
     {
         *out_edx = v_edx;
-        Mem_FreeBlockMergeNeighbours((*out_edx), (pnx_sp0_src - 0x10u), (uint32_t)(uintptr_t)(self) - 0x34u, out_edx);
+        Mem_FreeBlockMergeNeighbours((*out_edx), (uintptr_t)(((struct o_n23065 *)((unsigned char *)self - XI_BY(52, 104)))), out_edx);
         t9 = (*out_edx);
         v_edx = t9;
     }
@@ -94,5 +98,8 @@ L_10061ee9: ;
     reg_edi = edi;
     reg_ebp = ebp;
     *out_edx = v_edx;
-    return (uint32_t)(uintptr_t)(self) - 0x34u;
+    return (uintptr_t)(((struct o_n23065 *)((unsigned char *)self - XI_BY(52, 104))));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockConstrainDriveTaskSubA_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) LockConstrainDriveTaskSubA_deleting_dtor((struct o_10063120_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))))

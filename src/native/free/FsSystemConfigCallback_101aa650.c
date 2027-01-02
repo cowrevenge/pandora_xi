@@ -11,84 +11,29 @@
 #include "FsSystemConfigCallback_set_global_helper_f_10002e40.h"
 #include "Gfx_IsGammaSupported_10002be0.h"
 #include "Gfx_SetAspectIndex_10002e60.h"
+#include "Gfx_SetGammaB_10002cd0.h"
+#include "Gfx_SetGammaG_10002c80.h"
+#include "Gfx_SetGammaR_10002c30.h"
+#include "YmMusicServer_SetBaseVolume_100372a0.h"
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
 #include "YmSoundElem_set_master_volume_and_reset_10035ec0.h"
-
-/* not converted yet: Gfx_SetGammaR */
-#ifdef XI_JUDGE32
-#include "Gfx_SetGammaR_10002c30.h"
-#ifdef XI_STACK
-#define Gfx_SetGammaR(sp, a0) (Gfx_SetGammaR)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define Gfx_SetGammaR(sp, a0) (Gfx_SetGammaR)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void Gfx_SetGammaR(uintptr_t);
-#define Gfx_SetGammaR(sp, ...) (Gfx_SetGammaR)(__VA_ARGS__)
-#endif
-/* not converted yet: Gfx_SetGammaG */
-#ifdef XI_JUDGE32
-#include "Gfx_SetGammaG_10002c80.h"
-#ifdef XI_STACK
-#define Gfx_SetGammaG(sp, a0) (Gfx_SetGammaG)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define Gfx_SetGammaG(sp, a0) (Gfx_SetGammaG)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void Gfx_SetGammaG(uintptr_t);
-#define Gfx_SetGammaG(sp, ...) (Gfx_SetGammaG)(__VA_ARGS__)
-#endif
-/* not converted yet: Gfx_SetGammaB */
-#ifdef XI_JUDGE32
-#include "Gfx_SetGammaB_10002cd0.h"
-#ifdef XI_STACK
-#define Gfx_SetGammaB(sp, a0) (Gfx_SetGammaB)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define Gfx_SetGammaB(sp, a0) (Gfx_SetGammaB)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void Gfx_SetGammaB(uintptr_t);
-#define Gfx_SetGammaB(sp, ...) (Gfx_SetGammaB)(__VA_ARGS__)
-#endif
-/* not converted yet: YmMusicServer_SetBaseVolume */
-#ifdef XI_JUDGE32
-#include "YmMusicServer_SetBaseVolume_100372a0.h"
-#ifdef XI_STACK
-#define YmMusicServer_SetBaseVolume(sp, a0, a1, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_SetBaseVolume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define YmMusicServer_SetBaseVolume(sp, a0, a1, a3, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_SetBaseVolume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t YmMusicServer_SetBaseVolume(uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define YmMusicServer_SetBaseVolume(sp, ...) (YmMusicServer_SetBaseVolume)(__VA_ARGS__)
-#endif
-/* not converted yet: music_volume_config_apply */
-#ifdef XI_JUDGE32
 #include "music_volume_config_apply_100372e0.h"
-#ifdef XI_STACK
-#define music_volume_config_apply(sp, a0, a1, a3, a4, a5, a6, a7, a8) (music_volume_config_apply)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define music_volume_config_apply(sp, a0, a1, a3, a4, a5, a6, a7, a8) (music_volume_config_apply)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void music_volume_config_apply(uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define music_volume_config_apply(sp, ...) (music_volume_config_apply)(__VA_ARGS__)
-#endif
+
 uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(float *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10014390_v713 l_14;
+    struct o_10005a40_v6653 l_14;
     float l_10;
     struct o_100013c0_t3 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     double d1;
@@ -1003,7 +948,7 @@ E_101aa6c8:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t47 = ((uint32_t)YmMusicServer_SetBaseVolume(-20, loc_10, (uint32_t)(*out_edx), xi_as_f32((uint32_t)loc_10), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx));
+    t47 = YmMusicServer_SetBaseVolume(loc_10, (uint32_t)(*out_edx), xi_as_f32((uint32_t)loc_10), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
     t48 = (*out_ecx);
     t49 = (*out_edx);
     eax = t47;
@@ -1011,7 +956,7 @@ E_101aa6c8:;
     edx = t49;
 E_101aa6cd:;
     *out_edx = edx;
-    music_volume_config_apply(-20, 0x3f800000u, (*out_edx), xi_as_f32(0x3f800000u), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
+    music_volume_config_apply(0x3f800000u, (*out_edx), xi_as_f32(0x3f800000u), pnx_st, pnx_top, pnx_fcw, out_ecx, out_edx);
     t50 = (*out_edx);
     edx = t50;
 E_101aa6da:;
@@ -1044,7 +989,7 @@ E_101aa715:;
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t39 = Gfx_IsGammaSupported();
+    t39 = (uint32_t)Gfx_IsGammaSupported();
     t40 = (*out_ecx);
     t41 = (uint32_t)(*out_edx);
     eax = t39;
@@ -1058,7 +1003,7 @@ E_101aa71a:;
 E_101aa722:;
     d42 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    Gfx_SetGammaR(-20, cow_f2bits(d42));
+    (XI_AT(-20) Gfx_SetGammaR(cow_f2bits(d42)));
     t43 = (uint32_t)(*out_edx);
     edx = t43;
 E_101aa73b:;
@@ -1070,7 +1015,7 @@ E_101aa748:;
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t34 = Gfx_IsGammaSupported();
+    t34 = (uint32_t)Gfx_IsGammaSupported();
     t35 = (*out_ecx);
     t36 = (uint32_t)(*out_edx);
     eax = t34;
@@ -1084,7 +1029,7 @@ E_101aa74d:;
 E_101aa755:;
     d37 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    Gfx_SetGammaG(-20, cow_f2bits(d37));
+    (XI_AT(-20) Gfx_SetGammaG(cow_f2bits(d37)));
     t38 = (uint32_t)(*out_edx);
     edx = t38;
 E_101aa76e:;
@@ -1096,7 +1041,7 @@ E_101aa77b:;
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t29 = Gfx_IsGammaSupported();
+    t29 = (uint32_t)Gfx_IsGammaSupported();
     t30 = (*out_ecx);
     t31 = (uint32_t)(*out_edx);
     eax = t29;
@@ -1110,7 +1055,7 @@ E_101aa780:;
 E_101aa788:;
     d32 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - ((double)g_10329a08)) + ((double)g_1032a3ac)));
     *out_edx = (uint32_t)edx;
-    Gfx_SetGammaB(-20, cow_f2bits(d32));
+    (XI_AT(-20) Gfx_SetGammaB(cow_f2bits(d32)));
     t33 = (uint32_t)(*out_edx);
     edx = t33;
 E_101aa7a1:;
@@ -1238,11 +1183,6 @@ E_101aa8a3:;
     return 1u;
 }
 
-#undef Gfx_SetGammaR
-#undef Gfx_SetGammaG
-#undef Gfx_SetGammaB
-#undef YmMusicServer_SetBaseVolume
-#undef music_volume_config_apply
 #undef l_10
 #undef l_14
 #undef l_4

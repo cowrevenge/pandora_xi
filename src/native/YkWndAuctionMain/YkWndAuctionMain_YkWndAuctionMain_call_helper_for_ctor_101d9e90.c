@@ -5,7 +5,7 @@
 
 void YkWndAuctionMain_YkWndAuctionMain_call_helper_for_ctor(struct o_101d9e90_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_100224d0_v747 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

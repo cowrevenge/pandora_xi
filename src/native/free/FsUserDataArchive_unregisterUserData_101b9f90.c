@@ -14,7 +14,7 @@ uint32_t FsUserDataArchive_unregisterUserData(uint32_t pnx_entry, struct o_101b9
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_101b9f90_t3 *t3;
+    uintptr_t t3;
     uintptr_t t4;
     switch (pnx_entry)
     {
@@ -101,17 +101,17 @@ E_101b9fb8:;
     }
 E_101b9fbc:;
     t1 = ((struct o_101b9f90_v27 *)eax)->f_120;
-    ((struct o_101b9ec0_v16 *)edx)->f_120 = t1;
+    ((struct o_101b9f90_v28 *)edx)->f_120 = t1;
     *out_eax = (uintptr_t)((struct o_101b9f90_v27 *)eax);
     t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_101b9f90_v27 *)eax)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101b9f90_v27 *)eax), (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return ((uint32_t)t2 & 0xffffff00u) | 1u;
 L_101b9fd6:;
 E_101b9fd6:;
-    t3 = ((struct o_101b9f90_v35 *)eax)->f_120;
-    self->f_4 = (uintptr_t)t3;
-    *out_eax = (uintptr_t)((struct o_101b9f90_v35 *)eax);
-    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_101b9f90_v35 *)eax)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101b9f90_v35 *)eax), (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t3 = ((struct o_101b9f90_v27 *)eax)->f_120;
+    self->f_4 = t3;
+    *out_eax = (uintptr_t)((struct o_101b9f90_v27 *)eax);
+    t4 = XI_CALL_AT(-4, (uintptr_t)((struct o_101b9f90_v27 *)eax)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101b9f90_v27 *)eax), (uintptr_t)0u, 1u, (uintptr_t)1u);
     *out_esi = in_esi;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.h"
 
-uint32_t item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8)
+uintptr_t item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(uintptr_t arg3, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8)
 {
     uint32_t eax;
     uintptr_t ebp;
@@ -98,4 +98,4 @@ L_100fe1f0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(a0, a1, a2, a3, a4, a5) item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5))
+#define item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5)))

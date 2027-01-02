@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_compare_small(struct o_10215440_v199 *self, struct o_10215440_v199 *arg1);
+void menu_compare_small(struct o_102136d0_v530 *self, struct o_102136d0_v530 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_compare_small(a0, a1) menu_compare_small((struct o_10215440_v199 *)(uintptr_t)(a0), (struct o_10215440_v199 *)(uintptr_t)(a1))
+#define menu_compare_small(a0, a1) menu_compare_small((struct o_102136d0_v530 *)(uintptr_t)(a0), (struct o_102136d0_v530 *)(uintptr_t)(a1))
 #endif

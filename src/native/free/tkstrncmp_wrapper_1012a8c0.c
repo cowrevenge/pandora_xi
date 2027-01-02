@@ -8,13 +8,13 @@ uint32_t tkstrncmp_wrapper(void *self, uintptr_t arg1, uint32_t in_af, uint32_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
 #define l_84 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-128)))
 #else
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
     struct o_100013c0_t3 l_84;
     struct x_menu_conf1 l_80;
 #endif

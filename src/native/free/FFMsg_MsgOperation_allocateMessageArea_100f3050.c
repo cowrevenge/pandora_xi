@@ -1,62 +1,35 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f3050 */
 #define XI_TYPED
 #include "FFMsg_MsgOperation_allocateMessageArea_100f3050.h"
+#include "FFPMsg_Ctrl_GetMessageBody_100f2990.h"
+#include "FFPMsg_Ctrl_GetMessageTitle_100f28d0.h"
+#include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 #include "sqPlayOnlineMessageCreateBody_1031039e.h"
 
-/* not converted yet: FFPMsg_Ctrl_GetMessageTitle */
-#ifdef XI_JUDGE32
-#include "FFPMsg_Ctrl_GetMessageTitle_100f28d0.h"
-#ifdef XI_STACK
-#define FFPMsg_Ctrl_GetMessageTitle(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(FFPMsg_Ctrl_GetMessageTitle)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define FFPMsg_Ctrl_GetMessageTitle(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(FFPMsg_Ctrl_GetMessageTitle)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t FFPMsg_Ctrl_GetMessageTitle(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define FFPMsg_Ctrl_GetMessageTitle(sp, ...) (FFPMsg_Ctrl_GetMessageTitle)(__VA_ARGS__)
-#endif
-/* not converted yet: FFPMsg_Ctrl_GetMessageBody */
-#ifdef XI_JUDGE32
-#include "FFPMsg_Ctrl_GetMessageBody_100f2990.h"
-#define FFPMsg_Ctrl_GetMessageBody(a0, a1, a2) ((uintptr_t)(uint32_t)(FFPMsg_Ctrl_GetMessageBody)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
-#else
-extern uintptr_t FFPMsg_Ctrl_GetMessageBody(uintptr_t, uintptr_t, uintptr_t);
-#endif
-/* not converted yet: fn_10312eed */
-#ifdef XI_JUDGE32
-#include "fn_10312eed_10312eed.h"
-#ifdef XI_STACK
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
-#endif
-uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint32_t arg5, struct o_10004f10_18 *arg1, struct o_10004f10_18 *arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t self, uintptr_t arg4, uint32_t arg5, uintptr_t arg1, struct o_10004f10_18 *arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t in_fs_base)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_10;
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
-    uintptr_t ebp = in_ebp;
+    uintptr_t ebp;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
     uint32_t of;
     uint32_t pf;
@@ -65,7 +38,7 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uintptr_t t2;
+    uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -90,9 +63,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f306c;
@@ -111,9 +84,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3072;
@@ -132,9 +105,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f307b;
@@ -154,9 +127,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3080;
@@ -176,9 +149,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3085;
@@ -198,9 +171,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f309a;
@@ -220,9 +193,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30a5;
@@ -241,9 +214,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30ad;
@@ -263,9 +236,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30b9;
@@ -285,9 +258,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30bb;
@@ -307,9 +280,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30bf;
@@ -329,9 +302,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30c4;
@@ -351,9 +324,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30c5;
@@ -373,9 +346,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30cb;
@@ -394,9 +367,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30d3;
@@ -416,9 +389,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30e5;
@@ -438,9 +411,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30f2;
@@ -460,9 +433,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30f4;
@@ -482,9 +455,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f30fd;
@@ -503,9 +476,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f310f;
@@ -524,9 +497,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3113;
@@ -545,9 +518,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3124;
@@ -566,9 +539,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f312b;
@@ -587,9 +560,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3140;
@@ -608,9 +581,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f314d;
@@ -629,9 +602,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3165;
@@ -650,9 +623,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3169;
@@ -671,9 +644,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f316d;
@@ -692,9 +665,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f316f;
@@ -714,9 +687,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3173;
@@ -736,9 +709,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f3177;
@@ -758,9 +731,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f317b;
@@ -780,9 +753,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f317d;
@@ -802,9 +775,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f318c;
@@ -824,9 +797,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f319a;
@@ -846,9 +819,9 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f31a0;
@@ -868,16 +841,15 @@ uintptr_t FFMsg_MsgOperation_allocateMessageArea(uint32_t pnx_entry, uintptr_t s
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100f31a9;
         default:
             break;
     }
-E_100f3050:;
     if (((struct o_100f3050_1 *)self)->f_9c == 0)
     {
         ecx = self;
@@ -888,9 +860,13 @@ E_100f3050:;
         eax = ((struct o_100f3050_1 *)self)->f_9c;
     E_100f306c:;
         *out_ebx = 0u;
-        *out_eax = ((uint32_t)fn_10312eed(-24, self, eax, ebp, 0u, edi, in_edx, 0u, 0u, out_eax, out_ecx, out_edx));
+        {
+            l_10.f_0 = in_edi;
+            l_c.f_0 = in_esi;
+            (XI_AT(-24) fn_10312eed((void *)self, eax, (*out_ebp), (*out_ebx), (*out_edi), in_edx, (*out_esi), (struct o_10005a40_v6732 *)in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
+        }
         t1 = (*out_ecx);
-        t2 = (*out_edx);
+        t2 = (uint32_t)(*out_edx);
         ecx = t1;
         edx = t2;
     E_100f3072:;
@@ -920,7 +896,7 @@ E_100f3085:;
         else
         {
         E_100f30ad:;
-            edi = (uintptr_t)arg1;
+            edi = arg1;
             eax = 0u;
             ecx = 0xffffffffu;
             cf = 0u;
@@ -1016,7 +992,7 @@ E_100f30e5:;
 L_100f30fd:;
 E_100f30fd:;
     ((struct o_100f3050_1 *)self)->f_bc = eax;
-    if (arg3 == 0u)
+    if (arg3 == 0)
     {
         goto L_100f3124;
     }
@@ -1033,7 +1009,11 @@ E_100f312b:;
     t3 = (uint32_t)((struct o_100f3050_1 *)self)->f_bc + 0x58u;
     ((struct o_100f3050_1 *)self)->f_98 = t3;
     *out_eax = t3;
-    t4 = (XI_AT(-24) fn_10312fd6(t3, out_ecx));
+    {
+        l_10.f_0 = in_edi;
+        l_c.f_0 = in_esi;
+        t4 = (XI_AT(-24) fn_10312fd6(t3, out_ecx));
+    }
     eax = t4;
 E_100f3140:;
     ((struct o_100f3050_1 *)self)->f_9c = eax;
@@ -1043,7 +1023,7 @@ E_100f3140:;
         t5 = (((uint32_t)eax + 7u) & 0xffffff00u) | (((uint32_t)eax + 7u) & 0xf8u);
         ((struct o_100f3050_1 *)self)->f_a0 = t5;
         ((struct o_100f3050_1 *)self)->f_a4 = (uint32_t)((uint32_t)t5 + 0x48u);
-        if (arg3 == 0u)
+        if (arg3 == 0)
         {
             eax = (uint32_t)t5 + 0x48u;
             goto L_100f316d;
@@ -1058,7 +1038,7 @@ E_100f3140:;
         edx = arg3;
     L_100f316f:;
     E_100f316f:;
-        if (arg3 == 0u)
+        if (arg3 == 0)
         {
             goto L_100f317b;
         }
@@ -1073,15 +1053,15 @@ E_100f3140:;
     E_100f317d:;
         *out_ebx = arg4;
         *out_eax = eax;
-        t6 = FFPMsg_Ctrl_GetMessageBody((uintptr_t)arg2, 0u, (uintptr_t)arg2);
+        t6 = FFPMsg_Ctrl_GetMessageBody(arg2, (*out_ebx), (uintptr_t)arg2);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
     E_100f318c:;
-        *out_eax = (uintptr_t)arg1;
+        *out_eax = arg1;
         *out_edx = edx;
         t8 = ((struct o_100f3050_1 *)self)->f_0;
-        t9 = FFPMsg_Ctrl_GetMessageTitle(-44, 0x0u, (uintptr_t)t8, (uintptr_t)arg1, ebp, eax, in_ebx, (uintptr_t)t8, edx, in_esi, ebp, &pnx_callee_ebx, &pnx_callee_esi);
+        t9 = FFPMsg_Ctrl_GetMessageTitle(0u, (uintptr_t)t8, arg1, in_df, (*out_eax), (*out_ebx), (uintptr_t)t8, (*out_edx), (*out_esi), ebp, &pnx_callee_ebx, &pnx_callee_esi);
         t10 = (uintptr_t)((void *)(*out_ecx));
         t11 = (*out_edx);
         eax = t9;
@@ -1089,7 +1069,7 @@ E_100f3140:;
         edx = t11;
     E_100f319a:;
         *out_eax = eax;
-        t12 = (sqPlayOnlineMessageCreateBody(((void *)(*out_ecx)), edx), 0u);
+        t12 = sqPlayOnlineMessageCreateBody(((void *)(*out_ecx)), (*out_edx));
         eax = t12;
     E_100f31a0:;
         ((struct o_100f3050_1 *)self)->f_bc = eax;
@@ -1120,16 +1100,13 @@ L_100f317b:;
 E_100f317b:;
     ecx = 0u;
     goto L_100f317d;
-    return eax;
+    return 0u;
 }
 
-#undef FFPMsg_Ctrl_GetMessageTitle
-#undef FFPMsg_Ctrl_GetMessageBody
-#undef fn_10312eed
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29) ((uint32_t)(uintptr_t)(XI_SP(a22) FFMsg_MsgOperation_allocateMessageArea(((a0) == 0x100f306cu ? 1u : (a0) == 0x100f3072u ? 2u : (a0) == 0x100f307bu ? 3u : (a0) == 0x100f3080u ? 4u : (a0) == 0x100f3085u ? 5u : (a0) == 0x100f309au ? 6u : (a0) == 0x100f30a5u ? 7u : (a0) == 0x100f30adu ? 8u : (a0) == 0x100f30b9u ? 9u : (a0) == 0x100f30bbu ? 10u : (a0) == 0x100f30bfu ? 11u : (a0) == 0x100f30c4u ? 12u : (a0) == 0x100f30c5u ? 13u : (a0) == 0x100f30cbu ? 14u : (a0) == 0x100f30d3u ? 15u : (a0) == 0x100f30e5u ? 16u : (a0) == 0x100f30f2u ? 17u : (a0) == 0x100f30f4u ? 18u : (a0) == 0x100f30fdu ? 19u : (a0) == 0x100f310fu ? 20u : (a0) == 0x100f3113u ? 21u : (a0) == 0x100f3124u ? 22u : (a0) == 0x100f312bu ? 23u : (a0) == 0x100f3140u ? 24u : (a0) == 0x100f314du ? 25u : (a0) == 0x100f3165u ? 26u : (a0) == 0x100f3169u ? 27u : (a0) == 0x100f316du ? 28u : (a0) == 0x100f316fu ? 29u : (a0) == 0x100f3173u ? 30u : (a0) == 0x100f3177u ? 31u : (a0) == 0x100f317bu ? 32u : (a0) == 0x100f317du ? 33u : (a0) == 0x100f318cu ? 34u : (a0) == 0x100f319au ? 35u : (a0) == 0x100f31a0u ? 36u : (a0) == 0x100f31a9u ? 37u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_10004f10_18 *)(uintptr_t)(a4), (struct o_10004f10_18 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29))))
+#define FFMsg_MsgOperation_allocateMessageArea(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30) ((uint32_t)(uintptr_t)(XI_SP(a22) FFMsg_MsgOperation_allocateMessageArea(((a0) == 0x100f306cu ? 1u : (a0) == 0x100f3072u ? 2u : (a0) == 0x100f307bu ? 3u : (a0) == 0x100f3080u ? 4u : (a0) == 0x100f3085u ? 5u : (a0) == 0x100f309au ? 6u : (a0) == 0x100f30a5u ? 7u : (a0) == 0x100f30adu ? 8u : (a0) == 0x100f30b9u ? 9u : (a0) == 0x100f30bbu ? 10u : (a0) == 0x100f30bfu ? 11u : (a0) == 0x100f30c4u ? 12u : (a0) == 0x100f30c5u ? 13u : (a0) == 0x100f30cbu ? 14u : (a0) == 0x100f30d3u ? 15u : (a0) == 0x100f30e5u ? 16u : (a0) == 0x100f30f2u ? 17u : (a0) == 0x100f30f4u ? 18u : (a0) == 0x100f30fdu ? 19u : (a0) == 0x100f310fu ? 20u : (a0) == 0x100f3113u ? 21u : (a0) == 0x100f3124u ? 22u : (a0) == 0x100f312bu ? 23u : (a0) == 0x100f3140u ? 24u : (a0) == 0x100f314du ? 25u : (a0) == 0x100f3165u ? 26u : (a0) == 0x100f3169u ? 27u : (a0) == 0x100f316du ? 28u : (a0) == 0x100f316fu ? 29u : (a0) == 0x100f3173u ? 30u : (a0) == 0x100f3177u ? 31u : (a0) == 0x100f317bu ? 32u : (a0) == 0x100f317du ? 33u : (a0) == 0x100f318cu ? 34u : (a0) == 0x100f319au ? 35u : (a0) == 0x100f31a0u ? 36u : (a0) == 0x100f31a9u ? 37u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10004f10_18 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t)(uintptr_t)(a20), (uintptr_t)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27), (uintptr_t *)(uintptr_t)(a28), (uintptr_t *)(uintptr_t)(a29), (uintptr_t)(uintptr_t)(a30))))

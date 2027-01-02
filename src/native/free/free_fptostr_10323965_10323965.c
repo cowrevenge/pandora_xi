@@ -1,26 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10323965 */
 #define XI_TYPED
 #include "free_fptostr_10323965_10323965.h"
-
-/* not converted yet: fn_10314a10 */
-#ifdef XI_JUDGE32
 #include "fn_10314a10_10314a10.h"
-#ifdef XI_STACK
-#define fn_10314a10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_10314a10)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define fn_10314a10(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_10314a10)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t fn_10314a10(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10314a10(sp, ...) (fn_10314a10)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_10317480 */
-#ifdef XI_JUDGE32
 #include "fn_10317480_10317480.h"
-#define fn_10317480(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10317480)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void free_fptostr_10323965(uint32_t pnx_entry, uintptr_t arg2, uintptr_t arg3, struct x_menu_conf1 *in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, struct x_menu_conf1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -419,7 +402,7 @@ E_103239bb:;
     E_103239c5:;
         *out_ecx = ecx;
         *out_edx = arg3;
-        t10 = ((uint32_t)fn_10317480(edi, eax, (*out_edx), out_edx));
+        t10 = (uint32_t)fn_10317480(edi, eax, (*out_edx), out_edx);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -427,7 +410,7 @@ E_103239bb:;
         edx = t12;
         loc_14 = edi;
     E_103239cb:;
-        ((uint32_t)fn_10314a10(-12, 0x0u, esi, edi, (uint32_t)eax + 1u, 0u, 0u, 0u, (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        fn_10314a10(0u, esi, edi, (uint32_t)eax + 1u, 0u, 0u, 0u, (struct o_10023290_v4 *)(*out_edi), (struct o_10023290_v4 *)(*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     E_103239d4:;
     }
     else
@@ -449,8 +432,6 @@ E_103239b9:;
     goto L_103239bb;
 }
 
-#undef fn_10314a10
-#undef fn_10317480
 #undef l_10
 #undef l_14
 #undef l_4

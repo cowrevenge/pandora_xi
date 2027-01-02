@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a99a0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "sqVtxAllocateField_102a99a0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
@@ -19,16 +20,16 @@ void sqVtxAllocateField(struct o_102a99a0_0 *param_1, uintptr_t param_2, uintptr
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_10299d80_v181 *uVar1;
-    if (param_1->a_18[(int32_t)((uint32_t)param_2)] == 0)
+    struct o_10017520_4 *uVar1;
+    if (((int32_t)param_1->a_18[(int32_t)((uint32_t)param_2)].f_0) == 0)
     {
-        param_1->a_18[(int32_t)((uint32_t)param_2)] = (struct o_10299d80_v181 *)param_3;
-        uVar1 = ((XI_AT(-28) SqMem_AllocZeroed(((int32_t)param_1->f_14) * (uint32_t)param_3, 4, (uintptr_t)(&g_103be750), 0x15f, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10299d80_v181 *)(*out_eax)));
-        param_1->a_54[(int32_t)((uint32_t)param_2)] = uVar1;
+        param_1->a_18[(int32_t)((uint32_t)param_2)].f_0 = param_3;
+        uVar1 = ((XI_AT(-28) SqMem_AllocZeroed(((int32_t)param_1->f_14) * (uint32_t)param_3, 4, (uintptr_t)(&g_103be750), 0x15f, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10017520_4 *)(*out_eax)));
+        *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x54, 0x9c) + ((int32_t)((uint32_t)param_2)) * XI_BY(4, 8)) = (uintptr_t)uVar1;
         return;
     }
-    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103be750), 346u);
-    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103be8e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103be8e8), in_edi);
+    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    *out_eax = sq_debug_printf(-32, (uintptr_t)(&g_103be8e8), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103be8e8));
     return;
 }
 

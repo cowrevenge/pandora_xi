@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069ea0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "MoDX_ClearByteTables_10069ea0.h"
 
@@ -13,7 +14,7 @@ L_10069eb7:;
     ((struct o_10069ea0_v0 *)eax)->f_0 = (uint8_t)0u;
     ((struct o_10069ea0_v0 *)eax)[-256].f_0 = (uint8_t)0u;
     *((uint32_t *)edx) = 0u;
-    if (((int32_t)((uint32_t)(((uint32_t)((uintptr_t)((struct o_10069ea0_v0 *)eax) - (uintptr_t)self)) - 0x10fu))) < 256)
+    if (((int32_t)((uint32_t)(((uint32_t)(((uintptr_t)((struct o_10069ea0_v0 *)eax) - (uintptr_t)self) / XI_BY(1, 8) * XI_BY(1, 4))) - 0x10fu))) < 256)
     {
         eax = (uintptr_t)((((struct o_10069ea0_v0 *)eax) + (1)));
         edx = (uintptr_t)(((uint32_t *)edx) + (1));

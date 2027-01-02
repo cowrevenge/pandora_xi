@@ -2,28 +2,11 @@
 #define XI_TYPED
 #include "YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_101fe890.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "YkWndTrackMenu_do_Set_101fe580.h"
 #include "item_list_row_reset_colors_101f4af0.h"
+#include "menu_bluinven_fn_101fda20_101fda20.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: menu_bluinven_fn_101fda20 */
-#ifdef XI_JUDGE32
-#include "menu_bluinven_fn_101fda20_101fda20.h"
-#define menu_bluinven_fn_101fda20(a0, a1, a2) (menu_bluinven_fn_101fda20)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void menu_bluinven_fn_101fda20(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkWndTrackMenu_do_Set */
-#ifdef XI_JUDGE32
-#include "YkWndTrackMenu_do_Set_101fe580.h"
-#ifdef XI_STACK
-#define YkWndTrackMenu_do_Set(sp, a0, a1, a2, a3, a4, a6, a7, a8) (YkWndTrackMenu_do_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define YkWndTrackMenu_do_Set(sp, a0, a1, a2, a3, a4, a6, a7, a8) (YkWndTrackMenu_do_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void YkWndTrackMenu_do_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndTrackMenu_do_Set(sp, ...) (YkWndTrackMenu_do_Set)(__VA_ARGS__)
-#endif
 void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650_1 *self, uint32_t in_ebx, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -104,7 +87,7 @@ void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(struct o_101fe650
     esi = 0u;
 L_101fe900:;
     *out_edx = edx;
-    t10 = (menu_bluinven_fn_101fda20(g_10663aac, (uint32_t)esi, out_eax), (*out_eax));
+    t10 = (menu_bluinven_fn_101fda20((struct o_101fda20_0 *)g_10663aac, (uint32_t)esi, out_eax), (*out_eax));
     t11 = (*out_edx);
     if (t10 == 0xffffu)
     {
@@ -114,7 +97,7 @@ L_101fe900:;
     {
         eax = t10;
         edx = t11;
-        *out_eax = (YkWndTrackMenu_do_Set(-24, (uintptr_t)self, eax, 0x80509050u, 0xffffffffu, edx, out_eax, out_ecx, out_edx), (*out_eax));
+        *out_eax = (YkWndTrackMenu_do_Set((struct o_101fe580_0 *)self, eax, 0x80509050u, 0xffffffffu, edx, out_eax, out_ecx, out_edx), (*out_eax));
         t12 = (*out_edx);
         edx = t12;
     }
@@ -125,9 +108,6 @@ L_101fe900:;
     }
     return;
 }
-
-#undef menu_bluinven_fn_101fda20
-#undef YkWndTrackMenu_do_Set
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndTrackMenu_reset_list_step_item_list_row_reset_colors(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YkWndTrackMenu_reset_list_step_item_list_row_reset_colors((struct o_101fe650_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

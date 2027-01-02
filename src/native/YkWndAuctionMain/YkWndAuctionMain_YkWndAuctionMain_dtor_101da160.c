@@ -30,7 +30,7 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     struct o_100013c0_t3 *t25;
     uintptr_t t26;
     uintptr_t t27;
-    struct o_101d1e90_v165 *t28;
+    struct o_101da160_v76 *t28;
     uintptr_t t29;
     uint32_t t3;
     uintptr_t t30;
@@ -55,7 +55,7 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     struct o_100013c0_t3 *t7;
     uintptr_t t8;
     uintptr_t t9;
-    self->f_0 = (uintptr_t)c_10338ba0;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10338ba0;
     if (g_10663404 == 0)
     {
         eax = in_eax;
@@ -64,10 +64,10 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     else
     {
         ecx = (uintptr_t)g_10663404;
-        *out_eax = (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_100108b0_v278 *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_100108b0_v517 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_10663404 = 0;
         eax = t2;
@@ -77,9 +77,9 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     {
         ecx = (uintptr_t)g_10663408;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0;
-        t4 = ((struct o_100108b0_v278 *)ecx)->f_0;
-        t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
+        t4 = ((struct o_100108b0_v517 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
         g_10663408 = 0;
         eax = t5;
@@ -149,9 +149,9 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     {
         ecx = (uintptr_t)g_10663420;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0;
-        t22 = ((struct o_100108b0_v278 *)ecx)->f_0;
-        t23 = XI_CALL_AT(-8, (uintptr_t)t22->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
+        t22 = ((struct o_100108b0_v517 *)ecx)->f_0;
+        t23 = XI_CALL_AT(-8, (uintptr_t)t22->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)1u);
         t24 = (*out_edx);
         g_10663420 = 0;
         eax = t23;
@@ -184,9 +184,9 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     if (g_1066342c != 0)
     {
         ecx = g_1066342c;
-        *out_eax = (uintptr_t)((struct o_101d9b10_v259 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_101da160_v81 *)ecx)->f_0;
         *out_edx = edx;
-        t31 = ((struct o_101d9b10_v259 *)ecx)->f_0;
+        t31 = ((struct o_101da160_v81 *)ecx)->f_0;
         t32 = XI_CALL_AT(-8, (uintptr_t)t31->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t33 = (*out_edx);
         g_1066342c = 0u;
@@ -197,9 +197,9 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
     {
         ecx = (uintptr_t)g_10663430;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0;
-        t34 = ((struct o_100108b0_v278 *)ecx)->f_0;
-        t35 = XI_CALL_AT(-8, (uintptr_t)t34->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_100108b0_v517 *)ecx)->f_0;
+        t34 = ((struct o_100108b0_v517 *)ecx)->f_0;
+        t35 = XI_CALL_AT(-8, (uintptr_t)t34->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100108b0_v517 *)ecx), (uintptr_t)1u);
         t36 = (*out_edx);
         g_10663430 = 0;
         eax = t35;
@@ -256,7 +256,7 @@ void YkWndAuctionMain_YkWndAuctionMain_dtor(struct o_1013aab0_0 *self, uint32_t 
         eax = t44;
         edx = t45;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     CTkObject_dtor();
     return;

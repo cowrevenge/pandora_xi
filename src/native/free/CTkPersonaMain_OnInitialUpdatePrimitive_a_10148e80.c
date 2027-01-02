@@ -4,14 +4,8 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_10148b50.h"
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
-
-/* not converted yet: CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a */
-#ifdef XI_JUDGE32
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a_100991d0.h"
-#define CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a() ((uintptr_t)(uint32_t)(CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a)())
-#else
-extern uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a(void);
-#endif
+
 uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a(struct o_10148e80_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -101,8 +95,6 @@ L_10148ec6:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_a
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkPersonaMain_OnInitialUpdatePrimitive_a(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkPersonaMain_OnInitialUpdatePrimitive_a((struct o_10148e80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

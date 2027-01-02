@@ -50,7 +50,7 @@ void CXiDollActor_unlink_caster_attachments_body(uint32_t pnx_entry, struct o_10
             break;
     }
 E_100ac070:;
-    ((XI_AT(-12) CXiAtelActor_UnlinkCasterAttachments(0u, (struct o_10085c90_1 *)self, (struct o_10085c90_2 *)arg1, (struct o_10085c90_3 *)eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u);
+    ((XI_AT(-12) CXiAtelActor_UnlinkCasterAttachments(0u, (struct o_10085c90_1 *)self, (struct o_10085c90_2 *)arg1, (uint32_t)eax, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u);
 E_100ac07d:;
     if (self->f_68 == 0)
     {
@@ -62,7 +62,7 @@ E_100ac07d:;
             {
                 eax = self->f_84;
             E_100ac095:;
-                XI_CALL_AT(-4, (uintptr_t)self->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+                XI_CALL_AT(-4, (uintptr_t)self->f_0->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
             }
         }
     }

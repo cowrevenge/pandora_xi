@@ -7,7 +7,7 @@ void FDtHist_NumberOfDispSlots_wrapper(struct o_1010a510_0 *param_1, uintptr_t *
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
     uintptr_t in0_edx = (*out_edx);

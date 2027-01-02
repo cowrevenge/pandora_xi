@@ -3,7 +3,7 @@
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines_10162e20.h"
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-uint32_t CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(struct o_10162e00_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx)
+uint32_t CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(struct o_10162e20_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx)
 {
     uintptr_t reg_eax = in_eax;
     uint32_t eax;
@@ -36,7 +36,7 @@ L_10162e4e:;
     self->f_50 = (uint16_t)((uint16_t)eax);
 L_10162e52:;
     reg_eax = eax;
-    t1 = (uint32_t)CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self);
+    t1 = CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self);
     eax = t1;
     return eax;
 L_10162e37:;
@@ -46,4 +46,4 @@ L_10162e37:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(a0, a1, a2, a3, a4) CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines((struct o_10162e00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(a0, a1, a2, a3, a4) CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines((struct o_10162e20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

@@ -5,7 +5,7 @@
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_do_menu_button_rect_get_a_10117150.h"
 
-void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
+void get_do_menu_button_draw_shape(struct o_1022a8b0_v221 *arg4, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -14,12 +14,12 @@ void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uin
     uintptr_t reg_edi = 0u;
     uintptr_t reg_edx = 0u;
     uintptr_t reg_esi = 0u;
-    struct o_n18439 **esi;
-    struct o_n18439 **t1;
+    struct o_n22400 **esi;
+    struct o_n22400 **t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n18439 **)pnx_callee_eax));
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n22400 **)pnx_callee_eax));
     if (t1 != 0)
     {
         esi = t1;
@@ -33,4 +33,4 @@ void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define get_do_menu_button_draw_shape(a0, a1, a2, a3, a4, a5) (XI_SP(a4) get_do_menu_button_draw_shape((struct o_1022f5c0_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define get_do_menu_button_draw_shape(a0, a1, a2, a3, a4, a5) (XI_SP(a4) get_do_menu_button_draw_shape((struct o_1022a8b0_v221 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

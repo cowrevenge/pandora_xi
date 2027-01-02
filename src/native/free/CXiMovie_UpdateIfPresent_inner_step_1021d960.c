@@ -13,7 +13,7 @@ uint32_t CXiMovie_UpdateIfPresent_inner_step(struct o_1021d960_0 *self, uint32_t
     }
     v_eax = self->f_14;
     *out_eax = v_eax;
-    t1 = XI_CALL((uintptr_t)(*((struct o_100446a0_v319 **)v_eax))->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((struct o_100446a0_v319 **)v_eax)), (uintptr_t)0u, 1u, (uintptr_t)v_eax);
+    t1 = XI_CALL((uintptr_t)((struct o_1021d960_v0 *)v_eax)->f_0->a_0[0].f_1c_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1021d960_v0 *)v_eax)->f_0, (uintptr_t)0u, 1u, (uintptr_t)v_eax);
     v_eax = t1;
     if (((int32_t)v_eax) >= 0)
     {

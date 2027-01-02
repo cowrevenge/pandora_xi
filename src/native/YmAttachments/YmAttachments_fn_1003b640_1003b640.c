@@ -16,10 +16,10 @@ void YmAttachments_fn_1003b640(uintptr_t param_1, uintptr_t *out_eax, uintptr_t 
     ((struct o_1003b640_0 *)param_1)->f_10 = 0u;
     ((struct o_1003b640_0 *)param_1)->f_2c = 0u;
     ((struct o_1003b640_0 *)param_1)->f_30 = 0u;
-    ActorHandle_SetFields((struct o_10081530_0 *)(param_1 + 0x14u), g_10351d00, g_10351d04);
+    ActorHandle_SetFields((struct o_10067a30_1 *)(param_1 + 0x14u), g_10351d00, g_10351d04);
     *out_edx = g_10351d04;
     t1 = g_10351d04;
-    ActorHandle_SetFields((struct o_10081530_0 *)(param_1 + 0x20u), g_10351d00, t1);
+    ActorHandle_SetFields((struct o_10067a30_1 *)(param_1 + 0x20u), g_10351d00, t1);
     t2 = (*out_edx);
     edx = t2;
     ((struct o_1003b640_0 *)param_1)->f_34 = 0u;

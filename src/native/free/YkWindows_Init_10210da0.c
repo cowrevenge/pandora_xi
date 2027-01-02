@@ -21,7 +21,7 @@ void YkWindows_Init(struct o_10210da0_0 *param_1, struct o_1000f790_1 *param_2, 
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

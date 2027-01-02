@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor_fn_10074380_10074380.h"
 
-uint32_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct o_10074380_1 *self, uintptr_t in_eax, struct o_10074380_1 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct o_10074380_1 *self, uintptr_t in_eax, struct o_10074380_1 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
@@ -70,12 +70,12 @@ E_1007438f:;
         goto L_100743bf;
     }
 E_1007439e:;
-    if (((struct o_10074380_v20 *)eax)->f_20 & self->f_10 != edx)
+    if (((struct o_10057fb0_v31065 *)eax)->f_20 & self->f_10 != edx)
     {
-        eax = ((struct o_10074380_v20 *)eax)->f_20 & self->f_10;
+        eax = ((struct o_10057fb0_v31065 *)eax)->f_20 & self->f_10;
         goto L_100743bf;
     }
-    eax = ((struct o_10074380_v20 *)eax)->f_20 & self->f_10;
+    eax = ((struct o_10057fb0_v31065 *)eax)->f_20 & self->f_10;
 E_100743aa:;
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
@@ -99,4 +99,4 @@ E_100743bf:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_10074380(a0, a1, a2, a3, a4, a5, a6, a7) XiSkeletonActor_fn_10074380(((a0) == 0x10074388u ? 1u : (a0) == 0x1007438fu ? 2u : (a0) == 0x1007439eu ? 3u : (a0) == 0x100743aau ? 4u : (a0) == 0x100743aeu ? 5u : (a0) == 0x100743bbu ? 6u : (a0) == 0x100743bfu ? 7u : 0u), (struct o_10074380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10074380_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define XiSkeletonActor_fn_10074380(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)XiSkeletonActor_fn_10074380(((a0) == 0x10074388u ? 1u : (a0) == 0x1007438fu ? 2u : (a0) == 0x1007439eu ? 3u : (a0) == 0x100743aau ? 4u : (a0) == 0x100743aeu ? 5u : (a0) == 0x100743bbu ? 6u : (a0) == 0x100743bfu ? 7u : 0u), (struct o_10074380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10074380_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

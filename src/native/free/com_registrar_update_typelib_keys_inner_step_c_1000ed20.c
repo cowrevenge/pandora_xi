@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "com_registrar_update_typelib_keys_inner_step_c_1000ed20.h"
 
-void com_registrar_update_typelib_keys_inner_step_c(struct o_100013c0_t3 *self, uint32_t hKey, uintptr_t lpSubKey, uint32_t samDesired, uintptr_t ecx, uintptr_t *out_ecx)
+void com_registrar_update_typelib_keys_inner_step_c(struct o_100013c0_t3 *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -34,4 +34,4 @@ void com_registrar_update_typelib_keys_inner_step_c(struct o_100013c0_t3 *self, 
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define com_registrar_update_typelib_keys_inner_step_c(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) com_registrar_update_typelib_keys_inner_step_c((struct o_100013c0_t3 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))
+#define com_registrar_update_typelib_keys_inner_step_c(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) com_registrar_update_typelib_keys_inner_step_c((struct o_100013c0_t3 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

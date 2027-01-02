@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvGroupSolicitNo_100ea6d0.h"
 
-uint32_t RecvGroupSolicitNo(struct o_1005e2b0_0 *arg3, uintptr_t *out_edx)
+uint32_t RecvGroupSolicitNo(struct o_10005a40_v6148 *arg3, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t t1;
@@ -54,4 +54,4 @@ L_100ea72d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvGroupSolicitNo(a0, a1) RecvGroupSolicitNo((struct o_1005e2b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define RecvGroupSolicitNo(a0, a1) RecvGroupSolicitNo((struct o_10005a40_v6148 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

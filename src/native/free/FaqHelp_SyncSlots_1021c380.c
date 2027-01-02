@@ -2,81 +2,36 @@
 #define XI_TYPED
 #include "FaqHelp_SyncSlots_1021c380.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "FaqHelp_CopyRecordCtor_1021bc30.h"
+#include "KmItem_fn_1021c210_1021c210.h"
+#include "KmItem_fn_1021c2e0_1021c2e0.h"
+#include "KmItem_fn_1021c350_1021c350.h"
+#include "NetCellFont_FindOrRemove_100ebf80.h"
 #include "NetCellFont_RemoveRecord_100ec060.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: NetCellFont_FindOrRemove */
-#ifdef XI_JUDGE32
-#include "NetCellFont_FindOrRemove_100ebf80.h"
-#define NetCellFont_FindOrRemove(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(NetCellFont_FindOrRemove)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t NetCellFont_FindOrRemove(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: KmItem_fn_1021c210 */
-#ifdef XI_JUDGE32
-#include "KmItem_fn_1021c210_1021c210.h"
-#ifdef XI_STACK
-#define KmItem_fn_1021c210(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(KmItem_fn_1021c210)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define KmItem_fn_1021c210(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(KmItem_fn_1021c210)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t KmItem_fn_1021c210(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define KmItem_fn_1021c210(sp, ...) (KmItem_fn_1021c210)(__VA_ARGS__)
-#endif
-/* not converted yet: KmItem_fn_1021c2e0 */
-#ifdef XI_JUDGE32
-#include "KmItem_fn_1021c2e0_1021c2e0.h"
-#ifdef XI_STACK
-#define KmItem_fn_1021c2e0(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(KmItem_fn_1021c2e0)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define KmItem_fn_1021c2e0(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(KmItem_fn_1021c2e0)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t KmItem_fn_1021c2e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define KmItem_fn_1021c2e0(sp, ...) (KmItem_fn_1021c2e0)(__VA_ARGS__)
-#endif
-/* not converted yet: KmItem_fn_1021c350 */
-#ifdef XI_JUDGE32
-#include "KmItem_fn_1021c350_1021c350.h"
-#ifdef XI_STACK
-#define KmItem_fn_1021c350(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(KmItem_fn_1021c350)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define KmItem_fn_1021c350(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(KmItem_fn_1021c350)((struct KmItem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t KmItem_fn_1021c350(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define KmItem_fn_1021c350(sp, ...) (KmItem_fn_1021c350)(__VA_ARGS__)
-#endif
 uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, struct o_1021c380_1 *machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_24;
-    uintptr_t l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -138,12 +93,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -160,12 +115,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -182,12 +137,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -204,12 +159,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -226,12 +181,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -248,12 +203,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -270,12 +225,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -292,12 +247,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -314,12 +269,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -336,12 +291,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -358,12 +313,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -380,12 +335,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -402,12 +357,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -424,12 +379,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -445,12 +400,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             ebp = machine_ebp;
             esi = machine_esi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -466,12 +421,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             ebp = machine_ebp;
             esi = machine_esi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -488,12 +443,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -510,12 +465,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -532,12 +487,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -554,12 +509,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -576,12 +531,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -598,12 +553,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -620,12 +575,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -642,12 +597,12 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             esi = machine_esi;
             self = machine_edi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
@@ -663,9 +618,9 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
             in_ebp = machine_ebp;
             in_esi = machine_esi;
             loc_24 = l_24.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             in_edi = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_edi = l_10.f_0;
@@ -682,16 +637,16 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
     {
         ecx = g_104dfd98;
     E_1021c39b:;
-        edx = (uintptr_t)(&self->a_74[3]);
+        edx = (uintptr_t)(&self->p_80);
         ebx = (uintptr_t)(&self->a_1224[0]);
-        loc_c = (uint32_t)l_c & 0xffffff00u;
-        loc_8 = (uintptr_t)(&self->a_74[3]);
+        loc_c = (uint32_t)l_c.f_0 & 0xffffff00u;
+        loc_8 = (uintptr_t)(&self->p_80);
     L_1021c3b3:;
     E_1021c3b3:;
         *out_eax = self->f_0;
         *out_edx = edx;
         t1 = self->f_0;
-        t2 = ((uint32_t)CTkInspect_fn_100eb490(t1, loc_c, out_edx));
+        t2 = (uint32_t)CTkInspect_fn_100eb490(t1, loc_c, out_edx);
         t3 = (*out_edx);
         if (t2 == 0u)
         {
@@ -735,7 +690,7 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
                 *out_eax = eax;
                 {
                     l_24.f_0 = 0u;
-                    t21 = ((uint32_t)KmItem_fn_1021c350(-40, (uintptr_t)self, ebp, (*out_edx), out_edx));
+                    t21 = KmItem_fn_1021c350((struct x_KmItem *)self, ebp, (*out_edx), out_edx);
                 }
                 t22 = (*out_ecx);
                 eax = t21;
@@ -820,13 +775,13 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
                     E_1021c413:;
                         *out_eax = eax;
                         *out_edx = edx;
-                        t12 = FaqHelp_CopyRecordCtor((struct o_10004e90_0 *)eax, (struct o_10067bf0_v13 *)((struct o_10001e70_v187 *)esi), 0u, out_edx);
+                        t12 = FaqHelp_CopyRecordCtor((struct o_10004e90_0 *)eax, (struct o_10067bf0_v13 *)((struct o_10001520_v178 *)esi), 0u, out_edx);
                         t13 = (*out_edx);
                         eax = t12;
                         edx = t13;
                     }
                 E_1021c41f:;
-                    ((struct o_10010020_4 *)ebx)->f_0 = eax;
+                    ((struct o_10005a40_v6732 *)ebx)->f_0 = eax;
                 }
             E_1021c421:;
                 *out_ebp = ebp;
@@ -849,7 +804,7 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
                 loc_24 = ecx;
             E_1021c443:;
                 *out_eax = eax;
-                t17 = ((uint32_t)KmItem_fn_1021c210(-40, (uintptr_t)self, (uintptr_t)((struct o_10004f10_18 *)loc_24), (*out_edx), (*out_esi), loc_20, out_edx));
+                t17 = (XI_AT(-40) KmItem_fn_1021c210((uintptr_t)self, (uint16_t *)((struct o_10004f10_18 *)loc_24), (*out_edx), (*out_esi), loc_20, out_edx));
                 t18 = (*out_ecx);
                 eax = t17;
                 ecx = t18;
@@ -861,7 +816,7 @@ uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, struct o_1021c380_1 *self, uintpt
                 loc_24 = ecx;
             E_1021c43c:;
                 *out_eax = eax;
-                t15 = ((uint32_t)KmItem_fn_1021c2e0(-40, (uintptr_t)self, (uintptr_t)((struct o_10004f10_18 *)loc_24), loc_20, (*out_edx), out_ecx, out_edx));
+                t15 = (XI_AT(-40) KmItem_fn_1021c2e0((struct o_1021c210_0 *)self, (uint16_t *)((struct o_10004f10_18 *)loc_24), loc_20, (*out_edx), out_ecx, out_edx));
                 t16 = (*out_ecx);
                 eax = t15;
                 ecx = t16;
@@ -892,11 +847,6 @@ E_1021c4ae:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef CTkInspect_fn_100eb490
-#undef NetCellFont_FindOrRemove
-#undef KmItem_fn_1021c210
-#undef KmItem_fn_1021c2e0
-#undef KmItem_fn_1021c350
 #undef l_10
 #undef l_14
 #undef l_18

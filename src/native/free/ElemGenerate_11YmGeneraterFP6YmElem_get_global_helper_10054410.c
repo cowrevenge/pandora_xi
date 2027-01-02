@@ -4,7 +4,7 @@
 
 void ElemGenerate_11YmGeneraterFP6YmElem_get_global_helper(uintptr_t *out_eax)
 {
-    *out_eax = g_10353710;
+    *out_eax = *(uint32_t *)&g_10353710;
     return;
 }
 

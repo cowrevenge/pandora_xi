@@ -21,29 +21,29 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10078260_15 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_10007ef0_v99 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
     struct o_100013c0_t3 l_60;
-    struct o_10010020_4 l_5c;
+    struct o_10005a40_v6732 l_5c;
     struct o_100013c0_t3 l_58;
-    struct o_10010020_4 l_54;
-    uintptr_t l_50;
-    uintptr_t l_4c;
-    struct o_10010020_4 l_48;
+    struct o_10005a40_v6732 l_54;
+    struct o_10005a40_v6146 l_50;
+    struct o_10005a40_v6146 l_4c;
+    struct o_10005a40_v6732 l_48;
     uintptr_t l_44;
-    struct o_10078260_15 l_40;
+    struct o_10007ef0_v99 l_40;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -62,7 +62,7 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10001e70_v187 *t8;
+    struct o_10001520_v178 *t8;
     uintptr_t t9;
     l_48.f_0 = in_esi;
     g_10488208 = (uint8_t)1u;
@@ -70,7 +70,7 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
     {
         eax = g_10480af0.a_0[self->f_2_2];
         loc_44 = (((((uint32_t)l_44 & 0xffffff00u) | 0x96u) & 0xffff00ffu) | 0x200u) & 0xff00ffffu;
-        if (((struct o_10077cf0_v12 *)eax)->f_210 == 0u)
+        if (((struct o_10077950_v12 *)eax)->f_210 == 0u)
         {
             eax = eax + 0x7cu;
         }
@@ -78,8 +78,8 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
         {
             eax = eax + 0x214u;
         }
-        l_4c = eax;
-        l_50 = (uintptr_t)(&g_1035bb48);
+        l_4c.f_0 = eax;
+        l_50.f_0 = (uintptr_t)(&g_1035bb48);
         l_54.f_0 = (uintptr_t)(&l_40);
         ecx = (uintptr_t)self;
         edx = (uintptr_t)(&l_40);
@@ -88,8 +88,8 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
     else
     {
         loc_44 = (((((uint32_t)l_44 & 0xffffff00u) | 0x96u) & 0xffff00ffu) | 0x200u) & 0xff00ffffu;
-        l_4c = (uintptr_t)(&g_1035d2bc);
-        l_50 = (uintptr_t)(&g_1035bb48);
+        l_4c.f_0 = (uintptr_t)(&g_1035d2bc);
+        l_50.f_0 = (uintptr_t)(&g_1035bb48);
         l_54.f_0 = (uintptr_t)(&l_40);
         ecx = (uintptr_t)(&l_40);
         edx = in_edx;
@@ -97,7 +97,7 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
     }
     *out_ecx = ecx;
     {
-        l_4c = loc_4c;
+        l_4c.f_0 = loc_4c;
         l_48.f_0 = in_esi;
         l_44 = loc_44;
         pnx_callee_eax = (*out_eax);
@@ -119,7 +119,7 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
         eax = g_10480af0.a_0[(uint16_t)t4];
         ecx = t4;
         edx = (uint16_t)t4;
-        if (((struct o_10077cf0_v12 *)eax)->f_210 == 0u)
+        if (((struct o_10077950_v12 *)eax)->f_210 == 0u)
         {
             eax = eax + 0x7cu;
         }
@@ -128,8 +128,8 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
             eax = eax + 0x214u;
         }
     }
-    l_4c = eax;
-    l_50 = ecx;
+    l_4c.f_0 = eax;
+    l_50.f_0 = ecx;
     l_54.f_0 = 1u;
     l_58.f_0 = 0u;
     l_5c.f_0 = (uintptr_t)(&l_44);
@@ -146,13 +146,13 @@ void XiEvent_CodeMessageFromTarget(struct o_100b2100_0 *self, uintptr_t in_ebp, 
     t7 = (*out_edx);
     l_64.f_0 = t5;
     l_68.f_0 = 1u;
-    t8 = ((struct o_10001e70_v187 *)(XI_AT(-108) battle_message_dispatch_by_kind(1u, t5, t7, &pnx_callee_eax, out_edx)));
+    t8 = ((struct o_10001520_v178 *)(XI_AT(-108) battle_message_dispatch_by_kind(1u, t5, t7, &pnx_callee_eax, out_edx)));
     t9 = (*out_edx);
     l_64.f_0 = (uintptr_t)t8;
     l_68.f_0 = (uintptr_t)(&l_40);
     {
         l_54.f_0 = 1u;
-        t10 = (XI_AT(-108) EventMessDecodePutMoute((void *)(&l_40), (struct o_100ad5e0_1 *)(&l_44), 0u, l_50, l_4c, &l_40, t8, 0u, (uintptr_t)t8, t9, (uintptr_t)t8, out_ecx, out_edx));
+        t10 = (XI_AT(-108) EventMessDecodePutMoute((void *)(&l_40), (struct o_100ad5e0_1 *)(&l_44), 0u, l_50.f_0, l_4c.f_0, &l_40, t8, 0u, (uintptr_t)t8, t9, (uintptr_t)t8, out_ecx, out_edx));
     }
     self->f_260->f_164 = (uint16_t)self->f_2_2;
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 3u));

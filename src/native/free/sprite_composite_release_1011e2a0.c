@@ -10,7 +10,7 @@ uintptr_t sprite_composite_release(struct o_1011e2a0_0 *self, uintptr_t in_eax, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_10062e80_v20 *ecx;
+    struct o_100575a0_v1371 *ecx;
     uintptr_t edx;
     uint32_t esi;
     uintptr_t t1;

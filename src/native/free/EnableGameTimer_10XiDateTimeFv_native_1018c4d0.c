@@ -11,16 +11,16 @@ void EnableGameTimer_10XiDateTimeFv_native(void)
     uintptr_t reg_edx = 0u;
     uint32_t in_eax = 0u;
     uint32_t self = 0u;
-    uint32_t in_edx = 0u;
+    uintptr_t in_edx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     g_10377c6c = (uint8_t)1u;
     reg_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)c_1018c2b0, 0x7u, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)((uint32_t)reg_edx), 0u);
-    t2 = (uint32_t)reg_edx;
+    t1 = XI_CALL_AT(0, (uintptr_t)c_1018c2b0, 0x7u, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)reg_edx, 0u);
+    t2 = reg_edx;
     eax = t1;
     edx = t2;
     if (g_1065cb04 == 0)

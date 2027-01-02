@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzObject_GetTargetableElemPos_10028170.h"
 
-uintptr_t KzObject_GetTargetableElemPos(struct o_10028170_0 *self, struct o_10026ef0_0 *arg1, struct o_10026ef0_0 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t KzObject_GetTargetableElemPos(struct o_10027e90_1 *self, struct o_10026ef0_0 *arg1, struct o_10026ef0_0 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ uintptr_t KzObject_GetTargetableElemPos(struct o_10028170_0 *self, struct o_1002
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_GetTargetableElemPos(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KzObject_GetTargetableElemPos((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (a3), (a4), (a5)))
+#define KzObject_GetTargetableElemPos(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KzObject_GetTargetableElemPos((struct o_10027e90_1 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (a3), (a4), (a5)))

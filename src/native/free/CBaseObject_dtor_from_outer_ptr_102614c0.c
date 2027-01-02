@@ -3,7 +3,7 @@
 #include "CBaseObject_dtor_from_outer_ptr_102614c0.h"
 #include "CBaseObject_dtor_10265980.h"
 
-uint32_t CBaseObject_dtor_from_outer_ptr(struct o_101a2660_0 *self, uintptr_t in_edx)
+uint32_t CBaseObject_dtor_from_outer_ptr(struct o_10043f00_0 *self, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t reg_ecx = (uintptr_t)self;
@@ -19,4 +19,4 @@ L_102614cc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseObject_dtor_from_outer_ptr(a0, a1, a2) (XI_SP(a1) CBaseObject_dtor_from_outer_ptr((struct o_101a2660_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
+#define CBaseObject_dtor_from_outer_ptr(a0, a1, a2) (XI_SP(a1) CBaseObject_dtor_from_outer_ptr((struct o_10043f00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))

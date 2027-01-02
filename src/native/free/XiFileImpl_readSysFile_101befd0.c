@@ -5,21 +5,21 @@
 #include "TextInputFiles_FormatPathByKind_101c3e90.h"
 #include "XiFileImpl__getSysFileName_101c3de0.h"
 
-uint32_t XiFileImpl_readSysFile(struct o_101bedd0_0 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
+uint32_t XiFileImpl_readSysFile(struct o_101bedd0_0 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_238 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-568)))
-#define l_234 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-564)))
-#define l_230 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-560)))
+#define l_238 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-568)))
+#define l_234 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-564)))
+#define l_230 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-560)))
 #define l_22c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-556)))
 #define l_228 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-552)))
 #define l_224 (*(struct o_101beca0_0 *)(uintptr_t)(xi_my + (-548)))
 #define l_100 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_238;
-    struct o_10010020_4 l_234;
-    struct o_10010020_4 l_230;
+    struct o_10005a40_v6732 l_238;
+    struct o_100013c0_t3 l_234;
+    struct o_10005a40_v6732 l_230;
     struct o_100013c0_t3 l_22c;
     struct o_100013c0_t3 l_228;
     struct o_101beca0_0 l_224;
@@ -46,8 +46,8 @@ uint32_t XiFileImpl_readSysFile(struct o_101bedd0_0 *self, uintptr_t arg4, uintp
     l_228.f_0 = in_esi;
     l_22c.f_0 = in_edi;
     l_224.a_0[0].f_0 = (uintptr_t)c_10337200;
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_4)->f_0 = 0u;
-    edi = (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8));
+    ((struct o_100013c0_t3 *)&l_224.a_0[0].f_4)->f_0 = 0u;
+    edi = (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8));
     eax = 0u;
     ecx = 0x40u;
     while (ecx)
@@ -57,16 +57,16 @@ uint32_t XiFileImpl_readSysFile(struct o_101bedd0_0 *self, uintptr_t arg4, uintp
         ecx--;
     }
     l_230.f_0 = (uintptr_t)(&l_100);
-    l_234.f_0 = arg1;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[0])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[1])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[2])->f_0 = 0u;
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_114)->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[0])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[1])->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_118[2])->f_0 = 0u;
+    l_234.f_0 = (uint32_t)arg1;
+    *(&l_224.a_0[0].f_108) = 0u;
+    *(&l_224.a_0[0].f_10c) = 0u;
+    *(&l_224.a_0[0].f_110) = 0u;
+    *(&l_224.a_0[0].f_114) = 0u;
+    *(&l_224.a_0[0].f_118) = 0u;
+    *(&l_224.a_0[0].f_11c) = 0u;
+    *(&l_224.a_0[0].f_120) = 0u;
     *out_edx = 0u;
-    t1 = ((XI_AT(-568) XiFileImpl__getSysFileName((uintptr_t)self, arg1, (uintptr_t)(&l_100), reg_ebp, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-568) XiFileImpl__getSysFileName((uintptr_t)self, arg1, (uintptr_t)(&l_100), (uint32_t)reg_ebp, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
     if (((int32_t)t1) >= 0)
     {
@@ -79,14 +79,14 @@ uint32_t XiFileImpl_readSysFile(struct o_101bedd0_0 *self, uintptr_t arg4, uintp
 L_101bf04f:;
     l_230.f_0 = (uintptr_t)(&l_100);
     l_234.f_0 = 0x100u;
-    l_238.f_0 = (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8));
-    ((struct o_100013c0_t3 *)&l_224.a_0[0].p_4)->f_0 = 1u;
-    (XI_AT(-572) TextInputFiles_FormatPathByKind(0u, (uintptr_t)self, (uintptr_t)(((struct o_10001e70_v187 *)&l_224.a_0[0].p_8)), 0x100u, &l_100, in_af, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[0])->f_0 = arg4;
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[1])->f_0 = arg2;
+    l_238.f_0 = (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8));
+    ((struct o_100013c0_t3 *)&l_224.a_0[0].f_4)->f_0 = 1u;
+    (XI_AT(-572) TextInputFiles_FormatPathByKind(0u, (uintptr_t)self, (uintptr_t)(((struct o_10001520_v178 *)&l_224.a_0[0].p_8)), 0x100u, &l_100, in_af, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_edi, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *(&l_224.a_0[0].f_108) = arg4;
+    *(&l_224.a_0[0].f_10c) = arg2;
     l_230.f_0 = (uintptr_t)(&l_224);
-    ((struct o_10002780_0 *)&l_224.a_0[0].a_108[2])->f_0 = arg3;
-    t3 = (XI_AT(-564) FsFileThreadManager_FsFileThreadManager_addFileEvent(self->f_1f0, (struct x_FsFepPalette *)(&l_224), (*out_edx), out_edx));
+    *(&l_224.a_0[0].f_110) = arg3;
+    t3 = (XI_AT(-564) FsFileThreadManager_FsFileThreadManager_addFileEvent((struct o_1019f8b0_0 *)self->f_1f0, (struct x_FsFepPalette *)(&l_224), (*out_edx), out_edx));
     t4 = ((((int32_t)t3) >= 0) * 2u) - 1u;
     *out_edx = t4;
     return t4;
@@ -101,4 +101,4 @@ L_101bf04f:;
 #undef l_238
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileImpl_readSysFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a16) XiFileImpl_readSysFile((struct o_101bedd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (uintptr_t *)(uintptr_t)(a17)))
+#define XiFileImpl_readSysFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a16) XiFileImpl_readSysFile((struct o_101bedd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a17)))

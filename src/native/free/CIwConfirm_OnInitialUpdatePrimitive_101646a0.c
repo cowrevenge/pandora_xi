@@ -1,35 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101646a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101646a0 */
+#define XI_TYPED
 #include "CIwConfirm_OnInitialUpdatePrimitive_101646a0.h"
 #include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-uint32_t CIwConfirm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CIwConfirm_OnInitialUpdatePrimitive(struct o_101646a0_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (93), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (133), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (134), (uint8_t)(0u));
-    t1 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t1) + (132), (uint8_t)(0u));
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    ((struct o_10164350_t3 *)self->f_8)->f_5d = (uint8_t)0u;
+    ((struct o_10164350_t3 *)self->f_8)->f_85 = (uint8_t)0u;
+    ((struct o_10164350_t3 *)self->f_8)->f_86 = (uint8_t)0u;
+    t1 = self->f_8;
+    ((struct o_10164350_t3 *)t1)->f_84 = (uint8_t)0u;
     *out_eax = in_eax & 0xffffff00u;
     *out_edx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkMenuCtrlData_CenteringWindow(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u, (pnx_sp0_src - 0x8u));
+    t2 = (uint32_t)(XI_AT(-8) CTkMenuCtrlData_CenteringWindow((struct o_1011acc0_0 *)self->f_8, 0u, 0u));
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, 0u, (*out_edx), 0u, (pnx_sp0_src - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 0x10u, 3u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwConfirm_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CIwConfirm_OnInitialUpdatePrimitive((struct o_101646a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

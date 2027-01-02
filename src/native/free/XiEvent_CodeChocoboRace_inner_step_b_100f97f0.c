@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "XiEvent_CodeChocoboRace_inner_step_b_100f97f0.h"
 
-void XiEvent_CodeChocoboRace_inner_step_b(struct o_100f97f0_0 *param_1, uintptr_t *out_eax)
+void XiEvent_CodeChocoboRace_inner_step_b(uint32_t param_1, uintptr_t *out_eax)
 {
     uintptr_t eax;
-    if (param_1 != 0)
+    if (param_1 != 0u)
     {
-        eax = (uintptr_t)param_1;
+        eax = param_1;
         goto L_100f9801;
     }
     if (g_104dfd98 == 0)
@@ -32,4 +32,4 @@ L_100f9811:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeChocoboRace_inner_step_b(a0, a1) XiEvent_CodeChocoboRace_inner_step_b((struct o_100f97f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiEvent_CodeChocoboRace_inner_step_b(a0, a1) XiEvent_CodeChocoboRace_inner_step_b((a0), (uintptr_t *)(uintptr_t)(a1))

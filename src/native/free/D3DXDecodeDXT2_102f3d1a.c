@@ -4,7 +4,7 @@
 #include "D3DXDecodeDXT3_102f35dd.h"
 #include "DecodePremult_102f21fb.h"
 
-uintptr_t D3DXDecodeDXT2(struct o_1027ba20_20 *arg1, struct o_101de860_10 *arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t D3DXDecodeDXT2(struct o_1027ba20_20 *arg1, struct o_1010beb0_21 *arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,7 +32,7 @@ uintptr_t D3DXDecodeDXT2(struct o_1027ba20_20 *arg1, struct o_101de860_10 *arg2,
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        t3 = DecodePremult((struct x_KzFQuat *)arg1, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u);
+        t3 = DecodePremult((struct o_10003710_v59 *)arg1, eax, 0u, pnx_callee_st, &pnx_callee_top, 0u);
         t4 = (uint32_t)(*out_edx);
         if (((int32_t)t3) < 0)
         {
@@ -51,4 +51,4 @@ uintptr_t D3DXDecodeDXT2(struct o_1027ba20_20 *arg1, struct o_101de860_10 *arg2,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXDecodeDXT2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DXDecodeDXT2((struct o_1027ba20_20 *)(uintptr_t)(a0), (struct o_101de860_10 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define D3DXDecodeDXT2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DXDecodeDXT2((struct o_1027ba20_20 *)(uintptr_t)(a0), (struct o_1010beb0_21 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

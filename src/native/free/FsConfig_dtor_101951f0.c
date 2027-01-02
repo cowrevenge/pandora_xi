@@ -63,7 +63,7 @@ E_101951f0:;
 E_1019520d:;
     *out_esi = in_esi;
     *out_edx = edx;
-    FsConfig_FsConfig_reset_member_for_dtor((struct o_10002780_0 *)(&self->f_c));
+    FsConfig_FsConfig_reset_member_for_dtor((uintptr_t *)(&self->p_c));
     return;
     return;
 }

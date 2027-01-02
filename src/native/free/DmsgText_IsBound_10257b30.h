@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t DmsgText_IsBound(struct o_10028cd0_v170 *self, uintptr_t eax, uintptr_t ecx);
+uint32_t DmsgText_IsBound(struct o_10005a40_v6916 *self, uintptr_t eax, uintptr_t ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_IsBound(a0, a1, a2) DmsgText_IsBound((struct o_10028cd0_v170 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define DmsgText_IsBound(a0, a1, a2) DmsgText_IsBound((struct o_10005a40_v6916 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
 #endif

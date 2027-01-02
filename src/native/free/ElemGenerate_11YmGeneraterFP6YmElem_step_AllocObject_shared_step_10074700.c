@@ -15,7 +15,7 @@ uintptr_t ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(uintp
     reg_eax = self;
     *out_edx = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     t1 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
-    t2 = XI_CALL((uintptr_t)((struct o_1003b980_v6 *)t1)->f_a4, 0x12u, (uintptr_t)0u, (uintptr_t)g_1047cf7c, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = XI_CALL((uintptr_t)((struct o_100364e0_v203 *)t1)->f_a4, 0x12u, (uintptr_t)0u, (uintptr_t)g_1047cf7c, (uintptr_t)0u, 1u, (uintptr_t)self);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

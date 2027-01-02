@@ -1,27 +1,16 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e6b80 */
 #define XI_TYPED
 #include "ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString_101e6b80.h"
-
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
 #include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
-struct o_100c2d00_1 *ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(uintptr_t arg1)
+
+struct o_10005a40_v6162 *ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(uintptr_t arg1)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_n18497 *)(uintptr_t)(xi_my + (-68)))
+#define l_44 (*(struct o_n22446 *)(uintptr_t)(xi_my + (-68)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
@@ -40,7 +29,7 @@ struct o_100c2d00_1 *ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(u
     struct o_100013c0_t3 l_50;
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
-    struct o_n18497 l_44;
+    struct o_n22446 l_44;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
@@ -69,7 +58,7 @@ struct o_100c2d00_1 *ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(u
     l_50.f_0 = 0u;
     l_48.f_0 = 2u;
     l_44.a_0[0].f_0 = 0u;
-    ((struct o_n18496 *)&l_44.a_0[0].p_4)->a_0[0].f_0 = 3u;
+    ((struct o_n22445 *)&l_44.a_0[0].p_4)->a_0[0].f_0 = 3u;
     ((struct o_100013c0_t3 *)&l_44.p_8)->f_0 = 1u;
     l_34.f_0 = 2u;
     l_30.f_0 = 5u;
@@ -83,7 +72,7 @@ struct o_100c2d00_1 *ConquestPointsMenuSubC_OnDrawPrimitive_step_SetHelpString(u
     l_4.f_0 = 0xffffffffu;
     {
         reg_ecx = g_105781f8;
-        ((uint32_t)CTkHelp_SetHelpString(-84, reg_eax, 0u, 2u, &reg_ecx, &reg_edx));
+        (XI_AT(-84) CTkHelp_SetHelpString(reg_eax, 0u, 2u, &reg_ecx, &reg_edx));
     }
     if (arg1 == 2u)
     {
@@ -97,9 +86,9 @@ L_101e6c26:;
     {
         goto L_101e6c4c;
     }
-    if (((struct o_n18496 *)&l_44.a_0[0].p_4)->a_0[(int32_t)eax].f_0 != arg1)
+    if (((struct o_n22445 *)&l_44.a_0[0].p_4)->a_0[(int32_t)eax].f_0 != arg1)
     {
-        ecx = ((struct o_n18496 *)&l_44.a_0[0].p_4)->a_0[(int32_t)eax].f_0;
+        ecx = ((struct o_n22445 *)&l_44.a_0[0].p_4)->a_0[(int32_t)eax].f_0;
         eax = eax + 1u;
         goto L_101e6c26;
     }
@@ -119,7 +108,6 @@ L_101e6c4c:;
     return 0;
 }
 
-#undef CTkHelp_SetHelpString
 #undef l_10
 #undef l_14
 #undef l_18

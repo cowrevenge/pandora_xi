@@ -4,7 +4,7 @@
 
 void XiEvent_CodeDeliveryBox_touch_globals_helper(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10014cf0_v5 *)g_104568fc)->f_38;
+    *out_eax = ((struct o_10001520_v99 *)g_104568fc)->f_38;
     return;
 }
 

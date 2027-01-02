@@ -1,20 +1,21 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017a5e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "VCalibrate2_es_anmo_inner_step_d_1017a5e0.h"
 
-uintptr_t VCalibrate2_es_anmo_inner_step_d(struct o_1017a5e0_0 *self, uint32_t arg1)
+struct o_1017a5e0_v14 *VCalibrate2_es_anmo_inner_step_d(struct o_1017a5e0_0 *self, uintptr_t arg1)
 {
     uintptr_t eax;
     uintptr_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
-    ebx = (uintptr_t)(&self->a_60[0]);
-    esi = (uintptr_t)(&self->a_60[0].p_24);
+    ebx = (uintptr_t)(&self->a_14[4].f_c_4);
+    esi = (uintptr_t)(&self->a_14[7]);
     edi = 0u;
 L_1017a5f2:;
-    if (((struct o_1017a5e0_v0 *)ebx)->f_0 == 0u)
+    if ((*(uintptr_t *)((unsigned char *)((struct o_10177d00_t3 *)ebx))) == 0)
     {
         goto L_1017a614;
     }
@@ -39,16 +40,16 @@ L_1017a602:;
 L_1017a614:;
     if (((int32_t)(edi + 1u)) < 2)
     {
-        ebx = (uintptr_t)((((struct o_1017a5e0_v0 *)ebx) + (1)));
+        ebx = (uintptr_t)(((unsigned char *)((struct o_10177d00_t3 *)ebx) + XI_BY(0x78, 0xf0)));
         esi = (uintptr_t)((((struct o_1017a5e0_v1 *)esi) + (1)));
         edi = edi + 1u;
         goto L_1017a5f2;
     }
     eax = 0u;
 L_1017a622:;
-    return eax;
-    return eax;
+    return ((struct o_1017a5e0_v14 *)eax);
+    return ((struct o_1017a5e0_v14 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_inner_step_d(a0, a1) ((uint32_t)(uintptr_t)VCalibrate2_es_anmo_inner_step_d((struct o_1017a5e0_0 *)(uintptr_t)(a0), (a1)))
+#define VCalibrate2_es_anmo_inner_step_d(a0, a1) ((uint32_t)(uintptr_t)VCalibrate2_es_anmo_inner_step_d((struct o_1017a5e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

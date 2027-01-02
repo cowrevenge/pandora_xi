@@ -1,12 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10106de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10106de0 */
+#define XI_TYPED
 #include "gcStepRecvReply_inner_step_10106de0.h"
 
-uint32_t gcStepRecvReply_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx)
+uintptr_t gcStepRecvReply_inner_step(uintptr_t arg1, uintptr_t arg2, struct o_10106de0_2 *arg3, uintptr_t in_edx)
 {
-    uint32_t reg_eax = 0u;
-    uint32_t eax;
-    uint32_t edx;
+    uintptr_t reg_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -20,52 +20,66 @@ uint32_t gcStepRecvReply_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3,
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    if (xi_ld16(XI_PTR(unsigned char *, arg3)) != 0u)
+    if (arg3->f_0 != 0u)
     {
         eax = arg1;
         edx = in_edx;
     }
     else
     {
-        xi_st16(XI_PTR(unsigned char *, arg3 + 2u), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1))));
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1 + 2u));
-        xi_st32(XI_PTR(unsigned char *, arg3 + 4u), (uint32_t)(t1));
-        t2 = xi_ld16(XI_PTR(unsigned char *, arg1 + 6u));
-        xi_st16(XI_PTR(unsigned char *, arg3 + 8u), (uint16_t)((uint16_t)t2));
+        arg3->f_2 = (uint16_t)((struct o_10106de0_0 *)arg1)->f_0;
+        t1 = ((struct o_10106de0_0 *)arg1)->f_2;
+        arg3->f_4 = t1;
+        t2 = ((struct o_10106de0_0 *)arg1)->f_6;
+        arg3->f_8 = (uint16_t)((uint16_t)t2);
         eax = arg1 + 8u;
         edx = (t1 & 0xffff0000u) | t2;
     }
-    if (eax >= arg2) goto L_10106ea7;
-L_10106e19: ;
-    if (xi_ld16(XI_PTR(unsigned char *, arg3)) >= 0xau) goto L_10106ea7;
-    edx = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3));
-    xi_st32(XI_PTR(unsigned char *, arg3 + (uint16_t)edx * 0x28u + 0xcu), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax))));
-    t3 = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
-    xi_st32(XI_PTR(unsigned char *, arg3 + xi_ld16(XI_PTR(unsigned char *, arg3)) * 0x28u + 0x10u), (uint32_t)(t3));
-    t4 = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
-    t5 = xi_ld16(XI_PTR(unsigned char *, arg3));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t5 * 0x28u + 0x14u), (uint32_t)(t4));
-    t6 = xi_ld32(XI_PTR(unsigned char *, eax + 0xcu));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t5 * 0x28u + 0x18u), (uint32_t)(t6));
-    t7 = xi_ld32(XI_PTR(unsigned char *, eax + 0x10u));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t5 * 0x28u + 0x1cu), (uint32_t)(t7));
-    t8 = xi_ld32(XI_PTR(unsigned char *, eax + 0x14u));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t5 * 0x28u + 0x20u), (uint32_t)(t8));
-    t9 = xi_ld32(XI_PTR(unsigned char *, eax + 0x18u));
-    t10 = xi_ld16(XI_PTR(unsigned char *, arg3));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t10 * 0x28u + 0x24u), (uint32_t)(t9));
-    t11 = xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t10 * 0x28u + 0x28u), (uint32_t)(t11));
-    t12 = xi_ld32(XI_PTR(unsigned char *, eax + 0x20u));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t10 * 0x28u + 0x2cu), (uint32_t)(t12));
-    t13 = xi_ld32(XI_PTR(unsigned char *, eax + 0x24u));
-    xi_st32(XI_PTR(unsigned char *, arg3 + t10 * 0x28u + 0x30u), (uint32_t)(t13));
-    if (eax + 0x28u > arg2) goto L_10106ea7;
-    eax = eax + 0x28u;
-    edx = arg3 + t10 * 0x28u + 0x24u;
-    xi_st16(XI_PTR(unsigned char *, arg3), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg3)) + 1u)));
-    if (eax < arg2) goto L_10106e19;
-L_10106ea7: ;
+    if ((uint32_t)eax >= (uint32_t)arg2)
+    {
+        goto L_10106ea7;
+    }
+L_10106e19:;
+    if (arg3->f_0 >= 0xau)
+    {
+        goto L_10106ea7;
+    }
+    edx = ((uint32_t)edx & 0xffff0000u) | arg3->f_0;
+    arg3->a_c[(uint16_t)((uint32_t)edx)].f_0 = ((struct o_10106de0_v21 *)eax)->f_0;
+    t3 = ((struct o_10106de0_v21 *)eax)->f_4;
+    arg3->a_c[arg3->f_0].f_4 = t3;
+    t4 = ((struct o_10106de0_v21 *)eax)->f_8;
+    t5 = arg3->f_0;
+    arg3->a_c[(int32_t)t5].f_8 = t4;
+    t6 = ((struct o_10106de0_v21 *)eax)->f_c;
+    arg3->a_c[(int32_t)t5].f_c = t6;
+    t7 = ((struct o_10106de0_v21 *)eax)->f_10;
+    arg3->a_c[(int32_t)t5].f_10 = t7;
+    t8 = ((struct o_10106de0_v21 *)eax)->f_14;
+    arg3->a_c[(int32_t)t5].f_14 = t8;
+    t9 = ((struct o_10106de0_v21 *)eax)->f_18;
+    t10 = arg3->f_0;
+    arg3->a_c[(int32_t)t10].f_18 = t9;
+    t11 = ((struct o_10106de0_v21 *)eax)->f_1c;
+    arg3->a_c[(int32_t)t10].f_1c = t11;
+    t12 = ((struct o_10106de0_v21 *)eax)->f_20;
+    arg3->a_c[(int32_t)t10].f_20 = t12;
+    t13 = ((struct o_10106de0_v21 *)eax)->f_24;
+    arg3->a_c[(int32_t)t10].f_24 = t13;
+    if ((uintptr_t)((((struct o_10106de0_v21 *)eax) + (1))) > arg2)
+    {
+        goto L_10106ea7;
+    }
+    eax = (uintptr_t)((((struct o_10106de0_v21 *)eax) + (1)));
+    edx = (uintptr_t)(&arg3->a_c[(int32_t)t10].f_18);
+    arg3->f_0 = (uint16_t)((uint16_t)(arg3->f_0 + 1u));
+    if ((uint32_t)eax < (uint32_t)arg2)
+    {
+        goto L_10106e19;
+    }
+L_10106ea7:;
     return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcStepRecvReply_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)gcStepRecvReply_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10106de0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

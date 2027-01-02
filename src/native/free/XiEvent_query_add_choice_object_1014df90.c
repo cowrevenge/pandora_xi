@@ -11,11 +11,11 @@ uintptr_t XiEvent_query_add_choice_object(struct o_1014df90_0 *self, struct o_10
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
@@ -49,7 +49,7 @@ uintptr_t XiEvent_query_add_choice_object(struct o_1014df90_0 *self, struct o_10
     edx = t2;
     esi = t1;
     *out_edx = edx;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)esi);
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_eax = esi + 4u;
@@ -60,21 +60,21 @@ uintptr_t XiEvent_query_add_choice_object(struct o_1014df90_0 *self, struct o_10
     ((struct o_1014df90_v5 *)esi)->f_104 = (uint16_t)((uint16_t)arg2);
     ((struct o_1014df90_v5 *)esi)->f_107 = (uint8_t)1u;
     *out_edx = t6;
-    t7 = (XI_AT(-24) CTkMenuMng_fn_10126480((struct o_10126480_0 *)(&self->a_0_148[0].a_c[2]), esi, out_edx));
+    t7 = (XI_AT(-24) CTkMenuMng_fn_10126480((struct o_10126480_0 *)(&self->a_0[0].f_14_4), esi, out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     {
         pnx_callee_eax = (*out_eax);
-        t10 = ((XI_AT(-24) Font_MeasureTextAll((struct o_1011d000_0 *)arg1, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t10 = ((XI_AT(-24) Font_MeasureTextAll(arg1, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     }
-    if (((int16_t)self->f_34_2) >= ((int32_t)(t10 + 0x4cu)))
+    if (((int16_t)self->a_0[0].f_34_2) >= ((int32_t)(t10 + 0x4cu)))
     {
         eax = t10 + 0x4cu;
     }
     else
     {
         eax = t10 + 0x4cu;
-        self->f_34_2 = (uint16_t)((uint16_t)((uint32_t)eax));
+        self->a_0[0].f_34_2 = (uint16_t)((uint16_t)((uint32_t)eax));
     }
     return (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)arg2);
 L_1014e00e:;

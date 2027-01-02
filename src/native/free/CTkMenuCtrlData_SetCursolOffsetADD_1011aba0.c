@@ -1,54 +1,75 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011aba0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011aba0 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_SetCursolOffsetADD_1011aba0.h"
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
 
-uint32_t CTkMenuCtrlData_SetCursolOffsetADD(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t CTkMenuCtrlData_SetCursolOffsetADD(struct o_1011ab50_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = in_eax;
-    uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_1011aaf0_v19 **)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_1011aaf0_v19 *l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    struct o_1011aba0_t3 *eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    uintptr_t edx;
+    uintptr_t loc_4;
+    struct o_1011ab50_v4 *t1;
+    uintptr_t t2;
+    struct o_1011aba0_t3 *t3;
+    uintptr_t t4;
+    l_4 = (struct o_1011aaf0_v19 *)self;
+    l_8.f_0 = in_esi;
     *out_edx = in_edx;
-    { pnx_callee_eax = reg_eax; t1 = (CTkMenuMng_fn_10126510(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), pnx_callee_eax); }
-    t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    if (t1 == 0u)
     {
-        loc_4 = t1;
+        pnx_callee_eax = reg_eax;
+        t1 = (CTkMenuMng_fn_10126510((struct o_1000d400_0 *)(&self->a_0[5]), &pnx_callee_eax), ((struct o_1011ab50_v4 *)pnx_callee_eax));
+    }
+    t2 = (*out_edx);
+    l_4 = (struct o_1011aaf0_v19 *)t1;
+    if (t1 == 0)
+    {
+        loc_4 = (uintptr_t)t1;
         goto L_1011abe7;
     }
     edx = t2;
-    loc_4 = t1;
-L_1011abb4: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    t3 = CTkMenuMng_fn_10126550((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx);
+    loc_4 = (uintptr_t)t1;
+L_1011abb4:;
+    l_c.f_0 = (uintptr_t)(&l_4);
+    t3 = ((struct o_1011aba0_t3 *)CTkMenuMng_fn_10126550(&l_4, edx));
     t4 = (*out_edx);
-    if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3)) == 2u)
+    if (((uint32_t)((int16_t)t3->f_0)) == 2u)
     {
         eax = t3;
-        ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3)) - 2u;
+        ecx = ((uint32_t)((int16_t)t3->f_0)) - 2u;
         edx = t4;
         goto L_1011abd5;
     }
     edx = t4;
-    if (xi_ld32(pnx_sp0 + (-4)) != 0u) goto L_1011abb4;
-    *out_esi = xi_ld32(pnx_sp0 + (-8));
+    if (l_4 != 0)
+    {
+        goto L_1011abb4;
+    }
+    *out_esi = l_8.f_0;
     return reg_eax;
-L_1011abd5: ;
-    xi_st16(XI_PTR(unsigned char *, eax + 0x28u), (uint16_t)((uint16_t)arg1));
-    xi_st16(XI_PTR(unsigned char *, eax + 0x2au), (uint16_t)((uint16_t)arg2));
-L_1011abe7: ;
+L_1011abd5:;
+    eax->f_28 = (uint16_t)((uint16_t)arg1);
+    eax->f_2a = (uint16_t)((uint16_t)arg2);
+L_1011abe7:;
     return reg_eax;
 }
+
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_SetCursolOffsetADD(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) CTkMenuCtrlData_SetCursolOffsetADD((struct o_1011ab50_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

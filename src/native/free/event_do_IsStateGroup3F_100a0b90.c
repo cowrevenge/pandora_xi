@@ -11,24 +11,24 @@ uintptr_t event_do_IsStateGroup3F(uint32_t pnx_entry, uintptr_t arg4, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (12)))
+#define arg_at_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
-    struct o_10001e70_v187 a_c;
-    a_c.f_0_4 = (uint32_t)arg_0xc;
+    struct o_10001520_v178 arg_at_c;
+    arg_at_c.f_0_4 = (uint32_t)arg_0xc;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -177,7 +177,7 @@ E_100a0b9e:;
     l_8.f_0 = in_esi;
     arg_0xc = ((uint32_t)arg_0xc & (~(0xffu << 0))) | (((uint32_t)((uint8_t)0u)) << 0);
     l_c.f_0 = in_edi;
-    if (((struct o_100983a0_v17 *)((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_a0)->f_f8 != 0u)
+    if (((struct o_100983a0_v17 *)((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_a0)->f_f8_1 != 0u)
     {
         edi = 0xfffffffeu;
         loc_4 = in_ebx;
@@ -186,13 +186,13 @@ E_100a0b9e:;
     }
     else
     {
-        eax = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_a0;
+        eax = ((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_a0;
         ecx = g_10480af0.a_0[(uint16_t)arg1];
     E_100a0bd6:;
         l_10.f_0 = 0xffu;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = XiAtelBuff_fn_10095790((struct o_10095680_0 *)ecx, 0xffu);
+        t1 = XiAtelBuff_fn_10095790((struct o_10084350_v0 *)ecx, 0xffu);
         t2 = ((struct o_100a0b90_15 *)(*out_ecx));
         t3 = (*out_edx);
         if (((uint8_t)t1) == 0u)
@@ -200,16 +200,16 @@ E_100a0b9e:;
             ecx = (uintptr_t)t2;
             edx = t3;
         E_100a0bf9:;
-            if (((struct o_10095e30_4 *)ecx)->f_170 != 0x2fu)
+            if (((struct o_10084370_v0 *)ecx)->f_170 != 0x2fu)
             {
             E_100a0c17:;
-                l_10.f_0 = (uintptr_t)(&a_c);
+                l_10.f_0 = (uintptr_t)(&arg_at_c);
                 l_14.f_0 = arg6;
                 l_18.f_0 = arg4;
                 l_1c.f_0 = edx;
                 *out_esi = (uintptr_t)(&g_10480af0.a_0[(uint16_t)arg1]);
                 *out_eax = arg6;
-                t6 = (XI_AT(-32) event_do_LoadItemDataNow_NOICON((*out_edi), edx, arg4, arg6, (uintptr_t)(&a_c), out_ecx, out_edx));
+                t6 = (XI_AT(-32) event_do_LoadItemDataNow_NOICON((*out_edi), edx, arg4, arg6, (uintptr_t)(&arg_at_c), out_ecx, out_edx));
                 eax = t6;
             }
             else
@@ -253,11 +253,11 @@ E_100a0b9e:;
             edi = eax;
         E_100a0c39:;
             t7 = g_10480af0.a_0[(uint16_t)arg1];
-            ((struct o_10077cf0_v12 *)t7)->f_1c0 = (uint16_t)((uint16_t)edi);
+            ((struct o_10077950_v12 *)t7)->f_1c0 = (uint16_t)((uint16_t)edi);
             t8 = g_10480af0.a_0[(uint16_t)arg1];
-            ((struct o_10077cf0_v12 *)t8)->f_1bc = (uint8_t)0xcu;
+            ((struct o_10077950_v12 *)t8)->f_1bc = (uint8_t)0xcu;
             t9 = g_10480af0.a_0[(uint16_t)arg1];
-            ((struct o_10077cf0_v12 *)t9)->f_1be = (uint16_t)((uint16_t)arg2);
+            ((struct o_10077950_v12 *)t9)->f_1be = (uint16_t)((uint16_t)arg2);
             if (((uint8_t)arg_0xc) == 0u)
             {
                 loc_4 = l_4.f_0;
@@ -279,7 +279,7 @@ E_100a0b9e:;
                 else
                 {
                 E_100a0c6a:;
-                    if (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_12c >> 0x16u) & 1u)
+                    if (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_12c >> 0x16u) & 1u)
                     {
                         loc_4 = l_4.f_0;
                         loc_8 = l_8.f_0;
@@ -287,7 +287,7 @@ E_100a0b9e:;
                     }
                     else
                     {
-                        esi = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_1fa;
+                        esi = ((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)arg1])->f_1fa;
                     E_100a0c82:;
                         if (g_10480af0.a_0[(int32_t)((uint32_t)esi)] == 0)
                         {
@@ -312,9 +312,9 @@ E_100a0b9e:;
                             {
                             E_100a0c9a:;
                                 t11 = g_10480af0.a_0[(int32_t)((uint32_t)esi)];
-                                ((struct o_10077cf0_v12 *)t11)->f_1c0 = (uint16_t)((uint16_t)edi);
-                                ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)])->f_1bc = (uint8_t)0xcu;
-                                ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)])->f_1be = (uint16_t)g_10485f7a.f_0_2;
+                                ((struct o_10077950_v12 *)t11)->f_1c0 = (uint16_t)((uint16_t)edi);
+                                ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)])->f_1bc = (uint8_t)0xcu;
+                                ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)esi)])->f_1be = (uint16_t)g_10485f7a.f_0_2;
                                 loc_4 = l_4.f_0;
                                 loc_8 = l_8.f_0;
                                 loc_c = l_c.f_0;
@@ -332,7 +332,7 @@ E_100a0ccb:;
     return edi;
 }
 
-#undef a_c
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18

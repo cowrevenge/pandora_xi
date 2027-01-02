@@ -3,24 +3,24 @@
 #include "sqObjectDestroy_wrapper_102acc30.h"
 #include "SqObject_Release_10285760.h"
 
-uintptr_t sqObjectDestroy_wrapper(uintptr_t param_1, uintptr_t arg_0x4, uint32_t in_ecx, uintptr_t in_edx)
+uintptr_t sqObjectDestroy_wrapper(uintptr_t param_1, uintptr_t arg_0x4, uintptr_t in_ecx, uintptr_t in_edx)
 {
     XI_ENTER
     uintptr_t reg_eax = 0u;
     uintptr_t reg_ecx = in_ecx;
     uintptr_t reg_edx = in_edx;
-    struct o_n17769 **eax;
+    uintptr_t eax;
     uintptr_t t1;
-    t1 = (uintptr_t)((struct o_102acc30_0 *)param_1)->f_34;
+    t1 = ((struct o_102acc30_0 *)param_1)->f_34;
     if (t1 == 0)
     {
         goto L_102acc45;
     }
-    eax = &((struct o_102acc30_0 *)param_1)->f_34;
-    param_1 = (uintptr_t)eax;
+    eax = (uintptr_t)(&((struct o_102acc30_0 *)param_1)->f_34);
+    param_1 = eax;
     {
         reg_ecx = in_ecx;
-        reg_eax = (XI_AT(0) SqObject_Release(in_edx, (uintptr_t)((struct o_n17769 **)param_1), &reg_ecx, &reg_edx));
+        reg_eax = (XI_AT(0) SqObject_Release(in_edx, param_1, &reg_ecx, &reg_edx));
     }
     return reg_eax;
 L_102acc45:;
@@ -28,4 +28,4 @@ L_102acc45:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqObjectDestroy_wrapper(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) sqObjectDestroy_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4))))
+#define sqObjectDestroy_wrapper(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) sqObjectDestroy_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4))))

@@ -1,75 +1,127 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102742e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102742e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SqVec_do_ToggleLayerState_102742e0.h"
 #include "Chasm_ToggleLayerState_10273ea0.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, struct o_10001520_v178 *machine_edi, struct o_102742e0_4 *machine_esi, struct o_102742e0_6 *arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = 0u;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (8)))
+#else
+    struct o_10005a40_v6732 l_1c;
+    struct o_100013c0_t3 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+    struct x_XiDateTime arg_at_8;
+    arg_at_8.tick_count = (uint32_t)(uintptr_t)arg_0x8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
-    uint32_t t12;
+    struct o_102742e0_6 *t12;
     uint32_t t13;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_102742e0_6 *t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
+    struct o_102742e0_v45 *t9;
     switch (pnx_entry)
     {
-    case 0x10274302u: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10274302;
-    case 0x1027430eu: ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; goto E_1027430e;
-    default: break;
+        case 1:
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            esi = (uintptr_t)machine_esi;
+            edi = (uintptr_t)machine_edi;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
+            goto E_10274302;
+        case 2:
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            esi = (uintptr_t)machine_esi;
+            edi = (uintptr_t)machine_edi;
+            goto E_1027430e;
+        default:
+            break;
     }
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(1u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x14u)) * 0xd8u + xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x20u)) + 4u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
+    l_4.f_0 = in_esi;
+    l_8.f_0 = in_edi;
+    l_c.f_0 = 1u;
+    t1 = *(uintptr_t *)((unsigned char *)(arg_0x8->f_20) + 4 + ((int32_t)(arg_0x8->f_14)) * XI_BY(216, 220));
+    l_10.f_0 = t1;
     t2 = arg_0x8;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
-    *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x20u));
+    l_14.f_0 = (uintptr_t)t2;
+    *out_ecx = arg_0x8->f_20;
     *out_edx = t1;
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x20u));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + 0x14u));
-    { xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi)); xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi)); pnx_callee_eax = reg_eax; Chasm_ToggleLayerState(0u, t2, t1, 1u, (*out_edi), (*out_esi), (*out_esi), (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    t3 = arg_0x8->f_20;
+    t4 = arg_0x8->f_14;
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        pnx_callee_eax = reg_eax;
+        (XI_AT(-24) Chasm_ToggleLayerState(0u, (struct o_10273ea0_1 *)t2, t1, 1u, (*out_edi), (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
     edx = t6;
-    esi = t2;
-    edi = t4 * 0xd8u + t3;
-    E_10274302: ;
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
-    Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u);
-    E_1027430e: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, esi + 0x10u)) + 4u)) * 0xc0u + 0xa4u));
-    t8 = xi_ld32(XI_PTR(unsigned char *, edi));
-    t9 = xi_ld32(XI_PTR(unsigned char *, esi + 0x10u));
-    t10 = xi_ld32(pnx_sp0 + (-8));
-    xi_st32(XI_PTR(unsigned char *, arg_0x8 + xi_ld32(XI_PTR(unsigned char *, t8 * 0xcu + t9 + 4u)) * 0xc0u + 0xacu), (uint32_t)(t7));
-    t11 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + xi_ld32(XI_PTR(unsigned char *, t8 * 0xcu + t9 + 8u)) * 0xc0u + 0xa4u));
+    esi = (uintptr_t)t2;
+    edi = (uintptr_t)(((unsigned char *)t3 + ((int32_t)t4) * XI_BY(216, 220)));
+E_10274302:;
+    l_18.f_0 = 0u;
+    l_1c.f_0 = (uintptr_t)(&arg_at_8);
+    Mdl_GetEntryTable((struct o_10004ed0_0 *)(&arg_at_8), 0);
+E_1027430e:;
+    t7 = *(uint32_t *)((unsigned char *)arg_0x8 + XI_BY(0xa4, 0xb0) + ((int32_t)(*(uint32_t *)((unsigned char *)(((struct o_102742e0_v40 *)esi)->f_10) + XI_BY(0x4, 0x8) + ((int32_t)(*((uint32_t *)edi))) * XI_BY(12, 16)))) * XI_BY(192, 204));
+    t8 = *((uint32_t *)edi);
+    t9 = ((struct o_102742e0_v40 *)esi)->f_10;
+    t10 = l_8.f_0;
+    *(uint32_t *)((unsigned char *)arg_0x8 + XI_BY(0xac, 0xb8) + ((int32_t)(*(uint32_t *)((unsigned char *)t9 + XI_BY(0x4, 0x8) + ((int32_t)t8) * XI_BY(12, 16)))) * XI_BY(192, 204)) = t7;
+    t11 = *(uint32_t *)((unsigned char *)arg_0x8 + XI_BY(0xa4, 0xb0) + ((int32_t)(*(uint32_t *)((unsigned char *)t9 + XI_BY(0x8, 0xc) + ((int32_t)t8) * XI_BY(12, 16)))) * XI_BY(192, 204));
     t12 = arg_0x8;
-    t13 = xi_ld32(XI_PTR(unsigned char *, t8 * 0xcu + t9 + 8u));
-    xi_st32(XI_PTR(unsigned char *, t12 + t13 * 0xc0u + 0xacu), (uint32_t)(t11));
-    xi_st32(XI_PTR(unsigned char *, esi + 0x14u), (uint32_t)(0xffffffffu));
-    *out_esi = xi_ld32(pnx_sp0 + (-4));
+    t13 = *(uint32_t *)((unsigned char *)t9 + XI_BY(0x8, 0xc) + ((int32_t)t8) * XI_BY(12, 16));
+    *(uint32_t *)((unsigned char *)t12 + XI_BY(0xac, 0xb8) + ((int32_t)t13) * XI_BY(192, 204)) = t11;
+    ((struct o_102742e0_v40 *)esi)->f_14 = 0xffffffffu;
+    *out_esi = l_4.f_0;
     *out_edi = t10;
     *out_edx = t7;
-    return t12 + t13 * 0xc0u;
+    return (uintptr_t)(((unsigned char *)t12 + ((int32_t)t13) * XI_BY(192, 204)));
 }
+
+#undef arg_at_8
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_do_ToggleLayerState(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) SqVec_do_ToggleLayerState(((a0) == 0x10274302u ? 1u : (a0) == 0x1027430eu ? 2u : 0u), (a1), (a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (struct o_102742e0_4 *)(uintptr_t)(a4), (struct o_102742e0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

@@ -29,7 +29,7 @@ void SqinSkin_Init(struct o_1029a020_0 *param_1, uintptr_t in_esi, uintptr_t *ou
     param_1->f_18 = (uintptr_t)c_1029a9d0;
     {
         pnx_callee_eax = (*out_eax);
-        (SqinShape_Reset((struct o_102aec70_0 *)(&param_1->p_24), &pnx_callee_eax), pnx_callee_eax);
+        (SqinShape_Reset((struct o_102aec70_0 *)(&param_1->a_24[0]), &pnx_callee_eax), pnx_callee_eax);
     }
     param_1->f_34 = 0x3f000000u;
     reg_esi = in_esi;

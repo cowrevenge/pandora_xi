@@ -10,8 +10,8 @@ uintptr_t CTkPersonaMainSubB_OnCalc_shared_step(struct o_101ec330_0 *self, uintp
     uintptr_t t1;
     uintptr_t t2;
     self->f_2c = (uint16_t)0u;
-    self->f_1c_2 = (uint16_t)0xffffu;
-    self->f_1e_2 = (uint16_t)0xffffu;
+    self->f_1c = (uint16_t)0xffffu;
+    self->f_1e = (uint16_t)0xffffu;
     t1 = arg_0x4;
     self->f_20 = t1;
     if (self->f_8 == 0)
@@ -22,7 +22,7 @@ uintptr_t CTkPersonaMainSubB_OnCalc_shared_step(struct o_101ec330_0 *self, uintp
     t2 = self->f_0;
     arg_0x4 = 0u;
     *out_edx = t2;
-    reg_eax = XI_CALL_AT(0, (uintptr_t)((struct o_101ec330_v2 *)t2)->f_28, 0x17u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t2, 1u, (uintptr_t)((uint32_t)arg_0x4));
+    reg_eax = XI_CALL_AT(0, (uintptr_t)((struct o_101ebe70_v5 *)t2)->f_28, 0x17u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t2, 1u, (uintptr_t)((uint32_t)arg_0x4));
     return reg_eax;
 L_101ec35c:;
     return (uint32_t)reg_eax;

@@ -4,7 +4,7 @@
 
 void gcEquipInspectOption(uintptr_t *out_eax)
 {
-    if (((g_104dfd98 == 0) || (g_104dfd98 == -0x19a54)) || (((int8_t)(-1)) < ((int8_t)((int8_t)((struct o_10014220_v6 *)g_104dfd98)->f_19d24_1))))
+    if (((g_104dfd98 == 0) || (g_104dfd98 == -0x19a54)) || (((int8_t)(-1)) < ((int8_t)((int8_t)((struct o_10014220_v6 *)g_104dfd98)->f_19d24))))
     {
         *out_eax = 0;
         return;

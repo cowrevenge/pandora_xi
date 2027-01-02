@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtDataSetSubB_copy_block_small_101131f0.h"
 
-uint32_t FDtDataSetSubB_copy_block_small(struct o_10004eb0_0 *arg3, uint32_t in_df, uint32_t in_eax)
+uint32_t FDtDataSetSubB_copy_block_small(struct x_XiDateTime *arg3, uint32_t in_df, uint32_t in_eax)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -14,7 +14,7 @@ uint32_t FDtDataSetSubB_copy_block_small(struct o_10004eb0_0 *arg3, uint32_t in_
         ecx = 8u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10004ed0_0 *)esi)->f_0;
+            *((uintptr_t *)edi) = ((struct o_10004ed0_0 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -25,4 +25,4 @@ uint32_t FDtDataSetSubB_copy_block_small(struct o_10004eb0_0 *arg3, uint32_t in_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSetSubB_copy_block_small(a0, a1, a2) FDtDataSetSubB_copy_block_small((struct o_10004eb0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define FDtDataSetSubB_copy_block_small(a0, a1, a2) FDtDataSetSubB_copy_block_small((struct x_XiDateTime *)(uintptr_t)(a0), (a1), (a2))

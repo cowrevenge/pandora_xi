@@ -1,60 +1,101 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061730.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061730 */
+#define XI_TYPED
 #include "ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor_10061730.h"
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmResource_dtor_1003b5c0.h"
 #include "forward_to_YmAttachments_GetCaster_stub_10061720.h"
 
-void ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(uint32_t pnx_entry, struct o_10061730_1 *self, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10061730_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_14;
+    struct o_100013c0_t3 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_100013c0_t3 l_8;
+    uintptr_t l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t loc_10;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uint32_t loc_8;
-    uint32_t loc_c;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    uintptr_t loc_c;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t *t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    uintptr_t t18;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t *t4;
+    uintptr_t t5;
+    struct o_100013c0_t3 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t *t9;
     switch (pnx_entry)
     {
-    case 0x1006174eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-16)); in_esi = xi_ld32(pnx_sp0 + (-12)); in_ebx = xi_ld32(pnx_sp0 + (-8)); *out_ebx = xi_ld32(pnx_sp0 + (-8)); *out_edi = xi_ld32(pnx_sp0 + (-16)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1006174e;
-    case 0x1006176bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); goto E_1006176b;
-    case 0x10061792u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); loc_10 = xi_ld32(pnx_sp0 + (-16)); loc_c = xi_ld32(pnx_sp0 + (-12)); loc_8 = xi_ld32(pnx_sp0 + (-8)); loc_4 = xi_ld32(pnx_sp0 + (-4)); goto E_10061792;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            self = machine_esi;
+            in_edi = l_10.f_0;
+            in_esi = l_c.f_0;
+            in_ebx = l_8.f_0;
+            *out_ebx = l_8.f_0;
+            *out_edi = l_10.f_0;
+            *out_esi = l_c.f_0;
+            goto E_1006174e;
+        case 2:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            self = machine_esi;
+            goto E_1006176b;
+        case 3:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            self = machine_esi;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4;
+            goto E_10061792;
+        default:
+            break;
     }
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)(self)));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x1032bdc0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(0x1032bda4u));
+    l_4 = (uintptr_t)self;
+    l_8.f_0 = in_ebx;
+    l_c.f_0 = in_esi;
+    l_10.f_0 = in_edi;
+    self->f_0 = (uintptr_t)c_1032bdc0;
+    self->f_34 = (uintptr_t)c_1032bda4;
     *out_edx = in_edx;
-    { *out_ecx = (uint32_t)(uintptr_t)(self); t1 = forward_to_YmAttachments_GetCaster_stub((*out_eax), (pnx_sp0_src - 0x14u), out_ecx, out_edx); }
+    {
+        *out_ecx = (uintptr_t)self;
+        t1 = (uintptr_t)(XI_AT(-20) forward_to_YmAttachments_GetCaster_stub((*out_eax), out_ecx, out_edx));
+    }
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         eax = t1;
         edx = t2;
-        loc_4 = (uint32_t)(uintptr_t)(self);
+        loc_4 = (uintptr_t)self;
         loc_8 = in_ebx;
         loc_c = in_esi;
         loc_10 = in_edi;
@@ -63,21 +104,24 @@ void ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(uint32_t pnx_entry, 
     {
         eax = t1;
         edx = t2;
-    E_1006174e: ;
+    E_1006174e:;
         *out_eax = eax;
-        t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x78u));
-        { *out_ecx = (uint32_t)(uintptr_t)(self); t4 = forward_to_YmAttachments_GetCaster_stub((*out_eax), (pnx_sp0_src - 0x14u), out_ecx, out_edx); }
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, t4));
-        t5 = xi_ld32(XI_PTR(unsigned char *, t4));
-        t6 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t5 + 0x408u)), 0x12u, 0u, t4, 0u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)));
+        t3 = self->f_78;
+        {
+            *out_ecx = (uintptr_t)self;
+            t4 = (XI_AT(-20) forward_to_YmAttachments_GetCaster_stub((*out_eax), out_ecx, out_edx));
+        }
+        l_14.f_0 = (uintptr_t)(&l_4);
+        *out_edx = *t4;
+        t5 = *t4;
+        t6 = (struct o_100013c0_t3 *)XI_CALL_AT(-16, (uintptr_t)((struct o_10061730_v34 *)t5)->f_408, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 1u, (uintptr_t)(&l_4));
         t7 = (*out_ecx);
         t8 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, t6)) != t3)
+        if (t6->f_0 != t3)
         {
-            eax = t6;
+            eax = (uintptr_t)t6;
             edx = t8;
-            loc_4 = (uint32_t)(uintptr_t)(self);
+            loc_4 = (uintptr_t)self;
             loc_8 = in_ebx;
             loc_c = in_esi;
             loc_10 = in_edi;
@@ -86,37 +130,56 @@ void ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(uint32_t pnx_entry, 
         {
             ecx = t7;
             edx = t8;
-    E_1006176b: ;
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(ecx));
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
-            *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
-            { xi_st32(pnx_sp0 + (-20), (uint32_t)(0u)); *out_ecx = (uint32_t)(uintptr_t)(self); t9 = forward_to_YmAttachments_GetCaster_stub((*out_eax), (pnx_sp0_src - 0x18u), out_ecx, out_edx); }
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, t9));
-            t10 = xi_ld32(XI_PTR(unsigned char *, t9));
-            t11 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t10 + 0x64u)), 0x12u, 0u, t9, 0u, 1u, 0u);
+        E_1006176b:;
+            l_14.f_0 = ecx;
+            l_14.f_0 = 0u;
+            *out_eax = (uintptr_t)(&l_14);
+            {
+                l_14.f_0 = 0u;
+                *out_ecx = (uintptr_t)self;
+                t9 = (XI_AT(-24) forward_to_YmAttachments_GetCaster_stub((*out_eax), out_ecx, out_edx));
+            }
+            *out_edx = *t9;
+            t10 = *t9;
+            t11 = XI_CALL_AT(-16, (uintptr_t)((struct o_1003ba20_v296 *)t10)->f_64, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)0u);
             t12 = (*out_edx);
-            { *out_ecx = (uint32_t)(uintptr_t)(self); t13 = forward_to_YmAttachments_GetCaster_stub((*out_eax), (pnx_sp0_src - 0x14u), out_ecx, out_edx); }
-            xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, t13));
-            t14 = xi_ld32(XI_PTR(unsigned char *, t13));
-            t15 = pnx_gcall_at((pnx_sp0_src - 0x10u), xi_ld32(XI_PTR(unsigned char *, t14 + 0x50u)), 0x12u, 0u, t13, 0u, 1u, 1u);
+            {
+                *out_ecx = (uintptr_t)self;
+                t13 = (XI_AT(-20) forward_to_YmAttachments_GetCaster_stub((*out_eax), out_ecx, out_edx));
+            }
+            l_14.f_0 = 1u;
+            *out_edx = *t13;
+            t14 = *t13;
+            t15 = XI_CALL_AT(-16, (uintptr_t)((struct o_1002dc10_v2433 *)t14)->f_50, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 1u, (uintptr_t)1u);
             t16 = (*out_edx);
             eax = t15;
             edx = t16;
-            loc_4 = xi_ld32(pnx_sp0 + (-4));
-            loc_8 = xi_ld32(pnx_sp0 + (-8));
-            loc_c = xi_ld32(pnx_sp0 + (-12));
-            loc_10 = xi_ld32(pnx_sp0 + (-16));
+            loc_4 = l_4;
+            loc_8 = l_8.f_0;
+            loc_c = l_c.f_0;
+            loc_10 = l_10.f_0;
         }
     }
-    E_10061792: ;
+E_10061792:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = YmResource_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_sp0_src - 0x14u), out_edx);
+    t17 = (uint32_t)(XI_AT(-20) YmResource_dtor((struct o_1003b5c0_0 *)(&self->f_34), (*out_edx), out_edx));
     t18 = (*out_edx);
-    { *out_edx = t18; CMoTask_Destructor((uint32_t)(uintptr_t)(self), (*out_eax), (pnx_sp0_src - 0x14u), out_edx); }
-    *out_ebx = xi_ld32(pnx_sp0 + (-8));
-    *out_esi = xi_ld32(pnx_sp0 + (-12));
-    *out_edi = xi_ld32(pnx_sp0 + (-16));
+    {
+        *out_edx = t18;
+        (XI_AT(-20) CMoTask_Destructor((uintptr_t)self, (*out_eax), out_edx));
+    }
+    *out_ebx = l_8.f_0;
+    *out_esi = l_c.f_0;
+    *out_edi = l_10.f_0;
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(((a0) == 0x1006174eu ? 1u : (a0) == 0x1006176bu ? 2u : (a0) == 0x10061792u ? 3u : 0u), (struct o_10061730_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10061730_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

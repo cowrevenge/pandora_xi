@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Vec3_Add_100708c0.h"
 
-void Vec3_Add(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3)
+void Vec3_Add(struct o_10003890_v392 *param_1, struct o_10003890_v392 *param_2, struct o_10003890_v392 *param_3)
 {
     param_1->f_0 = param_2->f_0 + param_3->f_0;
     param_1->f_4 = param_2->f_4 + param_3->f_4;
@@ -11,4 +11,4 @@ void Vec3_Add(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec3_Add(a0, a1, a2) Vec3_Add((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2))
+#define Vec3_Add(a0, a1, a2) Vec3_Add((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcConfFlagGet_100e47c0.h"
 
-uintptr_t gcConfFlagGet(uint32_t arg1)
+uintptr_t gcConfFlagGet(uintptr_t arg1)
 {
     uintptr_t eax;
     uint32_t t1;
@@ -12,11 +12,11 @@ uintptr_t gcConfFlagGet(uint32_t arg1)
         goto L_100e485b;
     }
     eax = g_104dfd98;
-    if (arg1 > 0xbu)
+    if ((uint32_t)arg1 > 0xbu)
     {
         goto L_100e485b;
     }
-    switch (arg1)
+    switch ((uint32_t)arg1)
     {
         case 0:
             goto L_100e47e1;
@@ -74,4 +74,4 @@ L_100e485b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcConfFlagGet(a0) ((uint32_t)(uintptr_t)gcConfFlagGet((a0)))
+#define gcConfFlagGet(a0) ((uint32_t)(uintptr_t)gcConfFlagGet((uintptr_t)(uintptr_t)(a0)))

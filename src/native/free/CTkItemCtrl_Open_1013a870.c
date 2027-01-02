@@ -7,11 +7,11 @@ uintptr_t CTkItemCtrl_Open(uint32_t pnx_entry, struct o_1013a870_1 *self, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -29,46 +29,46 @@ uintptr_t CTkItemCtrl_Open(uint32_t pnx_entry, struct o_1013a870_1 *self, uintpt
         case 1:
             self = ((struct o_1013a870_1 *)(*out_ecx));
             in_ebx = machine_ebx;
-            in_esi = l_8;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a87a;
         case 2:
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a89e;
         case 3:
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a8b1;
         case 4:
             self = ((struct o_1013a870_1 *)(*out_ecx));
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a8b6;
         case 5:
             self = ((struct o_1013a870_1 *)(*out_ecx));
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a8ba;
         case 6:
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a8c1;
         case 7:
-            in_esi = l_8;
-            in_ebx = l_4;
-            *out_ebx = l_4;
-            *out_esi = l_8;
+            in_esi = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebx = l_4.f_0;
+            *out_esi = l_8.f_0;
             goto E_1013a8c4;
         default:
             break;

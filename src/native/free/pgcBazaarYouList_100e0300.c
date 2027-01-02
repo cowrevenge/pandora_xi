@@ -1,22 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0300 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "pgcBazaarYouList_100e0300.h"
 
-uint32_t pgcBazaarYouList(uint32_t arg1)
+struct o_100e0300_v10 *pgcBazaarYouList(uintptr_t arg1)
 {
-    uint32_t eax;
-    uint32_t ecx;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_100e034d;
-    ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    if (xi_ld16(XI_PTR(unsigned char *, ecx + (uint8_t)arg1 * 0x30u + 0x3aeb0u)) == 0u) goto L_100e034d;
-    eax = ecx + (uint8_t)arg1 * 0x30u + 0x3aeb0u;
-    ecx = ecx + (uint8_t)arg1 * 0x30u;
-    if (xi_ld8(XI_PTR(unsigned char *, ecx + 0x3aeb2u)) != (uint8_t)arg1) goto L_100e034d;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx + 0x3aeb4u)) == 0u) goto L_100e034d;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx + 0x3aebcu)) != 0u) goto L_100e034f;
-L_100e034d: ;
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (g_104dfd98 == 0)
+    {
+        goto L_100e034d;
+    }
+    ecx = g_104dfd98;
+    if (((struct o_10014220_v6 *)ecx)->a_3aeb0[(uint8_t)arg1].f_0 == 0u)
+    {
+        goto L_100e034d;
+    }
+    eax = (uintptr_t)(&((struct o_10014220_v6 *)ecx)->a_3aeb0[(uint8_t)arg1]);
+    ecx = (uintptr_t)(((unsigned char *)ecx + ((uint8_t)arg1) * XI_BY(48, 52)));
+    if (((struct o_100e0300_v6 *)ecx)->f_3aeb2 != ((uint8_t)arg1))
+    {
+        goto L_100e034d;
+    }
+    if (((struct o_100e0300_v6 *)ecx)->f_3aeb4 == 0u)
+    {
+        goto L_100e034d;
+    }
+    if (((struct o_100e0300_v6 *)ecx)->f_3aebc != 0u)
+    {
+        goto L_100e034f;
+    }
+L_100e034d:;
     eax = 0u;
-L_100e034f: ;
-    return eax;
+L_100e034f:;
+    return ((struct o_100e0300_v10 *)eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define pgcBazaarYouList(a0) ((uint32_t)(uintptr_t)pgcBazaarYouList((uintptr_t)(uintptr_t)(a0)))

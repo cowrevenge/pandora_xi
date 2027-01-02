@@ -3,15 +3,9 @@
 #include "FsGameIn_101ab730.h"
 #include "FsConfig_loadConfig_10195350.h"
 #include "FsUserDataArchive_loadAll_101ba030.h"
+#include "TextInputFiles_BuildSlotLinks_101a8410.h"
 #include "TextInputFiles_NoOpC_101aff30.h"
 
-/* not converted yet: TextInputFiles_BuildSlotLinks */
-#ifdef XI_JUDGE32
-#include "TextInputFiles_BuildSlotLinks_101a8410.h"
-#define TextInputFiles_BuildSlotLinks(a0, a1, a2) (TextInputFiles_BuildSlotLinks)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void TextInputFiles_BuildSlotLinks(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t FsGameIn(uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -60,8 +54,6 @@ uint32_t FsGameIn(uintptr_t in_edx, uintptr_t *out_edx)
     }
     return (uint32_t)eax;
 }
-
-#undef TextInputFiles_BuildSlotLinks
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsGameIn(a0, a1, a2) (XI_SP(a1) FsGameIn((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

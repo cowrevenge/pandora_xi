@@ -10,7 +10,7 @@ void YkWindows_DrawLabelIfStateGroup06Or38_inner_step(uintptr_t param_1, uintptr
     *out_eax = (uintptr_t)param_4;
     *out_ecx = param_3;
     *out_edx = param_2;
-    ((XI_AT(-36) YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(param_4, 0x40000000, 0x3f800000, 0x3f800000, 0x3f800000, param_1, param_2, param_3, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx)), 0u);
+    ((XI_AT(-36) YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(param_4, 0x40000000, 0x3f800000, 0x3f800000, 0x3f800000, param_1, param_2, param_3, (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
     return;
 }
 

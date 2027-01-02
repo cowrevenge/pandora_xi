@@ -13,17 +13,17 @@ uintptr_t YkWndMacroLineEdit_OnInitialUpdatePrimitive(struct o_101a62c0_0 *self,
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    if (self->f_51_1 != 0u)
+    if (self->a_0[0].f_51_1 != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_51_1;
+        eax = (in_eax & 0xffffff00u) | self->a_0[0].f_51_1;
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | self->f_51_1;
+        eax = (in_eax & 0xffffff00u) | self->a_0[0].f_51_1;
         *out_eax = (uint32_t)eax;
         *out_edx = in_edx;
-        t1 = (XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 2u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t1 = (XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 2u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

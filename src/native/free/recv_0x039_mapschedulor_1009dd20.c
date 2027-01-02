@@ -599,10 +599,10 @@ E_1009dd41:;
     }
 E_1009dd48:;
     t1 = arg3->f_c;
-    *out_eax = (uintptr_t)((struct o_10046380_v14 *)g_1065cb04)->f_0;
+    *out_eax = (uintptr_t)((struct o_1003d9a0_v19 *)g_1065cb04)->f_0;
     *out_edx = t1;
-    t2 = ((struct o_10046380_v14 *)g_1065cb04)->f_0;
-    t3 = XI_CALL_AT(-24, (uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)g_1065cb04, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
+    t2 = ((struct o_1003d9a0_v19 *)g_1065cb04)->f_0;
+    t3 = XI_CALL_AT(-24, (uintptr_t)t2->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)g_1065cb04, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
     t4 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -721,7 +721,7 @@ E_1009ddef:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009ddf9:;
 E_1009ddf9:;
-    t13 = ((struct o_10087480_v148 *)edx)->f_120;
+    t13 = ((struct o_10084a80_v2 *)edx)->f_120;
     if ((t13 >> 9u) & 1u)
     {
         ebp = t13;
@@ -736,7 +736,7 @@ E_1009de09:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009de13:;
 E_1009de13:;
-    t14 = ((struct o_10087480_v148 *)eax)->f_120;
+    t14 = ((struct o_10084a80_v2 *)eax)->f_120;
     if ((t14 >> 9u) & 1u)
     {
         edi = t14;
@@ -829,12 +829,12 @@ E_1009dea7:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009deb1:;
 E_1009deb1:;
-    t15 = ((struct o_1005e540_0 *)eax)->f_a0;
-    t16 = ((struct o_1005e540_0 *)edx)->f_a0;
+    t15 = ((struct o_1004e8d0_v14810 *)eax)->f_a0;
+    t16 = ((struct o_1004e8d0_v14810 *)edx)->f_a0;
     t17 = arg3->f_c;
     *out_eax = t17;
     *out_edx = t16;
-    t18 = XI_CALL_AT(-24, (uintptr_t)((struct o_10046380_v14 *)g_1065cb04)->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)g_1065cb04, (uintptr_t)0u, 3u, (uintptr_t)t17, (uintptr_t)t16, (uintptr_t)t15);
+    t18 = XI_CALL_AT(-24, (uintptr_t)((struct o_1003d9a0_v19 *)g_1065cb04)->f_0->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)g_1065cb04, (uintptr_t)0u, 3u, (uintptr_t)t17, (uintptr_t)t16, (uintptr_t)t15);
     t19 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

@@ -17,7 +17,7 @@ void CTkPersonaMainSubB_do_wraps_GetCurPos_a_a(struct o_101490c0_0 *param_1, uin
     uintptr_t t1;
     uintptr_t t2;
     struct o_100bd9f0_v0 *t3;
-    struct o_1005e2a0_0 *t4;
+    struct o_1003ebf0_v275 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -31,21 +31,21 @@ void CTkPersonaMainSubB_do_wraps_GetCurPos_a_a(struct o_101490c0_0 *param_1, uin
     *out_ecx = (uintptr_t)g_106218fc;
     *out_edx = edx;
     t3 = g_106218fc;
-    t4 = ((struct o_1005e2a0_0 *)CTkMenuResource_do_RecvEquipList((void *)((struct o_100bd9f0_v0 *)(*out_ecx)), eax, (*out_edx), out_ecx, out_edx));
+    t4 = ((struct o_1003ebf0_v275 *)CTkMenuResource_do_RecvEquipList((void *)((struct o_100bd9f0_v0 *)(*out_ecx)), eax, (*out_edx), out_ecx, out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = (uintptr_t)t4;
     ecx = t5;
     edx = t6;
-    if (((struct o_1005e2a0_0 *)eax) == 0)
+    if (((struct o_1003ebf0_v275 *)eax) == 0)
     {
         goto L_10149120;
     }
-    if (((struct o_1005e2a0_0 *)eax)->f_2 == 0u)
+    if (((struct o_1003ebf0_v275 *)eax)->f_2 == 0u)
     {
         goto L_10149120;
     }
-    *out_eax = (uintptr_t)((struct o_1005e2a0_0 *)eax);
+    *out_eax = (uintptr_t)((struct o_1003ebf0_v275 *)eax);
     t7 = YkWndList_GetCurPos((struct o_101f7100_0 *)param_1, (*out_eax), (uintptr_t)param_1, (*out_edx), out_ecx);
     eax = t7;
     if (param_1->f_38 == 0u)
@@ -67,7 +67,7 @@ void CTkPersonaMainSubB_do_wraps_GetCurPos_a_a(struct o_101490c0_0 *param_1, uin
     *out_eax = (uint32_t)eax;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t8 = (YkWndItem_get_row_color((struct o_101f4b60_0 *)((struct o_101490c0_v34 *)ecx), 5u, &pnx_callee_eax), pnx_callee_eax);
+        t8 = (YkWndItem_get_row_color((struct o_101e0340_v308 *)((struct o_101490c0_v34 *)ecx), 5u, &pnx_callee_eax), pnx_callee_eax);
     }
     eax = t8;
     if (eax != 0x80808080u)

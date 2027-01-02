@@ -1,39 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ca20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018ca20 */
+#define XI_TYPED
 #include "CXiSchStatus_fn_1018ca20_1018ca20.h"
 #include "CXiSchStatus_GetResult_1018c980.h"
 
-uint32_t CXiSchStatus_fn_1018ca20(struct CXiSchStatus *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CXiSchStatus_fn_1018ca20(struct o_1018ca20_0 *self, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    if ((self->m_pclsData) == 0u)
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (self->f_c == 0)
     {
-        edx = (self->m_pclsData);
+        edx = self->f_c;
         goto L_1018ca3d;
     }
-    edx = (self->m_pclsData);
-    if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx) + (28)) == (self->field_0x3))
+    edx = self->f_c;
+    if (((uint32_t)((int16_t)((struct o_1018ca20_v1 *)edx)->f_1c_2)) == self->f_3_1)
     {
-        edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx) + (28));
+        edx = (uint32_t)((int16_t)((struct o_1018ca20_v1 *)edx)->f_1c_2);
         goto L_1018ca3b;
     }
-    eax = (self->field_0x3);
-    edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx) + (28));
+    eax = self->f_3_1;
+    edx = (uint32_t)((int16_t)((struct o_1018ca20_v1 *)edx)->f_1c_2);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CXiSchStatus_GetResult(0u, XI_PTRP(unsigned char *, self), eax, eax, (uint32_t)(uintptr_t)(self), edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = (uintptr_t)CXiSchStatus_GetResult(0u, (struct o_100057d0_v234 *)self, eax, reg_eax, (uintptr_t)self, (*out_edx), reg_esi, out_edx, &pnx_callee_esi);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-L_1018ca3b: ;
-L_1018ca3d: ;
+L_1018ca3b:;
+L_1018ca3d:;
     *out_edx = edx;
     return 0u;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSchStatus_fn_1018ca20(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CXiSchStatus_fn_1018ca20((struct o_1018ca20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

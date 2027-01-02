@@ -14,17 +14,17 @@ uintptr_t XiAtelBuff_fn_10092800(struct o_10092800_0 *self, uintptr_t in_eax)
     if (self->f_a8 != 0)
     {
         ecx = self->f_a8;
-        XI_CALL_AT(-8, (uintptr_t)(*ecx)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)(*ecx) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         self->f_a8 = 0;
     }
     self->f_a0->f_76c = 0u;
     self->f_a8 = 0;
     t1 = self->f_134;
-    self->f_202 = (uint16_t)0u;
+    self->f_202_2 = (uint16_t)0u;
     self->f_134 = (uint32_t)((uint32_t)t1 & 0xfffdffffu);
     return (uint32_t)t1 & 0xfffdffffu;
 L_10092856:;
-    self->f_202 = (uint16_t)0u;
+    self->f_202_2 = (uint16_t)0u;
     return in_eax;
 }
 

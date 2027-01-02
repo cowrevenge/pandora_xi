@@ -1,53 +1,42 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ea810 */
 #define XI_TYPED
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_100ea810.h"
+#include "CTkChat_OnDrawPrimitive_shared_step_c_shared_step_100ed650.h"
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_100eaba0.h"
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_a_100eab80.h"
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b_100eab30.h"
 #include "game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_c_100eaaf0.h"
 
-/* not converted yet: CTkChat_OnDrawPrimitive_shared_step_c_shared_step */
-#ifdef XI_JUDGE32
-#include "CTkChat_OnDrawPrimitive_shared_step_c_shared_step_100ed650.h"
-#ifdef XI_STACK
-#define CTkChat_OnDrawPrimitive_shared_step_c_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define CTkChat_OnDrawPrimitive_shared_step_c_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t CTkChat_OnDrawPrimitive_shared_step_c_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkChat_OnDrawPrimitive_shared_step_c_shared_step(sp, ...) (CTkChat_OnDrawPrimitive_shared_step_c_shared_step)(__VA_ARGS__)
-#endif
 uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step(uint32_t pnx_entry, uint32_t arg1, struct o_100ea810_2 *arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_101c9fa0_v5 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_100013c0_t3 l_14;
+    struct o_101c9fa0_v5 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -418,7 +407,7 @@ E_100ea888:;
         l_10.f_0 = l_10.f_0;
         l_c.f_0 = l_c.f_0;
         l_8.f_0 = l_8.f_0;
-        ((uint32_t)CTkChat_OnDrawPrimitive_shared_step_c_shared_step(-44, 0x0u, (uintptr_t)(&arg3->p_a0), (uintptr_t)(&l_14), 0x14u, (uintptr_t)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&arg3->p_a0), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+        CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, (uintptr_t)(&arg3->p_a0), (struct o_100ed650_2 *)(&l_14), 0x14u, (struct o_100ec5d0_v3 *)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&arg3->p_a0), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     }
     l_2c.f_0 = (uintptr_t)(&arg3->p_8);
     l_30.f_0 = (uintptr_t)(&arg3->p_8c);
@@ -473,7 +462,7 @@ E_100ea8ea:;
         l_10.f_0 = l_10.f_0;
         l_c.f_0 = l_c.f_0;
         l_8.f_0 = l_8.f_0;
-        ((uint32_t)CTkChat_OnDrawPrimitive_shared_step_c_shared_step(-44, 0x0u, (uintptr_t)(&arg3->p_a0), (uintptr_t)(&l_14), 0x14u, (uintptr_t)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&arg3->p_a0), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+        CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, (uintptr_t)(&arg3->p_a0), (struct o_100ed650_2 *)(&l_14), 0x14u, (struct o_100ec5d0_v3 *)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&arg3->p_a0), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     }
     l_2c.f_0 = 0u;
     l_30.f_0 = (uintptr_t)(&arg3->p_8c);
@@ -506,7 +495,7 @@ E_100ea92c:;
         l_10.f_0 = l_10.f_0;
         l_c.f_0 = l_c.f_0;
         l_8.f_0 = l_8.f_0;
-        ((uint32_t)CTkChat_OnDrawPrimitive_shared_step_c_shared_step(-44, 0x0u, (uintptr_t)(&l_14), (uintptr_t)(&l_14), 0x14u, (uintptr_t)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&l_14), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+        CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, (uintptr_t)(&l_14), (struct o_100ed650_2 *)(&l_14), 0x14u, (struct o_100ec5d0_v3 *)(&arg3->p_a0), (*out_eax), reg_ebx, (uintptr_t)(&l_14), (*out_edx), (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     }
     l_2c.f_0 = (uintptr_t)(&arg3->p_8);
     l_30.f_0 = (uintptr_t)(&arg3->p_8c);
@@ -615,7 +604,6 @@ E_100ea9e8:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef CTkChat_OnDrawPrimitive_shared_step_c_shared_step
 #undef l_10
 #undef l_14
 #undef l_18

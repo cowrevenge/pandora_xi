@@ -2,7 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t mog_global_state_small_a(struct o_100f98c0_0 *arg1);
-#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define mog_global_state_small_a(a0) mog_global_state_small_a((struct o_100f98c0_0 *)(uintptr_t)(a0))
-#endif
+uint32_t mog_global_state_small_a(uint32_t arg1);

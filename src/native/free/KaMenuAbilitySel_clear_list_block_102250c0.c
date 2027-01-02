@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuAbilitySel_clear_list_block_102250c0.h"
 
-void KaMenuAbilitySel_clear_list_block(uint32_t param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t KaMenuAbilitySel_clear_list_block(uint32_t param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     struct o_102250c0_1 *in0_ecx = ((struct o_102250c0_1 *)(*out_ecx));
     struct o_102250c0_1 *self = in0_ecx;
@@ -27,7 +27,8 @@ L_102250cf:;
         eax = eax + 1u;
         goto L_102250cf;
     }
-    return;
+    eax = eax + 1u;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

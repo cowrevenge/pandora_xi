@@ -13,7 +13,7 @@ uintptr_t YmResource_bit_math_routine(struct o_10074650_0 *self, uint32_t arg1, 
     else
     {
         eax = (uintptr_t)self->f_8;
-        eax = (uintptr_t)(*((struct o_n17941 **)eax));
+        eax = (uintptr_t)(*((struct o_n21966 **)eax));
     }
     if (eax == 0)
     {
@@ -43,7 +43,7 @@ L_1007467d:;
     else
     {
         eax = (uintptr_t)((struct o_10074650_v3 *)eax)->f_8;
-        eax = (uintptr_t)(*((struct o_n17941 **)eax));
+        eax = (uintptr_t)(*((struct o_n21966 **)eax));
     }
     if (eax != 0)
     {

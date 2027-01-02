@@ -10,7 +10,7 @@ uintptr_t CD3DXRenderToEnvMap_scalar_deleting_dtor(struct o_102da79f_0 *self, ui
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    ((XI_AT(-8) CD3DXRenderToEnvMap_dtor((struct o_102e90d8_0 *)self, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
+    ((XI_AT(-8) CD3DXRenderToEnvMap_dtor(self, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
     if ((arg_0x4 & 1u) != 0u)
     {
         (XI_AT(-12) operator_delete((uintptr_t)self, &pnx_callee_eax, &pnx_callee_ecx));

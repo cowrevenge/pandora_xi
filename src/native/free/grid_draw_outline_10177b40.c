@@ -3,18 +3,18 @@
 #include "grid_draw_outline_10177b40.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_10177b40_3 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
+void grid_draw_outline(uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_10177b40_3 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_8c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-128)))
 #define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-112)))
+#define l_78 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
@@ -28,19 +28,19 @@ void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_1
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
     struct o_100013c0_t3 l_80;
     struct o_100013c0_t3 l_7c;
-    struct o_10014390_v713 l_78;
-    struct o_10014390_v713 l_74;
-    struct o_10014390_v713 l_70;
+    struct o_10005a40_v6653 l_78;
+    struct o_10005a40_v6653 l_74;
+    struct o_10005a40_v6653 l_70;
     struct o_100013c0_t3 l_6c;
     struct o_100013c0_t3 l_60;
     struct o_100013c0_t3 l_5c;
@@ -54,9 +54,9 @@ void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_1
     struct o_100013c0_t3 l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10014390_v713 l_18;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_10;
+    struct o_10005a40_v6653 l_18;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
     struct o_100013c0_t3 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -128,10 +128,10 @@ void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_1
     {
         l_80.f_0 = 0u;
         l_84.f_0 = 7u;
-        t15 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        t15 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
         l_88.f_0 = t15;
         *out_eax = t15;
-        t16 = XI_CALL_AT(-124, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t15)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t15)), (uintptr_t)0u, 3u, (uintptr_t)t15, (uintptr_t)7u, (uintptr_t)0u);
+        t16 = XI_CALL_AT(-124, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t15)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t15)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t15, (uintptr_t)7u, (uintptr_t)0u);
         eax = t16;
     }
     l_80.f_0 = 0x18u;
@@ -151,10 +151,10 @@ void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_1
         edx = t17;
         l_7c.f_0 = 1u;
         l_80.f_0 = 7u;
-        t18 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        t18 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
         l_84.f_0 = t18;
         *out_edx = edx;
-        XI_CALL_AT(-120, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t18)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t18)), (uintptr_t)0u, 3u, (uintptr_t)t18, (uintptr_t)7u, (uintptr_t)1u);
+        XI_CALL_AT(-120, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t18)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t18)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t18, (uintptr_t)7u, (uintptr_t)1u);
         t19 = (*out_edx);
         edx = t19;
     }
@@ -190,4 +190,4 @@ void grid_draw_outline(uintptr_t arg4, uintptr_t arg5, uint32_t arg6, struct o_1
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define grid_draw_outline(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) grid_draw_outline((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_10177b40_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define grid_draw_outline(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) grid_draw_outline((a0), (a1), (a2), (struct o_10177b40_3 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

@@ -39,13 +39,13 @@ void sqsnShadowVolumeBeginVB(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     if (((struct o_1024d2e0_v104 *)g_1099d200)->f_13c == 0)
     {
         eax = g_1099d200 + 0x13cu;
-        XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_5c, 0x12u, (uintptr_t)0u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0u, 6u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0xafc80u, (uintptr_t)0x208u, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)eax);
+        XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_5c, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0u, 6u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0xafc80u, (uintptr_t)0x208u, (uintptr_t)2u, (uintptr_t)0u, (uintptr_t)eax);
     }
     t1 = (uintptr_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_13c;
-    *out_eax = *(&g_10669158.f_2c4);
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     *out_edx = t1;
-    t2 = *(&g_10669158.f_2c4);
-    t3 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
+    t2 = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
+    t3 = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
     t4 = XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)t3)->f_14c, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0xcu);
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
@@ -63,10 +63,10 @@ void sqsnShadowVolumeBeginVB(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
         t7 = (*out_edx);
         edx = t7;
     }
-    *out_eax = *(&g_10669158.f_2c4);
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     *out_edx = edx;
-    t8 = *(&g_10669158.f_2c4);
-    t9 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
+    t8 = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
+    t9 = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
     t10 = XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)t9)->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)2u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -79,7 +79,7 @@ void sqsnShadowVolumeBeginVB(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *
     }
     t13 = g_1099d200 + 0x140u;
     t14 = (uintptr_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_13c;
-    XI_CALL_AT(0, (uintptr_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_13c->a_0[0].f_0->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 5u, (uintptr_t)t14, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0x2000u);
+    XI_CALL_AT(0, (uintptr_t)(*((struct o_1024d2e0_v104 *)g_1099d200)->f_13c)->f_2c, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 5u, (uintptr_t)t14, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0x2000u);
     return;
 }
 

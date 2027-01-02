@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "png_get_int_32_102c455f.h"
 
-uint32_t png_get_int_32(struct o_102c453c_0 *arg1)
+uint32_t png_get_int_32(uintptr_t arg1)
 {
-    return (((arg1->f_0_1 * 0x1000000u) + (arg1->f_1_1 * 0x10000u)) + (arg1->f_2_1 * 0x100u)) + arg1->f_3_1;
+    return (((((struct o_1000c900_v111 *)arg1)->f_0 * 0x1000000u) + (((struct o_1000c900_v111 *)arg1)->f_1 * 0x10000u)) + (((struct o_1000c900_v111 *)arg1)->f_2 * 0x100u)) + ((struct o_1000c900_v111 *)arg1)->f_3;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_int_32(a0) png_get_int_32((struct o_102c453c_0 *)(uintptr_t)(a0))
+#define png_get_int_32(a0) png_get_int_32((uintptr_t)(uintptr_t)(a0))

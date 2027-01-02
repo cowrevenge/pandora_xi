@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019f8b0 */
 #define XI_TYPED
 #include "FsFileThreadManager_FsFileThreadManager_addFileEvent_1019f8b0.h"
+#include "FsFileQueue_addFileEvent_101a0be0.h"
 #include "FsFileThreadSync_fileAwake_101a0910.h"
 #include "FsFileThreadSync_mainSleep_101a0930.h"
 
-/* not converted yet: FsFileQueue_addFileEvent */
-#ifdef XI_JUDGE32
-#include "FsFileQueue_addFileEvent_101a0be0.h"
-#ifdef XI_STACK
-#define FsFileQueue_addFileEvent(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(FsFileQueue_addFileEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define FsFileQueue_addFileEvent(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(FsFileQueue_addFileEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t FsFileQueue_addFileEvent(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define FsFileQueue_addFileEvent(sp, ...) (FsFileQueue_addFileEvent)(__VA_ARGS__)
-#endif
 uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_0 *self, struct x_FsFepPalette *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -39,7 +28,7 @@ uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_
     uint32_t t8;
     uintptr_t t9;
     t1 = self->f_8;
-    t2 = ((uint32_t)FsFileQueue_addFileEvent(-24, (uintptr_t)t1->f_4, (uintptr_t)arg1, in_edx, out_edx));
+    t2 = FsFileQueue_addFileEvent((struct o_101a0be0_0 *)t1->f_4, (struct o_101a0be0_1 *)arg1, in_edx, out_edx);
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
     {
@@ -83,7 +72,7 @@ L_1019f8ce:;
         goto L_1019f917;
     }
     ebx = ebx + 0x3e8u;
-    t8 = ((uint32_t)FsFileQueue_addFileEvent(-24, (uintptr_t)self->f_8->f_4, (uintptr_t)arg1, edx, out_edx));
+    t8 = FsFileQueue_addFileEvent((struct o_101a0be0_0 *)self->f_8->f_4, (struct o_101a0be0_1 *)arg1, edx, out_edx);
     t9 = (*out_edx);
     if (((int32_t)t8) < 0)
     {
@@ -114,8 +103,6 @@ L_1019f921:;
     *out_edx = edx;
     return esi;
 }
-
-#undef FsFileQueue_addFileEvent
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsFileThreadManager_FsFileThreadManager_addFileEvent(a0, a1, a2, a3, a4) (XI_SP(a3) FsFileThreadManager_FsFileThreadManager_addFileEvent((struct o_1019f8b0_0 *)(uintptr_t)(a0), (struct x_FsFepPalette *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

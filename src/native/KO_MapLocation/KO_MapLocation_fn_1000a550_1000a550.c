@@ -1,26 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000a550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000a550 */
+#define XI_TYPED
 #include "KO_MapLocation_fn_1000a550_1000a550.h"
 #include "KO_MapLocation_fn_1000a5a0_1000a5a0.h"
 
-void KO_MapLocation_fn_1000a550(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
+void KO_MapLocation_fn_1000a550(void *self, uintptr_t arg1, uintptr_t arg2, struct o_1000a550_3 *arg3)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_1026be74_v2653 *)(uintptr_t)(xi_my + (-16)))
+#else
+    struct o_10005a40_v6732 l_24;
+    struct o_100013c0_t3 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_100013c0_t3 l_14;
+    struct o_1026be74_v2653 l_10;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_edx = 0u;
+    uintptr_t reg_edx = 0u;
     uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
-    unsigned pnx_callee_top = 0u;
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0x3f800000u));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
-    { xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu)); (KO_MapLocation_fn_1000a5a0(XI_CAST(struct KO_MapLocation *, (uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, arg2, arg3, reg_edi, reg_esi, (pnx_sp0_src - 0x28u), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_edx), pnx_callee_eax); }
+    uint32_t pnx_callee_top = 0u;
+    l_14.f_0 = 0xffffffffu;
+    l_18.f_0 = (uintptr_t)(&l_10);
+    l_1c.f_0 = (uintptr_t)arg3;
+    l_20.f_0 = (uint32_t)arg2;
+    l_24.f_0 = arg1;
+    l_10.f_0 = 0u;
+    ((struct o_100013c0_t3 *)&l_10.p_4)->f_0 = 0x3f800000u;
+    ((struct o_100013c0_t3 *)&l_10.p_8)->f_0 = 0u;
+    ((struct o_100013c0_t3 *)&l_10.p_c)->f_0 = 0x3f800000u;
+    {
+        l_14.f_0 = 0xffffffffu;
+        ((XI_AT(-40) KO_MapLocation_fn_1000a5a0((struct o_1000a5a0_0 *)self, (struct o_1000a5a0_1 *)(&l_10), arg1, arg2, (struct o_1000a5a0_4 *)arg3, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_edx)), pnx_callee_eax);
+    }
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_fn_1000a550(a0, a1, a2, a3, a4) (XI_SP(a4) KO_MapLocation_fn_1000a550((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1000a550_3 *)(uintptr_t)(a3)))

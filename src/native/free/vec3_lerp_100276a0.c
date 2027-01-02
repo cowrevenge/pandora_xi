@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "vec3_lerp_100276a0.h"
 
-uintptr_t vec3_lerp(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t vec3_lerp(struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, struct o_10003890_v392 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -19,4 +19,4 @@ uintptr_t vec3_lerp(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_lerp(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)vec3_lerp((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7)))
+#define vec3_lerp(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)vec3_lerp((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7)))

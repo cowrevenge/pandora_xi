@@ -23,7 +23,7 @@ void FsSkb_pasteShapes(struct o_101af750_0 *self, uint32_t arg2, uintptr_t arg_0
     uint32_t edi;
     uintptr_t loc_14;
     uintptr_t loc_4;
-    struct o_10001e70_v187 *t1;
+    struct o_10001520_v178 *t1;
     uint32_t *t10;
     uint32_t t2;
     uintptr_t t3;
@@ -41,7 +41,7 @@ void FsSkb_pasteShapes(struct o_101af750_0 *self, uint32_t arg2, uintptr_t arg_0
     {
         eax = ((uint32_t)self->f_8 & 0xffff0000u) | ((struct o_10118980_0 *)self->f_8)->f_4c;
         edi = (uint32_t)arg_0x4;
-        t1 = ((struct o_10001e70_v187 *)arg_0xc);
+        t1 = ((struct o_10001520_v178 *)arg_0xc);
         arg_0x4 = (uintptr_t)t1;
         ebx = 0u;
         loc_4 = (uint32_t)((int16_t)((uint32_t)eax));
@@ -65,9 +65,9 @@ void FsSkb_pasteShapes(struct o_101af750_0 *self, uint32_t arg2, uintptr_t arg_0
         }
         t6 = (ecx & 0xffffff00u) | (ecx == edi);
         t7 = arg_0xc;
-        t8 = (t6 & 0xffff0000u) | ((struct o_10023290_v50 *)eax)->f_2;
-        t9 = ((uint32_t)t7 & 0xffff0000u) | ((struct o_10023290_v50 *)eax)->f_0;
-        (XI_AT(-40) FsSkb_FsSkb_paste_shape_item(t6, loc_14, t9, t8, t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, (uintptr_t)((struct o_10023290_v50 *)eax)));
+        t8 = (t6 & 0xffff0000u) | ((struct o_100224d0_v747 *)eax)->f_2;
+        t9 = ((uint32_t)t7 & 0xffff0000u) | ((struct o_100224d0_v747 *)eax)->f_0;
+        (XI_AT(-40) FsSkb_FsSkb_paste_shape_item(t6, loc_14, t9, t8, t7, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, (uintptr_t)((struct o_100224d0_v747 *)eax)));
         t10 = ((uint32_t *)arg_0x4) + (1);
         arg_0x4 = (uintptr_t)t10;
         if (((int32_t)(edi + 1u)) < ((int32_t)arg2))

@@ -4,40 +4,18 @@
 #include "XiEvent_CodeMusicControl_shared_step_10246710.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
-
-/* not converted yet: YmMusicServer_PlayNow */
-#ifdef XI_JUDGE32
 #include "YmMusicServer_PlayNow_100378b0.h"
-#ifdef XI_STACK
-#define YmMusicServer_PlayNow(sp, a0, a1, a3, a4, a5, a6, a7, a8) (YmMusicServer_PlayNow)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define YmMusicServer_PlayNow(sp, a0, a1, a3, a4, a5, a6, a7, a8) (YmMusicServer_PlayNow)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void YmMusicServer_PlayNow(uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmMusicServer_PlayNow(sp, ...) (YmMusicServer_PlayNow)(__VA_ARGS__)
-#endif
-/* not converted yet: YmMusicServer_Volume */
-#ifdef XI_JUDGE32
 #include "YmMusicServer_Volume_10037a30.h"
-#ifdef XI_STACK
-#define YmMusicServer_Volume(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_Volume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define YmMusicServer_Volume(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(YmMusicServer_Volume)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t YmMusicServer_Volume(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define YmMusicServer_Volume(sp, ...) (YmMusicServer_Volume)(__VA_ARGS__)
-#endif
+
 void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_edi, struct o_100afee0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -129,7 +107,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -163,7 +141,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -175,7 +153,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -187,7 +165,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -232,7 +210,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -266,7 +244,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -278,7 +256,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -290,7 +268,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             edx = (*out_edx);
             self = machine_esi;
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -301,7 +279,7 @@ void XiEvent_CodeMusicControl(uint32_t pnx_entry, struct o_100afee0_0 *self, uin
             ecx = (uintptr_t)((struct o_10004f10_18 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
@@ -765,7 +743,7 @@ E_100b6eed:;
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    ((uint32_t)YmMusicServer_Volume(-20, t11, t9, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx));
+    YmMusicServer_Volume(t11, t9, (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 6u));
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -825,7 +803,7 @@ E_100b6f3c:;
             if (edi != 0)
             {
             E_100b6f5d:;
-                (YmMusicServer_PlayNow(-16, edi, edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+                ((XI_AT(-16) YmMusicServer_PlayNow(edi, edx, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
             }
         }
     }
@@ -838,8 +816,6 @@ E_100b6f6e:;
     return;
 }
 
-#undef YmMusicServer_PlayNow
-#undef YmMusicServer_Volume
 #undef l_4
 #undef l_8
 #undef l_c

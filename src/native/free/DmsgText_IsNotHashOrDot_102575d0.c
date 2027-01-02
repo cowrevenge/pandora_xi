@@ -11,7 +11,7 @@ uint32_t DmsgText_IsNotHashOrDot(uintptr_t param, uintptr_t *out_edx)
     }
     else
     {
-        uint32_t c = ((struct o_1007a4c0_2 *)param)->f_0_1;
+        uint32_t c = ((struct o_100091b0_v1021 *)param)->f_0_1;
         eax = ((uint32_t)param & 0xFFFFFF00u) | (((c == 0x23u) || (c == 0x2eu)) ? 0u : 1u);
     }
     *out_edx = (*out_edx);

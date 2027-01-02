@@ -31,13 +31,13 @@ uint32_t GNString_bit_math_small(struct o_10109700_0 *self, uint32_t in_cf, uint
     arg_0x4 = (uintptr_t)t1;
     {
         pnx_callee_eax = (uintptr_t)t1;
-        return (XI_AT(0) GNString_do_tolower_b(0u, (uintptr_t)self, (struct o_10064440_0 *)((struct o_10109700_v9 *)arg_0x4), in_cf, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10004f10_18 *)reg_edi, (struct o_10004f10_18 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        return (XI_AT(0) GNString_do_tolower_b(0u, (uintptr_t)self, (struct o_10067de0_1 *)((struct o_10109700_v9 *)arg_0x4), in_cf, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10004f10_18 *)reg_edi, (struct o_10004f10_18 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
 L_1010971b:;
     arg_0x4 = 0u;
     {
         pnx_callee_eax = 0u;
-        return (XI_AT(0) GNString_do_tolower_b(0u, (uintptr_t)self, (struct o_10064440_0 *)((struct o_10004f10_18 *)arg_0x4), in_cf, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10004f10_18 *)reg_edi, (struct o_10004f10_18 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        return (XI_AT(0) GNString_do_tolower_b(0u, (uintptr_t)self, (struct o_10067de0_1 *)((struct o_10004f10_18 *)arg_0x4), in_cf, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebx, (struct o_10004f10_18 *)reg_edi, (struct o_10004f10_18 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
 L_10109726:;
     return 0u;

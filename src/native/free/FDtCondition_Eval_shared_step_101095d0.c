@@ -18,7 +18,7 @@ uintptr_t FDtCondition_Eval_shared_step(struct o_10109570_0 *self, uintptr_t in_
         goto L_101095eb;
     }
     eax = (uintptr_t)((struct o_101095d0_3 *)eax)->f_4;
-    t1 = ((struct o_10067b70_2 *)eax)->f_4;
+    t1 = ((struct o_10067c60_1 *)eax)->f_4;
     arg_0x4 = (uintptr_t)t1;
     return GNString_GetAt((uintptr_t)self, (uint8_t *)((struct x_menu_conf1 *)arg_0x4), reg_ebx);
 L_101095eb:;

@@ -1,101 +1,127 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec730.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ec730 */
+#define XI_TYPED
 #include "item_copy_block_routine_a_100ec730.h"
 
-uint32_t item_copy_block_routine_a(uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t item_copy_block_routine_a(struct o_100ec730_0 *arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t arg_0x4, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-
     if (arg_0x4 != 0u)
     {
         edx = arg_0x4;
         goto L_100ec74a;
     }
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    if (g_104dfd98 == 0)
     {
         eax = in_eax;
-        edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        edx = g_104dfd98;
         goto L_100ec822;
     }
-    edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-L_100ec74a: ;
-    t1 = xi_ld16(XI_PTR(unsigned char *, edx + 0x19a50u));
+    edx = g_104dfd98;
+L_100ec74a:;
+    t1 = ((struct o_100ec730_v3 *)edx)->f_19a50;
     arg_0x4 = 0x10u;
     ebp = 0u;
     edi = (in_edi & 0xffff0000u) | t1;
-L_100ec75f: ;
-    if ((uint16_t)ebp >= (uint16_t)edi)
+L_100ec75f:;
+    if (((uint16_t)ebp) >= ((uint16_t)((uint32_t)edi)))
     {
         eax = (uint16_t)ebp;
         goto L_100ec7ab;
     }
     eax = (uint16_t)ebp;
-    if (xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d1u)) != xi_ld8(XI_PTR(unsigned char *, arg3 + 5u)))
+    if (((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_1_1 != arg3->f_5)
     {
-        ecx = (eax * 3u & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d1u));
+        ecx = ((eax * 3u) & 0xffffff00u) | ((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_1_1;
         goto L_100ec78c;
     }
-    ecx = (eax * 3u & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d1u));
-    esi = eax * 0x18u + edx + 0x9868u;
-    if (xi_ld8(XI_PTR(unsigned char *, esi + 0x1006au)) == xi_ld8(XI_PTR(unsigned char *, arg3 + 6u))) goto L_100ec7cd;
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi + 0x1006au));
-L_100ec78c: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d0u)) != 0u)
+    ecx = ((eax * 3u) & 0xffffff00u) | ((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_1_1;
+    esi = (uintptr_t)(((unsigned char *)((struct o_100ec730_v3 *)edx) + 39016 + ((int32_t)eax) * 24));
+    if (((struct o_100ebf80_v11 *)esi)->f_1006a == arg3->f_6)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d0u));
+        goto L_100ec7cd;
+    }
+    ecx = (ecx & 0xffffff00u) | ((struct o_100ebf80_v11 *)esi)->f_1006a;
+L_100ec78c:;
+    if (((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_0_1 != 0u)
+    {
+        ecx = (ecx & 0xffffff00u) | ((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_0_1;
     }
     else
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax * 0x18u + edx + 0x198d0u));
+        ecx = (ecx & 0xffffff00u) | ((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax].f_0_1;
         arg_0x4 = ebp;
     }
-    if ((uint16_t)(ebp + 1u) < 0x10u)
+    if (((uint16_t)(ebp + 1u)) < 0x10u)
     {
         ebp = ebp + 1u;
         goto L_100ec75f;
     }
-L_100ec7f3: ;
-    if ((uint16_t)arg_0x4 >= 0x10u)
+L_100ec7f3:;
+    if (((uint16_t)arg_0x4) >= 0x10u)
     {
         eax = arg_0x4;
     }
     else
     {
         eax = arg_0x4;
-        if (xi_ld8(XI_PTR(unsigned char *, arg3 + 4u)) != 0u)
+        if (arg3->f_4 != 0u)
         {
-            esi = arg3 + 4u;
-            edi = edx + (uint16_t)eax * 0x18u + 0x198d0u;
+            esi = (uintptr_t)(&arg3->f_4);
+            edi = (uintptr_t)(&((struct o_100ec730_v3 *)edx)->a_198d0[(uint16_t)eax]);
             ecx = 6u;
-            while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-            eax = (uint16_t)eax + 0xaafu;
+            while (ecx)
+            {
+                ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+                esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+                edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+                ecx--;
+            }
+            eax = ((uint16_t)eax) + 0xaafu;
         }
     }
-L_100ec822: ;
+L_100ec822:;
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-L_100ec7ab: ;
-    esi = arg3 + 4u;
-    edi = eax * 0x18u + edx + 0x198d0u;
+L_100ec7ab:;
+    esi = (uintptr_t)(&arg3->f_4);
+    edi = (uintptr_t)(&((struct o_100ec730_v3 *)edx)->a_198d0[(int32_t)eax]);
     ecx = 6u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st16(XI_PTR(unsigned char *, edx + 0x19a50u), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, edx + 0x19a50u)) + 1u)));
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_100ec730_v3 *)edx)->f_19a50 = (uint16_t)((uint16_t)(((struct o_100ec730_v3 *)edx)->f_19a50 + 1u));
     eax = eax + 0xaafu;
-L_100ec7ed: ;
-    if ((uint16_t)ebp < 0x10u) goto L_100ec822;
+L_100ec7ed:;
+    if (((uint16_t)ebp) < 0x10u)
+    {
+        goto L_100ec822;
+    }
     goto L_100ec7f3;
-L_100ec7cd: ;
-    esi = arg3 + 4u;
-    edi = edx + (uint16_t)ebp * 0x18u + 0x198d0u;
+L_100ec7cd:;
+    esi = (uintptr_t)(&arg3->f_4);
+    edi = (uintptr_t)(&((struct o_100ec730_v3 *)edx)->a_198d0[(uint16_t)ebp]);
     ecx = 6u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    eax = (uint16_t)ebp * 3u + 0x200du;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    eax = (((uint16_t)ebp) * 3u) + 0x200du;
     goto L_100ec7ed;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_copy_block_routine_a(a0, a1, a2, a3, a4, a5, a6) item_copy_block_routine_a((struct o_100ec730_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (uintptr_t *)(uintptr_t)(a6))

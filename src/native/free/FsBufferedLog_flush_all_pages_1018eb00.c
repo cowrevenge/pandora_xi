@@ -4,32 +4,21 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMsgWinData_CTkMsgWinData_reinit_lines_101271c0.h"
 #include "CTkMsgWinData_fn_10127f00_10127f00.h"
+#include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "FsLogPage_AllocBuffer_1018e1a0.h"
 #include "FsLogPage_InitPage_1018e0a0.h"
 #include "fsDrawString_1018e6f0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: FsBufferedLog_write_page_to_file */
-#ifdef XI_JUDGE32
-#include "FsBufferedLog_write_page_to_file_1018e0e0.h"
-#ifdef XI_STACK
-#define FsBufferedLog_write_page_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FsBufferedLog_write_page_to_file)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#else
-#define FsBufferedLog_write_page_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FsBufferedLog_write_page_to_file)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
-#endif
-#else
-extern void FsBufferedLog_write_page_to_file(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsBufferedLog_write_page_to_file(sp, ...) (FsBufferedLog_write_page_to_file)(__VA_ARGS__)
-#endif
-uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -84,7 +73,7 @@ uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_e
         *out_edx = in_edx;
         {
             pnx_callee_eax = (*out_eax);
-            t2 = (FsBufferedLog_write_page_to_file(-16, 0x0u, (uintptr_t)edi, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            t2 = ((XI_AT(-16) FsBufferedLog_write_page_to_file(0u, (struct o_1018e0e0_1 *)edi, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebx, (struct o_1018e0e0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -129,19 +118,19 @@ uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_e
     t13 = (uint32_t)(*out_edx);
     if (self->f_c == 0)
     {
-        ecx = (uintptr_t)self->f_c;
+        ecx = self->f_c;
         edx = t13;
     }
     else
     {
         eax = t12;
-        ecx = (uintptr_t)self->f_c;
+        ecx = self->f_c;
         *out_edx = (uintptr_t)((struct o_1018eb00_v61 *)ecx)->f_0;
         t14 = ((struct o_1018eb00_v61 *)ecx)->f_0;
-        XI_CALL_AT(-12, (uintptr_t)t14->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1018eb00_v61 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-12, (uintptr_t)t14->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
-        self->f_c = 0;
+        self->f_c = 0u;
         ecx = t15;
         edx = t16;
     }
@@ -172,11 +161,11 @@ uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_e
         eax = (uintptr_t)t20;
         edx = t21;
     }
-    self->f_c = ((struct o_1018eb00_v61 *)eax);
+    self->f_c = (uintptr_t)((struct o_1018eb00_v87 *)eax);
     if (g_10578158 != 0)
     {
         ecx = (uintptr_t)g_10578158;
-        *out_eax = (uintptr_t)((struct o_1018eb00_v61 *)eax);
+        *out_eax = (uintptr_t)((struct o_1018eb00_v87 *)eax);
         *out_edx = (uint32_t)edx;
         t22 = (XI_AT(-16) CTkMsgWinData_CTkMsgWinData_reinit_lines((uintptr_t)((struct o_100024f0_v65 *)ecx), (*out_edx), reg_esi, out_ecx, out_edx));
         t23 = (*out_edx);
@@ -185,10 +174,10 @@ uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_e
     }
     if (g_1057815c != 0)
     {
-        ecx = (uintptr_t)g_1057815c;
+        ecx = g_1057815c;
         *out_eax = eax;
         *out_edx = edx;
-        t24 = (XI_AT(-16) CTkMsgWinData_CTkMsgWinData_reinit_lines((uintptr_t)((struct o_1018eb00_v100 *)ecx), (*out_edx), reg_esi, out_ecx, out_edx));
+        t24 = (XI_AT(-16) CTkMsgWinData_CTkMsgWinData_reinit_lines(ecx, (*out_edx), reg_esi, out_ecx, out_edx));
         t25 = (*out_edx);
         eax = t24;
         edx = t25;
@@ -196,14 +185,13 @@ uint32_t FsBufferedLog_flush_all_pages(struct o_1018eb00_0 *self, uintptr_t in_e
     if (g_10578160 != 0)
     {
         ecx = (uintptr_t)g_10578160;
-        (CTkMsgWinData_fn_10127f00((struct o_10127f00_0 *)((struct o_10015510_v188 *)ecx), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+        (CTkMsgWinData_fn_10127f00((struct o_10127f00_0 *)((struct o_10010d20_v1130 *)ecx), &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
     }
     return 1u;
 }
 
-#undef FsBufferedLog_write_page_to_file
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsBufferedLog_flush_all_pages(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define FsBufferedLog_flush_all_pages(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) FsBufferedLog_flush_all_pages((struct o_1018eb00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

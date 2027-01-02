@@ -3,19 +3,8 @@
 #include "main_step_os_version_service_pack_string_10015f80.h"
 #include "App_SetErrorCode_100164c0.h"
 #include "os_return_true_indirect_100160b0.h"
-
-/* not converted yet: os_version_service_pack_string */
-#ifdef XI_JUDGE32
 #include "os_version_service_pack_string_10015fc0.h"
-#ifdef XI_STACK
-#define os_version_service_pack_string(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(os_version_service_pack_string)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define os_version_service_pack_string(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(os_version_service_pack_string)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t os_version_service_pack_string(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define os_version_service_pack_string(sp, ...) (os_version_service_pack_string)(__VA_ARGS__)
-#endif
+
 void main_step_os_version_service_pack_string(uintptr_t in_edi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -40,7 +29,7 @@ void main_step_os_version_service_pack_string(uintptr_t in_edi, uint32_t in_zf, 
     *out_ecx = self;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = ((uint32_t)os_version_service_pack_string(-24, 0x0u, 0u, 0u, 4u, 0xau, 5u, 0u, reg_edi, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi));
+        t1 = (XI_AT(-24) os_version_service_pack_string(0u, 0u, 0u, 4u, 0xau, 5u, 0u, reg_edi, in_zf, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi));
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -87,8 +76,6 @@ L_10015fb9:;
         return;
     }
 }
-
-#undef os_version_service_pack_string
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define main_step_os_version_service_pack_string(a0, a1, a2, a3, a4, a5) (XI_SP(a2) main_step_os_version_service_pack_string((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

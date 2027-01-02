@@ -55,17 +55,17 @@ E_10152111:;
         goto L_1015212d;
     }
 E_1015211b:;
-    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000be50_v51 *)arg1, (uint32_t)eax + 0x214u, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000d400_0 *)arg1, (uint32_t)eax + 0x214u, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, (uint32_t)reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
 E_10152129:;
     return;
 L_1015212d:;
 E_1015212d:;
-    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000be50_v51 *)arg1, (uint32_t)eax + 0x7cu, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000d400_0 *)arg1, (uint32_t)eax + 0x7cu, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, (uint32_t)reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
 E_10152139:;
     return;
 L_1015213d:;
 E_1015213d:;
-    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000be50_v51 *)arg1, 0u, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
+    ((XI_AT(-16) CTkTrade_AddSystemMessage(0u, 0x1cu, (struct o_1000d400_0 *)arg1, 0u, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, (uint32_t)reg_edi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
 E_10152148:;
     return;
 }

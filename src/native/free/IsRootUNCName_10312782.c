@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10312782 */
 #define XI_TYPED
 #include "IsRootUNCName_10312782.h"
-
-/* not converted yet: fn_10317480 */
-#ifdef XI_JUDGE32
 #include "fn_10317480_10317480.h"
-#define fn_10317480(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10317480)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uint32_t IsRootUNCName(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -17,7 +11,7 @@ uint32_t IsRootUNCName(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintp
     uint32_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    t1 = ((uint32_t)fn_10317480(arg1, in_eax, (*out_edx), out_edx));
+    t1 = (uint32_t)fn_10317480(arg1, in_eax, (*out_edx), out_edx);
     t2 = (*out_edx);
     if (t1 < 5u)
     {
@@ -108,8 +102,6 @@ L_103127ee:;
     *out_edx = edx;
     return 0u;
 }
-
-#undef fn_10317480
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define IsRootUNCName(a0, a1, a2, a3, a4, a5) IsRootUNCName((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

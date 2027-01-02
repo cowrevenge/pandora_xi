@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcFriendFfxiCharPublicCheck_100e79a0.h"
 
-uint32_t gcFriendFfxiCharPublicCheck(uintptr_t arg1)
+uintptr_t gcFriendFfxiCharPublicCheck(uintptr_t arg1)
 {
     if ((((struct o_100e79a0_0 *)arg1)->f_b0 & 0x40u) != 0u)
     {
@@ -15,4 +15,4 @@ L_100e79b0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcFriendFfxiCharPublicCheck(a0) gcFriendFfxiCharPublicCheck((uintptr_t)(uintptr_t)(a0))
+#define gcFriendFfxiCharPublicCheck(a0) ((uint32_t)(uintptr_t)gcFriendFfxiCharPublicCheck((uintptr_t)(uintptr_t)(a0)))

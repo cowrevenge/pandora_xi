@@ -24,8 +24,8 @@ uintptr_t LockColorDriveTask_dtor(struct o_1005f3f0_0 *self, uintptr_t arg1, uin
     uintptr_t t7;
     uint32_t t8;
     uintptr_t t9;
-    t1 = self->f_78;
-    self->f_0 = (struct o_100013c0_v172 *)c_1032b9ec;
+    t1 = self->f_78_1;
+    self->f_0 = (struct o_10037730_v6 *)c_1032b9ec;
     self->f_34 = (uintptr_t)c_1032b9d0;
     if (((uint8_t)t1) == 0u)
     {
@@ -48,7 +48,7 @@ uintptr_t LockColorDriveTask_dtor(struct o_1005f3f0_0 *self, uintptr_t arg1, uin
             t4 = ((uintptr_t *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
             *out_edx = *t4;
             t5 = *t4;
-            t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_100441a0_v15 *)t5)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
+            t6 = XI_CALL_AT(-8, (uintptr_t)((struct o_1001ad00_v432 *)t5)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
             t7 = (*out_edx);
             eax = t6;
             edx = t7;

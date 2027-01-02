@@ -3,11 +3,11 @@
 #include "FsWordCategory_FsWordCategory_set_entries_101ba6e0.h"
 #include "TextInputFiles_Set_101bc7b0.h"
 
-uint32_t FsWordCategory_FsWordCategory_set_entries(struct o_101ba6e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t in_df)
+uintptr_t FsWordCategory_FsWordCategory_set_entries(struct o_101ba6e0_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df)
 {
     uint32_t af;
     uint32_t cf;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uintptr_t edi;
@@ -27,7 +27,7 @@ uint32_t FsWordCategory_FsWordCategory_set_entries(struct o_101ba6e0_0 *self, ui
     }
     eax = arg2;
     ebx = 0u;
-    esi = arg2 + 4u;
+    esi = (uint32_t)arg2 + 4u;
 L_101ba6f7:;
     if ((*((uintptr_t *)esi)) == 0)
     {
@@ -47,7 +47,7 @@ L_101ba6f7:;
     while (ecx)
     {
         {
-            uint8_t a = (uint8_t)eax;
+            uint8_t a = (uint8_t)((uint32_t)eax);
             uint8_t b = *((uint8_t *)edi);
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
@@ -80,11 +80,11 @@ L_101ba6f7:;
     }
     eax = arg1;
 L_101ba72b:;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_101ba734:;
-    return eax & 0xffffff00u;
+    return ((uint32_t)eax) & 0xffffff00u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCategory_FsWordCategory_set_entries(a0, a1, a2, a3, a4) FsWordCategory_FsWordCategory_set_entries((struct o_101ba6e0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3))
+#define FsWordCategory_FsWordCategory_set_entries(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsWordCategory_FsWordCategory_set_entries((struct o_101ba6e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

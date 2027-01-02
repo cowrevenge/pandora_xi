@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c3a90 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiFileImpl__getFileName_101c3a90.h"
+#include "fn_10312980_10312980.h"
 
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
@@ -14,38 +16,31 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
-#include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
 uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_144 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-324)))
-#define l_140 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-320)))
-#define l_13c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(uintptr_t *)(uintptr_t)(xi_my + (-308)))
-#define l_130 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-304)))
-#define l_12c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(uintptr_t *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_1020f960_v511 *)(uintptr_t)(xi_my + (-292)))
+#define l_144 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-324)))
+#define l_140 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-320)))
+#define l_13c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-316)))
+#define l_138 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-312)))
+#define l_134 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-308)))
+#define l_130 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-304)))
+#define l_12c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-300)))
+#define l_128 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_100669d0_v1636 *)(uintptr_t)(xi_my + (-292)))
 #define l_120 ((uint8_t *)(uintptr_t)(xi_my + (-288)))
 #define l_100 ((uint8_t *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_144;
-    struct o_10010020_4 l_140;
-    struct o_10010020_4 l_13c;
-    struct o_10010020_4 l_138;
-    uintptr_t l_134;
-    struct o_10010020_4 l_130;
-    struct o_10010020_4 l_12c;
-    uintptr_t l_128;
-    struct o_1020f960_v511 l_124;
+    struct o_10005a40_v6732 l_144;
+    struct o_10005a40_v6732 l_140;
+    struct o_10005a40_v6732 l_13c;
+    struct o_10005a40_v6732 l_138;
+    struct o_10005a40_v6146 l_134;
+    struct o_10005a40_v6732 l_130;
+    struct o_10005a40_v6732 l_12c;
+    struct o_10005a40_v6146 l_128;
+    struct o_100669d0_v1636 l_124;
     uint8_t l_120[32];
     uint8_t l_100[256];
 #endif
@@ -162,8 +157,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3ac1;
@@ -219,8 +214,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3b13;
@@ -257,8 +252,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3b3f;
@@ -348,12 +343,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bbe;
@@ -370,12 +365,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bc5;
@@ -392,12 +387,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bc9;
@@ -414,12 +409,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bce;
@@ -436,12 +431,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bdb;
@@ -458,12 +453,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3be2;
@@ -480,12 +475,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3be7;
@@ -502,12 +497,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_ebp = l_134;
+            in_ebp = l_134.f_0;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebp = l_134;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebp = l_134.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3bfb;
@@ -527,8 +522,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c05;
@@ -548,8 +543,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c09;
@@ -569,8 +564,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c18;
@@ -590,8 +585,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c1a;
@@ -611,8 +606,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c29;
@@ -632,8 +627,8 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebx = l_128;
-            *out_ebx = l_128;
+            in_ebx = l_128.f_0;
+            *out_ebx = l_128.f_0;
             *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_101c3c3e;
@@ -754,7 +749,7 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             loc_130 = l_130.f_0;
             loc_12c = l_12c.f_0;
-            loc_128 = l_128;
+            loc_128 = l_128.f_0;
             goto E_101c3ccf;
         case 36:
             eax = (*out_eax);
@@ -772,7 +767,7 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             loc_130 = l_130.f_0;
             loc_12c = l_12c.f_0;
-            loc_128 = l_128;
+            loc_128 = l_128.f_0;
             goto E_101c3cd3;
         case 37:
             eax = (*out_eax);
@@ -790,7 +785,7 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             loc_130 = l_130.f_0;
             loc_12c = l_12c.f_0;
-            loc_128 = l_128;
+            loc_128 = l_128.f_0;
             goto E_101c3cde;
         case 38:
             eax = (*out_eax);
@@ -808,12 +803,12 @@ uint32_t XiFileImpl__getFileName(uint32_t pnx_entry, uintptr_t self, uintptr_t a
             of = in_of;
             loc_130 = l_130.f_0;
             loc_12c = l_12c.f_0;
-            loc_128 = l_128;
+            loc_128 = l_128.f_0;
             goto E_101c3ce8;
         default:
             break;
     }
-    l_128 = in_ebx;
+    l_128.f_0 = in_ebx;
     l_12c.f_0 = in_esi;
     l_130.f_0 = in_edi;
     if (((struct o_101c3a90_1 *)self)->f_4 == 0)
@@ -851,16 +846,16 @@ E_101c3ac1:;
     return 0xffffffffu;
 L_101c3ad0:;
 E_101c3ad0:;
-    t1 = xi_divu(((struct o_101c3a90_1 *)self)->f_c4->a_0[(int32_t)((uint32_t)arg1)], 0x1eu);
-    t2 = xi_modu(((struct o_101c3a90_1 *)self)->f_c4->a_0[(int32_t)((uint32_t)arg1)], 0x1eu);
-    l_134 = t2;
+    t1 = xi_divu(((struct o_101c3a90_1 *)self)->f_c4[(int32_t)((uint32_t)arg1)], 0x1eu);
+    t2 = xi_modu(((struct o_101c3a90_1 *)self)->f_c4[(int32_t)((uint32_t)arg1)], 0x1eu);
+    l_134.f_0 = t2;
     l_138.f_0 = t1;
     l_13c.f_0 = (uintptr_t)(&g_1037cd10);
     l_140.f_0 = (uintptr_t)(l_100);
     *out_ecx = 0x1eu;
     {
         l_138.f_0 = t1;
-        l_134 = t2;
+        l_134.f_0 = t2;
         l_130.f_0 = in_edi;
         pnx_callee_eax = (*out_eax);
         ((uint32_t)fn_10312031(-324, 0x0u, (*out_ecx), (uintptr_t)(l_100), (uintptr_t)(&g_1037cd10), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(l_100), (uintptr_t)(&g_1037cd10)));
@@ -877,11 +872,11 @@ E_101c3cd3:;
     edx = (uint32_t)arg2 - (uint32_t)esi;
 L_101c3cde:;
 E_101c3cde:;
-    t21 = *((uint8_t *)eax);
-    ((uint8_t *)eax)[(int32_t)((uint32_t)edx)] = (uint8_t)((uint8_t)t21);
+    t21 = ((struct o_10067cd0_v13 *)eax)->f_0_1;
+    *(uint8_t *)((unsigned char *)((struct o_10067cd0_v13 *)eax) + ((int32_t)((uint32_t)edx)) * XI_BY(1, 5)) = (uint8_t)((uint8_t)t21);
     if (((uint8_t)t21) != 0u)
     {
-        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        eax = (uintptr_t)(((unsigned char *)((struct o_10067cd0_v13 *)eax) + 1));
         ecx = ((uint32_t)ecx & 0xffffff00u) | t21;
         goto L_101c3cde;
     }
@@ -909,7 +904,7 @@ E_101c3b13:;
     return 0xffffffffu;
 L_101c3b22:;
 E_101c3b22:;
-    t4 = ((struct o_101c3a90_1 *)self)->f_c4->a_0[(int32_t)((uint32_t)arg1)];
+    t4 = ((struct o_101c3a90_1 *)self)->f_c4[(int32_t)((uint32_t)arg1)];
     t5 = ((struct o_101c3a90_1 *)self)->f_bc;
     t6 = ((uint8_t *)((struct o_101c3a90_1 *)self)->f_bc)[(int32_t)((uint32_t)arg1)];
     l_124.f_0_1 = (uint8_t)((uint8_t)t6);
@@ -932,7 +927,7 @@ E_101c3b4e:;
     if (((uint8_t)ecx) != 1u)
     {
     E_101c3b78:;
-        l_134 = (uint32_t)((uint32_t)eax & 0x7fu);
+        l_134.f_0 = (uint32_t)((uint32_t)eax & 0x7fu);
         l_138.f_0 = (uint32_t)((uint32_t)eax >> 7u);
         t8 = (uint8_t)l_124.f_0_4;
         l_13c.f_0 = t8;
@@ -942,7 +937,7 @@ E_101c3b4e:;
         {
             l_13c.f_0 = t8;
             l_138.f_0 = (uint32_t)((uint32_t)eax >> 7u);
-            l_134 = (uint32_t)((uint32_t)eax & 0x7fu);
+            l_134.f_0 = (uint32_t)((uint32_t)eax & 0x7fu);
             pnx_callee_eax = (*out_eax);
             ((uint32_t)fn_10312031(-328, 0x0u, (*out_ecx), (uintptr_t)(l_100), (uintptr_t)(&g_1037ccec), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(l_100), (uintptr_t)(&g_1037ccec)));
         }
@@ -956,14 +951,14 @@ E_101c3b4e:;
     else
     {
     E_101c3b53:;
-        l_134 = (uint32_t)((uint32_t)eax & 0x7fu);
+        l_134.f_0 = (uint32_t)((uint32_t)eax & 0x7fu);
         l_138.f_0 = (uint32_t)((uint32_t)eax >> 7u);
         l_13c.f_0 = (uintptr_t)(&g_1037cd00);
         l_140.f_0 = (uintptr_t)(l_100);
         *out_ecx = ecx;
         {
             l_138.f_0 = (uint32_t)((uint32_t)eax >> 7u);
-            l_134 = (uint32_t)((uint32_t)eax & 0x7fu);
+            l_134.f_0 = (uint32_t)((uint32_t)eax & 0x7fu);
             l_130.f_0 = in_edi;
             pnx_callee_eax = (*out_eax);
             ((uint32_t)fn_10312031(-324, 0x0u, (*out_ecx), (uintptr_t)(l_100), (uintptr_t)(&g_1037cd00), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(l_100), (uintptr_t)(&g_1037cd00)));
@@ -980,7 +975,7 @@ L_101c3ba8:;
 E_101c3ba8:;
     t10 = ((struct o_101c3a90_1 *)self)->f_80;
     l_124.f_0_1 = (uint8_t)0u;
-    l_134 = in_ebp;
+    l_134.f_0 = in_ebp;
     if (t10 == 0)
     {
         eax = l_124.f_0_4;
@@ -1011,9 +1006,9 @@ E_101c3ba8:;
             {
                 eax = (uintptr_t)((struct o_101c3a90_1 *)self)->a_c[(uint8_t)eax];
             E_101c3bdb:;
-                if (((struct o_101c3a90_v606 *)eax)->a_0[(int32_t)((uint32_t)arg1)].f_0 != 0u)
+                if (((struct o_101c2700_v48 *)eax)->a_0[(int32_t)((uint32_t)arg1)].f_0 != 0u)
                 {
-                    edx = ((struct o_101c3a90_v606 *)eax)->a_0[(int32_t)((uint32_t)arg1)].f_0;
+                    edx = ((struct o_101c2700_v48 *)eax)->a_0[(int32_t)((uint32_t)arg1)].f_0;
                 E_101c3be2:;
                     ebx = ((uint32_t)ebx & 0xffffff00u) | 1u;
                     esi = (uint32_t)eax + (uint32_t)edx;
@@ -1067,7 +1062,7 @@ E_101c3c1a:;
     }
     ecx = ((uint32_t)ecx & 0xffffff00u) | t12;
 E_101c3c29:;
-    edi = (uintptr_t)((struct x_menu_conf1 *)esi);
+    edi = esi;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -1106,13 +1101,13 @@ E_101c3c29:;
     }
     ecx = (~((uint32_t)ecx)) - 1u;
 E_101c3c3e:;
-    l_134 = 0x11u;
+    l_134.f_0 = 0x11u;
     l_138.f_0 = (uintptr_t)(&g_1037ccc8);
     l_13c.f_0 = esi;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t13 = ((uint32_t)fn_10312980(esi, (uintptr_t)(&g_1037ccc8), 0x11u, in_df));
+    t13 = (uint32_t)fn_10312980((struct x_menu_conf1 *)esi, (void *)(&g_1037ccc8), 0x11u, in_df);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (t13 != 0u)
@@ -1124,13 +1119,13 @@ E_101c3c3e:;
     ecx = t14;
     edx = t15;
 E_101c3c52:;
-    l_134 = (uint32_t)((uint32_t)esi + 0x11u);
+    l_134.f_0 = (uint32_t)((uint32_t)esi + 0x11u);
     l_138.f_0 = (uintptr_t)(&g_1037ccc0);
     l_13c.f_0 = (uintptr_t)(l_100);
     *out_ebx = ebx;
     *out_ecx = ecx;
     {
-        l_134 = (uint32_t)((uint32_t)esi + 0x11u);
+        l_134.f_0 = (uint32_t)((uint32_t)esi + 0x11u);
         l_130.f_0 = l_130.f_0;
         l_12c.f_0 = l_12c.f_0;
         pnx_callee_eax = (*out_eax);
@@ -1170,7 +1165,7 @@ E_101c3c52:;
     {
         ecx = (~((uint32_t)ecx)) - 1u;
         esi = (uintptr_t)(l_100);
-        loc_128 = l_128;
+        loc_128 = l_128.f_0;
         loc_12c = l_12c.f_0;
         loc_130 = l_130.f_0;
         goto L_101c3cd3;
@@ -1223,26 +1218,26 @@ E_101c3c8a:;
     ecx = (~((uint32_t)ecx)) - 1u;
 E_101c3c9d:;
     esi = (uintptr_t)(l_100);
-    loc_128 = l_128;
+    loc_128 = l_128.f_0;
     loc_12c = l_12c.f_0;
     loc_130 = l_130.f_0;
     goto L_101c3cd3;
 L_101c3c9f:;
 E_101c3c9f:;
-    l_134 = 0xdu;
+    l_134.f_0 = 0xdu;
     l_138.f_0 = (uintptr_t)(l_120);
     l_13c.f_0 = esi;
     *out_eax = eax;
     *out_ecx = (uintptr_t)(l_120);
     *out_edx = edx;
-    t17 = ((uint32_t)fn_10312980(esi, (uintptr_t)(l_120), 0xdu, in_df));
+    t17 = (uint32_t)fn_10312980((struct x_menu_conf1 *)esi, (void *)(l_120), 0xdu, in_df);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 != 0u)
     {
         ecx = t18;
         edx = t19;
-        loc_128 = l_128;
+        loc_128 = l_128.f_0;
         loc_12c = l_12c.f_0;
         loc_130 = l_130.f_0;
         goto L_101c3ccf;
@@ -1250,13 +1245,13 @@ E_101c3c9f:;
     eax = t17;
     ecx = t18;
 E_101c3cb3:;
-    l_134 = (uint32_t)((uint32_t)esi + 0xdu);
+    l_134.f_0 = (uint32_t)((uint32_t)esi + 0xdu);
     l_138.f_0 = (uintptr_t)(&g_1037ccc0);
     l_13c.f_0 = (uintptr_t)(l_100);
     *out_ebx = ebx;
     *out_ecx = ecx;
     {
-        l_134 = (uint32_t)((uint32_t)esi + 0xdu);
+        l_134.f_0 = (uint32_t)((uint32_t)esi + 0xdu);
         l_130.f_0 = l_130.f_0;
         l_12c.f_0 = l_12c.f_0;
         pnx_callee_eax = (*out_eax);
@@ -1265,7 +1260,7 @@ E_101c3cb3:;
     t20 = (*out_ecx);
     ecx = t20;
     esi = (uintptr_t)(l_100);
-    loc_128 = l_128;
+    loc_128 = l_128.f_0;
     loc_12c = l_12c.f_0;
     loc_130 = l_130.f_0;
     goto L_101c3cd3;
@@ -1280,7 +1275,6 @@ E_101c3ccf:;
 }
 
 #undef fn_10312031
-#undef fn_10312980
 #undef l_100
 #undef l_120
 #undef l_124

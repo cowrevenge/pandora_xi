@@ -9,9 +9,9 @@ uintptr_t YmResourceFile_do_Sub(uintptr_t in_edx, uintptr_t in_esi, uintptr_t *o
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
-    struct o_10072c90_v27 **ecx;
+    struct o_100013c0_t3 *ecx;
     uintptr_t edx;
-    struct o_10072c90_v27 *t1;
+    uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
     if (g_1047d124 == 0)
@@ -21,7 +21,7 @@ uintptr_t YmResourceFile_do_Sub(uintptr_t in_edx, uintptr_t in_esi, uintptr_t *o
     else
     {
         eax = (uintptr_t)g_1047d124;
-        eax = (uintptr_t)(*((struct o_n17938 **)eax));
+        eax = (uintptr_t)(*((struct o_10028cd0_v255 **)eax));
     }
     if (eax == 0)
     {
@@ -40,7 +40,7 @@ uintptr_t YmResourceFile_do_Sub(uintptr_t in_edx, uintptr_t in_esi, uintptr_t *o
             else
             {
                 eax = (uintptr_t)((struct o_10072c90_v4 *)eax)->f_2c;
-                eax = (uintptr_t)(*((struct o_10072c90_v27 **)eax));
+                eax = ((struct o_100013c0_t3 *)eax)->f_0;
             }
         }
         else
@@ -57,10 +57,10 @@ uintptr_t YmResourceFile_do_Sub(uintptr_t in_edx, uintptr_t in_esi, uintptr_t *o
             {
                 ecx = ((struct o_10072c90_v4 *)eax)->f_2c;
                 *out_edx = edx;
-                t1 = *ecx;
+                t1 = ecx->f_0;
                 (XI_AT(-12) YmResourceFile_Sub(0u, (struct o_10073b80_1 *)((struct o_10072c90_v4 *)eax), edx, in_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
                 t2 = (*out_edx);
-                eax = (uintptr_t)t1;
+                eax = t1;
                 edx = t2;
             }
         }

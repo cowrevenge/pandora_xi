@@ -11,7 +11,7 @@ uintptr_t FaqWndMainW_OnInitialUpdatePrimitive(struct o_102176b0_0 *self, uintpt
     uintptr_t t1;
     uintptr_t t2;
     self->f_2c0 = (uint8_t)1u;
-    t1 = (XI_AT(-12) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)self->a_0[0].f_8, 0x64u, 0xffffffffu, in_edx, &pnx_callee_eax, &reg_ecx, out_edx));
+    t1 = (XI_AT(-12) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)self->a_0[0].f_8_4, 0x64u, 0xffffffffu, in_edx, &pnx_callee_eax, &reg_ecx, out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

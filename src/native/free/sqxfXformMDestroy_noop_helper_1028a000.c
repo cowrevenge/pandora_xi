@@ -1,13 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028a000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028a000 */
+#define XI_TYPED
 #include "sqxfXformMDestroy_noop_helper_1028a000.h"
 
-void sqxfXformMDestroy_noop_helper()
+void sqxfXformMDestroy_noop_helper(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     return;
-/* COW_LIFTED END */
 }

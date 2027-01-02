@@ -6,28 +6,28 @@
 #include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 #include "draw_string_101c9780.h"
 
-uintptr_t CIwHnCancelSubA_OnDrawPrimitive(struct o_10150da0_0 *self, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CIwHnCancelSubA_OnDrawPrimitive(struct o_10150da0_0 *self, uint32_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10034c70_t32 *)(uintptr_t)(xi_my + (-44)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10111f10_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_1c (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-28)))
 #else
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_100013c0_t3 l_30;
-    struct o_10034c70_t32 l_2c;
+    struct o_10005a40_v6732 l_30;
+    struct o_10111f10_t3 l_2c;
     struct o_10002f00_r l_1c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -68,7 +68,7 @@ uintptr_t CIwHnCancelSubA_OnDrawPrimitive(struct o_10150da0_0 *self, uint32_t in
         t1 = self->f_14;
         {
             pnx_callee_eax = (*out_eax);
-            t2 = (XI_AT(-60) POL_ActiveHandleNameStrGet(0u, (void *)((struct o_10034c70_t32 *)(*out_ecx)), (struct o_100f1a60_2 *)(&l_2c), reg_edi, (*out_edx), (*out_esi), reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t2 = (XI_AT(-60) POL_ActiveHandleNameStrGet(0u, (void *)((struct o_10111f10_t3 *)(*out_ecx)), (struct o_100224d0_v1188 *)(&l_2c), reg_edi, (*out_edx), (*out_esi), reg_edi, (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t3 = (*out_ecx);
         if (((int32_t)t2) < 0)
@@ -123,7 +123,7 @@ uintptr_t CIwHnCancelSubA_OnDrawPrimitive(struct o_10150da0_0 *self, uint32_t in
             {
                 l_30.f_0 = l_30.f_0;
                 l_2c.f_0 = l_2c.f_0;
-                ((struct o_100013c0_t3 *)&l_2c.p_4)->f_0 = ((struct o_100013c0_t3 *)&l_2c.p_4)->f_0;
+                ((struct o_100013c0_t3 *)&l_2c.f_4)->f_0 = ((struct o_100013c0_t3 *)&l_2c.f_4)->f_0;
                 ((struct o_100013c0_t3 *)&l_2c.p_8)->f_0 = ((struct o_100013c0_t3 *)&l_2c.p_8)->f_0;
                 ((struct o_100013c0_t3 *)&l_2c.p_c)->f_0 = ((struct o_100013c0_t3 *)&l_2c.p_c)->f_0;
                 pnx_callee_eax = (*out_eax);
@@ -150,4 +150,4 @@ uintptr_t CIwHnCancelSubA_OnDrawPrimitive(struct o_10150da0_0 *self, uint32_t in
 #undef l_48
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwHnCancelSubA_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a12) CIwHnCancelSubA_OnDrawPrimitive((struct o_10150da0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))
+#define CIwHnCancelSubA_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a12) CIwHnCancelSubA_OnDrawPrimitive((struct o_10150da0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

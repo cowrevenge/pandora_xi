@@ -7,14 +7,14 @@ void FaqWndMainW_dtor(struct o_10217560_0 *self, uint32_t in_eax, uint32_t in_ed
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_100057d0_t3 *ecx;
+    struct o_1012d7f0_v71 *ecx;
     uint32_t edi;
     uint32_t edx;
-    struct o_100057d0_t3 **esi;
+    struct o_1012d7f0_v71 **esi;
     struct o_100057d0_v234 *t1;
     uintptr_t t2;
     uint32_t t3;
-    self->f_0 = (uintptr_t)c_1033bd58;
+    self->a_0[0].f_0_4 = (uintptr_t)c_1033bd58;
     eax = in_eax;
     edx = in_edx;
     esi = &self->a_2c4[0];
@@ -38,7 +38,7 @@ L_10217576:;
         edi = edi - 1u;
         goto L_10217576;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;

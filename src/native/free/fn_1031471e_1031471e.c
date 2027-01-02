@@ -35,7 +35,7 @@ uintptr_t fn_1031471e(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *o
     *out_edx = t2;
     return t1;
 L_10314738:;
-    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x103u;
+    return ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x103u;
     return 0u;
 }
 

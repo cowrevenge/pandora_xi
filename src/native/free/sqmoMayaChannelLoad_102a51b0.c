@@ -3,6 +3,7 @@
 #include "sqmoMayaChannelLoad_102a51b0.h"
 #include "sqIOReadItems_10292420.h"
 #include "sqmoMayaChannelLoad_in_file_sqmoMayaChannel_102a48c0.h"
+#include "sqmoMayaChannelLoad_inner_step_102a5450.h"
 #include "sqmoMayaChannelLoad_step_sqIOReadItems_102a53a0.h"
 
 /* not converted yet: sq_debug_printf */
@@ -17,56 +18,44 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqmoMayaChannelLoad_inner_step */
-#ifdef XI_JUDGE32
-#include "sqmoMayaChannelLoad_inner_step_102a5450.h"
-#ifdef XI_STACK
-#define sqmoMayaChannelLoad_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (sqmoMayaChannelLoad_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#else
-#define sqmoMayaChannelLoad_inner_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) (sqmoMayaChannelLoad_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#endif
-#else
-extern void sqmoMayaChannelLoad_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmoMayaChannelLoad_inner_step(sp, ...) (sqmoMayaChannelLoad_inner_step)(__VA_ARGS__)
-#endif
-uintptr_t sqmoMayaChannelLoad(uint32_t pnx_entry, void *self, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, struct o_102a51b0_7 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t sqmoMayaChannelLoad(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_102a51b0_7 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_74;
-    struct o_10010020_4 l_70;
-    struct o_10010020_4 l_6c;
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
-    struct o_100013c0_t3 l_54;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6732 l_70;
+    struct o_10005a40_v6732 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6732 l_54;
     struct o_100013c0_t3 l_50;
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = (uint32_t)arg_0x4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -74,7 +63,7 @@ uintptr_t sqmoMayaChannelLoad(uint32_t pnx_entry, void *self, uintptr_t in_eax, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
     uintptr_t eax;
@@ -235,7 +224,7 @@ E_102a51e4:;
     l_58.f_0 = edi;
     l_5c.f_0 = 1u;
     l_60.f_0 = 4u;
-    l_64.f_0 = (uintptr_t)(&a_4);
+    l_64.f_0 = (uintptr_t)(&arg_at_4);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     {
@@ -246,7 +235,7 @@ E_102a51e4:;
         l_44.f_0 = l_44.f_0;
         l_40.f_0 = l_40.f_0;
         l_3c.f_0 = l_3c.f_0;
-        (XI_AT(-104) sqIOReadItems(((void *)(*out_ecx)), (struct o_100de9a0_0 *)edi, (uintptr_t)(&a_4), 4u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-104) sqIOReadItems(((void *)(*out_ecx)), (struct o_100496f0_v2939 *)edi, (uintptr_t)(&arg_at_4), 4u, 1u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -313,7 +302,7 @@ E_102a522d:;
         l_48.f_0 = l_48.f_0;
         l_44.f_0 = l_44.f_0;
         l_40.f_0 = l_40.f_0;
-        t11 = (XI_AT(-108) sqIOReadItems((void *)((struct o_100013c0_t3 *)(*out_ecx)), (struct o_100de9a0_0 *)edi, (uintptr_t)(&l_50), 1u, 0x50u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
+        t11 = (XI_AT(-108) sqIOReadItems((void *)((struct o_100013c0_t3 *)(*out_ecx)), (struct o_100496f0_v2939 *)edi, (uintptr_t)(&l_50), 1u, 0x50u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -359,7 +348,7 @@ E_102a5245:;
         l_40.f_0 = l_40.f_0;
         l_3c.f_0 = l_3c.f_0;
         pnx_callee_eax = (*out_eax);
-        (sqmoMayaChannelLoad_inner_step(-120, 0x0u, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), 0u, reg_ebp, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)((struct o_102a51b0_v163 *)esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        ((XI_AT(-120) sqmoMayaChannelLoad_inner_step(0u, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), 0u, (struct o_102a5450_7 *)reg_ebp, reg_ebx, (*out_edi), (struct o_102a5450_10 *)(*out_esi), (uintptr_t)((struct o_102a51b0_v163 *)esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
 E_102a524b:;
     *out_esi = l_58.f_0;
@@ -368,8 +357,7 @@ E_102a524b:;
 }
 
 #undef sq_debug_printf
-#undef sqmoMayaChannelLoad_inner_step
-#undef a_4
+#undef arg_at_4
 #undef l_3c
 #undef l_40
 #undef l_44
@@ -387,4 +375,4 @@ E_102a524b:;
 #undef l_74
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMayaChannelLoad(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a8) sqmoMayaChannelLoad(((a0) == 0x102a51bcu ? 1u : (a0) == 0x102a51d0u ? 2u : (a0) == 0x102a51dau ? 3u : (a0) == 0x102a51e4u ? 4u : (a0) == 0x102a51f3u ? 5u : (a0) == 0x102a51ffu ? 6u : (a0) == 0x102a5213u ? 7u : (a0) == 0x102a521du ? 8u : (a0) == 0x102a5227u ? 9u : (a0) == 0x102a522du ? 10u : (a0) == 0x102a523eu ? 11u : (a0) == 0x102a5245u ? 12u : (a0) == 0x102a524bu ? 13u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_102a51b0_7 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define sqmoMayaChannelLoad(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a8) sqmoMayaChannelLoad(((a0) == 0x102a51bcu ? 1u : (a0) == 0x102a51d0u ? 2u : (a0) == 0x102a51dau ? 3u : (a0) == 0x102a51e4u ? 4u : (a0) == 0x102a51f3u ? 5u : (a0) == 0x102a51ffu ? 6u : (a0) == 0x102a5213u ? 7u : (a0) == 0x102a521du ? 8u : (a0) == 0x102a5227u ? 9u : (a0) == 0x102a522du ? 10u : (a0) == 0x102a523eu ? 11u : (a0) == 0x102a5245u ? 12u : (a0) == 0x102a524bu ? 13u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_102a51b0_7 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

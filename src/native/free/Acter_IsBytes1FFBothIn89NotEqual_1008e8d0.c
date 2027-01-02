@@ -25,12 +25,12 @@ L_1008e8dd:;
 L_1008e8eb:;
     eax = eax & 0xffffff00u;
 L_1008e8ed:;
-    if (arg1->f_1ff < 8u)
+    if (arg1->a_0[15].f_1f_1 < 8u)
     {
-        ecx = ((uint32_t)self & 0xffffff00u) | arg1->f_1ff;
+        ecx = ((uint32_t)self & 0xffffff00u) | arg1->a_0[15].f_1f_1;
         goto L_1008e8fd;
     }
-    ecx = ((uint32_t)self & 0xffffff00u) | arg1->f_1ff;
+    ecx = ((uint32_t)self & 0xffffff00u) | arg1->a_0[15].f_1f_1;
     if (((uint8_t)ecx) <= 9u)
     {
         goto L_1008e8ff;

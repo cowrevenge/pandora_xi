@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029c00 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "KzKickSourceChannel_10029c00.h"
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
@@ -15,12 +16,12 @@ void KzKickSourceChannel(struct o_10029c00_0 *param_1, uintptr_t *out_eax, uintp
     uint32_t in_edi = 0u;
     uintptr_t eax;
     uint32_t ebx;
-    struct o_1001b0f0_v14 **edi;
+    struct o_100196e0_v1 *edi;
     uintptr_t edx;
-    struct o_1001b0f0_v14 **esi;
+    uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_1001b0f0_v14 *t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -28,57 +29,57 @@ void KzKickSourceChannel(struct o_10029c00_0 *param_1, uintptr_t *out_eax, uintp
     param_1->f_4 = 0u;
     edx = in_edx;
     ebx = 2u;
-    esi = &param_1->a_14[0];
+    esi = (uintptr_t)(&param_1->a_8[3]);
 L_10029c18:;
-    if (esi[-2] == 0)
+    if (((struct o_100196e0_v1 *)((unsigned char *)((struct o_100196e0_v1 *)esi) - XI_BY(8, 16)))->f_0_4 == 0)
     {
-        eax = (uintptr_t)esi[-2];
+        eax = ((struct o_100196e0_v1 *)((unsigned char *)((struct o_100196e0_v1 *)esi) - XI_BY(8, 16)))->f_0_4;
     }
     else
     {
-        eax = (uintptr_t)esi[-2];
-        edi = esi + (-2);
+        eax = ((struct o_100196e0_v1 *)((unsigned char *)((struct o_100196e0_v1 *)esi) - XI_BY(8, 16)))->f_0_4;
+        edi = ((struct o_100196e0_v1 *)((unsigned char *)((struct o_100196e0_v1 *)esi) - XI_BY(8, 16)));
         *out_eax = eax;
         *out_edx = edx;
-        t1 = CYyVbMng_ReleaseVertexBuffer((struct o_10002780_0 *)edi);
+        t1 = CYyVbMng_ReleaseVertexBuffer((struct o_10010d20_v859 *)edi);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
-        *edi = 0;
+        edi->f_0_4 = 0u;
     }
-    t3 = *esi;
+    t3 = ((struct o_100196e0_v1 *)esi)->f_0_4;
     if (t3 != 0)
     {
         *out_edx = edx;
-        CYyVbMng_ReleaseVertexBuffer((struct o_10002780_0 *)esi);
+        CYyVbMng_ReleaseVertexBuffer((struct o_10010d20_v859 *)((struct o_100196e0_v1 *)esi));
         t4 = (*out_edx);
         edx = t4;
-        *esi = 0;
+        ((struct o_100196e0_v1 *)esi)->f_0_4 = 0u;
     }
-    if (esi[2] != 0)
+    if (((struct o_100196e0_v1 *)esi)->f_8 != 0u)
     {
-        eax = (uintptr_t)esi[2];
-        edi = esi + (2);
+        eax = ((struct o_100196e0_v1 *)esi)->f_8;
+        edi = (struct o_100196e0_v1 *)(&((struct o_100196e0_v1 *)esi)->f_8);
         *out_edx = edx;
-        CYyVbMng_ReleaseVertexBuffer((struct o_10002780_0 *)edi);
+        CYyVbMng_ReleaseVertexBuffer((struct o_10010d20_v859 *)edi);
         t5 = (*out_edx);
         edx = t5;
-        *edi = 0;
+        edi->f_0_4 = 0u;
     }
-    if (esi[4] != 0)
+    if (((struct o_100196e0_v1 *)esi)->f_10 != 0u)
     {
-        eax = (uintptr_t)esi[4];
-        edi = esi + (4);
+        eax = ((struct o_100196e0_v1 *)esi)->f_10;
+        edi = (struct o_100196e0_v1 *)(&((struct o_100196e0_v1 *)esi)->f_10);
         *out_edx = edx;
-        CYyVbMng_ReleaseVertexBuffer((struct o_10002780_0 *)edi);
+        CYyVbMng_ReleaseVertexBuffer((struct o_10010d20_v859 *)edi);
         t6 = (*out_edx);
         edx = t6;
-        *edi = 0;
+        edi->f_0_4 = 0u;
     }
     if (ebx != 1u)
     {
         ebx = ebx - 1u;
-        esi = esi + (1);
+        esi = (uintptr_t)(&((struct o_100196e0_v1 *)esi)->f_4);
         goto L_10029c18;
     }
     reg_ebx = in_ebx;

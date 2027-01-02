@@ -16,7 +16,7 @@ uintptr_t YmSepRes_set_effect_volume(uintptr_t arg1, uint32_t arg2, uintptr_t ar
     {
         goto L_10036c3f;
     }
-    if (g_104638f5.f_0 == 0u)
+    if (g_104638f5 == 0u)
     {
         eax = arg2;
         edx = in_edx;
@@ -26,13 +26,13 @@ uintptr_t YmSepRes_set_effect_volume(uintptr_t arg1, uint32_t arg2, uintptr_t ar
     *out_edx = in_edx;
     t1 = SqsSeVolumeDirect(arg1, arg3, arg2, (*out_eax), &pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
     *out_edx = t2;
     return t1;
 L_10036c3f:;
-    if (g_104638f5.f_0 == 0u)
+    if (g_104638f5 == 0u)
     {
-        eax = (arg2 & 0xffffff00u) | g_104638f5.f_0;
+        eax = (arg2 & 0xffffff00u) | g_104638f5;
         edx = in_edx;
     }
     else
@@ -45,7 +45,7 @@ L_10036c3f:;
         edx = t4;
     }
 L_10036c5c:;
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
     *out_edx = edx;
     return eax;
 }

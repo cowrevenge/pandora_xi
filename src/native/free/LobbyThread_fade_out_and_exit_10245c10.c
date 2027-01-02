@@ -16,7 +16,7 @@ void LobbyThread_fade_out_and_exit(uintptr_t in_edx, uintptr_t *out_eax, uintptr
     uint32_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    t1 = (LobbyThread_fade_out_and_exit_inner_step((struct o_100395b0_0 *)g_10669098, out_eax, out_ecx), (*out_eax));
+    t1 = (LobbyThread_fade_out_and_exit_inner_step((struct o_100395b0_0 *)(*((struct o_100108b0_v26 **)&g_10668c78.a_0[0].p_420)), out_eax, out_ecx), (*out_eax));
     t2 = (*out_edx);
     if (g_1046393c == 0)
     {

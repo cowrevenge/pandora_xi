@@ -9,25 +9,25 @@
 #include "pol_viewer_api_slot_e40_10310e67.h"
 #include "pol_viewer_api_slot_e44_10310e72.h"
 
-uint32_t FsConfig_do_pol_viewer_api_slot_e2c(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FsConfig_do_pol_viewer_api_slot_e2c(uint32_t pnx_entry, void *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -438,4 +438,4 @@ E_1019652f:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_do_pol_viewer_api_slot_e2c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) FsConfig_do_pol_viewer_api_slot_e2c(((a0) == 0x1019647au ? 1u : (a0) == 0x10196482u ? 2u : (a0) == 0x10196489u ? 3u : (a0) == 0x10196494u ? 4u : (a0) == 0x10196499u ? 5u : (a0) == 0x1019649eu ? 6u : (a0) == 0x101964a3u ? 7u : (a0) == 0x101964a8u ? 8u : (a0) == 0x101964d4u ? 9u : (a0) == 0x101964dbu ? 10u : (a0) == 0x101964e6u ? 11u : (a0) == 0x101964eeu ? 12u : (a0) == 0x101964f5u ? 13u : (a0) == 0x101964fau ? 14u : (a0) == 0x101964ffu ? 15u : (a0) == 0x10196504u ? 16u : (a0) == 0x10196509u ? 17u : (a0) == 0x1019650eu ? 18u : (a0) == 0x10196513u ? 19u : (a0) == 0x10196518u ? 20u : (a0) == 0x1019651du ? 21u : (a0) == 0x1019652au ? 22u : (a0) == 0x1019652fu ? 23u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define FsConfig_do_pol_viewer_api_slot_e2c(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a8) FsConfig_do_pol_viewer_api_slot_e2c(((a0) == 0x1019647au ? 1u : (a0) == 0x10196482u ? 2u : (a0) == 0x10196489u ? 3u : (a0) == 0x10196494u ? 4u : (a0) == 0x10196499u ? 5u : (a0) == 0x1019649eu ? 6u : (a0) == 0x101964a3u ? 7u : (a0) == 0x101964a8u ? 8u : (a0) == 0x101964d4u ? 9u : (a0) == 0x101964dbu ? 10u : (a0) == 0x101964e6u ? 11u : (a0) == 0x101964eeu ? 12u : (a0) == 0x101964f5u ? 13u : (a0) == 0x101964fau ? 14u : (a0) == 0x101964ffu ? 15u : (a0) == 0x10196504u ? 16u : (a0) == 0x10196509u ? 17u : (a0) == 0x1019650eu ? 18u : (a0) == 0x10196513u ? 19u : (a0) == 0x10196518u ? 20u : (a0) == 0x1019651du ? 21u : (a0) == 0x1019652au ? 22u : (a0) == 0x1019652fu ? 23u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

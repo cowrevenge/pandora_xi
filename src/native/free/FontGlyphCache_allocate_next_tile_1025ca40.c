@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FontGlyphCache_allocate_next_tile_1025ca40.h"
 
-uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001e70_v187 *arg1, uint32_t in_df, uintptr_t *out_edx)
+uint32_t FontGlyphCache_allocate_next_tile(uintptr_t self, struct o_10001520_v178 *arg1, uint32_t in_df, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -48,4 +48,4 @@ L_1025ca7b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FontGlyphCache_allocate_next_tile(a0, a1, a2, a3) FontGlyphCache_allocate_next_tile((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define FontGlyphCache_allocate_next_tile(a0, a1, a2, a3) FontGlyphCache_allocate_next_tile((uintptr_t)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

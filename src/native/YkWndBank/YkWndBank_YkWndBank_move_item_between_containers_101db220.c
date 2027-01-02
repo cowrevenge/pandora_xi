@@ -1,69 +1,41 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101db220 */
 #define XI_TYPED
 #include "YkWndBank_YkWndBank_move_item_between_containers_101db220.h"
+#include "CTkEquip_IsEquipment_10131f10.h"
+#include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
 #include "KmItem_SearchFree_1021cc60.h"
 #include "YkMyroom_fn_100f1080_100f1080.h"
 #include "YkWndBank_move_item_between_containers_step_item_look_count_entries_101dbad0.h"
-
-/* not converted yet: gcGroupComlinkActiveGet */
-#ifdef XI_JUDGE32
 #include "gcGroupComlinkActiveGet_100e9730.h"
-#define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: CTkEquip_IsEquipment */
-#ifdef XI_JUDGE32
-#include "CTkEquip_IsEquipment_10131f10.h"
-#ifdef XI_STACK
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define CTkEquip_IsEquipment(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEquip_IsEquipment(sp, ...) (CTkEquip_IsEquipment)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkInspect_CTkInspect_do_GetSlotForEntry */
-#ifdef XI_JUDGE32
-#include "CTkInspect_CTkInspect_do_GetSlotForEntry_101334c0.h"
-#ifdef XI_STACK
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CTkInspect_CTkInspect_do_GetSlotForEntry)((a0), (struct CTkInspect *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(CTkInspect_CTkInspect_do_GetSlotForEntry)((a0), (struct CTkInspect *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t CTkInspect_CTkInspect_do_GetSlotForEntry(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInspect_CTkInspect_do_GetSlotForEntry(sp, ...) (CTkInspect_CTkInspect_do_GetSlotForEntry)(__VA_ARGS__)
-#endif
+
 uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, struct o_101db220_1 *self, struct o_101db220_2 *arg1, uintptr_t arg2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_101db220_1 **)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
     struct o_100013c0_t3 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
     uint32_t l_8;
     struct o_101db220_1 *l_4;
-    struct o_10001e70_v187 a_8;
-    a_8.f_0_4 = (uint32_t)arg2;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_8.f_0_4 = (uint32_t)arg2;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -80,7 +52,7 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
     uint32_t loc_14;
     uint32_t loc_18;
     uintptr_t loc_c;
-    struct o_100e87c0_v230 *t1;
+    struct o_1003ba20_v296 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -144,11 +116,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db24e;
@@ -162,11 +134,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db252;
@@ -180,11 +152,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db258;
@@ -198,11 +170,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db25a;
@@ -216,11 +188,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db25f;
@@ -234,11 +206,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db268;
@@ -261,11 +233,11 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
-            in_ebp = l_10;
-            in_ebx = l_c;
+            in_ebp = l_10.f_0;
+            in_ebx = l_c.f_0;
             self = l_4;
-            *out_ebp = l_10;
-            *out_ebx = l_c;
+            *out_ebp = l_10.f_0;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101db289;
@@ -529,8 +501,8 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
             zf = in_zf;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             goto E_101db3db;
         case 41:
             eax = (*out_eax);
@@ -915,8 +887,8 @@ uint32_t YkWndBank_YkWndBank_move_item_between_containers(uint32_t pnx_entry, st
         default:
             break;
     }
-    l_c = in_ebx;
-    l_10 = in_ebp;
+    l_c.f_0 = in_ebx;
+    l_10.f_0 = in_ebp;
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
     l_4 = self;
@@ -967,7 +939,7 @@ E_101db268:;
     t8 = ((struct o_101d1e90_v242 *)g_10663468)->f_5c;
     {
         pnx_callee_eax = eax;
-        t9 = ((XI_AT(-104) KmItem_SearchFree((struct o_1021cc60_0 *)t8, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t9 = (KmItem_SearchFree((struct o_1021cc60_0 *)t8, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -979,10 +951,10 @@ E_101db268:;
     }
     edx = t11;
 E_101db27a:;
-    *out_ebx = l_c;
+    *out_ebx = l_c.f_0;
     *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
-    *out_ebp = l_10;
+    *out_ebp = l_10.f_0;
     *out_edx = edx;
     return 0x80404040u;
 L_101db252:;
@@ -1001,7 +973,7 @@ E_101db289:;
     t13 = g_10663740;
     {
         pnx_callee_eax = eax;
-        t14 = ((XI_AT(-104) KmItem_SearchFree((struct o_1021cc60_0 *)t12, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t14 = (KmItem_SearchFree((struct o_1021cc60_0 *)t12, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t15 = (*out_ecx);
     t16 = (*out_edx);
@@ -1025,8 +997,8 @@ E_101db29f:;
 E_101db2b0:;
     if (arg1 == 0)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1034,8 +1006,8 @@ E_101db2b0:;
 E_101db2b8:;
     if (arg1->f_0 == 0u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1053,12 +1025,12 @@ E_101db2c9:;
     }
     eax = ((struct o_101db220_3 *)arg2)->f_14bc;
 E_101db2d3:;
-    if (((int8_t)((uint32_t)(*((uintptr_t *)eax)) >> 8u)) >= 0)
+    if (((int8_t)((uint32_t)((struct o_10005a40_v6146 *)eax)->f_0 >> 8u)) >= 0)
     {
-        edx = *((uintptr_t *)eax);
+        edx = ((struct o_10005a40_v6146 *)eax)->f_0;
         goto L_101db2eb;
     }
-    edx = *((uintptr_t *)eax);
+    edx = ((struct o_10005a40_v6146 *)eax)->f_0;
 E_101db2d9:;
     l_1c.f_0 = ecx;
     *out_ebx = ebx;
@@ -1071,8 +1043,8 @@ E_101db2d9:;
     if (((uint8_t)t18) != 0u)
     {
         edx = t20;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1145,8 +1117,8 @@ E_101db3d9:;
     {
         goto L_101db371;
     }
-    loc_c = l_c;
-    loc_10 = l_10;
+    loc_c = l_c.f_0;
+    loc_10 = l_10.f_0;
     loc_14 = l_14.f_0;
     loc_18 = l_18.f_0;
 L_101db3db:;
@@ -1168,8 +1140,8 @@ E_101db35d:;
     if (!(((uint32_t)((struct o_10013ad0_v21 *)g_103601bc)->f_b4_4 >> 2u) & 1u))
     {
         edx = (uint32_t)((struct o_10013ad0_v21 *)g_103601bc)->f_b4_4 >> 2u;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1225,10 +1197,10 @@ E_101db3a3:;
         t21 = (YkMyroom_fn_100f1080(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t22 = (*out_edx);
-    *out_ebx = l_c;
+    *out_ebx = l_c.f_0;
     *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
-    *out_ebp = l_10;
+    *out_ebp = l_10.f_0;
     *out_edx = arg1->f_11 & 3u;
     return ((-(t21 != (arg1->f_11 & 3u))) & 0x1fdfe0u) - 0x7fbfbfc0u;
 L_101db3c8:;
@@ -1313,14 +1285,14 @@ E_101db43a:;
     *out_ebx = ebx;
     *out_eax = eax;
     t40 = g_105781a8;
-    t41 = ((uint32_t)CTkEquip_IsEquipment(-36, t40, t39, 0u, (*out_ebx), edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t41 = (uint32_t)CTkEquip_IsEquipment(t40, t39, 0u, (*out_ebx), edx, &pnx_callee_ebx, out_ecx, out_edx);
     t42 = (*out_ecx);
     t43 = (*out_edx);
     if (((uint8_t)t41) != 0u)
     {
         edx = t43;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1348,11 +1320,11 @@ L_101db46a:;
 E_101db46a:;
     l_1c.f_0 = 1u;
     l_20.f_0 = (uintptr_t)(&l_8);
-    l_24.f_0 = (uintptr_t)(&a_8);
+    l_24.f_0 = (uintptr_t)(&arg_at_8);
     l_28.f_0 = 0u;
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = edx;
-    t44 = ((uint32_t)gcGroupComlinkActiveGet((uintptr_t)(&a_8), 1u, 0u, (uintptr_t)(&a_8), (uintptr_t)(&l_8), (*out_eax), out_edx));
+    t44 = (uint32_t)gcGroupComlinkActiveGet((uintptr_t)(&arg_at_8), 1u, 0, (uint8_t *)(&arg_at_8), (uintptr_t)(&l_8), (*out_eax), out_edx);
     t45 = (*out_ecx);
     t46 = (*out_edx);
     if (((uint8_t)t44) == 0u)
@@ -1371,8 +1343,8 @@ E_101db484:;
 E_101db491:;
     if ((uint8_t)l_8 == ebx)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1382,11 +1354,11 @@ L_101db4a3:;
 E_101db4a3:;
     l_1c.f_0 = 2u;
     l_20.f_0 = (uintptr_t)(&l_8);
-    l_24.f_0 = (uintptr_t)(&a_8);
+    l_24.f_0 = (uintptr_t)(&arg_at_8);
     l_28.f_0 = 0u;
-    *out_eax = (uintptr_t)(&a_8);
+    *out_eax = (uintptr_t)(&arg_at_8);
     *out_edx = (uintptr_t)(&l_8);
-    t47 = ((uint32_t)gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), 2u, 0u, (uintptr_t)(&a_8), (uintptr_t)(&l_8), (*out_eax), out_edx));
+    t47 = (uint32_t)gcGroupComlinkActiveGet((uintptr_t)((void *)ecx), 2u, 0, (uint8_t *)(&arg_at_8), (uintptr_t)(&l_8), (*out_eax), out_edx);
     t48 = (*out_ecx);
     t49 = (*out_edx);
     if (((uint8_t)t47) == 0u)
@@ -1413,10 +1385,10 @@ E_101db4cc:;
     }
     edx = (uint8_t)l_8;
 E_101db4da:;
-    *out_ebx = l_c;
+    *out_ebx = l_c.f_0;
     *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
-    *out_ebp = l_10;
+    *out_ebp = l_10.f_0;
     *out_edx = edx;
     return 0x80404040u;
 L_101db4e9:;
@@ -1427,14 +1399,14 @@ E_101db4e9:;
     l_24.f_0 = t29;
     *out_edx = t29;
     t30 = g_105781b8;
-    t31 = ((uint32_t)CTkInspect_CTkInspect_do_GetSlotForEntry(-40, 0x0u, t30, t29, 0xffffffffu, eax, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t31 = (XI_AT(-40) CTkInspect_CTkInspect_do_GetSlotForEntry(0u, (void *)t30, t29, 0xffffffffu, eax, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebp), (*out_ebx), (struct o_10005a40_v6162 *)(*out_edi), (struct o_101334c0_13 *)(*out_esi), 1u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t32 = (*out_ecx);
     t33 = (*out_edx);
     if (((uint8_t)t31) != 0u)
     {
         edx = t33;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1448,14 +1420,14 @@ E_101db504:;
     l_24.f_0 = t34;
     *out_edx = edx;
     t35 = g_105781b8;
-    t36 = ((uint32_t)CTkInspect_CTkInspect_do_GetSlotForEntry(-40, 0x0u, t35, t34, 0xffffffffu, (uintptr_t)arg1, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t36 = (XI_AT(-40) CTkInspect_CTkInspect_do_GetSlotForEntry(0u, (void *)t35, t34, 0xffffffffu, (uintptr_t)arg1, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_ebp), (*out_ebx), (struct o_10005a40_v6162 *)(*out_edi), (struct o_101334c0_13 *)(*out_esi), 9u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t37 = (*out_ecx);
     t38 = (*out_edx);
     if (((uint8_t)t36) != 0u)
     {
         edx = t38;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1483,8 +1455,8 @@ L_101db536:;
 E_101db536:;
     if (((struct o_101db220_3 *)arg2)->f_14d0 == 0u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1493,8 +1465,8 @@ E_101db536:;
 E_101db544:;
     if ((*((uint16_t *)eax)) == 0u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1502,8 +1474,8 @@ E_101db544:;
 E_101db54e:;
     if (((struct o_101db220_3 *)arg2)->f_14d8 == 0u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1512,8 +1484,8 @@ E_101db54e:;
 E_101db55c:;
     if ((*((uint16_t *)eax)) == 0u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1528,8 +1500,8 @@ E_101db566:;
 E_101db56d:;
     if ((*((uint16_t *)((struct o_101db220_3 *)arg2)->f_14b4)) == 0xau)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1539,8 +1511,8 @@ E_101db56d:;
 E_101db581:;
     if (eax == 2u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1549,8 +1521,8 @@ E_101db581:;
 E_101db58a:;
     if (eax == 2u)
     {
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1580,8 +1552,8 @@ E_101db5a8:;
         case 3:
             ;
         case 8:
-            loc_c = l_c;
-            loc_10 = l_10;
+            loc_c = l_c.f_0;
+            loc_10 = l_10.f_0;
             loc_14 = l_14.f_0;
             loc_18 = l_18.f_0;
             goto L_101db3db;
@@ -1608,14 +1580,14 @@ E_101db5b7:;
     *out_ebx = ebx;
     *out_eax = eax;
     t25 = g_105781a8;
-    t26 = ((uint32_t)CTkEquip_IsEquipment(-36, t25, t24, ebx, (*out_ebx), t24, &pnx_callee_ebx, out_ecx, out_edx));
+    t26 = (uint32_t)CTkEquip_IsEquipment(t25, t24, ebx, (*out_ebx), t24, &pnx_callee_ebx, out_ecx, out_edx);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     if (((uint8_t)t26) != 0u)
     {
         edx = t28;
-        loc_c = l_c;
-        loc_10 = l_10;
+        loc_c = l_c.f_0;
+        loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
         loc_18 = l_18.f_0;
         goto L_101db3db;
@@ -1659,8 +1631,8 @@ E_101db5fa:;
             ;
         case 8:
             edx = 0u;
-            loc_c = l_c;
-            loc_10 = l_10;
+            loc_c = l_c.f_0;
+            loc_10 = l_10.f_0;
             loc_14 = l_14.f_0;
             loc_18 = l_18.f_0;
             goto L_101db3db;
@@ -1688,31 +1660,28 @@ E_101db609:;
     eax = (uintptr_t)l_4;
     ecx = ((uint32_t)ecx & 0xffffff00u) | l_4->f_4;
 E_101db614:;
-    if (((struct o_10076ff0_v1865 *)eax)->f_5 != arg1->f_2)
+    if (((struct o_1004e8d0_v14844 *)eax)->f_5 != arg1->f_2)
     {
         goto L_101db62d;
     }
 E_101db61e:;
-    *out_ebx = l_c;
+    *out_ebx = l_c.f_0;
     *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
-    *out_ebp = l_10;
+    *out_ebp = l_10.f_0;
     *out_edx = edx;
     return 0x80804020u;
 L_101db62d:;
 E_101db62d:;
-    *out_ebx = l_c;
+    *out_ebx = l_c.f_0;
     *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
-    *out_ebp = l_10;
+    *out_ebp = l_10.f_0;
     *out_edx = edx;
     return 0x80808080u;
 }
 
-#undef gcGroupComlinkActiveGet
-#undef CTkEquip_IsEquipment
-#undef CTkInspect_CTkInspect_do_GetSlotForEntry
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

@@ -8,15 +8,15 @@ uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, struct o_10096040_1 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-16)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10003890_v392 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_1001e6d0_1 l_10;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10003890_v392 l_10;
 #endif
     double d2;
     double d3;
@@ -43,37 +43,37 @@ uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, struct o_10096040_1 
             goto E_10096064;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             goto E_1009606f;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             x1 = xi_st(pnx_st, pnx_top, 0);
             x0 = xi_st(pnx_st, pnx_top, 1);
             goto E_10096084;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             x1 = xi_st(pnx_st, pnx_top, 0);
             x0 = xi_st(pnx_st, pnx_top, 1);
             goto E_10096086;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             x0 = xi_st(pnx_st, pnx_top, 0);
             goto E_10096095;
         case 7:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             x0 = xi_st(pnx_st, pnx_top, 0);
             goto E_1009609e;
         case 8:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             goto E_100960d7;
         case 9:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_KzFQuat *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10003710_v59 *)(*out_ecx));
             loc_14 = l_14.f_0;
             goto E_100960de;
         default:
@@ -104,7 +104,7 @@ E_10096064:;
     eax = t1;
     ecx = t1;
 E_1009606f:;
-    d2 = xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_1000be50_v31 *)ecx)->f_8));
+    d2 = xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)((struct o_10036c70_v370 *)ecx)->f_8));
     if (!(d2 < ((double)g_103295d8)))
     {
         eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 2u, (uint32_t)in_fswx));
@@ -133,11 +133,11 @@ L_1009609e:;
 E_1009609e:;
     d3 = xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)((struct o_10087480_v158 *)ecx)->f_4));
     l_10.f_0 = (float)((float)((double)((float)d3)));
-    ((struct o_10014390_v713 *)&l_10.f_4)->f_0 = (float)((float)((double)((float)x0)));
+    ((struct o_10005a40_v6653 *)&l_10.f_4)->f_0 = (float)((float)((double)((float)x0)));
     d4 = xi_fr(pnx_fcw, ((double)arg1->f_c) - ((double)((struct o_10087480_v158 *)ecx)->f_c));
     l_18.f_0 = (uintptr_t)(&l_10);
     l_1c.f_0 = (uintptr_t)(&l_10);
-    ((struct o_10014390_v713 *)&l_10.f_8)->f_0 = (float)((float)((double)((float)d4)));
+    ((struct o_10005a40_v6653 *)&l_10.f_8)->f_0 = (float)((float)((double)((float)d4)));
     *out_eax = eax;
     t5 = sceVu0InnerProduct(&l_10, &l_10, pnx_st, pnx_top, pnx_fcw);
     d6 = xi_fpop(pnx_st, pnx_top);

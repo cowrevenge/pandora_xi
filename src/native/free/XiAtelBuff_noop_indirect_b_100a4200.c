@@ -1,13 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a4200 */
+#define XI_TYPED
 #include "XiAtelBuff_noop_indirect_b_100a4200.h"
 
-void XiAtelBuff_noop_indirect_b()
+void XiAtelBuff_noop_indirect_b(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     return;
-/* COW_LIFTED END */
 }

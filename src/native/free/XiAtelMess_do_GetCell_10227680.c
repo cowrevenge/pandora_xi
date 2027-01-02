@@ -7,14 +7,9 @@
 #include "forward_to_XiString_Assign_cstr_stub_a_10258990.h"
 #include "forward_to_XiString_Assign_cstr_stub_c_10258cc0.h"
 
-uint32_t XiAtelMess_do_GetCell(struct o_10076ff0_v2238 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
+uint32_t XiAtelMess_do_GetCell(struct o_10076ff0_v2238 *self, void *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#else
-    struct o_10010020_4 l_8;
-#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_eax = 0u;
@@ -91,10 +86,7 @@ L_102276b4:;
     }
     t14 = (*out_edx);
     *out_edx = t14;
-    {
-        l_8.f_0 = t13;
-        (XI_AT(-12) forward_to_XiString_Assign_cstr_stub_c((struct o_101a2660_0 *)arg1, reg_eax, (*out_edx)));
-    }
+    (XI_AT(-12) forward_to_XiString_Assign_cstr_stub_c((struct o_10043f00_0 *)arg1, reg_eax, (*out_edx), t13));
     t15 = (*out_edx);
     *out_edx = t15;
     return reg_eax;
@@ -107,9 +99,8 @@ L_102276d0:;
     t11 = (*out_edx);
     *out_edx = t11;
     {
-        l_8.f_0 = t10;
-        reg_ecx = arg1;
-        (XI_AT(-12) forward_to_XiString_Assign_cstr_stub_a(reg_eax, &reg_ecx, out_edx));
+        reg_ecx = (uintptr_t)arg1;
+        (XI_AT(-12) forward_to_XiString_Assign_cstr_stub_a(reg_eax, &reg_ecx, out_edx, t10));
     }
     t12 = (*out_edx);
     *out_edx = t12;
@@ -122,10 +113,7 @@ L_102276ec:;
     }
     t8 = (*out_edx);
     *out_edx = t8;
-    {
-        l_8.f_0 = t7;
-        (XI_AT(-12) forward_to_XiString_Assign_cstr_stub((struct o_101a2660_0 *)arg1, reg_eax, (*out_edx)));
-    }
+    (XI_AT(-12) forward_to_XiString_Assign_cstr_stub((struct o_10043f00_0 *)arg1, reg_eax, (*out_edx), t7));
     t9 = (*out_edx);
     *out_edx = t9;
     return reg_eax;
@@ -151,7 +139,5 @@ L_1022772d:;
     return reg_eax;
 }
 
-#undef l_8
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_do_GetCell(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) XiAtelMess_do_GetCell((struct o_10076ff0_v2238 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))
+#define XiAtelMess_do_GetCell(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) XiAtelMess_do_GetCell((struct o_10076ff0_v2238 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cf0a0 */
 #define XI_TYPED
 #include "FurnitureLocatedInfo_DispAvailableGrid_101cf0a0.h"
+#include "FurnitureLocatedInfo_DispAvailableGrid_shared_step_101cefd0.h"
 #include "YkFurniture_CanHang_101cebe0.h"
 #include "YkFurniture_GetXSize_101ceaf0.h"
 #include "YkFurniture_GetX_101ceac0.h"
@@ -8,21 +9,8 @@
 #include "YkFurniture_GetZSize_101ceb40.h"
 #include "YkFurniture_GetZ_101ceae0.h"
 
-/* not converted yet: FurnitureLocatedInfo_DispAvailableGrid_shared_step */
-#ifdef XI_JUDGE32
-#include "FurnitureLocatedInfo_DispAvailableGrid_shared_step_101cefd0.h"
-#ifdef XI_STACK
-#define FurnitureLocatedInfo_DispAvailableGrid_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(FurnitureLocatedInfo_DispAvailableGrid_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#else
-#define FurnitureLocatedInfo_DispAvailableGrid_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(FurnitureLocatedInfo_DispAvailableGrid_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#endif
-#else
-extern uintptr_t FurnitureLocatedInfo_DispAvailableGrid_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FurnitureLocatedInfo_DispAvailableGrid_shared_step(sp, ...) (FurnitureLocatedInfo_DispAvailableGrid_shared_step)(__VA_ARGS__)
-#endif
-uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struct x_YkFurniture *arg1, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struct x_YkFurniture *arg1, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -42,7 +30,7 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struc
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     struct o_101cf0a0_6 *t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -52,7 +40,7 @@ uint32_t FurnitureLocatedInfo_DispAvailableGrid(struct o_101cf0a0_0 *self, struc
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = (uint32_t)YkFurniture_CanHang(arg1);
+    t1 = (uint32_t)YkFurniture_CanHang((struct o_101cd3b0_v381 *)arg1);
     t2 = ((struct o_101cf0a0_6 *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -110,11 +98,9 @@ L_101cf0d3:;
         t14 = (YkFurniture_GetX((struct o_101ceac0_0 *)t12, &pnx_callee_eax), pnx_callee_eax);
     }
     t15 = (*out_edx);
-    t16 = ((uint32_t)FurnitureLocatedInfo_DispAvailableGrid_shared_step(-32, 0x0u, (uintptr_t)self, t7, loc_c, t11, reg_eax, reg_ebp, (uintptr_t)self, reg_edi, reg_esi, t14, t9, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t16 = FurnitureLocatedInfo_DispAvailableGrid_shared_step(0u, (uintptr_t)self, t7, loc_c, t11, reg_eax, reg_ebp, (uintptr_t)self, reg_edi, reg_esi, t14, t9, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return t16;
 }
 
-#undef FurnitureLocatedInfo_DispAvailableGrid_shared_step
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FurnitureLocatedInfo_DispAvailableGrid(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) FurnitureLocatedInfo_DispAvailableGrid((struct o_101cf0a0_0 *)(uintptr_t)(a0), (struct x_YkFurniture *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define FurnitureLocatedInfo_DispAvailableGrid(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)FurnitureLocatedInfo_DispAvailableGrid((struct o_101cf0a0_0 *)(uintptr_t)(a0), (struct x_YkFurniture *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

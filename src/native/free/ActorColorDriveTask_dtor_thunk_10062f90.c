@@ -8,7 +8,7 @@ void ActorColorDriveTask_dtor_thunk(uint32_t in_eax, uintptr_t *out_ecx, uintptr
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (XI_AT(0) ActorColorDriveTask_dtor((struct o_1005f990_0 *)((struct o_10062f90_2 *)(*out_ecx)), (*out_edx), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    (XI_AT(0) ActorColorDriveTask_dtor((struct o_1005f990_0 *)((struct o_10057fb0_v30245 *)(*out_ecx)), (*out_edx), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

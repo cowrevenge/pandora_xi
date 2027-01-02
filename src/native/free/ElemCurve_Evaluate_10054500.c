@@ -17,54 +17,54 @@ uintptr_t ElemCurve_Evaluate(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ea
     {
         case 1:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 112))));
             goto E_10054519;
         case 2:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 112))));
             goto E_10054523;
         case 3:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 112))));
             goto E_10054534;
         case 4:
             eax = in_eax;
-            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 64))));
+            self = (uintptr_t)(((struct o_10054500_1 *)((unsigned char *)in_ecx - XI_BY(56, 112))));
             goto E_1005453c;
         case 5:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_10054549;
         case 6:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_1005455a;
         case 7:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_1005455f;
         case 8:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_10054561;
         case 9:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_1005456e;
         case 10:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_1005457b;
         case 11:
             eax = in_eax;
             ecx = (uintptr_t)in_ecx;
-            edx = (uintptr_t)((struct o_10054500_10 *)(*out_edx));
+            edx = (uintptr_t)((struct o_1003c970_v20 *)(*out_edx));
             goto E_10054581;
         default:
             break;
@@ -93,7 +93,7 @@ uintptr_t ElemCurve_Evaluate(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ea
         arg_0x4 = 0x3f800000u;
     }
 E_1005453c:;
-    d3 = (double)((struct o_10054500_1 *)self)->f_38;
+    d3 = (double)((struct o_10054500_1 *)self)->f_38_4;
     d4 = (double)xi_as_f32((uint32_t)arg_0x4);
     if (!(d3 < d4))
     {
@@ -122,15 +122,15 @@ E_10054549:;
     }
 E_10054561:;
     d5 = (double)xi_as_f32((uint32_t)arg_0x4);
-    if (((double)(*((float *)ecx))) < d5)
+    if (((double)((struct o_10054500_v55 *)ecx)->f_0) < d5)
     {
-        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, (uint32_t)in_fswx));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v55 *)ecx)->f_0, d5, (*pnx_top), 0u, (uint32_t)in_fswx));
         goto L_10054549;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), d5, (*pnx_top), 0u, (uint32_t)in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)((struct o_10054500_v55 *)ecx)->f_0, d5, (*pnx_top), 0u, (uint32_t)in_fswx));
 L_1005456e:;
 E_1005456e:;
-    if (((double)(*((float *)edx))) != ((double)(*((float *)ecx))))
+    if (((double)((struct o_10054500_v55 *)edx)->f_0) != ((double)((struct o_10054500_v55 *)ecx)->f_0))
     {
         goto L_10054581;
     }

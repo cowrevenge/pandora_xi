@@ -20,12 +20,12 @@ uintptr_t YmCameraManager_GetFrameMatrix(uint32_t pnx_entry, struct o_1001eaf0_1
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -44,11 +44,11 @@ uintptr_t YmCameraManager_GetFrameMatrix(uint32_t pnx_entry, struct o_1001eaf0_1
     double d6;
     double d9;
     uintptr_t eax;
-    uintptr_t edx;
+    uint32_t edx;
     double loc_4_f;
     double loc_8_f;
     uintptr_t t12;
-    uintptr_t t13;
+    uint32_t t13;
     uintptr_t t7;
     uint32_t t8;
     double x0;
@@ -187,9 +187,9 @@ E_1001eb7b:;
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, sin((double)arg_0x4)) * x0) + ((double)self->f_4c));
     self->f_58 = (float)((float)d11);
     *out_eax = eax;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     t12 = YmCameraManager_MakeMatrix(-16, (uintptr_t)self, reg_ebx, reg_edi, (*out_edx), (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-    t13 = (*out_edx);
+    t13 = (uint32_t)(*out_edx);
     eax = t12;
     edx = t13;
 E_1001eba0:;

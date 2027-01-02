@@ -3,7 +3,7 @@
 #include "VCalibrate2_fn_10181290_10181290.h"
 #include "VCalibrate2_fn_10181210_10181210.h"
 
-uintptr_t VCalibrate2_fn_10181290(struct o_10181290_0 *self, uint32_t arg4, float *arg5, uintptr_t arg1, uintptr_t arg3, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
+uintptr_t VCalibrate2_fn_10181290(void *self, uint32_t arg4, float *arg5, uintptr_t arg1, uintptr_t arg3, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
 {
     XI_ENTER
     double d1;
@@ -34,4 +34,4 @@ uintptr_t VCalibrate2_fn_10181290(struct o_10181290_0 *self, uint32_t arg4, floa
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_fn_10181290(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) VCalibrate2_fn_10181290((struct o_10181290_0 *)(uintptr_t)(a0), (a1), (float *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))))
+#define VCalibrate2_fn_10181290(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) VCalibrate2_fn_10181290((void *)(uintptr_t)(a0), (a1), (float *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))))

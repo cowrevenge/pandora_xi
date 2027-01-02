@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t XiActor_XiActor_GetRenderFlags3_Bit17(struct o_10021110_1 *self);
+uint32_t XiActor_XiActor_GetRenderFlags3_Bit17(struct o_1001b1f0_1 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_XiActor_GetRenderFlags3_Bit17(a0) XiActor_XiActor_GetRenderFlags3_Bit17((struct o_10021110_1 *)(uintptr_t)(a0))
+#define XiActor_XiActor_GetRenderFlags3_Bit17(a0) XiActor_XiActor_GetRenderFlags3_Bit17((struct o_1001b1f0_1 *)(uintptr_t)(a0))
 #endif

@@ -4,7 +4,7 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "XiSkeletonActor_fn_100d7090_100d7090.h"
 
-uintptr_t XiSkeletonActor_fn_100d7050(struct o_100d7050_0 *self, uint32_t in_edx, uintptr_t *out_edx)
+uintptr_t XiSkeletonActor_fn_100d7050(struct o_100d4330_v103 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -13,7 +13,7 @@ uintptr_t XiSkeletonActor_fn_100d7050(struct o_100d7050_0 *self, uint32_t in_edx
     uint32_t edx;
     struct o_100d7050_v3 *t1;
     uint32_t t2;
-    self->f_0 = (struct o_10056ce0_v69 *)c_103313ac;
+    self->f_0 = (struct o_100d70a0_v12 *)c_103313ac;
     if (g_1048a3d8 == (uintptr_t)self)
     {
         g_1048a3d8 = 0u;
@@ -44,4 +44,4 @@ uintptr_t XiSkeletonActor_fn_100d7050(struct o_100d7050_0 *self, uint32_t in_edx
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_100d7050(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiSkeletonActor_fn_100d7050((struct o_100d7050_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))
+#define XiSkeletonActor_fn_100d7050(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiSkeletonActor_fn_100d7050((struct o_100d4330_v103 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))

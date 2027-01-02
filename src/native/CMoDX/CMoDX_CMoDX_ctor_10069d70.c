@@ -15,7 +15,7 @@ void CMoDX_CMoDX_ctor(uint32_t pnx_entry, struct o_10069d70_1 *self, uintptr_t i
     uintptr_t eax;
     uint32_t edx;
     uintptr_t esi;
-    struct o_10025f70_v205 **t1;
+    struct o_100255c0_v205 **t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)

@@ -18,7 +18,7 @@ void CTkPersonaMain_request_profile_file(struct o_10160ca0_0 *param_1, uintptr_t
     {
         {
             pnx_callee_eax = reg_eax;
-            (XI_AT(-28) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)g_10662dcc, 0u, 0x59u, (uintptr_t)(&param_1->p_19c), 0x480u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+            (XI_AT(-28) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)g_10662dcc, 0u, 0x59u, (uintptr_t)(&param_1->p_19c), 0x480u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
         }
         param_1->f_18 = 0x58u;
         edi = (uintptr_t)(&param_1->f_1c);
@@ -26,7 +26,7 @@ void CTkPersonaMain_request_profile_file(struct o_10160ca0_0 *param_1, uintptr_t
         ecx = 0x60u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }

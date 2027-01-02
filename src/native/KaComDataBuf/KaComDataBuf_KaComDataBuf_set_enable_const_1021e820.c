@@ -4,7 +4,7 @@
 
 uintptr_t KaComDataBuf_KaComDataBuf_set_enable_const(struct o_1021e820_0 *param_1, uintptr_t in_eax)
 {
-    param_1->f_34 = (uint8_t)1u;
+    param_1->f_34_1 = (uint8_t)1u;
     return in_eax;
 }
 

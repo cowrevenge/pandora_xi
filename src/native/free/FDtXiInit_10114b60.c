@@ -4,42 +4,20 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FDtAddCallback_1010fc50.h"
 #include "FDtXiErrorReportCtrl_ReportLastError_10114500.h"
+#include "FDtXiErrorReportCtrl_ctor_10113d30.h"
+#include "FDtXiInit_inner_step_1010f8b0.h"
 #include "FDtXiInit_step_debug_hex_dump_10108300.h"
 #include "FDtXi_FDtXi_free_global_buffers_10114070.h"
 #include "FDtXi_clear_work_area_101133a0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: FDtXiInit_inner_step */
-#ifdef XI_JUDGE32
-#include "FDtXiInit_inner_step_1010f8b0.h"
-#ifdef XI_STACK
-#define FDtXiInit_inner_step(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(FDtXiInit_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define FDtXiInit_inner_step(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(FDtXiInit_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t FDtXiInit_inner_step(uintptr_t, uintptr_t, uintptr_t);
-#define FDtXiInit_inner_step(sp, ...) (FDtXiInit_inner_step)(__VA_ARGS__)
-#endif
-/* not converted yet: FDtXiErrorReportCtrl_ctor */
-#ifdef XI_JUDGE32
-#include "FDtXiErrorReportCtrl_ctor_10113d30.h"
-#ifdef XI_STACK
-#define FDtXiErrorReportCtrl_ctor(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(FDtXiErrorReportCtrl_ctor)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#else
-#define FDtXiErrorReportCtrl_ctor(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(FDtXiErrorReportCtrl_ctor)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#endif
-#else
-extern uintptr_t FDtXiErrorReportCtrl_ctor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FDtXiErrorReportCtrl_ctor(sp, ...) (FDtXiErrorReportCtrl_ctor)(__VA_ARGS__)
-#endif
 uint32_t FDtXiInit(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -75,7 +53,7 @@ uint32_t FDtXiInit(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_e
     uintptr_t t27;
     uintptr_t t28;
     uintptr_t t29;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t30;
     uintptr_t t31;
     uintptr_t t32;
@@ -116,48 +94,48 @@ uint32_t FDtXiInit(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_e
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b72;
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b7d;
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b7f;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b87;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b8b;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (*out_edx);
             esi = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10114b9b;
         case 7:
             eax = (*out_eax);
@@ -180,7 +158,7 @@ uint32_t FDtXiInit(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_e
         t1 = (uint32_t)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x490u), &pnx_callee_eax, out_ecx, out_edx));
     }
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -198,7 +176,7 @@ uint32_t FDtXiInit(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_e
         *out_edx = edx;
         {
             pnx_callee_eax = (uintptr_t)((struct o_10114b60_v43 *)(*out_eax));
-            t4 = FDtXiErrorReportCtrl_ctor(-8, 0x0u, (uintptr_t)((struct o_10114b60_v43 *)eax), in_df, reg_ebp, reg_ebx, reg_edi, (*out_esi), reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t4 = (XI_AT(-8) FDtXiErrorReportCtrl_ctor(0u, (struct o_10113d30_1 *)((struct o_10114b60_v43 *)eax), in_df, reg_ebp, (uint32_t)reg_ebx, reg_edi, (*out_esi), (struct o_10113d30_1 *)reg_ebp, reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
@@ -232,13 +210,13 @@ E_10114b7f:;
 E_10114b9b:;
     *((uintptr_t *)&g_104e1958.a_0[0].p_210) = 0u;
     *out_eax = eax;
-    *out_ecx = (uintptr_t)((struct o_10003710_t3 *)ecx);
-    t13 = (XI_AT(-20) FDtXiInit_step_debug_hex_dump(((struct o_10003710_t3 *)(*out_ecx)), 0u, 0u, 0x1000u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), out_ecx, out_edx));
+    *out_ecx = (uintptr_t)((struct o_10108150_1 *)ecx);
+    t13 = (XI_AT(-20) FDtXiInit_step_debug_hex_dump(((struct o_10108150_1 *)(*out_ecx)), 0u, 0u, 0x1000u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), out_ecx, out_edx));
     t14 = ((void *)(*out_ecx));
     t15 = (*out_edx);
     *out_ecx = (uintptr_t)t14;
     *out_edx = t15;
-    t16 = FDtXiInit_inner_step(-20, (uintptr_t)((void *)(*out_ecx)), (*out_eax), (*out_edx));
+    t16 = (XI_AT(-20) FDtXiInit_inner_step(((void *)(*out_ecx)), (*out_eax), (*out_edx)));
     t17 = (uintptr_t)((void *)(*out_ecx));
     t18 = (*out_edx);
     *out_ecx = t17;
@@ -317,8 +295,6 @@ E_10114cde:;
     return 1u;
 }
 
-#undef FDtXiInit_inner_step
-#undef FDtXiErrorReportCtrl_ctor
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

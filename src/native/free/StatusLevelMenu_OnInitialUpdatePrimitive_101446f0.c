@@ -1,38 +1,27 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101446f0 */
 #define XI_TYPED
 #include "StatusLevelMenu_OnInitialUpdatePrimitive_101446f0.h"
+#include "CTkMenuCtrlData_RePosition_10119110.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_fn_101602f0_101602f0.h"
 #include "get_font_by_index_101c8c30.h"
 #include "menu_level_fn_10144d40_10144d40.h"
 
-/* not converted yet: CTkMenuCtrlData_RePosition */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_RePosition_10119110.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_RePosition(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_RePosition)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define CTkMenuCtrlData_RePosition(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_RePosition)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_RePosition(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuCtrlData_RePosition(sp, ...) (CTkMenuCtrlData_RePosition)(__VA_ARGS__)
-#endif
-uintptr_t StatusLevelMenu_OnInitialUpdatePrimitive(struct o_101446f0_0 *self, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t StatusLevelMenu_OnInitialUpdatePrimitive(struct o_101446f0_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_n18257 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_100be060_v844 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_n18257 l_8;
+    struct o_100be060_v844 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -51,7 +40,7 @@ uintptr_t StatusLevelMenu_OnInitialUpdatePrimitive(struct o_101446f0_0 *self, ui
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_n18256 **t12;
+    struct o_n22235 **t12;
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
@@ -79,13 +68,13 @@ uintptr_t StatusLevelMenu_OnInitialUpdatePrimitive(struct o_101446f0_0 *self, ui
     l_14.f_0 = 0u;
     l_18.f_0 = (uintptr_t)(&l_8);
     l_8.f_0 = 0x10u;
-    ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0x30u;
+    *(&l_8.f_4) = 0x30u;
     *out_eax = (uintptr_t)(&l_8);
     t1 = CTkMenuMng_fn_101602f0((struct o_101602f0_0 *)(&g_10621838), (uintptr_t)(&l_8), 0u, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     l_10.f_0 = 0x30u;
     l_14.f_0 = 0x10u;
     *out_edx = 0x10u;
-    CTkMenuCtrlData_RePosition(-24, 0x0u, (uintptr_t)self->f_8, 0x10u, 0x30u, t1, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    (XI_AT(-24) CTkMenuCtrlData_RePosition(0u, (struct o_10119110_1 *)self->f_8, 0x10u, 0x30u, t1, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_edi, (struct o_10119110_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     if (g_105783e8 == 0)
     {
@@ -120,7 +109,7 @@ L_101447be:;
     t11 = (*out_edx);
     l_10.f_0 = 2u;
     *out_edx = t11;
-    t12 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n18256 **)pnx_callee_eax));
+    t12 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n22235 **)pnx_callee_eax));
     t13 = (*out_edx);
     t14 = (*t12)->f_6b8;
     t15 = (uintptr_t)(*t12);
@@ -130,7 +119,7 @@ L_101447be:;
 L_10144752:;
     l_10.f_0 = 0u;
     l_8.f_0 = 0x10u;
-    ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0x10u;
+    *(&l_8.f_4) = 0x10u;
     l_14.f_0 = 0u;
     l_18.f_0 = (uintptr_t)(&l_8);
     *out_eax = (uintptr_t)(&l_8);
@@ -138,7 +127,7 @@ L_10144752:;
     l_10.f_0 = 0x10u;
     l_14.f_0 = 0x10u;
     *out_edx = 0x10u;
-    CTkMenuCtrlData_RePosition(-24, 0x0u, (uintptr_t)self->f_8, 0x10u, 0x10u, t3, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    (XI_AT(-24) CTkMenuCtrlData_RePosition(0u, (struct o_10119110_1 *)self->f_8, 0x10u, 0x10u, t3, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_edi, (struct o_10119110_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     self->f_8->f_38 = (uint8_t)(self->f_8->f_38 | 0x20u);
     if (g_105783e8 == 0)
@@ -172,7 +161,6 @@ L_10144752:;
     return 0u;
 }
 
-#undef CTkMenuCtrlData_RePosition
 #undef l_10
 #undef l_14
 #undef l_18
@@ -180,4 +168,4 @@ L_10144752:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StatusLevelMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) StatusLevelMenu_OnInitialUpdatePrimitive((struct o_101446f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define StatusLevelMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) StatusLevelMenu_OnInitialUpdatePrimitive((struct o_101446f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

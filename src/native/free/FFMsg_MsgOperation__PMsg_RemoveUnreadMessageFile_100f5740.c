@@ -10,12 +10,12 @@ uintptr_t FFMsg_MsgOperation__PMsg_RemoveUnreadMessageFile(uint32_t pnx_entry, s
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -113,8 +113,8 @@ uintptr_t FFMsg_MsgOperation__PMsg_RemoveUnreadMessageFile(uint32_t pnx_entry, s
         t3 = ((void *)(*out_ecx));
         ecx = (uintptr_t)t3;
     E_100f5776:;
-        t4 = ((struct o_n18112 *)arg1->f_0)->f_14;
-        ((struct o_n18112 *)arg1->f_0)->f_14 = (uint16_t)((uint16_t)(t4 + 1u));
+        t4 = ((struct o_n22105 *)arg1->f_0)->f_14;
+        ((struct o_n22105 *)arg1->f_0)->f_14 = (uint16_t)((uint16_t)(t4 + 1u));
         if ((((struct o_102578d0_v29 *)arg1->f_a0)->f_3e & 0xf80u) != 0xf00u)
         {
             eax = arg1->f_a0;
@@ -123,16 +123,16 @@ uintptr_t FFMsg_MsgOperation__PMsg_RemoveUnreadMessageFile(uint32_t pnx_entry, s
         {
             ecx = ((struct o_102578d0_v29 *)arg1->f_a0)->f_3e & 0xf80u;
         E_100f5796:;
-            if (((struct o_n18112 *)arg1->f_0)->f_10 == 0u)
+            if (((struct o_n22105 *)arg1->f_0)->f_10 == 0u)
             {
                 eax = arg1->f_0;
             }
             else
             {
                 eax = arg1->f_0;
-                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_n18112 *)arg1->f_0)->f_10;
+                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_n22105 *)arg1->f_0)->f_10;
             E_100f57a1:;
-                ((struct o_10076ff0_v1813 *)eax)->f_10 = (uint16_t)((uint16_t)((uint32_t)ecx - 1u));
+                ((struct o_100224d0_v1241 *)eax)->f_10 = (uint16_t)((uint16_t)((uint32_t)ecx - 1u));
             }
         }
     }

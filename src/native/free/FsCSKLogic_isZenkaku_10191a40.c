@@ -6,12 +6,12 @@ uint32_t FsCSKLogic_isZenkaku(struct o_10191a40_0 *self)
 {
     uint32_t eax;
     uint32_t t1;
-    if ((self->f_4 - 0xeu) > 0x14u)
+    if (((uint32_t)self->f_4 - 0xeu) > 0x14u)
     {
-        eax = self->f_4 - 0xeu;
+        eax = (uint32_t)self->f_4 - 0xeu;
         goto L_10191a66;
     }
-    eax = self->f_4 - 0xeu;
+    eax = (uint32_t)self->f_4 - 0xeu;
     switch (eax)
     {
         case 0:

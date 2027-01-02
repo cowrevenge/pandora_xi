@@ -24,12 +24,10 @@ L_10045d1c:;
     *out_edx = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
     t2 = g_1047cf7c;
     t3 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
-    XI_CALL_AT(0, (uintptr_t)((struct o_1003b980_v6 *)t3)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)(&self->p_188));
-    t4 = (uint32_t)(*out_eax);
+    t4 = XI_CALL_AT(0, (uintptr_t)((struct o_100364e0_v203 *)t3)->f_94, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_188));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
-    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

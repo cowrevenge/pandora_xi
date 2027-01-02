@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_store_number_10325709_10325709.h"
 
-void free_store_number_10325709(uint32_t *arg0_addr, uint8_t **pptr, uint32_t *pcount, uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t esi)
+void free_store_number_10325709(uint32_t *arg0_addr, uint8_t **pptr, uint32_t *pcount, uintptr_t ebp, uint32_t ebx, uintptr_t edi, uint32_t esi)
 {
     uintptr_t ecx = 0u;
     uintptr_t eax = 0u;
@@ -45,4 +45,4 @@ void free_store_number_10325709(uint32_t *arg0_addr, uint8_t **pptr, uint32_t *p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_store_number_10325709(a0, a1, a2, a3, a4, a5, a6) free_store_number_10325709((a0), (uint8_t **)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6))
+#define free_store_number_10325709(a0, a1, a2, a3, a4, a5, a6) free_store_number_10325709((a0), (uint8_t **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6))

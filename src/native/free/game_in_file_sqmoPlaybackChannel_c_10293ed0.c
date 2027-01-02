@@ -9,8 +9,8 @@ void game_in_file_sqmoPlaybackChannel_c(uintptr_t *out_eax, uintptr_t *out_ecx, 
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_10293bc0_10 *uVar1;
-    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 24u, (uintptr_t)(&g_103bb254), 1494u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_10293bc0_10 *)(*out_eax)));
+    struct o_102930c0_24 *uVar1;
+    uVar1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 24u, (uintptr_t)(&g_103bb254), 1494u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102930c0_24 *)(*out_eax)));
     (game_in_file_sqmoPlaybackChannel_c_inner_step((struct o_10293f00_0 *)uVar1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
     *out_eax = (uintptr_t)uVar1;
     return;

@@ -7,7 +7,7 @@ void menu_guide01_OnRecvRequest(struct o_102344c0_0 *param_1, uint32_t param_2, 
     *out_eax = param_2;
     if ((param_2 & 0x800) != 0)
     {
-        param_1->f_68 = (uint8_t)1;
+        param_1->f_68_1 = (uint8_t)1;
     }
     return;
 }

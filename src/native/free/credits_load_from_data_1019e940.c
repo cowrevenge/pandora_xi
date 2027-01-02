@@ -4,29 +4,18 @@
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
+#include "credits_do_isShortcutAssined_1019ea00.h"
 #include "credits_find_menu_shape_file_1019dff0.h"
 
-/* not converted yet: credits_do_isShortcutAssined */
-#ifdef XI_JUDGE32
-#include "credits_do_isShortcutAssined_1019ea00.h"
-#ifdef XI_STACK
-#define credits_do_isShortcutAssined(sp, a0, a2, a3) (credits_do_isShortcutAssined)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define credits_do_isShortcutAssined(sp, a0, a2, a3) (credits_do_isShortcutAssined)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void credits_do_isShortcutAssined(uintptr_t, uintptr_t *, uintptr_t *);
-#define credits_do_isShortcutAssined(sp, ...) (credits_do_isShortcutAssined)(__VA_ARGS__)
-#endif
 uint32_t credits_load_from_data(struct o_1019e940_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -60,7 +49,7 @@ uint32_t credits_load_from_data(struct o_1019e940_0 *self, uintptr_t arg1, uintp
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
         pnx_callee_esi = reg_esi;
-        t2 = ((XI_AT(-16) credits_find_menu_shape_file((struct o_10039410_0 *)(&self->p_4), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t2 = ((XI_AT(-16) credits_find_menu_shape_file((struct o_10025330_0 *)(&self->p_4), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
@@ -86,19 +75,19 @@ L_1019e984:;
     {
         l_14.f_0 = (uintptr_t)(&g_1037a868);
         l_10.f_0 = in_ebx;
-        (XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, (*out_eax), reg_edi, (*out_edx), reg_esi, (struct o_10001e70_v187 *)reg_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-32) TextInputFiles_AllocZeroed(0u, ((void *)(*out_ecx)), (uintptr_t)(&self->f_2c), t5, in_df, (*out_eax), reg_edi, (*out_edx), reg_esi, (struct x_XiDateTime *)reg_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t6 = (((uint32_t)edi + self->f_55) + self->f_56) + 1u;
     t7 = self->f_55;
     self->f_30 = t6;
     eax = (uint32_t)edi + t7;
 L_1019e9be:;
-    t8 = (uint32_t)self->f_2c + self->f_55;
+    t8 = (uintptr_t)(((unsigned char *)(self->f_2c) + (self->f_55)));
     *out_eax = eax;
     *out_edx = t8;
     {
         pnx_callee_eax = (*out_eax);
-        t9 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)g_10662dcc, 0u, arg1, t8, edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t9 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)g_10662dcc, 0u, arg1, t8, edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t10 = (*out_edx);
     if (((int32_t)t9) < ((int32_t)edi))
@@ -108,13 +97,12 @@ L_1019e9be:;
     }
     eax = t9;
     edx = t10;
-    credits_do_isShortcutAssined(-20, (uintptr_t)self, out_ecx, out_edx);
+    credits_do_isShortcutAssined((struct o_1019ea00_0 *)self, out_ecx, out_edx);
     self->f_4c = arg2;
     self->f_50 = arg3;
     return 1u;
 }
 
-#undef credits_do_isShortcutAssined
 #undef l_10
 #undef l_14
 

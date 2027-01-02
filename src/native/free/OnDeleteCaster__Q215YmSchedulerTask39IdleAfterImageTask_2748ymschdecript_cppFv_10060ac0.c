@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10060ac0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "OnDeleteCaster__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecript_cppFv_10060ac0.h"
 
@@ -13,10 +14,10 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecrip
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10060ac0_v18 *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100013c0_v172 *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -30,7 +31,7 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecrip
             goto E_10060aca;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_YmMusicLoadTask *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10060ac0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -38,13 +39,13 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecrip
             goto E_10060ad1;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_YmMusicLoadTask *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10060ac0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_10060ad9;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct x_YmMusicLoadTask *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10060ac0_8 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             goto E_10060ae0;
@@ -59,23 +60,23 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask39IdleAfterImageTask_2748ymschdecrip
     else
     {
     E_10060aca:;
-        *out_eax = (uintptr_t)((struct o_10060ac0_v18 **)self)[-13];
+        *out_eax = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
         *out_edx = in_edx;
-        t1 = ((struct o_10060ac0_v18 **)self)[-13];
-        t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t1 = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
+        t2 = XI_CALL_AT(-4, (uintptr_t)(*(uintptr_t *)((unsigned char *)t1 + XI_BY(0x18, 0x30))), 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
     }
 E_10060ad1:;
-    if (((struct o_10060ac0_v18 **)self)[17] != 0)
+    if ((*(struct o_1000d080_v0 **)((unsigned char *)self + XI_BY(0x44, 0x88))) != 0)
     {
-        ecx = (uintptr_t)((struct o_10060ac0_v18 **)self)[17];
+        ecx = (uintptr_t)(*(struct o_1000d080_v0 **)((unsigned char *)self + XI_BY(0x44, 0x88)));
     E_10060ad9:;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
-        t4 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-        t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        *out_edx = ((struct o_10060ac0_8 *)ecx)->a_0[0].f_0_4;
+        t4 = ((struct o_10060ac0_8 *)ecx)->a_0[0].f_0_4;
+        t5 = XI_CALL_AT(0, (uintptr_t)(*(uintptr_t *)((unsigned char *)t4 + XI_BY(0x18, 0x30))), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10060ac0_8 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

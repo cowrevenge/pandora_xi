@@ -1,52 +1,41 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e232a */
 #define XI_TYPED
 #include "CD3DXCodec_QuantizeColorKey_102e232a.h"
-
-/* not converted yet: CD3DXCodec_Convert */
-#ifdef XI_JUDGE32
 #include "CD3DXCodec_Convert_102e17b2.h"
-#ifdef XI_STACK
-#define CD3DXCodec_Convert(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CD3DXCodec_Convert)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define CD3DXCodec_Convert(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(CD3DXCodec_Convert)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t CD3DXCodec_Convert(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CD3DXCodec_Convert(sp, ...) (CD3DXCodec_Convert)(__VA_ARGS__)
-#endif
+
 uint32_t CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, struct o_102e232a_1 *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_102e232a_1 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-40)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10001520_v178 **)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
-    struct o_10010020_4 l_38;
+    struct o_10005a40_v6732 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
     struct x_YmMcb l_28;
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10001520_v178 *l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -69,7 +58,7 @@ uint32_t CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, struct o_102e232a_1 *se
     uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
-    uintptr_t t12;
+    struct o_10001520_v178 *t12;
     uint32_t t13;
     uint32_t t14;
     uintptr_t t15;
@@ -85,7 +74,7 @@ uint32_t CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, struct o_102e232a_1 *se
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uintptr_t t9;
+    struct o_10001520_v178 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -179,17 +168,17 @@ uint32_t CD3DXCodec_QuantizeColorKey(uint32_t pnx_entry, struct o_102e232a_1 *se
         l_8.f_0 = t8;
         t9 = self->f_104c;
         self->f_1048 = 1u;
-        l_c.f_0 = t9;
+        l_c = t9;
         l_38.f_0 = (uintptr_t)(&self->p_1c);
-        self->f_104c = (uintptr_t)(&self->p_1c);
+        self->f_104c = (struct o_10001520_v178 *)(&self->p_1c);
         *out_edx = in_edx;
-        CD3DXCodec_Convert(-60, 0x0u, (uintptr_t)self, (uintptr_t)(&self->p_1c), reg_eax, (uintptr_t)self, (*out_edx), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        CD3DXCodec_Convert(0u, (struct o_102e17b2_1 *)self, (uintptr_t)(&self->p_1c), reg_eax, (struct o_102e17b2_1 *)self, (uint32_t)(*out_edx), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t10 = (uint32_t)(*out_edx);
         edx = t10;
     E_102e23aa:;
         t11 = l_8.f_0;
         self->f_1048 = t11;
-        t12 = l_c.f_0;
+        t12 = l_c;
         self->f_104c = t12;
         loc_4 = l_4.f_0;
         loc_2c = l_2c.f_0;
@@ -237,7 +226,6 @@ E_102e23cd:;
     return t19;
 }
 
-#undef CD3DXCodec_Convert
 #undef l_10
 #undef l_14
 #undef l_18

@@ -21,13 +21,13 @@ void D3DX_png_set_tRNS(uintptr_t arg5, uint32_t arg1, struct o_102f1f35_2 *arg2,
                 t1 = arg_0x10;
                 esi = arg5;
                 edi = (uintptr_t)(&arg2->p_34);
-                ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+                ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-                ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+                ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
                 esi = (uint32_t)esi + (in_df ? (-4) : 4u);
                 edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-                ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+                ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
                 esi = (uint32_t)esi + (in_df ? (-2) : 2u);
                 edi = (uint32_t)edi + (in_df ? (-2) : 2u);
                 if (t1 == 0u)

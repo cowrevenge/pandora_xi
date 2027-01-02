@@ -4,21 +4,21 @@
 #include "CBasePin_NonDelegatingQueryInterface_102625c0.h"
 #include "GetInterface_10265b00.h"
 
-uint32_t CDynamicOutputPin_NonDelegatingQueryInterface(struct o_102642b0_0 *arg1, struct o_10004eb0_0 *arg3, uint32_t in_df, uint32_t in_eax, uint32_t arg_0x4, struct o_10004eb0_0 *arg_0x8, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t CDynamicOutputPin_NonDelegatingQueryInterface(struct o_102642b0_0 *arg1, struct x_XiDateTime *arg3, uint32_t in_df, uint32_t in_eax, uint32_t arg_0x4, struct x_XiDateTime *arg_0x8, uint32_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = in_eax;
     uint32_t af;
     uint32_t cf;
-    struct o_10004eb0_0 *eax;
+    struct x_XiDateTime *eax;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10004eb0_0 *t1;
+    struct x_XiDateTime *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -76,8 +76,8 @@ L_102642e5:;
 L_102642f5:;
     arg_0x8 = eax;
     *out_edx = 0u;
-    return ((XI_AT(0) CBasePin_NonDelegatingQueryInterface((uintptr_t)arg1, arg3, in_df, (struct o_1000be50_v51 **)arg1, arg_0x8, arg3, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    return ((XI_AT(0) CBasePin_NonDelegatingQueryInterface((uintptr_t)arg1, arg3, in_df, (struct o_1000d400_0 **)arg1, arg_0x8, arg3, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDynamicOutputPin_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) CDynamicOutputPin_NonDelegatingQueryInterface((struct o_102642b0_0 *)(uintptr_t)(a0), (struct o_10004eb0_0 *)(uintptr_t)(a1), (a2), (a3), (a5), (struct o_10004eb0_0 *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define CDynamicOutputPin_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) CDynamicOutputPin_NonDelegatingQueryInterface((struct o_102642b0_0 *)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (a3), (a5), (struct x_XiDateTime *)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

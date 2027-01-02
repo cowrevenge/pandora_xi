@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CIwPatchSub2_OnInitialUpdatePrimitive(struct o_10163eb0_0 *param_1);
+void CIwPatchSub2_OnInitialUpdatePrimitive(struct o_10163e60_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CIwPatchSub2_OnInitialUpdatePrimitive(a0) CIwPatchSub2_OnInitialUpdatePrimitive((struct o_10163eb0_0 *)(uintptr_t)(a0))
+#define CIwPatchSub2_OnInitialUpdatePrimitive(a0) CIwPatchSub2_OnInitialUpdatePrimitive((struct o_10163e60_0 *)(uintptr_t)(a0))
 #endif

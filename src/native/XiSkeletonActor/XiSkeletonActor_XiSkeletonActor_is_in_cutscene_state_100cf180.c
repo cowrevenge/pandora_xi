@@ -59,7 +59,7 @@ L_100cf1b1:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = ((XI_AT(-12) XiSkeletonActor_XiSkeletonActor_part_flag_is_set((struct o_100cf0b0_0 *)self, 0u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t4 = ((XI_AT(-12) XiSkeletonActor_XiSkeletonActor_part_flag_is_set((struct o_100d61f0_0 *)self, 0u, reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 }

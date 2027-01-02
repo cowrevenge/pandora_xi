@@ -15,27 +15,27 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqParserError(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqParserError(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t reg_edi = 0u;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t t1;
@@ -52,7 +52,7 @@ void sqParserError(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uint
     {
         l_18.f_0 = param_2;
         l_14.f_0 = (uintptr_t)(&g_109aeac8);
-        l_10.f_0 = g_109aebc8;
+        l_10.f_0 = (uint32_t)g_109aebc8;
         sq_debug_printf(-32, (uintptr_t)(&g_103bf768), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf768));
     }
     t2 = (*out_ecx);
@@ -74,4 +74,4 @@ void sqParserError(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uint
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqParserError(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqParserError((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqParserError(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqParserError((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

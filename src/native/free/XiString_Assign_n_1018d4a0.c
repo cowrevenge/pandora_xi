@@ -1,30 +1,25 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018d4a0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiString_Assign_n_1018d4a0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_GrowCapacity_1018d230.h"
 #include "XiString_XiString_clear_1018d3d0.h"
+#include "fn_10312090_10312090.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
-#include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uintptr_t XiString_Assign_n(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiString_Assign_n(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t arg2, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     uint32_t l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
@@ -33,7 +28,7 @@ uintptr_t XiString_Assign_n(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, 
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t af;
-    uint32_t cf;
+    uintptr_t cf;
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
@@ -475,7 +470,7 @@ E_1018d4b8:;
     return self;
 L_1018d4c6:;
 E_1018d4c6:;
-    if (((uint8_t *)arg1)[0] != 0u)
+    if (((struct o_1018d4a0_2 *)arg1)->f_0_1 != 0u)
     {
         goto L_1018d4db;
     }
@@ -513,7 +508,7 @@ E_1018d4db:;
         {
             {
                 uint8_t a = (uint8_t)eax;
-                uint8_t b = *((uint8_t *)edi);
+                uint8_t b = ((struct o_10078260_v118 *)edi)->f_0_1;
                 uint8_t r = (uint8_t)(a - b);
                 cf = a < b;
                 of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -553,7 +548,7 @@ E_1018d4fe:;
     edi = (uint32_t)ebp + 1u;
 L_1018d507:;
 E_1018d507:;
-    t4 = ((uint8_t *)arg1)[(int32_t)((uint32_t)eax)];
+    t4 = *(uint8_t *)((unsigned char *)arg1 + ((int32_t)((uint32_t)eax)) * XI_BY(1, 5));
     ((uint8_t *)((struct o_1018d4a0_1 *)self)->f_0)[(int32_t)((uint32_t)eax)] = (uint8_t)((uint8_t)t4);
     if (((int32_t)((uint32_t)eax + 1u)) < ((int32_t)edi))
     {
@@ -617,7 +612,7 @@ E_1018d553:;
     t12 = ((struct o_1018d4a0_1 *)self)->f_4;
     *out_edx = ((struct o_1018d4a0_1 *)self)->f_0;
     t13 = ((struct o_1018d4a0_1 *)self)->f_0;
-    fn_10312090(t13, arg1, t12, eax, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t13, arg1, t12, eax, (*out_edx), out_edx);
     t14 = (*out_edx);
     ((uint8_t *)((struct o_1018d4a0_1 *)self)->f_0)[(int32_t)((uint32_t)((struct o_1018d4a0_1 *)self)->f_4)] = (uint8_t)0u;
     edx = t14;
@@ -631,7 +626,6 @@ E_1018d56c:;
     return self;
 }
 
-#undef fn_10312090
 #undef l_10
 #undef l_14
 #undef l_18
@@ -640,4 +634,4 @@ E_1018d56c:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiString_Assign_n(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a19) XiString_Assign_n(((a0) == 0x1018d4b4u ? 1u : (a0) == 0x1018d4b8u ? 2u : (a0) == 0x1018d4c6u ? 3u : (a0) == 0x1018d4cbu ? 4u : (a0) == 0x1018d4dbu ? 5u : (a0) == 0x1018d4e4u ? 6u : (a0) == 0x1018d4f1u ? 7u : (a0) == 0x1018d4f5u ? 8u : (a0) == 0x1018d4feu ? 9u : (a0) == 0x1018d507u ? 10u : (a0) == 0x1018d514u ? 11u : (a0) == 0x1018d520u ? 12u : (a0) == 0x1018d525u ? 13u : (a0) == 0x1018d52au ? 14u : (a0) == 0x1018d52eu ? 15u : (a0) == 0x1018d537u ? 16u : (a0) == 0x1018d553u ? 17u : (a0) == 0x1018d56cu ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))
+#define XiString_Assign_n(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a19) XiString_Assign_n(((a0) == 0x1018d4b4u ? 1u : (a0) == 0x1018d4b8u ? 2u : (a0) == 0x1018d4c6u ? 3u : (a0) == 0x1018d4cbu ? 4u : (a0) == 0x1018d4dbu ? 5u : (a0) == 0x1018d4e4u ? 6u : (a0) == 0x1018d4f1u ? 7u : (a0) == 0x1018d4f5u ? 8u : (a0) == 0x1018d4feu ? 9u : (a0) == 0x1018d507u ? 10u : (a0) == 0x1018d514u ? 11u : (a0) == 0x1018d520u ? 12u : (a0) == 0x1018d525u ? 13u : (a0) == 0x1018d52au ? 14u : (a0) == 0x1018d52eu ? 15u : (a0) == 0x1018d537u ? 16u : (a0) == 0x1018d553u ? 17u : (a0) == 0x1018d56cu ? 18u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))

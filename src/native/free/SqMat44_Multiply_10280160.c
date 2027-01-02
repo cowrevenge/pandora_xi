@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMat44_Multiply_10280160.h"
 
-void SqMat44_Multiply(struct o_10028170_0 *arg1, struct o_10028170_0 *arg2, struct o_10028170_0 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t SqMat44_Multiply(struct o_10027e90_1 *arg1, struct o_10027e90_1 *arg2, struct o_10027e90_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -52,8 +52,8 @@ void SqMat44_Multiply(struct o_10028170_0 *arg1, struct o_10028170_0 *arg2, stru
     arg1->f_38 = (float)((float)d15);
     d16 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, ((double)arg2->f_30) * ((double)arg3->f_c)), xi_fr(pnx_fcw, ((double)arg2->f_3c) * ((double)arg3->f_3c)))), xi_fr(pnx_fcw, ((double)arg2->f_38) * ((double)arg3->f_2c)))), xi_fr(pnx_fcw, ((double)arg2->f_34) * ((double)arg3->f_1c))));
     arg1->f_3c = (float)((float)d16);
-    return;
+    return (uintptr_t)arg3;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMat44_Multiply(a0, a1, a2, a3, a4, a5) SqMat44_Multiply((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define SqMat44_Multiply(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)SqMat44_Multiply((struct o_10027e90_1 *)(uintptr_t)(a0), (struct o_10027e90_1 *)(uintptr_t)(a1), (struct o_10027e90_1 *)(uintptr_t)(a2), (a3), (a4), (a5)))

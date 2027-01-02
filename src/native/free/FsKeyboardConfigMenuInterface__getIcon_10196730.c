@@ -1,53 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10196730.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10196730 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "FsKeyboardConfigMenuInterface__getIcon_10196730.h"
 
-void FsKeyboardConfigMenuInterface__getIcon(uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+void FsKeyboardConfigMenuInterface__getIcon(uintptr_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, struct o_10196730_5 *arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t count = arg_0x8;
-
-    /* Original pushes before loading the table/key arguments. */
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));          /* push esi */
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(saved_edi));          /* push edi */
-
-    if ((int32_t)count <= 0)
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (((int32_t)arg_0x8) <= 0)
     {
-        *out_eax = 0u;
-        *out_edi = xi_ld32(pnx_sp0 + (-8));        /* pop edi */
-        *out_esi = xi_ld32(pnx_sp0 + (-4));        /* pop esi */
-        return;
+        goto L_10196761;
     }
-
-    uint32_t base = arg_0x4;     /* [esp+0xc] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(4))] */
-    uint32_t key  = arg_0xc;    /* [esp+0x14] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(12))] */
-
-    uint32_t eax = 0u;
-    uint32_t ecx = base + 0xCu;
-
-    for (;;)
+    eax = 0u;
+    ecx = (uintptr_t)(&arg_0x4->a_4[2]);
+L_10196747:;
+    t1 = ((struct o_100ac290_v4 *)ecx)->f_0;
+    if (t1 == arg_0xc)
     {
-        if (xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) == key)
-        {
-            const uint32_t value = arg_0x10; /* [esp+0x18] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(16))] */
-            const uint32_t off = (uint32_t)(eax << 4);
-            xi_st32(XI_PTR(unsigned char *, base + off + 8u), (uint32_t)(value));
-
-            *out_eax = off;
-            *out_edi = xi_ld32(pnx_sp0 + (-8));                /* pop edi */
-            *out_esi = xi_ld32(pnx_sp0 + (-4));                /* pop esi */
-            return;
-        }
-
-        eax = (uint32_t)(eax + 1u);
-        ecx = (uint32_t)(ecx + 0x10u);
-
-        if (!((int32_t)eax < (int32_t)count))
-        {
-            *out_eax = eax;
-            *out_edi = xi_ld32(pnx_sp0 + (-8));                /* pop edi */
-            *out_esi = xi_ld32(pnx_sp0 + (-4));                /* pop esi */
-            return;
-        }
+        goto L_10196756;
     }
+    if (((int32_t)(eax + 1u)) < ((int32_t)arg_0x8))
+    {
+        eax = eax + 1u;
+        ecx = (uintptr_t)((((struct o_100ac290_v4 *)ecx) + (1)));
+        goto L_10196747;
+    }
+    return;
+L_10196756:;
+    *(uintptr_t *)((unsigned char *)arg_0x4 + XI_BY(0x8, 0xc) + ((int32_t)eax) * XI_BY(16, 28)) = arg_0x10;
+L_10196761:;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsKeyboardConfigMenuInterface__getIcon(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) FsKeyboardConfigMenuInterface__getIcon((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10196730_5 *)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t YmMusicServer_FadeOut(uint32_t arg1);
+uintptr_t YmMusicServer_FadeOut(uintptr_t arg1, uintptr_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmMusicServer_FadeOut(a0, a1) YmMusicServer_FadeOut((a0))
+#define YmMusicServer_FadeOut(a0, a1, a2) ((uint32_t)(uintptr_t)YmMusicServer_FadeOut((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
 #endif

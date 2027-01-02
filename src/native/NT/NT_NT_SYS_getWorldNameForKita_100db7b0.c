@@ -6,9 +6,9 @@
 void NT_NT_SYS_getWorldNameForKita(struct o_100db100_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_10001e70_v187 *eax;
+    struct x_menu_conf1 *eax;
     uintptr_t t1;
-    struct o_10001e70_v187 *t2;
+    struct x_menu_conf1 *t2;
     t1 = param_1->f_98;
     if (t1 != 3u)
     {
@@ -17,7 +17,7 @@ void NT_NT_SYS_getWorldNameForKita(struct o_100db100_0 *param_1, uintptr_t param
     *out_eax = param_2;
     {
         pnx_callee_eax = (*out_eax);
-        t2 = (Name_LookupByKey(param_2, &pnx_callee_eax), ((struct o_10001e70_v187 *)pnx_callee_eax));
+        t2 = (Name_LookupByKey(param_2, &pnx_callee_eax), ((struct x_menu_conf1 *)pnx_callee_eax));
     }
     eax = t2;
     {

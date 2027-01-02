@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t gcConfFlagGet(uint32_t arg1);
+uintptr_t gcConfFlagGet(uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcConfFlagGet(a0) ((uint32_t)(uintptr_t)gcConfFlagGet((a0)))
+#define gcConfFlagGet(a0) ((uint32_t)(uintptr_t)gcConfFlagGet((uintptr_t)(uintptr_t)(a0)))
 #endif

@@ -35,9 +35,9 @@ uintptr_t KaListBox_do_GetItem(uintptr_t arg4, uintptr_t arg5, struct o_102266e0
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uintptr_t t19;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
@@ -77,9 +77,9 @@ uintptr_t KaListBox_do_GetItem(uintptr_t arg4, uintptr_t arg5, struct o_102266e0
                 *out_edx = in_edx;
                 {
                     pnx_callee_eax = (*out_eax);
-                    t1 = (menu_abisortw_fn_10226620((struct o_10224120_0 *)arg1, arg5, &pnx_callee_eax), pnx_callee_eax);
+                    t1 = (menu_abisortw_fn_10226620((struct o_102240b0_0 *)arg1, arg5, &pnx_callee_eax), pnx_callee_eax);
                 }
-                t2 = (uint32_t)(*out_ecx);
+                t2 = (*out_ecx);
                 t3 = (*out_edx);
                 if (((int32_t)t1) < 0)
                 {
@@ -110,7 +110,7 @@ uintptr_t KaListBox_do_GetItem(uintptr_t arg4, uintptr_t arg5, struct o_102266e0
                         *out_edx = edx;
                         {
                             pnx_callee_eax = (*out_eax);
-                            t6 = ((XI_AT(-24) KaListBox_do_player_is_on_chocobo(ebp, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+                            t6 = (KaListBox_do_player_is_on_chocobo(ebp, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
                         }
                         t7 = (*out_ecx);
                         t8 = (*out_edx);
@@ -154,8 +154,8 @@ uintptr_t KaListBox_do_GetItem(uintptr_t arg4, uintptr_t arg5, struct o_102266e0
                         }
                     }
                     *out_ebx = ebx;
-                    *out_eax = *((uintptr_t *)ebx);
-                    t14 = *((uintptr_t *)ebx);
+                    *out_eax = ((struct o_10005a40_v6146 *)ebx)->f_0;
+                    t14 = ((struct o_10005a40_v6146 *)ebx)->f_0;
                     t15 = (XI_AT(-24) MenuPanels_singleton_wrapper_a(t14));
                     t16 = (*out_edx);
                     if (t15 == 0)
@@ -170,14 +170,14 @@ uintptr_t KaListBox_do_GetItem(uintptr_t arg4, uintptr_t arg5, struct o_102266e0
                         *out_edx = (uint32_t)arg3 + 0x12u;
                         {
                             pnx_callee_eax = (*out_eax);
-                            ((XI_AT(-40) mojishadow((uint32_t)arg3 + 0x12u, arg4, eax, 0u, t17, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+                            ((XI_AT(-40) mojishadow((uint32_t)arg3 + 0x12u, arg4, eax, 0u, t17, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
                         }
-                        t18 = (uint32_t)(*out_edx);
+                        t18 = (*out_edx);
                         edx = t18;
                     }
                     *out_ebx = ebx;
-                    *out_eax = *((uintptr_t *)ebx);
-                    t19 = *((uintptr_t *)ebx);
+                    *out_eax = ((struct o_10005a40_v6146 *)ebx)->f_0;
+                    t19 = ((struct o_10005a40_v6146 *)ebx)->f_0;
                     {
                         pnx_callee_eax = (*out_eax);
                         t20 = ((XI_AT(-24) MenuPanels_singleton_wrapper(t19, &pnx_callee_eax, out_ecx)), pnx_callee_eax);

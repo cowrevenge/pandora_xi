@@ -4,14 +4,14 @@
 
 void XiActor_GetRenderFlags7_Bit20(struct o_10084a30_0 *param_1, uintptr_t *out_eax)
 {
-    struct o_10083260_v3 *eax;
+    struct o_10084a30_v2 *eax;
     if (param_1->f_70 == 0)
     {
         goto L_10084a44;
     }
     eax = param_1->f_70;
     {
-        *out_eax = ((uint32_t)eax->f_13c >> 0x14u) & 1u;
+        *out_eax = (eax->f_13c >> 0x14u) & 1u;
         return;
     }
 L_10084a44:;

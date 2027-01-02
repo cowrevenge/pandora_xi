@@ -2,27 +2,21 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_GetTargetButtonPoint_1011abf0.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-
-/* not converted yet: CTkObList_GetNext */
-#ifdef XI_JUDGE32
 #include "CTkObList_GetNext_10126520.h"
-#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uintptr_t CTkMenuCtrlData_GetTargetButtonPoint(struct o_1011abf0_0 *self, struct o_10112550_0 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t CTkMenuCtrlData_GetTargetButtonPoint(struct o_1011abf0_0 *self, struct o_100033c0_v18 *arg1, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -35,17 +29,17 @@ uintptr_t CTkMenuCtrlData_GetTargetButtonPoint(struct o_1011abf0_0 *self, struct
     uintptr_t t3;
     struct o_1011abf0_v15 *t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
-    uintptr_t t8;
-    l_4 = (uintptr_t)self;
+    uint32_t t8;
+    l_4.f_0 = (uintptr_t)self;
     l_8.f_0 = in_esi;
     l_c.f_0 = in_edi;
     *out_edx = in_edx;
     t1 = self->f_4c;
     t2 = (CTkObList_GetHeadPosition((struct o_100013c0_t3 *)(&self->p_14), &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
-    l_4 = t2;
+    l_4.f_0 = t2;
     if (t2 == 0)
     {
         eax = t2;
@@ -57,7 +51,7 @@ uintptr_t CTkMenuCtrlData_GetTargetButtonPoint(struct o_1011abf0_0 *self, struct
     loc_4 = t2;
 L_1011ac09:;
     l_10.f_0 = (uintptr_t)(&l_4);
-    t4 = ((struct o_1011abf0_v15 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
+    t4 = ((struct o_1011abf0_v15 *)CTkObList_GetNext((struct o_100016c0_v553 **)(&l_4), edx, out_edx));
     t5 = (*out_edx);
     if (t4->f_0 != 1u)
     {
@@ -71,11 +65,11 @@ L_1011ac09:;
         goto L_1011ac33;
     }
 L_1011ac23:;
-    if (l_4 != 0)
+    if (l_4.f_0 != 0)
     {
         goto L_1011ac09;
     }
-    eax = l_4;
+    eax = l_4.f_0;
 L_1011ac2b:;
     return (uint32_t)eax & 0xffffff00u;
 L_1011ac33:;
@@ -86,15 +80,14 @@ L_1011ac33:;
     arg1->f_4 = t8;
     *out_esi = l_8.f_0;
     *out_edi = t7;
-    return ((uint32_t)t8 & 0xffffff00u) | 1u;
+    return (t8 & 0xffffff00u) | 1u;
     return eax;
 }
 
-#undef CTkObList_GetNext
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_GetTargetButtonPoint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) CTkMenuCtrlData_GetTargetButtonPoint((struct o_1011abf0_0 *)(uintptr_t)(a0), (struct o_10112550_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define CTkMenuCtrlData_GetTargetButtonPoint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) CTkMenuCtrlData_GetTargetButtonPoint((struct o_1011abf0_0 *)(uintptr_t)(a0), (struct o_100033c0_v18 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

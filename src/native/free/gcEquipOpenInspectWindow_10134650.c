@@ -1,33 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10134650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10134650 */
+#define XI_TYPED
 #include "gcEquipOpenInspectWindow_10134650.h"
 #include "CTkInspect_OpenWindows_10134670.h"
 
-uint32_t gcEquipOpenInspectWindow(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t gcEquipOpenInspectWindow(uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = in_eax;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = in_ebx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
     uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-
-    if ((XI_GLOBAL(uint32_t, 0x105781b8u)) == 0u)
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (g_105781b8 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x105781b8u));
+        ecx = g_105781b8;
         reg_eax = in_eax;
-        t1 = (CTkInspect_OpenWindows(0u, XI_CAST(unsigned char *, ecx), 0xffffffffu, 1u, 0u, reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_zf, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t1 = ((XI_AT(-12) CTkInspect_OpenWindows(0u, (struct o_10134670_1 *)ecx, 0xffffffffu, 1u, 0u, reg_eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_zf, (struct o_10002480_v54 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         eax = t1;
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcEquipOpenInspectWindow(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) gcEquipOpenInspectWindow((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

@@ -22,7 +22,7 @@ void D3DX_png_warning(uint32_t pnx_entry, struct o_102ef252_1 *arg1, uintptr_t a
             break;
     }
 E_102ef252:;
-    if (arg1->f_44 == 0u)
+    if (arg1->f_44 == 0)
     {
         edx = in_edx;
     }

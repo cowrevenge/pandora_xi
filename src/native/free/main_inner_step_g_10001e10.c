@@ -7,11 +7,11 @@ void main_inner_step_g(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_ed
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = g_103d3c88;
-    if (g_103d3c88 != 0)
+    *out_eax = *((uintptr_t *)&g_103d3c84.a_0_4[1]);
+    if ((*((uintptr_t *)&g_103d3c84.a_0_4[1])) != 0)
     {
         (XI_AT(-8) operator_delete((*out_eax), out_eax, &pnx_callee_ecx));
-        g_103d3c88 = 0;
+        *((uintptr_t *)&g_103d3c84.a_0_4[1]) = 0;
     }
     return;
 }

@@ -1,21 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ef132.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ef132 */
+#define XI_TYPED
 #include "D3DX_jpeg_std_error_102ef132.h"
 
-void D3DX_jpeg_std_error(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void D3DX_jpeg_std_error(struct o_102ef132_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x102ef021u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(0x102ef059u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(0x102ef03cu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0xcu), (uint32_t)(0x102ef08au));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x10u), (uint32_t)(0x102ef121u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x68u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x6cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x70u), (uint32_t)(0x10346b08u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x74u), (uint32_t)(0x77u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x78u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x7cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x80u), (uint32_t)(0u));
+    param_1->f_0 = (uintptr_t)c_102ef021;
+    param_1->f_4 = (uintptr_t)c_102ef059;
+    param_1->f_8 = 0x102ef03cu;
+    param_1->f_c = (uintptr_t)c_102ef08a;
+    param_1->f_10 = (uintptr_t)c_102ef121;
+    param_1->f_68 = 0u;
+    param_1->f_6c = 0u;
+    param_1->f_14 = 0u;
+    param_1->f_70 = (uintptr_t)(&g_10346b08);
+    param_1->f_74 = 0x77u;
+    param_1->f_78 = 0u;
+    param_1->f_7c = 0u;
+    param_1->f_80 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jpeg_std_error(a0, a1, a2) D3DX_jpeg_std_error((struct o_102ef132_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

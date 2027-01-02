@@ -2,10 +2,11 @@
 #define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_set_FrameRes_101606d0.h"
 
-void CTkMenuMng_CTkMenuMng_set_FrameRes(struct o_101606d0_0 *param_1, uintptr_t param_2)
+uint32_t CTkMenuMng_CTkMenuMng_set_FrameRes(struct o_101606d0_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_b5 = (uint8_t)param_2;
-    return;
+    uint32_t in_eax = 0u;
+    param_1->f_b5 = (uint8_t)((uint8_t)param_2);
+    return (in_eax & 0xffffff00u) | ((uint8_t)param_2);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

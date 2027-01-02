@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ce170 */
 #define XI_TYPED
 #include "YkFurniture_HasPlant_101ce170.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, struct o_101ce170_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -17,12 +11,12 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ebp;
@@ -51,9 +45,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = machine_edi;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce191;
         case 2:
@@ -65,9 +59,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = machine_edi;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce193;
         case 3:
@@ -79,9 +73,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = machine_edi;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce19e;
         case 4:
@@ -92,9 +86,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = machine_edi;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1a7;
         case 5:
@@ -107,9 +101,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1ab;
@@ -123,9 +117,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1b1;
@@ -139,9 +133,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1cb;
@@ -155,9 +149,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1cd;
@@ -170,9 +164,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1d8;
@@ -184,9 +178,9 @@ uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, struct o_101ce170_1 *self, uin
             in_edi = machine_edi;
             in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_esi = l_c.f_0;
             goto E_101ce1d9;
         default:
@@ -234,7 +228,7 @@ E_101ce193:;
         {
         E_101ce1a7:;
             ebp = 0u;
-            edi = (uintptr_t)(&self->f_70);
+            edi = (uintptr_t)(&self->p_70);
         L_101ce1ab:;
         E_101ce1ab:;
             if (((struct o_100013c0_t3 *)edi)->f_0 != 0u)
@@ -279,7 +273,6 @@ E_101ce1d9:;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
 }
 
-#undef CTkInspect_fn_100eb490
 #undef l_10
 #undef l_4
 #undef l_8

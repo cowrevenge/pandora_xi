@@ -1,10 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ac200 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsPhraseConstructor_getIndexedStringLen_101ac200.h"
 
 void FsPhraseConstructor_getIndexedStringLen(struct o_101ac200_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_888;
+    *out_eax = *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x888, 0xc98));
     return;
 }
 

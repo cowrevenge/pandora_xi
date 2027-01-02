@@ -38,7 +38,7 @@ L_100871bd:;
         goto L_10087216;
     }
     eax = t1;
-    g_104807ec.f_0_4 = (uint32_t)(g_104807ec.f_0_4 & 0xfffffffbu);
+    g_104807ec.f_0_4 = (uint32_t)((uint32_t)g_104807ec.f_0_4 & 0xfffffffbu);
     return eax;
 L_100871d3:;
     if ((g_104807ec.f_0_1 & 2u) != 0u)
@@ -54,7 +54,7 @@ L_100871df:;
         goto L_10087216;
     }
     eax = t2;
-    g_104807ec.f_0_4 = (uint32_t)(g_104807ec.f_0_4 & 0xfffffffdu);
+    g_104807ec.f_0_4 = (uint32_t)((uint32_t)g_104807ec.f_0_4 & 0xfffffffdu);
     return eax;
 L_100871f5:;
     if (g_104807ec.f_0_1 & 1u)
@@ -71,7 +71,7 @@ L_10087201:;
     else
     {
         eax = t3;
-        g_104807ec.f_0_4 = (uint32_t)(g_104807ec.f_0_4 & 0xfffffffeu);
+        g_104807ec.f_0_4 = (uint32_t)((uint32_t)g_104807ec.f_0_4 & 0xfffffffeu);
     }
 L_10087216:;
     return eax;

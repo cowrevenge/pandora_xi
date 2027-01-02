@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSkb_bit_math_small_101aec00.h"
 
-uint32_t FsSkb_bit_math_small(struct o_101aec00_0 *self, uint32_t edx, uintptr_t *out_edx)
+uint32_t FsSkb_bit_math_small(struct o_1003acd0_v64 *self, uint32_t edx, uintptr_t *out_edx)
 {
     uint32_t eax = self->f_2c;
     int32_t v = (int32_t)eax;
@@ -20,4 +20,4 @@ uint32_t FsSkb_bit_math_small(struct o_101aec00_0 *self, uint32_t edx, uintptr_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSkb_bit_math_small(a0, a1, a2) FsSkb_bit_math_small((struct o_101aec00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define FsSkb_bit_math_small(a0, a1, a2) FsSkb_bit_math_small((struct o_1003acd0_v64 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101adf20 */
 #define XI_TYPED
 #include "FsShortcutManager_onKeyDown_101adf20.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "FsShortcut_CanUseShortcut_101ae010.h"
 
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
-uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *self, uint32_t arg1, uintptr_t in_edx, uint32_t in_esi, struct o_101adf20_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+struct o_101adf20_v83 *FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t in_esi, struct o_101adf20_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -37,7 +26,7 @@ uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *s
     uint32_t t12;
     uintptr_t t13;
     uint32_t t14;
-    uintptr_t t15;
+    struct o_101adf20_v83 *t15;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -125,7 +114,7 @@ uintptr_t FsShortcutManager_onKeyDown(uint32_t pnx_entry, struct o_101adf20_1 *s
     *out_edx = in_edx;
     {
         l_14.f_0 = 0x3fu;
-        t2 = CTkInputCtrl_fn_10123a70(-24, 1u, t1, reg_ebx, (*out_edx), t1, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t2 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(1u, t1, reg_ebx, (*out_edx), t1, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t3 = (*out_edx);
     if (((uint8_t)t2) == 0u)
@@ -152,7 +141,7 @@ E_101adf39:;
     ecx = t6;
     edx = t7;
 E_101adf4c:;
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
     E_101adf54:;
         *out_eax = arg1;
@@ -195,18 +184,17 @@ E_101adf89:;
     t13 = (uintptr_t)(&self->a_c[(int32_t)((uint32_t)((int8_t)self->f_104))]);
     *out_eax = (uintptr_t)(&self->a_0[(int32_t)((uint32_t)((int8_t)self->f_104))]);
     t14 = self->f_104;
-    t15 = XI_CALL_AT(-4, (uintptr_t)self->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 1u, (uintptr_t)t13);
+    t15 = (struct o_101adf20_v83 *)XI_CALL_AT(-4, (uintptr_t)self->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)0u, 1u, (uintptr_t)t13);
     *out_esi = in_esi;
     return t15;
 L_101adfa7:;
 E_101adfa7:;
     *out_esi = in_esi;
-    return 0u;
+    return 0;
 }
 
-#undef CTkInputCtrl_fn_10123a70
 #undef l_14
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsShortcutManager_onKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FsShortcutManager_onKeyDown(((a0) == 0x101adf39u ? 1u : (a0) == 0x101adf4cu ? 2u : (a0) == 0x101adf54u ? 3u : (a0) == 0x101adf5fu ? 4u : (a0) == 0x101adf64u ? 5u : (a0) == 0x101adf7eu ? 6u : (a0) == 0x101adf82u ? 7u : (a0) == 0x101adf89u ? 8u : (a0) == 0x101adfa7u ? 9u : 0u), (struct o_101adf20_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (struct o_101adf20_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define FsShortcutManager_onKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) FsShortcutManager_onKeyDown(((a0) == 0x101adf39u ? 1u : (a0) == 0x101adf4cu ? 2u : (a0) == 0x101adf54u ? 3u : (a0) == 0x101adf5fu ? 4u : (a0) == 0x101adf64u ? 5u : (a0) == 0x101adf7eu ? 6u : (a0) == 0x101adf82u ? 7u : (a0) == 0x101adf89u ? 8u : (a0) == 0x101adfa7u ? 9u : 0u), (struct o_101adf20_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_101adf20_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

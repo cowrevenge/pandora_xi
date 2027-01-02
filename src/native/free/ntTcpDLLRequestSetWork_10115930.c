@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ntTcpDLLRequestSetWork_10115930.h"
 
-void ntTcpDLLRequestSetWork(struct o_10115930_0 *param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax)
+void ntTcpDLLRequestSetWork(struct o_10115930_0 *param_1, struct o_10002760_0 *param_2, uintptr_t *out_eax)
 {
     uint32_t ecx;
     uintptr_t edi;
@@ -21,7 +21,7 @@ L_10115941:;
     ecx = 0x68du;
     while (ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        ((struct o_10004ed0_0 *)edi)->f_0 = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (0u ? (-4) : 4u);
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
@@ -34,4 +34,4 @@ L_10115941:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntTcpDLLRequestSetWork(a0, a1, a2) ntTcpDLLRequestSetWork((struct o_10115930_0 *)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define ntTcpDLLRequestSetWork(a0, a1, a2) ntTcpDLLRequestSetWork((struct o_10115930_0 *)(uintptr_t)(a0), (struct o_10002760_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

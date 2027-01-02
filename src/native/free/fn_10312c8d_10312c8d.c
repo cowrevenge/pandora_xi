@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_10312c8d_10312c8d.h"
 
-uintptr_t fn_10312c8d(struct o_10004f10_18 *arg1, struct o_100c2d00_1 *arg2, uintptr_t in_edx, uintptr_t in_esi)
+uintptr_t fn_10312c8d(struct o_10004f10_18 *arg1, struct o_10005a40_v6162 *arg2, uintptr_t in_edx, uintptr_t in_esi)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -52,4 +52,4 @@ L_10312ccb:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10312c8d(a0, a1, a2, a3) ((uint32_t)(uintptr_t)fn_10312c8d((struct o_10004f10_18 *)(uintptr_t)(a0), (struct o_100c2d00_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define fn_10312c8d(a0, a1, a2, a3) ((uint32_t)(uintptr_t)fn_10312c8d((struct o_10004f10_18 *)(uintptr_t)(a0), (struct o_10005a40_v6162 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

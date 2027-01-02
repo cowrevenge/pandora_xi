@@ -5,22 +5,11 @@
 #include "MenuPanels_DrawTargetEntryIcons_get_member_helper_10227130.h"
 #include "buff_window_icon_callback_read_members_helper_102270f0.h"
 #include "buff_window_icon_callback_read_members_helper_a_10227100.h"
+#include "buff_window_icon_callback_shared_step_10227930.h"
 #include "config_get_value_10193850.h"
 #include "ntGameTimeGet_101039e0.h"
 #include "status_icon_draw_10026ad0.h"
 
-/* not converted yet: buff_window_icon_callback_shared_step */
-#ifdef XI_JUDGE32
-#include "buff_window_icon_callback_shared_step_10227930.h"
-#ifdef XI_STACK
-#define buff_window_icon_callback_shared_step(sp, a0, a1, a3, a4, a5) (buff_window_icon_callback_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define buff_window_icon_callback_shared_step(sp, a0, a1, a3, a4, a5) (buff_window_icon_callback_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void buff_window_icon_callback_shared_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define buff_window_icon_callback_shared_step(sp, ...) (buff_window_icon_callback_shared_step)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -78,7 +67,7 @@ uintptr_t buff_window_icon_callback(uint32_t arg4, struct o_10227f70_1 *arg1, ui
     *out_edx = t2;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t4 = (buff_window_icon_callback_shared_step(-20, (uintptr_t)arg1, t3, &pnx_callee_eax, out_ecx, out_edx), ((struct o_10227f70_v11 *)pnx_callee_eax));
+        t4 = ((XI_AT(-20) buff_window_icon_callback_shared_step((struct o_10227930_0 *)arg1, t3, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10227f70_v11 *)pnx_callee_eax));
     }
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
@@ -156,13 +145,13 @@ uintptr_t buff_window_icon_callback(uint32_t arg4, struct o_10227f70_1 *arg1, ui
         *out_edx = edx;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
-            t17 = (buff_window_icon_callback_read_members_helper((struct o_1005e2a0_0 **)edi, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+            t17 = (buff_window_icon_callback_read_members_helper((struct o_1003ebf0_v275 **)edi, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
         }
         t18 = (*out_edx);
         arg1->a_2d0[(int32_t)((uint32_t)arg_0x14)] = (uint8_t)((uint8_t)t17);
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
-            t19 = (MenuPanels_DrawTargetEntryIcons_get_member_helper((struct o_10227130_0 *)edi, &pnx_callee_eax), pnx_callee_eax);
+            t19 = (MenuPanels_DrawTargetEntryIcons_get_member_helper((struct o_10145760_0 *)edi, &pnx_callee_eax), pnx_callee_eax);
         }
         t20 = *(&g_106671a4.f_14);
         arg_0x14 = 0x3fc00000u;
@@ -193,10 +182,10 @@ uintptr_t buff_window_icon_callback(uint32_t arg4, struct o_10227f70_1 *arg1, ui
         }
         t23 = (uint32_t)arg_0x14;
         *out_eax = arg3 + 1u;
-        *out_edx = (uintptr_t)((struct o_1015b580_v21 *)edx);
+        *out_edx = (uintptr_t)((struct o_10227f70_v95 *)edx);
         {
             l_14.f_0 = 0u;
-            t24 = (XI_AT(-40) status_icon_draw((struct o_10026ad0_0 *)((struct o_1015b580_v21 *)edx), ebx, arg4 + 1u, 0u, arg3 + 1u, xi_as_f32(t23), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_edx));
+            t24 = (XI_AT(-40) status_icon_draw((struct o_10026ad0_0 *)((struct o_10227f70_v95 *)edx), ebx, arg4 + 1u, 0u, arg3 + 1u, xi_as_f32(t23), pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, out_edx));
         }
         t25 = (*out_edx);
         eax = t24;
@@ -206,7 +195,6 @@ uintptr_t buff_window_icon_callback(uint32_t arg4, struct o_10227f70_1 *arg1, ui
     return eax;
 }
 
-#undef buff_window_icon_callback_shared_step
 #undef free_ftol_10311c6c
 #undef l_14
 

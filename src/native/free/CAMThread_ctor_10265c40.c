@@ -15,9 +15,9 @@ uintptr_t CAMThread_ctor(struct o_10265c40_0 *self, uint32_t in_edi, uint32_t in
     uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    t1 = (XI_AT(-16) FitFont_CreateEvent((struct o_10002780_0 *)(&self->a_4[0]), 1u, 0u, out_eax, &pnx_callee_esi));
+    t1 = (XI_AT(-16) FitFont_CreateEvent(&self->a_4[0], 1u, 0u, out_eax, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
-    (XI_AT(-16) FitFont_CreateEvent((struct o_10002780_0 *)(&self->a_4[1]), 0u, 0u, out_eax, &pnx_callee_esi));
+    (XI_AT(-16) FitFont_CreateEvent(&self->a_4[1], 0u, 0u, out_eax, &pnx_callee_esi));
     t3 = (uint32_t)(*out_ecx);
     t4 = (uint32_t)(*out_edx);
     *out_eax = (uintptr_t)(&self->p_18);

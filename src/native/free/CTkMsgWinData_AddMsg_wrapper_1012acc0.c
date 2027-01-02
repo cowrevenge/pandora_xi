@@ -40,7 +40,7 @@ L_1012ace2:;
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = g_10578158;
-    t2 = (XI_AT(-8) CTkMsgWinData_CTkMsgWinData_AddMsg((struct o_100a31d0_v56 *)t1, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0xf7u, 0xf7u >> 8, 0xf7u >> 16, &pnx_callee_eax, out_edx));
+    t2 = (XI_AT(-8) CTkMsgWinData_CTkMsgWinData_AddMsg((uintptr_t)t1, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0xf7u, 0xf7u >> 8, 0xf7u >> 16, &pnx_callee_eax, out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_edx = t4;

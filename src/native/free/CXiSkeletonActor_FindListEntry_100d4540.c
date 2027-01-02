@@ -8,7 +8,7 @@ void CXiSkeletonActor_FindListEntry(struct o_100d4540_0 *param_1, uint32_t param
     iVar1 = (uintptr_t)param_1->f_7e4;
     while (1)
     {
-        if (((struct o_100d4540_v0 *)iVar1) == 0)
+        if (iVar1 == 0)
         {
             *out_eax = 0;
             return;
@@ -19,7 +19,7 @@ void CXiSkeletonActor_FindListEntry(struct o_100d4540_0 *param_1, uint32_t param
         }
         iVar1 = (uintptr_t)((struct o_100d4540_v0 *)iVar1)->f_4;
     }
-    *out_eax = (uintptr_t)((struct o_100d4540_v0 *)iVar1);
+    *out_eax = iVar1;
     return;
 }
 

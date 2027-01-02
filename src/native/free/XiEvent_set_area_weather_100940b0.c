@@ -9,13 +9,13 @@ uintptr_t XiEvent_set_area_weather(void *self, uintptr_t arg1, uintptr_t in_ebp,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10037ef0_v12 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10037ef0_v12 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10037ef0_v12 l_8;
-    struct o_10037ef0_v12 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -30,14 +30,14 @@ uintptr_t XiEvent_set_area_weather(void *self, uintptr_t arg1, uintptr_t in_ebp,
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10001e70_v187 *t4;
+    struct o_1001ac50_8 *t4;
     uintptr_t t5;
     l_4.f_0 = (uintptr_t)self;
     l_8.f_0 = 0u;
     *out_edx = in_edx;
     {
         pnx_callee_eax = reg_eax;
-        (Time_SetNormalized((struct x_XiDateTime *)(&l_4), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (Time_SetNormalized((uintptr_t)(&l_4), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t1 = (*out_ecx);
     t2 = (*out_edx);
@@ -46,20 +46,20 @@ uintptr_t XiEvent_set_area_weather(void *self, uintptr_t arg1, uintptr_t in_ebp,
     *out_edx = t2;
     {
         pnx_callee_eax = reg_eax;
-        (Time_SetNormalized((struct x_XiDateTime *)(&l_8), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (Time_SetNormalized((uintptr_t)(&l_8), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t3 = (*out_edx);
     l_c.f_0 = arg1;
     *out_edx = t3;
     {
         pnx_callee_eax = reg_eax;
-        t4 = (XiEvent_get_actor_slot((struct o_1018bb10_0 *)g_1065cb04, arg1, &pnx_callee_eax, out_ecx), ((struct o_10001e70_v187 *)pnx_callee_eax));
+        t4 = (XiEvent_get_actor_slot((struct o_1018bb10_0 *)g_1065cb04, arg1, &pnx_callee_eax, out_ecx), ((struct o_1001ac50_8 *)pnx_callee_eax));
     }
     t5 = (*out_edx);
     l_c.f_0 = (uintptr_t)t4;
     {
         pnx_callee_eax = reg_eax;
-        (XI_AT(-16) XiArea_SetWeather(0u, (struct o_101874f0_1 *)g_1065cb04, t4, l_8.f_0, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, (struct o_101874f0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-16) XiArea_SetWeather(0u, (struct o_101874f0_1 *)g_1065cb04, (struct o_1001a660_10 *)t4, l_8.f_0, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, (struct o_101874f0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     return reg_eax;
 }

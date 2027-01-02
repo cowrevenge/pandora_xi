@@ -1,34 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007f8b0 */
 #define XI_TYPED
 #include "cmd_lockstyleset_1007f8b0.h"
+#include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
 #include "fn_103128b2_103128b2.h"
-
-/* not converted yet: EquipSetMenuSubA_do_player_can_use_item_gate */
-#ifdef XI_JUDGE32
-#include "EquipSetMenuSubA_do_player_can_use_item_gate_101a7df0.h"
-#ifdef XI_STACK
-#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#else
-#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(EquipSetMenuSubA_do_player_can_use_item_gate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#endif
-#else
-extern uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define EquipSetMenuSubA_do_player_can_use_item_gate(sp, ...) (EquipSetMenuSubA_do_player_can_use_item_gate)(__VA_ARGS__)
-#endif
-/* not converted yet: lockstyle_send_or_error */
-#ifdef XI_JUDGE32
 #include "lockstyle_send_or_error_101a7fd0.h"
-#ifdef XI_STACK
-#define lockstyle_send_or_error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(lockstyle_send_or_error)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#else
-#define lockstyle_send_or_error(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17) ((uintptr_t)(uint32_t)(lockstyle_send_or_error)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#endif
-#else
-extern uintptr_t lockstyle_send_or_error(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define lockstyle_send_or_error(sp, ...) (lockstyle_send_or_error)(__VA_ARGS__)
-#endif
-uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -38,17 +16,20 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t af;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uint32_t af;
     uintptr_t cf;
     uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edi = in_edi;
+    uintptr_t edi;
     uintptr_t edx;
-    uintptr_t esi = in_esi;
+    uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -360,9 +341,8 @@ uint32_t cmd_lockstyleset(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_
         default:
             break;
     }
-E_1007f8b0:;
     *out_ecx = (uintptr_t)self;
-    t1 = (uint32_t)(XI_AT(-20) YkMyroom_fn_101cc0d0((uintptr_t)((void *)(*out_ecx)), 0x46u, 0u, in_eax, in_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
+    t1 = (uint32_t)(XI_AT(-20) YkMyroom_fn_101cc0d0((uintptr_t)((void *)(*out_ecx)), 0x46u, 0u, in_eax, reg_ebx, in_edx, &pnx_callee_ebx, out_ecx, out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -382,7 +362,7 @@ E_1007f8c6:;
 E_1007f8d2:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = ((uint32_t)lockstyle_send_or_error(-16, (*out_ecx), edx, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, out_eax, out_ecx, out_edx));
+    t4 = (XI_AT(-16) lockstyle_send_or_error(((void *)(*out_ecx)), edx, in_af, in_cf, in_df, (uint32_t)reg_ebp, reg_ebx, (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx));
     t5 = (*out_edx);
     if (((uint8_t)t4) != 0u)
     {
@@ -406,7 +386,7 @@ E_1007f8ec:;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while ((uint32_t)ecx)
+    while (ecx)
     {
         {
             uint8_t a = *((uint8_t *)esi);
@@ -444,7 +424,7 @@ E_1007f903:;
 E_1007f907:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = ((uint32_t)lockstyle_send_or_error(-16, (*out_ecx), 1u, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, out_eax, out_ecx, out_edx));
+    t6 = (XI_AT(-16) lockstyle_send_or_error(((void *)(*out_ecx)), 1u, in_af, in_cf, in_df, (uint32_t)reg_ebp, reg_ebx, (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx));
     t7 = (*out_edx);
     if (((uint8_t)t6) != 0u)
     {
@@ -461,7 +441,10 @@ L_1007f91e:;
 E_1007f91e:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = ((XI_AT(-16) fn_103128b2(edx, out_ecx)), 0u);
+    {
+        *out_ecx = ecx;
+        t8 = (uint32_t)(XI_AT(-16) fn_103128b2(edx, out_ecx));
+    }
     t9 = (*out_edx);
     if (((struct o_10078260_v92 *)g_103551e0)->f_8 == 0)
     {
@@ -520,7 +503,7 @@ E_1007f94f:;
     t10 = ((uint32_t)edx & 0xffff0000u) | ((uint8_t)eax);
     *out_eax = eax;
     *out_edx = t10;
-    t11 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t10, 1u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t11 = (XI_AT(-20) EquipSetMenuSubA_do_player_can_use_item_gate(0u, t10, 1u, in_af, in_cf, in_df, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (uint32_t)(*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebx, (uint32_t)(*out_edi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_edx);
     if (((uint8_t)t11) != 0u)
     {
@@ -538,7 +521,7 @@ E_1007f96c:;
     t13 = ((uint32_t)eax & 0xffff0000u) | ((uint8_t)eax);
     *out_eax = t13;
     *out_edx = edx;
-    t14 = ((uint32_t)EquipSetMenuSubA_do_player_can_use_item_gate(-20, 0x0u, t13, 0u, af, cf, in_df, eax, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t14 = (XI_AT(-20) EquipSetMenuSubA_do_player_can_use_item_gate(0u, t13, 0u, in_af, in_cf, in_df, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (uint32_t)(*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebx, (uint32_t)(*out_edi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t15 = (*out_edx);
     if (((uint8_t)t14) != 0u)
     {
@@ -557,13 +540,10 @@ E_1007f988:;
     *out_edi = in_edi;
     *out_edx = edx;
     return arg3;
-    return (uint32_t)eax;
 }
 
-#undef EquipSetMenuSubA_do_player_can_use_item_gate
-#undef lockstyle_send_or_error
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_lockstyleset(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) cmd_lockstyleset(((a0) == 0x1007f8c6u ? 1u : (a0) == 0x1007f8d2u ? 2u : (a0) == 0x1007f8e3u ? 3u : (a0) == 0x1007f8ecu ? 4u : (a0) == 0x1007f8feu ? 5u : (a0) == 0x1007f903u ? 6u : (a0) == 0x1007f907u ? 7u : (a0) == 0x1007f915u ? 8u : (a0) == 0x1007f91eu ? 9u : (a0) == 0x1007f936u ? 10u : (a0) == 0x1007f946u ? 11u : (a0) == 0x1007f94bu ? 12u : (a0) == 0x1007f94fu ? 13u : (a0) == 0x1007f963u ? 14u : (a0) == 0x1007f96cu ? 15u : (a0) == 0x1007f97fu ? 16u : (a0) == 0x1007f988u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))
+#define cmd_lockstyleset(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23) (XI_SP(a18) cmd_lockstyleset(((a0) == 0x1007f8c6u ? 1u : (a0) == 0x1007f8d2u ? 2u : (a0) == 0x1007f8e3u ? 3u : (a0) == 0x1007f8ecu ? 4u : (a0) == 0x1007f8feu ? 5u : (a0) == 0x1007f903u ? 6u : (a0) == 0x1007f907u ? 7u : (a0) == 0x1007f915u ? 8u : (a0) == 0x1007f91eu ? 9u : (a0) == 0x1007f936u ? 10u : (a0) == 0x1007f946u ? 11u : (a0) == 0x1007f94bu ? 12u : (a0) == 0x1007f94fu ? 13u : (a0) == 0x1007f963u ? 14u : (a0) == 0x1007f96cu ? 15u : (a0) == 0x1007f97fu ? 16u : (a0) == 0x1007f988u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23)))

@@ -10,9 +10,9 @@ uint32_t D3DX_start_pass_upsample(struct o_10305545_0 *param, uintptr_t *out_edx
     ecx = (uintptr_t)param->f_19c;
     edx = param->f_110;
     *out_edx = edx;
-    ((struct o_10178610_v80 *)ecx)->f_5c = edx;
+    ((struct o_10290fe0_v33 *)ecx)->f_5c = edx;
     eax = param->f_60;
-    ((struct o_10178610_v80 *)ecx)->f_60 = eax;
+    ((struct o_10290fe0_v33 *)ecx)->f_60 = eax;
     return eax;
     return eax;
 }

@@ -1,44 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019f1e0 */
 #define XI_TYPED
 #include "FsFepPalette_OnDrawPrimitive_1019f1e0.h"
+#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
+#include "CTkMenuMng_IsDrawWindow_1015ec50.h"
 #include "FsCSKLogic_isKatakana_10191aa0.h"
 #include "FsCSKLogic_isZenkaku_10191a40.h"
 #include "FsSkb_isKatakana_101aec20.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 
-/* not converted yet: CTkMenuCtrlData_GetButtonLocate */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_GetButtonLocate(sp, ...) (CTkMenuCtrlData_GetButtonLocate)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkMenuMng_IsDrawWindow */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_IsDrawWindow_1015ec50.h"
-#ifdef XI_STACK
-#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkMenuMng_IsDrawWindow(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkMenuMng_IsDrawWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_IsDrawWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_IsDrawWindow(sp, ...) (CTkMenuMng_IsDrawWindow)(__VA_ARGS__)
-#endif
-uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint16_t *)(uintptr_t)(xi_my + (-8)))
@@ -46,11 +24,11 @@ uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uint32_t in_eb
 #define l_4 (*(uint16_t *)(uintptr_t)(xi_my + (-4)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     uint16_t l_8;
@@ -149,11 +127,11 @@ uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uint32_t in_eb
     *out_edi = 0u;
     *out_eax = (uintptr_t)(&l_8);
     *out_edx = in_edx;
-    t2 = CTkMenuCtrlData_GetButtonLocate(-36, t1, 1u, (uintptr_t)(&l_8), 2u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx);
+    t2 = (XI_AT(-36) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)t1, 1u, (uintptr_t)(&l_8), 2u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx));
     t3 = (*out_edx);
     l_14.f_0 = (uintptr_t)(&g_103798f4);
     *out_edx = t3;
-    t4 = ((uint32_t)CTkMenuMng_IsDrawWindow(-24, (uintptr_t)(&g_10621838), (uintptr_t)(&g_103798f4), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = (uint32_t)(XI_AT(-24) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_103798f4), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = (*out_edx);
     if (((uint8_t)t4) != 0u)
     {
@@ -166,7 +144,7 @@ uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uint32_t in_eb
     l_14.f_0 = (uintptr_t)(&g_10379908);
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t6 = ((uint32_t)CTkMenuMng_IsDrawWindow(-24, (uintptr_t)(&g_10621838), (uintptr_t)(&g_10379908), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (uint32_t)(XI_AT(-24) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_10379908), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
     if (((uint8_t)t6) != 0u)
     {
@@ -179,7 +157,7 @@ uintptr_t FsFepPalette_OnDrawPrimitive(struct o_1019f1e0_0 *self, uint32_t in_eb
     l_14.f_0 = (uintptr_t)(&g_1037a898);
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t8 = ((uint32_t)CTkMenuMng_IsDrawWindow(-24, (uintptr_t)(&g_10621838), (uintptr_t)(&g_1037a898), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t8 = (uint32_t)(XI_AT(-24) CTkMenuMng_IsDrawWindow((void *)(&g_10621838), (uintptr_t)(&g_1037a898), (*out_edi), (*out_edx), (*out_esi), &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t9 = (*out_edx);
     if (((uint8_t)t8) == 0u)
     {
@@ -213,7 +191,7 @@ L_1019f267:;
     *out_eax = (uint32_t)eax;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t13 = (FsSkb_isKatakana((struct o_1005e0e0_0 *)((struct o_1019f1e0_v55 *)ecx), &pnx_callee_eax), pnx_callee_eax);
+        t13 = (FsSkb_isKatakana((struct o_101aec20_0 *)((struct o_1019f1e0_v55 *)ecx), &pnx_callee_eax), pnx_callee_eax);
     }
     eax = t13;
 L_1019f26c:;
@@ -250,7 +228,7 @@ L_1019f2de:;
     l_1c.f_0 = 1u;
     l_20.f_0 = (uintptr_t)(&l_8);
     *out_edi = 0u;
-    CTkMenuCtrlData_GetButtonLocate(-36, self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-36) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx));
     l_14.f_0 = 0u;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0x80808080u;
@@ -333,7 +311,7 @@ L_1019f31c:;
     l_1c.f_0 = 1u;
     l_20.f_0 = (uintptr_t)(&l_8);
     *out_edi = 0u;
-    CTkMenuCtrlData_GetButtonLocate(-36, self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-36) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx));
     l_14.f_0 = 0u;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0x80808080u;
@@ -383,7 +361,7 @@ L_1019f375:;
     {
         ecx = (uintptr_t)self->f_28;
         *out_eax = (uint32_t)eax;
-        t43 = FsCSKLogic_isKatakana((struct o_10028ba0_t3 *)((struct o_1019f1e0_v201 *)ecx), (uint32_t)(*out_eax), (uintptr_t)((struct o_1019f1e0_v201 *)ecx));
+        t43 = FsCSKLogic_isKatakana((struct o_10191aa0_0 *)((struct o_1019f1e0_v201 *)ecx), (uint32_t)(*out_eax), (uintptr_t)((struct o_1019f1e0_v201 *)ecx));
         if (((uint8_t)t43) == 0u)
         {
             ecx = (*self->f_24)->f_1c;
@@ -414,7 +392,7 @@ L_1019f375:;
     l_1c.f_0 = 1u;
     l_20.f_0 = (uintptr_t)(&l_8);
     *out_edi = 0u;
-    CTkMenuCtrlData_GetButtonLocate(-36, self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-36) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx));
     l_14.f_0 = 0u;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0x80808080u;
@@ -454,7 +432,7 @@ L_1019f417:;
     l_1c.f_0 = 1u;
     l_20.f_0 = (uintptr_t)(&l_8);
     *out_edi = 0u;
-    CTkMenuCtrlData_GetButtonLocate(-36, self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-36) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_8), 1u, 1u, reg_ebx, (*out_edi), (*out_edx), out_edx));
     l_14.f_0 = 0u;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0x80808080u;
@@ -477,8 +455,6 @@ L_1019f417:;
     return t63;
 }
 
-#undef CTkMenuCtrlData_GetButtonLocate
-#undef CTkMenuMng_IsDrawWindow
 #undef l_10
 #undef l_14
 #undef l_18
@@ -492,4 +468,4 @@ L_1019f417:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsFepPalette_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FsFepPalette_OnDrawPrimitive((struct o_1019f1e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define FsFepPalette_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a7) FsFepPalette_OnDrawPrimitive((struct o_1019f1e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

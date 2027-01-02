@@ -17,15 +17,15 @@ uintptr_t FsFepPalette_fn_101a0b50(struct o_101a0b50_0 *self, uint32_t arg1, uin
     {
         goto L_101a0b94;
     }
-    if (((int32_t)(((struct o_n18370 *)((unsigned char *)self - 4))->f_0 - 1u)) < 0)
+    if (((int32_t)(((struct o_n22338 *)((unsigned char *)self - 4))->f_0 - 1u)) < 0)
     {
-        eax = ((struct o_n18370 *)((unsigned char *)self - 4))->f_0 - 1u;
-        ecx = (uintptr_t)(&self->a_0[(int32_t)(((struct o_n18370 *)((unsigned char *)self - 4))->f_0)]);
+        eax = ((struct o_n22338 *)((unsigned char *)self - 4))->f_0 - 1u;
+        ecx = (uintptr_t)(&self->a_0[(int32_t)(((struct o_n22338 *)((unsigned char *)self - 4))->f_0)]);
     }
     else
     {
-        eax = ((struct o_n18370 *)((unsigned char *)self - 4))->f_0 - 1u;
-        ecx = (uintptr_t)(&self->a_0[(int32_t)(((struct o_n18370 *)((unsigned char *)self - 4))->f_0)]);
+        eax = ((struct o_n22338 *)((unsigned char *)self - 4))->f_0 - 1u;
+        ecx = (uintptr_t)(&self->a_0[(int32_t)(((struct o_n22338 *)((unsigned char *)self - 4))->f_0)]);
         eax = eax + 1u;
     L_101a0b70:;
         ((struct o_101a0b50_v2 *)ecx)[-1].f_0 = (uintptr_t)c_10337200;
@@ -45,12 +45,12 @@ uintptr_t FsFepPalette_fn_101a0b50(struct o_101a0b50_0 *self, uint32_t arg1, uin
     else
     {
         *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)arg1);
-        (XI_AT(-16) operator_delete((uintptr_t)(((struct o_n18370 *)((unsigned char *)self - 4))), &pnx_callee_eax, &reg_ecx));
+        (XI_AT(-16) operator_delete((uintptr_t)(((struct o_n22338 *)((unsigned char *)self - 4))), &pnx_callee_eax, &reg_ecx));
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
     *out_edx = edx;
-    return (uintptr_t)(((struct o_n18370 *)((unsigned char *)self - 4)));
+    return (uintptr_t)(((struct o_n22338 *)((unsigned char *)self - 4)));
 L_101a0b94:;
     self->a_0[0].f_0 = (uintptr_t)c_10337200;
     if (!(arg1 & 1u))

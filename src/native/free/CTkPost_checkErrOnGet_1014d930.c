@@ -31,7 +31,7 @@ uintptr_t CTkPost_checkErrOnGet(uintptr_t in_edx, uintptr_t arg_0x4)
     }
     ecx = g_10578158;
     arg_0x4 = 0x89u;
-    reg_eax = (XI_AT(0) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)ecx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, 0u, 0u, 0u, 0u, arg_0x4, (uint32_t)arg_0x4 >> 8, (uint32_t)arg_0x4 >> 16, &pnx_callee_eax, &reg_edx));
+    reg_eax = (XI_AT(0) ChatLog_AddMessage7Code37B((uintptr_t)ecx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, 0u, 0u, 0u, 0u, arg_0x4, (uint32_t)arg_0x4 >> 8, (uint32_t)arg_0x4 >> 16, &pnx_callee_eax, &reg_edx));
     return reg_eax;
 L_1014d955:;
     if (g_10578158 == 0)
@@ -40,7 +40,7 @@ L_1014d955:;
     }
     ecx = g_10578158;
     arg_0x4 = 0x88u;
-    reg_eax = (XI_AT(0) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)ecx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, 0u, 0u, 0u, 0u, arg_0x4, (uint32_t)arg_0x4 >> 8, (uint32_t)arg_0x4 >> 16, &pnx_callee_eax, &reg_edx));
+    reg_eax = (XI_AT(0) ChatLog_AddMessage7Code37B((uintptr_t)ecx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, 0u, 0u, 0u, 0u, arg_0x4, (uint32_t)arg_0x4 >> 8, (uint32_t)arg_0x4 >> 16, &pnx_callee_eax, &reg_edx));
     return reg_eax;
 L_1014d96c:;
     return (uint32_t)reg_eax;

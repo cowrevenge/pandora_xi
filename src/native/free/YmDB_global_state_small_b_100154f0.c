@@ -5,7 +5,7 @@
 uintptr_t YmDB_global_state_small_b(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
-    d1 = xi_fr(pnx_fcw, atan2(g_10329d40, (double)((struct o_10014cf0_v5 *)g_104568fc)->f_2f4));
+    d1 = xi_fr(pnx_fcw, atan2(g_10329d40, (double)((struct o_10001520_v99 *)g_104568fc)->f_2f4));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, d1 + d1));
     return g_104568fc;
 }

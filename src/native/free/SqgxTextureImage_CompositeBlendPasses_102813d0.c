@@ -4,50 +4,33 @@
 #include "SqgxContext_NoOpA_10283260.h"
 #include "sqgxBlendAdd_102826e0.h"
 #include "sqgxBlendOff_10283240.h"
+#include "sqgxTextureDecal_10281c70.h"
 #include "sqgxTextureGetSize_10281b80.h"
 #include "sqgxTextureSet_10281c40.h"
+#include "sqgxTextureUpdate_10281dd0.h"
 #include "sqgxZMask_10282490.h"
 
-/* not converted yet: sqgxTextureDecal */
-#ifdef XI_JUDGE32
-#include "sqgxTextureDecal_10281c70.h"
-#define sqgxTextureDecal(a0) ((uintptr_t)(uint32_t)(sqgxTextureDecal)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t sqgxTextureDecal(uintptr_t);
-#endif
-/* not converted yet: sqgxTextureUpdate */
-#ifdef XI_JUDGE32
-#include "sqgxTextureUpdate_10281dd0.h"
-#ifdef XI_STACK
-#define sqgxTextureUpdate(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(sqgxTextureUpdate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define sqgxTextureUpdate(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(sqgxTextureUpdate)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t sqgxTextureUpdate(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxTextureUpdate(sp, ...) (sqgxTextureUpdate)(__VA_ARGS__)
-#endif
 void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, void *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10001e70_v187 l_4;
+    struct o_10001520_v178 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -59,7 +42,7 @@ void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, void *self, uint3
     uint32_t esi;
     uint32_t loc_c;
     uintptr_t t1;
-    struct o_10001e70_v187 *t10;
+    struct o_10001520_v178 *t10;
     uintptr_t t11;
     uintptr_t t13;
     void *t14;
@@ -139,7 +122,7 @@ void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, void *self, uint3
     }
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    sqgxTextureUpdate(-24, 0x0u, (*out_eax), t6, (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi);
+    (XI_AT(-24) sqgxTextureUpdate(0u, (*out_eax), t6, (*out_esi), (*out_esi), out_ecx, out_edx, &pnx_callee_esi));
     l_18.f_0 = (uintptr_t)(&l_8);
     l_1c.f_0 = (uintptr_t)(&l_4);
     t7 = ((struct o_1024d2e0_v104 *)g_1099d200)->a_8b0[0];
@@ -152,7 +135,7 @@ void SqgxTextureImage_CompositeBlendPasses(uint32_t pnx_entry, void *self, uint3
         pnx_callee_eax = (*out_eax);
         t9 = (sqgxTextureGetSize(t7, (struct o_100013c0_t3 *)(&l_4), &l_8, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
-    t10 = ((struct o_10001e70_v187 *)(*out_ecx));
+    t10 = ((struct o_10001520_v178 *)(*out_ecx));
     t11 = (*out_edx);
     if (((int32_t)arg_0x4) <= 0)
     {
@@ -231,8 +214,6 @@ E_10281433:;
     return;
 }
 
-#undef sqgxTextureDecal
-#undef sqgxTextureUpdate
 #undef l_10
 #undef l_14
 #undef l_18

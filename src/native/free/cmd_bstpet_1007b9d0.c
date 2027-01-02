@@ -1,68 +1,24 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007b9d0 */
 #define XI_TYPED
 #include "cmd_bstpet_1007b9d0.h"
+#include "MenuPanels_FindByTypeIndex_10223040.h"
+#include "MenuPanels_FindRecordIdByText_10222e20.h"
 #include "MenuPanels_SetTargetValuesFor_102233e0.h"
+#include "SeekIdByString_1007a1c0.h"
 #include "YkMyroom_fn_101cc0d0_101cc0d0.h"
+#include "cmd_bstpet_step_make_ability_index_102230d0.h"
 #include "fn_103128b2_103128b2.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-/* not converted yet: SeekIdByString */
-#ifdef XI_JUDGE32
-#include "SeekIdByString_1007a1c0.h"
-#ifdef XI_STACK
-#define SeekIdByString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, ...) ((uintptr_t)(uint32_t)(SeekIdByString)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (a22), (a23), (a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31)))
-#else
-#define SeekIdByString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, ...) ((uintptr_t)(uint32_t)(SeekIdByString)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a22), (a23), (a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31)))
-#endif
-#else
-extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define SeekIdByString(sp, ...) (SeekIdByString)(__VA_ARGS__)
-#endif
-/* not converted yet: MenuPanels_FindRecordIdByText */
-#ifdef XI_JUDGE32
-#include "MenuPanels_FindRecordIdByText_10222e20.h"
-#ifdef XI_STACK
-#define MenuPanels_FindRecordIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(MenuPanels_FindRecordIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#else
-#define MenuPanels_FindRecordIdByText(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23) ((uintptr_t)(uint32_t)(MenuPanels_FindRecordIdByText)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23)))
-#endif
-#else
-extern uintptr_t MenuPanels_FindRecordIdByText(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_FindRecordIdByText(sp, ...) (MenuPanels_FindRecordIdByText)(__VA_ARGS__)
-#endif
-/* not converted yet: MenuPanels_FindByTypeIndex */
-#ifdef XI_JUDGE32
-#include "MenuPanels_FindByTypeIndex_10223040.h"
-#ifdef XI_STACK
-#define MenuPanels_FindByTypeIndex(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(MenuPanels_FindByTypeIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define MenuPanels_FindByTypeIndex(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(MenuPanels_FindByTypeIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t MenuPanels_FindByTypeIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define MenuPanels_FindByTypeIndex(sp, ...) (MenuPanels_FindByTypeIndex)(__VA_ARGS__)
-#endif
-/* not converted yet: cmd_bstpet_step_make_ability_index */
-#ifdef XI_JUDGE32
-#include "cmd_bstpet_step_make_ability_index_102230d0.h"
-#ifdef XI_STACK
-#define cmd_bstpet_step_make_ability_index(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(cmd_bstpet_step_make_ability_index)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define cmd_bstpet_step_make_ability_index(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(cmd_bstpet_step_make_ability_index)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t cmd_bstpet_step_make_ability_index(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define cmd_bstpet_step_make_ability_index(sp, ...) (cmd_bstpet_step_make_ability_index)(__VA_ARGS__)
-#endif
-uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -73,7 +29,7 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
     uintptr_t reg_ebx = in_ebx;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t af;
+    uint32_t af;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ecx;
@@ -100,7 +56,7 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
     uint32_t t22;
     uint32_t t23;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -121,10 +77,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007b9e2;
         case 2:
             eax = (*out_eax);
@@ -138,10 +94,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007b9e9;
         case 3:
             eax = (*out_eax);
@@ -155,10 +111,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007b9f5;
         case 4:
             ecx = (*out_ecx);
@@ -171,10 +127,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba0b;
         case 5:
             eax = (*out_eax);
@@ -188,10 +144,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba0e;
         case 6:
             eax = (*out_eax);
@@ -205,10 +161,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba1f;
         case 7:
             eax = (*out_eax);
@@ -222,10 +178,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba2c;
         case 8:
             eax = (*out_eax);
@@ -239,10 +195,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba30;
         case 9:
             eax = (*out_eax);
@@ -256,10 +212,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba3f;
         case 10:
             eax = (*out_eax);
@@ -273,10 +229,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba59;
         case 11:
             eax = (*out_eax);
@@ -290,10 +246,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba5f;
         case 12:
             eax = (*out_eax);
@@ -307,10 +263,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba7c;
         case 13:
             eax = (*out_eax);
@@ -324,10 +280,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba84;
         case 14:
             eax = (*out_eax);
@@ -341,10 +297,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba8d;
         case 15:
             eax = (*out_eax);
@@ -358,10 +314,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007ba9d;
         case 16:
             eax = (*out_eax);
@@ -375,10 +331,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007bac5;
         case 17:
             ecx = (*out_ecx);
@@ -391,10 +347,10 @@ uint32_t cmd_bstpet(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_8;
-            in_esi = l_4;
-            *out_edi = l_8;
-            *out_esi = l_4;
+            in_edi = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_edi = l_8.f_0;
+            *out_esi = l_4.f_0;
             goto E_1007bac9;
         default:
             break;
@@ -428,7 +384,7 @@ E_1007b9f5:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = ((uint32_t)cmd_bstpet_step_make_ability_index(-16, 0x0u, 0x12u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_esi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t4 = (XI_AT(-16) cmd_bstpet_step_make_ability_index(0u, 0x12u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_esi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t5 = (*out_edx);
     if (((int32_t)t4) <= 0)
@@ -504,7 +460,7 @@ E_1007ba30:;
     t9 = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) - 1u));
     *out_eax = t9;
     *out_edx = edx;
-    t10 = MenuPanels_FindByTypeIndex(-20, (uintptr_t)((void *)ecx), t9, 0x12u, (*out_edx), out_edx);
+    t10 = (XI_AT(-20) MenuPanels_FindByTypeIndex(((void *)ecx), t9, 0x12u, (*out_edx), out_edx));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
@@ -520,7 +476,7 @@ E_1007ba5f:;
     t16 = g_103551e0;
     {
         pnx_callee_eax = t16;
-        t17 = SeekIdByString(-28, 0x0u, t15, 0u, t15, 0u, 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), edx, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t15, 0u, 0u, 0u);
+        t17 = (XI_AT(-28) SeekIdByString(0u, (void *)t15, 0u, t15, 0u, 0u, in_af, in_cf, in_df, reg_ebp, reg_ebx, (*out_edi), edx, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -559,7 +515,7 @@ E_1007ba3f:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t13 = MenuPanels_FindRecordIdByText(-32, 0x0u, g_103551e0, 1u, 0x12u, t12, 1u, 1u, reg_ebp, reg_ebx, (*out_edi), t12, (*out_esi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t13 = (XI_AT(-32) MenuPanels_FindRecordIdByText(0u, g_103551e0, 1u, 0x12u, t12, 1u, 1u, reg_ebp, reg_ebx, (*out_edi), t12, (*out_esi), reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t14 = (*out_edx);
     eax = t13;
@@ -570,11 +526,11 @@ E_1007ba9d:;
     *out_ecx = ecx;
     ((XI_AT(-16) MenuPanels_SetTargetValuesFor(0xffffffffu, eax, reg_ebx, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t21 = (*out_ecx);
-    t22 = ((struct o_100037d0_3 *)edi)->f_4;
+    t22 = ((struct o_10005a40_v7900 *)edi)->f_4;
     *out_edx = t22;
     {
         pnx_callee_eax = (*out_eax);
-        ((XI_AT(-36) send_0x01A_action_wrapper(((struct o_100037d0_3 *)edi)->f_0, t22, 9u, (uint32_t)esi - 0x200u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        (send_0x01A_action_wrapper(((struct o_10005a40_v7900 *)edi)->f_0, t22, 9u, (uint32_t)esi - 0x200u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t23 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
@@ -591,12 +547,8 @@ E_1007bac9:;
     return -arg3;
 }
 
-#undef SeekIdByString
-#undef MenuPanels_FindRecordIdByText
-#undef MenuPanels_FindByTypeIndex
-#undef cmd_bstpet_step_make_ability_index
 #undef l_4
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_bstpet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a19) cmd_bstpet(((a0) == 0x1007b9e2u ? 1u : (a0) == 0x1007b9e9u ? 2u : (a0) == 0x1007b9f5u ? 3u : (a0) == 0x1007ba0bu ? 4u : (a0) == 0x1007ba0eu ? 5u : (a0) == 0x1007ba1fu ? 6u : (a0) == 0x1007ba2cu ? 7u : (a0) == 0x1007ba30u ? 8u : (a0) == 0x1007ba3fu ? 9u : (a0) == 0x1007ba59u ? 10u : (a0) == 0x1007ba5fu ? 11u : (a0) == 0x1007ba7cu ? 12u : (a0) == 0x1007ba84u ? 13u : (a0) == 0x1007ba8du ? 14u : (a0) == 0x1007ba9du ? 15u : (a0) == 0x1007bac5u ? 16u : (a0) == 0x1007bac9u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24)))
+#define cmd_bstpet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a19) cmd_bstpet(((a0) == 0x1007b9e2u ? 1u : (a0) == 0x1007b9e9u ? 2u : (a0) == 0x1007b9f5u ? 3u : (a0) == 0x1007ba0bu ? 4u : (a0) == 0x1007ba0eu ? 5u : (a0) == 0x1007ba1fu ? 6u : (a0) == 0x1007ba2cu ? 7u : (a0) == 0x1007ba30u ? 8u : (a0) == 0x1007ba3fu ? 9u : (a0) == 0x1007ba59u ? 10u : (a0) == 0x1007ba5fu ? 11u : (a0) == 0x1007ba7cu ? 12u : (a0) == 0x1007ba84u ? 13u : (a0) == 0x1007ba8du ? 14u : (a0) == 0x1007ba9du ? 15u : (a0) == 0x1007bac5u ? 16u : (a0) == 0x1007bac9u ? 17u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24)))

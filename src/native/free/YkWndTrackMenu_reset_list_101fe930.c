@@ -12,11 +12,11 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -46,44 +46,44 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = ((struct o_101fe930_1 *)(*out_ecx));
             in_edx = (*out_edx);
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe948;
         case 2:
             eax = (*out_eax);
             self = ((struct o_101fe930_1 *)(*out_ecx));
             in_edx = (*out_edx);
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe94b;
         case 3:
             eax = (*out_eax);
             self = ((struct o_101fe930_1 *)(*out_ecx));
             in_edx = (*out_edx);
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe94e;
         case 4:
             eax = (*out_eax);
             in_edx = (*out_edx);
             self = machine_esi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe955;
         case 5:
             eax = (*out_eax);
@@ -91,11 +91,11 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe95e;
         case 6:
             eax = (*out_eax);
@@ -103,11 +103,11 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe967;
         case 7:
             eax = (*out_eax);
@@ -115,11 +115,11 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe984;
         case 8:
             eax = (*out_eax);
@@ -127,11 +127,11 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe988;
         case 9:
             eax = (*out_eax);
@@ -139,22 +139,22 @@ uintptr_t YkWndTrackMenu_reset_list(uint32_t pnx_entry, struct o_101fe930_1 *sel
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe98a;
         case 10:
             eax = (*out_eax);
             edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_101fe998;
         default:
             break;

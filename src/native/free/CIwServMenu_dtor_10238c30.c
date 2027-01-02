@@ -14,7 +14,7 @@ void CIwServMenu_dtor(uint32_t pnx_entry, struct o_10238c30_1 *self, uint32_t in
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_100057d0_v234 **t1;
+    struct o_10238c30_v8 *t1;
     struct o_100057d0_v234 *t2;
     uintptr_t t3;
     uint32_t t4;
@@ -22,7 +22,7 @@ void CIwServMenu_dtor(uint32_t pnx_entry, struct o_10238c30_1 *self, uint32_t in
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100057d0_v234 **)(*out_ecx));
+            ecx = (uintptr_t)((struct o_101a7170_9 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -30,7 +30,7 @@ void CIwServMenu_dtor(uint32_t pnx_entry, struct o_10238c30_1 *self, uint32_t in
             goto E_10238c40;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100057d0_v234 **)(*out_ecx));
+            ecx = (uintptr_t)((struct o_101a7170_9 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -39,8 +39,8 @@ void CIwServMenu_dtor(uint32_t pnx_entry, struct o_10238c30_1 *self, uint32_t in
         default:
             break;
     }
-    t1 = self->f_38;
-    self->f_0 = (uintptr_t)c_1033c8a8;
+    t1 = self->a_0[0].f_38_4;
+    self->a_0[0].f_0_4 = (uintptr_t)c_1033c8a8;
     if (t1 == 0)
     {
         eax = in_eax;
@@ -50,16 +50,16 @@ void CIwServMenu_dtor(uint32_t pnx_entry, struct o_10238c30_1 *self, uint32_t in
     {
         ecx = (uintptr_t)t1;
     E_10238c40:;
-        *out_eax = (uintptr_t)(*((struct o_100057d0_v234 **)ecx));
+        *out_eax = (uintptr_t)((struct o_1012d4d0_9 *)ecx)->f_0;
         *out_edx = in_edx;
-        t2 = *((struct o_100057d0_v234 **)ecx);
-        t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100057d0_v234 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t2 = ((struct o_1012d4d0_9 *)ecx)->f_0;
+        t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1012d4d0_9 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
     }
 E_10238c47:;
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_esi = in_esi;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();

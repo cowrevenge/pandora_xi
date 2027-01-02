@@ -2,40 +2,29 @@
 #define XI_TYPED
 #include "CTkItemInfo_rebuild_lines_inner_step_a_1013c290.h"
 #include "BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper_1015b1e0.h"
-
-/* not converted yet: YkWndBazarMessage_decode_text_line_wrapper */
-#ifdef XI_JUDGE32
 #include "YkWndBazarMessage_decode_text_line_wrapper_101ca520.h"
-#ifdef XI_STACK
-#define YkWndBazarMessage_decode_text_line_wrapper(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(YkWndBazarMessage_decode_text_line_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define YkWndBazarMessage_decode_text_line_wrapper(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(YkWndBazarMessage_decode_text_line_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t YkWndBazarMessage_decode_text_line_wrapper(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define YkWndBazarMessage_decode_text_line_wrapper(sp, ...) (YkWndBazarMessage_decode_text_line_wrapper)(__VA_ARGS__)
-#endif
+
 void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     uint32_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
     uint32_t l_8;
     uint32_t l_4;
 #endif
@@ -51,11 +40,11 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
     uint32_t loc_4;
     uint32_t loc_8;
     uintptr_t loc_c;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -83,7 +72,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
             *out_edi = l_24.f_0;
@@ -99,7 +88,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
             *out_edi = l_24.f_0;
@@ -115,7 +104,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
             *out_edi = l_24.f_0;
@@ -131,7 +120,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
             *out_edi = l_24.f_0;
@@ -147,7 +136,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
@@ -164,7 +153,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
@@ -181,7 +170,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
@@ -198,7 +187,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
             *out_ebx = l_18.f_0;
@@ -215,7 +204,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -233,7 +222,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -251,7 +240,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -269,7 +258,7 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -286,8 +275,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -305,8 +294,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_esi = l_20.f_0;
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -325,8 +314,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -345,8 +334,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -365,8 +354,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -385,8 +374,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -405,8 +394,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -425,8 +414,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -445,8 +434,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -465,8 +454,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -485,8 +474,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -506,8 +495,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -527,8 +516,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -547,8 +536,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -569,8 +558,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -591,8 +580,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -613,8 +602,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -635,8 +624,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -656,8 +645,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -678,8 +667,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -700,8 +689,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -722,8 +711,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -744,8 +733,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -766,8 +755,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -788,8 +777,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -810,8 +799,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -832,8 +821,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -854,8 +843,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -876,8 +865,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -898,8 +887,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -920,8 +909,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -942,8 +931,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -964,8 +953,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -986,8 +975,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1008,8 +997,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1030,8 +1019,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1052,8 +1041,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1074,8 +1063,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1095,8 +1084,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1115,8 +1104,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1135,8 +1124,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1155,8 +1144,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1175,8 +1164,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1195,8 +1184,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1214,8 +1203,8 @@ void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, uintptr_t self, 
             in_ebp = l_1c.f_0;
             in_ebx = l_18.f_0;
             loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
             loc_8 = l_8;
             loc_4 = l_4;
             *out_ebp = l_1c.f_0;
@@ -1248,7 +1237,7 @@ E_1013c2a3:;
             l_24.f_0 = in_edi;
             l_20.f_0 = in_esi;
             l_1c.f_0 = in_ebp;
-            t2 = YkWndBazarMessage_decode_text_line_wrapper(-52, t1, self + 0x12cu, (uintptr_t)(&g_1036fe74), 0u, &pnx_callee_eax);
+            t2 = (XI_AT(-52) YkWndBazarMessage_decode_text_line_wrapper(t1, self + 0x12cu, (uintptr_t)(&g_1036fe74), 0u, &pnx_callee_eax));
         }
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -1323,7 +1312,7 @@ E_1013c322:;
             l_24.f_0 = in_edi;
             l_20.f_0 = in_esi;
             l_1c.f_0 = in_ebp;
-            t6 = YkWndBazarMessage_decode_text_line_wrapper(-52, t5, self + 0x1b8u, (uintptr_t)(&g_1036fe74), 0u, &pnx_callee_eax);
+            t6 = (XI_AT(-52) YkWndBazarMessage_decode_text_line_wrapper(t5, self + 0x1b8u, (uintptr_t)(&g_1036fe74), 0u, &pnx_callee_eax));
         }
         t7 = (*out_edx);
         edx = t7;
@@ -1375,7 +1364,7 @@ E_1013c371:;
 L_1013c3a5:;
 E_1013c3a5:;
     *out_eax = eax;
-    t8 = BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper((struct o_1014c020_0 *)((struct o_1009ab40_1 *)ecx), 0u);
+    t8 = BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper((struct o_100fcc50_v187 *)((struct o_10057fb0_v29323 *)ecx), 0u);
     if (((uint8_t)(loc_14 >> 8u)) == 0u)
     {
         eax = ((((0xcu - (uint32_t)ebx) - loc_8) - loc_4) - (uint32_t)loc_c) - 1u;
@@ -1639,7 +1628,6 @@ E_1013c4f9:;
     return;
 }
 
-#undef YkWndBazarMessage_decode_text_line_wrapper
 #undef l_10
 #undef l_14
 #undef l_18

@@ -4,13 +4,13 @@
 
 void YkWndSearchList_fn_10108070(struct o_10108040_0 *param_1, uintptr_t *out_eax)
 {
-    if ((param_1->f_0 & 0x20000) == 0)
+    if (((uint32_t)param_1->f_0 & 0x20000) == 0)
     {
         *out_eax = 0;
         return;
     }
     param_1->f_5c = 0;
-    param_1->f_0 = (uint32_t)((uint32_t)(param_1->f_0 & 0xfffdffff));
+    param_1->f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->f_0 & 0xfffdffff));
     *out_eax = 1;
     return;
 }

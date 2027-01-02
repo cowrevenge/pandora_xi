@@ -15,28 +15,28 @@ uintptr_t YkWndItem_remember_cursor_container(struct o_101f11a0_0 *param_1, uint
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_1005e2a0_0 *t1;
+    struct o_1003ebf0_v275 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-    t1 = ((struct o_1005e2a0_0 *)YkWndItem_GetCurData((struct o_101f1120_0 *)param_1));
+    t1 = ((struct o_1003ebf0_v275 *)YkWndItem_GetCurData((struct o_101f1120_0 *)param_1));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = (uintptr_t)t1;
     ecx = t2;
     edx = t3;
-    if (((struct o_1005e2a0_0 *)eax) == 0)
+    if (((struct o_1003ebf0_v275 *)eax) == 0)
     {
         goto L_101f11c6;
     }
-    t4 = ((struct o_1005e2a0_0 *)eax)->f_2;
+    t4 = ((struct o_1003ebf0_v275 *)eax)->f_2;
     param_1->f_88 = (uint8_t)((uint8_t)t4);
-    reg_eax = (uintptr_t)((struct o_1005e2a0_0 *)eax);
+    reg_eax = (uintptr_t)((struct o_1003ebf0_v275 *)eax);
     {
         pnx_callee_eax = reg_eax;
-        t5 = (CTkItemInfo_show_for_item_shared_step(((struct o_1005e2a0_0 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t5 = (CTkItemInfo_show_for_item_shared_step(((struct o_1003ebf0_v275 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     eax = t5;
     param_1->f_98 = (uint32_t)eax;
@@ -46,7 +46,7 @@ L_101f11c6:;
     param_1->f_88 = (uint8_t)0u;
     param_1->f_98 = 0x12u;
     *out_esi = in_esi;
-    return (uintptr_t)((struct o_1005e2a0_0 *)eax);
+    return (uintptr_t)((struct o_1003ebf0_v275 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

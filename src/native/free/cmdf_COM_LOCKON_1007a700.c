@@ -19,7 +19,7 @@ void cmdf_COM_LOCKON(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintp
         goto L_1007a723;
     }
     ecx = g_1057876c;
-    t1 = ((struct o_10079810_v28 *)ecx)->f_5c_1;
+    t1 = ((struct o_10020ba0_v258 *)ecx)->f_5c_1;
     if ((t1 & 3u) == 0u)
     {
         goto L_1007a71c;

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10005320 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "registry_save_pad_config_step_strtok_a_10005320.h"
 #include "fn_103128b2_103128b2.h"
@@ -10,28 +11,28 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
     XI_ENTER
 #ifdef XI_STACK
 #define l_ac (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-164)))
-#define l_a0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-156)))
+#define l_a8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-156)))
 #define l_98 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-152)))
 #define l_94 ((uintptr_t *)(uintptr_t)(xi_my + (-148)))
 #define l_84 (*(uint32_t *)(uintptr_t)(xi_my + (-132)))
 #define l_50 (*(uint32_t *)(uintptr_t)(xi_my + (-80)))
-#define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_40 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-64)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
 #else
     struct o_100013c0_t3 l_ac;
-    struct o_10010020_4 l_a8;
-    struct o_10010020_4 l_a4;
-    struct o_10010020_4 l_a0;
-    struct o_10010020_4 l_9c;
+    struct o_10005a40_v6732 l_a8;
+    struct o_10005a40_v6732 l_a4;
+    struct o_10005a40_v6732 l_a0;
+    struct o_10005a40_v6732 l_9c;
     struct o_100013c0_t3 l_98;
     uintptr_t l_94[4];
     uint32_t l_84;
     uint32_t l_50;
-    uintptr_t l_40;
-    uintptr_t l_18;
+    struct o_10005a40_v6146 l_40;
+    struct o_10005a40_v6146 l_18;
 #endif
     uintptr_t reg_ebp = 0u;
     uintptr_t eax;
@@ -41,10 +42,10 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -245,14 +246,14 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
-        g_10456048.a_0[0].f_0 = 0xffffffffu;
-        ((struct o_1045604c *)&g_10456048.a_0[0].p_4)->a_0[0].f_0 = 0xffffffffu;
+        g_10456048.f_0 = 0xffffffffu;
+        ((struct o_1045604c *)&g_10456048.a_4[0])->f_0 = 0xffffffffu;
         esi = (uintptr_t)(&g_10456048);
-        edi = (uintptr_t)(((struct o_10456050 *)&g_10456048.p_8));
+        edi = (uintptr_t)(((struct o_10456050 *)&g_10456048.a_4[1]));
         ecx = 0xfeu;
         while ((uint32_t)ecx)
         {
-            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+            *((uintptr_t *)edi) = ((struct o_10005130_v278 *)esi)->f_0;
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -341,19 +342,19 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
                 {
                     ecx = ebx;
                 E_100053fa:;
-                    t12 = (uint32_t)free_allshl_10312a60(ecx, 1u, 0u, out_edx);
-                    t13 = (uint32_t)(*out_edx);
-                    g_10456048.a_0[(int32_t)((uint32_t)edi)].f_0 = t12;
-                    ((struct o_1045604c *)&g_10456048.a_0[0].p_4)->a_0[(int32_t)((uint32_t)edi)].f_0 = t13;
+                    t12 = free_allshl_10312a60(ecx, 1u, 0u, out_edx);
+                    t13 = (*out_edx);
+                    *(uintptr_t *)(r_10456048 + ((int32_t)((uint32_t)edi)) * XI_BY(8, 16)) = t12;
+                    *(uintptr_t *)(r_10456048 + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)edi)) * XI_BY(8, 16)) = t13;
                 }
                 else
                 {
                     ecx = ebx;
                 E_100053df:;
-                    t10 = (uint32_t)free_allshl_10312a60(ecx, 0xffffffffu, 0xffffffffu, out_edx);
-                    t11 = (uint32_t)(*out_edx);
-                    g_10456048.a_0[(int32_t)((uint32_t)esi)].f_0 = t10;
-                    ((struct o_1045604c *)&g_10456048.a_0[0].p_4)->a_0[(int32_t)((uint32_t)esi)].f_0 = t11;
+                    t10 = free_allshl_10312a60(ecx, 0xffffffffu, 0xffffffffu, out_edx);
+                    t11 = (*out_edx);
+                    *(uintptr_t *)(r_10456048 + ((int32_t)((uint32_t)esi)) * XI_BY(8, 16)) = t10;
+                    *(uintptr_t *)(r_10456048 + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)esi)) * XI_BY(8, 16)) = t11;
                 }
             }
         }
@@ -364,9 +365,9 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
             goto L_100053c2;
         }
     E_1000541a:;
-        if (l_18 == 0xffffffffu)
+        if (l_18.f_0 == 0xffffffffu)
         {
-            eax = l_18;
+            eax = l_18.f_0;
             ebx = l_98.f_0;
             esi = l_9c.f_0;
             edi = l_a0.f_0;
@@ -377,13 +378,13 @@ void registry_save_pad_config_step_strtok_a(uint32_t pnx_entry, uintptr_t arg1, 
             esi = l_9c.f_0;
             edi = l_a0.f_0;
         E_10005429:;
-            if (l_40 == 0xffffffffu)
+            if (l_40.f_0 == 0xffffffffu)
             {
-                eax = l_40;
+                eax = l_40.f_0;
             }
             else
             {
-                eax = l_40;
+                eax = l_40.f_0;
             E_10005432:;
                 if (((l_50 ^ ((uint32_t)(((int32_t)l_50) >> 0x1fu))) - ((uint32_t)(((int32_t)l_50) >> 0x1fu))) != (((uint32_t)eax ^ ((uint32_t)(((int32_t)eax) >> 0x1fu))) - ((uint32_t)(((int32_t)eax) >> 0x1fu))))
                 {

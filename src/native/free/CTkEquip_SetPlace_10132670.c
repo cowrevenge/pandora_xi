@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "CTkEquip_SetPlace_10132670.h"
 #include "CTkEquip_do_MapChar_101c8730.h"
-
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
+
 uint32_t CTkEquip_SetPlace(uint32_t pnx_entry, struct o_10004f10_18 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, struct o_10024a70_8 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -135,12 +124,12 @@ E_10132686:;
     edi = 0u;
 L_1013268b:;
 E_1013268b:;
-    t1 = (uint32_t)((int8_t)((struct o_100eb1b0_v3 *)esi)->f_1);
+    t1 = (uint32_t)((int8_t)((struct o_1000de20_2 *)esi)->f_1);
     *out_eax = t1;
-    *out_ecx = (uint32_t)((int8_t)((struct o_100eb1b0_v3 *)esi)->f_0);
+    *out_ecx = (uint32_t)((int8_t)((struct o_1000de20_2 *)esi)->f_0);
     *out_edx = edx;
-    t2 = ((struct o_100eb1b0_v3 *)esi)->f_0;
-    t3 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), t1, (*out_edx), (uint32_t)((int8_t)t2), t1, &pnx_callee_eax, out_ecx, out_edx);
+    t2 = ((struct o_1000de20_2 *)esi)->f_0;
+    t3 = StringPageDestroyAll(((void *)(*out_ecx)), t1, (*out_edx), (uint32_t)((int8_t)t2), t1, &pnx_callee_eax, out_ecx, out_edx);
     t4 = (uintptr_t)((void *)(*out_ecx));
     t5 = (*out_edx);
     t6 = (uint32_t)(XI_AT(-28) CTkEquip_do_MapChar(0u, (uintptr_t)((void *)(*out_ecx)), arg1, t3, (*out_ebx), (*out_edi), t5, (*out_esi), (struct o_1015dc10_r *)(*out_ebx), (struct o_10004f10_18 *)(*out_edi), (struct o_10004f10_18 *)(*out_esi), t3, 0u, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -173,7 +162,6 @@ E_101326c0:;
     return (uint32_t)((int8_t)((struct o_1036f7aa *)&g_1036f7a8.p_2)->a_0[(int32_t)edi].f_0);
 }
 
-#undef StringPageDestroyAll
 #undef l_4
 #undef l_8
 #undef l_c

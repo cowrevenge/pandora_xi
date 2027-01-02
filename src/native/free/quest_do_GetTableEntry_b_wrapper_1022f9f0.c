@@ -19,7 +19,7 @@ void quest_do_GetTableEntry_b_wrapper(struct o_1022f9f0_0 *param_1, uintptr_t pa
     *out_edx = param_2;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = ((XI_AT(-16) quest_do_GetTableEntry_b(0u, (struct o_101585f0_v135 *)param_1, (struct o_1022f5c0_1 *)param_2, param_3, param_4, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t1 = ((XI_AT(-16) quest_do_GetTableEntry_b(0u, (struct o_101336d0_v46 *)param_1, (struct o_1022a8b0_v221 *)param_2, param_3, param_4, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_edx);
     eax = t1;

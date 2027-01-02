@@ -4,12 +4,12 @@
 #include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
 #include "KaListBox_DisableDrawCursor_10221cd0.h"
 
-uintptr_t KaListBox_DisableDrawButton(struct o_10154b10_0 *self)
+uintptr_t KaListBox_DisableDrawButton(struct o_102041d0_v600 *self)
 {
     XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t reg_eax = 0u;
-    uintptr_t reg_edi = 0u;
+    uint32_t reg_edi = 0u;
     uintptr_t reg_edx = 0u;
     uint32_t reg_esi = 0u;
     uint32_t in_eax = 0u;
@@ -40,4 +40,4 @@ uintptr_t KaListBox_DisableDrawButton(struct o_10154b10_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_DisableDrawButton(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) KaListBox_DisableDrawButton((struct o_10154b10_0 *)(uintptr_t)(a0))))
+#define KaListBox_DisableDrawButton(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) KaListBox_DisableDrawButton((struct o_102041d0_v600 *)(uintptr_t)(a0))))

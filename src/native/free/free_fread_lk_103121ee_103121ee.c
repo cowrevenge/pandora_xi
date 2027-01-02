@@ -1,43 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103121ee */
 #define XI_TYPED
 #include "free_fread_lk_103121ee_103121ee.h"
-
-/* not converted yet: fn_103169e0 */
-#ifdef XI_JUDGE32
 #include "fn_103169e0_103169e0.h"
-#ifdef XI_STACK
-#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define fn_103169e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_103169e0(sp, ...) (fn_103169e0)(__VA_ARGS__)
-#endif
-/* not converted yet: free_filbuf_10319505 */
-#ifdef XI_JUDGE32
 #include "free_filbuf_10319505_10319505.h"
-#ifdef XI_STACK
-#define free_filbuf_10319505(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(free_filbuf_10319505)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define free_filbuf_10319505(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(free_filbuf_10319505)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t free_filbuf_10319505(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_filbuf_10319505(sp, ...) (free_filbuf_10319505)(__VA_ARGS__)
-#endif
-/* not converted yet: free_read_103195e1 */
-#ifdef XI_JUDGE32
 #include "free_read_103195e1_103195e1.h"
-#ifdef XI_STACK
-#define free_read_103195e1(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(free_read_103195e1)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define free_read_103195e1(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(free_read_103195e1)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t free_read_103195e1(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_read_103195e1(sp, ...) (free_read_103195e1)(__VA_ARGS__)
-#endif
+
 uintptr_t free_fread_lk_103121ee(uint32_t pnx_entry, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct x_menu_conf1 *machine_ebx, uintptr_t machine_edi, struct o_103121ee_11 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -554,7 +521,7 @@ uintptr_t free_fread_lk_103121ee(uint32_t pnx_entry, uintptr_t arg2, uintptr_t a
     E_10312248:;
         *out_eax = eax;
         *out_edx = edx;
-        t5 = fn_103169e0(-36, 0x0u, ebx, ((struct o_103121ee_v157 *)esi)->f_0, edi, in_df, (*out_eax), (*out_ecx), (*out_edi), (*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t5 = fn_103169e0(0u, ebx, ((struct o_103121ee_v157 *)esi)->f_0, edi, in_df, (*out_eax), (*out_ecx), (struct o_10023290_v4 *)(*out_edi), (struct o_10023290_v4 *)(*out_esi), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -617,7 +584,7 @@ E_10312268:;
 E_10312279:;
     t13 = ((struct o_103121ee_v157 *)esi)->f_10;
     *out_eax = eax;
-    t14 = free_read_103195e1(-36, ecx, t13, ebx, eax, (*out_edi), edx, &pnx_callee_eax, out_ecx, out_edx);
+    t14 = (XI_AT(-36) free_read_103195e1((void *)ecx, t13, ebx, eax, (*out_edi), edx, &pnx_callee_eax, out_ecx, out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -641,7 +608,7 @@ E_10312296:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t19 = free_filbuf_10319505(-28, 0x0u, (*out_ecx), (uintptr_t)((struct o_103121ee_v157 *)esi), (*out_edi), edx, (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t19 = (XI_AT(-28) free_filbuf_10319505(0u, (*out_ecx), (struct o_10319505_2 *)((struct o_103121ee_v157 *)esi), (*out_edi), edx, (*out_esi), (struct o_10315e3c_v112 *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t20 = (*out_edx);
     eax = t19;
@@ -680,9 +647,6 @@ E_103122c6:;
     return 0u;
 }
 
-#undef fn_103169e0
-#undef free_filbuf_10319505
-#undef free_read_103195e1
 #undef l_10
 #undef l_14
 #undef l_18

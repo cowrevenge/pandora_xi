@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open_10056e80.h"
 #include "YmSchedulerTask_YmSchedulerTask_call_helper_10056e50.h"
-
-/* not converted yet: YmSchedulerTask_YmSchedulerTask_find_target_command */
-#ifdef XI_JUDGE32
 #include "YmSchedulerTask_YmSchedulerTask_find_target_command_10056dd0.h"
-#define YmSchedulerTask_YmSchedulerTask_find_target_command(a0, a1) ((uintptr_t)(uint32_t)(YmSchedulerTask_YmSchedulerTask_find_target_command)((struct YmSchedulerTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t YmSchedulerTask_YmSchedulerTask_find_target_command(uintptr_t, uintptr_t);
-#endif
-void YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(struct o_10056b80_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(struct o_10056a50_2 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t in0_edx = (*out_edx);
@@ -38,7 +32,7 @@ void YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(struct o_1
     }
 L_10056e8e:;
     *out_eax = (uint32_t)eax;
-    t3 = YmSchedulerTask_YmSchedulerTask_find_target_command((uintptr_t)param_1, 0xa2u);
+    t3 = YmSchedulerTask_YmSchedulerTask_find_target_command((struct o_10056ce0_1 *)param_1, 0xa2u);
     eax = t3;
     *out_esi = in_esi;
     {
@@ -47,7 +41,5 @@ L_10056e8e:;
     }
 }
 
-#undef YmSchedulerTask_YmSchedulerTask_find_target_command
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(a0, a1, a2, a3, a4, a5) YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open((struct o_10056b80_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open(a0, a1, a2, a3, a4, a5) YmSchedulerTask_YmSchedulerTask_call_helper_for_YmScheduler_Open((struct o_10056a50_2 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

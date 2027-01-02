@@ -179,7 +179,7 @@ void menu_do_SetItem_a(struct o_1014b300_0 *self, uintptr_t in_eax, uint32_t in_
             t21 = YkWndListItem_Set((struct o_101f4b20_0 *)((struct o_1014a700_v31 *)ebp), ebx, 4u, 0x3au, t20, t19, out_edx);
             t22 = (*out_edx);
             t23 = (uint32_t)arg_0x4;
-            ((struct o_1014a700_v31 *)ebp)->a_28[8] = t23;
+            ((struct o_1014a700_v31 *)ebp)->f_48 = t23;
             self->f_5c = (uint16_t)((uint16_t)(self->f_5c + 1u));
             eax = t21;
             edx = t22;

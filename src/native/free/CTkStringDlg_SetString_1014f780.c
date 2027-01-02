@@ -1,18 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014f780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014f780 */
+#define XI_TYPED
 #include "CTkStringDlg_SetString_1014f780.h"
 #include "fn_10312090_10312090.h"
 
-void CTkStringDlg_SetString(unsigned char *self, uint32_t src, uint32_t *out_eax)
+void CTkStringDlg_SetString(struct o_1014f780_0 *self, uintptr_t src, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t dest = 0u;
-*out_eax = src;
-
-    if (src != 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t dest = 0u;
+    *out_eax = src;
+    if (src != 0)
     {
-    dest = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x58u));
-        fn_10312090(dest, src, 0x7fu, 0u, 0u, &pnx_callee_edx);
+        dest = (uintptr_t)(&self->p_58);
+        fn_10312090((struct o_10001520_v178 *)dest, src, 0x7fu, 0u, 0u, &pnx_callee_edx);
         *out_eax = dest;
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkStringDlg_SetString(a0, a1, a2) CTkStringDlg_SetString((struct o_1014f780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

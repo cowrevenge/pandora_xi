@@ -6,7 +6,7 @@ void png_set_pHYs(uintptr_t param_1, struct o_102c8432_1 *param_2, uint32_t para
 {
     if ((param_1 != 0) && (param_2 != 0))
     {
-        param_2->f_8 = (uint8_t)(param_2->f_8 | 0x80);
+        param_2->f_8_1 = (uint8_t)(param_2->f_8_1 | 0x80);
         param_2->f_70 = param_3;
         param_2->f_74 = param_4;
         param_2->f_78 = (uint8_t)param_5;

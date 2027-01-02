@@ -7,7 +7,7 @@ uintptr_t StringPageInit(void)
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    edi = (uintptr_t)(g_10578548);
+    edi = (uintptr_t)(&g_10578548);
     eax = 0u;
     ecx = 0x20u;
     while (ecx)

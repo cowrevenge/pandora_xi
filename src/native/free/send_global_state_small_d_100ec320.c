@@ -8,24 +8,24 @@ uint32_t send_global_state_small_d(uint32_t pnx_entry, uint32_t arg3, uintptr_t 
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec320_6 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             goto E_100ec32a;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec320_6 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             goto E_100ec334;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec320_6 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             goto E_100ec345;
         default:

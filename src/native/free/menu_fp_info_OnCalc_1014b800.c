@@ -79,7 +79,7 @@ uintptr_t menu_fp_info_OnCalc(uint32_t pnx_entry, struct o_1012c0f0_2 *self, uin
     esi = t1;
 E_1014b810:;
     t3 = g_106636a0;
-    ((struct o_10142170_v36 *)t3)->f_2a_2 = (uint16_t)0xcu;
+    ((struct o_10142170_v36 *)t3)->f_2a = (uint16_t)0xcu;
     if (((int32_t)esi) <= 0)
     {
         eax = t3;

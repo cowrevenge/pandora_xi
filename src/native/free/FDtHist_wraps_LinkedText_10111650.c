@@ -7,10 +7,10 @@
 uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v3 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_10110b00_0 *eax;
-    struct o_10063b80_v85 *ecx;
+    struct o_1010c190_v164 *eax;
+    struct o_1004e8d0_v14007 *ecx;
     uintptr_t edx;
-    struct o_10110b00_0 *t1;
+    struct o_1010c190_v164 *t1;
     uintptr_t t2;
     uintptr_t t3;
     if (arg1 == 0u)
@@ -18,7 +18,7 @@ uintptr_t FDtHist_wraps_LinkedText(struct o_1010d560_v3 *self, uint32_t arg1, ui
         goto L_1011166c;
     }
     *out_edx = in_edx;
-    t1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)self, arg1, &pnx_callee_eax), ((struct o_10110b00_0 *)pnx_callee_eax));
+    t1 = (FDtHist_wraps_LinkedText_shared_step((struct o_101115b0_0 *)self, arg1, &pnx_callee_eax), ((struct o_1010c190_v164 *)pnx_callee_eax));
     t2 = (*out_edx);
     if (t1 == 0)
     {

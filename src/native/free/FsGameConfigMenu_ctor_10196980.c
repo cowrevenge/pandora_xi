@@ -24,7 +24,7 @@ uintptr_t FsGameConfigMenu_ctor(struct o_10196980_0 *self, uintptr_t in_edx, uin
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    (NetCellFont_ClearWords((struct o_10023290_v50 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->p_4)), 0u);
     t1 = (uint32_t)(*out_ecx);
     t2 = (*out_edx);
     self->f_e = (uint16_t)0xffffu;

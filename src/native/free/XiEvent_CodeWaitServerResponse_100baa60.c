@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100baa60 */
 #define XI_TYPED
 #include "XiEvent_CodeWaitServerResponse_100baa60.h"
+#include "SendPendingTag_100a0510.h"
 #include "XiEvent_setwork_100af310.h"
 
-/* not converted yet: SendPendingTag */
-#ifdef XI_JUDGE32
-#include "SendPendingTag_100a0510.h"
-#ifdef XI_STACK
-#define SendPendingTag(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(SendPendingTag)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define SendPendingTag(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(SendPendingTag)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t SendPendingTag(uintptr_t, uintptr_t *, uintptr_t *);
-#define SendPendingTag(sp, ...) (SendPendingTag)(__VA_ARGS__)
-#endif
 void XiEvent_CodeWaitServerResponse(struct o_100baa60_0 *param_1, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -76,7 +65,7 @@ L_100baabc:;
     return;
 L_100baae4:;
     *out_eax = (uint32_t)eax;
-    t5 = ((uint32_t)SendPendingTag(-12, (*out_edx), out_ecx, out_edx));
+    t5 = SendPendingTag((*out_edx), out_ecx, out_edx);
     eax = t5;
     if (((uint8_t)((uint32_t)eax)) == 0u)
     {
@@ -96,8 +85,6 @@ L_100bab0e:;
     *out_esi = in_esi;
     return;
 }
-
-#undef SendPendingTag
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiEvent_CodeWaitServerResponse(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) XiEvent_CodeWaitServerResponse((struct o_100baa60_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

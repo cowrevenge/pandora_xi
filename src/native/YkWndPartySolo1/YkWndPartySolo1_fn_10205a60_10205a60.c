@@ -6,7 +6,6 @@
 
 uint32_t YkWndPartySolo1_fn_10205a60(struct o_10205a60_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uintptr_t ecx;
@@ -61,7 +60,7 @@ uint32_t YkWndPartySolo1_fn_10205a60(struct o_10205a60_0 *self, uint32_t in_eax,
         *out_edx = edx;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
-            t7 = ((XI_AT(-12) YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+            t7 = (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
         }
         t8 = (*out_edx);
         self->f_30 = (uint8_t)1u;
@@ -73,4 +72,4 @@ uint32_t YkWndPartySolo1_fn_10205a60(struct o_10205a60_0 *self, uint32_t in_eax,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndPartySolo1_fn_10205a60(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkWndPartySolo1_fn_10205a60((struct o_10205a60_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define YkWndPartySolo1_fn_10205a60(a0, a1, a2, a3, a4, a5, a6) YkWndPartySolo1_fn_10205a60((struct o_10205a60_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

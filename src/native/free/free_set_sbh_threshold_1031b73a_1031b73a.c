@@ -1,35 +1,24 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031b73a */
 #define XI_TYPED
 #include "free_set_sbh_threshold_1031b73a_1031b73a.h"
+#include "free_GetLinkerVersion_1031b4a1_1031b4a1.h"
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
 #include "free_sbh_heap_init_1031b7ed_1031b7ed.h"
 
-/* not converted yet: free_GetLinkerVersion_1031b4a1 */
-#ifdef XI_JUDGE32
-#include "free_GetLinkerVersion_1031b4a1_1031b4a1.h"
-#ifdef XI_STACK
-#define free_GetLinkerVersion_1031b4a1(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(free_GetLinkerVersion_1031b4a1)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define free_GetLinkerVersion_1031b4a1(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(free_GetLinkerVersion_1031b4a1)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t free_GetLinkerVersion_1031b4a1(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define free_GetLinkerVersion_1031b4a1(sp, ...) (free_GetLinkerVersion_1031b4a1)(__VA_ARGS__)
-#endif
 uintptr_t free_set_sbh_threshold_1031b73a(uint32_t pnx_entry, void *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = (uint32_t)arg_0x4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -267,13 +256,13 @@ E_1031b780:;
     }
     esi = arg_0x4;
 E_1031b787:;
-    l_c.f_0 = (uintptr_t)(&a_4);
-    *out_eax = (uintptr_t)(&a_4);
+    l_c.f_0 = (uintptr_t)(&arg_at_4);
+    *out_eax = (uintptr_t)(&arg_at_4);
     {
         l_8.f_0 = in_esi;
         l_4.f_0 = in_ebp;
         *out_ecx = (uintptr_t)self;
-        t1 = ((uint32_t)free_GetLinkerVersion_1031b4a1(-16, 0x0u, (uintptr_t)(&a_4), (*out_eax), (*out_esi), out_ecx, &pnx_callee_esi));
+        t1 = (uint32_t)(XI_AT(-16) free_GetLinkerVersion_1031b4a1(0u, (struct o_1031b4a1_1 *)(&arg_at_4), (struct x_YmKeyFrame *)(*out_eax), (*out_esi), out_ecx, &pnx_callee_esi));
     }
     t2 = (uint32_t)(*out_edx);
     eax = t1;
@@ -321,7 +310,7 @@ E_1031b7bc:;
     esi = ((uint32_t)esi + 0xfu) & 0xfffffff0u;
 E_1031b7ca:;
     *out_eax = eax;
-    t5 = (uint32_t)(XI_AT(-12) free_old_sbh_new_region_1031c756(0u, (void *)(&a_4), (*out_eax), (*out_ebp), reg_ebx, reg_edi, edx, (*out_esi), (*out_ebp), reg_edi, (struct o_1031c756_10 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t5 = (uint32_t)(XI_AT(-12) free_old_sbh_new_region_1031c756(0u, (void *)(&arg_at_4), (*out_eax), (*out_ebp), reg_ebx, reg_edi, edx, (*out_esi), (*out_ebp), reg_edi, (struct o_1031c756_10 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t6 = (uint32_t)(*out_edx);
     eax = t5;
     edx = t6;
@@ -345,8 +334,7 @@ E_1031b7e8:;
     return 0u;
 }
 
-#undef free_GetLinkerVersion_1031b4a1
-#undef a_4
+#undef arg_at_4
 #undef l_4
 #undef l_8
 #undef l_c

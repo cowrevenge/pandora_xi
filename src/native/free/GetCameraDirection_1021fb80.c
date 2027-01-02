@@ -22,8 +22,8 @@ void GetCameraDirection(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3,
     uintptr_t t3;
     uintptr_t t4;
     *out_eax = (uint32_t)param_1 + 0x10u;
-    *out_edx = (uint32_t)param_2 + 7u;
-    t1 = (XI_AT(-28) YkCommon_DrawEasedPercentItem1A((uint32_t)param_1 + 0x10u, (uint32_t)param_2 + 7u, param_5, param_6, (uint32_t)(*out_eax), out_ecx, out_edx));
+    *out_edx = param_2 + 7u;
+    t1 = (XI_AT(-28) YkCommon_DrawEasedPercentItem1A((uint32_t)param_1 + 0x10u, (uint32_t)(param_2 + 7u), param_5, param_6, (uint32_t)(*out_eax), out_ecx, out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

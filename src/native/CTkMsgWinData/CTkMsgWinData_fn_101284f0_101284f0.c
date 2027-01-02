@@ -39,7 +39,7 @@ uintptr_t CTkMsgWinData_fn_101284f0(uintptr_t param1, uintptr_t param2, uintptr_
                 if (c == 0x7fu)
                 {
                     uint32_t b1 = ((struct o_101284f0_0 *)in)->f_1_1;
-                    ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)((uint16_t)(0u - ((uint16_t)b1)));
+                    ((struct o_100bdbe0_2 *)out)->f_0_2 = (uint16_t)((uint16_t)(0u - ((uint16_t)b1)));
                     switch ((int8_t)b1)
                     {
                         case '1':
@@ -80,7 +80,7 @@ uintptr_t CTkMsgWinData_fn_101284f0(uintptr_t param1, uintptr_t param2, uintptr_
                     {
                         uint32_t b1 = ((struct o_101284f0_0 *)in)->f_1_1;
                         in += 2u;
-                        ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)((uint16_t)((0u - 0x100u) - ((uint16_t)b1)));
+                        ((struct o_100bdbe0_2 *)out)->f_0_2 = (uint16_t)((uint16_t)((0u - 0x100u) - ((uint16_t)b1)));
                     }
                     else
                     {
@@ -88,15 +88,15 @@ uintptr_t CTkMsgWinData_fn_101284f0(uintptr_t param1, uintptr_t param2, uintptr_
                         {
                             uint32_t b1 = ((struct o_101284f0_0 *)in)->f_1_1;
                             in += 2u;
-                            ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)((uint16_t)((0u - 0x200u) - ((uint16_t)b1)));
+                            ((struct o_100bdbe0_2 *)out)->f_0_2 = (uint16_t)((uint16_t)((0u - 0x200u) - ((uint16_t)b1)));
                         }
                         else
                         {
                             uint32_t len;
                             uint32_t val;
                             len = (char_is_double_byte_lead(in, &pnx_callee_eax, out_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
-                            val = (uint32_t)font_decode_char(((void *)(*out_ecx)), (struct o_10114750_2 *)in, eax, 0u, out_ecx, &pnx_callee_edx);
-                            ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)((uint16_t)val);
+                            val = (uint32_t)font_decode_char(((void *)(*out_ecx)), (uint8_t *)in, eax, 0u, out_ecx, &pnx_callee_edx);
+                            ((struct o_100bdbe0_2 *)out)->f_0_2 = (uint16_t)((uint16_t)val);
                             if (((flag != 0u) && (dst != 0)) && (rem != 0u))
                             {
                                 *((uint8_t *)dst) = (uint8_t)((uint8_t)c);
@@ -119,7 +119,7 @@ uintptr_t CTkMsgWinData_fn_101284f0(uintptr_t param1, uintptr_t param2, uintptr_
         {
             *((uint8_t *)dst) = (uint8_t)0u;
         }
-        ((struct o_101284f0_v13 *)out)->f_0_2 = (uint16_t)0u;
+        ((struct o_100bdbe0_2 *)out)->f_0_2 = (uint16_t)0u;
         eax = count;
         return (uint32_t)eax;
     }

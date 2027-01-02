@@ -9,17 +9,17 @@ uint32_t AppMainLoop_ForwardMouseMove(uint32_t arg1, uintptr_t in_edx, uintptr_t
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_1007eb60_v100 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100016c0_v840 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_1007eb60_v100 l_8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_100016c0_v840 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = 0u;
     uint32_t reg_esi = 0u;
     double pnx_callee_st[8] = {0.0};
@@ -43,13 +43,13 @@ uint32_t AppMainLoop_ForwardMouseMove(uint32_t arg1, uintptr_t in_edx, uintptr_t
     }
     edx = t2;
     l_8.f_0 = 0u;
-    ((struct o_10002780_0 *)&l_8.f_4)->f_0 = 0u;
+    *(&l_8.f_4) = 0u;
     q3 = (int64_t)cow_muls(0x88888889u, (uint32_t)((int16_t)arg1));
     t4 = (uint32_t)(((int32_t)(cow_qhi(q3) + ((uint32_t)((int16_t)arg1)))) >> 6u);
     t5 = t4 + (t4 >> 0x1fu);
     l_c.f_0 = t5;
     l_10.f_0 = (uintptr_t)(&l_8);
-    ((XI_AT(-20) CTkMouse_OnMouseMove((struct o_10124640_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)), (struct o_10124640_1 *)(&l_8), t5, t4 >> 0x1fu, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-20) CTkMouse_OnMouseMove((struct o_10124640_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)), (struct o_100ad950_2 *)(&l_8), t5, t4 >> 0x1fu, reg_ebx, (*out_edx), reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     return reg_eax;
 L_10001dd8:;
     q6 = (int64_t)cow_muls(0x88888889u, (uint32_t)((int16_t)arg1));

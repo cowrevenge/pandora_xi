@@ -4,31 +4,9 @@
 #include "KaListBox_do_free_buffers_wrapper_step_Reset_102316e0.h"
 #include "KaListBox_do_free_buffers_wrapper_step_Reset_a_10231610.h"
 #include "KaListBox_do_free_buffers_wrapper_step_Reset_b_10231550.h"
-
-/* not converted yet: MenuPanelsSubD_do_free_buffers_a */
-#ifdef XI_JUDGE32
-#include "MenuPanelsSubD_do_free_buffers_a_102307f0.h"
-#ifdef XI_STACK
-#define MenuPanelsSubD_do_free_buffers_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) (MenuPanelsSubD_do_free_buffers_a)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#else
-#define MenuPanelsSubD_do_free_buffers_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) (MenuPanelsSubD_do_free_buffers_a)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#endif
-#else
-extern void MenuPanelsSubD_do_free_buffers_a(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanelsSubD_do_free_buffers_a(sp, ...) (MenuPanelsSubD_do_free_buffers_a)(__VA_ARGS__)
-#endif
-/* not converted yet: KaListBox_free_buffers_wrapper */
-#ifdef XI_JUDGE32
 #include "KaListBox_free_buffers_wrapper_10231c20.h"
-#ifdef XI_STACK
-#define KaListBox_free_buffers_wrapper(sp, a0, a1, a3, a4, a5) (KaListBox_free_buffers_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define KaListBox_free_buffers_wrapper(sp, a0, a1, a3, a4, a5) (KaListBox_free_buffers_wrapper)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void KaListBox_free_buffers_wrapper(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KaListBox_free_buffers_wrapper(sp, ...) (KaListBox_free_buffers_wrapper)(__VA_ARGS__)
-#endif
+#include "MenuPanelsSubD_do_free_buffers_a_102307f0.h"
+
 void KaListBox_KaListBox_do_free_buffers_wrapper(struct o_10230740_0 *self, uintptr_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi)
 {
     XI_ENTER
@@ -75,7 +53,7 @@ L_10230756:;
     t2 = (uint32_t)((int8_t)(*((uint8_t *)((unsigned char *)&g_1047fe8c.f_0_4 + 2))));
     {
         pnx_callee_eax = reg_eax;
-        (MenuPanelsSubD_do_free_buffers_a(-12, 0x0u, (uintptr_t)self, t2, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
+        ((XI_AT(-12) MenuPanelsSubD_do_free_buffers_a(0u, (struct o_102307f0_1 *)self, t2, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, reg_ebp, reg_ebx, reg_edi, (struct o_102307f0_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     self->f_64 = 0u;
     self->f_90 = (uint8_t)0u;
@@ -107,16 +85,13 @@ L_102307a0:;
 L_102307b6:;
     {
         pnx_callee_esi = reg_esi;
-        KaListBox_free_buffers_wrapper(-8, (uintptr_t)self, reg_eax, &reg_ecx, &reg_edx, &pnx_callee_esi);
+        (XI_AT(-8) KaListBox_free_buffers_wrapper((struct o_10231550_0 *)self, reg_eax, &reg_ecx, &reg_edx, &pnx_callee_esi));
     }
 L_102307bd:;
     self->f_64 = 0u;
     self->f_90 = (uint8_t)0u;
     return;
 }
-
-#undef MenuPanelsSubD_do_free_buffers_a
-#undef KaListBox_free_buffers_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define KaListBox_KaListBox_do_free_buffers_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a7) KaListBox_KaListBox_do_free_buffers_wrapper((struct o_10230740_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6)))

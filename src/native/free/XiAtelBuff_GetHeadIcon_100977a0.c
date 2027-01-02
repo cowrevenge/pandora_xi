@@ -2,30 +2,30 @@
 #define XI_TYPED
 #include "XiAtelBuff_GetHeadIcon_100977a0.h"
 
-uint32_t XiAtelBuff_GetHeadIcon(struct o_100977a0_0 *self, uintptr_t in_eax)
+uintptr_t XiAtelBuff_GetHeadIcon(struct o_100977a0_0 *self, uintptr_t in_eax)
 {
     uintptr_t eax;
     uint32_t edx;
-    if (self->f_1ff < 8u)
+    if (self->f_1ff_1 < 8u)
     {
-        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_1ff;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_1ff_1;
         goto L_100977e4;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_1ff;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_1ff_1;
     if (((uint8_t)((uint32_t)eax)) > 9u)
     {
         goto L_100977e4;
     }
-    if (self->f_210 == 0u)
+    if (self->f_210_2 == 0u)
     {
-        eax = self->f_13c;
-        edx = self->f_210 != 0u;
+        eax = self->a_0[2].f_4c;
+        edx = self->f_210_2 != 0u;
         eax = (uint32_t)eax >> 2u;
     }
     else
     {
-        eax = self->f_13c;
-        edx = self->f_210 != 0u;
+        eax = self->a_0[2].f_4c;
+        edx = self->f_210_2 != 0u;
         eax = (uint32_t)eax >> 4u;
     }
     return g_1035b624[(int32_t)(edx != 0u)][(int32_t)(((uint32_t)eax) & 3u)];
@@ -34,4 +34,4 @@ L_100977e4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_GetHeadIcon(a0, a1) XiAtelBuff_GetHeadIcon((struct o_100977a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define XiAtelBuff_GetHeadIcon(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_GetHeadIcon((struct o_100977a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

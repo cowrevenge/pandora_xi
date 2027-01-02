@@ -1,25 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ade80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ade80 */
+#define XI_TYPED
 #include "FsTextInput_SetName_101ade80.h"
 
-void FsTextInput_SetName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
+void FsTextInput_SetName(struct o_101ade80_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t param_4, uint32_t param_5)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    int iVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_3));
-      iVar2 = (param_1 + 0xc) - (int)param_4;
-      do {
-        cVar1 = xi_ld8(XI_PTR(unsigned char *, param_4) + (0));
-        xi_st8(XI_PTR(unsigned char *, param_4 + 1u * (uint32_t)(iVar2)), (uint8_t)(cVar1));
-        param_4 = param_4 + 1;
-      } while (cVar1 != '\0');
-      xi_st8(XI_PTR(unsigned char *, param_1) + (260), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (256), (uint32_t)(param_5));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (261), (uint8_t)(1));
-      return;
-/* COW_LIFTED END */
+    uint32_t iVar2;
+    param_1->f_4 = param_2;
+    param_1->f_8 = param_3;
+    iVar2 = (uint32_t)((uintptr_t)(&param_1->p_c) - (int)param_4);
+    do
+    {
+        cVar1 = *((uint8_t *)param_4);
+        ((uint8_t *)param_4)[(int32_t)iVar2] = (uint8_t)cVar1;
+        param_4 = (uintptr_t)(((uint8_t *)param_4) + (1));
+    }
+    while (cVar1 != '\0');
+    param_1->f_104 = (uint8_t)0;
+    param_1->f_100 = param_5;
+    param_1->f_105 = (uint8_t)1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_SetName(a0, a1, a2, a3, a4) FsTextInput_SetName((struct o_101ade80_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4))

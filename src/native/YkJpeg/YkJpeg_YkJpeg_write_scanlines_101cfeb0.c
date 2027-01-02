@@ -1,84 +1,101 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cfeb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cfeb0 */
+#define XI_TYPED
 #include "YkJpeg_YkJpeg_write_scanlines_101cfeb0.h"
 #include "YkJpeg_CutBlock_101cfe20.h"
 
-uint32_t YkJpeg_YkJpeg_write_scanlines(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x14)
+uintptr_t YkJpeg_YkJpeg_write_scanlines(uintptr_t arg4, struct o_101cfeb0_1 *arg6, uintptr_t arg1, uint32_t arg2, uint32_t *arg3, uintptr_t arg_0x14)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_ecx = 0u;
+    uintptr_t reg_ecx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_edx = 0u;
+    uintptr_t reg_edx = 0u;
     uint32_t reg_esi = 0u;
     uint32_t in_ebx = 0u;
     uint32_t in_esi = 0u;
     uint32_t in_edi = 0u;
     uint32_t in_ebp = 0u;
-    uint32_t eax;
-    uint32_t ebp;
+    uintptr_t eax;
+    uintptr_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t loc_18;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-
+    uintptr_t t4;
     t1 = arg_0x14;
     arg_0x14 = t1;
     ecx = 0u;
     edx = t1;
     ebx = 0u;
-    ebp = arg6;
-    esi = arg1 * t1;
+    ebp = (uintptr_t)arg6;
+    esi = (uint32_t)arg1 * (uint32_t)t1;
     edi = arg4;
-L_101cfedc: ;
-    if ((int32_t)edi < 0) goto L_101cff23;
-    if ((int32_t)edx < 0) goto L_101cff23;
-    if ((int32_t)edi >= (int32_t)arg1) goto L_101cff23;
-    if ((int32_t)edx >= (int32_t)arg2) goto L_101cff23;
+L_101cfedc:;
+    if (((int32_t)edi) < 0)
+    {
+        goto L_101cff23;
+    }
+    if (((int32_t)edx) < 0)
+    {
+        goto L_101cff23;
+    }
+    if (((int32_t)edi) >= ((int32_t)arg1))
+    {
+        goto L_101cff23;
+    }
+    if (((int32_t)edx) >= ((int32_t)arg2))
+    {
+        goto L_101cff23;
+    }
     if (!(ebx & 1u))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
+        eax = arg3[(int32_t)((uint32_t)(((int32_t)(((uint32_t)edi + esi) - ((uint32_t)(((int32_t)((uint32_t)edi + esi)) >> 0x1fu)))) >> 1u))];
         loc_18 = ecx;
-        reg_eax = eax;
-        { pnx_callee_eax = reg_eax; t3 = (YkJpeg_CutBlock(eax, ebp, 0u, loc_18, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), pnx_callee_eax); }
+        reg_eax = (uint32_t)eax;
+        {
+            pnx_callee_eax = reg_eax;
+            t3 = (YkJpeg_CutBlock((uint32_t)eax, (struct o_100013c0_t3 *)((uint32_t *)ebp), 0, loc_18, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+        }
         eax = t3;
-        ecx = eax;
+        ecx = (uint32_t)eax;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
+        eax = arg3[(int32_t)((uint32_t)(((int32_t)(((uint32_t)edi + esi) - ((uint32_t)(((int32_t)((uint32_t)edi + esi)) >> 0x1fu)))) >> 1u))];
         loc_18 = ecx;
-        reg_eax = eax;
-        { pnx_callee_eax = reg_eax; t2 = (YkJpeg_CutBlock(eax, 0u, ebp, loc_18, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), pnx_callee_eax); }
+        reg_eax = (uint32_t)eax;
+        {
+            pnx_callee_eax = reg_eax;
+            t2 = (YkJpeg_CutBlock((uint32_t)eax, 0, (struct o_100013c0_t3 *)((uint32_t *)ebp), loc_18, reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx), (uint32_t)pnx_callee_eax);
+        }
         eax = t2;
-        ecx = eax;
+        ecx = (uint32_t)eax;
     }
-L_101cff26: ;
-    if ((int32_t)(edi + 1u) < (int32_t)(arg4 + 0x10u))
+L_101cff26:;
+    if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)((uint32_t)arg4 + 0x10u)))
     {
-        eax = arg4 + 0x10u;
-        edi = edi + 1u;
+        eax = (uint32_t)arg4 + 0x10u;
+        edi = (uint32_t)edi + 1u;
     }
     else
     {
-        t4 = arg_0x14 + 1u;
+        t4 = (uint32_t)arg_0x14 + 1u;
         arg_0x14 = t4;
         eax = arg1;
-        esi = arg1 + esi;
+        esi = (uint32_t)arg1 + esi;
         edi = arg4;
     }
-    if ((int32_t)(ebx + 1u) < 256)
+    if (((int32_t)(ebx + 1u)) < 256)
     {
         ebx = ebx + 1u;
-        ebp = ebp + 4u;
+        ebp = (uintptr_t)(((uint32_t *)ebp) + (1));
         goto L_101cfed8;
     }
     reg_ebx = in_ebx;
@@ -86,11 +103,14 @@ L_101cff26: ;
     reg_edi = in_edi;
     reg_ebp = in_ebp;
     return eax;
-L_101cfed8: ;
+L_101cfed8:;
     edx = arg_0x14;
     goto L_101cfedc;
-L_101cff23: ;
-    xi_st32(XI_PTR(unsigned char *, ebp), (uint32_t)(ecx));
+L_101cff23:;
+    *((uint32_t *)ebp) = ecx;
     goto L_101cff26;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkJpeg_YkJpeg_write_scanlines(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)YkJpeg_YkJpeg_write_scanlines((uintptr_t)(uintptr_t)(a0), (struct o_101cfeb0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uint32_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6)))

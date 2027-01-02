@@ -16,14 +16,14 @@ uintptr_t YkWndParty_OnActive(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, u
     }
     *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
     *out_edx = in_edx;
-    t1 = (XI_AT(-8) party_window_user_data_load_save(0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx));
+    t1 = (XI_AT(-8) party_window_user_data_load_save(0u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
 L_10203bd2:;
     *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
     *out_edx = in_edx;
-    t3 = (XI_AT(-8) party_window_user_data_load_save(1u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx));
+    t3 = (XI_AT(-8) party_window_user_data_load_save(1u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_eax, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;

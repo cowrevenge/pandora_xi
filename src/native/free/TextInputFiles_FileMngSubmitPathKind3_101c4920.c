@@ -1,28 +1,15 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4920 */
 #define XI_TYPED
 #include "TextInputFiles_FileMngSubmitPathKind3_101c4920.h"
-
-/* not converted yet: TextInputFiles_SubmitPathKind3 */
-#ifdef XI_JUDGE32
 #include "TextInputFiles_SubmitPathKind3_101c0440.h"
-#ifdef XI_STACK
-#define TextInputFiles_SubmitPathKind3(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18) ((uintptr_t)(uint32_t)(TextInputFiles_SubmitPathKind3)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define TextInputFiles_SubmitPathKind3(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18) ((uintptr_t)(uint32_t)(TextInputFiles_SubmitPathKind3)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t TextInputFiles_SubmitPathKind3(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TextInputFiles_SubmitPathKind3(sp, ...) (TextInputFiles_SubmitPathKind3)(__VA_ARGS__)
-#endif
+
 void TextInputFiles_FileMngSubmitPathKind3(uintptr_t in_eax, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    ((uint32_t)TextInputFiles_SubmitPathKind3(0, (uintptr_t)((struct o_101c2d90_3 *)(*out_ecx)), (*out_edx), in_eax, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_edx));
+    (XI_AT(0) TextInputFiles_SubmitPathKind3((struct o_101bedd0_0 *)((struct o_101bf7f0_1 *)(*out_ecx)), (*out_edx), in_eax, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_edx));
     return;
     return;
 }
-
-#undef TextInputFiles_SubmitPathKind3
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TextInputFiles_FileMngSubmitPathKind3(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a1) TextInputFiles_FileMngSubmitPathKind3((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

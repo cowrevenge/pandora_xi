@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t XiControlActor_IsFirstPersonView(uint32_t arg1, uintptr_t *out_ecx);
+uintptr_t XiControlActor_IsFirstPersonView(uintptr_t arg1, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiControlActor_IsFirstPersonView(a0, a1, a2) (XI_SP(a1) XiControlActor_IsFirstPersonView((a0), (uintptr_t *)(uintptr_t)(a2)))
+#define XiControlActor_IsFirstPersonView(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) XiControlActor_IsFirstPersonView((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))))
 #endif

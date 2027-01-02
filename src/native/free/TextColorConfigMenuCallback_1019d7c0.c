@@ -7,12 +7,12 @@ uintptr_t TextColorConfigMenuCallback(uint32_t param_1, uintptr_t *out_edx, uint
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
-    if (g_10669078 == 0)
+    if ((*((uintptr_t *)&g_10668c78.a_0[0].p_400)) == 0)
     {
         eax = in_eax;
         goto L_1019d874;
     }
-    edx = g_10669078;
+    edx = *((uintptr_t *)&g_10668c78.a_0[0].p_400);
     if ((param_1 - 1u) > 0xcu)
     {
         eax = 0x24u;

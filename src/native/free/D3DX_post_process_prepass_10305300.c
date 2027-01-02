@@ -24,7 +24,7 @@ uintptr_t D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t
     uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
-    struct o_1000be50_v51 *t11;
+    struct o_1000d400_0 *t11;
     uint32_t t12;
     uintptr_t t13;
     uint32_t t2;
@@ -164,8 +164,8 @@ uintptr_t D3DX_post_process_prepass(uint32_t pnx_entry, uintptr_t self, uint32_t
         edx = t7;
     }
 E_1030532f:;
-    t8 = ((struct o_10064360_0 *)esi)->f_10;
-    t9 = (uint32_t)((struct o_10064360_0 *)esi)->f_c;
+    t8 = ((struct o_10305300_v60 *)esi)->f_10;
+    t9 = (uint32_t)((struct o_10305300_v60 *)esi)->f_c;
     arg_0x4 = *((uintptr_t *)edi);
     *out_edx = (uint32_t)edx;
     XI_CALL_AT(-16, (uintptr_t)((struct o_10305300_v64 *)ebx)->f_19c->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 7u, (uintptr_t)((struct o_10305300_v64 *)ebx), (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)t9, (uintptr_t)((uintptr_t *)edi), (uintptr_t)t8);
@@ -181,7 +181,7 @@ E_1030532f:;
     E_1030535a:;
         t11 = ((struct o_10305300_v79 *)ebx)->f_1a4;
         arg_0x4 = (uint32_t)eax - (uint32_t)ecx;
-        t12 = ((uint32_t)ecx * 4u) + (uint32_t)((struct o_102613c0_v66 *)esi)->f_c;
+        t12 = ((uint32_t)ecx * 4u) + (uint32_t)((struct o_10028930_v89 *)esi)->f_c;
         *out_edx = (uintptr_t)t11;
         XI_CALL_AT(-16, (uintptr_t)t11->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 4u, (uintptr_t)((struct o_10305300_v79 *)ebx), (uintptr_t)t12, (uintptr_t)0u, (uintptr_t)((uint32_t)eax - (uint32_t)ecx));
         t13 = (*out_edx);
@@ -198,7 +198,7 @@ E_1030537e:;
         eax = ((struct o_10305300_v97 *)esi)->f_10;
     E_10305385:;
         ((struct o_10305300_v100 *)esi)->f_14 = (uint32_t)((uint32_t)eax + ((struct o_10305300_v100 *)esi)->f_14);
-        ((struct o_10002780_0 *)edi)->f_0 = 0u;
+        *((uintptr_t *)edi) = 0u;
     }
 E_1030538b:;
     *out_ebx = in_ebx;

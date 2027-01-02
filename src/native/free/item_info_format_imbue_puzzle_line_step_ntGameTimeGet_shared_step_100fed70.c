@@ -6,9 +6,9 @@ uintptr_t item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step(uint
 {
     (void)arg1;
     uintptr_t result = (uint32_t)arg2 & 0xFFFFFF00u;
-    if ((arg2 != 0) && (((struct o_100eb1b0_v3 *)arg2)->f_0 == 1u))
+    if ((arg2 != 0) && (((struct o_1000de20_2 *)arg2)->f_0 == 1u))
     {
-        result = (uint32_t)result | ((uint32_t)((struct o_100eb1b0_v3 *)arg2)->f_1);
+        result = (uint32_t)result | ((uint32_t)((struct o_1000de20_2 *)arg2)->f_1);
     }
     return result;
     return 0u;

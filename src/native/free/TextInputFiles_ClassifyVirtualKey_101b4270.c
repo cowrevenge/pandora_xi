@@ -3,18 +3,18 @@
 #include "TextInputFiles_ClassifyVirtualKey_101b4270.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void TextInputFiles_ClassifyVirtualKey(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TextInputFiles_ClassifyVirtualKey(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     char cVar1;
-    if (((0x40 < param_1) && (param_1 < 0x5b)) || ((0x2f < param_1) && (param_1 < 0x3a)))
+    if (((0x40 < (uint32_t)param_1) && ((uint32_t)param_1 < 0x5b)) || ((0x2f < (uint32_t)param_1) && ((uint32_t)param_1 < 0x3a)))
     {
     switchD_101b42a7_caseD_ba:;
         cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
         *out_eax = (uint32_t)(cVar1 == '\0');
         return;
     }
-    switch (param_1)
+    switch ((uint32_t)param_1)
     {
         case 0xba:
             ;
@@ -47,4 +47,4 @@ void TextInputFiles_ClassifyVirtualKey(uint32_t param_1, uintptr_t *out_eax, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_ClassifyVirtualKey(a0, a1, a2, a3) TextInputFiles_ClassifyVirtualKey((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define TextInputFiles_ClassifyVirtualKey(a0, a1, a2, a3) TextInputFiles_ClassifyVirtualKey((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

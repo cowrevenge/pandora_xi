@@ -99,17 +99,17 @@ void VCalibrate2_es_anmo_inner_step_b(struct o_1017a710_0 *arg1, double *pnx_st,
         t31 = *(uint32_t *)&edi->f_5c;
         t32 = *(uint32_t *)&edi->f_54;
         t33 = *(uint32_t *)&edi->f_4c;
-        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_1001e6d0_1 *)(&arg1->p_130), (struct o_10028170_0 *)(&arg1->f_40), xi_as_f32(t33), xi_as_f32(t32), xi_as_f32(t31), pnx_st, pnx_top, pnx_fcw);
+        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_10003890_v392 *)(&arg1->p_130), (struct o_10171440_1 *)(&arg1->f_40), xi_as_f32(t33), xi_as_f32(t32), xi_as_f32(t31), pnx_st, pnx_top, pnx_fcw);
         d34 = xi_fpop(pnx_st, pnx_top);
         t35 = *(uint32_t *)&edi->f_58;
         t36 = *(uint32_t *)&edi->f_54;
         t37 = *(uint32_t *)&edi->f_4c;
-        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_1001e6d0_1 *)(&arg1->p_13c), (struct o_10028170_0 *)(&arg1->f_40), xi_as_f32(t37), xi_as_f32(t36), xi_as_f32(t35), pnx_st, pnx_top, pnx_fcw);
+        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_10003890_v392 *)(&arg1->p_13c), (struct o_10171440_1 *)(&arg1->f_40), xi_as_f32(t37), xi_as_f32(t36), xi_as_f32(t35), pnx_st, pnx_top, pnx_fcw);
         d38 = xi_fpop(pnx_st, pnx_top);
         t39 = *(uint32_t *)&edi->f_58;
         t40 = *(uint32_t *)&edi->f_54;
         t41 = *(uint32_t *)&edi->f_48;
-        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_1001e6d0_1 *)(&arg1->p_148), (struct o_10028170_0 *)(&arg1->f_40), xi_as_f32(t41), xi_as_f32(t40), xi_as_f32(t39), pnx_st, pnx_top, pnx_fcw);
+        VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_10003890_v392 *)(&arg1->p_148), (struct o_10171440_1 *)(&arg1->f_40), xi_as_f32(t41), xi_as_f32(t40), xi_as_f32(t39), pnx_st, pnx_top, pnx_fcw);
         d42 = xi_fpop(pnx_st, pnx_top);
     }
     return;

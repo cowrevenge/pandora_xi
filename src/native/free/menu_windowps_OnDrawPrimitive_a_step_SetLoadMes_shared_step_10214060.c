@@ -4,9 +4,9 @@
 
 void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step(struct o_10214060_0 *param_1)
 {
-    struct o_10049570_v162 *eax;
+    struct o_10214060_v4 *eax;
     uint32_t edx;
-    struct o_10049570_v162 **esi;
+    struct o_10214060_v4 **esi;
     uint32_t t1;
     param_1->f_17a = (uint16_t)0u;
     edx = 0u;

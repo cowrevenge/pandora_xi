@@ -25,7 +25,7 @@ void XiModelActor_SetModel(struct o_100c4290_0 *param_1, struct o_10047ce0_v394 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = in_ebx;
+    uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_edi = in_edi;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
@@ -33,7 +33,7 @@ void XiModelActor_SetModel(struct o_100c4290_0 *param_1, struct o_10047ce0_v394 
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -63,10 +63,10 @@ void XiModelActor_SetModel(struct o_100c4290_0 *param_1, struct o_10047ce0_v394 
             else
             {
                 eax = ((struct o_10047ce0_v394 *)eax)->f_24 & 0x7fu;
-                *out_eax = (uint32_t)eax;
+                *out_eax = eax;
                 {
-                    pnx_callee_eax = (uint32_t)(*out_eax);
-                    t3 = ((uint32_t)CXiActor_SpawnResourceGenerators(-16, 0x0u, (uintptr_t)param_1, (uintptr_t)param_2, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), in_fswx, reg_ebp, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    pnx_callee_eax = (*out_eax);
+                    t3 = CXiActor_SpawnResourceGenerators(-16, 0x0u, (uintptr_t)param_1, (uintptr_t)param_2, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), in_fswx, reg_ebp, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
                 }
                 t4 = (*out_edx);
                 eax = t3;

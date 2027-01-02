@@ -2,32 +2,40 @@
 #define XI_TYPED
 #include "dptoul_inner_step_100fca60.h"
 
-void dptoul_inner_step(struct o_10038e10_v580 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
+void dptoul_inner_step(struct o_10004a80_1 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_2;
-    *out_ecx = (uintptr_t)param_1;
-    int iVar1;
-    if (param_2 < 10000)
+    int64_t q1;
+    int64_t q4;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t5;
+    uint32_t t6;
+    if (param_2 < 0x2710u)
     {
-        iVar1 = param_1->f_8 + (((uint32_t)(param_3 * 4)) / 1000);
-        param_1->f_8 = iVar1;
-        if (100 < iVar1)
-        {
-            param_1->f_8 = 100;
-        }
+        goto L_100fca92;
     }
-    else
+    q1 = (uint64_t)cow_mulu((uint32_t)(uintptr_t)(&g_10624dd3), param_3 * 2u);
+    t2 = param_1->f_8 - (cow_qhi(q1) >> 6u);
+    t3 = param_1->f_8;
+    param_1->f_8 = t2;
+    if (((int32_t)(t3 - (cow_qhi(q1) >> 6u))) >= 0)
     {
-        iVar1 = param_1->f_8 - (((uint32_t)(param_3 * 2)) / 1000);
-        param_1->f_8 = iVar1;
-        if (iVar1 < 0)
-        {
-            param_1->f_8 = 0;
-            return;
-        }
+        goto L_100fcab7;
     }
+    param_1->f_8 = 0u;
+    return;
+L_100fca92:;
+    q4 = (uint64_t)cow_mulu((uint32_t)(uintptr_t)(&g_10624dd3), param_3 * 4u);
+    t5 = (cow_qhi(q4) >> 6u) + param_1->f_8;
+    t6 = param_1->f_8;
+    param_1->f_8 = t5;
+    if (((int32_t)((cow_qhi(q4) >> 6u) + t6)) > 100)
+    {
+        param_1->f_8 = 0x64u;
+    }
+L_100fcab7:;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define dptoul_inner_step(a0, a1, a2, a3, a4) dptoul_inner_step((struct o_10038e10_v580 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define dptoul_inner_step(a0, a1, a2, a3, a4) dptoul_inner_step((struct o_10004a80_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -4,11 +4,11 @@
 
 uint32_t FsTextInputDisplay_FsTextInputDisplay_read_members(struct o_101b8620_0 *self)
 {
-    uint32_t val = 0u;
+    uintptr_t val = 0u;
     val = self->f_2c;
-    int32_t sval = (int32_t)val;
-    uint32_t result = val & 0xFFFFFF00u;
-    if ((sval == 6) || ((sval > 11) && (sval <= 13)))
+    uintptr_t sval = (int32_t)val;
+    uint32_t result = (uint32_t)val & 0xFFFFFF00u;
+    if ((sval == 6) || (((uint32_t)sval > 11) && ((uint32_t)sval <= 13)))
     {
         result |= 1u;
     }

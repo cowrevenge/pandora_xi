@@ -38,13 +38,13 @@ uintptr_t CTkInputCtrl_ResetTarget(struct o_10158510_0 *param_1, uintptr_t in_ea
             else
             {
                 eax = ((struct o_10158510_v10 *)eax)->f_70;
-                if (!(((uint32_t)((struct o_10158510_v16 *)eax)->f_130 >> 7u) & 1u))
+                if (!(((uint32_t)((struct o_10158510_v16 *)eax)->a_0[2].f_40 >> 7u) & 1u))
                 {
-                    eax = (uint32_t)((struct o_10158510_v16 *)eax)->f_130 >> 7u;
+                    eax = (uint32_t)((struct o_10158510_v16 *)eax)->a_0[2].f_40 >> 7u;
                 }
                 else
                 {
-                    eax = (uint32_t)((struct o_10158510_v16 *)eax)->f_130 >> 7u;
+                    eax = (uint32_t)((struct o_10158510_v16 *)eax)->a_0[2].f_40 >> 7u;
                     reg_eax = (uint32_t)eax;
                     t4 = XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&g_1036f5d4), (uintptr_t)0u);
                     eax = t4;

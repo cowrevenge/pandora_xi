@@ -1,33 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cea30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cea30 */
+#define XI_TYPED
 #include "FurnitureLocatedInfo_GetGridFurniture_101cea30.h"
 
-void FurnitureLocatedInfo_GetGridFurniture(unsigned char *self, uint32_t arg1)
+uint32_t FurnitureLocatedInfo_GetGridFurniture(struct o_101cea30_0 *self, uintptr_t arg1)
 {
+    uint32_t in_eax = 0u;
     uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu)) < 32)
+    uint32_t t2;
+    if (((int32_t)self->f_6c) >= 32)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu));
-        if ((int32_t)edx <= 0) goto L_101cea53;
+        eax = in_eax;
+    }
+    else
+    {
+        edx = self->f_6c;
+        if (((int32_t)edx) <= 0)
+        {
+            goto L_101cea53;
+        }
         eax = 0u;
-        esi = (uint32_t)(uintptr_t)(self) + 0x70u;
-L_101cea47: ;
-        if (xi_ld32(XI_PTR(unsigned char *, esi)) == arg1) goto L_101cea5e;
-        if ((int32_t)(eax + 1u) < (int32_t)edx)
+        esi = (uintptr_t)(&self->a_70[0]);
+    L_101cea47:;
+        t1 = *((uint32_t *)esi);
+        if (t1 == arg1)
+        {
+            goto L_101cea5e;
+        }
+        if (((int32_t)(eax + 1u)) < ((int32_t)edx))
         {
             eax = eax + 1u;
-            esi = esi + 4u;
+            esi = (uintptr_t)(((uint32_t *)esi) + (1));
             goto L_101cea47;
         }
-L_101cea53: ;
-        xi_st32(XI_PTR(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self) + 0x70u), (uint32_t)(arg1));
-        t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu)) + 1u;
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6cu), (uint32_t)(t1));
+    L_101cea53:;
+        self->a_70[(int32_t)edx] = arg1;
+        t2 = self->f_6c + 1u;
+        self->f_6c = t2;
+        eax = t2;
     }
-L_101cea5e: ;
-    return;
+L_101cea5e:;
+    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FurnitureLocatedInfo_GetGridFurniture(a0, a1) FurnitureLocatedInfo_GetGridFurniture((struct o_101cea30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

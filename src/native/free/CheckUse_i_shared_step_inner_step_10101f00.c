@@ -44,7 +44,7 @@ L_10101f0c:;
         eax = arg1;
         goto L_10102028;
     }
-    t1 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x96u, eax, ecx, edx);
+    t1 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x96u, eax, ecx, edx);
     return t1;
 L_10101f49:;
     if (((uint8_t)arg7) == 0u)
@@ -83,14 +83,14 @@ L_10101fcd:;
     {
         goto L_10101fe2;
     }
-    t9 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x32u, eax, ecx, edx);
+    t9 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x32u, eax, ecx, edx);
     return t9;
 L_10101f7d:;
     if (((uint8_t)arg5) == 0u)
     {
         goto L_10101f96;
     }
-    t5 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
+    t5 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
     return t5;
 L_10101f96:;
     ecx = ((((uint8_t)arg2) - 2u) & 0xffffff00u) | ((uint8_t)arg6);
@@ -101,7 +101,7 @@ L_10102014:;
     }
     else
     {
-        t12 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x78u, eax, ecx, edx);
+        t12 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x78u, eax, ecx, edx);
         eax = t12;
     }
 L_10102028:;
@@ -144,14 +144,14 @@ L_10101fe2:;
     {
         goto L_10102028;
     }
-    t10 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x5au, eax, ecx, edx);
+    t10 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)eax, 0x5au, eax, ecx, edx);
     return t10;
 L_10101ff7:;
     if (((uint8_t)arg5) == 0u)
     {
         goto L_10102010;
     }
-    t11 = CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
+    t11 = (uint32_t)CheckUse_i_shared_step_inner_step_inner_step((uint16_t)arg1, 0x5au, eax, ecx, edx);
     return t11;
 L_10102010:;
     ecx = ((((uint8_t)arg2) - 1u) & 0xffffff00u) | ((uint8_t)arg7);

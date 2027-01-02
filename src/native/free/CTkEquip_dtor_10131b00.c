@@ -33,7 +33,7 @@ void CTkEquip_dtor(struct o_10131b00_0 *self, uint32_t in_edx, uintptr_t *out_ea
     }
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (uint32_t)((uint32_t)(FFwTextLabel_set_base_vtable((struct o_10002780_0 *)(&self->a_34[16])), 0u));
+    t3 = (uint32_t)((uint32_t)(FFwTextLabel_set_base_vtable((uintptr_t *)(&self->a_34[16])), 0u));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     YkWndItemCtrlEquip_dtor((struct o_1012ac00_0 *)self, t3, &pnx_callee_ecx, out_edx);

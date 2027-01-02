@@ -12,7 +12,7 @@ void CMediaType_InitMediaType(struct o_1026a510_0 *self, uintptr_t *out_eax, uin
     ecx = 0x12u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }

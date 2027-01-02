@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "map_do_GetActor_101f7730.h"
 #include "CheckFloorNumber_101811d0.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "Yk_FindEntryIndex_101f7430.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t in_edx, uint32_t in_esi, struct o_10014390_v530 **machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -43,7 +32,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
     struct o_10014390_v530 *t3;
     struct o_100013c0_t3 *t4;
     uintptr_t t5;
-    struct o_100213e0_2 *t6;
+    struct o_10005a40_v7208 *t6;
     uintptr_t t7;
     struct o_100030c0_v5 *t8;
     uintptr_t t9;
@@ -51,7 +40,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -59,7 +48,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f773d;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -67,7 +56,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f7744;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -75,7 +64,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f7754;
         case 4:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -83,7 +72,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f775b;
         case 5:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -91,7 +80,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f77cc;
         case 6:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -106,7 +95,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f77e5;
         case 8:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -114,7 +103,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f77ed;
         case 9:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -122,7 +111,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f77f4;
         case 10:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -130,7 +119,7 @@ uint32_t map_do_GetActor(uint32_t pnx_entry, struct o_1002d9a0_2 *arg1, uint32_t
             goto E_101f7800;
         case 11:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_14.f_0;
@@ -153,7 +142,7 @@ L_101f7744:;
 E_101f7744:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = XiActorHandle_GetActor(-24, (uintptr_t)(&g_1047d600), edx, esi, out_eax, out_edx);
+    t1 = (XI_AT(-24) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), edx, esi, out_eax, out_edx));
     t2 = (*out_edx);
     if (t1 != 0)
     {
@@ -171,23 +160,23 @@ L_101f775b:;
 E_101f775b:;
     *out_eax = (uintptr_t)(*((struct o_10014390_v530 **)esi));
     t3 = *((struct o_10014390_v530 **)esi);
-    t4 = (struct o_100013c0_t3 *)((struct o_100013c0_t3 *)(XI_CALL_AT(-20, (uintptr_t)t3->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi))));
+    t4 = (struct o_100013c0_t3 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)t3 + 444)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi));
     t5 = t4->f_0;
-    t6 = (struct o_100213e0_2 *)((struct o_100213e0_2 *)(XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi))));
+    t6 = (struct o_10005a40_v7208 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi));
     t7 = t6->f_4;
     *out_eax = t7;
-    t8 = (struct o_100030c0_v5 *)((struct o_100030c0_v5 *)(XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi))));
+    t8 = (struct o_100030c0_v5 *)XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi));
     t9 = t8->f_8;
-    *out_eax = XI_CALL_AT(-20, (uintptr_t)(*((struct o_10014390_v530 **)esi))->f_1bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi));
+    *out_eax = XI_CALL_AT(-20, (uintptr_t)(*(uint32_t *)((unsigned char *)(*((struct o_10014390_v530 **)esi)) + 444)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10014390_v530 **)esi));
     *out_eax = t5;
     *out_edx = t7;
     t10 = g_10631f24;
     t11 = ((struct o_10014220_v6 *)g_104dfd98)->f_3c350_4;
     t12 = (XI_AT(-36) CheckFloorNumber((struct o_101811d0_0 *)t10, t5, t7, t9, (uintptr_t)((struct o_10014390_v530 **)esi), out_eax, out_edx));
-    t13 = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+    t13 = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
     t14 = (*out_edx);
     t15 = Yk_FindEntryIndex(t11, t12, 0u, 0u);
-    t16 = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+    t16 = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
     t17 = (*out_edx);
     if (((int32_t)t15) >= 0)
     {
@@ -253,7 +242,6 @@ E_101f7807:;
     return (uint32_t)eax;
 }
 
-#undef XiActorHandle_GetActor
 #undef l_14
 
 /* the judge's shim includes this file and calls it with 32-bit words */

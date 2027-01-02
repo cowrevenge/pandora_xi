@@ -18,8 +18,8 @@ uintptr_t CTkDrawCtrlCursol_LocateCalc(struct o_10119e30_0 *self, struct o_10119
         else
         {
             edx = self->f_14;
-            self->f_20 = (uint16_t)((uint16_t)(arg1->f_2a + ((uint16_t)(((struct o_10119110_v129 *)edx)->f_24 + (*arg1->f_c)->f_6))));
-            self->f_22 = (uint16_t)((uint16_t)(arg1->f_2c + ((uint16_t)(((struct o_10119110_v129 *)edx)->f_22 + (*arg1->f_c)->f_8))));
+            self->f_20 = (uint16_t)((uint16_t)(arg1->f_2a + ((uint16_t)(((struct o_1004e8d0_v12756 *)edx)->f_24 + (*arg1->f_c)->f_6))));
+            self->f_22 = (uint16_t)((uint16_t)(arg1->f_2c + ((uint16_t)(((struct o_1004e8d0_v12756 *)edx)->f_22 + (*arg1->f_c)->f_8))));
         }
     }
     *out_edx = edx;

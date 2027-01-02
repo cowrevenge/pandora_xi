@@ -26,11 +26,11 @@ uintptr_t TargetMenuSubF_get_first_form_by_index(struct o_101561a0_0 *self, uint
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_10004f10_18 *t12;
+    struct o_100e3070_v95 **t12;
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;

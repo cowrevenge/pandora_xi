@@ -35,7 +35,7 @@ void SqshDispList_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
     eax = t1;
     ecx = t2;
     edx = t3;
-    SqshDispList_Init((struct o_102a2040_0 *)eax, (struct o_102725c0_1 *)(*out_eax), out_ecx, out_edx);
+    SqshDispList_Init((struct o_102a2040_0 *)eax, (struct o_1026fbd0_8 *)(*out_eax), out_ecx, out_edx);
     esi = eax;
     reg_esi = in_esi;
     {

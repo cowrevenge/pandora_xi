@@ -19,32 +19,32 @@ void free_atodbl_103238dd(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_8;
-    a_8.f_0_4 = (uint32_t)arg2;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_8.f_0_4 = (uint32_t)arg2;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -55,25 +55,25 @@ void free_atodbl_103238dd(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t 
     uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = in_esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     l_4.f_0 = in_ebp;
     l_14.f_0 = 0u;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0u;
     l_20.f_0 = 0u;
     l_24.f_0 = arg2;
-    l_28.f_0 = (uintptr_t)(&a_8);
+    l_28.f_0 = (uintptr_t)(&arg_at_8);
     l_2c.f_0 = (uintptr_t)(&l_10);
     *out_edx = in_edx;
     {
         l_20.f_0 = 0u;
         l_1c.f_0 = 0u;
         l_18.f_0 = 0u;
-        ((uint32_t)free_strgtold12_103246d8(-48, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(&l_10), (uintptr_t)(&a_8), arg2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_10), (uintptr_t)(&a_8), arg2, 0u, 0u, 0u, 0u));
+        ((uint32_t)free_strgtold12_103246d8(-48, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(&l_10), (uintptr_t)(&arg_at_8), arg2, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_10), (uintptr_t)(&arg_at_8), arg2, 0u, 0u, 0u, 0u));
     }
-    t1 = (uint32_t)(*out_ecx);
-    t2 = (uint32_t)(*out_edx);
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     l_14.f_0 = arg1;
     l_18.f_0 = (uintptr_t)(&l_10);
     {
@@ -86,7 +86,7 @@ void free_atodbl_103238dd(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t 
 }
 
 #undef free_strgtold12_103246d8
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

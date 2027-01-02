@@ -6,11 +6,11 @@ void NameGenReadAllocSuffix(uint32_t param_1, uint32_t param_2, uintptr_t *out_e
 {
     if ((param_1 == 0) && (param_2 != 0))
     {
-        g_10668fdc = 0;
+        *((uintptr_t *)&g_10668c78.a_0[0].p_364) = 0;
         *out_eax = 0x0;
         return;
     }
-    *out_eax = (uintptr_t)(&g_10668f00);
+    *out_eax = (uintptr_t)(((struct o_10668f00 *)&g_10668c78.a_0[0].p_288));
     return;
 }
 

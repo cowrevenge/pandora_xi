@@ -1,22 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10287300 */
 #define XI_TYPED
 #include "sqmdDMBMaterialSave_10287300.h"
+#include "SqMem_HexDump_102755e0.h"
 #include "fn_10313de9_10313de9.h"
+#include "sqmdDMBFloatSave_10287270.h"
 #include "sqmdDMBObjectSlotsSave_102860e0.h"
 #include "sqmdDMBWordSave_10285fb0.h"
 
-/* not converted yet: SqMem_HexDump */
-#ifdef XI_JUDGE32
-#include "SqMem_HexDump_102755e0.h"
-#ifdef XI_STACK
-#define SqMem_HexDump(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (SqMem_HexDump)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#else
-#define SqMem_HexDump(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) (SqMem_HexDump)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#endif
-#else
-extern void SqMem_HexDump(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqMem_HexDump(sp, ...) (SqMem_HexDump)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -28,18 +18,6 @@ extern void SqMem_HexDump(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdDMBFloatSave */
-#ifdef XI_JUDGE32
-#include "sqmdDMBFloatSave_10287270.h"
-#ifdef XI_STACK
-#define sqmdDMBFloatSave(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(sqmdDMBFloatSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define sqmdDMBFloatSave(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(sqmdDMBFloatSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t sqmdDMBFloatSave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdDMBFloatSave(sp, ...) (sqmdDMBFloatSave)(__VA_ARGS__)
 #endif
 /* not converted yet: fn_10314d95 */
 #ifdef XI_JUDGE32
@@ -57,43 +35,43 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -106,7 +84,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uintptr_t t13;
@@ -204,7 +182,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         t8 = ((XI_AT(-20) fn_10313de9(arg2, (*out_ebx), reg_edi, reg_esi, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t9 = (uintptr_t)((void *)(*out_ecx));
-    t10 = (uint32_t)(*out_edx);
+    t10 = (*out_edx);
     *out_ebx = t8;
     {
         l_10.f_0 = arg2;
@@ -221,7 +199,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_10.f_0 = arg2;
         l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
-        t14 = ((uint32_t)sqmdDMBFloatSave(-36, t13, t13, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t13), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t14 = (XI_AT(-36) sqmdDMBFloatSave((void *)t13, t13, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t13), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t15 = ((void *)(*out_ecx));
     t16 = ((struct o_10287300_1 *)arg1)->a_0[6];
@@ -232,7 +210,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_18.f_0 = arg1;
         l_14.f_0 = arg2;
         l_10.f_0 = arg2;
-        ((uint32_t)sqmdDMBFloatSave(-44, (uintptr_t)t15, t16, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t16), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-44) sqmdDMBFloatSave(t15, t16, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t16), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t17 = ((void *)(*out_ecx));
     t18 = (uint32_t)(*out_edx);
@@ -245,7 +223,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_20.f_0 = t13;
         l_1c.f_0 = arg2;
         l_18.f_0 = arg1;
-        t20 = ((uint32_t)sqmdDMBFloatSave(-52, (uintptr_t)t17, t19, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t19), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t20 = (XI_AT(-52) sqmdDMBFloatSave(t17, t19, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t19), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t21 = (uint32_t)(*out_edx);
     t22 = ((struct o_10287300_1 *)arg1)->a_0[8];
@@ -255,7 +233,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_28.f_0 = t16;
         l_24.f_0 = arg2;
         l_20.f_0 = t13;
-        t23 = ((uint32_t)sqmdDMBFloatSave(-60, t22, t22, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t22), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t23 = (XI_AT(-60) sqmdDMBFloatSave((void *)t22, t22, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t22), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t24 = ((void *)(*out_ecx));
     t25 = ((struct o_10287300_1 *)arg1)->a_0[9];
@@ -266,7 +244,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_30.f_0 = t19;
         l_2c.f_0 = arg2;
         l_28.f_0 = t16;
-        ((uint32_t)sqmdDMBFloatSave(-68, (uintptr_t)t24, t25, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t25), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        (XI_AT(-68) sqmdDMBFloatSave(t24, t25, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t25), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t26 = ((void *)(*out_ecx));
     t27 = (uint32_t)(*out_edx);
@@ -279,7 +257,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_38.f_0 = t22;
         l_34.f_0 = arg2;
         l_30.f_0 = t19;
-        t29 = ((uint32_t)sqmdDMBFloatSave(-76, (uintptr_t)t26, t28, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t28), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t29 = (XI_AT(-76) sqmdDMBFloatSave(t26, t28, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t28), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t30 = (uint32_t)(*out_edx);
     t31 = ((struct o_10287300_1 *)arg1)->a_0[11];
@@ -289,12 +267,12 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
         l_40.f_0 = t25;
         l_3c.f_0 = arg2;
         l_38.f_0 = t22;
-        t32 = ((uint32_t)sqmdDMBFloatSave(-84, t31, t31, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t31), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t32 = (XI_AT(-84) sqmdDMBFloatSave((void *)t31, t31, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t31), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t33 = ((void *)(*out_ecx));
     t34 = ((struct o_10287300_1 *)arg1)->a_0[12];
     *out_edx = t34;
-    t35 = ((uint32_t)sqmdDMBFloatSave(-24, (uintptr_t)t33, t34, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t34), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t35 = (XI_AT(-24) sqmdDMBFloatSave(t33, t34, arg2, (*out_ebx), reg_edi, (*out_edx), reg_esi, xi_as_f32((uint32_t)t34), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t36 = ((void *)(*out_ecx));
     t37 = (uint32_t)(*out_edx);
     if (((struct o_10287300_1 *)arg1)->f_34 == 0u)
@@ -363,7 +341,7 @@ uint32_t sqmdDMBMaterialSave(void *self, uintptr_t arg1, uintptr_t arg2, uintptr
     }
     t52 = (*out_ecx);
     t53 = (*out_edx);
-    t54 = (SqMem_HexDump(-44, arg1, 0x38u, (*out_ebx), reg_edi, t53, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+    t54 = ((XI_AT(-44) SqMem_HexDump(arg1, 0x38u, (*out_ebx), reg_edi, t53, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
     *out_ebx = in_ebx;
     return (uint32_t)t54 & 0xffffff00u;
 L_102873ea:;
@@ -371,9 +349,7 @@ L_102873ea:;
     return (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(((uint32_t)eax) | 0xffu));
 }
 
-#undef SqMem_HexDump
 #undef sq_debug_printf
-#undef sqmdDMBFloatSave
 #undef fn_10314d95
 #undef l_10
 #undef l_14

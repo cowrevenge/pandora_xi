@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10222930 */
+#define XI_TYPED
 #include "SortConfirmMenu_forward_indirect_forward_helper_10222930.h"
 #include "KaMenuAbilitySel_clear_list_block_102250c0.h"
 
-void SortConfirmMenu_forward_indirect_forward_helper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SortConfirmMenu_forward_indirect_forward_helper(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t arg_0x4)
 {
-*out_ecx = 0x10666ec0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_102250c0_10222930((uint32_t)(uintptr_t)((*out_ecx)));
-    return;
-      return;
-/* COW_LIFTED END */
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    {
+        *out_ecx = (uintptr_t)(&g_10666ec0);
+        *out_edx = in_edx;
+        return KaMenuAbilitySel_clear_list_block(arg_0x4, out_ecx, out_edx);
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SortConfirmMenu_forward_indirect_forward_helper(a0, a1, a2, a3) SortConfirmMenu_forward_indirect_forward_helper((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3))

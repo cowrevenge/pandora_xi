@@ -4,10 +4,10 @@
 
 void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi)
 {
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg1;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg1;
     uint32_t af;
     uint32_t cf;
     uint32_t ecx;
@@ -20,7 +20,7 @@ void registry_save_pad_config_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t
     l_4.f_0 = in_esi;
     l_8.f_0 = in_edi;
     esi = (uintptr_t)(&g_10455b10);
-    edi = (uintptr_t)(&a_4);
+    edi = (uintptr_t)(&arg_at_4);
     ecx = 4u;
     cf = 0u;
     pf = PARITY(0u);

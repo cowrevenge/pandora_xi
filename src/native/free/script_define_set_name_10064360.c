@@ -41,7 +41,7 @@ uintptr_t script_define_set_name(struct o_10064360_0 *self, uintptr_t arg1, uint
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100642b0_v189 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;

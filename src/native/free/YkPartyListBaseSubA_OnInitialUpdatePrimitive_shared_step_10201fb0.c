@@ -1,28 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10201fb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10201fb0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkPartyListBaseSubA_OnInitialUpdatePrimitive_shared_step_10201fb0.h"
 
-void YkPartyListBaseSubA_OnInitialUpdatePrimitive_shared_step()
+void YkPartyListBaseSubA_OnInitialUpdatePrimitive_shared_step(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    puVar1 = 0x10663b52u;
-      do {
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (0), (uint8_t)(0));
-        puVar1 = puVar1 + 0x7c;
-      } while ((int)puVar1 < 0x1066440a);
-      iVar2 = 0;
-      do {
-        xi_st32(XI_PTR(unsigned char *, 0x10664394u + 4u * (uint32_t)(iVar2)), (uint32_t)(0));
-        xi_st8(XI_PTR(unsigned char *, 0x106643a0u + iVar2), (uint8_t)(0xf));
-        xi_st8(XI_PTR(unsigned char *, 0x106643a0u + iVar2 + 3), (uint8_t)(0));
-        iVar2 = iVar2 + 1;
-      } while (iVar2 < 3);
-      XI_GLOBAL(uint32_t, 0x10664390u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    eax = (uintptr_t)(((struct o_10663b52 *)&g_10663ad8.p_7a));
+L_10201fb7:;
+    ((struct o_10201fb0_v0 *)eax)->f_0 = (uint8_t)0u;
+    if ((uintptr_t)((((struct o_10201fb0_v0 *)eax) + (1))) < (uintptr_t)(&g_1066440a))
+    {
+        eax = (uintptr_t)((((struct o_10201fb0_v0 *)eax) + (1)));
+        goto L_10201fb7;
+    }
+    eax = 0u;
+L_10201fc7:;
+    (&g_10664390.a_4[0])[(int32_t)((uint32_t)eax)] = 0u;
+    *(uint8_t *)(r_10664390 + XI_BY(0x10, 0x20) + ((int32_t)((uint32_t)eax)) * XI_BY(1, 5)) = (uint8_t)0xfu;
+    ((uint8_t *)((unsigned char *)&g_10664390.a_4[3] + 3))[(int32_t)((uint32_t)eax)] = (uint8_t)0u;
+    if (((int32_t)(((uint32_t)eax) + 1u)) < 3)
+    {
+        eax = ((uint32_t)eax) + 1u;
+        goto L_10201fc7;
+    }
+    g_10664390.f_0 = 0u;
+    return;
 }

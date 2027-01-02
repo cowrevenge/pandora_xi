@@ -1,35 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204e50 */
+#define XI_TYPED
 #include "YkWndPartyLeader_ConfirmChange_10204e50.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "gcGroupChangeSet2_10203190.h"
 #include "gcGroupCheckID_100e9800.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void YkWndPartyLeader_ConfirmChange(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartyLeader_ConfirmChange(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x106643a8u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (gcGroupChangeSet2((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = g_106643a8;
+    t2 = ((XI_AT(-64) gcGroupChangeSet2(out_eax, out_ecx, out_edx)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         eax = t2;
         ecx = t3;
@@ -39,32 +37,31 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t3;
     edx = t4;
     esi = t2;
-    if ((XI_GLOBAL(uint32_t, 0x10664400u)) != 0u)
+    if (g_10664400 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10664400u));
+        eax = g_10664400;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10664400u));
+        eax = g_10664400;
         *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = Allocator_Generic(0x100u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        t6 = (*out_ecx);
+        t5 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x100u), out_eax, out_ecx, out_edx));
+        t6 = (uint32_t)(*out_ecx);
         t7 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x10664400u) = (uint32_t)(t5);
-;
+        g_10664400 = t5;
         eax = t5;
         ecx = t6;
         edx = t7;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = pnx_gcall_at(pnx_esp, 0x10153180u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(eax), 0x100u, 0xau, 0x72u, 1u, (uint32_t)(uintptr_t)(esi + 2u));
+    *out_eax = XI_CALL_AT(-4, (uintptr_t)c_10153180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)eax, (uintptr_t)0x100u, (uintptr_t)0xau, (uintptr_t)0x72u, (uintptr_t)1u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)esi + 2u))));
     t8 = (*out_edx);
-    *out_eax = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0u, 0u, 1u, 0u, 0x10204e00u, 0u, (XI_GLOBAL(uint32_t, 0x10664400u)), 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = (XI_AT(-36) menu_holdtime_fn_10210e30((struct o_10210e30_0 *)g_10664520, 0u, 0u, 1u, 0u, (uintptr_t)c_10204e00, 0u, g_10664400, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, out_edx));
     return;
-L_10204eb7: ;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = gcGroupCheckID(0u, 0x10204da0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+L_10204eb7:;
+    *out_eax = gcGroupCheckID(0u, (void *)c_10204da0, edx, out_eax, out_ecx, out_edx);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndPartyLeader_ConfirmChange(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndPartyLeader_ConfirmChange((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

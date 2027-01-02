@@ -1,32 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7170 */
 #define XI_TYPED
 #include "menu_mcresmn_fn_101a7170_101a7170.h"
-#include "XiTextInputManager_textInputManagerOn_101c6870.h"
-
-/* not converted yet: macro_set_default_name_b */
-#ifdef XI_JUDGE32
-#include "macro_set_default_name_b_101a8990.h"
-#ifdef XI_STACK
-#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define macro_set_default_name_b(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(macro_set_default_name_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t macro_set_default_name_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define macro_set_default_name_b(sp, ...) (macro_set_default_name_b)(__VA_ARGS__)
-#endif
-/* not converted yet: XiTextInputContext_getString */
-#ifdef XI_JUDGE32
 #include "XiTextInputContext_getString_101c5e50.h"
-#ifdef XI_STACK
-#define XiTextInputContext_getString(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(XiTextInputContext_getString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define XiTextInputContext_getString(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(XiTextInputContext_getString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t XiTextInputContext_getString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiTextInputContext_getString(sp, ...) (XiTextInputContext_getString)(__VA_ARGS__)
-#endif
+#include "XiTextInputManager_textInputManagerOn_101c6870.h"
+#include "macro_set_default_name_b_101a8990.h"
+
 void menu_mcresmn_fn_101a7170(uint32_t pnx_entry, struct o_101a7170_1 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_101a7170_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -111,14 +89,14 @@ E_101a7170:;
             ecx = (uintptr_t)self->f_1c;
         E_101a7182:;
             *out_edx = in_edx;
-            t1 = XiTextInputContext_getString(-12, ecx, 0u, 0u, ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg1), (*out_edx), out_eax, out_edx);
+            t1 = (XI_AT(-12) XiTextInputContext_getString((struct o_101c5e50_0 *)ecx, 0u, 0u, ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg1), (*out_edx), out_eax, out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             t4 = ((uint32_t)t1 & 0xffffff00u) | self->f_20_1;
             t5 = ((uint32_t)t2 & 0xffffff00u) | self->f_24;
             *out_eax = t4;
             *out_edx = t3;
-            t6 = macro_set_default_name_b(-20, (uintptr_t)self->f_14, t5, t4, t1, 0u, 0u, edx, 0u, out_ecx);
+            t6 = (XI_AT(-20) macro_set_default_name_b((struct o_1001af60_v5 *)self->f_14, t5, t4, (struct o_100dde40_v19 *)t1, 0u, 0u, edx, 0u, out_ecx));
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
@@ -130,9 +108,9 @@ E_101a719a:;
         ecx = (uintptr_t)self->f_1c;
     E_101a71a1:;
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((struct o_100057d0_v234 **)ecx));
-        t8 = *((struct o_100057d0_v234 **)ecx);
-        t9 = XI_CALL_AT(-4, (uintptr_t)t8->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100057d0_v234 **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_1012d4d0_9 *)ecx)->f_0;
+        t8 = ((struct o_1012d4d0_9 *)ecx)->f_0;
+        t9 = XI_CALL_AT(-4, (uintptr_t)t8->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1012d4d0_9 *)ecx), (uintptr_t)1u);
         t10 = (*out_edx);
         self->f_1c = 0;
         eax = t9;
@@ -152,8 +130,6 @@ E_101a71ce:;
     return;
 }
 
-#undef macro_set_default_name_b
-#undef XiTextInputContext_getString
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

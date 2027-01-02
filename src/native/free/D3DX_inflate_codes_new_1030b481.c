@@ -39,7 +39,7 @@ void D3DX_inflate_codes_new(uint32_t pnx_entry, void *self, uintptr_t arg4, stru
     t1 = arg5->f_28;
     *out_eax = (uintptr_t)arg5;
     *out_edx = in_edx;
-    t2 = (struct o_103085d2_v1782 *)((struct o_103085d2_v1782 *)(XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu)));
+    t2 = (struct o_103085d2_v1782 *)XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0)

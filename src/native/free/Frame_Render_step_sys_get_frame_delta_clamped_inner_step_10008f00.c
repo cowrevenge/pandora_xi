@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Frame_Render_step_sys_get_frame_delta_clamped_inner_step_10008f00.h"
 
-uintptr_t Frame_Render_step_sys_get_frame_delta_clamped_inner_step(uint32_t pnx_entry, uint32_t arg1, uintptr_t *out_eax)
+uintptr_t Frame_Render_step_sys_get_frame_delta_clamped_inner_step(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *out_eax)
 {
     XI_ENTER
     uintptr_t eax;
@@ -10,13 +10,13 @@ uintptr_t Frame_Render_step_sys_get_frame_delta_clamped_inner_step(uint32_t pnx_
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             goto E_10008f09;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             goto E_10008f12;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             goto E_10008f1f;
         default:
             break;
@@ -43,4 +43,4 @@ E_10008f1f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Frame_Render_step_sys_get_frame_delta_clamped_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) Frame_Render_step_sys_get_frame_delta_clamped_inner_step(((a0) == 0x10008f09u ? 1u : (a0) == 0x10008f12u ? 2u : (a0) == 0x10008f1fu ? 3u : 0u), (a1), (uintptr_t *)(uintptr_t)(a3))))
+#define Frame_Render_step_sys_get_frame_delta_clamped_inner_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) Frame_Render_step_sys_get_frame_delta_clamped_inner_step(((a0) == 0x10008f09u ? 1u : (a0) == 0x10008f12u ? 2u : (a0) == 0x10008f1fu ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

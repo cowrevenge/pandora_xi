@@ -10,8 +10,8 @@ uint32_t XiFileManager_forward_indirect(struct o_101c4710_0 *self, struct x_menu
     (void)arg1;
     (void)arg2;
     (void)arg3;
-    struct o_101bedd0_0 *new_ecx = self->f_4;
-    return (XI_AT(-16) XiFileImpl_XiFileImpl_request_install_path_read(new_ecx, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    struct o_101bf7f0_1 *new_ecx = self->f_4;
+    return (XI_AT(-16) XiFileImpl_XiFileImpl_request_install_path_read((struct o_101bedd0_0 *)new_ecx, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

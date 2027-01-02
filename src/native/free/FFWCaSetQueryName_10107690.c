@@ -1,31 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10107690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10107690 */
+#define XI_TYPED
 #include "FFWCaSetQueryName_10107690.h"
 
-void FFWCaSetQueryName(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void FFWCaSetQueryName(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    uint32_t puVar2;
-    int iVar3;
-    if ((xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) & 1) != 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      puVar2 = param_1 + 4u * (uint32_t)(3);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) | 1));
-      iVar3 = 0xf;
-      xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)('\0'));
-      param_2 = param_2 - (int)puVar2;
-      do {
-        cVar1 = (int8_t)xi_ld8(XI_PTR(unsigned char *, param_2 + (int)puVar2));
-        iVar3 = iVar3 + -1;
-        if ((cVar1 == '\0') || (cVar1 < '\0')) break;
-        xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)(cVar1));
-        puVar2 = (uint32_t)((int)puVar2 + 1);
-      } while (0 < iVar3);
-      xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)('\0'));
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t edx;
+    uint32_t sf;
+    if ((uint32_t)((struct o_10107690_0 *)param_1)->f_0 & 1u)
+    {
+        goto L_101076d1;
+    }
+    ecx = ((struct o_10107690_0 *)param_1)->f_0;
+    ((struct o_10107690_0 *)param_1)->f_0 = (uint32_t)((uint32_t)ecx | 1u);
+    ((struct o_10107690_0 *)param_1)->a_c[0] = (uint8_t)0u;
+    eax = param_1 + 0xcu;
+    ecx = (uint32_t)ecx | 1u;
+    edx = 0xfu;
+L_101076b6:;
+    if ((*(uint8_t *)(param_2 + (uintptr_t)((uint8_t *)eax) - param_1 - 12)) == 0u)
+    {
+        goto L_101076c7;
+    }
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | (*(uint8_t *)(param_2 + (uintptr_t)((uint8_t *)eax) - param_1 - 12));
+    edx = edx - 1u;
+    sf = ((int8_t)(*(uint8_t *)(param_2 + (uintptr_t)((uint8_t *)eax) - param_1 - 12))) < 0;
+    if (sf)
+    {
+        goto L_101076c7;
+    }
+    *((uint8_t *)eax) = (uint8_t)((uint8_t)((uint32_t)ecx));
+    if (((int32_t)edx) > 0)
+    {
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        goto L_101076b6;
+    }
+    eax = (uintptr_t)(((uint8_t *)eax) + (1));
+L_101076c7:;
+    ((struct o_10105640_v110 *)eax)->f_0_1 = (uint8_t)0u;
+    {
+        *out_eax = 1u;
+        return;
+    }
+L_101076d1:;
+    {
+        *out_eax = 0u;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaSetQueryName(a0, a1, a2) FFWCaSetQueryName((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

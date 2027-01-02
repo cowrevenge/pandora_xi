@@ -59,7 +59,7 @@ L_102076f1:;
     self->f_1c = (uint8_t)0u;
     goto L_10207691;
 L_102076f7:;
-    (XI_AT(-8) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0x57u, 0x57u >> 8, 0x57u >> 16, &pnx_callee_eax, out_edx));
+    (XI_AT(-8) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0x57u, 0x57u >> 8, 0x57u >> 16, &pnx_callee_eax, out_edx));
     return reg_eax;
 }
 

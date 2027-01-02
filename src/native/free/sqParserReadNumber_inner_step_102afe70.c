@@ -1,8 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102afe70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "sqParserReadNumber_inner_step_102afe70.h"
 
-uint32_t sqParserReadNumber_inner_step(uint8_t *arg1, uint32_t in_df)
+uint32_t sqParserReadNumber_inner_step(struct o_102afe70_0 *arg1, uint32_t in_df)
 {
     uint32_t af;
     uint32_t cf;
@@ -27,7 +28,7 @@ uint32_t sqParserReadNumber_inner_step(uint8_t *arg1, uint32_t in_df)
     {
         {
             uint8_t a = (uint8_t)eax;
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_102afe70_v3 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -43,13 +44,13 @@ uint32_t sqParserReadNumber_inner_step(uint8_t *arg1, uint32_t in_df)
             break;
         }
     }
-    if (((uint32_t)((int8_t)arg1[0])) == 0x2du)
+    if (((uint32_t)((int8_t)arg1->f_0_1)) == 0x2du)
     {
-        eax = ((uint32_t)((int8_t)arg1[0])) - 0x2du;
+        eax = ((uint32_t)((int8_t)arg1->f_0_1)) - 0x2du;
         ecx = (~ecx) - 1u;
         goto L_102afeb0;
     }
-    eax = ((uint32_t)((int8_t)arg1[0])) - 0x2du;
+    eax = ((uint32_t)((int8_t)arg1->f_0_1)) - 0x2du;
     ecx = (~ecx) - 1u;
     if (eax == 1u)
     {
@@ -72,7 +73,7 @@ L_102afe97:;
     }
     eax = 1u;
 L_102afea0:;
-    if (arg1[(int32_t)eax] != 0x30u)
+    if ((*(uint8_t *)((unsigned char *)arg1 + ((int32_t)eax) * XI_BY(1, 5))) != 0x30u)
     {
         goto L_102afe92;
     }
@@ -90,12 +91,12 @@ L_102afeb0:;
     }
     edx = 1u;
 L_102afeb9:;
-    if (arg1[(int32_t)edx] == 0x30u)
+    if ((*(uint8_t *)((unsigned char *)arg1 + ((int32_t)edx) * XI_BY(1, 5))) == 0x30u)
     {
-        eax = (eax & 0xffffff00u) | arg1[(int32_t)edx];
+        eax = (eax & 0xffffff00u) | (*(uint8_t *)((unsigned char *)arg1 + ((int32_t)edx) * XI_BY(1, 5)));
         goto L_102afec4;
     }
-    eax = (eax & 0xffffff00u) | arg1[(int32_t)edx];
+    eax = (eax & 0xffffff00u) | (*(uint8_t *)((unsigned char *)arg1 + ((int32_t)edx) * XI_BY(1, 5)));
     if (((uint8_t)eax) != 0x2eu)
     {
         goto L_102afe92;
@@ -112,4 +113,4 @@ L_102afec9:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqParserReadNumber_inner_step(a0, a1) sqParserReadNumber_inner_step((uint8_t *)(uintptr_t)(a0), (a1))
+#define sqParserReadNumber_inner_step(a0, a1) sqParserReadNumber_inner_step((struct o_102afe70_0 *)(uintptr_t)(a0), (a1))

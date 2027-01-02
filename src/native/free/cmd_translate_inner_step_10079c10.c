@@ -1,22 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10079c10 */
 #define XI_TYPED
 #include "cmd_translate_inner_step_10079c10.h"
-
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
+
 uintptr_t cmd_translate_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -68,7 +56,7 @@ uintptr_t cmd_translate_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_
         *out_eax = (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(((uint32_t)eax) | 1u));
         *out_ecx = self;
         *out_edx = in_edx;
-        t1 = StringPageDestroyAll(-12, (*out_ecx), 0x5eu, (*out_edx), 0xcu, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
+        t1 = StringPageDestroyAll((void *)(*out_ecx), 0x5eu, (*out_edx), 0xcu, 0x5eu, &pnx_callee_eax, out_ecx, out_edx);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = *((uint8_t *)t1);
@@ -76,21 +64,21 @@ uintptr_t cmd_translate_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_
         *out_eax = ((uint32_t)t1 & 0xffffff00u) | t4;
         *out_ecx = t2;
         *out_edx = t3;
-        t5 = ((uint8_t *)StringPageDestroyAll(-20, (*out_ecx), 0x5eu, (*out_edx), 0xcu, 0x5eu, &pnx_callee_eax, out_ecx, out_edx));
+        t5 = ((uint8_t *)StringPageDestroyAll((void *)(*out_ecx), 0x5eu, (*out_edx), 0xcu, 0x5eu, &pnx_callee_eax, out_ecx, out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         t8 = *t5;
         g_1047d4a9 = (uint8_t)((uint8_t)(t8 + 0x20u));
         *out_ecx = ((uint32_t)t6 & 0xffffff00u) | ((uint8_t)(t8 + 0x20u));
         *out_edx = t7;
-        t9 = ((uint8_t *)StringPageDestroyAll(-28, (*out_ecx), 0x5fu, (*out_edx), 0xcu, 0x5fu, &pnx_callee_eax, out_ecx, out_edx));
+        t9 = ((uint8_t *)StringPageDestroyAll((void *)(*out_ecx), 0x5fu, (*out_edx), 0xcu, 0x5fu, &pnx_callee_eax, out_ecx, out_edx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         t12 = *t9;
         g_1047d4aa = (uint8_t)((uint8_t)t12);
         *out_ecx = t10;
         *out_edx = ((uint32_t)t11 & 0xffffff00u) | t12;
-        t13 = StringPageDestroyAll(-36, (*out_ecx), 0x5fu, (*out_edx), 0xcu, 0x5fu, &pnx_callee_eax, out_ecx, out_edx);
+        t13 = StringPageDestroyAll((void *)(*out_ecx), 0x5fu, (*out_edx), 0xcu, 0x5fu, &pnx_callee_eax, out_ecx, out_edx);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         t16 = *((uint8_t *)t13);
@@ -98,21 +86,21 @@ uintptr_t cmd_translate_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_
         *out_eax = ((uint32_t)t13 & 0xffffff00u) | ((uint8_t)(t16 + 0x20u));
         *out_ecx = t14;
         *out_edx = t15;
-        t17 = ((uint8_t *)StringPageDestroyAll(-44, (*out_ecx), 0x60u, (*out_edx), 0xcu, 0x60u, &pnx_callee_eax, out_ecx, out_edx));
+        t17 = ((uint8_t *)StringPageDestroyAll((void *)(*out_ecx), 0x60u, (*out_edx), 0xcu, 0x60u, &pnx_callee_eax, out_ecx, out_edx));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         t20 = *t17;
         g_1047d4ac = (uint8_t)((uint8_t)t20);
         *out_ecx = ((uint32_t)t18 & 0xffffff00u) | t20;
         *out_edx = t19;
-        t21 = ((uint8_t *)StringPageDestroyAll(-52, (uintptr_t)((void *)(*out_ecx)), 0x60u, (*out_edx), 0xcu, 0x60u, &pnx_callee_eax, out_ecx, out_edx));
+        t21 = ((uint8_t *)StringPageDestroyAll(((void *)(*out_ecx)), 0x60u, (*out_edx), 0xcu, 0x60u, &pnx_callee_eax, out_ecx, out_edx));
         t22 = ((void *)(*out_ecx));
         t23 = (*out_edx);
         t24 = *t21;
         g_1047d4ad = (uint8_t)((uint8_t)(t24 + 0x20u));
         *out_ecx = (uintptr_t)t22;
         *out_edx = ((uint32_t)t23 & 0xffffff00u) | ((uint8_t)(t24 + 0x20u));
-        t25 = StringPageDestroyAll(-60, (uintptr_t)((void *)(*out_ecx)), 0x61u, (*out_edx), 0xcu, 0x61u, &pnx_callee_eax, out_ecx, out_edx);
+        t25 = StringPageDestroyAll(((void *)(*out_ecx)), 0x61u, (*out_edx), 0xcu, 0x61u, &pnx_callee_eax, out_ecx, out_edx);
         t26 = ((void *)(*out_ecx));
         t27 = (*out_edx);
         t28 = *((uint8_t *)t25);
@@ -120,7 +108,7 @@ uintptr_t cmd_translate_inner_step(uintptr_t self, uintptr_t arg1, uintptr_t in_
         *out_eax = ((uint32_t)t25 & 0xffffff00u) | t28;
         *out_ecx = (uintptr_t)t26;
         *out_edx = t27;
-        t29 = StringPageDestroyAll(-68, (uintptr_t)((void *)(*out_ecx)), 0x61u, (*out_edx), 0xcu, 0x61u, &pnx_callee_eax, out_ecx, out_edx);
+        t29 = StringPageDestroyAll(((void *)(*out_ecx)), 0x61u, (*out_edx), 0xcu, 0x61u, &pnx_callee_eax, out_ecx, out_edx);
         t30 = (*out_ecx);
         t31 = (*out_edx);
         t32 = *((uint8_t *)t29);
@@ -197,7 +185,5 @@ L_10079d38:;
     return eax;
 }
 
-#undef StringPageDestroyAll
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_translate_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) cmd_translate_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define cmd_translate_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)cmd_translate_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

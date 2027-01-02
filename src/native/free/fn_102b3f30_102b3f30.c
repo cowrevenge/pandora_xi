@@ -38,17 +38,17 @@ uint32_t fn_102b3f30(void *self, struct o_102b3f30_1 *arg1, uintptr_t arg2, uint
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)arg1, 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)arg1, 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     *out_ecx = (uintptr_t)t2;
     *out_edx = t3;
-    t4 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_4), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t4 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_4), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     *out_ecx = (uintptr_t)t5;
     *out_edx = t6;
-    t7 = (XI_AT(-68) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->f_8), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t7 = (XI_AT(-68) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->f_8), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t8 = ((void *)(*out_ecx));
     t9 = (*out_edx);
     if (arg1->f_8 != 1u)
@@ -62,11 +62,11 @@ uint32_t fn_102b3f30(void *self, struct o_102b3f30_1 *arg1, uintptr_t arg2, uint
         edx = t9;
         esi = ((uint32_t)t1 + (uint32_t)t4) + (uint32_t)t7;
         *out_ecx = (uintptr_t)(&arg1->p_c);
-        t10 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_c), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t10 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_c), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t11 = ((void *)(*out_ecx));
         *out_ecx = (uintptr_t)t11;
         *out_edx = (uintptr_t)(&arg1->p_10);
-        t12 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_10), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t12 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_10), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t13 = ((void *)(*out_ecx));
         t14 = (*out_edx);
         ecx = t13;
@@ -75,7 +75,7 @@ uint32_t fn_102b3f30(void *self, struct o_102b3f30_1 *arg1, uintptr_t arg2, uint
     }
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t15 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->f_14), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t15 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->f_14), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t16 = ((void *)(*out_ecx));
     t17 = (*out_edx);
     if (arg1->f_14 != 1u)
@@ -90,11 +90,11 @@ uint32_t fn_102b3f30(void *self, struct o_102b3f30_1 *arg1, uintptr_t arg2, uint
         esi = (uint32_t)esi + (uint32_t)t15;
         *out_ecx = (uintptr_t)ecx;
         *out_edx = edx;
-        t18 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_18), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t18 = (XI_AT(-36) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_18), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t19 = (uintptr_t)((void *)(*out_ecx));
         t20 = (*out_edx);
         *out_edx = t20;
-        t21 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_1c), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_100da750_v752 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t21 = (XI_AT(-52) sqIOWrite(0u, ((void *)(*out_ecx)), arg2, (uintptr_t)(&arg1->p_1c), 4u, 1u, in_df, in_ebp, in_ebx, in_edi, edx, esi, (struct o_1027d6e0_3 *)in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t22 = (*out_edx);
         edx = t22;
         esi = ((uint32_t)esi + (uint32_t)t18) + (uint32_t)t21;

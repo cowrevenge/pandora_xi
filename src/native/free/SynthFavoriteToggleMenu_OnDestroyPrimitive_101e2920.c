@@ -47,7 +47,7 @@ uintptr_t SynthFavoriteToggleMenu_OnDestroyPrimitive(uint32_t in_eax, uintptr_t 
         g_106634c8 = 0u;
         eax = t2;
     }
-    t3 = ((struct o_101faff0_v32 *)g_1057823c)->f_8;
+    t3 = ((struct o_1004e8d0_v14020 *)g_1057823c)->f_8;
     *out_edx = t3;
     t4 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), eax, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t3);
     t5 = (*out_edx);

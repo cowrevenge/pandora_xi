@@ -5,9 +5,9 @@
 uintptr_t CTkMenuCtrlData_logic_small(struct o_10117f10_0 *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1005e0e0_0 **ecx;
+    struct o_10005a40_v6471 **ecx;
     uint32_t t1;
-    struct o_1005e0e0_0 *t2;
+    struct o_10005a40_v6471 *t2;
     uint32_t t3;
     if (self->f_c == 0)
     {

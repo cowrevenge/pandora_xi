@@ -1,21 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10302cbf */
 #define XI_TYPED
 #include "D3DX_process_data_context_main_10302cbf.h"
-
-/* not converted yet: D3DX_set_wraparound_pointers */
-#ifdef XI_JUDGE32
-#include "D3DX_set_wraparound_pointers_10302aed.h"
-#define D3DX_set_wraparound_pointers(a0) (D3DX_set_wraparound_pointers)((uint32_t)(uintptr_t)(a0))
-#else
-extern void D3DX_set_wraparound_pointers(uintptr_t);
-#endif
-/* not converted yet: D3DX_set_bottom_pointers */
-#ifdef XI_JUDGE32
 #include "D3DX_set_bottom_pointers_10302bc1.h"
-#define D3DX_set_bottom_pointers(a0) (D3DX_set_bottom_pointers)((uint32_t)(uintptr_t)(a0))
-#else
-extern void D3DX_set_bottom_pointers(uintptr_t);
-#endif
+#include "D3DX_set_wraparound_pointers_10302aed.h"
+
 uintptr_t D3DX_process_data_context_main(void *self, uint32_t arg4, struct o_10302cbf_2 *arg1, uint32_t *arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -109,7 +97,7 @@ L_10302d45:;
         eax = ((struct o_10302cbf_v19 *)ebx)->a_38[5];
         *out_esi = (uintptr_t)arg1;
         *out_edx = edx;
-        (D3DX_set_bottom_pointers(esi), 0u);
+        (D3DX_set_bottom_pointers((struct o_10302bc1_0 *)esi), 0u);
         t9 = (uint32_t)(*out_edx);
         edx = t9;
     }
@@ -137,7 +125,7 @@ L_10302d6c:;
         {
             *out_edi = (uintptr_t)arg1;
             *out_edx = edx;
-            (D3DX_set_wraparound_pointers(0u), 0u);
+            (D3DX_set_wraparound_pointers(0), 0u);
             t15 = (uint32_t)(*out_edx);
             edx = t15;
         }
@@ -157,9 +145,6 @@ L_10302dc3:;
     *out_edx = edx;
     return eax;
 }
-
-#undef D3DX_set_wraparound_pointers
-#undef D3DX_set_bottom_pointers
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define D3DX_process_data_context_main(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a7) D3DX_process_data_context_main((void *)(uintptr_t)(a0), (a1), (struct o_10302cbf_2 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

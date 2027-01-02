@@ -7,7 +7,7 @@ void forward_to_FsLanguageConfigEngMenu_dtor_stub_b(struct o_1019d770_0 *param_1
 {
     uintptr_t pnx_callee_ecx = 0u;
     param_1->f_0 = (uintptr_t)c_10337140;
-    FsLanguageConfigMenu_dtor((struct o_1000d3d0_0 *)((uint32_t *)(*out_ecx)), in_eax, &pnx_callee_ecx, out_edx);
+    FsLanguageConfigMenu_dtor((struct o_1012ac00_0 *)((struct o_100013c0_t3 *)(*out_ecx)), in_eax, &pnx_callee_ecx, out_edx);
     return;
     return;
 }

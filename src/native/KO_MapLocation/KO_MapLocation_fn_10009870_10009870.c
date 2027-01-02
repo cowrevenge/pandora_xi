@@ -12,40 +12,40 @@ uintptr_t KO_MapLocation_fn_10009870(struct o_10009870_0 *self, uint32_t arg1, u
     struct o_10009870_v5 *t2;
     uintptr_t t3;
     uint32_t t4;
-    struct o_10009870_v5 **t5;
-    if (self->f_909 == 0u)
+    struct o_10009870_v14 *t5;
+    if (self->f_909_1 == 0u)
     {
         goto L_10009888;
     }
-    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_909;
-    if (self->f_90a != 0u)
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_909_1;
+    if (self->f_90a_1 != 0u)
     {
         goto L_1000989c;
     }
 L_10009888:;
-    ((struct o_10002780_0 *)arg2)->f_0 = 0xffffffffu;
+    *((uintptr_t *)arg2) = 0xffffffffu;
 L_10009892:;
     return 1u;
 L_1000989c:;
-    if (((struct o_10002780_0 *)arg2)->f_0 != 0)
+    if ((*((uintptr_t *)arg2)) != 0)
     {
-        eax = ((struct o_10002780_0 *)arg2)->f_0;
+        eax = *((uintptr_t *)arg2);
         goto L_100098d3;
     }
     t1 = (uintptr_t)self->f_c;
     *out_edx = arg1;
-    t2 = *self->f_c;
+    t2 = self->f_c->f_0;
     XI_CALL_AT(-8, (uintptr_t)t2->f_e4, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)arg2);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
-    if (((struct o_10002780_0 *)arg2)->f_0 == 0xffffffffu)
+    if (*((uintptr_t *)arg2) == 0xffffffffu)
     {
         goto L_10009892;
     }
     ecx = t3;
     edx = t4;
     t5 = self->f_c;
-    XI_CALL_AT(-8, (uintptr_t)(*t5)->f_d0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t5);
+    XI_CALL_AT(-8, (uintptr_t)t5->f_0->f_d0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)t5);
     return 1u;
 L_100098d3:;
     if (eax == 0xffffffffu)

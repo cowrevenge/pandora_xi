@@ -1,34 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10163f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10163f30 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CIwPatchSub4_init_10163f30.h"
 
-void CIwPatchSub4_init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CIwPatchSub4_init(struct o_10163f30_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_edx = (*out_ecx);
-*out_esi = 0u;
-*out_ecx = 64u;
-*out_eax = 0u;
-*out_eax = (uint32_t)(0x0u);
-*out_edx = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      puVar2 = (uint32_t)(param_1 + 0x30);
-      for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (304), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (308), (uint32_t)(0x1e));
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uint32_t ecx;
+    uintptr_t edi;
+    param_1->a_0[0].f_14_4 = 0u;
+    edi = (uintptr_t)(&param_1->a_0[0].f_30_4);
+    eax = 0u;
+    ecx = 0x40u;
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = 0u;
+    param_1->a_0[0].f_1c_4 = 0u;
+    param_1->a_0[0].f_20_4 = 0u;
+    param_1->a_0[0].f_24_4 = 0u;
+    param_1->a_0[0].f_2c_4 = 0u;
+    param_1->f_130 = 0u;
+    param_1->f_134 = 0x1eu;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwPatchSub4_init(a0, a1, a2, a3, a4) CIwPatchSub4_init((struct o_10163f30_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

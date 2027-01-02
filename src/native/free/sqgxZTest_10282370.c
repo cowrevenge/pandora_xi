@@ -17,11 +17,11 @@ void sqgxZTest(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintpt
     g_109a2618 = 1u;
     if (((struct o_1024d2e0_v104 *)t1)->f_8e8 == 0)
     {
-        eax = *(&g_10669158.f_2c4);
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
         ecx = ((struct o_1024d2e0_v104 *)t1)->f_8e8;
         goto L_102823b3;
     }
-    eax = *(&g_10669158.f_2c4);
+    eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)eax)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)eax)), (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)7u, (uintptr_t)1u);
     return;
 L_102823b3:;

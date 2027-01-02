@@ -5,7 +5,7 @@
 
 uintptr_t NetCellFont_ClearWords_wrapper_h(struct o_1012bef0_0 *self)
 {
-    (NetCellFont_ClearWords((struct o_10023290_v50 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->p_4)), 0u);
     self->f_e = (uint16_t)0xffffu;
     self->f_8 = 0;
     self->f_14 = 0u;

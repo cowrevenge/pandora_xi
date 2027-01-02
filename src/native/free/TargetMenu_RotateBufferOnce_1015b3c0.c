@@ -1,21 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015b3c0 */
 #define XI_TYPED
 #include "TargetMenu_RotateBufferOnce_1015b3c0.h"
-
-/* not converted yet: TargetMenu_FindRange */
-#ifdef XI_JUDGE32
-#include "TargetMenu_FindRange_10159eb0.h"
-#define TargetMenu_FindRange(a0, a1, a2) ((uintptr_t)(uint32_t)(TargetMenu_FindRange)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t TargetMenu_FindRange(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: PolCallBack */
-#ifdef XI_JUDGE32
 #include "PolCallBack_1015d7f0.h"
-#define PolCallBack(a0, a1, a2, a3) (PolCallBack)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void PolCallBack(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+#include "TargetMenu_FindRange_10159eb0.h"
+
 void TargetMenu_RotateBufferOnce(struct o_1015b3c0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -57,7 +45,7 @@ void TargetMenu_RotateBufferOnce(struct o_1015b3c0_0 *self, uintptr_t in_edx, ui
             edx = t6;
             *out_eax = (uintptr_t)eax;
             *out_edx = edx;
-            t7 = XI_CALL_AT(-4, (uintptr_t)eax->f_10_4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)self);
+            t7 = XI_CALL_AT(-4, (uintptr_t)eax->a_0[0].f_10, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)self);
             t8 = (*out_edx);
             XI_CALL_AT(-4, (uintptr_t)c_1015b410, 0x6u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)t8, 0u);
             t9 = (*out_edx);
@@ -68,9 +56,6 @@ void TargetMenu_RotateBufferOnce(struct o_1015b3c0_0 *self, uintptr_t in_edx, ui
     *out_edx = edx;
     return;
 }
-
-#undef TargetMenu_FindRange
-#undef PolCallBack
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TargetMenu_RotateBufferOnce(a0, a1, a2, a3, a4, a5) (XI_SP(a2) TargetMenu_RotateBufferOnce((struct o_1015b3c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

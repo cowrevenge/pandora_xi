@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b2b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "KzMotionQueList_KzMotionQueList_read_members_1001b2b0.h"
 
@@ -11,14 +12,14 @@ uintptr_t KzMotionQueList_KzMotionQueList_read_members(struct o_1001b2b0_0 *self
     struct o_1001b2b0_v6 *t1;
     uintptr_t t2;
     uint32_t t3;
-    if (self->f_4 == 0)
+    if ((*(struct o_n21833 **)((unsigned char *)self + XI_BY(0x4, 0x8))) == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        esi = (uintptr_t)self->f_4;
+        esi = (uintptr_t)(*(struct o_n21833 **)((unsigned char *)self + XI_BY(0x4, 0x8)));
         edx = in_edx;
     L_1001b2bd:;
         *out_eax = (uintptr_t)((struct o_1001b2b0_v3 *)esi)->f_0;

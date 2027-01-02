@@ -14,20 +14,20 @@ uintptr_t CTkMenuCtrlData_GetWindowLocate(struct o_10118f70_0 *self, uintptr_t i
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6653 l_c;
+    float l_8;
     struct o_100013c0_t3 l_4;
 #endif
     double d10;
@@ -78,7 +78,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocate(struct o_10118f70_0 *self, uintptr_t i
     t9 = (uint32_t)((int16_t)self->f_3c_2);
     arg_0x4 = t9;
     *out_edx = t7;
-    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8.f_0));
+    d10 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8));
     xi_fpush(pnx_st, pnx_top, d10);
     t11 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t12 = (uint32_t)(*out_edx);
@@ -94,7 +94,7 @@ uintptr_t CTkMenuCtrlData_GetWindowLocate(struct o_10118f70_0 *self, uintptr_t i
     t17 = (uint32_t)((int16_t)self->f_3a_2);
     arg_0x4 = t17;
     *out_edx = t17;
-    d18 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8.f_0));
+    d18 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)l_8));
     xi_fpush(pnx_st, pnx_top, d18);
     t19 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t20 = (*out_edx);

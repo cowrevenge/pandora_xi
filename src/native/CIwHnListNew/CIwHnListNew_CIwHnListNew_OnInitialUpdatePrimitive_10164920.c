@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10164920 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CIwHnListNew_CIwHnListNew_OnInitialUpdatePrimitive_10164920.h"
 
-uint32_t CIwHnListNew_CIwHnListNew_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax)
+uint32_t CIwHnListNew_CIwHnListNew_OnInitialUpdatePrimitive(struct o_10164860_0 *param_1, uint32_t in_eax)
 {
-    uint32_t reg_edx = 0u;
-    uint32_t t1;
-
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x5du), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x85u), (uint8_t)(0u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
-    xi_st8(XI_PTR(unsigned char *, t1 + 0x86u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x84u), (uint8_t)(0u));
-    reg_edx = t1;
+    uintptr_t reg_edx = 0u;
+    struct o_10164860_v3 *t1;
+    (*(struct o_10164860_v3 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_5d = (uint8_t)0u;
+    (*(struct o_10164860_v3 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_85 = (uint8_t)0u;
+    t1 = *(struct o_10164860_v3 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10));
+    t1->f_86 = (uint8_t)0u;
+    (*(struct o_10164860_v3 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_84 = (uint8_t)0u;
+    reg_edx = (uintptr_t)t1;
     return in_eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwHnListNew_CIwHnListNew_OnInitialUpdatePrimitive(a0, a1) CIwHnListNew_CIwHnListNew_OnInitialUpdatePrimitive((struct o_10164860_0 *)(uintptr_t)(a0), (a1))

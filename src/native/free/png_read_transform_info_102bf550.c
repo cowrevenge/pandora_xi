@@ -28,7 +28,7 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
             goto L_102bf57d;
         }
         edx = ((uint32_t)in_edx & 0xffffff00u) | arg2->f_19;
-        t1 = ((struct o_102bf550_0 *)arg1)->f_11a_2;
+        t1 = ((struct o_102bf550_0 *)arg1)->f_11a;
         arg2->f_19 = (uint8_t)((uint8_t)((((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u));
         edx = (((((uint32_t)edx) & 0xffffff00u) | (t1 != 0u)) * 4u) + 2u;
     L_102bf593:;
@@ -42,19 +42,19 @@ void png_read_transform_info(uintptr_t arg1, struct o_102bf550_1 *arg2, uint32_t
         arg2->f_16 = (uint16_t)0u;
         esi = arg1 + 0x138u;
         edi = (uintptr_t)(&arg2->p_5a);
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = (uint32_t)((struct o_102beba8_v63 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = (uint32_t)((struct o_102beba8_v63 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+        ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_102beba8_v63 *)esi)->f_0_2;
         esi = (uint32_t)esi + (in_df ? (-2) : 2u);
         edi = (uint32_t)edi + (in_df ? (-2) : 2u);
     }
     if ((((struct o_102bf550_0 *)arg1)->f_71_1 & 0x20u) != 0u)
     {
-        t2 = ((struct o_102bf550_0 *)arg1)->f_15c;
+        t2 = (uint32_t)((struct o_102bf550_0 *)arg1)->f_15c;
         arg2->f_28 = t2;
         t3 = ((struct o_102bf550_0 *)arg1)->f_234;
         arg2->f_fc = t3;
@@ -183,11 +183,11 @@ L_102bf671:;
         }
     }
     ecx->f_1e = (uint8_t)((uint8_t)((uint32_t)eax));
-    t5 = ((((uint8_t)((uint32_t)eax)) * ecx->f_0) + 7u) >> 3u;
+    t5 = ((((uint8_t)((uint32_t)eax)) * (uint32_t)ecx->f_0) + 7u) >> 3u;
     ecx->f_c = t5;
     return;
 L_102bf57d:;
-    if (((struct o_102bf550_0 *)arg1)->f_11a_2 != 0u)
+    if (((struct o_102bf550_0 *)arg1)->f_11a != 0u)
     {
         arg2->f_19 = (uint8_t)((uint8_t)((uint32_t)edx | 4u));
         edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)((uint32_t)edx | 4u));

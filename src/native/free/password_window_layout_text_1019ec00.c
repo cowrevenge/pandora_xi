@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019ec00 */
 #define XI_TYPED
 #include "password_window_layout_text_1019ec00.h"
-
-/* not converted yet: password_window_layout_text_step_isShortcutAssined */
-#ifdef XI_JUDGE32
 #include "password_window_layout_text_step_isShortcutAssined_1019ef60.h"
-#ifdef XI_STACK
-#define password_window_layout_text_step_isShortcutAssined(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(password_window_layout_text_step_isShortcutAssined)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#else
-#define password_window_layout_text_step_isShortcutAssined(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(password_window_layout_text_step_isShortcutAssined)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#endif
-#else
-extern uintptr_t password_window_layout_text_step_isShortcutAssined(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define password_window_layout_text_step_isShortcutAssined(sp, ...) (password_window_layout_text_step_isShortcutAssined)(__VA_ARGS__)
-#endif
+
 void password_window_layout_text(uintptr_t self, uintptr_t in_cf, uint32_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -80,14 +69,14 @@ void password_window_layout_text(uintptr_t self, uintptr_t in_cf, uint32_t in_df
                         goto L_1019ec8c;
                     }
                     *out_edx = in_edx;
-                    ((uint32_t)password_window_layout_text_step_isShortcutAssined(-20, 0x0u, self, 4u, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, reg_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    (XI_AT(-20) password_window_layout_text_step_isShortcutAssined(0u, self, 4u, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, (struct x_menu_conf1 *)reg_ebp, reg_ebx, reg_edi, reg_esi, 1u, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     t5 = (*out_edx);
                     edx = t5;
                     loc_c = 1u;
                 L_1019ecb4:;
                     loc_10 = 3u;
                 L_1019ecb6:;
-                    ((uint32_t)password_window_layout_text_step_isShortcutAssined(-20, 0x0u, self, loc_10, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_ebp, reg_ebx, reg_edi, reg_esi, loc_c, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                    (XI_AT(-20) password_window_layout_text_step_isShortcutAssined(0u, self, loc_10, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_ebx, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, (struct x_menu_conf1 *)reg_ebp, reg_ebx, reg_edi, reg_esi, loc_c, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     t6 = (uint32_t)((struct o_1019ec00_0 *)self)->f_34 * 0xeu;
                     t7 = ((struct o_1019ec00_0 *)self)->f_34;
                     arg_0x8 = t6;
@@ -131,8 +120,6 @@ L_1019eca1:;
     goto L_1019ecb4;
     return;
 }
-
-#undef password_window_layout_text_step_isShortcutAssined
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define password_window_layout_text(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a13) password_window_layout_text((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t)(uintptr_t)(a14), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19)))

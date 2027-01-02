@@ -8,7 +8,7 @@ void static_init_MathVector_ReturnThis_stub_b(uintptr_t *out_eax, uintptr_t *out
 {
     XI_ENTER
     *out_eax = (MathVector_ReturnThis_on_static_object_c((uint32_t)(*out_eax), out_edx), 0u);
-    (XI_AT(0) atexit_with_MathVector_Nop_on_static_object_c((*out_ecx), (uint32_t)(*out_eax), out_edx));
+    (XI_AT(0) atexit_with_MathVector_Nop_on_static_object_c((uint32_t)(*out_ecx), (uint32_t)(*out_eax), out_edx));
     return;
     return;
 }

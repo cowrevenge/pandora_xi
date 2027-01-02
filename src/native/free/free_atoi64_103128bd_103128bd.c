@@ -473,7 +473,7 @@ E_103128c6:;
     if (((int32_t)t1) <= 1)
     {
     E_103128de:;
-        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[*((uint8_t *)edi)].f_0_1 & 8u;
+        eax = ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[*((uint8_t *)edi)].f_0_1 & 8u;
         ecx = g_103d0030;
     }
     else
@@ -504,15 +504,15 @@ E_103128f1:;
     goto L_103128c6;
 L_103128f4:;
 E_103128f4:;
-    if (((struct o_1010c590_v74 *)edi)->f_0 == 0x2du)
+    if (((struct o_10108b50_v680 *)edi)->f_0 == 0x2du)
     {
-        loc_4 = ((struct o_1010c590_v74 *)edi)->f_0;
-        edi = (uintptr_t)(&((struct o_1010c590_v74 *)edi)->p_1);
+        loc_4 = ((struct o_10108b50_v680 *)edi)->f_0;
+        edi = (uintptr_t)(&((struct o_10108b50_v680 *)edi)->p_1);
         goto L_10312906;
     }
-    esi = ((struct o_1010c590_v74 *)edi)->f_0;
-    loc_4 = ((struct o_1010c590_v74 *)edi)->f_0;
-    edi = (uintptr_t)(&((struct o_1010c590_v74 *)edi)->p_1);
+    esi = ((struct o_10108b50_v680 *)edi)->f_0;
+    loc_4 = ((struct o_10108b50_v680 *)edi)->f_0;
+    edi = (uintptr_t)(&((struct o_10108b50_v680 *)edi)->p_1);
 E_10312901:;
     if (esi != 0x2bu)
     {
@@ -520,8 +520,8 @@ E_10312901:;
     }
 L_10312906:;
 E_10312906:;
-    esi = ((struct o_1010c590_v74 *)edi)->f_0;
-    edi = (uintptr_t)(&((struct o_1010c590_v74 *)edi)->p_1);
+    esi = ((struct o_10108b50_v680 *)edi)->f_0;
+    edi = (uintptr_t)(&((struct o_10108b50_v680 *)edi)->p_1);
 L_1031290a:;
 E_1031290a:;
     ebx = 0u;
@@ -532,7 +532,7 @@ E_1031290e:;
     if (((int32_t)t5) <= 1)
     {
     E_10312923:;
-        eax = ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)esi)].f_0_1 & 4u;
+        eax = ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)esi)].f_0_1 & 4u;
     }
     else
     {

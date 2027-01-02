@@ -26,8 +26,8 @@ void D3DX_start_iMCU_row(struct o_10302f25_0 *self)
         eax = (uintptr_t)self->f_184;
         ((struct o_10302f25_v2 *)eax)->f_1c = 1u;
     }
-    ((struct o_1026be32_1 *)eax)->f_14 = 0u;
-    ((struct o_1026be32_1 *)eax)->f_18 = 0u;
+    ((struct o_10302f25_v5 *)eax)->f_14 = 0u;
+    ((struct o_10302f25_v5 *)eax)->f_18 = 0u;
     return;
 }
 

@@ -4,12 +4,12 @@
 
 void getKeyboardDirHMap_shared_step_b(uint32_t param_1, uintptr_t *out_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     if (param_1 > 5u)
     {
         goto L_10121617;
@@ -36,9 +36,9 @@ void getKeyboardDirHMap_shared_step_b(uint32_t param_1, uintptr_t *out_eax)
         return;
     }
 L_10121544:;
-    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238;
+    eax = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238;
 L_10121603:;
-    if ((eax & 0x2000u) == 0u)
+    if (((uint32_t)eax & 0x2000u) == 0u)
     {
         goto L_10121614;
     }
@@ -47,31 +47,31 @@ L_10121603:;
         return;
     }
 L_10121554:;
-    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
+    eax = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
     goto L_10121603;
 L_10121565:;
-    if ((((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u) == 0u)
+    if (((uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u) == 0u)
     {
-        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u;
+        eax = (uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u;
         ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
-        eax = eax & 0xffffff00u;
+        eax = ((uint32_t)eax) & 0xffffff00u;
     }
     else
     {
-        eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u;
+        eax = (uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x2000u;
         ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
-        eax = (eax & 0xffffff00u) | 1u;
+        eax = (((uint32_t)eax) & 0xffffff00u) | 1u;
     }
     t3 = ((struct o_10121530_v5 *)ecx)->f_228;
     ((struct o_10121530_v5 *)ecx)->f_22c = 0u;
-    ((struct o_10121530_v5 *)ecx)->f_228 = (uint32_t)(t3 & 0x2000u);
+    ((struct o_10121530_v5 *)ecx)->f_228 = (uint32_t)((uint32_t)t3 & 0x2000u);
     {
-        *out_eax = eax;
+        *out_eax = (uint32_t)eax;
         return;
     }
 L_1012159f:;
-    t2 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228 & 0x2000u;
-    if (t2 == 0u)
+    t2 = (uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228 & 0x2000u;
+    if (t2 == 0)
     {
         eax = t2;
         ecx = t2;
@@ -81,21 +81,21 @@ L_1012159f:;
     eax = t2;
     ecx = t2;
     edx = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
-    ((struct o_10120d70_v1 *)edx)->f_22c = 0u;
-    ((struct o_10120d70_v1 *)edx)->f_228 = (uint32_t)ecx;
+    ((struct o_10005a40_v6450 *)edx)->f_22c = 0u;
+    ((struct o_10005a40_v6450 *)edx)->f_228 = ecx;
     {
-        *out_eax = (eax & 0xffffff00u) | 1u;
+        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
         return;
     }
 L_101215ca:;
-    ((struct o_10120d70_v1 *)edx)->f_22c = 0u;
-    ((struct o_10120d70_v1 *)edx)->f_228 = (uint32_t)ecx;
+    ((struct o_10005a40_v6450 *)edx)->f_22c = 0u;
+    ((struct o_10005a40_v6450 *)edx)->f_228 = ecx;
     {
-        *out_eax = eax & 0xffffff00u;
+        *out_eax = (uint32_t)eax & 0xffffff00u;
         return;
     }
 L_101215da:;
-    if ((((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220 & 0x2000u) == 0u)
+    if (((uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220 & 0x2000u) == 0u)
     {
         goto L_10121614;
     }
@@ -104,7 +104,7 @@ L_101215da:;
         return;
     }
 L_101215f7:;
-    eax = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_230;
+    eax = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_230;
     goto L_10121603;
 L_10121614:;
     {

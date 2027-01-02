@@ -8,7 +8,7 @@ void FsFileThreadSync_threadSemaWait(uintptr_t *out_eax, uintptr_t *out_ecx, uin
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t iVar1;
-    iVar1 = Event_Wait((struct o_1001b0f0_v31 *)((struct o_100141c0_0 *)(*out_ecx)), 0xffffffff, &pnx_callee_eax, &pnx_callee_edx);
+    iVar1 = Event_Wait((struct o_1001af60_v5 *)((struct o_100141c0_0 *)(*out_ecx)), 0xffffffff, &pnx_callee_eax, &pnx_callee_edx);
     *out_eax = (uint32_t)((((uint32_t)((-1) < (uint32_t)iVar1)) * 2) + (-1));
     return;
 }

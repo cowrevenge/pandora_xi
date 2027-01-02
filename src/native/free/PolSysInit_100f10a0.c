@@ -7,7 +7,7 @@ uintptr_t PolSysInit(void)
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    g_104df774 = (struct o_n18106 *)(&g_109f76a0);
+    g_104df774 = (uintptr_t)(&g_109f76a0);
     edi = (uintptr_t)(&g_109f76a0);
     eax = 0u;
     ecx = 0x2c1u;

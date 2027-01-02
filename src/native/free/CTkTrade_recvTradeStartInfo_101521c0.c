@@ -1,59 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101521c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101521c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkTrade_recvTradeStartInfo_101521c0.h"
-#include "CTkTrade_RequestEnterTradeMode_10151cb0.h"
 #include "menu_holdtime_fn_10210fc0_10210fc0.h"
 
-void CTkTrade_recvTradeStartInfo(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkTrade_recvTradeStartInfo(struct o_101521c0_0 *param_1, uintptr_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-
-    if (param_2 == 0u) goto L_10152236;
-    if (param_2 != xi_ld32(XI_PTR(unsigned char *, param_1 + 0x78u))) goto L_1015220b;
-    ecx = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x78u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x74u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x6cu), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x70u), (uint32_t)(ecx));
-    eax = param_1 + 0x9cu;
-L_101521ec: ;
-    t2 = xi_ld8(XI_PTR(unsigned char *, eax));
-    xi_st8(XI_PTR(unsigned char *, eax - 0x20u), (uint8_t)((uint8_t)t2));
-    if ((uint8_t)t2 != 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (param_2 == 0)
     {
-        eax = eax + 1u;
-        ecx = (ecx & 0xffffff00u) | t2;
+        goto L_10152236;
+    }
+    if (param_2 != *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x78, 0xf0)))
+    {
+        goto L_1015220b;
+    }
+    ecx = *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x78, 0xf0));
+    t1 = *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x74, 0xe8));
+    param_1->a_0[0].f_6c_4 = t1;
+    param_1->a_0[0].f_70_4 = ecx;
+    eax = (uintptr_t)(&param_1->f_9c);
+L_101521ec:;
+    t2 = *((uint8_t *)eax);
+    ((uint8_t *)eax)[-32] = (uint8_t)((uint8_t)t2);
+    if (((uint8_t)t2) != 0u)
+    {
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | t2;
         goto L_101521ec;
     }
-    eax = eax + 1u;
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x9cu), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x74u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x78u), (uint32_t)(0u));
+    eax = (uintptr_t)(((uint8_t *)eax) + (1));
+    param_1->f_9c = (uint8_t)0u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x74, 0xe8)) = 0u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x78, 0xf0)) = 0u;
     *out_ebx = 0u;
-    pnx_gcall_at((pnx_sp0_src - 0x8u), 0x10151cb0u, 0x2u, 0u, param_1, 0u, 0u);
+    XI_CALL_AT(-8, (uintptr_t)c_10151cb0, 0x2u, (uintptr_t)0u, (uintptr_t)param_1, (uintptr_t)0u, 0u);
     *out_ebx = in_ebx;
     reg_esi = in_esi;
     reg_edi = in_edi;
     return;
-L_1015220b: ;
-    if (param_2 == xi_ld32(XI_PTR(unsigned char *, param_1 + 0x70u)))
+L_1015220b:;
+    if (param_2 == param_1->a_0[0].f_70_4)
     {
-        t3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x24u));
-        xi_st32(XI_PTR(unsigned char *, param_1 + 0x74u), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, param_1 + 0x78u), (uint32_t)(0u));
-        xi_st8(XI_PTR(unsigned char *, param_1 + 0x9cu), (uint8_t)(0u));
-        if (t3 == 0u)
+        t3 = param_1->a_0[0].f_24_4;
+        *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x74, 0xe8)) = 0u;
+        *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x78, 0xf0)) = 0u;
+        param_1->f_9c = (uint8_t)0u;
+        if (t3 == 0)
         {
             eax = t3;
             edx = in_edx;
@@ -62,17 +68,20 @@ L_1015220b: ;
         {
             eax = t3;
             *out_eax = eax;
-            t4 = menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), (*out_eax), in_edx, reg_esi, reg_esi, (pnx_sp0_src - 0x10u), 0u, out_edx, &pnx_callee_esi);
+            t4 = (XI_AT(-16) menu_holdtime_fn_10210fc0(0u, (struct o_10210fc0_1 *)g_10664520, (*out_eax), in_edx, reg_esi, (struct o_10210fc0_1 *)reg_esi, 0u, out_edx, &pnx_callee_esi));
             t5 = (*out_edx);
             eax = t4;
             edx = t5;
         }
         *out_ebx = 0u;
-        pnx_gcall_at((pnx_sp0_src - 0x8u), 0x10151cb0u, 0x2u, 0u, param_1, 0u, 0u);
+        XI_CALL_AT(-8, (uintptr_t)c_10151cb0, 0x2u, (uintptr_t)0u, (uintptr_t)param_1, (uintptr_t)0u, 0u);
     }
-L_10152236: ;
+L_10152236:;
     *out_ebx = in_ebx;
     reg_esi = in_esi;
     reg_edi = in_edi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_recvTradeStartInfo(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) CTkTrade_recvTradeStartInfo((struct o_101521c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

@@ -13,8 +13,8 @@ void YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_s
     puVar1 = (uintptr_t)param_1;
     do
     {
-        ((struct o_100572e0_v21 *)puVar1)->f_0 = 0;
-        puVar1 = (uintptr_t)((((struct o_100572e0_v21 *)puVar1) + (1)));
+        ((struct o_100571e0_v35 *)puVar1)->f_0_4 = 0;
+        puVar1 = (uintptr_t)((((struct o_100571e0_v35 *)puVar1) + (1)));
         iVar2 = iVar2 + (-1);
     }
     while (iVar2 != 0);

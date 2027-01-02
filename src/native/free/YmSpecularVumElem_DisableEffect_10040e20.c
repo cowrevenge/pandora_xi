@@ -12,7 +12,7 @@ uintptr_t YmSpecularVumElem_DisableEffect(struct o_10040e20_0 *self, uint32_t in
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_ecx = (uintptr_t)self;
@@ -49,10 +49,10 @@ uintptr_t YmSpecularVumElem_DisableEffect(struct o_10040e20_0 *self, uint32_t in
             *out_edx = in_edx;
             {
                 pnx_callee_eax = reg_eax;
-                ((XI_AT(-20) RegisterWithProcessor(0u, (struct o_10045d40_1 *)self, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, (struct o_10045d40_1 *)reg_ebx, (struct o_10002760_0 *)reg_edi, (struct o_10045d40_12 *)reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+                ((XI_AT(-20) RegisterWithProcessor(0u, (struct o_10045d40_1 *)self, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, (struct o_10045d40_1 *)reg_ebx, reg_edi, reg_esi, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
             }
             t1 = (*out_edx);
-            t2 = esi->f_36 * 3u;
+            t2 = esi->f_36_2 * 3u;
             *out_edx = t1;
             t3 = g_1047cf7c;
             t4 = ((struct o_10027de0_v40 *)g_1047cf7c)->f_0;
@@ -63,7 +63,7 @@ uintptr_t YmSpecularVumElem_DisableEffect(struct o_10040e20_0 *self, uint32_t in
             }
             t6 = (*out_edx);
             *out_edx = t6;
-            t7 = XI_CALL_AT(-16, (uintptr_t)((struct o_1003b980_v6 *)t4)->f_90, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 5u, (uintptr_t)(&g_1047bbc8), (uintptr_t)t5, (uintptr_t)0x24u, (uintptr_t)t2, (uintptr_t)(&self->f_a0));
+            t7 = XI_CALL_AT(-16, (uintptr_t)((struct o_100364e0_v203 *)t4)->f_90, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 5u, (uintptr_t)(&g_1047bbc8), (uintptr_t)t5, (uintptr_t)0x24u, (uintptr_t)t2, (uintptr_t)(&self->a_0[40]));
             t8 = (*out_edx);
             eax = t7;
             edx = t8;

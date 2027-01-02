@@ -5,7 +5,7 @@
 uintptr_t XiSortActorElem_OnDraw(struct o_10084740_0 *self, uintptr_t arg1)
 {
     struct o_10084740_v0 *eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     if (self->f_70 == 0)
     {
         goto L_10084773;
@@ -18,13 +18,13 @@ uintptr_t XiSortActorElem_OnDraw(struct o_10084740_0 *self, uintptr_t arg1)
         goto L_10084767;
     }
     ecx = eax->f_12c;
-    eax->f_12c = (uint32_t)((uint32_t)ecx | 0x40u);
+    eax->f_12c = (uint32_t)(ecx | 0x40u);
     return (uintptr_t)eax;
 L_10084767:;
-    eax->f_12c = (uint32_t)((uint32_t)ecx & 0xffffffbfu);
+    eax->f_12c = (uint32_t)(ecx & 0xffffffbfu);
     return (uintptr_t)eax;
 L_10084773:;
-    g_1047d614 = arg1;
+    *(&g_1047d600.f_14) = arg1;
     return arg1;
 }
 

@@ -7,14 +7,14 @@ uintptr_t CTkMenuWind_CTkMenuWind_send_trade_reply(uintptr_t in_eax, uint32_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg_0x4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg_0x4;
 #endif
     uintptr_t reg_eax = in_eax;
     uint32_t eax;
@@ -31,15 +31,14 @@ uintptr_t CTkMenuWind_CTkMenuWind_send_trade_reply(uintptr_t in_eax, uint32_t ar
     arg_0x4 = (arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
     arg_0x4 = (arg_0x4 & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
     l_4.f_0 = 1u;
-    l_8.f_0 = (uintptr_t)(&a_4);
+    l_8.f_0 = (uintptr_t)(&arg_at_4);
     t1 = g_1057876c;
     arg_0x4 = (arg_0x4 & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
-    a_4.f_0_4 = arg_0x4;
-    CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t1, (uint32_t *)(&a_4), 1u);
+    CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t1, (uint32_t *)(&arg_at_4), 1u);
     return reg_eax;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_4
 #undef l_8
 

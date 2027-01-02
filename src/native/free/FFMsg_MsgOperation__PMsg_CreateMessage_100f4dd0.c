@@ -1,29 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f4dd0 */
 #define XI_TYPED
 #include "FFMsg_MsgOperation__PMsg_CreateMessage_100f4dd0.h"
+#include "FFMsg_MsgOperation__PMsg_CreateMessage_shared_step_100f4eb0.h"
 #include "NT_SYS_getChrName_100db6d0.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "sqPlayOnlineGetCurrentContentsClass_1031012b.h"
 #include "sqPlayOnlineMessageCreateHeader_10310388.h"
 
-/* not converted yet: NetCellFont_CopyBounded */
-#ifdef XI_JUDGE32
-#include "NetCellFont_CopyBounded_100f3010.h"
-#define NetCellFont_CopyBounded(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(NetCellFont_CopyBounded)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t NetCellFont_CopyBounded(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
-/* not converted yet: FFMsg_MsgOperation__PMsg_CreateMessage_shared_step */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation__PMsg_CreateMessage_shared_step_100f4eb0.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation__PMsg_CreateMessage_shared_step(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation__PMsg_CreateMessage_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5)))
-#else
-#define FFMsg_MsgOperation__PMsg_CreateMessage_shared_step(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation__PMsg_CreateMessage_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t FFMsg_MsgOperation__PMsg_CreateMessage_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define FFMsg_MsgOperation__PMsg_CreateMessage_shared_step(sp, ...) (FFMsg_MsgOperation__PMsg_CreateMessage_shared_step)(__VA_ARGS__)
-#endif
 uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, struct o_100f4dd0_1 *arg1, uint32_t arg2, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -33,32 +16,32 @@ uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, struct o_100
 #define l_50 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_30 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-32)))
 #else
     struct o_100013c0_t3 l_58;
     struct o_100013c0_t3 l_54;
     struct o_100013c0_t3 l_50;
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
-    uintptr_t l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6146 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
-    struct x_YmMcb l_20;
+    struct x_menu_conf1 l_20;
 #endif
     uintptr_t reg_ebx = 0u;
     uintptr_t eax;
@@ -69,8 +52,8 @@ uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, struct o_100
     uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
-    struct o_100da750_v752 *t13;
-    uint32_t t14;
+    struct x_menu_conf1 *t13;
+    uintptr_t t14;
     uintptr_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -79,7 +62,7 @@ uint32_t FFMsg_MsgOperation__PMsg_CreateMessage(uint32_t pnx_entry, struct o_100
     uintptr_t t2;
     uint32_t t20;
     uint32_t t21;
-    struct o_10002760_0 *t3;
+    struct o_10001520_v178 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -228,11 +211,11 @@ E_100f4df6:;
         {
         E_100f4e15:;
             l_28.f_0 = 0x10u;
-            l_2c.f_0 = (uintptr_t)((struct o_10002760_0 *)eax);
-            l_30 = (uintptr_t)(&arg1->f_24);
-            *out_eax = (uintptr_t)(&arg1->f_24);
+            l_2c.f_0 = (uintptr_t)((struct o_10001520_v178 *)eax);
+            l_30.f_0 = (uintptr_t)(&arg1->p_24);
+            *out_eax = (uintptr_t)(&arg1->p_24);
             *out_edx = edx;
-            t6 = NetCellFont_CopyBounded((uintptr_t)(&arg1->f_24), (uintptr_t)((struct o_10002760_0 *)eax), 0x10u, 0u);
+            t6 = NetCellFont_CopyBounded((uintptr_t)(&arg1->p_24), ((struct o_10001520_v178 *)eax), 0x10u, 0u);
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
@@ -249,7 +232,7 @@ E_100f4e24:;
     t10 = sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), (*out_edx));
     eax = t10;
 E_100f4e37:;
-    l_30 = eax;
+    l_30.f_0 = eax;
     t11 = arg1->f_40;
     l_34.f_0 = t11;
     t12 = arg1->f_20;
@@ -258,11 +241,11 @@ E_100f4e37:;
     l_3c.f_0 = (uintptr_t)t13;
     l_40.f_0 = 0x20u;
     l_44.f_0 = (uintptr_t)(&l_20);
-    t14 = ((uint32_t)FFMsg_MsgOperation__PMsg_CreateMessage_shared_step(-72, (uintptr_t)(&l_20), 0x20u, (uintptr_t)(&l_20), reg_ebx, (uintptr_t)t13));
+    t14 = FFMsg_MsgOperation__PMsg_CreateMessage_shared_step((uint8_t *)(&l_20), 0x20u, (uintptr_t)(&l_20), reg_ebx, (uintptr_t)t13);
     eax = t14;
 E_100f4e53:;
     l_3c.f_0 = eax;
-    l_40.f_0 = (uintptr_t)(&arg1->f_24);
+    l_40.f_0 = (uintptr_t)(&arg1->p_24);
     t15 = arg1->f_3c;
     l_44.f_0 = t15;
     t16 = arg1->f_38;
@@ -293,8 +276,6 @@ E_100f4e94:;
     return 0x15u;
 }
 
-#undef NetCellFont_CopyBounded
-#undef FFMsg_MsgOperation__PMsg_CreateMessage_shared_step
 #undef l_20
 #undef l_24
 #undef l_28

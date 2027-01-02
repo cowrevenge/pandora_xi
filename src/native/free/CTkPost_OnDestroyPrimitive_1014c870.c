@@ -1,15 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014c870.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014c870 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkPost_OnDestroyPrimitive_1014c870.h"
 
-uint32_t CTkPost_OnDestroyPrimitive(uint32_t *param_1)
+uint32_t CTkPost_OnDestroyPrimitive(struct o_1014c870_0 *param_1)
 {
     uint32_t reg_edx = 0u;
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x14u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x18u), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x20u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x24u), (uint32_t)(0u));
+    param_1->a_0[0].f_14_4 = 0u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = 0xffffffffu;
+    param_1->a_0[0].f_1c_4 = 0xffffffffu;
+    param_1->a_0[0].f_20_4 = 0u;
+    param_1->a_0[0].f_24_4 = 0u;
     reg_edx = 0xffffffffu;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_OnDestroyPrimitive(a0) CTkPost_OnDestroyPrimitive((struct o_1014c870_0 *)(uintptr_t)(a0))

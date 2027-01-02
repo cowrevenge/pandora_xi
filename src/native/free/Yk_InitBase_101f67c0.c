@@ -8,7 +8,7 @@ uintptr_t Yk_InitBase(struct o_101f67c0_0 *self, uint32_t arg1, uintptr_t in_edx
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    (NetCellFont_ClearWords((struct o_10023290_v50 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->p_4)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     self->f_c = (uint8_t)1u;

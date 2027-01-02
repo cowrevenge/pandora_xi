@@ -2,38 +2,16 @@
 #define XI_TYPED
 #include "CKaTarget_CheckTargetLength_101598c0.h"
 #include "CKaTarget_GetTargetActor_101598a0.h"
-
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
-/* not converted yet: CXiActor_IsWithinRadius */
-#ifdef XI_JUDGE32
 #include "CXiActor_IsWithinRadius_10084100.h"
-#ifdef XI_STACK
-#define CXiActor_IsWithinRadius(sp, a0, a1, a2, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(CXiActor_IsWithinRadius)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (a7)))
-#else
-#define CXiActor_IsWithinRadius(sp, a0, a1, a2, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(CXiActor_IsWithinRadius)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (a7)))
-#endif
-#else
-extern uintptr_t CXiActor_IsWithinRadius(uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t);
-#define CXiActor_IsWithinRadius(sp, ...) (CXiActor_IsWithinRadius)(__VA_ARGS__)
-#endif
+#include "XiActorHandle_GetActor_10081550.h"
+
 uint32_t CKaTarget_CheckTargetLength(struct o_101598c0_0 *self, uintptr_t in_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_esi = in_esi;
@@ -47,7 +25,7 @@ uint32_t CKaTarget_CheckTargetLength(struct o_101598c0_0 *self, uintptr_t in_esi
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t7;
-    t1 = XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
+    t1 = (XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     if (t1 != 0)
     {
         eax = t1;
@@ -75,13 +53,11 @@ L_101598ea:;
     d6 = (double)((float)xi_fr(pnx_fcw, d5 * d5));
     {
         l_4.f_0 = in_esi;
-        t7 = ((uint32_t)CXiActor_IsWithinRadius(-20, edx, eax, 0u, xi_as_f32(cow_f2bits(d6)), pnx_st, pnx_top, pnx_fcw));
+        t7 = (uint32_t)(XI_AT(-20) CXiActor_IsWithinRadius(edx, (struct o_10084100_1 *)eax, 0u, xi_as_f32(cow_f2bits(d6)), pnx_st, pnx_top, pnx_fcw));
     }
     return t7;
 }
 
-#undef XiActorHandle_GetActor
-#undef CXiActor_IsWithinRadius
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -16,7 +16,7 @@ void YkCommon_DrawSmoothedExItem1B(uintptr_t a0, uintptr_t a1, uintptr_t a2, str
     struct o_101cb230_v3 **p = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_101cb230_v3 **)pnx_callee_eax));
     struct o_101cb230_v3 *obj = *p;
     uintptr_t f9c = obj->f_9c;
-    struct o_1003f440_13 *f188 = obj->f_188;
+    struct o_10008020_16 *f188 = obj->f_188;
     (XI_AT(-48) YkDrawBar2(f9c, a2, a4, a5, a6, a7, a0, a1, f188, a7, 0u, 0u, (uintptr_t)a3, pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx));
 }
 

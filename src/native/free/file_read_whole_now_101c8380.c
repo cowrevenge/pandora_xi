@@ -11,19 +11,19 @@
 #include "file_read_whole_now_read_members_helper_10257c80.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t file_read_whole_now(uint32_t pnx_entry, struct o_101c8380_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_101c8380_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t file_read_whole_now(uint32_t pnx_entry, struct o_101c8380_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, struct o_101c8380_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -42,7 +42,7 @@ uint32_t file_read_whole_now(uint32_t pnx_entry, struct o_101c8380_1 *self, uint
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    uintptr_t t17;
+    uint32_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uint32_t t2;
@@ -54,7 +54,7 @@ uint32_t file_read_whole_now(uint32_t pnx_entry, struct o_101c8380_1 *self, uint
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uintptr_t t9;
+    uint32_t t9;
     switch (pnx_entry)
     {
         case 1:
@@ -203,7 +203,7 @@ uint32_t file_read_whole_now(uint32_t pnx_entry, struct o_101c8380_1 *self, uint
     }
     t1 = arg_0x4;
     *out_edx = in_edx;
-    TextInputFiles_EntriesSetCount((struct o_1003b210_v268 *)(&self->a_4[2]), t1);
+    TextInputFiles_EntriesSetCount((struct o_1000be50_v51 *)(&self->a_4[0].a_0[0].f_8), t1);
     t2 = 0u;
     t3 = (*out_edx);
     *out_ebx = t1;
@@ -224,7 +224,7 @@ E_101c83ae:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t6 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)g_10662dcc, 0u, ebx, (uintptr_t)(&self->a_18[0]), 0x40u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t6 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)g_10662dcc, 0u, ebx, (uintptr_t)(&self->a_4[0].a_0[0].a_c[2]), 0x40u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t7 = (*out_edx);
     if (t6 == 0)
@@ -237,10 +237,10 @@ E_101c83c5:;
     *out_edx = edx;
     {
         l_14.f_0 = 0x40u;
-        DmsgText_BindSource((uintptr_t)(&self->f_58), (uintptr_t)(&self->a_18[0]), (*out_eax), out_edx);
+        DmsgText_BindSource((uintptr_t)(&self->a_4[2].a_0[0].a_c[2]), (uintptr_t)(&self->a_4[0].a_0[0].a_c[2]), (*out_eax), out_edx);
     }
     t8 = (*out_edx);
-    if (arg_0x4 != self->f_2c)
+    if (arg_0x4 != self->a_4[1].a_0[0].f_8)
     {
         goto L_101c8418;
     }
@@ -249,11 +249,11 @@ E_101c83c5:;
 E_101c83dd:;
     *out_eax = eax;
     *out_edx = edx;
-    t9 = (DmsgText_GetRowBytes((struct o_10257be0_0 *)(&self->f_58), &pnx_callee_eax), pnx_callee_eax);
+    t9 = (DmsgText_GetRowBytes((struct o_10257be0_0 *)(&self->a_4[2].a_0[0].a_c[2]), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     arg_0x4 = t9;
-    if (t9 == 0)
+    if (t9 == 0u)
     {
         eax = t9;
         edx = t11;
@@ -278,9 +278,9 @@ E_101c83ec:;
     t15 = g_10662dcc;
     {
         pnx_callee_eax = (*out_eax);
-        t16 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_101c4680_0 *)t15, 0x40u, ebx, t12, t14, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t16 = (XI_AT(-36) TextInputFiles_ForwardOrExit(0u, (struct o_1015bc40_v133 *)t15, 0x40u, ebx, t12, t14, (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
-    t17 = (*out_ecx);
+    t17 = (uint32_t)(*out_ecx);
     t18 = (*out_edx);
     if (t16 != 0)
     {
@@ -306,7 +306,7 @@ L_101c8421:;
 E_101c8421:;
     *out_eax = eax;
     *out_edx = edx;
-    t19 = (XI_AT(-24) DmsgText_BindDataAndMark((struct o_10257bf0_0 *)(&self->f_58), loc_14));
+    t19 = DmsgText_BindDataAndMark((struct o_10257bf0_0 *)(&self->a_4[2].a_0[0].a_c[2]), loc_14);
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -315,7 +315,7 @@ E_101c8428:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t21 = (file_read_whole_now_read_members_helper((struct o_10257c80_0 *)(&self->f_58), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t21 = (file_read_whole_now_read_members_helper((struct o_10257c80_0 *)(&self->a_4[2].a_0[0].a_c[2]), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     self->f_0 = t21;
     *out_ebx = in_ebx;
@@ -339,4 +339,4 @@ E_101c843d:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define file_read_whole_now(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a9) file_read_whole_now(((a0) == 0x101c83aeu ? 1u : (a0) == 0x101c83c5u ? 2u : (a0) == 0x101c83ddu ? 3u : (a0) == 0x101c83ecu ? 4u : (a0) == 0x101c8410u ? 5u : (a0) == 0x101c8418u ? 6u : (a0) == 0x101c8421u ? 7u : (a0) == 0x101c8428u ? 8u : (a0) == 0x101c843du ? 9u : 0u), (struct o_101c8380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_101c8380_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define file_read_whole_now(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a9) file_read_whole_now(((a0) == 0x101c83aeu ? 1u : (a0) == 0x101c83c5u ? 2u : (a0) == 0x101c83ddu ? 3u : (a0) == 0x101c83ecu ? 4u : (a0) == 0x101c8410u ? 5u : (a0) == 0x101c8418u ? 6u : (a0) == 0x101c8421u ? 7u : (a0) == 0x101c8428u ? 8u : (a0) == 0x101c843du ? 9u : 0u), (struct o_101c8380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_101c8380_1 *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

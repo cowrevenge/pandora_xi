@@ -4,19 +4,19 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "WinMain_GetSceneStateByte68_100164b0.h"
 
-void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_edi, struct o_101b2710_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t machine_edi, struct o_101b2710_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -60,17 +60,17 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             in_eax = (*out_eax);
             self = ((struct o_101b2710_1 *)(*out_ecx));
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2728;
         case 2:
             eax = (*out_eax);
             self = ((struct o_101b2710_1 *)(*out_ecx));
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b272d;
         case 3:
             eax = (*out_eax);
@@ -79,9 +79,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2737;
         case 4:
             eax = (*out_eax);
@@ -91,9 +91,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             edi = machine_edi;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2746;
         case 5:
             eax = (*out_eax);
@@ -104,9 +104,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2754;
         case 6:
             eax = (*out_eax);
@@ -117,25 +117,25 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2760;
         case 7:
             in_eax = (*out_eax);
             self = ((struct o_101b2710_1 *)(*out_ecx));
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b276c;
         case 8:
             eax = (*out_eax);
             self = ((struct o_101b2710_1 *)(*out_ecx));
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2771;
         case 9:
             eax = (*out_eax);
@@ -143,9 +143,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2776;
         case 10:
             eax = (*out_eax);
@@ -153,9 +153,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             edx = (*out_edx);
             self = machine_esi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b277a;
         case 11:
             eax = (*out_eax);
@@ -164,9 +164,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b277f;
         case 12:
             eax = (*out_eax);
@@ -175,9 +175,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b278a;
         case 13:
             eax = (*out_eax);
@@ -187,9 +187,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             edi = machine_edi;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b2798;
         case 14:
             eax = (*out_eax);
@@ -200,9 +200,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27a6;
         case 15:
             eax = (*out_eax);
@@ -213,9 +213,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27b2;
         case 16:
             eax = (*out_eax);
@@ -226,9 +226,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27bd;
         case 17:
             eax = (*out_eax);
@@ -239,9 +239,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27c2;
         case 18:
             eax = (*out_eax);
@@ -252,9 +252,9 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27e2;
         case 19:
             eax = (*out_eax);
@@ -264,14 +264,14 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_101b27e9;
         default:
             break;
     }
-    self->f_ef22_1 = (uint8_t)0u;
+    self->f_ef22 = (uint8_t)0u;
     if (arg1 != 8u)
     {
     E_101b2728:;
@@ -287,7 +287,7 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
         }
         eax = g_10456a28;
     E_101b2737:;
-        t1 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+        t1 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
         *out_eax = eax;
         *out_ecx = g_103d3c64;
         *out_edx = t1;
@@ -315,7 +315,7 @@ void FsTextInput_fn_101b2710(uint32_t pnx_entry, struct o_101b2710_1 *self, uint
         t9 = (*out_edx);
         edx = t9;
     E_101b2760:;
-        t10 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+        t10 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
         eax = g_103d3c64;
         ecx = t10;
         loc_c = edi;
@@ -374,7 +374,7 @@ E_101b277f:;
     }
     edx = g_10456a28;
 E_101b278a:;
-    t12 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+    t12 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
     *out_eax = g_103d3c64;
     *out_ecx = t12;
     *out_edx = edx;
@@ -402,7 +402,7 @@ E_101b27a6:;
     t20 = (*out_ecx);
     ecx = t20;
 E_101b27b2:;
-    t21 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+    t21 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
     eax = t21;
     edx = g_103d3c64;
     loc_c = edi;
@@ -417,4 +417,4 @@ E_101b27b2:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_fn_101b2710(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) FsTextInput_fn_101b2710(((a0) == 0x101b2728u ? 1u : (a0) == 0x101b272du ? 2u : (a0) == 0x101b2737u ? 3u : (a0) == 0x101b2746u ? 4u : (a0) == 0x101b2754u ? 5u : (a0) == 0x101b2760u ? 6u : (a0) == 0x101b276cu ? 7u : (a0) == 0x101b2771u ? 8u : (a0) == 0x101b2776u ? 9u : (a0) == 0x101b277au ? 10u : (a0) == 0x101b277fu ? 11u : (a0) == 0x101b278au ? 12u : (a0) == 0x101b2798u ? 13u : (a0) == 0x101b27a6u ? 14u : (a0) == 0x101b27b2u ? 15u : (a0) == 0x101b27bdu ? 16u : (a0) == 0x101b27c2u ? 17u : (a0) == 0x101b27e2u ? 18u : (a0) == 0x101b27e9u ? 19u : 0u), (struct o_101b2710_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (struct o_101b2710_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))
+#define FsTextInput_fn_101b2710(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) FsTextInput_fn_101b2710(((a0) == 0x101b2728u ? 1u : (a0) == 0x101b272du ? 2u : (a0) == 0x101b2737u ? 3u : (a0) == 0x101b2746u ? 4u : (a0) == 0x101b2754u ? 5u : (a0) == 0x101b2760u ? 6u : (a0) == 0x101b276cu ? 7u : (a0) == 0x101b2771u ? 8u : (a0) == 0x101b2776u ? 9u : (a0) == 0x101b277au ? 10u : (a0) == 0x101b277fu ? 11u : (a0) == 0x101b278au ? 12u : (a0) == 0x101b2798u ? 13u : (a0) == 0x101b27a6u ? 14u : (a0) == 0x101b27b2u ? 15u : (a0) == 0x101b27bdu ? 16u : (a0) == 0x101b27c2u ? 17u : (a0) == 0x101b27e2u ? 18u : (a0) == 0x101b27e9u ? 19u : 0u), (struct o_101b2710_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (struct o_101b2710_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

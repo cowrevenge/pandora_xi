@@ -1,3 +1,8 @@
+/* CIwRaceMenu_OnUpdatePrimitive_10164130 - true 64-bit, written by tools/pnx_type64.py - do not hand edit */
 #pragma once
-#include "pnx_mach.h"
-void pnxm_u10164130_cow_adapter_10164130(PnxMach* m);
+#include "xi_native.h"
+#include "objects64.h"
+uintptr_t CIwRaceMenu_OnUpdatePrimitive_10164130(uint32_t in_eax, struct o_10164130_1 *self, uintptr_t *out_ecx, uintptr_t *out_edx);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define CIwRaceMenu_OnUpdatePrimitive_10164130(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CIwRaceMenu_OnUpdatePrimitive_10164130((a0), (struct o_10164130_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))
+#endif

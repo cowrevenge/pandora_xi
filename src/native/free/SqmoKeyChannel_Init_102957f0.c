@@ -4,19 +4,19 @@
 
 void SqmoKeyChannel_Init(struct o_102957f0_0 *param_1)
 {
-    param_1->a_0[0] = 0x50002;
-    param_1->a_0[2] = (uintptr_t)c_10295840;
-    param_1->a_0[3] = (uintptr_t)c_10295850;
-    param_1->a_0[4] = (uintptr_t)c_102958d0;
-    param_1->a_0[5] = (uintptr_t)c_10295a40;
-    param_1->a_0[6] = (uintptr_t)c_10295b60;
-    param_1->a_0[7] = 0;
-    param_1->a_0[8] = 0;
-    param_1->a_0[9] = 1;
-    param_1->a_0[10] = 0;
-    param_1->a_0[11] = 0;
-    param_1->a_0[12] = 0;
-    param_1->a_0[13] = 0;
+    param_1->a_0[0].f_0_4 = 0x50002;
+    param_1->a_0[0].f_8 = (uintptr_t)c_10295840;
+    param_1->a_0[0].f_c_4 = (uintptr_t)c_10295850;
+    param_1->a_0[0].f_10 = (uintptr_t)c_102958d0;
+    param_1->a_0[0].f_14_4 = (uintptr_t)c_10295a40;
+    param_1->a_0[0].f_18 = (uintptr_t)c_10295b60;
+    param_1->a_0[0].f_1c = 0;
+    param_1->a_0[0].f_20 = 0;
+    param_1->a_0[0].f_24 = 1;
+    param_1->a_0[0].f_28 = 0;
+    param_1->a_0[0].f_2c = 0;
+    param_1->f_30 = 0;
+    param_1->f_34 = 0;
     return;
 }
 

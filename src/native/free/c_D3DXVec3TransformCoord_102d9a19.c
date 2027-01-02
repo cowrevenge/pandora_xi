@@ -3,15 +3,15 @@
 #include "c_D3DXVec3TransformCoord_102d9a19.h"
 #include "WithinEpsilon_102d6203.h"
 
-uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_10028170_0 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, struct o_10027e90_1 *arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    float l_8;
-    uint32_t l_4;
+    struct o_10005a40_v6653 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     double d1;
     double d10;
@@ -21,7 +21,7 @@ uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e6d0_1 *arg1,
     double d7;
     double d8;
     double d9;
-    uintptr_t eax = in_eax;
+    uint32_t eax = in_eax;
     uintptr_t edx;
     double loc_8_f;
     uint32_t t5;
@@ -31,18 +31,18 @@ uint32_t c_D3DXVec3TransformCoord(uint32_t pnx_entry, struct o_1001e6d0_1 *arg1,
         case 1:
             eax = in_eax;
             edx = (uint32_t)(*out_edx);
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d9ab1;
         case 2:
             edx = (uint32_t)(*out_edx);
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d9abb;
         case 3:
             edx = (uint32_t)(*out_edx);
-            loc_8_f = l_8;
-            *out_ebp = l_4;
+            loc_8_f = l_8.f_0;
+            *out_ebp = l_4.f_0;
             goto E_102d9ad4;
         default:
             break;
@@ -77,7 +77,6 @@ E_102d9ab1:;
     }
 E_102d9ad4:;
     *out_edx = edx;
-    eax = (uintptr_t)arg1;
     return eax;
 }
 
@@ -85,4 +84,4 @@ E_102d9ad4:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec3TransformCoord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a5) c_D3DXVec3TransformCoord(((a0) == 0x102d9ab1u ? 1u : (a0) == 0x102d9abbu ? 2u : (a0) == 0x102d9ad4u ? 3u : 0u), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_10028170_0 *)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define c_D3DXVec3TransformCoord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a5) c_D3DXVec3TransformCoord(((a0) == 0x102d9ab1u ? 1u : (a0) == 0x102d9abbu ? 2u : (a0) == 0x102d9ad4u ? 3u : 0u), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2), (struct o_10027e90_1 *)(uintptr_t)(a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

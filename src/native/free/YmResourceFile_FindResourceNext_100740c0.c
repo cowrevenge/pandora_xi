@@ -27,7 +27,7 @@ uint32_t YmResourceFile_FindResourceNext(uintptr_t in_edi, uintptr_t in_esi, uin
     else
     {
         eax = g_1047cf84;
-        edx = *((uintptr_t *)eax);
+        edx = ((struct o_10072fd0_v82 *)eax)->f_0;
     }
     if (edx == 0)
     {
@@ -40,7 +40,7 @@ L_100740d6:;
         t1 = (YmResource_YmResource_GetRootParent(0, &pnx_callee_eax), ((struct o_100740c0_v7 *)pnx_callee_eax));
     }
     t2 = (*out_edx);
-    if ((*((struct o_10044970_v306 **)t1->f_14))->f_18 == 0u)
+    if ((*((struct o_100446a0_v238 **)t1->f_14))->f_18 == 0u)
     {
         eax = t1->f_14;
         edx = t2;

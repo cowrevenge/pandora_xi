@@ -7,7 +7,9 @@
 #include "CalcMove_fn_100956a0_100956a0.h"
 #include "NetCellFont_IsId50To99Or88Or89_100fd3a0.h"
 #include "XiActor_CXiActor_IsFlag1d0Clear_1008e150.h"
+#include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
 #include "YkCommon_IsNotD3_101cc320.h"
+#include "YkWndSearchMain_fn_10201f00_10201f00.h"
 #include "fishing_target_water_ahead_10177730.h"
 #include "gcConfGmLevelGet_101cc350.h"
 #include "menu_actionm1_fn_1012aed0_1012aed0.h"
@@ -16,25 +18,6 @@
 #include "player_actor_get_ground_flags_101cc4c0.h"
 #include "zone_map_get_ground_kind_under_target_10177750.h"
 
-/* not converted yet: XiAtelBuff_XiAtelBuff_can_dig */
-#ifdef XI_JUDGE32
-#include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
-#define XiAtelBuff_XiAtelBuff_can_dig(a0, a1, a2, a3) (XiAtelBuff_XiAtelBuff_can_dig)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void XiAtelBuff_XiAtelBuff_can_dig(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndSearchMain_fn_10201f00 */
-#ifdef XI_JUDGE32
-#include "YkWndSearchMain_fn_10201f00_10201f00.h"
-#ifdef XI_STACK
-#define YkWndSearchMain_fn_10201f00(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndSearchMain_fn_10201f00)((struct YkWndSearchMain *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-#define YkWndSearchMain_fn_10201f00(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(YkWndSearchMain_fn_10201f00)((struct YkWndSearchMain *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t YkWndSearchMain_fn_10201f00(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YkWndSearchMain_fn_10201f00(sp, ...) (YkWndSearchMain_fn_10201f00)(__VA_ARGS__)
-#endif
 uintptr_t menu_actionm1_fn_1012af30(uint32_t pnx_entry, uintptr_t arg1, uint8_t *arg2, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -846,14 +829,14 @@ uintptr_t menu_actionm1_fn_1012af30(uint32_t pnx_entry, uintptr_t arg1, uint8_t 
         default:
             break;
     }
-    if (((struct o_10079810_v28 *)g_1057876c)->f_c4 == 0)
+    if (((struct o_10020ba0_v258 *)g_1057876c)->f_c4 == 0)
     {
-        eax = ((struct o_10079810_v28 *)g_1057876c)->f_c4;
+        eax = ((struct o_10020ba0_v258 *)g_1057876c)->f_c4;
         ecx = g_1057876c;
     }
     else
     {
-        eax = ((struct o_10079810_v28 *)g_1057876c)->f_c4;
+        eax = ((struct o_10020ba0_v258 *)g_1057876c)->f_c4;
         ecx = g_1057876c;
     E_1012af42:;
         ecx = (uint32_t)ecx + 0x28u;
@@ -947,13 +930,13 @@ E_1012af6f:;
         goto L_1012aff0;
     }
 E_1012af73:;
-    if (((struct o_1009e700_v151 *)esi)->f_78 != ((struct o_10014220_v6 *)g_104dfd98)->f_3c390)
+    if (((struct o_10056ce0_v68 *)esi)->f_78 != ((struct o_10014220_v6 *)g_104dfd98)->f_3c390)
     {
         eax = g_104dfd98;
-        edx = ((struct o_1009e700_v151 *)esi)->f_78;
+        edx = ((struct o_10056ce0_v68 *)esi)->f_78;
         goto L_1012afc1;
     }
-    edx = ((struct o_1009e700_v151 *)esi)->f_78;
+    edx = ((struct o_10056ce0_v68 *)esi)->f_78;
 E_1012af83:;
     if (arg1 != 0)
     {
@@ -999,7 +982,7 @@ E_1012afc1:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t52 = (XiActor_CXiActor_IsFlag1d0Clear((struct o_1008e150_0 *)((struct o_10083430_v291 *)esi), &pnx_callee_eax), pnx_callee_eax);
+        t52 = (XiActor_CXiActor_IsFlag1d0Clear((struct o_1008e150_0 *)((struct o_10083430_v311 *)esi), &pnx_callee_eax), pnx_callee_eax);
     }
     if (((uint8_t)t52) == 0u)
     {
@@ -1019,12 +1002,12 @@ E_1012afb2:;
         goto L_1012afcc;
     }
 E_1012afb6:;
-    if (((uint32_t)((struct o_1012af30_v348 *)esi)->f_1d0 >> 8u) & 1u)
+    if (((uint32_t)((struct o_10083430_v295 *)esi)->f_1d0 >> 8u) & 1u)
     {
-        eax = ((struct o_1012af30_v348 *)esi)->f_1d0;
+        eax = ((struct o_10083430_v295 *)esi)->f_1d0;
         goto L_1012afcc;
     }
-    eax = ((struct o_1012af30_v348 *)esi)->f_1d0;
+    eax = ((struct o_10083430_v295 *)esi)->f_1d0;
     goto L_1012afc1;
 L_1012afd3:;
 E_1012afd3:;
@@ -1033,12 +1016,12 @@ E_1012afd3:;
         goto L_1012aff0;
     }
 E_1012afd7:;
-    if ((((struct o_10062900_v170 *)esi)->f_78 & 0xff000000u) != 0x1000000u)
+    if ((((struct o_10062900_v174 *)esi)->f_78 & 0xff000000u) != 0x1000000u)
     {
-        eax = ((struct o_10062900_v170 *)esi)->f_78 & 0xff000000u;
+        eax = ((struct o_10062900_v174 *)esi)->f_78 & 0xff000000u;
         goto L_1012afed;
     }
-    eax = ((struct o_10062900_v170 *)esi)->f_78 & 0xff000000u;
+    eax = ((struct o_10062900_v174 *)esi)->f_78 & 0xff000000u;
 E_1012afe6:;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -1071,7 +1054,7 @@ E_1012b00e:;
         goto L_1012aff0;
     }
 E_1012b012:;
-    if ((((struct o_10062900_v170 *)esi)->f_78 & 0xff000000u) != 0x1000000u)
+    if ((((struct o_10062900_v174 *)esi)->f_78 & 0xff000000u) != 0x1000000u)
     {
         goto L_1012aff0;
     }
@@ -1092,7 +1075,7 @@ E_1012b033:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1012b03d:;
 E_1012b03d:;
-    t44 = YkWndSearchMain_fn_10201f00(-12, (uintptr_t)((void *)ecx), eax, out_ecx, out_edx);
+    t44 = YkWndSearchMain_fn_10201f00(((void *)ecx), eax, out_ecx, out_edx);
     if (((uint8_t)t44) == 0u)
     {
         eax = t44;
@@ -1148,7 +1131,7 @@ E_1012b095:;
     }
     eax = t43;
 E_1012b0a2:;
-    if (((struct o_10095e30_4 *)esi)->f_170 != 1u)
+    if (((struct o_10084370_v0 *)esi)->f_170 != 1u)
     {
         goto L_1012aff0;
     }
@@ -1206,7 +1189,7 @@ E_1012b0f0:;
     t25 = ((struct o_10096640_v1255 *)esi)->f_170;
     *out_eax = t25;
     *out_edx = edx;
-    t26 = CalcMove_fn_100956a0((struct o_10095680_0 *)((struct o_10096640_v1255 *)esi), t25);
+    t26 = CalcMove_fn_100956a0((struct o_10084350_v0 *)((struct o_10096640_v1255 *)esi), t25);
     t27 = (*out_edx);
     if (((uint8_t)t26) == 0u)
     {
@@ -1247,7 +1230,7 @@ E_1012b125:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t33 = (XiAtelBuff_XiAtelBuff_can_dig(esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t33 = (XiAtelBuff_XiAtelBuff_can_dig((struct o_10084370_v0 *)esi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t34 = (*out_ecx);
     t35 = (*out_edx);
@@ -1271,9 +1254,9 @@ E_1012b137:;
         goto L_1012b150;
     }
 E_1012b13b:;
-    if ((((struct o_1007aaf0_v156 *)esi)->f_123 & 7u) != 4u)
+    if ((((struct o_1007aaf0_v156 *)esi)->f_123_1 & 7u) != 4u)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123 & 7u);
+        edx = ((uint32_t)edx & 0xffffff00u) | (((struct o_1007aaf0_v156 *)esi)->f_123_1 & 7u);
         goto L_1012b150;
     }
 E_1012b149:;
@@ -1467,8 +1450,6 @@ E_1012b262:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef XiAtelBuff_XiAtelBuff_can_dig
-#undef YkWndSearchMain_fn_10201f00
 #undef l_4
 #undef l_8
 

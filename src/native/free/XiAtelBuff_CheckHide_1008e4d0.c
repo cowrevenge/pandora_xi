@@ -261,7 +261,7 @@ L_1008e648: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t14 = NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, out_edx);
+    t14 = NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, out_edx, (pnx_sp0_src - 0xcu));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 != 0u)

@@ -12,8 +12,8 @@ uint32_t item_get_resource_entry_shared_step_inner_step(uint32_t arg4, uintptr_t
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t zf;
     if (((int16_t)arg4) <= 0)
     {
@@ -42,7 +42,7 @@ uint32_t item_get_resource_entry_shared_step_inner_step(uint32_t arg4, uintptr_t
                     eax = eax + 1u;
                 }
             }
-            t1 = ((struct o_10040220_v766 *)arg5)->a_0[(int32_t)esi];
+            t1 = ((uint16_t *)arg5)[(int32_t)esi];
             arg1->a_0[(int32_t)eax].f_0 = t1;
             t2 = (uint32_t)((int16_t)arg2->a_c[(int32_t)((uint32_t)arg3)]);
             arg1->a_0[(int32_t)eax].f_4 = t2;

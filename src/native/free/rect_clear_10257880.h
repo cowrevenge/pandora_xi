@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t rect_clear(struct o_10257880_0 *param_1);
+uintptr_t rect_clear(struct o_100132b0_v275 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define rect_clear(a0) ((uint32_t)(uintptr_t)rect_clear((struct o_10257880_0 *)(uintptr_t)(a0)))
+#define rect_clear(a0) ((uint32_t)(uintptr_t)rect_clear((struct o_100132b0_v275 *)(uintptr_t)(a0)))
 #endif

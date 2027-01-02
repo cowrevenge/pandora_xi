@@ -9,12 +9,12 @@ void perror_fragment_wrapper_e(void *self, uintptr_t arg1, uintptr_t in_ebp, uin
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     uint32_t l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     l_4.f_0 = in_ebp;

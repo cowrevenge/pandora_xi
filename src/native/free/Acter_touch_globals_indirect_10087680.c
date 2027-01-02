@@ -4,7 +4,7 @@
 
 void Acter_touch_globals_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((g_104808a8.f_0_4 >> 1) & 1)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)((g_104808a8.f_0_4 >> 1) & 1)) & 0xffu));
     return;
 }
 

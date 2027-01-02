@@ -13,7 +13,7 @@ uint32_t YkWndItemCtrlPost_wraps_send_0x0BE_merits(uint32_t arg1, uint32_t in_ea
     uint32_t t2;
     t1 = (in_eax & 0xffffff00u) | (((uint8_t)arg1) != 0u);
     reg_eax = t1;
-    t2 = send_0x0BE_merits(((void *)(*out_ecx)), 0u, 2u, t1, 0u, (uint32_t)reg_edx, &pnx_callee_eax, out_ecx, &reg_edx);
+    t2 = send_0x0BE_merits(((void *)(*out_ecx)), 0u, 2u, t1, 0u, reg_edx, &pnx_callee_eax, out_ecx, &reg_edx);
     eax = t2;
     return eax;
 }

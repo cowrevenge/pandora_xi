@@ -14,13 +14,13 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void TextInputFiles_CopyPathByMode(struct o_101c3f40_0 *param_1, uintptr_t param_2, uint32_t param_3, struct x_menu_conf1 *param_4, uint32_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void TextInputFiles_CopyPathByMode(struct o_100215c0_v96 *param_1, uintptr_t param_2, uint32_t param_3, struct x_menu_conf1 *param_4, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -42,14 +42,14 @@ void TextInputFiles_CopyPathByMode(struct o_101c3f40_0 *param_1, uintptr_t param
     {
         goto L_101c3f6a;
     }
-    eax = param_1->f_8 - 3u;
+    eax = (uint32_t)param_1->f_8 - 3u;
     if (eax != 1u)
     {
         goto L_101c3f9d;
     }
     {
         l_4.f_0 = (uintptr_t)param_4;
-        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_eax = (*out_eax);
         ((uint32_t)fn_10312031(-16, 0x0u, (*out_ecx), param_2, (uintptr_t)(&g_1034f7e0), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, param_2, (uintptr_t)(&g_1034f7e0)));
     }
     reg_edi = in_edi;
@@ -100,7 +100,7 @@ L_101c3f6a:;
 L_101c3f8a:;
     {
         l_4.f_0 = (uintptr_t)param_4;
-        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_eax = (*out_eax);
         ((uint32_t)fn_10312031(-16, 0x0u, (*out_ecx), param_2, (uintptr_t)(&g_1034f7e0), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, param_2, (uintptr_t)(&g_1034f7e0)));
     }
 L_101c3f9d:;
@@ -115,4 +115,4 @@ L_101c3f9d:;
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_CopyPathByMode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) TextInputFiles_CopyPathByMode((struct o_101c3f40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define TextInputFiles_CopyPathByMode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) TextInputFiles_CopyPathByMode((struct o_100215c0_v96 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

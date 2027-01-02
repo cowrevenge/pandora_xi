@@ -4,7 +4,7 @@
 #include "KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack_1002ac50.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uintptr_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct o_100cf200_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uintptr_t *out_eax)
+uintptr_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct o_100cb390_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uintptr_t *out_eax)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -26,7 +26,7 @@ uintptr_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct o_100cf200_0 *self, u
     reg_edx = edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)(&self->p_674), &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
+        t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uintptr_t)(&self->a_0[413]), &pnx_callee_eax), ((struct o_100013c0_t3 *)pnx_callee_eax));
     }
     t2 = (uint32_t)reg_edx;
     v_eax = (uintptr_t)t1;
@@ -52,4 +52,4 @@ uintptr_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct o_100cf200_0 *self, u
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_SetAttack(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_XiSkeletonActor_SetAttack((struct o_100cf200_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (uintptr_t *)(uintptr_t)(a6))))
+#define XiSkeletonActor_XiSkeletonActor_SetAttack(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiSkeletonActor_XiSkeletonActor_SetAttack((struct o_100cb390_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (uintptr_t *)(uintptr_t)(a6))))

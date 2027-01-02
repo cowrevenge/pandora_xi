@@ -18,8 +18,8 @@ void CIwOkMenu_Open(struct o_1023c240_0 *param_1, uint32_t param_2, uint32_t par
     uintptr_t t1;
     uintptr_t t2;
     param_1->f_25c = 0u;
-    *out_eax = g_10668ff4;
-    t1 = g_10668ff4;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_37c);
+    t1 = *((uintptr_t *)&g_10668c78.a_0[0].p_37c);
     {
         pnx_callee_eax = (*out_eax);
         *out_ecx = (uintptr_t)(&param_1->p_24c);

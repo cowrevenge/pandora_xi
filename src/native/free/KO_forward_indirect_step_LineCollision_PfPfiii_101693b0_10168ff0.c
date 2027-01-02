@@ -10,33 +10,33 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uintptr_t KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(uint32_t pnx_entry, struct o_10168ff0_1 *self, struct x_menu_lnowin *arg3, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, struct o_10168ff0_1 *machine_ebx, struct o_100ab0f0_2 *machine_edi, struct o_10082460_1 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(uint32_t pnx_entry, struct o_10168ff0_1 *self, uintptr_t arg3, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, struct o_10168ff0_1 *machine_ebx, struct o_10056390_t3 *machine_edi, struct o_10054f80_0 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_10168ff0_v129 *)(uintptr_t)(xi_my + (-36)))
-#define l_18 (*(struct o_n18299 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_18 (*(struct o_n22263 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_10168ff0_v129 l_24;
-    struct o_n18299 l_18;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_n22263 l_18;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -247,12 +247,12 @@ E_1016902f:;
         goto L_10169058;
     }
 E_1016903f:;
-    l_34.f_0 = (uintptr_t)arg3;
-    l_38.f_0 = (uintptr_t)((struct o_100ab0f0_2 *)edi);
-    l_3c.f_0 = (uintptr_t)((struct o_10082460_1 *)esi);
-    *out_eax = (uintptr_t)arg3;
+    l_34.f_0 = arg3;
+    l_38.f_0 = (uintptr_t)((struct o_10056390_t3 *)edi);
+    l_3c.f_0 = (uintptr_t)((struct o_10054f80_0 *)esi);
+    *out_eax = arg3;
     *out_edx = edx;
-    t9 = (uint32_t)(XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_101693b0_2 *)((struct o_10082460_1 *)esi), (struct o_101693b0_3 *)((struct o_100ab0f0_2 *)edi), (struct o_1000d950_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (uint32_t)(XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_10052820_2 *)((struct o_10054f80_0 *)esi), (struct o_1004e360_1 *)((struct o_10056390_t3 *)edi), (struct o_10063180_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -292,7 +292,7 @@ E_10169058:;
     loc_4_f = (double)((float)d17);
 L_101690a6:;
 E_101690a6:;
-    l_34.f_0 = (uintptr_t)arg3;
+    l_34.f_0 = arg3;
     d18 = (double)((float)xi_fr(pnx_fcw, cow_bits2f((uint32_t)loc_24) + loc_c_f));
     l_18.f_0 = (float)((float)d18);
     d19 = (double)((float)xi_fr(pnx_fcw, cow_bits2f((uint32_t)loc_20) + loc_8_f));
@@ -305,7 +305,7 @@ E_101690a6:;
     {
         goto L_1016911e;
     }
-    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d21, (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+    eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d21, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx));
     loc_18_f = d18;
     loc_14_f = d19;
     loc_10_f = d20;
@@ -314,7 +314,7 @@ E_101690e4:;
     l_3c.f_0 = (uintptr_t)(&l_24);
     *out_eax = eax;
     *out_edx = (uintptr_t)(&l_24);
-    t22 = (XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_101693b0_2 *)(&l_24), (struct o_101693b0_3 *)(&l_18), (struct o_1000d950_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t22 = (XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_10052820_2 *)(&l_24), (struct o_1004e360_1 *)(&l_18), (struct o_10063180_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -351,11 +351,11 @@ E_10169113:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1016911e:;
 E_1016911e:;
-    l_38.f_0 = (uintptr_t)((struct o_100ab0f0_2 *)edi);
+    l_38.f_0 = (uintptr_t)((struct o_10056390_t3 *)edi);
     l_3c.f_0 = (uintptr_t)(&l_24);
     *out_eax = (uintptr_t)(&l_24);
     *out_edx = edx;
-    t27 = (uint32_t)(XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_101693b0_2 *)(&l_24), (struct o_101693b0_3 *)((struct o_100ab0f0_2 *)edi), (struct o_1000d950_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t27 = (uint32_t)(XI_AT(-64) KO_LineCollision_PfPfiii_101693b0(0u, (uintptr_t)self, (struct o_10052820_2 *)(&l_24), (struct o_1004e360_1 *)((struct o_10056390_t3 *)edi), (struct o_10063180_0 *)arg3, (*out_eax), reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (*out_edi), (*out_esi), pnx_st, pnx_top, pnx_fcw, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t28 = (*out_edx);
     eax = t27;
     edx = t28;
@@ -381,4 +381,4 @@ E_1016912b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a13) KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(((a0) == 0x1016902fu ? 1u : (a0) == 0x1016903fu ? 2u : (a0) == 0x1016904fu ? 3u : (a0) == 0x10169058u ? 4u : (a0) == 0x101690a6u ? 5u : (a0) == 0x101690e4u ? 6u : (a0) == 0x101690f5u ? 7u : (a0) == 0x101690f9u ? 8u : (a0) == 0x10169113u ? 9u : (a0) == 0x1016911eu ? 10u : (a0) == 0x1016912bu ? 11u : 0u), (struct o_10168ff0_1 *)(uintptr_t)(a1), (struct x_menu_lnowin *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (struct o_10168ff0_1 *)(uintptr_t)(a10), (struct o_100ab0f0_2 *)(uintptr_t)(a11), (struct o_10082460_1 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))
+#define KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) ((uint32_t)(uintptr_t)(XI_SP(a13) KO_forward_indirect_step_LineCollision_PfPfiii_101693b0(((a0) == 0x1016902fu ? 1u : (a0) == 0x1016903fu ? 2u : (a0) == 0x1016904fu ? 3u : (a0) == 0x10169058u ? 4u : (a0) == 0x101690a6u ? 5u : (a0) == 0x101690e4u ? 6u : (a0) == 0x101690f5u ? 7u : (a0) == 0x101690f9u ? 8u : (a0) == 0x10169113u ? 9u : (a0) == 0x1016911eu ? 10u : (a0) == 0x1016912bu ? 11u : 0u), (struct o_10168ff0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_10168ff0_1 *)(uintptr_t)(a10), (struct o_10056390_t3 *)(uintptr_t)(a11), (struct o_10054f80_0 *)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))))

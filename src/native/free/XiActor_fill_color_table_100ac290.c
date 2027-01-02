@@ -2,23 +2,25 @@
 #define XI_TYPED
 #include "XiActor_fill_color_table_100ac290.h"
 
-void XiActor_fill_color_table(struct o_100ac290_0 *param_1, uint32_t param_2)
+uintptr_t XiActor_fill_color_table(struct o_100ac290_0 *param_1, uintptr_t param_2)
 {
-    uintptr_t puVar1;
-    uint32_t iVar2;
-    param_1->f_425 = (uint8_t)0;
-    param_1->f_408 = param_2;
-    puVar1 = (uintptr_t)(&param_1->p_108);
-    iVar2 = 0x30;
-    do
+    uintptr_t eax;
+    uint32_t ecx;
+    param_1->f_425 = (uint8_t)0u;
+    param_1->a_108[48].f_0 = param_2;
+    eax = (uintptr_t)(&param_1->a_108[0]);
+    ecx = 0x30u;
+L_100ac2ac:;
+    ((struct o_100ac290_v4 *)eax)->f_0 = param_2;
+    if (ecx != 1u)
     {
-        ((struct o_100283c0_v9 *)puVar1)->f_0 = param_2;
-        puVar1 = (uintptr_t)((((struct o_100283c0_v9 *)puVar1) + (1)));
-        iVar2 = iVar2 + (-1);
+        eax = (uintptr_t)((((struct o_100ac290_v4 *)eax) + (1)));
+        ecx = ecx - 1u;
+        goto L_100ac2ac;
     }
-    while (iVar2 != 0);
-    return;
+    eax = (uintptr_t)((((struct o_100ac290_v4 *)eax) + (1)));
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fill_color_table(a0, a1) XiActor_fill_color_table((struct o_100ac290_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_fill_color_table(a0, a1) ((uint32_t)(uintptr_t)XiActor_fill_color_table((struct o_100ac290_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

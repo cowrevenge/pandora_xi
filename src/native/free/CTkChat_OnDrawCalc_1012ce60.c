@@ -8,7 +8,7 @@ uint32_t CTkChat_OnDrawCalc(struct o_1012ce60_0 *self, uint32_t in_eax, uint32_t
     XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_1000be50_v51 *t1;
+    struct o_1000d400_0 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void zone_get_clock_time(struct o_10037ef0_v12 *arg1);
+void zone_get_clock_time(struct o_10004ed0_0 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define zone_get_clock_time(a0) zone_get_clock_time((struct o_10037ef0_v12 *)(uintptr_t)(a0))
+#define zone_get_clock_time(a0) zone_get_clock_time((struct o_10004ed0_0 *)(uintptr_t)(a0))
 #endif

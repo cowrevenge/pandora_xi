@@ -17,12 +17,12 @@ void gcPreferenceSaveSend_inner_step(uintptr_t param_1, uintptr_t param_2, uint3
     ecx = 0xcu;
     while (ecx)
     {
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
         esi = (uint32_t)esi + (0u ? (-4) : 4u);
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
     {
         *out_eax = 0x32u;
         return;

@@ -1,31 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b4780 */
+#define XI_TYPED
 #include "FsCandidateMenu_dtor_items_101b4780.h"
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 #include "FsCandidateList_free_101b48b0.h"
 
-void FsCandidateMenu_dtor_items(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsCandidateMenu_dtor_items(struct o_101b4780_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    void *ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t1;
+    uintptr_t t2;
+    void *t3;
     uint32_t t4;
-
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x103379c4u));
-    t1 = (FsCandidateList_free(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), 0u, in_eax, in_edx, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    self->f_0 = (uintptr_t)c_103379c4;
+    t1 = ((XI_AT(-8) FsCandidateList_free((struct o_101b48b0_0 *)self, 0u, in_eax, in_edx, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     eax = t1;
-    ecx = (uint32_t)(uintptr_t)(self) + 0x3c8u;
+    ecx = (void *)(&self->p_3c8);
     edx = 0x3cu;
-L_101b479a: ;
+L_101b479a:;
     *out_eax = eax;
     *out_edx = edx;
-    t2 = FsCSKLogicSubA_vector_deleting_dtor_shared_step(XI_CAST(uint32_t *, ecx - 0x10u));
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
+    t2 = FsCSKLogicSubA_vector_deleting_dtor_shared_step((struct o_101b45e0_0 *)(((struct o_101b4710_v2 *)((unsigned char *)ecx - XI_BY(16, 20)))));
+    t3 = ((void *)(*out_ecx));
+    t4 = (uint32_t)(*out_edx);
     if (t4 != 1u)
     {
         eax = t2;
@@ -35,3 +35,6 @@ L_101b479a: ;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsCandidateMenu_dtor_items(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) FsCandidateMenu_dtor_items((struct o_101b4780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -8,10 +8,10 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -36,7 +36,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
     uintptr_t t23;
     uintptr_t t24;
     uint32_t t25;
-    uint32_t t26;
+    uintptr_t t26;
     uintptr_t t27;
     struct o_10130c00_v51 **t28;
     uintptr_t t29;
@@ -158,7 +158,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
         case 17:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101353b1;
@@ -168,7 +168,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
     *out_eax = self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+    t2 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 != 0x10u)
     {
@@ -177,7 +177,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
         *out_eax = eax;
         *out_edx = self->f_0;
         t4 = self->f_0;
-        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t4)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t4)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
         t6 = (*out_edx);
         if (t5 != 0xfu)
         {
@@ -186,7 +186,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
             *out_eax = self->f_0;
             *out_edx = edx;
             t7 = self->f_0;
-            t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t7)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+            t8 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t7)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
             t9 = (*out_edx);
             if (t8 != 0xeu)
             {
@@ -195,7 +195,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
                 *out_eax = eax;
                 *out_edx = self->f_0;
                 t10 = self->f_0;
-                t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t10)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+                t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t10)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                 t12 = (*out_edx);
                 if (t11 != 0xdu)
                 {
@@ -204,7 +204,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
                     *out_eax = self->f_0;
                     *out_edx = edx;
                     t13 = self->f_0;
-                    t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t13)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+                    t14 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t13)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                     t15 = (*out_edx);
                     if (t14 != 0xcu)
                     {
@@ -213,7 +213,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
                         *out_eax = eax;
                         *out_edx = self->f_0;
                         t16 = self->f_0;
-                        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t16)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+                        t17 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t16)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                         t18 = (*out_edx);
                         if (t17 != 0xbu)
                         {
@@ -222,7 +222,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
                             *out_eax = self->f_0;
                             *out_edx = edx;
                             t19 = self->f_0;
-                            t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t19)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+                            t20 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t19)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                             t21 = (*out_edx);
                             if (t20 != 0xau)
                             {
@@ -231,7 +231,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
                                 *out_eax = eax;
                                 *out_edx = self->f_0;
                                 t22 = self->f_0;
-                                t23 = XI_CALL_AT(-4, (uintptr_t)((struct o_10055780_v108 *)t22)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
+                                t23 = XI_CALL_AT(-4, (uintptr_t)((struct o_1002dc10_v2434 *)t22)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
                                 t24 = (*out_edx);
                                 if (t23 != 8u)
                                 {
@@ -306,7 +306,7 @@ uint32_t CTkInspect_item_row_is_valid_step_Set_b(uint32_t pnx_entry, struct o_10
 E_101353b1:;
     *out_eax = eax;
     t25 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 0u, 0x40u, loc_c, edx, out_edx);
-    t26 = (uint32_t)(*out_ecx);
+    t26 = (*out_ecx);
     t27 = (*out_edx);
     *out_edx = t27;
     t28 = (get_font_by_index(4u, &pnx_callee_eax), ((struct o_10130c00_v51 **)pnx_callee_eax));
@@ -315,8 +315,8 @@ E_101353b1:;
     *out_eax = (uintptr_t)(*t28);
     t31 = (uintptr_t)(*t28);
     t32 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x80808080u, 1u, 0x41u, t30, t29, out_edx);
-    arg1->a_28[9] = 0u;
-    arg1->a_28[8] = 0xffffffffu;
+    arg1->f_4c = 0u;
+    arg1->f_48 = 0xffffffffu;
     *out_esi = in_esi;
     return (t32 & 0xffffff00u) | 1u;
 }

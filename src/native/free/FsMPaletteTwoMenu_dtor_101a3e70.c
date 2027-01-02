@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a3e70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsMPaletteTwoMenu_dtor_101a3e70.h"
 #include "CTkObject_dtor_10126330.h"
@@ -13,12 +14,12 @@ void FsMPaletteTwoMenu_dtor(struct o_101a3e70_0 *self, uint32_t in_eax, uint32_t
     struct o_100013c0_t3 *t2;
     uintptr_t t3;
     uint32_t t4;
-    self->f_0 = (uintptr_t)c_10337378;
-    self->f_14 = (uintptr_t)c_10337370;
-    self->f_1c = (uintptr_t)c_1033736c;
-    self->f_1c = (uintptr_t)c_10337364;
-    t1 = self->f_18;
-    self->f_14 = (uintptr_t)c_10337368;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10337378;
+    self->a_0[0].f_14_4 = (uintptr_t)c_10337370;
+    self->a_0[0].f_1c_4 = (uintptr_t)c_1033736c;
+    self->a_0[0].f_1c_4 = (uintptr_t)c_10337364;
+    t1 = *(struct o_101a37a0_v0 **)((unsigned char *)self + XI_BY(0x18, 0x30));
+    self->a_0[0].f_14_4 = (uintptr_t)c_10337368;
     if (t1 == 0)
     {
         eax = in_eax;
@@ -35,7 +36,7 @@ void FsMPaletteTwoMenu_dtor(struct o_101a3e70_0 *self, uint32_t in_eax, uint32_t
         eax = t3;
         edx = t4;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;

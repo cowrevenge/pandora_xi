@@ -3,24 +3,23 @@
 #include "ActorBase_ReleaseQueued_10081a30.h"
 #include "XiActor_GetHead_10085240.h"
 
-uint32_t ActorBase_ReleaseQueued(uintptr_t edx, struct x_YmMusicLoadTask *obj, uintptr_t *out_eax)
+uint32_t ActorBase_ReleaseQueued(uintptr_t edx, struct o_10029cd0_v30 *obj, uintptr_t *out_eax)
 {
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    obj = ((struct x_YmMusicLoadTask *)(*out_eax));
+    *out_eax = (XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     while (obj != 0)
     {
         uintptr_t edx = (uintptr_t)obj->f_0;
-        uint32_t target = ((struct o_100013c0_v172 *)edx)->f_18;
+        uint32_t target = *(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)edx) + 24);
         *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)obj, (uintptr_t)1u);
         *out_eax = (XiActor_GetHead(out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        obj = ((struct x_YmMusicLoadTask *)(*out_eax));
+        obj = ((struct o_10029cd0_v30 *)(*out_eax));
     }
     return 0u;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ActorBase_ReleaseQueued(a0, a1, a2) ActorBase_ReleaseQueued((uintptr_t)(uintptr_t)(a0), (struct x_YmMusicLoadTask *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define ActorBase_ReleaseQueued(a0, a1, a2) ActorBase_ReleaseQueued((uintptr_t)(uintptr_t)(a0), (struct o_10029cd0_v30 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

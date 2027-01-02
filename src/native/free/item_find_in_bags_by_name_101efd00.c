@@ -4,58 +4,36 @@
 #include "CTkEquip_IsEquipment_wrapper_101cc3a0.h"
 #include "CTkEquip_do_ResetState_1015a680.h"
 #include "CTkItemDataMenber_GetKansi_10159f20.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "KaBuffData_ctor_1018d2b0.h"
 #include "TargetMenu_GetObjectPtr_1015b270.h"
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
-
-/* not converted yet: gcItemMaxSpaceGet */
-#ifdef XI_JUDGE32
 #include "gcItemMaxSpaceGet_100eb940.h"
-#ifdef XI_STACK
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-#define gcItemMaxSpaceGet(sp, a1, a2) ((uintptr_t)(uint32_t)(gcItemMaxSpaceGet)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#endif
-#else
-extern uintptr_t gcItemMaxSpaceGet(uintptr_t, uintptr_t *);
-#define gcItemMaxSpaceGet(sp, ...) (gcItemMaxSpaceGet)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
-#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
-uint32_t item_find_in_bags_by_name(uintptr_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t item_find_in_bags_by_name(uintptr_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_f (*(uint8_t *)(uintptr_t)(xi_my + (-15)))
 #define l_e (*(uint8_t *)(uintptr_t)(xi_my + (-14)))
 #define l_d (*(uint8_t *)(uintptr_t)(xi_my + (-13)))
 #define l_c (*(struct o_10018370_0 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_2c;
-    uintptr_t l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6146 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_100013c0_t3 l_1c;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     uint8_t l_f;
     uint8_t l_e;
     uint8_t l_d;
@@ -103,7 +81,7 @@ uint32_t item_find_in_bags_by_name(uintptr_t arg2, uint32_t arg3, uint32_t in_cf
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct o_10001e70_v187 *t9;
+    struct o_10001520_v178 *t9;
     l_14.f_0 = in_ebx;
     l_18.f_0 = in_ebp;
     l_1c.f_0 = in_esi;
@@ -140,7 +118,7 @@ uint32_t item_find_in_bags_by_name(uintptr_t arg2, uint32_t arg3, uint32_t in_cf
     *out_ecx = g_104dfd98;
     *out_edx = t1;
     t2 = g_104dfd98;
-    t3 = gcItemMaxSpaceGet(-40, ebp, out_ecx);
+    t3 = gcItemMaxSpaceGet((struct o_100eb940_1 *)ebp, out_ecx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     l_d = (uint8_t)((uint8_t)t3);
@@ -158,12 +136,12 @@ uint32_t item_find_in_bags_by_name(uintptr_t arg2, uint32_t arg3, uint32_t in_cf
     edi = (((uint32_t)ebp * 0xdecu) + (uint32_t)t2) + 0x9894u;
 L_101efd7a:;
     l_24.f_0 = ebp;
-    l_28 = (uintptr_t)((struct o_101efd00_v30 *)edi);
+    l_28.f_0 = (uintptr_t)((struct o_101efd00_v30 *)edi);
     *out_ebx = ebx;
     *out_eax = eax;
     {
         l_20.f_0 = l_20.f_0;
-        t6 = (XI_AT(-44) CTkEquip_IsEquipment_wrapper((uintptr_t)((void *)ecx), (struct o_101cc3a0_1 *)((struct o_101efd00_v30 *)edi), ebp, (*out_eax), edx, out_ecx));
+        t6 = CTkEquip_IsEquipment_wrapper((uintptr_t)((void *)ecx), (struct o_101cc3a0_1 *)((struct o_101efd00_v30 *)edi), ebp, (*out_eax), edx, out_ecx);
     }
     t7 = (*out_ecx);
     t8 = (*out_edx);
@@ -193,7 +171,7 @@ L_101efd9f:;
     t10 = ((struct o_101efd00_v30 *)edi)->f_0;
     {
         pnx_callee_eax = (*out_eax);
-        t11 = CTkItemData_LoadItemDataNow_NOICON(-40, 0x0u, (uintptr_t)t9, t10, (*out_edi), (*out_edx), (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t11 = (XI_AT(-40) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t9, t10, (*out_edi), (*out_edx), (*out_esi), (void *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t12 = ((void *)(*out_ecx));
     t13 = (*out_edx);
@@ -227,7 +205,7 @@ L_101efd9f:;
     t18 = (uintptr_t)((void *)(*out_ecx));
     t19 = (*out_edx);
     l_24.f_0 = (uintptr_t)t17;
-    l_28 = (uintptr_t)(&l_c);
+    l_28.f_0 = (uintptr_t)(&l_c);
     *out_ebx = ebx;
     *out_eax = (uintptr_t)(&l_c);
     *out_edx = t19;
@@ -241,7 +219,7 @@ L_101efd9f:;
         t22 = (XiString_c_str((struct o_1018d470_0 *)(&l_c), &pnx_callee_eax), pnx_callee_eax);
     }
     l_24.f_0 = t22;
-    l_28 = esi + 0x1b4u;
+    l_28.f_0 = esi + 0x1b4u;
     l_2c.f_0 = arg2;
     *out_edx = arg2;
     t23 = XI_CALL_AT(-32, (uintptr_t)g_10662f60, 0x12u, (uintptr_t)0u, (uintptr_t)(esi + 0x1b4u), (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)(esi + 0x1b4u), (uintptr_t)t22);
@@ -322,8 +300,6 @@ L_101efe88:;
     return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
 }
 
-#undef gcItemMaxSpaceGet
-#undef CTkItemData_LoadItemDataNow_NOICON
 #undef l_14
 #undef l_18
 #undef l_1c
@@ -337,4 +313,4 @@ L_101efe88:;
 #undef l_f
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_find_in_bags_by_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a9) item_find_in_bags_by_name((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define item_find_in_bags_by_name(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a9) item_find_in_bags_by_name((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

@@ -4,7 +4,7 @@
 
 uintptr_t XiEvent_GetGlobalDword(void)
 {
-    return (uint32_t)((int8_t)((struct o_104896e4 *)&g_10489108.a_0[375])->f_0_1);
+    return (uint32_t)((int8_t)g_104896e4);
     return 0u;
 }
 

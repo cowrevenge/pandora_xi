@@ -4,7 +4,7 @@
 #include "XiSkeletonActor_fn_10074380_10074380.h"
 #include "XiSkeletonActor_fn_100743d0_100743d0.h"
 
-uintptr_t ResourceIter_Start(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t ResourceIter_Start(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -30,14 +30,14 @@ uintptr_t ResourceIter_Start(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uin
     ((struct o_100742b0_0 *)self)->f_c = (uint32_t)(arg3 & (uint32_t)arg4);
     ((struct o_100742b0_0 *)self)->f_10 = arg4;
     ((struct o_100742b0_0 *)self)->f_18 = 0u;
-    if (g_1047cf80[(int32_t)arg2] == 0)
+    if (g_1047cf80[(int32_t)((uint32_t)arg2)] == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = g_1047cf80[(int32_t)arg2];
-        eax = ((struct o_10004ed0_0 *)eax)->f_0;
+        eax = g_1047cf80[(int32_t)((uint32_t)arg2)];
+        eax = (uintptr_t)(*((struct o_n21965 **)eax));
     }
     ((struct o_100742b0_0 *)self)->f_14 = eax;
     *out_edx = arg3 & (uint32_t)arg4;
@@ -67,4 +67,4 @@ uintptr_t ResourceIter_Start(uintptr_t self, uintptr_t arg4, uintptr_t arg1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ResourceIter_Start(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) ResourceIter_Start((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define ResourceIter_Start(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) ResourceIter_Start((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

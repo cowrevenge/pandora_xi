@@ -10,7 +10,7 @@ void CMediaSample_global_state_virtual_call_routine(struct o_1021df90_0 *self, u
     uintptr_t eax;
     uint32_t ebx;
     uint32_t edx;
-    struct o_100030c0_v5 ***esi;
+    struct o_1000c7c0_v3 ***esi;
     uintptr_t t1;
     uint32_t t2;
     self->f_0 = (struct o_1025e480_t32 *)c_1033be90;
@@ -20,7 +20,7 @@ void CMediaSample_global_state_virtual_call_routine(struct o_1021df90_0 *self, u
     self->f_e4 = (uintptr_t)c_1033be08;
     edx = in_edx;
     ebx = 4u;
-    esi = (struct o_100030c0_v5 ***)(&self->f_174);
+    esi = (struct o_1000c7c0_v3 ***)(&self->f_174);
 L_1021dfc8:;
     if ((*esi) == 0)
     {
@@ -29,9 +29,9 @@ L_1021dfc8:;
     else
     {
         eax = (uintptr_t)(*esi);
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        *out_eax = (uintptr_t)((struct o_1000c7c0_v3 **)eax);
         *out_edx = edx;
-        t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_1000c7c0_v3 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000c7c0_v3 **)eax)), (uintptr_t)((struct o_1000c7c0_v3 **)eax));
         t2 = (uint32_t)(*out_edx);
         *esi = 0;
         eax = t1;

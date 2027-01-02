@@ -5,29 +5,18 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "item_list_row_reset_colors_101f4af0.h"
+#include "menu_menu_levmeri_step_get_job_level_wrapper_c_1014a700.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: menu_menu_levmeri_step_get_job_level_wrapper_c */
-#ifdef XI_JUDGE32
-#include "menu_menu_levmeri_step_get_job_level_wrapper_c_1014a700.h"
-#ifdef XI_STACK
-#define menu_menu_levmeri_step_get_job_level_wrapper_c(sp, a0, a1, a2, a4, a5, a6) (menu_menu_levmeri_step_get_job_level_wrapper_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define menu_menu_levmeri_step_get_job_level_wrapper_c(sp, a0, a1, a2, a4, a5, a6) (menu_menu_levmeri_step_get_job_level_wrapper_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void menu_menu_levmeri_step_get_job_level_wrapper_c(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define menu_menu_levmeri_step_get_job_level_wrapper_c(sp, ...) (menu_menu_levmeri_step_get_job_level_wrapper_c)(__VA_ARGS__)
-#endif
 void menu_menu_levmeri(uintptr_t self, uintptr_t arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -138,7 +127,7 @@ L_1014a6cd:;
         ((struct o_1014a650_0 *)self)->f_54 = (uint8_t)0u;
         *out_eax = arg1;
         *out_edx = edx;
-        t11 = (menu_menu_levmeri_step_get_job_level_wrapper_c(-12, self, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t11 = ((XI_AT(-12) menu_menu_levmeri_step_get_job_level_wrapper_c((struct o_1014a700_0 *)self, (*out_edx), (*out_esi), &pnx_callee_eax, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t12 = (*out_edx);
         {
             pnx_callee_eax = (*out_eax);
@@ -149,7 +138,6 @@ L_1014a6cd:;
     return;
 }
 
-#undef menu_menu_levmeri_step_get_job_level_wrapper_c
 #undef l_8
 #undef l_c
 

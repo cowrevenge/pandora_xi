@@ -31,7 +31,7 @@ uintptr_t YmSoundElem_YmSoundElem_stop_sep(struct o_10036420_0 *self, uintptr_t 
             else
             {
                 eax = *((uintptr_t *)eax);
-                t1 = SoundVolume_SendStopToLobby((struct o_10036230_v29 *)eax, (struct o_10035fb0_v13 *)ecx);
+                t1 = SoundVolume_SendStopToLobby((struct o_10036b90_0 *)eax, (struct o_10035fb0_v13 *)ecx);
                 eax = t1;
             }
         }

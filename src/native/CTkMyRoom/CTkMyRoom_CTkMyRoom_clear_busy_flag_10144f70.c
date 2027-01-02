@@ -4,7 +4,7 @@
 
 void CTkMyRoom_CTkMyRoom_clear_busy_flag(struct o_10144f70_0 *param_1)
 {
-    param_1->f_16_1 = (uint8_t)0;
+    param_1->a_0[0].f_16_1 = (uint8_t)0;
     return;
 }
 

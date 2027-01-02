@@ -14,19 +14,19 @@ void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(struct o_10119020_0 *self, uint32_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6653 l_8;
+    float l_4;
 #endif
     double d10;
     double d12;
@@ -35,18 +35,18 @@ void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(struct o_10119020_0 *self, uint32_
     double d5;
     double d6;
     uint32_t t1;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
+    uintptr_t t18;
+    uintptr_t t19;
     uintptr_t t2;
     uint32_t t21;
-    uint32_t t22;
+    uintptr_t t22;
     struct o_10119020_4 *t23;
-    uint32_t t24;
+    uintptr_t t24;
     uint32_t t3;
     struct o_10119020_4 *t4;
     uint32_t t7;
@@ -74,10 +74,10 @@ void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(struct o_10119020_0 *self, uint32_
     t7 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
-    d10 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)l_4.f_0));
+    d10 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)l_4));
     self->f_3a_2 = (uint16_t)((uint16_t)t7);
     t11 = (uint32_t)((int16_t)t4->f_2_2);
-    *(uint32_t *)&l_4.f_0 = t11;
+    *(uint32_t *)&l_4 = (uint32_t)t11;
     arg_0x4 = xi_as_u32((float)((float)d10));
     *out_edx = t9;
     d12 = xi_fr(pnx_fcw, ((double)((int32_t)t11)) * ((double)xi_as_f32((uint32_t)arg_0x4)));
@@ -86,15 +86,15 @@ void CTkMenuCtrlData_BlurFrame_P8KaWindowssss(struct o_10119020_0 *self, uint32_
     t14 = (uint32_t)(*out_edx);
     self->f_3c_2 = (uint16_t)((uint16_t)t13);
     t15 = (uint32_t)((int16_t)t4->f_4_2);
-    *(uint32_t *)&l_4.f_0 = t15;
+    *(uint32_t *)&l_4 = (uint32_t)t15;
     *out_ecx = t15;
     d16 = xi_fr(pnx_fcw, ((double)((int32_t)t15)) * d5);
     xi_fpush(pnx_st, pnx_top, d16);
     t17 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    t18 = (uint32_t)(*out_ecx);
+    t18 = (*out_ecx);
     self->f_3e_2 = (uint16_t)((uint16_t)t17);
     t19 = (uint32_t)((int16_t)t4->f_6_2);
-    *(uint32_t *)&l_4.f_0 = t19;
+    *(uint32_t *)&l_4 = (uint32_t)t19;
     d20 = xi_fr(pnx_fcw, ((double)((int32_t)t19)) * ((double)xi_as_f32((uint32_t)arg_0x4)));
     xi_fpush(pnx_st, pnx_top, d20);
     t21 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
@@ -104,7 +104,7 @@ L_101190ce:;
     t22 = ((struct o_10119020_4 *)arg_0x4)->f_0_4;
     t23 = ((struct o_10119020_4 *)arg_0x4);
     self->f_3a_4 = t22;
-    t24 = (uint32_t)t23->f_4_4;
+    t24 = t23->f_4_4;
     self->f_3e_4 = t24;
     return;
 }

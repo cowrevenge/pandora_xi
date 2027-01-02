@@ -12,8 +12,7 @@ uintptr_t MenuPanelsSubD_OnDrawPrimitive_inner_step_shared_step(uintptr_t arg1, 
     *out_eax = arg1;
     {
         reg_ecx = (uintptr_t)(&g_10668380.a_0[(int32_t)((uint32_t)arg1)]);
-        MenuPanelsSubC_OnDrawPrimitive_forward_helper((*out_eax), &reg_ecx, &reg_edx);
-        t1 = 0;
+        t1 = ((uint8_t *)MenuPanelsSubC_OnDrawPrimitive_forward_helper((*out_eax), &reg_ecx, &reg_edx, arg2));
     }
     if ((*t1) != 0x2bu)
     {

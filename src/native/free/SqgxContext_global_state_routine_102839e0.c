@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqgxContext_global_state_routine_102839e0.h"
 
-uintptr_t SqgxContext_global_state_routine(struct o_1011b3b0_v237 *arg1, uintptr_t *out_edx)
+uintptr_t SqgxContext_global_state_routine(struct o_1001a420_v322 *arg1, uintptr_t *out_edx)
 {
     uintptr_t t1;
     uintptr_t t2;
@@ -22,4 +22,4 @@ uintptr_t SqgxContext_global_state_routine(struct o_1011b3b0_v237 *arg1, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqgxContext_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)SqgxContext_global_state_routine((struct o_1011b3b0_v237 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))
+#define SqgxContext_global_state_routine(a0, a1) ((uint32_t)(uintptr_t)SqgxContext_global_state_routine((struct o_1001a420_v322 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

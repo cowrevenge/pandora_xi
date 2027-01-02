@@ -2,19 +2,13 @@
 #define XI_TYPED
 #include "XiAtelMess_fn_100c3300_100c3300.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "XiAtelMess_XiAtelMess_set_line_100c3060.h"
 #include "XiAtelMess_fn_100c3020_100c3020.h"
 #include "XiAtelMess_fn_100c3030_100c3030.h"
 #include "XiAtelMess_list_append_100c3260.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-/* not converted yet: XiAtelMess_XiAtelMess_set_line */
-#ifdef XI_JUDGE32
-#include "XiAtelMess_XiAtelMess_set_line_100c3060.h"
-#define XiAtelMess_XiAtelMess_set_line(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XiAtelMess_XiAtelMess_set_line)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-extern void XiAtelMess_XiAtelMess_set_line(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10078260_15 *arg1, struct o_100ad5e0_1 *arg3, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10007ef0_v99 *arg1, struct o_100ad5e0_1 *arg3, uintptr_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t eax;
@@ -64,7 +58,7 @@ uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintp
         edx = t6;
         esi = t1;
         t9 = g_10485f7a.f_0_2;
-        arg_0x8 = (arg_0x8 & 0xffff0000u) | (uint16_t)t9;
+        arg_0x8 = (uint32_t)((uint16_t)t9);
         eax = ((uint32_t)eax & 0xffff0000u) | t9;
         ebx = arg_0x8;
     }
@@ -94,7 +88,7 @@ uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintp
         ecx = t14;
         edx = t15;
         t19 = g_10485f7a.f_0_2;
-        arg_0x8 = (arg_0x8 & 0xffff0000u) | (uint16_t)t19;
+        arg_0x8 = (uint32_t)((uint16_t)t19);
         ecx = ((uint32_t)ecx & 0xffff0000u) | t19;
         edi = (uint32_t)arg_0x8;
     }
@@ -120,7 +114,7 @@ uintptr_t XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uint32_t arg4, uintp
     eax = t20;
     *out_esi = (uintptr_t)esi;
     *out_edx = (uintptr_t)arg1;
-    t22 = (XiAtelMess_XiAtelMess_set_line(eax, (uintptr_t)arg1, (uintptr_t)esi, (uintptr_t)arg3, arg4, arg5, edi, ebx, arg6, out_eax), (*out_eax));
+    t22 = (XiAtelMess_XiAtelMess_set_line((struct o_100c3060_0 *)eax, (uintptr_t)arg1, (uintptr_t)esi, (struct o_100c3060_3 *)arg3, arg4, arg5, edi, ebx, arg6, out_eax), (*out_eax));
     t23 = (*out_edx);
     *out_edx = t23;
     t24 = XiAtelMess_list_append((struct o_100c3260_0 *)self, (struct o_100c3260_1 *)t22, out_edx);
@@ -138,7 +132,5 @@ L_100c33b1:;
     return t26;
 }
 
-#undef XiAtelMess_XiAtelMess_set_line
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_fn_100c3300(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10078260_15 *)(uintptr_t)(a4), (struct o_100ad5e0_1 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define XiAtelMess_fn_100c3300(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10007ef0_v99 *)(uintptr_t)(a4), (struct o_100ad5e0_1 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

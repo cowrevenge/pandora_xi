@@ -3,7 +3,7 @@
 #include "CMoTask_do__allshl_100766f0.h"
 #include "free_allshl_10312a60_10312a60.h"
 
-uint32_t CMoTask_do__allshl(struct o_10064440_0 *arg1, uint32_t in_eax, uintptr_t *out_edx)
+uint32_t CMoTask_do__allshl(struct o_10067de0_1 *arg1, uint32_t in_eax, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t ebp;
@@ -59,4 +59,4 @@ L_10076723:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTask_do__allshl(a0, a1, a2, a3) CMoTask_do__allshl((struct o_10064440_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define CMoTask_do__allshl(a0, a1, a2, a3) CMoTask_do__allshl((struct o_10067de0_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

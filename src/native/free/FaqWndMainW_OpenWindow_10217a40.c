@@ -8,30 +8,19 @@
 #include "FDtXiGetGmNoticeFile_10115220.h"
 #include "FDtXiRequestGmParam_10113250.h"
 #include "FaqWndMainW_OpenWindow_step_ctor_10112bd0.h"
-
-/* not converted yet: XiTextInputContext_ctor */
-#ifdef XI_JUDGE32
 #include "XiTextInputContext_ctor_101c5be0.h"
-#ifdef XI_STACK
-#define XiTextInputContext_ctor(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(XiTextInputContext_ctor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define XiTextInputContext_ctor(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(XiTextInputContext_ctor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t XiTextInputContext_ctor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiTextInputContext_ctor(sp, ...) (XiTextInputContext_ctor)(__VA_ARGS__)
-#endif
-void FaqWndMainW_OpenWindow(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void FaqWndMainW_OpenWindow(uint32_t pnx_entry, uintptr_t self, uintptr_t in_cf, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -638,9 +627,9 @@ E_10217b29:;
         eax = t5;
         edx = t7;
     E_10217b3a:;
-        *out_eax = (uintptr_t)((struct o_1014ef20_v30 *)eax);
+        *out_eax = eax;
         *out_edx = edx;
-        t8 = XiTextInputContext_ctor(-52, (uintptr_t)((struct o_1014ef20_v30 *)eax), (uintptr_t)c_102176d0, (uintptr_t)(&g_103d3c84), 0x14au, 0x3cu, 0x78u, 8u, 0x96u, self, 0u, &pnx_callee_eax, out_ecx);
+        t8 = (XI_AT(-52) XiTextInputContext_ctor((struct o_101c5be0_0 *)eax, (uintptr_t)c_102176d0, (uintptr_t)(&g_103d3c84), 0x14au, 0x3cu, 0x78u, 8u, 0x96u, self, 0u, &pnx_callee_eax, out_ecx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;
@@ -674,7 +663,7 @@ E_10217b68:;
         edx = t13;
         goto L_10217bc5;
     }
-    ecx = (uintptr_t)g_104e170c;
+    ecx = g_104e170c;
     edx = t13;
 E_10217b96:;
     if (((struct o_10217a40_v277 *)ecx)->f_8e8 == 4u)
@@ -694,7 +683,7 @@ E_10217ba6:;
         goto L_10217c40;
     }
 E_10217baf:;
-    ((XI_AT(-24) FDtBrowser_ResetAll((struct o_1010a5f0_0 *)((struct o_10217a40_v282 *)ecx), 0u, (*out_eax), (uint32_t)(*out_ebp), (*out_ebx), edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    ((XI_AT(-24) FDtBrowser_ResetAll((struct o_1010a5f0_0 *)((struct o_10217a40_v282 *)ecx), 0u, (*out_eax), (*out_ebp), (*out_ebx), edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -795,7 +784,7 @@ E_10217c21:;
         pnx_callee_eax = (*out_eax);
         t20 = ((XI_AT(-32) FaqWndMainW_OpenWindow_step_ctor((struct o_10112bd0_0 *)((struct o_10217a40_v337 *)edi), esi, 0u, t18, (struct o_1010a270_0 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), ((struct o_10217a40_v337 *)pnx_callee_eax));
     }
-    g_104e170c = (struct o_101133c0_v5 *)t20;
+    g_104e170c = (uintptr_t)t20;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -815,7 +804,7 @@ E_10217c09:;
     goto L_10217c0e;
 L_10217c3a:;
 E_10217c3a:;
-    g_104e170c = 0;
+    g_104e170c = 0u;
 L_10217c40:;
 E_10217c40:;
     *out_ebx = in_ebx;
@@ -825,11 +814,10 @@ E_10217c40:;
     return;
 }
 
-#undef XiTextInputContext_ctor
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndMainW_OpenWindow(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) FaqWndMainW_OpenWindow(((a0) == 0x10217b1cu ? 1u : (a0) == 0x10217b22u ? 2u : (a0) == 0x10217b29u ? 3u : (a0) == 0x10217b3au ? 4u : (a0) == 0x10217b5eu ? 5u : (a0) == 0x10217b60u ? 6u : (a0) == 0x10217b68u ? 7u : (a0) == 0x10217b96u ? 8u : (a0) == 0x10217ba1u ? 9u : (a0) == 0x10217ba6u ? 10u : (a0) == 0x10217bafu ? 11u : (a0) == 0x10217bbau ? 12u : (a0) == 0x10217bc5u ? 13u : (a0) == 0x10217bdau ? 14u : (a0) == 0x10217bdfu ? 15u : (a0) == 0x10217be4u ? 16u : (a0) == 0x10217bebu ? 17u : (a0) == 0x10217beeu ? 18u : (a0) == 0x10217bf0u ? 19u : (a0) == 0x10217bf7u ? 20u : (a0) == 0x10217bfbu ? 21u : (a0) == 0x10217c02u ? 22u : (a0) == 0x10217c09u ? 23u : (a0) == 0x10217c0eu ? 24u : (a0) == 0x10217c21u ? 25u : (a0) == 0x10217c3au ? 26u : (a0) == 0x10217c40u ? 27u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define FaqWndMainW_OpenWindow(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) FaqWndMainW_OpenWindow(((a0) == 0x10217b1cu ? 1u : (a0) == 0x10217b22u ? 2u : (a0) == 0x10217b29u ? 3u : (a0) == 0x10217b3au ? 4u : (a0) == 0x10217b5eu ? 5u : (a0) == 0x10217b60u ? 6u : (a0) == 0x10217b68u ? 7u : (a0) == 0x10217b96u ? 8u : (a0) == 0x10217ba1u ? 9u : (a0) == 0x10217ba6u ? 10u : (a0) == 0x10217bafu ? 11u : (a0) == 0x10217bbau ? 12u : (a0) == 0x10217bc5u ? 13u : (a0) == 0x10217bdau ? 14u : (a0) == 0x10217bdfu ? 15u : (a0) == 0x10217be4u ? 16u : (a0) == 0x10217bebu ? 17u : (a0) == 0x10217beeu ? 18u : (a0) == 0x10217bf0u ? 19u : (a0) == 0x10217bf7u ? 20u : (a0) == 0x10217bfbu ? 21u : (a0) == 0x10217c02u ? 22u : (a0) == 0x10217c09u ? 23u : (a0) == 0x10217c0eu ? 24u : (a0) == 0x10217c21u ? 25u : (a0) == 0x10217c3au ? 26u : (a0) == 0x10217c40u ? 27u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

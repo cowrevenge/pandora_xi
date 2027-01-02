@@ -3,7 +3,7 @@
 #include "XiAtelBuff_fn_100977f0_100977f0.h"
 #include "XiAtelBuff_fn_100973f0_100973f0.h"
 
-uint32_t XiAtelBuff_fn_100977f0(struct o_100977f0_0 *self, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
+uintptr_t XiAtelBuff_fn_100977f0(struct o_100977f0_0 *self, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +24,7 @@ uint32_t XiAtelBuff_fn_100977f0(struct o_100977f0_0 *self, uint32_t in_edi, uint
         goto L_10097822;
     }
     eax = self->f_120;
-    if ((self->f_128 & 8u) != 0u)
+    if ((self->f_128_1 & 8u) != 0u)
     {
         edx = in_edx;
         goto L_10097822;
@@ -40,7 +40,7 @@ uint32_t XiAtelBuff_fn_100977f0(struct o_100977f0_0 *self, uint32_t in_edi, uint
         goto L_10097825;
     }
     edx = ((uint32_t)in_edx & 0xffffff00u) | g_104807f5;
-    if (self->f_12e & 1u)
+    if (self->f_12e_1 & 1u)
     {
         goto L_10097822;
     }
@@ -56,9 +56,9 @@ L_10097825:;
     {
         goto L_10097822;
     }
-    if (((int8_t)self->f_130) < 0)
+    if (((int8_t)self->f_130_1) < 0)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_130;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_130_1;
         goto L_10097822;
     }
 L_10097834:;
@@ -73,4 +73,4 @@ L_10097834:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_fn_100977f0(a0, a1, a2, a3, a4, a5) (XI_SP(a4) XiAtelBuff_fn_100977f0((struct o_100977f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define XiAtelBuff_fn_100977f0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) XiAtelBuff_fn_100977f0((struct o_100977f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

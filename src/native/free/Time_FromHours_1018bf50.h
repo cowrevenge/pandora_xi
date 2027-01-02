@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t Time_FromHours(struct o_10037b30_v12 *self, uintptr_t arg1);
+uintptr_t Time_FromHours(uintptr_t *self, uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Time_FromHours(a0, a1, a2) ((uint32_t)(uintptr_t)Time_FromHours((struct o_10037b30_v12 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define Time_FromHours(a0, a1, a2) ((uint32_t)(uintptr_t)Time_FromHours((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
 #endif

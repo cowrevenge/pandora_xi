@@ -7,7 +7,7 @@
 #include "free_set_errno_1031fea9_1031fea9.h"
 #include "free_umatherr_1031fe21_1031fe21.h"
 
-uint32_t free_except2_1031f8b2(unsigned char *self, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double arg_0xc, double arg_0x14, double arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_except2_1031f8b2(unsigned char *self, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double arg_0xc, double arg_0x14, double arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t arg_0x18, uint32_t in_c0)
 {
     uint32_t pnx_callee_eax = 0u;
 
@@ -70,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x84u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x5cu;
-        t6 = (free_raise_exc_1031f957(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), in_esi, (pnx_esp - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t6 = (free_raise_exc_1031f957(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), in_esi, (pnx_esp - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), (uint32_t)(pnx_sp0_src + (uint32_t)(36)), arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint32_t)(pnx_sp0_src + (uint32_t)(28)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, 0u), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;

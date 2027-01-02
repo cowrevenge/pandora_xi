@@ -33,7 +33,7 @@ uint32_t recv_0x064_preference_data(uint32_t pnx_entry, struct o_100f8870_1 *arg
     t2 = ((struct o_10014220_v6 *)g_104dfd98)->f_1c79c;
     *out_eax = t2;
     *out_ecx = (uintptr_t)(&arg3->p_c);
-    t3 = recv_0x064_inner_step(t2, (struct o_10001e70_v187 *)(&arg3->p_c), t1, out_ecx, out_edx);
+    t3 = recv_0x064_inner_step(t2, (struct o_10001520_v178 *)(&arg3->p_c), t1, out_ecx, out_edx);
     t4 = (*out_ecx);
     eax = t3;
     ecx = t4;

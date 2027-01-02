@@ -4,17 +4,17 @@
 
 void M4fRotateByOrder_wrapper_inner_step(struct o_10296ac0_0 *arg1, struct o_1027a9f0_0 *arg2, uint32_t in_df, uintptr_t in_edi, uintptr_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     float l_24;
-    struct o_10014390_v713 l_20;
-    struct o_10014390_v713 l_1c;
-    struct o_10014390_v713 l_18;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
-    struct o_10014390_v713 l_4;
+    struct o_10005a40_v6653 l_20;
+    struct o_10005a40_v6653 l_1c;
+    struct o_10005a40_v6653 l_18;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
     double d1;
     double d2;
     double d3;

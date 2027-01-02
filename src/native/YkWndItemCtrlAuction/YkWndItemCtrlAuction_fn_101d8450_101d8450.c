@@ -45,9 +45,9 @@ uintptr_t YkWndItemCtrlAuction_fn_101d8450(struct o_101d8450_0 *self, uint32_t i
         eax = ((uint32_t)ecx * 0x54u) + (uint32_t)edx;
         eax = (uintptr_t)((struct o_101d8450_v10 *)eax)->f_48;
     L_101d848b:;
-        if (((struct o_10057e10_v161 *)eax) != 0)
+        if (((struct o_1004e8d0_v10344 *)eax) != 0)
         {
-            if (((struct o_10057e10_v161 *)eax)->f_4 != ((uint32_t)((int16_t)self->f_8a0)))
+            if (((struct o_1004e8d0_v10344 *)eax)->f_4 != ((uint32_t)((int16_t)self->f_8a0)))
             {
                 edx = (uint32_t)((int16_t)self->f_8a0);
             }
@@ -55,7 +55,7 @@ uintptr_t YkWndItemCtrlAuction_fn_101d8450(struct o_101d8450_0 *self, uint32_t i
             {
                 edx = (uint32_t)((int16_t)self->f_8a0);
                 *out_edx = edx;
-                t1 = (XI_AT(-16) YkWndList_SetCurPos((uintptr_t)self, ecx, 0u, 0u, (uintptr_t)((struct o_10057e10_v161 *)eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
+                t1 = (XI_AT(-16) YkWndList_SetCurPos((uintptr_t)self, ecx, 0u, 0u, (uintptr_t)((struct o_1004e8d0_v10344 *)eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx));
                 t2 = (*out_edx);
                 eax = t1;
                 edx = t2;

@@ -66,12 +66,12 @@ uintptr_t V3fPrint(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg
     ecx = t1;
     edx = t2;
 E_10274ada:;
-    d3 = (double)((struct o_1001e6d0_1 *)arg1)->f_8;
-    d4 = (double)((struct o_1001e6d0_1 *)arg1)->f_4;
+    d3 = (double)((struct o_10003890_v392 *)arg1)->f_8;
+    d4 = (double)((struct o_10003890_v392 *)arg1)->f_4;
     reg_eax = arg1;
     {
-        l_18.f_0 = (uint32_t)cow_dlo((double)((struct o_1001e6d0_1 *)arg1)->f_0);
-        l_14.f_0 = (uint32_t)cow_dhi((double)((struct o_1001e6d0_1 *)arg1)->f_0);
+        l_18.f_0 = (uint32_t)cow_dlo((double)((struct o_10003890_v392 *)arg1)->f_0);
+        l_14.f_0 = (uint32_t)cow_dhi((double)((struct o_10003890_v392 *)arg1)->f_0);
         l_10.f_0 = (uint32_t)cow_dlo(d4);
         l_c.f_0 = (uint32_t)cow_dhi(d4);
         l_8.f_0 = (uint32_t)cow_dlo(d3);

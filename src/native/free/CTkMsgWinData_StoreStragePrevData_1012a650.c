@@ -2,23 +2,12 @@
 #define XI_TYPED
 #include "CTkMsgWinData_StoreStragePrevData_1012a650.h"
 #include "CTkMsgWinData_CTkMsgWinData_parse_log_line_header_10128060.h"
+#include "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata_10129090.h"
 #include "CTkMsgWinData_isTargetLog_101299f0.h"
 #include "CTkMsgWinData_seekStrageData_1012a820.h"
 #include "TextInputFiles_LogLineBack_1018ec50.h"
 
-/* not converted yet: CTkMsgWinData_CTkMsgWinData_storeBuffSqdata */
-#ifdef XI_JUDGE32
-#include "CTkMsgWinData_CTkMsgWinData_storeBuffSqdata_10129090.h"
-#ifdef XI_STACK
-#define CTkMsgWinData_CTkMsgWinData_storeBuffSqdata(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata)((struct CTkMsgWinData *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define CTkMsgWinData_CTkMsgWinData_storeBuffSqdata(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(CTkMsgWinData_CTkMsgWinData_storeBuffSqdata)((struct CTkMsgWinData *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t CTkMsgWinData_CTkMsgWinData_storeBuffSqdata(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMsgWinData_CTkMsgWinData_storeBuffSqdata(sp, ...) (CTkMsgWinData_CTkMsgWinData_storeBuffSqdata)(__VA_ARGS__)
-#endif
-uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a650_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1012a650_1 *machine_ebp, struct o_10004eb0_0 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a650_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1012a650_1 *machine_ebp, struct o_10126c60_14 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -34,14 +23,14 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-72)))
 #define l_41 (*(uint8_t *)(uintptr_t)(xi_my + (-65)))
 #define l_40 (*(uintptr_t *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_101295d0_v131 *)(uintptr_t)(xi_my + (-60)))
@@ -58,14 +47,14 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
     struct o_100013c0_t3 l_70;
     struct o_100013c0_t3 l_6c;
     struct o_100013c0_t3 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
-    uintptr_t l_54;
-    struct o_10010020_4 l_50;
-    struct o_10010020_4 l_4c;
-    uintptr_t l_48;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6146 l_54;
+    struct o_10005a40_v6732 l_50;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6146 l_48;
     uint8_t l_41;
     uintptr_t l_40;
     struct o_101295d0_v131 l_3c;
@@ -87,7 +76,7 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    struct o_10004eb0_0 *t5;
+    struct o_10126c60_14 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -101,13 +90,13 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
             ebx = (uintptr_t)machine_ebx;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_54;
+            in_edi = l_54.f_0;
             in_esi = l_50.f_0;
             in_ebp = l_4c.f_0;
-            in_ebx = l_48;
+            in_ebx = l_48.f_0;
             *out_ebp = l_4c.f_0;
-            *out_ebx = l_48;
-            *out_edi = l_54;
+            *out_ebx = l_48.f_0;
+            *out_edi = l_54.f_0;
             *out_esi = l_50.f_0;
             goto E_1012a665;
         case 2:
@@ -118,13 +107,13 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
             self = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_54;
+            in_edi = l_54.f_0;
             in_esi = l_50.f_0;
             in_ebp = l_4c.f_0;
-            in_ebx = l_48;
+            in_ebx = l_48.f_0;
             *out_ebp = l_4c.f_0;
-            *out_ebx = l_48;
-            *out_edi = l_54;
+            *out_ebx = l_48.f_0;
+            *out_edi = l_54.f_0;
             *out_esi = l_50.f_0;
             goto E_1012a671;
         case 3:
@@ -207,10 +196,10 @@ uintptr_t CTkMsgWinData_StoreStragePrevData(uint32_t pnx_entry, struct o_1012a65
         default:
             break;
     }
-    l_48 = in_ebx;
+    l_48.f_0 = in_ebx;
     l_4c.f_0 = in_ebp;
     l_50.f_0 = in_esi;
-    l_54 = in_edi;
+    l_54.f_0 = in_edi;
     l_41 = (uint8_t)0u;
     if (((int32_t)self->f_0) > 0)
     {
@@ -238,9 +227,9 @@ E_1012a671:;
     }
     eax = t1;
 E_1012a67d:;
-    *out_ebx = l_48;
+    *out_ebx = l_48.f_0;
     *out_esi = l_50.f_0;
-    *out_edi = l_54;
+    *out_edi = l_54.f_0;
     *out_ebp = l_4c.f_0;
     return eax;
 L_1012a687:;
@@ -264,7 +253,7 @@ E_1012a69a:;
     {
         pnx_callee_eax = (*out_eax);
         *out_ecx = (uintptr_t)(&l_3c);
-        t5 = ((struct o_10004eb0_0 *)(XI_AT(-100) CTkMsgWinData_CTkMsgWinData_parse_log_line_header(0u, (struct o_10128060_1 *)(&l_3c), (struct o_100179e0_v36 *)(&l_40), 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, (struct x_menu_conf1 *)(*out_ebp), (*out_ebx), (*out_edi), (*out_esi), eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+        t5 = ((struct o_10126c60_14 *)(XI_AT(-100) CTkMsgWinData_CTkMsgWinData_parse_log_line_header(0u, (struct o_10128060_1 *)(&l_3c), (struct o_100091b0_v1021 *)(&l_40), 0u, 0u, in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, (struct x_menu_conf1 *)(*out_ebp), (*out_ebx), (*out_edi), (*out_esi), eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     l_58.f_0 = arg1;
     esi = (uintptr_t)(&l_3c);
@@ -316,9 +305,9 @@ E_1012a6cf:;
     }
     eax = t8;
 E_1012a6de:;
-    *out_ebx = l_48;
+    *out_ebx = l_48.f_0;
     *out_esi = l_50.f_0;
-    *out_edi = l_54;
+    *out_edi = l_54.f_0;
     *out_ebp = l_4c.f_0;
     return ((uint32_t)eax & 0xffffff00u) | l_41;
 L_1012a6ec:;
@@ -328,9 +317,9 @@ E_1012a6ec:;
         goto L_1012a6fc;
     }
 E_1012a6f0:;
-    *out_ebx = l_48;
+    *out_ebx = l_48.f_0;
     *out_esi = l_50.f_0;
-    *out_edi = l_54;
+    *out_edi = l_54.f_0;
     *out_ebp = l_4c.f_0;
     return (uint32_t)eax & 0xffffff00u;
 L_1012a6fc:;
@@ -339,11 +328,11 @@ E_1012a6fc:;
     t10 = l_40;
     l_5c.f_0 = t10;
     l_60.f_0 = (uintptr_t)(&l_3c);
-    l_64.f_0 = (uintptr_t)((struct o_10004eb0_0 *)ebx);
+    l_64.f_0 = (uintptr_t)((struct o_10126c60_14 *)ebx);
     l_68.f_0 = 1u;
     {
         l_58.f_0 = arg2;
-        CTkMsgWinData_CTkMsgWinData_storeBuffSqdata(-108, (uintptr_t)self, t10, 1u, (uintptr_t)((struct o_10004eb0_0 *)ebx), (uintptr_t)(&l_3c), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx);
+        (XI_AT(-108) CTkMsgWinData_CTkMsgWinData_storeBuffSqdata((void *)self, t10, 1u, (uintptr_t)((struct o_10126c60_14 *)ebx), (uintptr_t)(&l_3c), in_df, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx));
     }
     t11 = *(&l_3c.f_c);
     l_41 = (uint8_t)1u;
@@ -351,14 +340,13 @@ E_1012a6fc:;
     eax = t11;
 L_1012a721:;
 E_1012a721:;
-    *out_ebx = l_48;
+    *out_ebx = l_48.f_0;
     *out_esi = l_50.f_0;
-    *out_edi = l_54;
+    *out_edi = l_54.f_0;
     *out_ebp = l_4c.f_0;
     return ((uint32_t)eax & 0xffffff00u) | l_41;
 }
 
-#undef CTkMsgWinData_CTkMsgWinData_storeBuffSqdata
 #undef l_3c
 #undef l_40
 #undef l_41
@@ -384,4 +372,4 @@ E_1012a721:;
 #undef l_94
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_StoreStragePrevData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) CTkMsgWinData_StoreStragePrevData(((a0) == 0x1012a665u ? 1u : (a0) == 0x1012a671u ? 2u : (a0) == 0x1012a67du ? 3u : (a0) == 0x1012a687u ? 4u : (a0) == 0x1012a69au ? 5u : (a0) == 0x1012a6cfu ? 6u : (a0) == 0x1012a6deu ? 7u : (a0) == 0x1012a6ecu ? 8u : (a0) == 0x1012a6f0u ? 9u : (a0) == 0x1012a6fcu ? 10u : (a0) == 0x1012a721u ? 11u : 0u), (struct o_1012a650_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_1012a650_1 *)(uintptr_t)(a10), (struct o_10004eb0_0 *)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))
+#define CTkMsgWinData_StoreStragePrevData(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) ((uint32_t)(uintptr_t)(XI_SP(a14) CTkMsgWinData_StoreStragePrevData(((a0) == 0x1012a665u ? 1u : (a0) == 0x1012a671u ? 2u : (a0) == 0x1012a67du ? 3u : (a0) == 0x1012a687u ? 4u : (a0) == 0x1012a69au ? 5u : (a0) == 0x1012a6cfu ? 6u : (a0) == 0x1012a6deu ? 7u : (a0) == 0x1012a6ecu ? 8u : (a0) == 0x1012a6f0u ? 9u : (a0) == 0x1012a6fcu ? 10u : (a0) == 0x1012a721u ? 11u : 0u), (struct o_1012a650_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (struct o_1012a650_1 *)(uintptr_t)(a10), (struct o_10126c60_14 *)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21))))

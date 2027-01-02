@@ -9,8 +9,8 @@ uint32_t InitApplicationDefaults(void)
     g_10456a98.f_0_4 = 0u;
     g_10456a58 = 0x280u;
     g_10456c08 = 0x1e0u;
-    g_10456ac8 = 0u;
-    g_10456a90 = 0u;
+    g_10456ac8.f_0_4 = 0u;
+    g_10456a90.f_0_4 = 0u;
     g_10456acc = 0u;
     g_10456a78 = 0x32u;
     g_10456a88 = 1u;
@@ -46,7 +46,7 @@ uint32_t InitApplicationDefaults(void)
     g_10456bf4 = 1u;
     g_10456a74 = 0u;
     g_10456a8c = 0u;
-    g_10456ae0 = (uint8_t)0u;
+    g_10456ae0.f_0 = (uint8_t)0u;
     g_10456a84 = 0u;
     return 0u;
 }

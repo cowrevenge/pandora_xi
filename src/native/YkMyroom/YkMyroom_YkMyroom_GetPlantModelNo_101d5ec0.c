@@ -1,12 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d5ec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5ec0 */
+#define XI_TYPED
 #include "YkMyroom_YkMyroom_GetPlantModelNo_101d5ec0.h"
 
-uint32_t YkMyroom_YkMyroom_GetPlantModelNo(struct YkMyroom *self, uint32_t arg1, uint32_t arg2)
+uintptr_t YkMyroom_YkMyroom_GetPlantModelNo(struct o_101d5ec0_0 *self, uintptr_t arg1, uintptr_t arg2)
 {
-    uint32_t edx;
-
-    if ((int32_t)arg1 >= 0)
+    uintptr_t edx;
+    if (((int32_t)arg1) >= 0)
     {
         edx = arg1;
     }
@@ -14,5 +13,8 @@ uint32_t YkMyroom_YkMyroom_GetPlantModelNo(struct YkMyroom *self, uint32_t arg1,
     {
         edx = 0u;
     }
-    return xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) + xi_ld32(XI_PTR(unsigned char *, edx * 4u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)) + 0x34u)) + 0x34u));
+    return *(uint32_t *)&((struct o_n22420 *)&self->f_10->a_34[(int32_t)((uint32_t)arg2)])->a_0_1[(int32_t)(self->f_10->a_34[(int32_t)((uint32_t)edx)].f_0_4)];
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_YkMyroom_GetPlantModelNo(a0, a1, a2) ((uint32_t)(uintptr_t)YkMyroom_YkMyroom_GetPlantModelNo((struct o_101d5ec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

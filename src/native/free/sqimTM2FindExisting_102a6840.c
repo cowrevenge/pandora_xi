@@ -1,39 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a6840 */
 #define XI_TYPED
 #include "sqimTM2FindExisting_102a6840.h"
-
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
-#include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-/* not converted yet: sq_path_ends_with_slash */
-#ifdef XI_JUDGE32
-#include "sq_path_ends_with_slash_1028a2b0.h"
-#ifdef XI_STACK
-#define sq_path_ends_with_slash(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(sq_path_ends_with_slash)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define sq_path_ends_with_slash(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(sq_path_ends_with_slash)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t sq_path_ends_with_slash(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define sq_path_ends_with_slash(sp, ...) (sq_path_ends_with_slash)(__VA_ARGS__)
-#endif
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
 #include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
-struct o_102a64f0_15 *sqimTM2FindExisting(uint32_t pnx_entry, void *self, struct o_100da750_v752 *arg1, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+#include "sqMemFree_10276110.h"
+#include "sq_path_ends_with_slash_1028a2b0.h"
+
+struct o_100747d0_1 *sqimTM2FindExisting(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -81,7 +53,7 @@ struct o_102a64f0_15 *sqimTM2FindExisting(uint32_t pnx_entry, void *self, struct
     uint32_t t20;
     uint32_t t21;
     uintptr_t t3;
-    struct o_100da750_v752 *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -718,11 +690,11 @@ E_102a6875:;
     }
 E_102a687a:;
     *out_ebx = ebx;
-    *out_eax = (uintptr_t)arg1;
+    *out_eax = arg1;
     *out_edx = edx;
     {
         *out_ecx = ecx;
-        t2 = sq_path_ends_with_slash(-32, (uintptr_t)arg1, in_df, (*out_eax), out_ecx, out_edx);
+        t2 = (uintptr_t)(XI_AT(-32) sq_path_ends_with_slash(arg1, in_df, (struct o_1027b660_0 *)(*out_eax), out_ecx, out_edx));
     }
     t3 = (*out_edx);
     eax = t2;
@@ -734,14 +706,14 @@ E_102a6884:;
     }
     esi = eax;
 E_102a688d:;
-    t4 = (*((struct o_n18812 **)ebx))->f_18;
-    *out_ebx = (uintptr_t)((struct o_n18812 **)ebx);
+    t4 = *(uint32_t *)((unsigned char *)(*((struct o_100013c0_v172 **)ebx)) + 24);
+    *out_ebx = (uintptr_t)((struct o_100013c0_v172 **)ebx);
     *out_eax = eax;
-    *out_edx = (uintptr_t)t4;
-    t5 = (uintptr_t)(*((struct o_n18812 **)ebx));
+    *out_edx = t4;
+    t5 = (uintptr_t)(*((struct o_100013c0_v172 **)ebx));
     {
         *out_ecx = t5;
-        t6 = sq_path_ends_with_slash(-32, (uintptr_t)t4, in_df, (*out_eax), out_ecx, out_edx);
+        t6 = (uintptr_t)(XI_AT(-32) sq_path_ends_with_slash(t4, in_df, (struct o_1027b660_0 *)(*out_eax), out_ecx, out_edx));
     }
     t7 = (*out_ecx);
     t8 = (*out_edx);
@@ -794,7 +766,7 @@ E_102a68b4:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t9 = ((uint32_t)fn_10312980(ebp, esi, ecx, in_df));
+    t9 = (uint32_t)fn_10312980((struct x_menu_conf1 *)ebp, (void *)esi, ecx, in_df);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -812,7 +784,7 @@ E_102a68c3:;
         goto L_102a68ce;
     }
 E_102a68c8:;
-    t13 = ((struct o_1003e640_0 *)esi)->f_1;
+    t13 = ((struct o_1005e290_0 *)esi)->f_1;
     if (((uint8_t)t13) == 0x54u)
     {
         goto L_102a692a;
@@ -822,7 +794,7 @@ E_102a68ce:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t17 = ((uint32_t)sqMemFree(-40, ebp, (uintptr_t)(&g_103bde10), 0xb5u, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    t17 = (uint32_t)(XI_AT(-40) sqMemFree(ebp, (uintptr_t)(&g_103bde10), 0xb5u, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t18 = (uint32_t)(*out_ecx);
     t19 = (uint32_t)(*out_edx);
     eax = t17;
@@ -833,7 +805,7 @@ E_102a68de:;
 L_102a68e5:;
 E_102a68e5:;
     *out_edx = edx;
-    ((uint32_t)sqMemFree(-40, esi, (uintptr_t)(&g_103bde10), 0xb8u, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-40) sqMemFree(esi, (uintptr_t)(&g_103bde10), 0xb8u, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t20 = (uint32_t)(*out_edx);
     edx = t20;
 E_102a68f5:;
@@ -849,8 +821,8 @@ E_102a68f8:;
     ecx = *((uint32_t *)edi);
 L_102a690e:;
 E_102a690e:;
-    t21 = ((struct o_100dda60_v170 *)edi)->f_104;
-    if (((struct o_100dda60_v170 *)edi)->f_104 != 0u)
+    t21 = ((struct o_10037ac0_v66 *)edi)->f_104;
+    if (((struct o_10037ac0_v66 *)edi)->f_104 != 0u)
     {
         loc_8 = t21;
         goto L_102a685c;
@@ -871,14 +843,14 @@ E_102a692a:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t14 = ((uint32_t)sqMemFree(-40, ebp, (uintptr_t)(&g_103bde10), 0xaeu, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    t14 = (uint32_t)(XI_AT(-40) sqMemFree(ebp, (uintptr_t)(&g_103bde10), 0xaeu, in_df, &pnx_callee_eax, out_ecx, out_edx));
     t15 = (uint32_t)(*out_ecx);
     t16 = (uint32_t)(*out_edx);
     eax = t14;
     ecx = t15;
     edx = t16;
 E_102a693a:;
-    ((uint32_t)sqMemFree(-52, esi, (uintptr_t)(&g_103bde10), 0xafu, in_df, &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-52) sqMemFree(esi, (uintptr_t)(&g_103bde10), 0xafu, in_df, &pnx_callee_eax, out_ecx, out_edx));
 E_102a694a:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -887,9 +859,6 @@ E_102a694a:;
     return ((struct o_102a6840_v437 *)loc_8)->a_4[(int32_t)loc_4];
 }
 
-#undef sqMemFree
-#undef sq_path_ends_with_slash
-#undef fn_10312980
 #undef l_10
 #undef l_14
 #undef l_18
@@ -898,4 +867,4 @@ E_102a694a:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimTM2FindExisting(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a19) sqimTM2FindExisting(((a0) == 0x102a6854u ? 1u : (a0) == 0x102a685cu ? 2u : (a0) == 0x102a6860u ? 3u : (a0) == 0x102a6872u ? 4u : (a0) == 0x102a6875u ? 5u : (a0) == 0x102a687au ? 6u : (a0) == 0x102a6884u ? 7u : (a0) == 0x102a688du ? 8u : (a0) == 0x102a6898u ? 9u : (a0) == 0x102a68a1u ? 10u : (a0) == 0x102a68b4u ? 11u : (a0) == 0x102a68bcu ? 12u : (a0) == 0x102a68c3u ? 13u : (a0) == 0x102a68c8u ? 14u : (a0) == 0x102a68ceu ? 15u : (a0) == 0x102a68deu ? 16u : (a0) == 0x102a68e5u ? 17u : (a0) == 0x102a68f5u ? 18u : (a0) == 0x102a68f8u ? 19u : (a0) == 0x102a690eu ? 20u : (a0) == 0x102a6920u ? 21u : (a0) == 0x102a692au ? 22u : (a0) == 0x102a693au ? 23u : (a0) == 0x102a694au ? 24u : 0u), (void *)(uintptr_t)(a1), (struct o_100da750_v752 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))
+#define sqimTM2FindExisting(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) ((uint32_t)(uintptr_t)(XI_SP(a19) sqimTM2FindExisting(((a0) == 0x102a6854u ? 1u : (a0) == 0x102a685cu ? 2u : (a0) == 0x102a6860u ? 3u : (a0) == 0x102a6872u ? 4u : (a0) == 0x102a6875u ? 5u : (a0) == 0x102a687au ? 6u : (a0) == 0x102a6884u ? 7u : (a0) == 0x102a688du ? 8u : (a0) == 0x102a6898u ? 9u : (a0) == 0x102a68a1u ? 10u : (a0) == 0x102a68b4u ? 11u : (a0) == 0x102a68bcu ? 12u : (a0) == 0x102a68c3u ? 13u : (a0) == 0x102a68c8u ? 14u : (a0) == 0x102a68ceu ? 15u : (a0) == 0x102a68deu ? 16u : (a0) == 0x102a68e5u ? 17u : (a0) == 0x102a68f5u ? 18u : (a0) == 0x102a68f8u ? 19u : (a0) == 0x102a690eu ? 20u : (a0) == 0x102a6920u ? 21u : (a0) == 0x102a692au ? 22u : (a0) == 0x102a693au ? 23u : (a0) == 0x102a694au ? 24u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26))))

@@ -15,7 +15,7 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void sqrdLightPrint(uint32_t pnx_entry, void *self, struct o_1026e370_2 *arg1, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void sqrdLightPrint(uint32_t pnx_entry, void *self, struct o_1026e370_2 *arg1, uintptr_t arg3, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -25,10 +25,10 @@ void sqrdLightPrint(uint32_t pnx_entry, void *self, struct o_1026e370_2 *arg1, u
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
@@ -36,10 +36,10 @@ void sqrdLightPrint(uint32_t pnx_entry, void *self, struct o_1026e370_2 *arg1, u
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -69,66 +69,66 @@ void sqrdLightPrint(uint32_t pnx_entry, void *self, struct o_1026e370_2 *arg1, u
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1026e37c;
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1026e38b;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1026e392;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1026e3b9;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_1026e3bf;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
             goto E_1026e3d0;
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
             goto E_1026e3d5;
         case 8:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
             goto E_1026e3e0;
@@ -210,7 +210,7 @@ E_1026e3bf:;
     }
 E_1026e3d5:;
     {
-        l_4 = eax;
+        l_4.f_0 = eax;
         sq_debug_printf(-12, (uintptr_t)(&g_103b114c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b114c));
     }
 E_1026e3e0:;
@@ -232,4 +232,4 @@ E_1026e3e0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqrdLightPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) sqrdLightPrint(((a0) == 0x1026e37cu ? 1u : (a0) == 0x1026e38bu ? 2u : (a0) == 0x1026e392u ? 3u : (a0) == 0x1026e3b9u ? 4u : (a0) == 0x1026e3bfu ? 5u : (a0) == 0x1026e3d0u ? 6u : (a0) == 0x1026e3d5u ? 7u : (a0) == 0x1026e3e0u ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_1026e370_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define sqrdLightPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) sqrdLightPrint(((a0) == 0x1026e37cu ? 1u : (a0) == 0x1026e38bu ? 2u : (a0) == 0x1026e392u ? 3u : (a0) == 0x1026e3b9u ? 4u : (a0) == 0x1026e3bfu ? 5u : (a0) == 0x1026e3d0u ? 6u : (a0) == 0x1026e3d5u ? 7u : (a0) == 0x1026e3e0u ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_1026e370_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

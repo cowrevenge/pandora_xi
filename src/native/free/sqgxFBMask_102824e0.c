@@ -226,7 +226,7 @@ E_10282534:;
         ecx = (uint32_t)ecx | 8u;
     }
 E_1028253b:;
-    XI_CALL_AT(-16, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*(&g_10669158.f_2c4)))))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0xa8u, (uintptr_t)ecx);
+    XI_CALL_AT(-16, (uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)))))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0xa8u, (uintptr_t)ecx);
     ((struct o_1024d2e0_v104 *)g_1099d200)->f_904 = arg1;
     ((struct o_1024d2e0_v104 *)g_1099d200)->f_908 = arg2;
     ((struct o_1024d2e0_v104 *)g_1099d200)->f_90c = arg3;

@@ -30,7 +30,7 @@ uintptr_t XiAtelBuff_EventInitInvis(struct o_100973b0_0 *param_1, uintptr_t in_e
             {
                 eax = (uint32_t)g_104808fc.f_0_4 | (uint32_t)g_1047fb40.f_0_4;
                 reg_eax = (uint32_t)eax;
-                t2 = XI_CALL((uintptr_t)(*param_1->f_a0)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)param_1->f_a0, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
+                t2 = XI_CALL((uintptr_t)param_1->f_a0->f_0->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)param_1->f_a0, (uintptr_t)0u, 1u, (uintptr_t)0x80808080u);
                 eax = t2;
             }
         }

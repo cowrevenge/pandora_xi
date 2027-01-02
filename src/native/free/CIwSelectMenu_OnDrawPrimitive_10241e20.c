@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "CIwSelectMenu_OnDrawPrimitive_10241e20.h"
 #include "CTkMenuMng_fn_10160290_10160290.h"
+#include "YmMenuShape_ExtraDraw_1011fc80.h"
 #include "draw_string_101c9780.h"
 
-/* not converted yet: YmMenuShape_ExtraDraw */
-#ifdef XI_JUDGE32
-#include "YmMenuShape_ExtraDraw_1011fc80.h"
-#ifdef XI_STACK
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#else
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#endif
-#else
-extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmMenuShape_ExtraDraw(sp, ...) (YmMenuShape_ExtraDraw)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -35,56 +24,56 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t CIwSelectMenu_OnDrawPrimitive(struct o_n18626 ***arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CIwSelectMenu_OnDrawPrimitive(struct o_n22562 ***arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_158 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-344)))
-#define l_154 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-340)))
+#define l_158 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-344)))
+#define l_154 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-340)))
 #define l_150 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-336)))
-#define l_14c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-332)))
+#define l_14c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-332)))
 #define l_148 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-328)))
-#define l_144 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-324)))
+#define l_144 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-324)))
 #define l_140 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-320)))
-#define l_13c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-308)))
-#define l_130 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-304)))
+#define l_13c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-316)))
+#define l_138 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-312)))
+#define l_134 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-308)))
+#define l_130 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-304)))
 #define l_12c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-288)))
-#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
-#define l_118 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
+#define l_128 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-288)))
+#define l_11c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-284)))
+#define l_118 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-280)))
+#define l_114 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_158;
-    struct o_10010020_4 l_154;
+    struct o_10005a40_v6732 l_158;
+    struct o_10005a40_v6732 l_154;
     struct o_100013c0_t3 l_150;
-    struct o_10010020_4 l_14c;
+    struct o_10005a40_v6732 l_14c;
     struct o_100013c0_t3 l_148;
-    struct o_10010020_4 l_144;
+    struct o_10005a40_v6732 l_144;
     struct o_100013c0_t3 l_140;
-    struct o_10010020_4 l_13c;
-    struct o_10010020_4 l_138;
-    struct o_10010020_4 l_134;
-    struct o_10010020_4 l_130;
+    struct o_10005a40_v6732 l_13c;
+    struct o_10005a40_v6732 l_138;
+    struct o_10005a40_v6732 l_134;
+    struct o_10005a40_v6732 l_130;
     struct o_100013c0_t3 l_12c;
-    struct o_10010020_4 l_128;
-    struct o_10010020_4 l_124;
-    struct o_10010020_4 l_120;
-    struct o_10010020_4 l_11c;
-    struct o_10010020_4 l_118;
-    struct o_10010020_4 l_114;
-    struct o_100013c0_t3 l_110;
-    struct o_100013c0_t3 l_10c;
-    struct o_10010020_4 l_108;
-    struct o_10010020_4 l_104;
+    struct o_10005a40_v6732 l_128;
+    struct o_10005a40_v6732 l_124;
+    struct o_10005a40_v6732 l_120;
+    struct o_10005a40_v6732 l_11c;
+    struct o_10005a40_v6732 l_118;
+    struct o_10005a40_v6732 l_114;
+    struct o_10005a40_v6732 l_110;
+    struct o_10005a40_v6732 l_10c;
+    struct o_10005a40_v6732 l_108;
+    struct o_10005a40_v6732 l_104;
     struct o_10002f00_r l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -293,7 +282,7 @@ L_10241e8f:;
     l_134.f_0 = t19;
     {
         pnx_callee_eax = reg_eax;
-        YmMenuShape_ExtraDraw(-312, 0x0u, (*(*arg1))->a_0[(int32_t)((uint32_t)((int16_t)((struct o_102267f0_v11 *)&g_10388718.a_0[(int32_t)((uint32_t)ebx)])->a_0[(int32_t)eax]))], 0x3f800000u, 0x80808080u, 0u, 0u, t19, t18, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        (XI_AT(-312) YmMenuShape_ExtraDraw(0u, (uintptr_t)(*(*arg1))->a_0[(int32_t)((uint32_t)((int16_t)((struct o_102267f0_v11 *)&g_10388718.a_0[(int32_t)((uint32_t)ebx)])->a_0[(int32_t)eax]))], 0x3f800000u, 0x80808080u, 0u, 0u, t19, t18, 0x3f800000u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32(0x3f800000u), xi_as_f32(0x3f800000u), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     *out_ebx = l_108.f_0;
     *out_esi = l_110.f_0;
@@ -414,7 +403,6 @@ L_10241fa4:;
     return reg_eax;
 }
 
-#undef YmMenuShape_ExtraDraw
 #undef free_ftol_10311c6c
 #undef fn_10312031
 #undef l_100
@@ -442,4 +430,4 @@ L_10241fa4:;
 #undef l_158
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwSelectMenu_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) CIwSelectMenu_OnDrawPrimitive((struct o_n18626 ***)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define CIwSelectMenu_OnDrawPrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) CIwSelectMenu_OnDrawPrimitive((struct o_n22562 ***)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

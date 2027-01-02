@@ -19,11 +19,11 @@ void SqshTriStrip_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
     uint32_t in_esi = 0u;
     struct o_102aa2f0_v14 *eax;
     uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
+    uint32_t edx;
+    struct o_102aa2f0_v14 *esi;
     struct o_102aa2f0_v14 *t1;
     uintptr_t t2;
-    uintptr_t t3;
+    uint32_t t3;
     *out_ecx = self;
     *out_edx = in_edx;
     {
@@ -31,7 +31,7 @@ void SqshTriStrip_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
         t1 = ((XI_AT(-24) SqMem_AllocZeroed(1u, 0x60u, (uintptr_t)(&g_103be980), 0x28u, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_102aa2f0_v14 *)pnx_callee_eax));
     }
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -39,10 +39,10 @@ void SqshTriStrip_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_
         pnx_callee_eax = (*out_eax);
         (SqshTriStrip_Init((struct o_102aa310_0 *)eax, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
-    esi = (uintptr_t)eax;
+    esi = eax;
     reg_esi = in_esi;
     {
-        *out_eax = esi;
+        *out_eax = (uintptr_t)esi;
         return;
     }
 }

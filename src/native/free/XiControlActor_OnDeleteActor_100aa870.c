@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "XiControlActor_OnDeleteActor_100aa870.h"
 #include "ActorHandle_ResolveObject_10081600.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 uintptr_t XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -28,7 +17,7 @@ uintptr_t XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    t1 = XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), edx, 0u, &pnx_callee_eax, out_edx);
+    t1 = (XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), edx, 0u, &pnx_callee_eax, out_edx));
     t2 = (*out_edx);
     if (arg1 != t1)
     {
@@ -54,8 +43,6 @@ uintptr_t XiControlActor_OnDeleteActor(uintptr_t arg1, uintptr_t in_edx, uintptr
     }
     return eax;
 }
-
-#undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiControlActor_OnDeleteActor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) XiControlActor_OnDeleteActor((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

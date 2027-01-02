@@ -7,22 +7,22 @@
 #include "pol_viewer_api_slot_e78_10310ef6.h"
 #include "pol_viewer_api_slot_e7c_10310f01.h"
 
-uint32_t FFMsg_MsgOperation_fileRead(uint32_t pnx_entry, struct o_100f40c0_1 *self, uint32_t arg1, struct o_10002780_0 *arg2, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, struct o_100f40c0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t FFMsg_MsgOperation_fileRead(uint32_t pnx_entry, struct o_100f40c0_1 *self, uint32_t arg1, uintptr_t *arg2, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, struct o_100f40c0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = arg1;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = arg1;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -313,7 +313,7 @@ E_100f40fb:;
         goto L_100f41df;
     }
 E_100f4107:;
-    arg2->f_0 = eax;
+    *arg2 = eax;
     *out_esi = l_4.f_0;
     return 0x12u;
 L_100f4112:;
@@ -358,7 +358,7 @@ E_100f414d:;
     if (arg2 != 0)
     {
     E_100f4155:;
-        arg2->f_0 = eax;
+        *arg2 = eax;
     }
 E_100f4157:;
     t6 = self->f_208;
@@ -417,7 +417,7 @@ E_100f41bc:;
     if (arg2 != 0)
     {
     E_100f41c4:;
-        arg2->f_0 = eax;
+        *arg2 = eax;
     }
 E_100f41c6:;
     t18 = self->f_208;
@@ -426,12 +426,12 @@ E_100f41c6:;
     goto L_100f41cd;
 L_100f4199:;
 E_100f4199:;
-    l_8.f_0 = (uintptr_t)(&a_4);
+    l_8.f_0 = (uintptr_t)(&arg_at_4);
     t14 = self->f_208;
     l_c.f_0 = t14;
     *out_eax = t14;
     *out_ecx = (uintptr_t)self;
-    *out_edx = (uintptr_t)(&a_4);
+    *out_edx = (uintptr_t)(&arg_at_4);
     t15 = pol_viewer_api_slot_e7c((void *)((struct o_100f40c0_1 *)(*out_ecx)), (*out_edx));
     t16 = (uintptr_t)((struct o_100f40c0_1 *)(*out_ecx));
     t17 = (*out_edx);
@@ -479,11 +479,11 @@ E_100f4230:;
     return 0x15u;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFMsg_MsgOperation_fileRead(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) FFMsg_MsgOperation_fileRead(((a0) == 0x100f40d0u ? 1u : (a0) == 0x100f40d7u ? 2u : (a0) == 0x100f40e0u ? 3u : (a0) == 0x100f40fbu ? 4u : (a0) == 0x100f4107u ? 5u : (a0) == 0x100f4112u ? 6u : (a0) == 0x100f4125u ? 7u : (a0) == 0x100f412fu ? 8u : (a0) == 0x100f4142u ? 9u : (a0) == 0x100f414bu ? 10u : (a0) == 0x100f414du ? 11u : (a0) == 0x100f4155u ? 12u : (a0) == 0x100f4157u ? 13u : (a0) == 0x100f4160u ? 14u : (a0) == 0x100f4173u ? 15u : (a0) == 0x100f417cu ? 16u : (a0) == 0x100f4197u ? 17u : (a0) == 0x100f4199u ? 18u : (a0) == 0x100f41b1u ? 19u : (a0) == 0x100f41bau ? 20u : (a0) == 0x100f41bcu ? 21u : (a0) == 0x100f41c4u ? 22u : (a0) == 0x100f41c6u ? 23u : (a0) == 0x100f41cdu ? 24u : (a0) == 0x100f41dfu ? 25u : (a0) == 0x100f41e8u ? 26u : (a0) == 0x100f41efu ? 27u : (a0) == 0x100f420au ? 28u : (a0) == 0x100f4214u ? 29u : (a0) == 0x100f4227u ? 30u : (a0) == 0x100f4230u ? 31u : 0u), (struct o_100f40c0_1 *)(uintptr_t)(a1), (a2), (struct o_10002780_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_100f40c0_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define FFMsg_MsgOperation_fileRead(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) FFMsg_MsgOperation_fileRead(((a0) == 0x100f40d0u ? 1u : (a0) == 0x100f40d7u ? 2u : (a0) == 0x100f40e0u ? 3u : (a0) == 0x100f40fbu ? 4u : (a0) == 0x100f4107u ? 5u : (a0) == 0x100f4112u ? 6u : (a0) == 0x100f4125u ? 7u : (a0) == 0x100f412fu ? 8u : (a0) == 0x100f4142u ? 9u : (a0) == 0x100f414bu ? 10u : (a0) == 0x100f414du ? 11u : (a0) == 0x100f4155u ? 12u : (a0) == 0x100f4157u ? 13u : (a0) == 0x100f4160u ? 14u : (a0) == 0x100f4173u ? 15u : (a0) == 0x100f417cu ? 16u : (a0) == 0x100f4197u ? 17u : (a0) == 0x100f4199u ? 18u : (a0) == 0x100f41b1u ? 19u : (a0) == 0x100f41bau ? 20u : (a0) == 0x100f41bcu ? 21u : (a0) == 0x100f41c4u ? 22u : (a0) == 0x100f41c6u ? 23u : (a0) == 0x100f41cdu ? 24u : (a0) == 0x100f41dfu ? 25u : (a0) == 0x100f41e8u ? 26u : (a0) == 0x100f41efu ? 27u : (a0) == 0x100f420au ? 28u : (a0) == 0x100f4214u ? 29u : (a0) == 0x100f4227u ? 30u : (a0) == 0x100f4230u ? 31u : 0u), (struct o_100f40c0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (struct o_100f40c0_1 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

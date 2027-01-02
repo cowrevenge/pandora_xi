@@ -5,7 +5,7 @@
 
 void CTkPersona_wraps_Construct_a(struct o_10161380_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (YkCommon_Construct((struct o_101c7f80_0 *)param_1), 0u);
+    (YkCommon_Construct((struct o_10103f60_0 *)param_1), 0u);
     param_1->f_0 = (uintptr_t)c_1033536c;
     param_1->f_18 = 0;
     param_1->f_1c = (uint8_t)0;

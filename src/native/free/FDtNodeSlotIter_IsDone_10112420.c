@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtNodeSlotIter_IsDone_10112420.h"
 
-uint32_t FDtNodeSlotIter_IsDone(struct o_10112420_0 *self, uintptr_t in_eax)
+uintptr_t FDtNodeSlotIter_IsDone(struct o_10112420_0 *self, uintptr_t in_eax)
 {
     uintptr_t eax;
     if (self->f_5 == 0u)
@@ -23,8 +23,8 @@ uint32_t FDtNodeSlotIter_IsDone(struct o_10112420_0 *self, uintptr_t in_eax)
     return (uint32_t)eax & 0xffffff00u;
 L_1011243b:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtNodeSlotIter_IsDone(a0, a1) FDtNodeSlotIter_IsDone((struct o_10112420_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define FDtNodeSlotIter_IsDone(a0, a1) ((uint32_t)(uintptr_t)FDtNodeSlotIter_IsDone((struct o_10112420_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10191620 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native_10191620.h"
 
@@ -50,15 +51,15 @@ void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native(uintptr_t 
         case 0xf:
             if (param_2 == 0)
             {
-                *out_eax = (uintptr_t)(&g_10377ed8.a_0[(int32_t)iVar1]);
+                *out_eax = (uintptr_t)((r_10377ed8 + ((int32_t)iVar1) * XI_BY(22, 26)));
                 return;
             }
-            *out_eax = (uintptr_t)(&g_103780c8.a_0[(int32_t)iVar1]);
+            *out_eax = (uintptr_t)((r_103780c8 + ((int32_t)iVar1) * XI_BY(22, 26)));
             return;
         case 0x10:
             if (param_2 == 0)
             {
-                *out_eax = (uintptr_t)(&g_10377fd0.a_0[(int32_t)iVar1]);
+                *out_eax = (uintptr_t)((r_10377fd0 + ((int32_t)iVar1) * XI_BY(22, 26)));
                 return;
             }
             *out_eax = g_103783a8[(int32_t)iVar1];
@@ -67,21 +68,21 @@ void getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native(uintptr_t 
             *out_eax = 0x0;
             return;
         case 0x20:
-            *out_eax = (uintptr_t)(&g_10378400.a_0[(int32_t)iVar1]);
+            *out_eax = (uintptr_t)((r_10378400 + ((int32_t)iVar1) * XI_BY(22, 26)));
             return;
         case 0x21:
-            *out_eax = (uintptr_t)(&g_103784f8.a_0[(int32_t)iVar1]);
+            *out_eax = (uintptr_t)((r_103784f8 + ((int32_t)iVar1) * XI_BY(22, 26)));
             return;
         case 0x22:
-            *out_eax = (uintptr_t)(&g_103781c0.a_0[(int32_t)iVar1]);
+            *out_eax = (uintptr_t)((r_103781c0 + ((int32_t)iVar1) * XI_BY(22, 26)));
             return;
     }
     if (param_2 == 0)
     {
-        *out_eax = (uintptr_t)(&g_10377ce8.a_0[(int32_t)iVar1]);
+        *out_eax = (uintptr_t)((r_10377ce8 + ((int32_t)iVar1) * XI_BY(22, 26)));
         return;
     }
-    *out_eax = (uintptr_t)(&g_10377de0.a_0[(int32_t)iVar1]);
+    *out_eax = (uintptr_t)((r_10377de0 + ((int32_t)iVar1) * XI_BY(22, 26)));
     return;
 }
 

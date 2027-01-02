@@ -2,43 +2,10 @@
 #define XI_TYPED
 #include "CIwConfirm_CIwConfirm_OnDrawPrimitive_1023d1a0.h"
 #include "CIwConfirm_OnDrawPrimitive_shared_step_1023bf50.h"
-
-/* not converted yet: CIwConfirm_wraps_GetWindowLocate */
-#ifdef XI_JUDGE32
 #include "CIwConfirm_wraps_GetWindowLocate_1011a730.h"
-#ifdef XI_STACK
-#define CIwConfirm_wraps_GetWindowLocate(sp, a0, a1, a2, a3, a5) (CIwConfirm_wraps_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5))
-#else
-#define CIwConfirm_wraps_GetWindowLocate(sp, a0, a1, a2, a3, a5) (CIwConfirm_wraps_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void CIwConfirm_wraps_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CIwConfirm_wraps_GetWindowLocate(sp, ...) (CIwConfirm_wraps_GetWindowLocate)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: IwMenu_DrawMessageText */
-#ifdef XI_JUDGE32
 #include "IwMenu_DrawMessageText_1023c040.h"
-#ifdef XI_STACK
-#define IwMenu_DrawMessageText(sp, a0, a1, a2, a4, a5, a6, a7) (IwMenu_DrawMessageText)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define IwMenu_DrawMessageText(sp, a0, a1, a2, a4, a5, a6, a7) (IwMenu_DrawMessageText)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void IwMenu_DrawMessageText(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define IwMenu_DrawMessageText(sp, ...) (IwMenu_DrawMessageText)(__VA_ARGS__)
-#endif
+#include "StringPageDestroyAll_10152f20.h"
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -59,20 +26,20 @@ uintptr_t CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct o_102
 #define l_154 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-340)))
 #define l_150 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-336)))
 #define l_14c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-332)))
-#define l_148 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-328)))
-#define l_144 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-324)))
-#define l_140 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-320)))
-#define l_13c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-308)))
+#define l_148 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-328)))
+#define l_144 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-324)))
+#define l_140 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-320)))
+#define l_13c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-316)))
+#define l_138 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-312)))
+#define l_134 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-308)))
 #define l_130 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-304)))
 #define l_12c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(struct o_100e87c0_18 *)(uintptr_t)(xi_my + (-296)))
+#define l_128 (*(struct o_1022f8a0_v97 *)(uintptr_t)(xi_my + (-296)))
 #define l_120 (*(struct o_1023c040_0 *)(uintptr_t)(xi_my + (-288)))
 #define l_118 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-280)))
 #define l_114 (*(struct o_1023c040_0 *)(uintptr_t)(xi_my + (-276)))
-#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
 #define l_104 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
 #else
@@ -80,20 +47,20 @@ uintptr_t CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct o_102
     struct o_100013c0_t3 l_154;
     struct o_100013c0_t3 l_150;
     struct o_100013c0_t3 l_14c;
-    struct o_10010020_4 l_148;
-    struct o_10010020_4 l_144;
-    struct o_10010020_4 l_140;
-    struct o_10010020_4 l_13c;
-    struct o_10010020_4 l_138;
-    struct o_10010020_4 l_134;
+    struct o_10005a40_v6732 l_148;
+    struct o_10005a40_v6732 l_144;
+    struct o_10005a40_v6732 l_140;
+    struct o_10005a40_v6732 l_13c;
+    struct o_10005a40_v6732 l_138;
+    struct o_10005a40_v6732 l_134;
     struct o_100013c0_t3 l_130;
     struct o_100013c0_t3 l_12c;
-    struct o_100e87c0_18 l_128;
+    struct o_1022f8a0_v97 l_128;
     struct o_1023c040_0 l_120;
     struct o_100013c0_t3 l_118;
     struct o_1023c040_0 l_114;
-    struct o_10010020_4 l_10c;
-    struct o_10010020_4 l_108;
+    struct o_10005a40_v6732 l_10c;
+    struct o_10005a40_v6732 l_108;
     struct o_100013c0_t3 l_104;
     struct x_YmMcb l_100;
 #endif
@@ -247,23 +214,23 @@ uintptr_t CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct o_102
     l_138.f_0 = 8u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = StringPageDestroyAll(-316, (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx)), 0xbcu, (*out_edx), 8u, 0xbcu, &pnx_callee_eax, out_ecx, out_edx);
+    t1 = StringPageDestroyAll((void *)((struct o_1023d1a0_1 *)(*out_ecx)), 0xbcu, (*out_edx), 8u, 0xbcu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = ((struct o_1023d1a0_1 *)(*out_ecx));
     t3 = (*out_edx);
     l_13c.f_0 = 0xbu;
     l_140.f_0 = 0x1bu;
-    l_114.a_0[0].f_0 = t1;
+    l_114.f_0 = t1;
     *out_ecx = (uintptr_t)t2;
     *out_edx = t3;
-    t4 = StringPageDestroyAll(-324, (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx)), 0xbu, (*out_edx), 0x1bu, 0xbu, &pnx_callee_eax, out_ecx, out_edx);
+    t4 = StringPageDestroyAll((void *)((struct o_1023d1a0_1 *)(*out_ecx)), 0xbu, (*out_edx), 0x1bu, 0xbu, &pnx_callee_eax, out_ecx, out_edx);
     t5 = ((struct o_1023d1a0_1 *)(*out_ecx));
     t6 = (*out_edx);
     l_144.f_0 = 0xcu;
     l_148.f_0 = 0x1bu;
-    ((struct o_10002780_0 *)&l_114.a_0[1])->f_0 = t4;
+    *((uintptr_t *)&l_114.p_4) = t4;
     *out_ecx = (uintptr_t)t5;
     *out_edx = t6;
-    t7 = StringPageDestroyAll(-332, (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx)), 0xcu, (*out_edx), 0x1bu, 0xcu, &pnx_callee_eax, out_ecx, out_edx);
+    t7 = StringPageDestroyAll((void *)((struct o_1023d1a0_1 *)(*out_ecx)), 0xcu, (*out_edx), 0x1bu, 0xcu, &pnx_callee_eax, out_ecx, out_edx);
     t8 = ((struct o_1023d1a0_1 *)(*out_ecx));
     t9 = (*out_edx);
     l_14c.f_0 = 0xdu;
@@ -271,32 +238,32 @@ uintptr_t CIwConfirm_CIwConfirm_OnDrawPrimitive(uint32_t pnx_entry, struct o_102
     l_10c.f_0 = t7;
     *out_ecx = (uintptr_t)t8;
     *out_edx = t9;
-    t10 = StringPageDestroyAll(-340, (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx)), 0xdu, (*out_edx), 0x1bu, 0xdu, &pnx_callee_eax, out_ecx, out_edx);
+    t10 = StringPageDestroyAll((void *)((struct o_1023d1a0_1 *)(*out_ecx)), 0xdu, (*out_edx), 0x1bu, 0xdu, &pnx_callee_eax, out_ecx, out_edx);
     t11 = (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx));
     t12 = (*out_edx);
     l_154.f_0 = 0xe7u;
     l_158.f_0 = 8u;
     l_108.f_0 = t10;
     l_104.f_0 = 0u;
-    l_120.a_0[0].f_0 = (uintptr_t)(&g_103d3c84);
+    l_120.f_0 = (uintptr_t)(&g_103d3c84);
     *out_edx = t12;
-    t13 = StringPageDestroyAll(-348, (uintptr_t)((struct o_1023d1a0_1 *)(*out_ecx)), 0xe7u, (*out_edx), 8u, 0xe7u, &pnx_callee_eax, out_ecx, out_edx);
+    t13 = StringPageDestroyAll((void *)((struct o_1023d1a0_1 *)(*out_ecx)), 0xe7u, (*out_edx), 8u, 0xe7u, &pnx_callee_eax, out_ecx, out_edx);
     t14 = (*out_edx);
-    ((struct o_10002780_0 *)&l_120.a_0[1])->f_0 = t13;
+    *((uintptr_t *)&l_120.p_4) = t13;
     l_134.f_0 = (uintptr_t)(&l_128);
     l_118.f_0 = 0u;
     t15 = self->f_8;
-    l_128.f_0 = (uint16_t)0u;
-    *((uint16_t *)&l_128.p_2) = (uint16_t)0u;
-    *((uint16_t *)&l_128.p_4) = (uint16_t)0u;
-    *((uint16_t *)&l_128.p_6) = (uint16_t)0u;
+    l_128.f_0_2 = (uint16_t)0u;
+    *((uint16_t *)((unsigned char *)&l_128.f_0_4 + 2)) = (uint16_t)0u;
+    ((struct o_100bdbe0_2 *)&l_128.f_4)->f_0_2 = (uint16_t)0u;
+    *((uint16_t *)((unsigned char *)&l_128.f_4 + 2)) = (uint16_t)0u;
     *out_edx = t14;
-    CIwConfirm_wraps_GetWindowLocate(-312, (uintptr_t)t15, (uintptr_t)(&l_128), (uintptr_t)(&l_128), (*out_edx), out_edx);
+    (XI_AT(-312) CIwConfirm_wraps_GetWindowLocate((struct o_1011a730_0 *)t15, (struct o_10117020_2 *)(&l_128), (uintptr_t)(&l_128), (*out_edx), out_edx));
     t16 = 0u;
     t17 = (*out_edx);
     l_134.f_0 = (uintptr_t)(&l_128);
     *out_edx = t17;
-    CIwConfirm_OnDrawPrimitive_shared_step((struct o_1003e450_2 *)(&l_128));
+    CIwConfirm_OnDrawPrimitive_shared_step((struct o_10117020_2 *)(&l_128));
     t18 = (*out_edx);
     if (((int8_t)((struct o_10001240_v326 *)g_10456a28)->f_18_1) >= 0)
     {
@@ -326,7 +293,7 @@ E_1023d24d:;
     }
 L_1023d251:;
 E_1023d251:;
-    l_128.f_0 = (uint16_t)((uint16_t)(l_128.f_0 + 0x30u));
+    l_128.f_0_2 = (uint16_t)((uint16_t)(l_128.f_0_2 + 0x30u));
 L_1023d257:;
 E_1023d257:;
     if (self->f_34 == 0u)
@@ -362,7 +329,7 @@ E_1023d26e:;
     l_140.f_0 = 0xau;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t22 = StringPageDestroyAll(-324, (uintptr_t)((void *)(*out_ecx)), 0x37u, (*out_edx), 0xau, 0x37u, &pnx_callee_eax, out_ecx, out_edx);
+    t22 = StringPageDestroyAll(((void *)(*out_ecx)), 0x37u, (*out_edx), 0xau, 0x37u, &pnx_callee_eax, out_ecx, out_edx);
     t23 = (*out_ecx);
     l_13c.f_0 = t22;
     l_140.f_0 = (uintptr_t)(&l_100);
@@ -376,10 +343,10 @@ E_1023d26e:;
     }
     l_144.f_0 = (uintptr_t)(&l_128);
     l_148.f_0 = (uintptr_t)(&l_120);
-    l_120.a_0[0].f_0 = (uintptr_t)(&l_100);
+    l_120.f_0 = (uintptr_t)(&l_100);
     *out_eax = (uintptr_t)(&l_100);
     *out_edx = (uintptr_t)(&l_120);
-    t24 = (IwMenu_DrawMessageText(-332, (uintptr_t)(&l_120), (uintptr_t)(&l_128), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t24 = ((XI_AT(-332) IwMenu_DrawMessageText(&l_120, (struct o_1023c040_1 *)(&l_128), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t25 = (*out_edx);
     if (ebx != 0)
     {
@@ -406,7 +373,7 @@ E_1023d2bf:;
     l_138.f_0 = (uintptr_t)(&l_114);
     *out_eax = (uintptr_t)(&l_114);
     *out_edx = (uintptr_t)(&l_128);
-    t27 = (IwMenu_DrawMessageText(-316, (uintptr_t)(&l_114), (uintptr_t)(&l_128), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t27 = ((XI_AT(-316) IwMenu_DrawMessageText(&l_114, (struct o_1023c040_1 *)(&l_128), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t28 = (*out_edx);
     eax = t27;
     edx = t28;
@@ -420,9 +387,6 @@ E_1023d2d1:;
     return eax;
 }
 
-#undef CIwConfirm_wraps_GetWindowLocate
-#undef StringPageDestroyAll
-#undef IwMenu_DrawMessageText
 #undef fn_10312031
 #undef l_100
 #undef l_104

@@ -6,13 +6,13 @@
 #include "CD3DXResource_dtor_102e730a.h"
 #include "D3DXCreateCubeTextureFromFileInMemoryEx_102d5a5d.h"
 
-uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
@@ -25,12 +25,12 @@ uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uin
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100ab0f0_2 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10054f80_0 *)(uintptr_t)(xi_my + (-16)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
@@ -43,7 +43,7 @@ uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uin
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_100ab0f0_2 l_10;
+    struct o_10054f80_0 l_10;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
@@ -63,15 +63,15 @@ uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uin
     uintptr_t t8;
     uintptr_t t9;
     l_4.f_0 = (uint32_t)in_ebp;
-    l_14.f_0 = (uint32_t)in_esi;
+    l_14.f_0 = in_esi;
     *out_edx = in_edx;
-    (CD3DXResource_ctor((struct o_100ab880_1 *)(&l_10)), 0u);
+    (CD3DXResource_ctor((struct o_10052800_0 *)(&l_10)), 0u);
     t1 = (*out_edx);
     l_18.f_0 = 0u;
     l_1c.f_0 = 1u;
     l_20.f_0 = arg3;
     l_24.f_0 = arg2;
-    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_100ab880_1 *)(&l_10), 0u, arg2, arg3, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_100ab880_1 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (XI_AT(-40) CD3DXResource_Open(0u, (struct o_10052800_0 *)(&l_10), 0u, arg2, arg3, 1u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_10052800_0 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (((int32_t)t2) < 0)
@@ -95,9 +95,9 @@ uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uin
         l_38.f_0 = arg6;
         l_3c.f_0 = arg5;
         l_40.f_0 = arg4;
-        t5 = ((struct o_10002780_0 *)&l_10.a_0[2])->f_0;
+        t5 = *(&l_10.a_0[2]);
         l_44.f_0 = t5;
-        t6 = ((struct o_10002780_0 *)&l_10.a_0[1])->f_0;
+        t6 = *(&l_10.a_0[1]);
         l_48.f_0 = t6;
         l_4c.f_0 = arg1;
         *out_eax = eax;
@@ -133,4 +133,4 @@ uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uin
 #undef l_4c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCreateCubeTextureFromResourceExA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a19) D3DXCreateCubeTextureFromResourceExA((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))
+#define D3DXCreateCubeTextureFromResourceExA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a19) D3DXCreateCubeTextureFromResourceExA((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (uintptr_t)(uintptr_t)(a17), (a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

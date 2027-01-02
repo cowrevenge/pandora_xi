@@ -3,21 +3,21 @@
 #include "NetCellFont_ClearWords_wrapper_b_10140e70.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void NetCellFont_ClearWords_wrapper_b(struct o_10140e70_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
+void NetCellFont_ClearWords_wrapper_b(struct o_10140e70_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uint32_t reg_edi = 0u;
-    uint32_t reg_edx = param_2;
+    uintptr_t reg_edx = param_2;
     uint32_t reg_esi = 0u;
     uint32_t in_esi = 0u;
     uint32_t in_edi = 0u;
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     reg_edx = param_2;
-    t1 = NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t2 = reg_edx;
     eax = t1;
     edx = t2;
@@ -46,4 +46,4 @@ void NetCellFont_ClearWords_wrapper_b(struct o_10140e70_0 *param_1, uint32_t par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_ClearWords_wrapper_b(a0, a1, a2, a3) NetCellFont_ClearWords_wrapper_b((struct o_10140e70_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define NetCellFont_ClearWords_wrapper_b(a0, a1, a2, a3) NetCellFont_ClearWords_wrapper_b((struct o_10140e70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

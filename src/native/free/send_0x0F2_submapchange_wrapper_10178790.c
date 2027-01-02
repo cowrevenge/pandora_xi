@@ -8,7 +8,7 @@ void send_0x0F2_submapchange_wrapper(struct o_10178790_0 *param_1, uintptr_t in_
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t iVar1;
-    if (g_10376ee8.f_0_4 == '\0')
+    if (g_10376ee8.f_0_4 == 0)
     {
         iVar1 = param_1->f_17c;
         if ((uint32_t)iVar1 < 1)

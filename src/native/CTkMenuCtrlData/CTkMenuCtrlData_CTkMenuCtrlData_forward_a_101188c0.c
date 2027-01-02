@@ -6,9 +6,9 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_forward_a(struct o_101188c0_0 *self, u
 {
     XI_ENTER
     uintptr_t reg_eax = 0u;
-    struct o_1000fe50_1 **ecx;
+    struct o_10005a40_v6463 **ecx;
     uint32_t t1;
-    struct o_1000fe50_1 *t2;
+    struct o_10005a40_v6463 *t2;
     if (self->f_c == 0)
     {
         goto L_101188d4;

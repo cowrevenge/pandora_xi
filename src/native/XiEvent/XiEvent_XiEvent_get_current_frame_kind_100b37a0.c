@@ -1,20 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b37a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b37a0 */
+#define XI_TYPED
 #include "XiEvent_XiEvent_get_current_frame_kind_100b37a0.h"
 
-void XiEvent_XiEvent_get_current_frame_kind(uint32_t param_1, uint32_t *out_eax)
+void XiEvent_XiEvent_get_current_frame_kind(struct o_100b37a0_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
-
-    t1 = xi_ld16(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x24u));
-    if ((uint16_t)t1 != 0xffu)
+    t1 = param_1->a_24[param_1->f_258].f_0;
+    if (((uint16_t)t1) != 0xffu)
     {
-        eax = param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u;
+        eax = (uintptr_t)(((unsigned char *)param_1 + (param_1->f_258) * 32));
         goto L_100b37ba;
     }
-    eax = param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u;
-    { *out_eax = 0xffffffffu; return; }
-L_100b37ba: ;
-    { *out_eax = -((uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax + 0x3au)) - xi_ld8(XI_PTR(unsigned char *, param_1 + 0x23au))) != 0u); return; }
+    eax = (uintptr_t)(((unsigned char *)param_1 + (param_1->f_258) * 32));
+    {
+        *out_eax = 0xffffffffu;
+        return;
+    }
+L_100b37ba:;
+    {
+        *out_eax = -(((uint8_t)(((struct o_100b37a0_v7 *)eax)->f_3a - param_1->a_24[16].f_16)) != 0u);
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_XiEvent_get_current_frame_kind(a0, a1) XiEvent_XiEvent_get_current_frame_kind((struct o_100b37a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

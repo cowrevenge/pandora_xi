@@ -62,7 +62,7 @@ uint32_t CTkPersonaMainSubB_do_wraps_GetCurPos_a(struct o_101490c0_0 *self, uint
     ecx = ((uint32_t)eax * 0x54u) + ((uint32_t)edx);
     {
         pnx_callee_eax = reg_eax;
-        t8 = (YkWndItem_get_row_color((struct o_101f4b60_0 *)((struct o_101490c0_v34 *)ecx), 1u, &pnx_callee_eax), pnx_callee_eax);
+        t8 = (YkWndItem_get_row_color((struct o_101e0340_v308 *)((struct o_101490c0_v34 *)ecx), 1u, &pnx_callee_eax), pnx_callee_eax);
     }
     if (t8 == 0x80404040u)
     {

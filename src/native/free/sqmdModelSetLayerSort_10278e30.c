@@ -19,9 +19,9 @@ void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -60,7 +60,7 @@ void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint
     *out_edx = edx;
     {
         l_c.f_0 = (uintptr_t)(&g_103b37ec);
-        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c), (uintptr_t)(&g_103b37ec));
+        t5 = sq_debug_printf(-20, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -70,7 +70,7 @@ void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint
     {
         *out_ecx = t6;
         *out_edx = t7;
-        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4, arg_0x8);
+        *out_eax = sq_debug_printf(0, arg_0x4, &pnx_callee_eax, out_ecx, out_edx, arg_0x4);
     }
     return;
 L_10278e6f:;

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10281b80 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "sqgxTextureGetSize_10281b80.h"
 
@@ -6,8 +7,8 @@ void sqgxTextureGetSize(uintptr_t param_1, struct o_100013c0_t3 *param_2, struct
 {
     *out_eax = param_1;
     *out_edx = (uintptr_t)param_2;
-    param_2->f_0 = ((struct o_1099d61c *)&g_1099d608.p_14)->a_0_4[(int32_t)((uint32_t)((uint32_t)param_1 * 10))];
-    param_3->f_0 = ((struct o_1099d620 *)&g_1099d608.p_18)->a_0_4[(int32_t)((uint32_t)((uint32_t)param_1 * 10))];
+    param_2->f_0 = (uint32_t)(*(uintptr_t *)(r_1099d608 + XI_BY(0x14, 0x1c) + ((int32_t)((uint32_t)((uint32_t)param_1 * 10))) * XI_BY(4, 8)));
+    param_3->f_0 = (uint32_t)(*(uintptr_t *)(r_1099d608 + XI_BY(0x18, 0x24) + ((int32_t)((uint32_t)((uint32_t)param_1 * 10))) * XI_BY(4, 8)));
     return;
 }
 

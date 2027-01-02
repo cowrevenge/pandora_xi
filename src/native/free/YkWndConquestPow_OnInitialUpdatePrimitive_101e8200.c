@@ -16,7 +16,7 @@ uintptr_t YkWndConquestPow_OnInitialUpdatePrimitive(uintptr_t arg2, uint32_t in_
     }
     else
     {
-        eax = (uintptr_t)(&g_10381833);
+        eax = (uintptr_t)(((struct o_10381833 *)&g_10381830.p_3));
         edx = (uint32_t)arg2 + 0x24u;
     L_101e8216:;
         if (!(((struct o_101e8200_v6 *)edx)->f_0_1 & 1u))

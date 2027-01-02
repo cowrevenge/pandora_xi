@@ -5,11 +5,11 @@
 void KzResfList_logic_small(struct o_100013c0_v172 *param_1)
 {
     uint32_t iVar1;
-    iVar1 = (uint32_t)((uint32_t)(param_1->f_18 + (-1)));
-    param_1->f_18 = iVar1;
-    if ((int32_t)iVar1 < 0)
+    iVar1 = (uint32_t)((uint32_t)((*(uint32_t *)((unsigned char *)param_1 + 24)) + (-1)));
+    *(uint32_t *)((unsigned char *)param_1 + 24) = iVar1;
+    if (iVar1 < 0)
     {
-        param_1->f_18 = 0;
+        *(uint32_t *)((unsigned char *)param_1 + 24) = 0;
     }
     return;
 }

@@ -5,7 +5,7 @@
 void game_set_global_indirect_a(struct x_menu_conf1 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    g_1099d204 = (struct o_10279210_v2 *)param_1;
+    g_1099d204 = (struct o_10246d50_v824 *)param_1;
     return;
 }
 

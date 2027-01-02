@@ -5,7 +5,7 @@
 void effect_list_walk(struct o_10055520_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
     uintptr_t esi;
@@ -13,12 +13,12 @@ void effect_list_walk(struct o_10055520_0 *self, uint32_t in_edx, uintptr_t *out
     struct o_10055520_v12 *t2;
     uint32_t t3;
     uint32_t t4;
-    if (self->f_4 != 0u)
+    if (self->f_4 != 0)
     {
         eax = self->f_4;
-        if ((eax + (self->f_8 * 0x20u)) != 0u)
+        if (((uint32_t)eax + ((uint32_t)self->f_8 * 0x20u)) != 0u)
         {
-            esi = eax + (self->f_8 * 0x20u);
+            esi = (uint32_t)eax + ((uint32_t)self->f_8 * 0x20u);
             ecx = (uintptr_t)self;
             edx = in_edx;
         L_10055533:;

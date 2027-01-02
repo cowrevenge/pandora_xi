@@ -4,7 +4,7 @@
 
 void gcPMsgDbg_ScanMessageCB_read_members_helper(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)((struct o_10068050_0 *)param_1)->a_400[(int32_t)((uint32_t)param_2)];
+    *out_eax = (uintptr_t)((struct o_10064910_22 *)param_1)->a_400[(int32_t)((uint32_t)param_2)];
     return;
 }
 

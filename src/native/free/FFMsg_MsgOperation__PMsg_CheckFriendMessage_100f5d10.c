@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f5d10 */
 #define XI_TYPED
 #include "FFMsg_MsgOperation__PMsg_CheckFriendMessage_100f5d10.h"
+#include "FFMsg_MsgOperation_getDirEntry_100f42d0.h"
 #include "gcFriendRefGet_100e6c40.h"
 #include "gcFriendSttsFlgMsgClear_100e63c0.h"
 #include "gcFriendSttsFlgMsgSet_100e63b0.h"
@@ -8,26 +9,14 @@
 #include "sqPlayOnlineGetDirectoryName_1030ff10.h"
 #include "sqPlayOnlineGetMessageHeaderByFileName_1031046f.h"
 
-/* not converted yet: FFMsg_MsgOperation_getDirEntry */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_getDirEntry_100f42d0.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_getDirEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_getDirEntry)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define FFMsg_MsgOperation_getDirEntry(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation_getDirEntry)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t FFMsg_MsgOperation_getDirEntry(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FFMsg_MsgOperation_getDirEntry(sp, ...) (FFMsg_MsgOperation_getDirEntry)(__VA_ARGS__)
-#endif
 uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct o_100f5d10_1 *arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uintptr_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(uintptr_t *)(uintptr_t)(xi_my + (-100)))
+#define l_6c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-100)))
 #define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
 #define l_58 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-88)))
@@ -39,9 +28,9 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_70;
-    uintptr_t l_6c;
-    struct o_10010020_4 l_68;
-    uintptr_t l_64;
+    struct o_10005a40_v6146 l_6c;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6146 l_64;
     struct o_100013c0_t3 l_60;
     struct o_100013c0_t3 l_5c;
     struct o_100013c0_t3 l_58;
@@ -305,9 +294,9 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
     else
     {
     E_100f5d1f:;
-        l_64 = 0u;
+        l_64.f_0 = 0u;
         l_68.f_0 = 0x200u;
-        l_6c = (uintptr_t)(&arg1->p_c48);
+        l_6c.f_0 = (uintptr_t)(&arg1->p_c48);
         edi = (uintptr_t)(&arg1->p_c48);
         eax = 0u;
         ecx = 0x80u;
@@ -344,7 +333,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
         edi = t4;
     L_100f5d53:;
     E_100f5d53:;
-        l_64 = esi;
+        l_64.f_0 = esi;
         *out_eax = eax;
         *out_edx = edx;
         t7 = ((struct o_100f1f00_v251 *)gcFriendRefGet(esi));
@@ -362,11 +351,11 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, struct
             ecx = t8;
             edx = t9;
         E_100f5d60:;
-            l_64 = eax;
+            l_64.f_0 = eax;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            t10 = gcFriendSttsFlgMsgClear((struct o_100e63c0_0 *)eax);
+            t10 = gcFriendSttsFlgMsgClear((struct o_100aa8b0_0 *)eax);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;
@@ -390,14 +379,14 @@ E_100f5d6f:;
     loc_50 = 0xau;
 L_100f5d77:;
 E_100f5d77:;
-    l_64 = (uintptr_t)(&arg1->a_0[2]);
+    l_64.f_0 = (uintptr_t)(&arg1->a_0[2]);
     l_68.f_0 = (uintptr_t)(&l_4c);
-    l_6c = arg2;
+    l_6c.f_0 = arg2;
     *out_eax = arg2;
     *out_edx = (uintptr_t)(&l_4c);
     {
         pnx_callee_eax = (*out_eax);
-        t13 = ((uint32_t)FFMsg_MsgOperation_getDirEntry(-112, 0x0u, (uintptr_t)arg1, arg2, (uintptr_t)(&l_4c), (uintptr_t)(&arg1->a_0[2]), (*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), in_sf, (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t13 = (uint32_t)(XI_AT(-112) FFMsg_MsgOperation_getDirEntry(0u, (uintptr_t)arg1, arg2, (struct o_10004ed0_0 *)(&l_4c), (uintptr_t)(&arg1->a_0[2]), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_sf, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t14 = (*out_edx);
     if (t13 != 0x18u)
@@ -409,7 +398,7 @@ E_100f5d77:;
     eax = t13;
 E_100f5d97:;
     t15 = l_4c;
-    l_64 = t15;
+    l_64.f_0 = t15;
     l_68.f_0 = (uintptr_t)(&l_48);
     *out_eax = eax;
     *out_ecx = t15;
@@ -445,7 +434,7 @@ E_100f5d97:;
         ebp = t19;
     L_100f5dbb:;
     E_100f5dbb:;
-        l_64 = ebx;
+        l_64.f_0 = ebx;
         *out_eax = eax;
         *out_edx = edx;
         t22 = ((struct o_100f5250_12 *)gcFriendRefGet(ebx));
@@ -470,10 +459,10 @@ E_100f5d97:;
             else
             {
             E_100f5dd4:;
-                if (((struct o_1000be50_v51 *)esi)->f_4 != l_44.f_0)
+                if (((struct o_1000d400_0 *)esi)->f_4 != l_44.f_0)
                 {
                     eax = l_44.f_0;
-                    ecx = ((struct o_1000be50_v51 *)esi)->f_4;
+                    ecx = ((struct o_1000d400_0 *)esi)->f_4;
                 }
                 else
                 {
@@ -503,7 +492,7 @@ E_100f5d97:;
                             if (0u == ((uint32_t)edx))
                             {
                             E_100f5e0e:;
-                                l_64 = esi;
+                                l_64.f_0 = esi;
                                 *out_eax = eax;
                                 *out_ecx = ecx;
                                 *out_edx = (uint32_t)edx;
@@ -552,7 +541,6 @@ E_100f5e33:;
     return eax;
 }
 
-#undef FFMsg_MsgOperation_getDirEntry
 #undef l_44
 #undef l_48
 #undef l_4c

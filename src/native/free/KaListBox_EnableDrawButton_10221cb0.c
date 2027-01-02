@@ -13,7 +13,7 @@ uintptr_t KaListBox_EnableDrawButton(struct o_10221cb0_0 *self, uintptr_t edx, u
     uintptr_t reg_ecx = (uintptr_t)self;
     uintptr_t reg_edi = 0u;
     uintptr_t eax;
-    struct o_10140270_v156 *ecx;
+    struct o_101a3b20_17 *ecx;
     uintptr_t v_edx;
     uintptr_t t1;
     uintptr_t t2;

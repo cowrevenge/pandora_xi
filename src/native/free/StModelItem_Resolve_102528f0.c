@@ -4,31 +4,9 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiFileManager_fileThreadResume_101c4d40.h"
 #include "XiFileManager_fileThreadStop_101c4d30.h"
-
-/* not converted yet: sqTimerNow */
-#ifdef XI_JUDGE32
-#include "sqTimerNow_102750b0.h"
-#ifdef XI_STACK
-#define sqTimerNow(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqTimerNow)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define sqTimerNow(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(sqTimerNow)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t sqTimerNow(uint32_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqTimerNow(sp, ...) (sqTimerNow)(__VA_ARGS__)
-#endif
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
+#include "sqTimerNow_102750b0.h"
+
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -45,9 +23,9 @@ uint32_t StModelItem_Resolve(uint32_t pnx_entry, void *self, struct o_102528f0_2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
@@ -96,57 +74,57 @@ uint32_t StModelItem_Resolve(uint32_t pnx_entry, void *self, struct o_102528f0_2
             in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102528f9;
         case 2:
             in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102528fe;
         case 3:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252910;
         case 4:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1025291b;
         case 5:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252926;
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10252969;
         case 7:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102529bd;
         case 8:
             eax = (*out_eax);
             self = ((void *)(*out_ecx));
             in_edx = (*out_edx);
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_102529eb;
         default:
             break;
@@ -182,7 +160,7 @@ E_1025291b:;
     eax = arg1->f_1c;
 E_10252926:;
     *out_eax = eax;
-    t2 = sqTimerNow(-8, 0x0u, (uintptr_t)self, in_edx, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx);
+    t2 = (XI_AT(-8) sqTimerNow(0u, self, in_edx, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx));
     t3 = (*out_edx);
     arg1->f_14 = t2;
     *out_edx = t3;
@@ -200,7 +178,7 @@ E_10252926:;
     t10 = (XiFileManager_fileThreadResume(eax, out_ecx, out_edx), 0u);
     t11 = ((void *)(*out_ecx));
     t12 = (*out_edx);
-    t13 = sqTimerNow(-8, 0x0u, (uintptr_t)t11, t12, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx);
+    t13 = (XI_AT(-8) sqTimerNow(0u, t11, t12, pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     t16 = (uint32_t)t13 - (uint32_t)arg1->f_14;
@@ -223,11 +201,11 @@ E_10252969:;
     arg1->f_c = 0u;
     arg1->f_10 = 0u;
     *out_ecx = t21;
-    t22 = ((uint32_t)sqMemFree(-32, t21, (uintptr_t)(&g_10389a74), 0x152u, 0u, out_eax, out_ecx, out_edx));
+    t22 = (XI_AT(-32) sqMemFree(t21, (uintptr_t)(&g_10389a74), 0x152u, 0u, out_eax, out_ecx, out_edx));
     t23 = (uint32_t)(*out_ecx);
     t24 = arg1->f_1c;
     arg1->f_18 = t22;
-    t25 = ((uint32_t)sqMemFree(-44, t24, (uintptr_t)(&g_10389a74), 0x153u, 0u, out_eax, out_ecx, out_edx));
+    t25 = (XI_AT(-44) sqMemFree(t24, (uintptr_t)(&g_10389a74), 0x153u, 0u, out_eax, out_ecx, out_edx));
     arg1->f_1c = t25;
     *out_esi = in_esi;
     return 0xffffffffu;
@@ -236,7 +214,7 @@ E_102529bd:;
     t26 = arg1->f_1c;
     arg1->f_18 = 0u;
     *out_eax = t26;
-    t27 = ((uint32_t)sqMemFree(-20, t26, (uintptr_t)(&g_10389a74), 0x159u, 0u, out_eax, out_ecx, out_edx));
+    t27 = (XI_AT(-20) sqMemFree(t26, (uintptr_t)(&g_10389a74), 0x159u, 0u, out_eax, out_ecx, out_edx));
     t28 = arg1->f_0_4;
     arg1->f_1c = t27;
     t29 = ((uint32_t)t28 & 0xfffffffdu) | 4u;
@@ -263,8 +241,6 @@ E_102529eb:;
     return (uint32_t)eax;
 }
 
-#undef sqTimerNow
-#undef sqMemFree
 #undef sq_debug_printf
 #undef l_4
 

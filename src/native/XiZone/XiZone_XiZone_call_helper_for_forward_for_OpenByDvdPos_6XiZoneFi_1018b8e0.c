@@ -4,7 +4,7 @@
 
 void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uintptr_t param_1, struct o_100013c0_v172 *in_eax, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)in_eax->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)1768843584u, (uintptr_t)0u, (uintptr_t)0u);
+    XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)in_eax + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)1768843584u, (uintptr_t)0u, (uintptr_t)0u);
     return;
 }
 

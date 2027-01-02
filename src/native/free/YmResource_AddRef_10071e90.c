@@ -20,14 +20,14 @@ void YmResource_AddRef(uintptr_t param_1, uintptr_t eax, uintptr_t ecx, uintptr_
         }
         else
         {
-            iVar3 = *((uintptr_t *)piVar2);
+            iVar3 = ((struct o_10005a40_v6146 *)piVar2)->f_0;
             *out_edx = iVar3;
         }
         if (iVar3 == (uintptr_t)((struct o_10071e90_v0 *)param_1))
         {
             break;
         }
-        param_1 = *((uintptr_t *)piVar2);
+        param_1 = ((struct o_10005a40_v6146 *)piVar2)->f_0;
     }
     return;
 }

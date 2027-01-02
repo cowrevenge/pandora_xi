@@ -9,7 +9,7 @@ uintptr_t YkWndPartyLeader1_fn_10205c10(struct o_10205c10_0 *self, uintptr_t *ou
     struct o_10205c10_t3 **t1;
     uint32_t t2;
     struct o_10205c10_t3 *t3;
-    struct o_1019f4a0_v128 *t4;
+    struct o_1012e5f0_v0 *t4;
     t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_10205c10_t3 **)pnx_callee_eax));
     t2 = (*t1)->f_78c;
     t3 = *t1;

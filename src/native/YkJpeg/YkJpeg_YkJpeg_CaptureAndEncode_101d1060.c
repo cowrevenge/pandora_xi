@@ -66,7 +66,7 @@ uint32_t YkJpeg_YkJpeg_CaptureAndEncode(void *self, struct x_YkJpeg *arg1, uintp
         t6 = (uint32_t)(*out_edx);
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = t6;
-        t7 = (XI_AT(-36) YkJpeg_YkJpeg_EncodeChecked(arg1, 0x5au, arg2, arg3, (struct o_10001e70_v187 *)esi, 0u, 0u, 0u, reg_ebp, (uint32_t)(*out_ebx), reg_edi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx));
+        t7 = (XI_AT(-36) YkJpeg_YkJpeg_EncodeChecked(arg1, 0x5au, arg2, arg3, (struct o_10001520_v178 *)esi, 0u, 0u, 0u, reg_ebp, (uint32_t)(*out_ebx), reg_edi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx));
         t8 = (uint32_t)(*out_ecx);
         t9 = (*out_edx);
         t10 = (XI_AT(-24) operator_delete(esi, &pnx_callee_eax, out_ecx));

@@ -6,7 +6,7 @@ void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_inner_step_inner_step(struc
 {
     short sVar1;
     short sVar2;
-    struct o_10215700_v5 *iVar3;
+    struct o_10213bd0_v5 *iVar3;
     if (param_1->f_14c != '\0')
     {
         iVar3 = param_1->a_8c[(int32_t)((uint32_t)param_1->f_148)].f_0;

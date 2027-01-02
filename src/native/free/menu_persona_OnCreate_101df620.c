@@ -4,33 +4,11 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "KaMenuMagicSort_wraps_CeilDiv10Max10_wrapper_101df130.h"
 #include "Scene_GetTableValue_1025b580.h"
+#include "YkCommon_Init_101c8260.h"
+#include "file_buffer_alloc_and_read_101c8290.h"
 #include "file_read_whole_now_101c8380.h"
 #include "get_font_by_index_101c8c30.h"
 
-/* not converted yet: YkCommon_Init */
-#ifdef XI_JUDGE32
-#include "YkCommon_Init_101c8260.h"
-#ifdef XI_STACK
-#define YkCommon_Init(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (YkCommon_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define YkCommon_Init(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (YkCommon_Init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void YkCommon_Init(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkCommon_Init(sp, ...) (YkCommon_Init)(__VA_ARGS__)
-#endif
-/* not converted yet: file_buffer_alloc_and_read */
-#ifdef XI_JUDGE32
-#include "file_buffer_alloc_and_read_101c8290.h"
-#ifdef XI_STACK
-#define file_buffer_alloc_and_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(file_buffer_alloc_and_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define file_buffer_alloc_and_read(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(file_buffer_alloc_and_read)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t file_buffer_alloc_and_read(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define file_buffer_alloc_and_read(sp, ...) (file_buffer_alloc_and_read)(__VA_ARGS__)
-#endif
 uintptr_t menu_persona_OnCreate(struct o_101df620_0 *self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -43,25 +21,25 @@ uintptr_t menu_persona_OnCreate(struct o_101df620_0 *self, uintptr_t in_ebp, uin
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct o_100b0a00_v340 *t15;
+    uintptr_t t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    struct o_n18252 **t19;
+    struct o_n22232 **t19;
     uint32_t t2;
     uint32_t t20;
     void *t3;
     uintptr_t t4;
-    struct o_100b0a00_v340 *t5;
+    uintptr_t t5;
     uintptr_t t6;
-    struct o_100b0a00_v340 *t7;
+    uintptr_t t7;
     uintptr_t t8;
-    struct o_100b0a00_v340 *t9;
+    uintptr_t t9;
     ecx = (uintptr_t)self;
     edx = in_edx;
     edi = 0u;
@@ -85,13 +63,13 @@ L_101df626:;
     edx = t4;
     if (self->f_98 != 0)
     {
-        eax = (uintptr_t)self->f_98;
+        eax = self->f_98;
     }
     else
     {
-        eax = (uintptr_t)self->f_98;
+        eax = self->f_98;
         *out_eax = eax;
-        t5 = ((struct o_100b0a00_v340 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx)));
+        t5 = (XI_AT(-16) Allocator_Generic(XI_ROOM(0x68u), out_eax, out_ecx, out_edx));
         t6 = (*out_edx);
         if (t5 == 0)
         {
@@ -100,31 +78,31 @@ L_101df626:;
         }
         else
         {
-            eax = (uintptr_t)t5;
+            eax = t5;
             edx = t6;
-            *out_eax = (uintptr_t)((struct o_100b0a00_v340 *)eax);
+            *out_eax = eax;
             *out_edx = edx;
-            t7 = (YkCommon_Init(-12, (uintptr_t)((struct o_100b0a00_v340 *)eax), in_ebp, in_ebx, edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_100b0a00_v340 *)(*out_eax)));
+            t7 = ((XI_AT(-12) YkCommon_Init((struct o_101c8260_0 *)eax, in_ebp, in_ebx, edi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
             t8 = (*out_edx);
-            eax = (uintptr_t)t7;
+            eax = t7;
             edx = t8;
         }
-        self->f_98 = ((struct o_100b0a00_v340 *)eax);
+        self->f_98 = eax;
     }
     *out_eax = eax;
     *out_edx = edx;
     t9 = self->f_98;
-    t10 = ((uint32_t)file_buffer_alloc_and_read(-16, 0x0u, (uintptr_t)t9, 0xau, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t10 = (XI_AT(-16) file_buffer_alloc_and_read(0u, (struct o_101c8290_1 *)t9, 0xau, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (struct o_101c8290_1 *)in_esi, 0xau, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     t13 = Scene_GetTableValue(0x1au, t12, out_edx);
     t14 = (*out_edx);
     *out_edx = t14;
     t15 = self->f_98;
-    t16 = (XI_AT(-16) file_read_whole_now(0u, (struct o_101c8380_1 *)t15, t13, in_ebx, edi, edx, in_esi, in_ebx, (struct o_101c8380_1 *)in_esi, t13, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t16 = (uint32_t)(XI_AT(-16) file_read_whole_now(0u, (struct o_101c8380_1 *)t15, t13, in_ebx, edi, edx, in_esi, in_ebx, (struct o_101c8380_1 *)in_esi, t13, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t17 = (*out_ecx);
     t18 = (*out_edx);
-    t19 = (get_font_by_index(2u, out_eax), ((struct o_n18252 **)(*out_eax)));
+    t19 = (get_font_by_index(2u, out_eax), ((struct o_n22232 **)(*out_eax)));
     t20 = (*t19)->f_6b0;
     self->f_49 = (uint8_t)0u;
     self->f_34 = t20;
@@ -134,9 +112,6 @@ L_101df626:;
     *out_edx = t20;
     return (uintptr_t)t19;
 }
-
-#undef YkCommon_Init
-#undef file_buffer_alloc_and_read
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_persona_OnCreate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) menu_persona_OnCreate((struct o_101df620_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

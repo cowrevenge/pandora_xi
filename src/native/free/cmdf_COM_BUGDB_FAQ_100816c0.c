@@ -9,10 +9,10 @@ uintptr_t cmdf_COM_BUGDB_FAQ(struct o_100816c0_0 *self, uint32_t in_esi, uintptr
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n17968 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_10;
-    struct o_n17968 l_c;
+    struct o_100013c0_t3 l_c;
 #endif
     uintptr_t eax;
     uintptr_t edx;
@@ -23,24 +23,24 @@ uintptr_t cmdf_COM_BUGDB_FAQ(struct o_100816c0_0 *self, uint32_t in_esi, uintptr
         goto L_10081707;
     }
     eax = g_10480af0.a_0[(int32_t)(self->f_4)];
-    if (!(((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u))
+    if (!(((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u))
     {
-        edx = (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u;
+        edx = (uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u;
         goto L_100816f5;
     }
     l_10.f_0 = in_esi;
-    if (((struct o_10077cf0_v12 *)eax)->f_78 != self->f_8)
+    if (((struct o_10077950_v12 *)eax)->f_78 != self->f_8)
     {
-        edx = ((struct o_10077cf0_v12 *)eax)->f_78;
+        edx = ((struct o_10077950_v12 *)eax)->f_78;
         goto L_100816f5;
     }
-    return ((struct o_10077cf0_v12 *)eax)->f_a0;
+    return ((struct o_10077950_v12 *)eax)->f_a0;
 L_100816f5:;
     *out_eax = eax;
     *out_edx = edx;
     t1 = ActorHandle_Constructor((struct o_100814a0_0 *)(&l_c));
     t2 = (*out_edx);
-    ActorHandle_Destructor((struct o_10002780_0 *)(&l_c));
+    ActorHandle_Destructor((struct o_10004ed0_0 *)(&l_c));
 L_10081707:;
     return 0u;
 }

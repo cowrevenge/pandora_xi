@@ -16,7 +16,7 @@ uint32_t CTkInputCtrl_fn_10159340(struct o_101579b0_0 *self, uintptr_t *out_eax)
     self->f_84 = 0u;
     self->f_88 = 0u;
     *out_eax = 0u;
-    t1 = (XI_AT(-8) CTkMsgWinData_CTkMsgWinData_AddMsg((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, 0u, 0x13bu, 0x13bu >> 8, 0x13bu >> 16, &pnx_callee_eax, &reg_edx));
+    t1 = (XI_AT(-8) CTkMsgWinData_CTkMsgWinData_AddMsg((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, 0u, 0x13bu, 0x13bu >> 8, 0x13bu >> 16, &pnx_callee_eax, &reg_edx));
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
 }
 

@@ -1,33 +1,27 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bbc60 */
 #define XI_TYPED
 #include "FsWordCompletion_processWordCompletion_101bbc60.h"
+#include "FsWordCompletion_find_category_101bb070.h"
 #include "FsWordCompletion_get_entry_count_101baeb0.h"
 #include "FsWordCompletion_get_entry_list_101baec0.h"
 
-/* not converted yet: FsWordCompletion_find_category */
-#ifdef XI_JUDGE32
-#include "FsWordCompletion_find_category_101bb070.h"
-#define FsWordCompletion_find_category(a0, a1, a2) ((uintptr_t)(uint32_t)(FsWordCompletion_find_category)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t FsWordCompletion_find_category(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc60_1 *self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_ebp, struct o_101bbc60_10 *machine_ebx, uintptr_t machine_edi, struct o_101bbc60_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_18;
+    struct o_10005a40_v6146 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -55,7 +49,7 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
-    struct o_101b53c0_v30 *t3;
+    struct o_100016c0_v369 *t3;
     uintptr_t t4;
     struct o_101bbc60_v517 *t5;
     uintptr_t t6;
@@ -76,11 +70,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc75;
         case 2:
             eax = (*out_eax);
@@ -93,11 +87,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc7e;
         case 3:
             eax = (*out_eax);
@@ -110,11 +104,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc88;
         case 4:
             eax = (*out_eax);
@@ -127,11 +121,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc90;
         case 5:
             eax = (*out_eax);
@@ -144,11 +138,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc94;
         case 6:
             eax = (*out_eax);
@@ -161,11 +155,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbc9e;
         case 7:
             eax = (*out_eax);
@@ -178,11 +172,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbca8;
         case 8:
             eax = (*out_eax);
@@ -195,11 +189,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbcb2;
         case 9:
             eax = (*out_eax);
@@ -212,11 +206,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbcba;
         case 10:
             eax = (*out_eax);
@@ -229,11 +223,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbcc8;
         case 11:
             eax = (*out_eax);
@@ -246,11 +240,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbcd2;
         case 12:
             eax = (*out_eax);
@@ -263,11 +257,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbcd9;
         case 13:
             eax = (*out_eax);
@@ -280,11 +274,11 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbce2;
         case 14:
             eax = (*out_eax);
@@ -296,16 +290,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd03;
         case 15:
             eax = (*out_eax);
@@ -317,16 +311,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd09;
         case 16:
             eax = (*out_eax);
@@ -338,16 +332,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd1c;
         case 17:
             eax = (*out_eax);
@@ -359,16 +353,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd22;
         case 18:
             eax = (*out_eax);
@@ -380,16 +374,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd2b;
         case 19:
             eax = (*out_eax);
@@ -401,16 +395,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd2d;
         case 20:
             eax = (*out_eax);
@@ -422,16 +416,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd34;
         case 21:
             eax = (*out_eax);
@@ -443,16 +437,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd43;
         case 22:
             eax = (*out_eax);
@@ -464,16 +458,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd47;
         case 23:
             eax = (*out_eax);
@@ -485,16 +479,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd5a;
         case 24:
             eax = (*out_eax);
@@ -506,16 +500,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd5e;
         case 25:
             eax = (*out_eax);
@@ -527,16 +521,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd62;
         case 26:
             eax = (*out_eax);
@@ -548,16 +542,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd68;
         case 27:
             eax = (*out_eax);
@@ -569,16 +563,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd7d;
         case 28:
             eax = (*out_eax);
@@ -590,16 +584,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd85;
         case 29:
             eax = (*out_eax);
@@ -611,16 +605,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd8e;
         case 30:
             eax = (*out_eax);
@@ -632,16 +626,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbd92;
         case 31:
             eax = (*out_eax);
@@ -653,16 +647,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbda5;
         case 32:
             eax = (*out_eax);
@@ -674,16 +668,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbda8;
         case 33:
             eax = (*out_eax);
@@ -695,16 +689,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdac;
         case 34:
             eax = (*out_eax);
@@ -716,16 +710,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdaf;
         case 35:
             eax = (*out_eax);
@@ -737,16 +731,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdb2;
         case 36:
             eax = (*out_eax);
@@ -758,16 +752,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdbd;
         case 37:
             eax = (*out_eax);
@@ -779,16 +773,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdc1;
         case 38:
             eax = (*out_eax);
@@ -800,16 +794,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbdd4;
         case 39:
             eax = (*out_eax);
@@ -821,16 +815,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbddd;
         case 40:
             eax = (*out_eax);
@@ -842,16 +836,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbde1;
         case 41:
             eax = (*out_eax);
@@ -863,16 +857,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbe04;
         case 42:
             eax = (*out_eax);
@@ -884,16 +878,16 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             edi = machine_edi;
             zf = in_zf;
             sf = in_sf;
-            in_ebp = l_18;
+            in_ebp = l_18.f_0;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
-            *out_ebp = l_18;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
+            *out_ebp = l_18.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbe28;
         case 43:
             eax = (*out_eax);
@@ -906,13 +900,13 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbe37;
         case 44:
             eax = (*out_eax);
@@ -924,13 +918,13 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
             zf = in_zf;
             sf = in_sf;
             in_edi = l_14.f_0;
-            in_esi = l_10;
+            in_esi = l_10.f_0;
             in_ebx = l_c.f_0;
-            loc_8 = l_8;
-            loc_4 = l_4;
+            loc_8 = l_8.f_0;
+            loc_4 = l_4.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
-            *out_esi = l_10;
+            *out_esi = l_10.f_0;
             goto E_101bbe41;
         default:
             break;
@@ -941,7 +935,7 @@ void FsWordCompletion_processWordCompletion(uint32_t pnx_entry, struct o_101bbc6
     }
     eax = (uint32_t)self->f_204 - 1u;
 E_101bbc75:;
-    t1 = self->f_0;
+    t1 = self->f_0_1;
     if (((uint8_t)t1) == 0u)
     {
         goto L_101bbe37;
@@ -1010,9 +1004,9 @@ E_101bbd03:;
     }
 E_101bbd09:;
     t9 = self->f_1f4;
-    *out_eax = (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)]->f_0;
-    t10 = ((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)]->f_0;
-    t11 = XI_CALL_AT(-24, (uintptr_t)t10->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->a_18[6]), (uintptr_t)t9);
+    *out_eax = (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)]->f_0;
+    t10 = ((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)]->f_0;
+    t11 = XI_CALL_AT(-24, (uintptr_t)t10->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)t9);
     eax = t11;
 E_101bbd1c:;
     if (((int32_t)eax) >= 0)
@@ -1043,8 +1037,8 @@ E_101bbd43:;
     }
 E_101bbd47:;
     t13 = self->f_1f4;
-    *out_eax = (uintptr_t)(&self->a_18[6]);
-    t14 = XI_CALL_AT(-24, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->a_18[6]), (uintptr_t)t13);
+    *out_eax = (uintptr_t)(&self->p_30);
+    t14 = XI_CALL_AT(-24, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)t13);
     eax = t14;
 E_101bbd5a:;
     if (eax == 0)
@@ -1059,8 +1053,8 @@ E_101bbd5e:;
         {
         E_101bbd68:;
             t15 = self->f_1f4;
-            *out_eax = (uintptr_t)(&self->a_18[6]);
-            t16 = XI_CALL_AT(-24, (uintptr_t)((struct o_101bbc60_v456 *)ebx)->a_4[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101bbc60_v456 *)ebx)->a_4[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->a_18[6]), (uintptr_t)t15);
+            *out_eax = (uintptr_t)(&self->p_30);
+            t16 = XI_CALL_AT(-24, (uintptr_t)((struct o_101bbc60_v456 *)ebx)->a_4[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101bbc60_v456 *)ebx)->a_4[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)t15);
             eax = t16;
             edi = (uint32_t)edi + 1u;
         }
@@ -1087,8 +1081,8 @@ E_101bbd8e:;
     }
 E_101bbd92:;
     t17 = self->f_1f4;
-    *out_eax = (uintptr_t)(&self->a_18[6]);
-    t18 = XI_CALL_AT(-24, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)ebp)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)ebp)], (uintptr_t)0u, 2u, (uintptr_t)(&self->a_18[6]), (uintptr_t)t17);
+    *out_eax = (uintptr_t)(&self->p_30);
+    t18 = XI_CALL_AT(-24, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)ebp)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)ebp)], (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)t17);
     eax = t18;
 E_101bbda5:;
     if (((int32_t)((uint32_t)ebp - 1u)) >= 0)
@@ -1122,8 +1116,8 @@ E_101bbdbd:;
     }
 E_101bbdc1:;
     t19 = self->f_1f4;
-    *out_eax = (uintptr_t)(&self->a_18[6]);
-    t20 = XI_CALL_AT(-24, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_101ac210_r *)ebx)->a_0[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->a_18[6]), (uintptr_t)t19);
+    *out_eax = (uintptr_t)(&self->p_30);
+    t20 = XI_CALL_AT(-24, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)]->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100e3070_v95 **)ebx)[(int32_t)((uint32_t)edi)], (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)t19);
     eax = t20;
 E_101bbdd4:;
     if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)loc_4))
@@ -1153,16 +1147,16 @@ E_101bbcba:;
     t2 = self->f_1f8_4;
     *out_eax = eax;
     *out_edx = in_edx;
-    t3 = ((struct o_101b53c0_v30 *)FsWordCompletion_find_category((uintptr_t)self, t2, out_edx));
+    t3 = ((struct o_100016c0_v369 *)FsWordCompletion_find_category((struct o_101bb070_0 *)self, t2, out_edx));
     t4 = (*out_edx);
     eax = (uintptr_t)t3;
     edx = t4;
 E_101bbcc8:;
-    if (((struct o_101b53c0_v30 *)eax) == 0)
+    if (((struct o_100016c0_v369 *)eax) == 0)
     {
         goto L_101bbe37;
     }
-    edi = (uintptr_t)((struct o_101b53c0_v30 *)eax);
+    edi = (uintptr_t)((struct o_100016c0_v369 *)eax);
 E_101bbcd2:;
     *out_eax = eax;
     *out_edx = edx;
@@ -1177,7 +1171,7 @@ E_101bbcd9:;
     *out_eax = (uintptr_t)((struct o_101bbc60_v517 *)eax);
     {
         pnx_callee_eax = (*out_eax);
-        t7 = (FsWordCompletion_get_entry_list((struct o_101baec0_0 *)((struct o_101b53c0_v30 *)edi), &pnx_callee_eax), pnx_callee_eax);
+        t7 = (FsWordCompletion_get_entry_list((struct o_101baec0_0 *)((struct o_100016c0_v369 *)edi), &pnx_callee_eax), pnx_callee_eax);
     }
     ebx = (uintptr_t)((struct o_101bbc60_v517 *)eax);
     eax = t7;
@@ -1224,7 +1218,6 @@ E_101bbe41:;
     return;
 }
 
-#undef FsWordCompletion_find_category
 #undef l_10
 #undef l_14
 #undef l_18

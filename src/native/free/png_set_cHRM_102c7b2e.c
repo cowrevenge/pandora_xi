@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c7b2e */
 #define XI_TYPED
 #include "png_set_cHRM_102c7b2e.h"
-
-/* not converted yet: png_warning */
-#ifdef XI_JUDGE32
 #include "png_warning_102bca0a.h"
-#ifdef XI_STACK
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -21,7 +10,7 @@ extern uintptr_t png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void png_set_cHRM(void *self, struct o_102bcafa_1 *arg1, struct o_102c7b2e_2 *arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void png_set_cHRM(void *self, struct o_102bcafa_1 *arg1, struct o_102c7b2e_2 *arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx, uint32_t arg_0x10, uint32_t arg_0x18, uint32_t arg_0x20, uint32_t arg_0x28)
 {
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
@@ -71,25 +60,25 @@ void png_set_cHRM(void *self, struct o_102bcafa_1 *arg1, struct o_102c7b2e_2 *ar
     uint32_t t28;
     uintptr_t t29;
     uint32_t t30;
-    uint32_t t33;
+    uintptr_t t33;
     uintptr_t t34;
     uint32_t t35;
     uint32_t t38;
     uintptr_t t39;
     uint32_t t40;
-    uint32_t t43;
+    uintptr_t t43;
     uintptr_t t44;
     uint32_t t45;
     uint32_t t48;
     uintptr_t t49;
     uint32_t t50;
-    uint32_t t53;
+    uintptr_t t53;
     uintptr_t t54;
     uint32_t t55;
-    uint32_t t58;
+    uintptr_t t58;
     uintptr_t t59;
     uint32_t t60;
-    uint32_t t63;
+    uintptr_t t63;
     double x0;
     if (arg1 != 0)
     {
@@ -295,7 +284,7 @@ void png_set_cHRM(void *self, struct o_102bcafa_1 *arg1, struct o_102c7b2e_2 *ar
             d62 = xi_fr(pnx_fcw, d61 + d26);
             xi_fpush(pnx_st, pnx_top, d62);
             t63 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-            arg2->f_8 = (uint32_t)(arg2->f_8 | 4u);
+            arg2->f_8 = (uint32_t)((uint32_t)arg2->f_8 | 4u);
             arg2->f_11c = t63;
         }
     }
@@ -305,7 +294,7 @@ L_102c7d41:;
 L_102c7d43:;
     loc_c = (uintptr_t)(&g_103c9640);
 L_102c7d51:;
-    (png_warning(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)((struct o_102c4adb_v257 *)loc_c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    ((XI_AT(-20) png_warning(0u, (uintptr_t)arg1, (struct o_102bc97e_v108 *)((struct o_102bcc5f_17 *)loc_c), eax, in_esi, in_esi, out_ecx, out_edx, &pnx_callee_esi)), 0u);
     goto L_102c7d5b;
 L_102c7d4a:;
 L_102c7d4c:;
@@ -313,8 +302,7 @@ L_102c7d4c:;
     goto L_102c7d51;
 }
 
-#undef png_warning
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_cHRM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a7) png_set_cHRM((void *)(uintptr_t)(a0), (struct o_102bcafa_1 *)(uintptr_t)(a1), (struct o_102c7b2e_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define png_set_cHRM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a7) png_set_cHRM((void *)(uintptr_t)(a0), (struct o_102bcafa_1 *)(uintptr_t)(a1), (struct o_102c7b2e_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20), (a21), (a22), (a23), (a24)))

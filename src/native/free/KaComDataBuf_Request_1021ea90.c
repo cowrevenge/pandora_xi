@@ -3,12 +3,12 @@
 #include "KaComDataBuf_Request_1021ea90.h"
 #include "KaComDataBuf_ReqSearch_1021eae0.h"
 
-uint32_t KaComDataBuf_Request(struct o_1021ea90_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t KaComDataBuf_Request(struct o_1021ea90_0 *self, uintptr_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -37,8 +37,8 @@ uint32_t KaComDataBuf_Request(struct o_1021ea90_0 *self, uint32_t arg1, uint32_t
             eax = self->f_20;
             t4 = self->f_1c;
             t5 = self->f_c;
-            self->f_20 = (uint32_t)(eax + 1u);
-            t5[(int32_t)t4] = arg1;
+            self->f_20 = (uint32_t)((uint32_t)eax + 1u);
+            t5[(int32_t)t4] = (uint32_t)arg1;
             t6 = self->f_1c + 1u;
             t7 = self->f_24;
             self->f_1c = t6;
@@ -60,4 +60,4 @@ uint32_t KaComDataBuf_Request(struct o_1021ea90_0 *self, uint32_t arg1, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaComDataBuf_Request(a0, a1, a2, a3, a4, a5) KaComDataBuf_Request((struct o_1021ea90_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define KaComDataBuf_Request(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KaComDataBuf_Request((struct o_1021ea90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

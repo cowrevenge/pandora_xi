@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10319fc8 */
 #define XI_TYPED
 #include "free_mtinit_10319fc8_10319fc8.h"
+#include "fn_103175f0_103175f0.h"
 #include "free_initptd_1031a03a_1031a03a.h"
 #include "free_mtinitlocks_1031cf81_1031cf81.h"
 
-/* not converted yet: fn_103175f0 */
-#ifdef XI_JUDGE32
-#include "fn_103175f0_103175f0.h"
-#ifdef XI_STACK
-#define fn_103175f0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(fn_103175f0)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define fn_103175f0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(fn_103175f0)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t fn_103175f0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_103175f0(sp, ...) (fn_103175f0)(__VA_ARGS__)
-#endif
 uint32_t free_mtinit_10319fc8(uint32_t pnx_entry, void *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fs_base, struct o_10005130_9 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -170,7 +159,7 @@ E_10319fde:;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t7 = ((struct o_10005130_9 *)fn_103175f0(-16, 0x0u, ecx, 1u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), in_fs_base, reg_edi, (*out_esi), 0x74u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t7 = ((struct o_10005130_9 *)(XI_AT(-16) fn_103175f0(0u, (void *)ecx, 1u, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), (struct o_10005a40_v6732 *)in_fs_base, reg_edi, (*out_esi), 0x74u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t8 = (uint32_t)(*out_edx);
     eax = (uintptr_t)t7;
@@ -223,7 +212,6 @@ E_1031a018:;
     return 0u;
 }
 
-#undef fn_103175f0
 #undef l_4
 #undef l_8
 

@@ -3,7 +3,7 @@
 #include "SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b50e0.h"
 #include "SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step_102b4f30.h"
 
-uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(struct o_10028ba0_t3 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx)
+uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(struct o_1000aea0_v353 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     double d11;
     double d14;
@@ -17,13 +17,13 @@ uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_sh
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
-    struct o_10028cd0_v170 *t12;
+    struct o_10005a40_v6916 *t12;
     uint32_t t13;
     uint32_t t15;
     struct o_10026ef0_0 *t17;
     uint32_t t18;
     uint32_t t2;
-    struct o_10038e10_v580 *t3;
+    struct o_10004a80_1 *t3;
     uint32_t t4;
     uint32_t t6;
     uint32_t *t7;
@@ -68,7 +68,7 @@ uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_sh
     *out_eax = (uintptr_t)arg5;
     *out_ecx = g_103c01b0[(int32_t)eax] << 4u;
     t2 = g_103c01b0[(int32_t)eax];
-    t3 = ((struct o_10038e10_v580 *)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(xi_as_f32(t1), pnx_st, pnx_top, pnx_fcw));
+    t3 = ((struct o_10004a80_1 *)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(xi_as_f32(t1), pnx_st, pnx_top, pnx_fcw));
     t4 = (uint32_t)(*out_ecx);
     d5 = xi_fpop(pnx_st, pnx_top);
     t6 = t3->f_8;
@@ -81,7 +81,7 @@ uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_sh
     d11 = xi_fr(pnx_fcw, d9 * ((double)xi_as_f32(arg_0x10)));
     arg_0x10 = xi_as_u32((float)((float)d11));
     *out_ecx = t8;
-    t12 = ((struct o_10028cd0_v170 *)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(xi_as_f32(t10), pnx_st, pnx_top, pnx_fcw));
+    t12 = ((struct o_10005a40_v6916 *)SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(xi_as_f32(t10), pnx_st, pnx_top, pnx_fcw));
     t13 = (uint32_t)(*out_ecx);
     d14 = xi_fpop(pnx_st, pnx_top);
     t15 = t12->f_4;
@@ -97,4 +97,4 @@ uintptr_t SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_sh
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step((struct o_10028ba0_t3 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)SqshCurves_do_in_file_sqshCurves_c_inner_step_inner_step_inner_step_shared_step((struct o_1000aea0_v353 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

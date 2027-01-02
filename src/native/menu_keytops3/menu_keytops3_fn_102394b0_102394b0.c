@@ -4,7 +4,7 @@
 
 void menu_keytops3_fn_102394b0(uintptr_t *out_eax)
 {
-    *out_eax = g_10668fe4;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_36c);
     return;
 }
 

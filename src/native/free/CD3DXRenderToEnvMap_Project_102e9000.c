@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXRenderToEnvMap_Project_102e9000.h"
 
-void CD3DXRenderToEnvMap_Project(uint32_t arg4, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CD3DXRenderToEnvMap_Project(uintptr_t arg4, struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, uintptr_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -42,7 +42,7 @@ void CD3DXRenderToEnvMap_Project(uint32_t arg4, struct o_1001e6d0_1 *arg1, struc
         {
             goto L_102e90a9;
         }
-        if (arg4 != 0u)
+        if (arg4 != 0)
         {
             x1 = (double)arg2->f_8;
             x0 = (double)g_10329a08;
@@ -76,7 +76,7 @@ L_102e905d:;
     arg1->f_0 = (float)((float)d7);
     t8 = *(uint32_t *)&arg2->f_4;
     *(uint32_t *)&arg1->f_4 = t8;
-    if (arg4 != 0u)
+    if (arg4 != 0)
     {
         goto L_102e9053;
     }
@@ -84,4 +84,4 @@ L_102e905d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToEnvMap_Project(a0, a1, a2, a3, a4, a5, a6) CD3DXRenderToEnvMap_Project((a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6))
+#define CD3DXRenderToEnvMap_Project(a0, a1, a2, a3, a4, a5, a6) CD3DXRenderToEnvMap_Project((uintptr_t)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6))

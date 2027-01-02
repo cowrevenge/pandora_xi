@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcLoginProc_inner_step_b_101163f0.h"
 
-void gcLoginProc_inner_step_b(struct o_100ef8f0_4 *param_1, struct o_1000da80_t3 *param_2, uintptr_t *out_eax)
+void gcLoginProc_inner_step_b(struct o_100ef8f0_4 *param_1, struct o_100033c0_v18 *param_2, uintptr_t *out_eax)
 {
     struct o_10115820_v20 *t1;
     uint32_t t2;
@@ -17,4 +17,4 @@ void gcLoginProc_inner_step_b(struct o_100ef8f0_4 *param_1, struct o_1000da80_t3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcLoginProc_inner_step_b(a0, a1, a2) gcLoginProc_inner_step_b((struct o_100ef8f0_4 *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define gcLoginProc_inner_step_b(a0, a1, a2) gcLoginProc_inner_step_b((struct o_100ef8f0_4 *)(uintptr_t)(a0), (struct o_100033c0_v18 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

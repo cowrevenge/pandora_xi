@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "KaCompassInit_10220f90.h"
 
-struct o_1003f440_13 *KaCompassInit(struct o_10220f90_0 *self)
+struct o_10008020_16 *KaCompassInit(struct o_10220f90_0 *self)
 {
     uintptr_t eax;
-    struct o_1003f440_13 ***edx;
+    struct o_10008020_16 ***edx;
     if (self->f_0 != 0)
     {
         edx = self->f_0;

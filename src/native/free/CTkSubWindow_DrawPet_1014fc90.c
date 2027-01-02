@@ -69,7 +69,7 @@ void CTkSubWindow_DrawPet(uintptr_t self, uintptr_t in_eax, uintptr_t in_ebp, ui
         else
         {
             edx = *((uintptr_t *)&g_104e1958.a_0[0].p_244);
-            ecx = (uintptr_t)(&esi->a_7c[0]);
+            ecx = (uintptr_t)(&esi->p_7c);
         }
         t6 = ((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_1014fc90_0 *)self)->f_16 + 3u));
         t7 = (((uint32_t)eax & 0xffff0000u) | ((struct o_1014fc90_0 *)self)->f_14) + 5u;

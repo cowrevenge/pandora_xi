@@ -4,7 +4,7 @@
 
 void GeneratorClone_GetC4(struct o_10052ad0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_c4;
+    *out_eax = *(uint32_t *)&param_1->f_c4;
     return;
 }
 

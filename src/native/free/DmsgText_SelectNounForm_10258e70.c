@@ -1,14 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258e70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10258e70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "DmsgText_SelectNounForm_10258e70.h"
 
-uint32_t DmsgText_SelectNounForm(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uintptr_t DmsgText_SelectNounForm(uintptr_t arg4, uintptr_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_edx)
 {
-    uint32_t ecx;
-
-    if (arg1 == 0u)
+    uintptr_t ecx;
+    if (arg1 == 0)
     {
-        ecx = 0x10389fa0u;
+        ecx = (uintptr_t)(&g_10389fa0);
     }
     else
     {
@@ -18,29 +18,44 @@ uint32_t DmsgText_SelectNounForm(uint32_t arg4, uint32_t arg5, uint32_t arg1, ui
         }
         else
         {
-            if (arg2 != 0u)
+            if (arg2 != 0)
             {
-                ecx = 0x1038a020u;
+                ecx = (uintptr_t)(&g_1038a020);
             }
             else
             {
-                ecx = 0x10389fe0u;
+                ecx = (uintptr_t)(&g_10389fe0);
             }
         }
     }
-    if (arg4 == 0u) goto L_10258eb1;
-    return xi_ld32(XI_PTR(unsigned char *, arg3 * 0x10u + ecx + 0xcu));
-L_10258eb1: ;
-    if (arg5 == 0u) goto L_10258ede;
-    if (arg5 == 1u) goto L_10258ed2;
-    if (arg5 == 2u) goto L_10258ec6;
-    return 0x103d3c84u;
-L_10258ec6: ;
-    *out_edx = arg3 << 4u;
-    return xi_ld32(XI_PTR(unsigned char *, arg3 * 0x10u + ecx + 8u));
-L_10258ed2: ;
-    return xi_ld32(XI_PTR(unsigned char *, arg3 * 0x10u + ecx + 4u));
-L_10258ede: ;
-    *out_edx = arg3 << 4u;
-    return xi_ld32(XI_PTR(unsigned char *, arg3 * 0x10u + ecx));
+    if (arg4 == 0)
+    {
+        goto L_10258eb1;
+    }
+    return *(uintptr_t *)((unsigned char *)((struct o_10153310_v2183 *)ecx) + XI_BY(0xc, 0x18) + ((int32_t)((uint32_t)arg3)) * XI_BY(16, 32));
+L_10258eb1:;
+    if (arg5 == 0)
+    {
+        goto L_10258ede;
+    }
+    if (arg5 == 1u)
+    {
+        goto L_10258ed2;
+    }
+    if (arg5 == 2u)
+    {
+        goto L_10258ec6;
+    }
+    return (uintptr_t)(&g_103d3c84);
+L_10258ec6:;
+    *out_edx = (uint32_t)arg3 << 4u;
+    return *(uintptr_t *)((unsigned char *)((struct o_10153310_v2183 *)ecx) + XI_BY(0x8, 0x10) + ((int32_t)((uint32_t)arg3)) * XI_BY(16, 32));
+L_10258ed2:;
+    return *(uintptr_t *)((unsigned char *)((struct o_10153310_v2183 *)ecx) + XI_BY(0x4, 0x8) + ((int32_t)((uint32_t)arg3)) * XI_BY(16, 32));
+L_10258ede:;
+    *out_edx = (uint32_t)arg3 << 4u;
+    return *(uintptr_t *)((unsigned char *)((struct o_10153310_v2183 *)ecx) + ((int32_t)((uint32_t)arg3)) * XI_BY(16, 32));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_SelectNounForm(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)DmsgText_SelectNounForm((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

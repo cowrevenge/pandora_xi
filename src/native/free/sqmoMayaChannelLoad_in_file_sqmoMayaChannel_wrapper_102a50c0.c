@@ -4,7 +4,7 @@
 #include "game_in_file_sqStructArray_e_wrapper_c_102a5110.h"
 #include "sqmoMayaChannelLoad_in_file_sqmoMayaChannel_102a48c0.h"
 
-void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uintptr_t param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uintptr_t param_1, struct o_10001520_v178 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -19,4 +19,4 @@ void sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(uintptr_t param_1, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper((uintptr_t)(uintptr_t)(a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqmoMayaChannelLoad_in_file_sqmoMayaChannel_wrapper((uintptr_t)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

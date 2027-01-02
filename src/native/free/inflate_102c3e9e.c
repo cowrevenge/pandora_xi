@@ -1,45 +1,23 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c3e9e */
 #define XI_TYPED
 #include "inflate_102c3e9e.h"
-
-/* not converted yet: inflate_blocks_reset */
-#ifdef XI_JUDGE32
-#include "inflate_blocks_reset_102c70f0.h"
-#ifdef XI_STACK
-#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define inflate_blocks_reset(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (inflate_blocks_reset)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void inflate_blocks_reset(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define inflate_blocks_reset(sp, ...) (inflate_blocks_reset)(__VA_ARGS__)
-#endif
-/* not converted yet: inflate_blocks */
-#ifdef XI_JUDGE32
 #include "inflate_blocks_102c71e6.h"
-#ifdef XI_STACK
-#define inflate_blocks(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (inflate_blocks)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24))
-#else
-#define inflate_blocks(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (inflate_blocks)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24))
-#endif
-#else
-extern void inflate_blocks(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define inflate_blocks(sp, ...) (inflate_blocks)(__VA_ARGS__)
-#endif
+#include "inflate_blocks_reset_102c70f0.h"
+
 uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -75,25 +53,25 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
     uintptr_t t27;
     uint8_t *t28;
     struct o_102c3e9e_v312 *t29;
-    struct o_1000da80_t3 *t3;
+    struct o_100033c0_v18 *t3;
     uintptr_t t30;
     uint32_t t31;
     uintptr_t t32;
     uintptr_t t33;
     struct o_102c3e9e_v312 *t34;
-    struct o_1006ae30_v97 *t35;
+    struct o_1010b790_v114 *t35;
     uint32_t t36;
     uintptr_t t37;
-    struct o_1006ae30_v97 *t38;
+    struct o_1010b790_v114 *t38;
     uintptr_t t39;
     struct o_102c3e9e_v339 *t4;
     uintptr_t t40;
-    struct o_1006ae30_v97 *t41;
+    struct o_1010b790_v114 *t41;
     uintptr_t t42;
     uintptr_t t43;
-    struct o_1006ae30_v97 *t44;
+    struct o_1010b790_v114 *t44;
     uintptr_t t45;
-    struct o_1006ae30_v97 *t46;
+    struct o_1010b790_v114 *t46;
     uint32_t t47;
     uintptr_t t5;
     uintptr_t t6;
@@ -109,10 +87,10 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             esi = machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3eb1;
@@ -123,10 +101,10 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             esi = machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3eba;
@@ -137,10 +115,10 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             esi = machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ec2;
@@ -148,13 +126,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             ecx = (*out_ecx);
             in_edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ece;
@@ -164,13 +142,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ed1;
@@ -180,13 +158,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ed4;
@@ -196,13 +174,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ee1;
@@ -212,13 +190,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ee8;
@@ -228,13 +206,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3ef3;
@@ -244,13 +222,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f15;
@@ -260,13 +238,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f1e;
@@ -276,13 +254,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f2a;
@@ -292,13 +270,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f38;
@@ -308,13 +286,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f43;
@@ -324,13 +302,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f49;
@@ -340,13 +318,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f54;
@@ -356,13 +334,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f7f;
@@ -372,13 +350,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3f9d;
@@ -388,13 +366,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fa9;
@@ -404,13 +382,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fb4;
@@ -420,13 +398,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fc8;
@@ -436,13 +414,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fd9;
@@ -452,13 +430,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fdd;
@@ -468,13 +446,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fe0;
@@ -484,13 +462,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c3fe9;
@@ -500,13 +478,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4008;
@@ -516,13 +494,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4013;
@@ -532,13 +510,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4019;
@@ -548,13 +526,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4024;
@@ -564,13 +542,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4047;
@@ -580,13 +558,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4052;
@@ -596,13 +574,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4075;
@@ -612,13 +590,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c407c;
@@ -628,13 +606,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c409f;
@@ -644,13 +622,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40a6;
@@ -660,13 +638,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40cc;
@@ -676,13 +654,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40da;
@@ -692,13 +670,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40e1;
@@ -708,13 +686,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40ea;
@@ -724,13 +702,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c40f1;
@@ -740,13 +718,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4114;
@@ -756,13 +734,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c411b;
@@ -772,13 +750,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c413e;
@@ -788,13 +766,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4145;
@@ -804,13 +782,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4168;
@@ -820,13 +798,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c4173;
@@ -836,13 +814,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c419a;
@@ -852,13 +830,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41ad;
@@ -868,13 +846,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41af;
@@ -884,13 +862,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41b0;
@@ -900,13 +878,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41b5;
@@ -916,13 +894,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41be;
@@ -932,13 +910,13 @@ uintptr_t inflate(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx, uintpt
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            loc_14 = l_14;
+            loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebx = l_8;
+            in_ebx = l_8.f_0;
             in_ebp = l_4.f_0;
             *out_ebp = l_4.f_0;
-            *out_ebx = l_8;
+            *out_ebx = l_8.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_102c41c3;
@@ -1031,7 +1009,7 @@ E_102c3ef3:;
     ((struct o_102c3e9e_v268 *)esi)->f_8 = (uint32_t)(((struct o_102c3e9e_v268 *)esi)->f_8 + 1u);
     ((struct o_102c3e9e_v268 *)esi)->f_4 = (uint32_t)((uint32_t)ecx - 1u);
     t24 = arg_0x8;
-    ((struct o_1000be50_v51 *)eax)->f_4 = (uint32_t)(*((struct o_102c3e9e_v268 *)esi)->f_0);
+    ((struct o_1000d400_0 *)eax)->f_4 = (uint32_t)(*((struct o_102c3e9e_v268 *)esi)->f_0);
     t25 = (uintptr_t)((struct o_102c3e9e_v268 *)esi)->f_1c;
     t26 = ((struct o_102c3e9e_v268 *)esi)->f_1c->f_4;
     ((struct o_102c3e9e_v268 *)esi)->f_0 = ((struct o_102c3e9e_v268 *)esi)->f_0 + (1);
@@ -1115,7 +1093,7 @@ E_102c3fb4:;
     *out_eax = eax;
     {
         l_10.f_0 = in_edi;
-        t5 = (inflate_blocks(-32, 0x0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), 0u, 0u, 0u, 0u, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t4, (uintptr_t)((struct o_102c3e9e_v268 *)esi), ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t5 = ((XI_AT(-32) inflate_blocks(0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), 0u, 0u, 0u, 0u, (*out_ebx), (*out_edi), (*out_esi), (uintptr_t)t4, (uintptr_t)((struct o_102c3e9e_v268 *)esi), ebx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t6 = (*out_edx);
     if (t5 != 0xfffffffdu)
@@ -1149,7 +1127,7 @@ E_102c3fe9:;
     {
         l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
-        (inflate_blocks_reset(-32, (uintptr_t)t7, (uintptr_t)t8, (uintptr_t)((struct o_102c3e9e_v268 *)esi), (uintptr_t)t7, (*out_edi), edx, (*out_esi), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        ((XI_AT(-32) inflate_blocks_reset((void *)t7, (struct o_102c70f0_1 *)t8, (struct o_102c70f0_2 *)((struct o_102c3e9e_v268 *)esi), (uintptr_t *)t7, (*out_edi), edx, (*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     }
     t10 = (*out_edx);
     if (((struct o_102c3e9e_v268 *)esi)->f_1c->f_c == 0u)
@@ -1260,11 +1238,11 @@ E_102c40e1:;
     ((struct o_102c3e9e_v460 *)esi)->f_1c->f_0 = 2u;
 L_102c40ea:;
 E_102c40ea:;
-    if (((struct o_1000be50_v51 *)esi)->f_4 == 0u)
+    if (((struct o_1000d400_0 *)esi)->f_4 == 0u)
     {
         goto L_102c40da;
     }
-    eax = ((struct o_1000be50_v51 *)esi)->f_4;
+    eax = ((struct o_1000d400_0 *)esi)->f_4;
 E_102c40f1:;
     ((struct o_102c3e9e_v463 *)esi)->f_8 = (uint32_t)(((struct o_102c3e9e_v463 *)esi)->f_8 + 1u);
     t35 = ((struct o_102c3e9e_v463 *)esi)->f_1c;
@@ -1278,11 +1256,11 @@ E_102c40f1:;
     ebx = t37;
 L_102c4114:;
 E_102c4114:;
-    if (((struct o_1000be50_v51 *)esi)->f_4 == 0u)
+    if (((struct o_1000d400_0 *)esi)->f_4 == 0u)
     {
         goto L_102c40da;
     }
-    eax = ((struct o_1000be50_v51 *)esi)->f_4;
+    eax = ((struct o_1000d400_0 *)esi)->f_4;
 E_102c411b:;
     t39 = ((struct o_102c3e9e_v479 *)esi)->f_0;
     ((struct o_102c3e9e_v479 *)esi)->f_8 = (uint32_t)(((struct o_102c3e9e_v479 *)esi)->f_8 + 1u);
@@ -1295,11 +1273,11 @@ E_102c411b:;
     ebx = t40;
 L_102c413e:;
 E_102c413e:;
-    if (((struct o_1000be50_v51 *)esi)->f_4 == 0u)
+    if (((struct o_1000d400_0 *)esi)->f_4 == 0u)
     {
         goto L_102c40da;
     }
-    eax = ((struct o_1000be50_v51 *)esi)->f_4;
+    eax = ((struct o_1000d400_0 *)esi)->f_4;
 E_102c4145:;
     t42 = ((struct o_102c3e9e_v479 *)esi)->f_0;
     ((struct o_102c3e9e_v479 *)esi)->f_8 = (uint32_t)(((struct o_102c3e9e_v479 *)esi)->f_8 + 1u);
@@ -1312,11 +1290,11 @@ E_102c4145:;
     ebx = t43;
 L_102c4168:;
 E_102c4168:;
-    if (((struct o_1000be50_v51 *)esi)->f_4 == 0u)
+    if (((struct o_1000d400_0 *)esi)->f_4 == 0u)
     {
         goto L_102c40da;
     }
-    eax = ((struct o_1000be50_v51 *)esi)->f_4;
+    eax = ((struct o_1000d400_0 *)esi)->f_4;
 E_102c4173:;
     t45 = ((struct o_102c3e9e_v511 *)esi)->f_0;
     ((struct o_102c3e9e_v511 *)esi)->f_8 = (uint32_t)(((struct o_102c3e9e_v511 *)esi)->f_8 + 1u);
@@ -1356,8 +1334,6 @@ E_102c41c3:;
     return 0u;
 }
 
-#undef inflate_blocks_reset
-#undef inflate_blocks
 #undef l_10
 #undef l_14
 #undef l_4

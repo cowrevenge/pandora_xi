@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t CBasePin_IncrementTypeVersion(struct o_10056270_0 *self);
+uintptr_t CBasePin_IncrementTypeVersion(struct o_10041af0_v6 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBasePin_IncrementTypeVersion(a0) ((uint32_t)(uintptr_t)CBasePin_IncrementTypeVersion((struct o_10056270_0 *)(uintptr_t)(a0)))
+#define CBasePin_IncrementTypeVersion(a0) ((uint32_t)(uintptr_t)CBasePin_IncrementTypeVersion((struct o_10041af0_v6 *)(uintptr_t)(a0)))
 #endif

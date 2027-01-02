@@ -31,14 +31,14 @@ uintptr_t item_do_gcZoneFlg(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ec
     {
         edx = (uintptr_t)(&g_10362014);
     }
-    if (((struct o_1006b630_0 *)edx)->a_0[0] == 0xffu)
+    if (((struct o_100ec5d0_v3 *)edx)->a_0[0] == 0xffu)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_0[0];
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_0[0];
         ecx = 0u;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_0[0];
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_0[0];
         ecx = 0u;
     L_100ec5f1:;
         if (param_1 == ((uint8_t)((uint32_t)eax)))
@@ -47,23 +47,23 @@ uintptr_t item_do_gcZoneFlg(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ec
             goto L_100ec603;
         }
         eax = (uint8_t)((uint32_t)eax);
-        if (((struct o_1006b630_0 *)edx)->a_1[(int32_t)((uint32_t)ecx)] != 0xffu)
+        if (((struct o_100ec5d0_v3 *)edx)->a_1[(int32_t)((uint32_t)ecx)] != 0xffu)
         {
-            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_1[(int32_t)((uint32_t)ecx)];
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_1[(int32_t)((uint32_t)ecx)];
             ecx = ((uint32_t)ecx) + 1u;
             goto L_100ec5f1;
         }
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_1[(int32_t)((uint32_t)ecx)];
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_1[(int32_t)((uint32_t)ecx)];
         ecx = ((uint32_t)ecx) + 1u;
     }
 L_100ec603:;
-    if (((struct o_1006b630_0 *)edx)->a_0[(int32_t)((uint32_t)ecx)] == 0xffu)
+    if (((struct o_100ec5d0_v3 *)edx)->a_0[(int32_t)((uint32_t)ecx)] == 0xffu)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_0[(int32_t)((uint32_t)ecx)];
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_0[(int32_t)((uint32_t)ecx)];
     }
     else
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1006b630_0 *)edx)->a_0[(int32_t)((uint32_t)ecx)];
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_100ec5d0_v3 *)edx)->a_0[(int32_t)((uint32_t)ecx)];
         reg_eax = (uint32_t)eax;
         *out_ecx = (uint32_t)ecx;
         *out_edx = edx;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcLoginSetFriendPasswd_100ef9d0.h"
 
-uint32_t gcLoginSetFriendPasswd(struct x_menu_conf1 *arg2)
+uint32_t gcLoginSetFriendPasswd(struct o_100e3070_v95 **arg2)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -26,4 +26,4 @@ L_100ef9df:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcLoginSetFriendPasswd(a0) gcLoginSetFriendPasswd((struct x_menu_conf1 *)(uintptr_t)(a0))
+#define gcLoginSetFriendPasswd(a0) gcLoginSetFriendPasswd((struct o_100e3070_v95 **)(uintptr_t)(a0))

@@ -296,7 +296,7 @@ E_100725a6:;
     {
         esi = (uintptr_t)((struct o_10072540_v51 *)esi)->f_8;
     E_100725ad:;
-        esi = (uintptr_t)(*((struct o_n17942 **)esi));
+        esi = (uintptr_t)(*((struct o_n21967 **)esi));
     }
 E_100725b3:;
     if (esi != 0)

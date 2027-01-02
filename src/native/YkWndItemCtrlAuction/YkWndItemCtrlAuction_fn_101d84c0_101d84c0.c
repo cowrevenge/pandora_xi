@@ -4,38 +4,10 @@
 #include "CTkItemInfo_CTkItemInfo_open_or_reset_1013e260.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "CTkItemInfo_Open_1013e3b0.h"
-
-/* not converted yet: YkWndAuctionItem_update_selection */
-#ifdef XI_JUDGE32
-#include "YkWndAuctionItem_update_selection_101d7df0.h"
-#define YkWndAuctionItem_update_selection(a0, a1, a2) (YkWndAuctionItem_update_selection)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndAuctionItem_update_selection(uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: YkWndAuctionItem_MakeListOwn */
-#ifdef XI_JUDGE32
 #include "YkWndAuctionItem_MakeListOwn_101d7e50.h"
-#ifdef XI_STACK
-#define YkWndAuctionItem_MakeListOwn(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) (YkWndAuctionItem_MakeListOwn)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#else
-#define YkWndAuctionItem_MakeListOwn(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) (YkWndAuctionItem_MakeListOwn)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
-#endif
-#else
-extern void YkWndAuctionItem_MakeListOwn(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndAuctionItem_MakeListOwn(sp, ...) (YkWndAuctionItem_MakeListOwn)(__VA_ARGS__)
-#endif
-/* not converted yet: YkWndSearchList_GetCurData */
-#ifdef XI_JUDGE32
+#include "YkWndAuctionItem_update_selection_101d7df0.h"
 #include "YkWndSearchList_GetCurData_1020a420.h"
-#ifdef XI_STACK
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t YkWndSearchList_GetCurData(uintptr_t);
-#define YkWndSearchList_GetCurData(sp, ...) (YkWndSearchList_GetCurData)(__VA_ARGS__)
-#endif
+
 uintptr_t YkWndItemCtrlAuction_fn_101d84c0(struct o_101d84c0_0 *self, uint32_t arg1, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -76,18 +48,18 @@ uintptr_t YkWndItemCtrlAuction_fn_101d84c0(struct o_101d84c0_0 *self, uint32_t a
     {
         {
             pnx_callee_eax = reg_eax;
-            (YkWndAuctionItem_MakeListOwn(-8, 0x0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            ((XI_AT(-8) YkWndAuctionItem_MakeListOwn(0u, (uintptr_t)self, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t1 = (*out_edx);
         edx = t1;
     }
-    if (((struct o_100ae3f0_v552 *)g_10578204)->f_8 != 0)
+    if (((struct o_100b9d90_v220 *)g_10578204)->f_8 != 0)
     {
-        eax = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+        eax = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
     }
     else
     {
-        eax = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+        eax = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
         ecx = g_10578204;
         {
             *out_edx = edx;
@@ -110,7 +82,7 @@ uintptr_t YkWndItemCtrlAuction_fn_101d84c0(struct o_101d84c0_0 *self, uint32_t a
     *out_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t4 = (YkWndAuctionItem_update_selection((uintptr_t)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t4 = (YkWndAuctionItem_update_selection((struct o_101d7da0_0 *)self, &pnx_callee_eax, out_edx), pnx_callee_eax);
     }
     t5 = (*out_edx);
     if (t4 == 0)
@@ -131,7 +103,7 @@ uintptr_t YkWndItemCtrlAuction_fn_101d84c0(struct o_101d84c0_0 *self, uint32_t a
     return t7;
 L_101d8522:;
     *out_edx = edx;
-    t9 = ((struct o_101d84c0_v63 *)YkWndSearchList_GetCurData(-8, (uintptr_t)self));
+    t9 = ((struct o_101d84c0_v63 *)YkWndSearchList_GetCurData((void *)self));
     t10 = (*out_edx);
     if (self->f_38 == 0)
     {
@@ -170,7 +142,7 @@ L_101d855f:;
     ecx = g_10578204;
 L_101d8569:;
     *out_edx = edx;
-    t14 = CTkItemInfo_CTkItemInfo_show_for_item((uintptr_t)((struct o_10142830_v70 *)ecx), 0, 0u, eax, (*out_edx), &reg_ecx, out_edx);
+    t14 = CTkItemInfo_CTkItemInfo_show_for_item(ecx, 0, 0u, eax, (*out_edx), &reg_ecx, out_edx);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -178,10 +150,6 @@ L_101d856e:;
     *out_edx = edx;
     return eax;
 }
-
-#undef YkWndAuctionItem_update_selection
-#undef YkWndAuctionItem_MakeListOwn
-#undef YkWndSearchList_GetCurData
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndItemCtrlAuction_fn_101d84c0(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) YkWndItemCtrlAuction_fn_101d84c0((struct o_101d84c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))))

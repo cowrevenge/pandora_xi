@@ -4,34 +4,28 @@
 #include "RecvGmCommand_100e88c0.h"
 #include "enQueAddSizeGet_100dddb0.h"
 #include "fn_10311ef0_10311ef0.h"
-
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, struct o_100e87c0_12 *machine_ebp, uint32_t machine_ebx, struct o_10003710_t3 *machine_edi, uintptr_t machine_esi, uintptr_t arg_0x4, struct o_100e87c0_18 *arg_0xc, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
+#define l_bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-188)))
 #define l_b8 (*(uint32_t *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-172)))
+#define l_b4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-172)))
 #define l_a8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-168)))
 #define l_a4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-164)))
 #define l_a0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-160)))
 #define l_9c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-156)))
 #define l_98 ((uint8_t *)(uintptr_t)(xi_my + (-152)))
 #else
-    struct o_10010020_4 l_bc;
+    struct o_10005a40_v6732 l_bc;
     uint32_t l_b8;
-    struct o_10010020_4 l_b4;
-    struct o_10010020_4 l_b0;
-    struct o_10010020_4 l_ac;
+    struct o_10005a40_v6732 l_b4;
+    struct o_10005a40_v6732 l_b0;
+    struct o_10005a40_v6732 l_ac;
     struct o_100013c0_t3 l_a8;
     struct o_100013c0_t3 l_a4;
     struct o_100013c0_t3 l_a0;
@@ -67,7 +61,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
     uintptr_t t5;
     uint32_t t6;
     uintptr_t t7;
-    struct o_10001e70_v187 *t8;
+    struct o_10001520_v178 *t8;
     uintptr_t t9;
     uint32_t zf;
     switch (pnx_entry)
@@ -75,7 +69,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 1:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -98,7 +92,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -113,7 +107,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -128,7 +122,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -143,7 +137,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
             edi = (uintptr_t)machine_edi;
@@ -157,7 +151,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -172,7 +166,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -187,7 +181,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -202,7 +196,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -217,7 +211,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -232,7 +226,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 11:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -247,7 +241,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 12:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -262,7 +256,7 @@ uintptr_t gm_command_reqchar(uint32_t pnx_entry, uint32_t in_af, uint32_t in_cf,
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uintptr_t)((struct o_10001e70_v187 *)(*out_edx));
+            edx = (uintptr_t)((struct o_10001520_v178 *)(*out_edx));
             ebx = machine_ebx;
             ebp = (uintptr_t)machine_ebp;
             esi = machine_esi;
@@ -297,7 +291,7 @@ E_100e87e1:;
     l_b8 = (uint32_t)((uint32_t)edi + 8u);
     l_bc.f_0 = (uintptr_t)(l_98);
     *out_edx = (uintptr_t)(l_98);
-    fn_10312090((uintptr_t)(l_98), (uint32_t)edi + 8u, eax, eax, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)(l_98), (uint32_t)edi + 8u, eax, eax, (*out_edx), out_edx);
     t4 = (*out_edx);
     edx = t4;
     esi = eax;
@@ -317,7 +311,7 @@ E_100e8803:;
         goto L_100e8876;
     }
 E_100e880b:;
-    t6 = ((struct o_10028cd0_v170 *)edi)->f_4;
+    t6 = ((struct o_10005a40_v6916 *)edi)->f_4;
     t7 = arg_0x4;
     ((struct o_100e87c0_17 *)t7)->f_40e1c = t6;
     if (g_10361e38.a_0[0].f_0 == 0u)
@@ -335,19 +329,19 @@ E_100e882d:;
     l_ac.f_0 = eax;
     l_b0.f_0 = (uintptr_t)(l_98);
     *out_ecx = ecx;
-    t8 = ((struct o_10001e70_v187 *)(XI_AT(-180) fn_10311ef0(0u, (struct x_menu_conf1 *)(l_98), (struct o_101cf110_v258 *)eax, eax, (struct x_menu_conf1 *)(*out_edi), (uintptr_t)(l_98), (struct x_menu_conf1 *)(*out_esi), eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+    t8 = ((struct o_10001520_v178 *)(XI_AT(-180) fn_10311ef0(0u, (struct x_menu_conf1 *)(l_98), (struct o_101cf110_v258 *)eax, eax, (struct x_menu_conf1 *)(*out_edi), (uintptr_t)(l_98), (struct x_menu_conf1 *)(*out_esi), eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     t9 = (*out_ecx);
     eax = (uintptr_t)t8;
     ecx = t9;
 E_100e8838:;
-    if (((struct o_10001e70_v187 *)eax) == 0)
+    if (((struct o_10001520_v178 *)eax) == 0)
     {
-        edx = (uintptr_t)((struct o_10001e70_v187 *)eax);
+        edx = (uintptr_t)((struct o_10001520_v178 *)eax);
         goto L_100e8869;
     }
-    edx = (uintptr_t)((struct o_10001e70_v187 *)eax);
+    edx = (uintptr_t)((struct o_10001520_v178 *)eax);
 E_100e8841:;
-    esi = (uintptr_t)((struct o_10001e70_v187 *)edx);
+    esi = (uintptr_t)((struct o_10001520_v178 *)edx);
     edi = g_104ca3f0 + 0x18c04u;
     ecx = 0x19u;
     while ((uint32_t)ecx)
@@ -359,7 +353,7 @@ E_100e8841:;
     }
     t10 = g_104ca3f0;
     ((struct o_100e8620_v0 *)t10)->f_18c67 = (uint8_t)0u;
-    if (((struct o_100e87c0_v230 *)ebp)->f_64 != 0u)
+    if (((struct o_1003ba20_v296 *)ebp)->f_64 != 0u)
     {
         ecx = t10;
         goto L_100e8890;
@@ -444,7 +438,6 @@ E_100e88b2:;
     return eax;
 }
 
-#undef fn_10312090
 #undef l_98
 #undef l_9c
 #undef l_a0

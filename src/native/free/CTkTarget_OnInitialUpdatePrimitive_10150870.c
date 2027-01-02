@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "CTkTarget_OnInitialUpdatePrimitive_10150870.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
+#include "CTkTarget_MakeTargetShape_10150a70.h"
 #include "UI_DockReset_1015f760.h"
 #include "get_font_by_index_101c8c30.h"
 
-/* not converted yet: CTkTarget_MakeTargetShape */
-#ifdef XI_JUDGE32
-#include "CTkTarget_MakeTargetShape_10150a70.h"
-#ifdef XI_STACK
-#define CTkTarget_MakeTargetShape(sp, a0) ((uintptr_t)(uint32_t)(CTkTarget_MakeTargetShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define CTkTarget_MakeTargetShape(sp, a0) ((uintptr_t)(uint32_t)(CTkTarget_MakeTargetShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t CTkTarget_MakeTargetShape(uintptr_t);
-#define CTkTarget_MakeTargetShape(sp, ...) (CTkTarget_MakeTargetShape)(__VA_ARGS__)
-#endif
 uintptr_t CTkTarget_OnInitialUpdatePrimitive(struct o_10150870_0 *self, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -70,7 +59,7 @@ uintptr_t CTkTarget_OnInitialUpdatePrimitive(struct o_10150870_0 *self, uintptr_
     t9 = (XI_AT(-12) CTkMenuCtrlData_GetWindowLocate((struct o_10118f70_0 *)self->f_8, reg_edi, reg_esi, (uintptr_t)(&self->p_54), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
-    t11 = CTkTarget_MakeTargetShape(-8, (uintptr_t)self);
+    t11 = CTkTarget_MakeTargetShape((struct o_10150a70_0 *)self);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (self->f_65 != 0u)
@@ -93,8 +82,6 @@ L_101508de:;
     *out_edx = edx;
     return (uintptr_t)((struct o_10150870_v15 *)eax);
 }
-
-#undef CTkTarget_MakeTargetShape
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkTarget_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkTarget_OnInitialUpdatePrimitive((struct o_10150870_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

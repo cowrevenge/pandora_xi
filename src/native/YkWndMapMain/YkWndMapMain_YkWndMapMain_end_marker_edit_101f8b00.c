@@ -4,8 +4,8 @@
 
 void YkWndMapMain_YkWndMapMain_end_marker_edit(struct o_101f8b00_0 *param_1)
 {
-    param_1->f_15_1 = (uint8_t)((uint32_t)(param_1->f_15_1 & 0xfe));
-    ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_88 = (uint8_t)1;
+    param_1->a_0[0].f_15_1 = (uint8_t)((uint32_t)(param_1->a_0[0].f_15_1 & 0xfe));
+    ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_88 = (uint8_t)1;
     return;
 }
 

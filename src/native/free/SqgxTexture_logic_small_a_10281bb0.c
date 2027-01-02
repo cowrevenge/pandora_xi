@@ -4,7 +4,7 @@
 
 void SqgxTexture_logic_small_a(uint32_t param_1, struct o_100013c0_t3 *param_2)
 {
-    param_2->f_0 = ((struct o_1099d624 *)&g_1099d608.p_1c)->a_0[(int32_t)((uint32_t)(param_1 * 10))];
+    param_2->f_0 = ((struct o_1099d624 *)&g_1099d608.p_1c)->a_0_4[(int32_t)((uint32_t)(param_1 * 10))];
     return;
 }
 

@@ -10,7 +10,7 @@ uintptr_t CDx_virtual_call_small(struct o_10009680_0 *self, uintptr_t *out_eax, 
     uint32_t t3;
     uint32_t t4;
     uintptr_t t5;
-    struct o_10005600_0 *t6;
+    struct o_10005a40_v6458 *t6;
     uintptr_t t7;
     uintptr_t t8;
     t1 = self->f_170;

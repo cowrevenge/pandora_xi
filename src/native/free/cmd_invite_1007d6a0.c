@@ -350,7 +350,7 @@ uint32_t cmd_invite(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_a
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = ((XI_AT(-12) party_is_leader_or_solo(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t1 = (party_is_leader_or_solo(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     t2 = (*out_ecx);
     t3 = (*out_edx);

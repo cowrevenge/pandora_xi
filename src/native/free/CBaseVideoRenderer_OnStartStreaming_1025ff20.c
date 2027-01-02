@@ -4,7 +4,7 @@
 
 void CBaseVideoRenderer_OnStartStreaming(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)((struct o_10085bf0_0 *)(*out_eax))->f_bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    XI_CALL((uintptr_t)((struct o_100d5b10_v291 *)(*out_eax))->f_bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     *out_eax = 0;
     return;
 }

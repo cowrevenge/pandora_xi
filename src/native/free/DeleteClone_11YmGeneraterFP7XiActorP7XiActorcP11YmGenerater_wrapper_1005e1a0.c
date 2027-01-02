@@ -3,7 +3,7 @@
 #include "DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper_1005e1a0.h"
 #include "Generator_StopGenerators_10053a00.h"
 
-void DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(uint32_t pnx_entry, struct o_1005e1a0_1 *self, struct o_100531d0_v159 *arg1, uintptr_t arg2)
+void DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(uint32_t pnx_entry, struct o_100575a0_v1136 *self, struct o_100531d0_v159 *arg1, uintptr_t arg2)
 {
     XI_ENTER
     uintptr_t pnx_callee_af = 0u;
@@ -34,4 +34,4 @@ E_1005e1ba:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(((a0) == 0x1005e1bau ? 1u : 0u), (struct o_1005e1a0_1 *)(uintptr_t)(a1), (struct o_100531d0_v159 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))
+#define DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(a0, a1, a2, a3, a4) (XI_SP(a4) DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(((a0) == 0x1005e1bau ? 1u : 0u), (struct o_100575a0_v1136 *)(uintptr_t)(a1), (struct o_100531d0_v159 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3)))

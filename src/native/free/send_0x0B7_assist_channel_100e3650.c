@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "send_0x0B7_assist_channel_100e3650.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-uint32_t send_0x0B7_assist_channel(struct o_10067bf0_v13 *arg4, struct o_10067bf0_v13 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+
+uint32_t send_0x0B7_assist_channel(struct o_100e3650_0 *arg4, struct o_10067bf0_v13 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
@@ -48,7 +42,7 @@ uint32_t send_0x0B7_assist_channel(struct o_10067bf0_v13 *arg4, struct o_10067bf
     {
         goto L_100e36bf;
     }
-    if (arg4->f_0 == 0u)
+    if (arg4->f_0_1 == 0u)
     {
         goto L_100e36bf;
     }
@@ -70,7 +64,7 @@ uint32_t send_0x0B7_assist_channel(struct o_10067bf0_v13 *arg4, struct o_10067bf
     }
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, reg_edx, reg_edx, 0xb7u, &pnx_callee_eax, out_ecx, &reg_edx, 0xb7u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, reg_edx, reg_edx, 0xb7u, &pnx_callee_eax, out_ecx, &reg_edx);
     t2 = (*out_ecx);
     if (t1 == 0)
     {
@@ -153,7 +147,7 @@ L_100e36c5:;
     {
         {
             uint8_t a = (uint8_t)((uint32_t)eax);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100e3650_v71 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -185,7 +179,7 @@ L_100e36c5:;
     ecx = ((uint32_t)eax) >> 2u;
     while ((uint32_t)ecx)
     {
-        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10018a50_t3 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -193,7 +187,7 @@ L_100e36c5:;
     ecx = ((uint32_t)eax) & 3u;
     while ((uint32_t)ecx)
     {
-        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        ((struct o_100091b0_v1021 *)edi)->f_0_1 = (uint8_t)((struct o_100e3650_v71 *)esi)->f_0_1;
         esi = (uint32_t)esi + (in_df ? (-1) : 1u);
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;
@@ -204,7 +198,5 @@ L_100e36c5:;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
 }
 
-#undef gcZoneSendQueSearch
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0B7_assist_channel(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_0x0B7_assist_channel((struct o_10067bf0_v13 *)(uintptr_t)(a0), (struct o_10067bf0_v13 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define send_0x0B7_assist_channel(a0, a1, a2, a3, a4, a5, a6, a7, a8) send_0x0B7_assist_channel((struct o_100e3650_0 *)(uintptr_t)(a0), (struct o_10067bf0_v13 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

@@ -1,25 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018d9c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018d9c0 */
+#define XI_TYPED
 #include "FsAcquaintanceContainer_fn_1018d9c0_1018d9c0.h"
 #include "FsAcquaintanceContainer_fn_1018da10_1018da10.h"
 
-void FsAcquaintanceContainer_fn_1018d9c0(uint32_t param_1, uint32_t param_2, uint32_t *out_edx)
+void FsAcquaintanceContainer_fn_1018d9c0(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    char cVar1;
-    int iVar2;
-    if (param_2 == (uint32_t)0x0) {
-        (FsAcquaintanceContainer_fn_1018da10(XI_CAST(uint32_t *, param_1)), 0u);
-        return;
-      }
-      iVar2 = (param_1 + 0x10e) - (int)param_2;
-      do {
-        cVar1 = xi_ld8(XI_PTR(unsigned char *, param_2) + (0));
-        xi_st8(XI_PTR(unsigned char *, param_2 + 1u * (uint32_t)(iVar2)), (uint8_t)(cVar1));
-        param_2 = param_2 + 1;
-      } while (cVar1 != '\0');
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t ecx;
+    uint32_t t1;
+    uint32_t edx;
+    if (param_2 != 0)
+    {
+        goto L_1018d9d0;
+    }
+    FsAcquaintanceContainer_fn_1018da10((struct o_1018d9f0_0 *)param_1);
+    return;
+L_1018d9d0:;
+    eax = param_2;
+    ecx = param_1;
+L_1018d9d8:;
+    t1 = ((struct o_1018d9c0_v4 *)eax)->f_0_1;
+    *(uint8_t *)((uintptr_t)((struct o_1018d9c0_v4 *)eax) + param_1 - param_2 + 270) = (uint8_t)((uint8_t)t1);
+    if (((uint8_t)t1) != 0u)
+    {
+        eax = (uintptr_t)(((unsigned char *)((struct o_1018d9c0_v4 *)eax) + 1));
+        ecx = ((uint32_t)ecx & 0xffffff00u) | t1;
+        goto L_1018d9d8;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsAcquaintanceContainer_fn_1018d9c0(a0, a1, a2) FsAcquaintanceContainer_fn_1018d9c0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

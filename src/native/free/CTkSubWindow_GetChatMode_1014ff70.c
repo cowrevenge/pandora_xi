@@ -33,12 +33,12 @@ uint32_t CTkSubWindow_GetChatMode(uintptr_t in_edi, uint32_t in_edx, uintptr_t i
     ecx = t3;
     edx = t4;
     ebx = t2;
-    if (((struct o_1014ff70_v3 *)ebx)->f_0 == 0u)
+    if (((struct o_101278d0_2 *)ebx)->f_0 == 0u)
     {
         edi = 0u;
         goto L_1014ffa1;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1014ff70_v3 *)ebx)->f_0;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_101278d0_2 *)ebx)->f_0;
     edi = 0u;
 L_1014ff8c:;
     if (((uint8_t)((uint32_t)eax)) == 0x20u)
@@ -53,9 +53,9 @@ L_1014ff8c:;
     {
         goto L_1014ffa1;
     }
-    if (((struct o_1014ff70_v3 *)ebx)->a_1[(int32_t)edi] != 0u)
+    if (((struct o_101278d0_2 *)ebx)->a_1[(int32_t)edi] != 0u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_1014ff70_v3 *)ebx)->a_1[(int32_t)edi];
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_101278d0_2 *)ebx)->a_1[(int32_t)edi];
         edi = edi + 1u;
         goto L_1014ff8c;
     }

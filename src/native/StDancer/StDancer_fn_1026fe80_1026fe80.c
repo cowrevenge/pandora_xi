@@ -20,7 +20,7 @@ void StDancer_fn_1026fe80(struct o_100013c0_t3 *arg1)
     ecx = g_1099aecc;
     edx = 0u;
 L_1026fe95:;
-    if ((((struct o_1026fe80_v0 *)eax)->f_0 & 0x40u) != 0u)
+    if ((((struct o_1026fe80_v0 *)eax)->f_0_1 & 0x40u) != 0u)
     {
         edx = edx + 1u;
     }

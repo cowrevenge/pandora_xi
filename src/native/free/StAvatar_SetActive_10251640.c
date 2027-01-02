@@ -74,7 +74,7 @@ L_102516a5:;
     {
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (XI_AT(-12) StAvatarFini(((void *)(*out_ecx)), (struct o_102504f0_1 *)(&g_10669158), 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        t4 = (XI_AT(-12) StAvatarFini(((void *)(*out_ecx)), (struct o_102504f0_1 *)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0)), 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

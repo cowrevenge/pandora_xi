@@ -10,8 +10,8 @@ uint32_t font_draw_letter(struct o_1011bbd0_0 *self, struct o_1011bbd0_1 *arg2, 
 #ifdef XI_STACK
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
@@ -20,8 +20,8 @@ uint32_t font_draw_letter(struct o_1011bbd0_0 *self, struct o_1011bbd0_1 *arg2, 
 #else
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
@@ -48,10 +48,10 @@ uint32_t font_draw_letter(struct o_1011bbd0_0 *self, struct o_1011bbd0_1 *arg2, 
     uintptr_t t13;
     uintptr_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t t19;
+    uintptr_t t19;
     uintptr_t t20;
     uint32_t t4;
     uint32_t t6;
@@ -66,9 +66,9 @@ uint32_t font_draw_letter(struct o_1011bbd0_0 *self, struct o_1011bbd0_1 *arg2, 
     self->f_0 = (float)((float)d1);
     d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x10) * ((double)g_1032a1ac)) + ((double)((int32_t)arg2->f_0))) - ((double)g_10329a08));
     self->f_54 = (float)((float)d2);
-    self->f_1c_4 = (float)((float)d2);
+    self->a_10[0].f_c = (float)((float)d2);
     d3 = xi_fr(pnx_fcw, ((double)((int32_t)arg2->f_4)) - ((double)g_10329a08));
-    self->f_20_4 = (float)((float)d3);
+    self->a_10[0].f_10 = (float)((float)d3);
     self->f_4 = (float)((float)d3);
     t4 = (uint32_t)((int16_t)((uint16_t)arg_0x4));
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)g_1032a1ac)) + ((double)((int32_t)arg2->f_4))) - ((double)g_10329a08));
@@ -93,17 +93,17 @@ uint32_t font_draw_letter(struct o_1011bbd0_0 *self, struct o_1011bbd0_1 *arg2, 
     arg_0x4 = xi_as_u32((float)((float)((double)((int32_t)t8))));
     d9 = xi_fr(pnx_fcw, ((double)g_1032a9e8) * ((double)((int32_t)t7)));
     self->f_4c = (float)((float)d9);
-    self->f_14_4 = (float)((float)d9);
+    self->a_10[0].f_4 = (float)((float)d9);
     d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t7)) + ((double)g_1032961c)) * ((double)g_1032a9e8));
     self->f_68 = (float)((float)d10);
     self->f_30 = (float)((float)d10);
     d11 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) * ((double)g_1032a778));
     self->f_34 = (float)((float)d11);
-    self->f_18_4 = (float)((float)d11);
+    self->a_10[0].f_8 = (float)((float)d11);
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) + ((double)g_1032961c)) * ((double)g_1032a778));
     self->f_6c = (float)((float)d12);
     self->f_50 = (float)((float)d12);
-    ebx = (uintptr_t)(&self->a_10_28[0]);
+    ebx = (uintptr_t)(&self->a_10[0]);
     edi = 0u;
 L_1011bca8:;
     l_24.f_0 = arg3;
@@ -115,7 +115,7 @@ L_1011bca8:;
     *out_edx = arg3;
     t14 = color_modulate_argb(t13, arg3, out_edx);
     t15 = (uint32_t)(*out_ecx);
-    t16 = (uint32_t)(*out_edx);
+    t16 = (*out_edx);
     ((struct o_1011bbd0_v27 *)ebx)->f_0 = t14;
     if (((int32_t)(edi + 1u)) < 4)
     {
@@ -127,12 +127,12 @@ L_1011bca8:;
     edx = t16;
     ebx = (uintptr_t)((((struct o_1011bbd0_v27 *)ebx) + (1)));
     l_24.f_0 = 0x144u;
-    t17 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+    t17 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
     l_28.f_0 = t17;
     *out_eax = t17;
-    *out_edx = (uint32_t)edx;
-    t18 = XI_CALL_AT(-32, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t17)))->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t17)), (uintptr_t)0u, 2u, (uintptr_t)t17, (uintptr_t)0x144u);
-    t19 = (uint32_t)(*out_edx);
+    *out_edx = edx;
+    t18 = XI_CALL_AT(-32, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t17)->f_0)->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t17)->f_0, (uintptr_t)0u, 2u, (uintptr_t)t17, (uintptr_t)0x144u);
+    t19 = (*out_edx);
     l_24.f_0 = 0x1cu;
     l_28.f_0 = (uintptr_t)self;
     l_2c.f_0 = 2u;
@@ -140,7 +140,7 @@ L_1011bca8:;
     *out_ebx = ebx;
     (XI_AT(-52) KO_MapLocation_fn_1000cd00((struct o_1000cd00_0 *)g_1045666c, 0x1cu, 5u, 2u, (uintptr_t)self, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_edx));
     eax = 0u;
-    ecx = (uintptr_t)(&self->a_10_28[0]);
+    ecx = (uintptr_t)(&self->a_10[0]);
     ebx = l_14.f_0;
     ebp = l_18.f_0;
     esi = l_1c.f_0;

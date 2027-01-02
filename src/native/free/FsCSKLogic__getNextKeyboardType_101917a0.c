@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCSKLogic__getNextKeyboardType_101917a0.h"
 
-uintptr_t FsCSKLogic__getNextKeyboardType(struct o_101917a0_0 *param_1, uint32_t param_2)
+uintptr_t FsCSKLogic__getNextKeyboardType(struct o_101917a0_0 *param_1, uintptr_t param_2)
 {
     uintptr_t eax;
     uint32_t t1;
@@ -10,13 +10,13 @@ uintptr_t FsCSKLogic__getNextKeyboardType(struct o_101917a0_0 *param_1, uint32_t
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    if (param_2 == 0u)
+    if (param_2 == 0)
     {
         goto L_10191834;
     }
     if (param_2 != 1u)
     {
-        eax = param_2 - 1u;
+        eax = (uint32_t)param_2 - 1u;
         goto L_10191863;
     }
     if ((uint32_t)param_1->f_18->f_f110 > 5u)
@@ -101,4 +101,4 @@ L_10191863:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCSKLogic__getNextKeyboardType(a0, a1) ((uint32_t)(uintptr_t)FsCSKLogic__getNextKeyboardType((struct o_101917a0_0 *)(uintptr_t)(a0), (a1)))
+#define FsCSKLogic__getNextKeyboardType(a0, a1) ((uint32_t)(uintptr_t)FsCSKLogic__getNextKeyboardType((struct o_101917a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

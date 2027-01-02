@@ -30,7 +30,7 @@ uint32_t RecvShopList(uint32_t pnx_entry, struct o_100f8b00_1 *arg3, uint32_t in
             *out_esi = l_4.f_0;
             goto E_100f8b30;
         case 2:
-            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -38,7 +38,7 @@ uint32_t RecvShopList(uint32_t pnx_entry, struct o_100f8b00_1 *arg3, uint32_t in
             *out_esi = l_4.f_0;
             goto E_100f8b31;
         case 3:
-            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -46,7 +46,7 @@ uint32_t RecvShopList(uint32_t pnx_entry, struct o_100f8b00_1 *arg3, uint32_t in
             *out_esi = l_4.f_0;
             goto E_100f8bb9;
         case 4:
-            eax = (uintptr_t)((struct x_menu_lnowin *)(*out_eax));
+            eax = (uintptr_t)((struct o_10003640_1 *)(*out_eax));
             edx = (uint32_t)(*out_edx);
             in_edi = machine_edi;
             in_esi = l_4.f_0;

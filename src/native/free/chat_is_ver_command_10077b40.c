@@ -3,17 +3,17 @@
 #include "chat_is_ver_command_10077b40.h"
 #include "Arg_FindInSortedTable_10077ad0.h"
 
-uintptr_t chat_is_ver_command(struct o_10064440_0 *arg2, uintptr_t in_eax, uintptr_t machine_eax, uintptr_t *out_ecx)
+uintptr_t chat_is_ver_command(struct o_10067de0_1 *arg2, uintptr_t in_eax, uintptr_t machine_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_n17960 *)(uintptr_t)(xi_my + (-32)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_n21978 *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_n17960 l_20;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_n21978 l_20;
 #endif
     uintptr_t eax;
     uint32_t ecx;
@@ -83,4 +83,4 @@ L_10077b7c:;
 #undef l_28
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chat_is_ver_command(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) chat_is_ver_command((struct o_10064440_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))
+#define chat_is_ver_command(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) chat_is_ver_command((struct o_10067de0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

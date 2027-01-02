@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100bd8f0 */
 #define XI_TYPED
 #include "XiAtelMess_fn_100bd8f0_100bd8f0.h"
-
-/* not converted yet: XiAtelMess_fn_100e8df0 */
-#ifdef XI_JUDGE32
 #include "XiAtelMess_fn_100e8df0_100e8df0.h"
-#define XiAtelMess_fn_100e8df0(a0, a1) (XiAtelMess_fn_100e8df0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void XiAtelMess_fn_100e8df0(uintptr_t, uintptr_t *);
-#endif
+
 void XiAtelMess_fn_100bd8f0(uint32_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = param_2;
@@ -22,8 +16,6 @@ void XiAtelMess_fn_100bd8f0(uint32_t param_1, uintptr_t param_2, uintptr_t *out_
     *out_eax = iVar2;
     return;
 }
-
-#undef XiAtelMess_fn_100e8df0
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiAtelMess_fn_100bd8f0(a0, a1, a2, a3) XiAtelMess_fn_100bd8f0((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

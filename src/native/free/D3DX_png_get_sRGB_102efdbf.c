@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "D3DX_png_get_sRGB_102efdbf.h"
 
-uint32_t D3DX_png_get_sRGB(uint32_t arg1, struct o_102efdbf_1 *arg2, struct o_100013c0_t3 *arg3, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t D3DX_png_get_sRGB(uintptr_t arg1, struct o_102efdbf_1 *arg2, struct o_100013c0_t3 *arg3, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t edx;
     uint32_t t1;
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         edx = in_edx;
         goto L_102efde7;
@@ -37,4 +37,4 @@ L_102efde7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_sRGB(a0, a1, a2, a3, a4) D3DX_png_get_sRGB((a0), (struct o_102efdbf_1 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_png_get_sRGB(a0, a1, a2, a3, a4) D3DX_png_get_sRGB((uintptr_t)(uintptr_t)(a0), (struct o_102efdbf_1 *)(uintptr_t)(a1), (struct o_100013c0_t3 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

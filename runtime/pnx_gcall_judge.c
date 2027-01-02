@@ -24,6 +24,7 @@
 #include "cow_call.h"
 
 Guest *pnx_gcall_guest;
+uint32_t pnx_gcall_popped;   /* what the last callee popped beyond its return address: a tail jump through a pointer returns for us */
 extern int pnx_direct;   /* the harness (tools/pnx_answers.py) */
 
 #define PNX_GCALL_GAP 0x100u
@@ -66,8 +67,10 @@ static uint32_t pnx_gcall_core(int have_esp, uint32_t esp, uint32_t target, uint
             abort();
         }
         if (mask & 8u) {
+            const uint32_t sp0_ = g->esp;
             /* tail jump: esp is already the entry frame the guest jumped on */
             rt_call_indirect(g, rt);
+            pnx_gcall_popped = g->esp - sp0_ - 4u;
         } else {
             /* PASS 248: leave esp ALONE and let cow_bridge_indirect push, which is what side A does.
                Read off the vendor: cow_bridge_indirect (layout/lifted_bridges.c) already does
@@ -90,7 +93,10 @@ static uint32_t pnx_gcall_core(int have_esp, uint32_t esp, uint32_t target, uint
                 g->esp = (esp0 - PNX_GCALL_GAP) & ~3u;
             if (!(mask & 16u))
                 pnx_direct = 1;   /* a call to a fixed address: side A makes it through cow_stub_call */
+            const uint32_t sp = g->esp;
             (void)cow_bridge_indirect(g, rt, 0u, n, args, g->ecx, g->edx, g->eax, 0u);
+            if (mask & 16u)
+                pnx_gcall_popped = g->esp - (sp - 4u * n);
         }
         g->esp = esp0;
         return g->eax;

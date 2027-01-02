@@ -1,48 +1,37 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c8730 */
 #define XI_TYPED
 #include "CTkEquip_do_MapChar_101c8730.h"
-
-/* not converted yet: YkCommon_MapChar */
-#ifdef XI_JUDGE32
 #include "YkCommon_MapChar_101c87a0.h"
-#ifdef XI_STACK
-#define YkCommon_MapChar(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YkCommon_MapChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4)))
-#else
-#define YkCommon_MapChar(sp, a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YkCommon_MapChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4)))
-#endif
-#else
-extern uintptr_t YkCommon_MapChar(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define YkCommon_MapChar(sp, ...) (YkCommon_MapChar)(__VA_ARGS__)
-#endif
+
 uintptr_t CTkEquip_do_MapChar(uint32_t pnx_entry, uintptr_t self, struct o_10004f10_18 *arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1015dc10_r *machine_ebx, struct o_10004f10_18 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
-#define a_c (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (12)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_c (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (12)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_8;
-    struct o_10001e70_v187 a_c;
-    a_8.f_0_4 = (uint32_t)arg_0x8;
-    a_c.f_0_4 = arg_0xc;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_8;
+    struct o_10001520_v178 arg_at_c;
+    arg_at_8.f_0_4 = (uint32_t)arg_0x8;
+    arg_at_c.f_0_4 = arg_0xc;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -192,19 +181,19 @@ E_101c8752:;
     }
 L_101c8757:;
 E_101c8757:;
-    l_10.f_0 = (uintptr_t)(&a_c);
+    l_10.f_0 = (uintptr_t)(&arg_at_c);
     l_14.f_0 = (uintptr_t)((struct o_10004f10_18 *)esi);
     l_18.f_0 = (uintptr_t)((struct o_1015dc10_r *)ebx);
-    t1 = YkCommon_MapChar(-28, (uintptr_t)((struct o_1015dc10_r *)ebx), (uintptr_t)(&a_c), (uintptr_t)(&a_c), (uintptr_t)((struct o_10004f10_18 *)esi));
+    t1 = YkCommon_MapChar((struct o_101c87a0_0 *)((struct o_1015dc10_r *)ebx), (uint8_t *)(&arg_at_c), (uintptr_t)(&arg_at_c), (uintptr_t)((struct o_10004f10_18 *)esi));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_101c8763:;
-    l_1c.f_0 = (uintptr_t)(&a_8);
+    l_1c.f_0 = (uintptr_t)(&arg_at_8);
     l_20.f_0 = (uintptr_t)((struct o_10004f10_18 *)edi);
     l_24.f_0 = (uintptr_t)((struct o_1015dc10_r *)ebx);
-    *out_ecx = (uintptr_t)(&a_8);
-    t3 = YkCommon_MapChar(-40, (uintptr_t)((struct o_1015dc10_r *)ebx), (uintptr_t)(&a_8), eax, (uintptr_t)((struct o_10004f10_18 *)edi));
+    *out_ecx = (uintptr_t)(&arg_at_8);
+    t3 = YkCommon_MapChar((struct o_101c87a0_0 *)((struct o_1015dc10_r *)ebx), (uint8_t *)(&arg_at_8), eax, (uintptr_t)((struct o_10004f10_18 *)edi));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;
@@ -236,9 +225,8 @@ E_101c878e:;
     return 0u;
 }
 
-#undef YkCommon_MapChar
-#undef a_8
-#undef a_c
+#undef arg_at_8
+#undef arg_at_c
 #undef l_10
 #undef l_14
 #undef l_18

@@ -46,7 +46,7 @@ uintptr_t CMoResource_Destroy(struct o_100721f0_0 *self, uintptr_t in_eax, uintp
             t3 = self->f_14;
             self->f_1a_1 = (uint8_t)(self->f_1a_1 & 0xfeu);
             *out_eax = t3;
-            t4 = YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (uintptr_t *)t3, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
+            t4 = YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (struct o_10005a40_v6146 *)t3, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
             *out_edx = self->f_0;
             t5 = self->f_0;
             t6 = XI_CALL_AT(-4, (uintptr_t)((struct o_100721f0_v22 *)t5)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);

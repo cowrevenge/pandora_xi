@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "net_copy_block_routine_b_100d9070.h"
 
-uint32_t net_copy_block_routine_b(uint32_t pnx_entry, void *self, struct o_100d8fb0_2 *arg1, struct o_10001e70_v187 *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t net_copy_block_routine_b(uint32_t pnx_entry, void *self, struct o_100d8fb0_2 *arg1, struct o_10001520_v178 *arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -19,7 +19,7 @@ uint32_t net_copy_block_routine_b(uint32_t pnx_entry, void *self, struct o_100d8
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
     uintptr_t t10;
@@ -27,7 +27,7 @@ uint32_t net_copy_block_routine_b(uint32_t pnx_entry, void *self, struct o_100d8
     uint32_t t12;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uintptr_t t7;
@@ -188,7 +188,7 @@ uint32_t net_copy_block_routine_b(uint32_t pnx_entry, void *self, struct o_100d8
         *out_edx = in_edx;
         t2 = XI_CALL_AT(-12, (uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)0x32u);
         t3 = (*out_ecx);
-        t4 = (uint32_t)(*out_edx);
+        t4 = (*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
@@ -266,7 +266,7 @@ E_100d9126:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    return (uint32_t)esi;
+    return esi;
 }
 
 #undef l_10
@@ -275,4 +275,4 @@ E_100d9126:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define net_copy_block_routine_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (XI_SP(a13) net_copy_block_routine_b(((a0) == 0x100d9086u ? 1u : (a0) == 0x100d9095u ? 2u : (a0) == 0x100d909du ? 3u : (a0) == 0x100d90a5u ? 4u : (a0) == 0x100d90eau ? 5u : (a0) == 0x100d90f6u ? 6u : (a0) == 0x100d90fbu ? 7u : (a0) == 0x100d9116u ? 8u : (a0) == 0x100d9119u ? 9u : (a0) == 0x100d9126u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_100d8fb0_2 *)(uintptr_t)(a2), (struct o_10001e70_v187 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20)))
+#define net_copy_block_routine_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) net_copy_block_routine_b(((a0) == 0x100d9086u ? 1u : (a0) == 0x100d9095u ? 2u : (a0) == 0x100d909du ? 3u : (a0) == 0x100d90a5u ? 4u : (a0) == 0x100d90eau ? 5u : (a0) == 0x100d90f6u ? 6u : (a0) == 0x100d90fbu ? 7u : (a0) == 0x100d9116u ? 8u : (a0) == 0x100d9119u ? 9u : (a0) == 0x100d9126u ? 10u : 0u), (void *)(uintptr_t)(a1), (struct o_100d8fb0_2 *)(uintptr_t)(a2), (struct o_10001520_v178 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

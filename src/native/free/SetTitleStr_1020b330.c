@@ -14,7 +14,7 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SetTitleStr(uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -22,28 +22,28 @@ uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t i
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = in_eax;
     uintptr_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_c;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if (arg1 == 0u)
+    uintptr_t t4;
+    if (arg1 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        if (((int32_t)(arg2 - 1u)) < 0)
+        if (((int32_t)((uint32_t)arg2 - 1u)) < 0)
         {
             eax = arg2;
         }
         else
         {
             edx = arg1;
-            esi = (arg1 + (arg2 * 0x54u)) - 0xcu;
+            esi = ((uint32_t)arg1 + ((uint32_t)arg2 * 0x54u)) - 0xcu;
             edi = arg2;
         L_1020b358:;
             if ((*((struct o_1020b330_v12 **)esi)) == 0)
@@ -62,22 +62,22 @@ uintptr_t SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t i
                 {
                     goto L_1020b38f;
                 }
-                ecx = (uintptr_t)g_106644e4;
+                ecx = g_106644e4;
                 t1 = ((struct o_1020a420_v4 *)ecx)->f_c_4;
                 ecx = t1;
                 loc_c = t1;
             L_1020b37e:;
                 *out_edx = edx;
-                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v12 **)esi), (uintptr_t)((struct o_1020b330_v12 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), loc_c, in_edi, in_esi));
-                t4 = (uint32_t)(*out_edx);
+                t3 = ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20), in_ebp, edx, (uintptr_t)((struct o_1020b330_v12 **)esi), (uintptr_t)((struct o_1020b330_v12 **)esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&((struct o_1020b330_v12 *)eax)->p_4), (uintptr_t)(&g_10385a20)));
+                t4 = (*out_edx);
                 eax = t3;
                 edx = t4;
             }
         L_1020b38f:;
             if (edi != 1u)
             {
-                esi = (uintptr_t)(((struct o_n17124 *)((unsigned char *)((struct o_1020b330_v12 **)esi) - XI_BY(84, 88))));
-                edi = edi - 1u;
+                esi = (uintptr_t)(((struct o_n22504 *)((unsigned char *)((struct o_1020b330_v12 **)esi) - XI_BY(84, 88))));
+                edi = (uint32_t)edi - 1u;
                 goto L_1020b358;
             }
         }
@@ -97,4 +97,4 @@ L_1020b375:;
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SetTitleStr(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) SetTitleStr((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define SetTitleStr(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) SetTitleStr((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

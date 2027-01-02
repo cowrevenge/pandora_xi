@@ -22,24 +22,24 @@ void FDtXiErrorReportCtrl_ReportLastError(uint32_t pnx_entry, uintptr_t self, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-32)))
 #else
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
     struct o_100013c0_t3 l_28;
     uintptr_t l_24;
     struct x_YmMcb l_20;
@@ -322,10 +322,8 @@ E_1011452c:;
         l_38.f_0 = (uintptr_t)(&l_20);
         *out_eax = eax;
         {
-            l_38.f_0 = (uintptr_t)(&l_20);
             *out_ecx = g_10662dcc;
-            (XI_AT(-60) XiFileManager_sysFileExists((*out_eax), out_ecx, out_edx));
-            t4 = 0u;
+            t4 = (uint32_t)(XI_AT(-60) XiFileManager_sysFileExists((*out_eax), out_ecx, out_edx, (uintptr_t)(&l_20)));
         }
         if (((uint8_t)t4) != 0u)
         {
@@ -335,10 +333,8 @@ E_1011452c:;
             *out_eax = eax;
             *out_edx = (uintptr_t)(&l_20);
             {
-                l_38.f_0 = (uintptr_t)(&l_20);
                 *out_ecx = g_10662dcc;
-                (XI_AT(-60) XiFileManager_getSysFileSize((*out_eax), out_ecx, out_edx));
-                t5 = 0u;
+                t5 = (XI_AT(-60) XiFileManager_getSysFileSize((*out_eax), out_ecx, out_edx, (uintptr_t)(&l_20)));
             }
             t6 = (*out_edx);
             if (((int32_t)t5) > 0)
@@ -393,11 +389,8 @@ E_1011452c:;
                     *out_edx = edx;
                     t7 = g_10662dcc;
                     {
-                        l_3c.f_0 = esi;
-                        l_38.f_0 = ebx;
                         *out_ecx = t7;
-                        (XI_AT(-72) TextInputFiles_FileMngSubmitPath3F4Kind1((*out_eax), (uintptr_t)(&l_20), edi, out_ecx, out_edx));
-                        t8 = 0u;
+                        t8 = (XI_AT(-72) TextInputFiles_FileMngSubmitPath3F4Kind1((*out_eax), (uintptr_t)(&l_20), edi, out_ecx, out_edx, esi, (uint32_t)ebx));
                     }
                     t9 = (*out_ecx);
                     t10 = (*out_edx);

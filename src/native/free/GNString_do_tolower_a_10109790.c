@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GNString_do_tolower_a_10109790.h"
 
-uint32_t GNString_do_tolower_a(uint32_t pnx_entry, uintptr_t self, struct o_10109790_2 *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, struct o_100c2d00_1 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t GNString_do_tolower_a(uint32_t pnx_entry, uintptr_t self, struct o_10109790_2 *arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, struct o_10005a40_v6162 *machine_edi, struct o_10004f10_18 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -444,18 +444,18 @@ E_101097f8:;
         goto L_101097e6;
     }
 E_101097fc:;
-    if (((struct o_1003e640_0 *)esi)->f_1 == 0u)
+    if (((struct o_1005e290_0 *)esi)->f_1 == 0u)
     {
         goto L_10109821;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1003e640_0 *)esi)->f_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1005e290_0 *)esi)->f_1;
 E_10109803:;
-    if (((struct o_1005e2a0_0 *)edi)->f_2 == 0u)
+    if (((struct o_1003ebf0_v275 *)edi)->f_2 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)edi)->f_2;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)edi)->f_2;
         goto L_10109821;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)edi)->f_2;
+    eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)edi)->f_2;
 E_1010980a:;
     if (((uint8_t)ecx) != ((uint8_t)eax))
     {
@@ -493,4 +493,4 @@ E_10109821:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_do_tolower_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) GNString_do_tolower_a(((a0) == 0x1010979au ? 1u : (a0) == 0x1010979fu ? 2u : (a0) == 0x101097a1u ? 3u : (a0) == 0x101097a9u ? 4u : (a0) == 0x101097adu ? 5u : (a0) == 0x101097b3u ? 6u : (a0) == 0x101097b8u ? 7u : (a0) == 0x101097beu ? 8u : (a0) == 0x101097c2u ? 9u : (a0) == 0x101097c4u ? 10u : (a0) == 0x101097c8u ? 11u : (a0) == 0x101097e6u ? 12u : (a0) == 0x101097ebu ? 13u : (a0) == 0x101097f0u ? 14u : (a0) == 0x101097f8u ? 15u : (a0) == 0x101097fcu ? 16u : (a0) == 0x10109803u ? 17u : (a0) == 0x1010980au ? 18u : (a0) == 0x1010980eu ? 19u : (a0) == 0x10109810u ? 20u : (a0) == 0x10109819u ? 21u : (a0) == 0x10109821u ? 22u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10109790_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_100c2d00_1 *)(uintptr_t)(a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define GNString_do_tolower_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a10) GNString_do_tolower_a(((a0) == 0x1010979au ? 1u : (a0) == 0x1010979fu ? 2u : (a0) == 0x101097a1u ? 3u : (a0) == 0x101097a9u ? 4u : (a0) == 0x101097adu ? 5u : (a0) == 0x101097b3u ? 6u : (a0) == 0x101097b8u ? 7u : (a0) == 0x101097beu ? 8u : (a0) == 0x101097c2u ? 9u : (a0) == 0x101097c4u ? 10u : (a0) == 0x101097c8u ? 11u : (a0) == 0x101097e6u ? 12u : (a0) == 0x101097ebu ? 13u : (a0) == 0x101097f0u ? 14u : (a0) == 0x101097f8u ? 15u : (a0) == 0x101097fcu ? 16u : (a0) == 0x10109803u ? 17u : (a0) == 0x1010980au ? 18u : (a0) == 0x1010980eu ? 19u : (a0) == 0x10109810u ? 20u : (a0) == 0x10109819u ? 21u : (a0) == 0x10109821u ? 22u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10109790_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (struct o_10005a40_v6162 *)(uintptr_t)(a8), (struct o_10004f10_18 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

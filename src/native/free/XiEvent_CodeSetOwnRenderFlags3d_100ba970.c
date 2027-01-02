@@ -21,8 +21,8 @@ void XiEvent_CodeSetOwnRenderFlags3d(struct o_100b3540_0 *param_1, uintptr_t in_
             t1 = ((XI_AT(-12) XiEvent_getwork(1u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         eax = t1;
-        t2 = (((uint32_t)eax & 1u) << 0xcu) ^ (((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c & 0xffff00ffu) | ((((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c >> 8u) & 0xefu) << 8u));
-        ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c = t2;
+        t2 = (((uint32_t)eax & 1u) << 0xcu) ^ (((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c & 0xffff00ffu) | ((((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c >> 8u) & 0xefu) << 8u));
+        ((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_12c = t2;
     }
     t3 = param_1->f_256;
     param_1->f_256 = (uint16_t)((uint16_t)(t3 + 3u));

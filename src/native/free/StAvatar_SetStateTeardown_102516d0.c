@@ -24,7 +24,7 @@ void StAvatar_SetStateTeardown(struct o_102516d0_0 *param_1, uintptr_t param_2, 
             param_1->f_10 = param_3;
             if ((t1 & 4u) != 0u)
             {
-                (XI_AT(-16) StAvatar_Teardown(0u, param_3, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(&g_10669158), param_2, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                (XI_AT(-16) StAvatar_Teardown(0u, param_3, reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, (uintptr_t)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0)), param_2, &pnx_callee_eax, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             }
         }
     }

@@ -4,7 +4,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "gcFriendStatusGet_100e76c0.h"
 
-uint32_t YkWndFriendMain_GetPolStatus(struct o_101eae00_0 *self, struct o_101d89c0_0 *arg1, struct o_1005e310_0 *arg2, struct o_10029240_0 *arg3)
+uint32_t YkWndFriendMain_GetPolStatus(struct o_101eae00_0 *self, struct o_101d89c0_0 *arg1, struct o_1000ad70_v9 *arg2, struct o_100af7e0_2 *arg3)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
@@ -61,4 +61,4 @@ L_101eae44:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMain_GetPolStatus(a0, a1, a2, a3, a4) YkWndFriendMain_GetPolStatus((struct o_101eae00_0 *)(uintptr_t)(a0), (struct o_101d89c0_0 *)(uintptr_t)(a1), (struct o_1005e310_0 *)(uintptr_t)(a2), (struct o_10029240_0 *)(uintptr_t)(a3))
+#define YkWndFriendMain_GetPolStatus(a0, a1, a2, a3, a4) YkWndFriendMain_GetPolStatus((struct o_101eae00_0 *)(uintptr_t)(a0), (struct o_101d89c0_0 *)(uintptr_t)(a1), (struct o_1000ad70_v9 *)(uintptr_t)(a2), (struct o_100af7e0_2 *)(uintptr_t)(a3))

@@ -9,7 +9,7 @@ uint32_t d3d_state_cache_get_transform_wrapper(struct o_1006a480_0 *param_1, uin
     uint32_t eax;
     uint32_t t1;
     reg_eax = param_2;
-    t1 = KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)param_1->f_dc8, 0x100u, param_2, 0u);
+    t1 = (uint32_t)KO_MapLocation_fn_1000bdb0((struct o_1000bdb0_0 *)param_1->f_dc8, 0x100u, param_2, 0u);
     eax = t1;
     return eax;
 }

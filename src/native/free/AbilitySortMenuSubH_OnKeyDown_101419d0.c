@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "AbilitySortMenuSubH_OnKeyDown_101419d0.h"
 
-uint32_t AbilitySortMenuSubH_OnKeyDown(struct o_1006d9c0_v114 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
+uint32_t AbilitySortMenuSubH_OnKeyDown(struct o_101419d0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
-    uint32_t eax = 0u;
+    uint32_t eax;
     uintptr_t t1;
     if (((uint32_t)((int16_t)arg1)) == 5u)
     {
@@ -35,4 +35,4 @@ L_10141a10:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubH_OnKeyDown(a0, a1, a2, a3) AbilitySortMenuSubH_OnKeyDown((struct o_1006d9c0_v114 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define AbilitySortMenuSubH_OnKeyDown(a0, a1, a2, a3) AbilitySortMenuSubH_OnKeyDown((struct o_101419d0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

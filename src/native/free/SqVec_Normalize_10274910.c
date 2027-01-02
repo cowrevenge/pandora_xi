@@ -3,24 +3,24 @@
 #include "SqVec_Normalize_10274910.h"
 #include "SqVec_Length_102746e0.h"
 
-uint32_t SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t SqVec_Normalize(struct o_10003890_v392 *arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d4;
     double d5;
     double d6;
     double d7;
     double d8;
-    uint32_t eax;
-    struct o_1001e6d0_1 *ecx;
+    uintptr_t eax;
+    struct o_10003890_v392 *ecx;
     uintptr_t edx;
     uint32_t t1;
-    struct o_1001e6d0_1 *t2;
+    struct o_10003890_v392 *t2;
     uintptr_t t3;
     double x0;
     *out_ecx = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length((struct x_menu_lnowin *)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw, out_edx);
-    t2 = ((struct o_1001e6d0_1 *)(*out_ecx));
+    t1 = SqVec_Length((struct o_10003640_1 *)arg1, (*out_edx), pnx_st, pnx_top, pnx_fcw, out_edx);
+    t2 = ((struct o_10003890_v392 *)(*out_ecx));
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     eax = t1;
@@ -29,11 +29,11 @@ uint32_t SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pn
     x0 = d4;
     if (x0 == ((double)g_103295d8))
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
     }
     else
     {
-        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
+        eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_103295d8, (*pnx_top), 1u, 0u));
         d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
         d6 = xi_fr(pnx_fcw, d5 * ((double)ecx->f_0));
         ecx->f_0 = (float)((float)d6);
@@ -48,4 +48,4 @@ uint32_t SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pn
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_Normalize(a0, a1, a2, a3, a4, a5, a6) SqVec_Normalize((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqVec_Normalize(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqVec_Normalize((struct o_10003890_v392 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

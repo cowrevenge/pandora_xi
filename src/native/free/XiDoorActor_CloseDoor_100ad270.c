@@ -1,28 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ad270 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "XiDoorActor_CloseDoor_100ad270.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
-
-/* not converted yet: YmScheduler_CalcTotalFrame */
-#ifdef XI_JUDGE32
-#include "YmScheduler_CalcTotalFrame_10056ae0.h"
-#define YmScheduler_CalcTotalFrame(a0) ((uintptr_t)(uint32_t)(YmScheduler_CalcTotalFrame)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t YmScheduler_CalcTotalFrame(uintptr_t);
-#endif
-/* not converted yet: XiDoorActor_ActivateEntModel */
-#ifdef XI_JUDGE32
 #include "XiDoorActor_ActivateEntModel_100acd30.h"
-#ifdef XI_STACK
-#define XiDoorActor_ActivateEntModel(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiDoorActor_ActivateEntModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiDoorActor_ActivateEntModel(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiDoorActor_ActivateEntModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiDoorActor_ActivateEntModel(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiDoorActor_ActivateEntModel(sp, ...) (XiDoorActor_ActivateEntModel)(__VA_ARGS__)
-#endif
+#include "YmScheduler_CalcTotalFrame_10056ae0.h"
+
 void XiDoorActor_CloseDoor(uint32_t pnx_entry, struct o_100ad270_1 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, struct o_100ad270_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -132,23 +116,23 @@ void XiDoorActor_CloseDoor(uint32_t pnx_entry, struct o_100ad270_1 *self, uintpt
             }
         E_100ad28d:;
             *out_edx = in_edx;
-            t1 = (XI_AT(-28) Scheduler_Execute((struct o_10056b80_1 *)((struct o_100ad060_v23 *)edi), 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
+            t1 = (XI_AT(-28) Scheduler_Execute((struct o_10056c70_0 *)((struct o_10056bb0_0 *)edi), 0, (uintptr_t)self, (uintptr_t)self, 0u, eax, &pnx_callee_eax, out_edx));
             t2 = (*out_edx);
             *out_edx = t2;
-            YmScheduler_CalcTotalFrame((uintptr_t)((struct o_100ad060_v23 *)edi));
+            YmScheduler_CalcTotalFrame((struct o_10056ae0_0 *)((struct o_10056bb0_0 *)edi));
             t3 = (*out_edx);
-            t4 = ((struct o_100ad060_v23 *)edi)->f_7c;
+            t4 = ((struct o_10056bb0_0 *)edi)->f_7c;
             self->f_87c = t4;
             *out_eax = t4;
             *out_edx = t3;
-            t5 = XiDoorActor_ActivateEntModel(-16, (uintptr_t)self, 0u, (*out_edx), &reg_ecx, out_edx);
+            t5 = (XI_AT(-16) XiDoorActor_ActivateEntModel((struct o_100acd30_0 *)self, 0u, (*out_edx), &reg_ecx, out_edx));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
     }
 E_100ad2b4:;
-    t7 = self->f_86c;
+    t7 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x86c, 0x10cc));
     VCalibrate2_fn_1017ac40((struct o_1017ac40_0 *)g_10631f24, t7, 1u, out_edx);
     self->f_878 = (uint8_t)0u;
     *out_esi = in_esi;
@@ -156,8 +140,6 @@ E_100ad2b4:;
     return;
 }
 
-#undef YmScheduler_CalcTotalFrame
-#undef XiDoorActor_ActivateEntModel
 #undef l_4
 #undef l_8
 

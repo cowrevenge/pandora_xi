@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020c060 */
 #define XI_TYPED
 #include "YkWndSearchMain_EditHead_1020c060.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -31,11 +20,11 @@ uint32_t YkWndSearchMain_EditHead(struct o_1020c060_0 *self, struct o_10142e80_v
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #else
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
 #endif
@@ -76,7 +65,7 @@ L_1020c06f:;
     t4 = (uint32_t)YkWndListItem_Set((struct o_101f4b20_0 *)arg1, 0x60808080u, 4u, 1u, (uintptr_t)(&arg2->f_4), t3, out_edx);
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
-    arg1->a_28[8] = (uintptr_t)arg2;
+    arg1->f_48 = (uintptr_t)arg2;
     if (self->f_58 == 1u)
     {
         eax = t4;
@@ -97,10 +86,10 @@ L_1020c0b8:;
     *out_eax = (uint32_t)eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t7 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0x13u, (*out_edx), 0xeu, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
+    t7 = StringPageDestroyAll(((void *)(*out_ecx)), 0x13u, (*out_edx), 0xeu, 0x13u, &pnx_callee_eax, out_ecx, out_edx);
     t8 = ((void *)(*out_ecx));
     t9 = (*out_edx);
-    arg1->a_28[9] = t7;
+    arg1->f_4c = t7;
     eax = t7;
     ecx = t8;
     edx = t9;
@@ -108,7 +97,7 @@ L_1020c0c7:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)ecx;
     *out_edx = edx;
-    t10 = StringPageDestroyAll(-28, (uintptr_t)((void *)(*out_ecx)), 0x27u, (*out_edx), 9u, 0x27u, &pnx_callee_eax, out_ecx, out_edx);
+    t10 = StringPageDestroyAll(((void *)(*out_ecx)), 0x27u, (*out_edx), 9u, 0x27u, &pnx_callee_eax, out_ecx, out_edx);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_ebx = ebx;
@@ -126,7 +115,6 @@ L_1020c0c7:;
     return (t13 & 0xffffff00u) | 1u;
 }
 
-#undef StringPageDestroyAll
 #undef fn_10312031
 #undef l_14
 #undef l_18

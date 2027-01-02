@@ -11,38 +11,38 @@ void CXiSkeletonActor_OcclusionClip(struct o_100ccf50_0 *self, uint32_t in_edi, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(float *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(float *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_100035b0_v27 ***)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_n18992 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_100ac5a0_v371 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_40;
+    struct o_10005a40_v6732 l_40;
     struct o_100013c0_t3 l_3c;
     float l_38;
     float l_34;
-    struct o_100035b0_v27 **l_30;
-    struct o_10010020_4 l_2c;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6146 l_2c;
     struct o_100013c0_t3 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_n18992 l_10;
+    struct o_100ac5a0_v371 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
     double d16;
     double d19;
     double d6;
@@ -55,10 +55,10 @@ void CXiSkeletonActor_OcclusionClip(struct o_100ccf50_0 *self, uint32_t in_edi, 
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uint32_t t2;
-    uint32_t t20;
+    uintptr_t t20;
     uint32_t t21;
     uintptr_t t22;
     uintptr_t t23;
@@ -113,15 +113,15 @@ void CXiSkeletonActor_OcclusionClip(struct o_100ccf50_0 *self, uint32_t in_edi, 
     t9 = self->f_8fc;
     ((struct o_100013c0_t3 *)&l_10.p_4)->f_0 = t9;
     l_28.f_0 = 1u;
-    l_2c.f_0 = (uintptr_t)g_10456d58.f_0;
-    l_30 = (struct o_100035b0_v27 **)g_10456d50.f_0;
+    l_2c.f_0 = g_10456d58.f_0;
+    l_30.f_0 = g_10456d50.f_0;
     t10 = *(uint32_t *)&self->f_908;
-    ((struct o_10002780_0 *)&l_10.f_8)->f_0 = t10;
+    *(&l_10.f_8) = t10;
     *out_eax = g_10456d50.f_0;
     *out_ecx = t10;
-    *out_edx = (uintptr_t)g_10456d58.f_0;
+    *out_edx = g_10456d58.f_0;
     t11 = g_10456d50.f_0;
-    t12 = (uintptr_t)g_10456d58.f_0;
+    t12 = g_10456d58.f_0;
     {
         pnx_callee_eax = (*out_eax);
         t13 = (app_get_bg_height(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
@@ -136,7 +136,7 @@ void CXiSkeletonActor_OcclusionClip(struct o_100ccf50_0 *self, uint32_t in_edi, 
     *out_ecx = t14;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t17 = (app_get_bg_width(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t17 = (app_get_bg_width(&pnx_callee_eax), pnx_callee_eax);
     }
     t18 = (*out_ecx);
     *(uint32_t *)&l_38 = (uint32_t)t18;
@@ -144,11 +144,11 @@ void CXiSkeletonActor_OcclusionClip(struct o_100ccf50_0 *self, uint32_t in_edi, 
     d19 = (double)((float)((double)((int32_t)((uint16_t)t17))));
     l_38 = (float)((float)d19);
     t20 = *(uint32_t *)&self->f_900;
-    l_3c.f_0 = t20;
+    l_3c.f_0 = (uint32_t)t20;
     l_40.f_0 = (uintptr_t)(&l_10);
     *out_eax = (uint16_t)t17;
     *out_edx = (uintptr_t)(&l_10);
-    t21 = (XI_AT(-68) occlusion_query_entry((struct o_10003710_t3 *)(&self->p_8f0), *(uint32_t *)&l_34, l_30, l_2c.f_0, 1u, 1u, 0u, (struct o_1006c280_7 *)(&l_10), t20, cow_f2bits(d19), (*out_edx), &pnx_callee_eax, out_edx));
+    t21 = (uint32_t)(XI_AT(-68) occlusion_query_entry((struct o_1004a870_0 *)(&self->p_8f0), *(uint32_t *)&l_34, l_30.f_0, l_2c.f_0, 1u, 1u, 0u, (struct o_1004a870_v54 *)(&l_10), t20, cow_f2bits(d19), (*out_edx), &pnx_callee_eax, out_edx));
     t22 = (*out_edx);
     if (t21 != 0u)
     {
@@ -164,7 +164,7 @@ L_100cd01a:;
     *out_edx = edx;
     {
         l_20.f_0 = 0u;
-        t23 = (XI_AT(-36) KzObject_fn_1002c270((uintptr_t)(&self->p_674), (*out_eax), reg_ebp, reg_ebx, (uint32_t)(*out_edi), (uint32_t)(*out_esi), out_ecx, &pnx_callee_edi, out_edx));
+        t23 = (XI_AT(-36) KzObject_fn_1002c270((uintptr_t)(&self->p_674), (*out_eax), reg_ebp, reg_ebx, (*out_edi), (*out_esi), out_ecx, &pnx_callee_edi, out_edx));
     }
     t24 = (*out_edx);
     t25 = self->f_b2;

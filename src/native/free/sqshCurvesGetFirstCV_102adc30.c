@@ -19,15 +19,15 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -48,8 +48,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
     switch (pnx_entry)
     {
         case 1:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -58,8 +58,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc3d;
         case 2:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -68,8 +68,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc44;
         case 3:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -77,8 +77,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc4c;
         case 4:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -86,7 +86,7 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc51;
         case 5:
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -94,8 +94,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc57;
         case 6:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -104,8 +104,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc5a;
         case 7:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -114,8 +114,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc64;
         case 8:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -123,8 +123,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc67;
         case 9:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_8.f_0;
             in_esi = l_4.f_0;
@@ -132,8 +132,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc7b;
         case 10:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -142,8 +142,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc8a;
         case 11:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -152,8 +152,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adc92;
         case 12:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -162,8 +162,8 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adca6;
         case 13:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;
@@ -172,7 +172,7 @@ uintptr_t sqshCurvesGetFirstCV(uint32_t pnx_entry, void *self, struct o_102adc30
             *out_esi = l_4.f_0;
             goto E_102adcb5;
         case 14:
-            ecx = (uintptr_t)((struct o_10001e70_v187 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10001520_v178 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             esi = machine_esi;
             in_edi = l_8.f_0;

@@ -6,33 +6,33 @@
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 #include "xiGetTime_100dbe10.h"
 
-uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self, struct o_100a3f10_v110 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_101273c0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self, struct o_101273c0_2 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_101273c0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_144 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-324)))
-#define l_140 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-320)))
+#define l_144 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-324)))
+#define l_140 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-320)))
 #define l_13c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-316)))
-#define l_138 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-308)))
-#define l_130 (*(uintptr_t *)(uintptr_t)(xi_my + (-304)))
-#define l_12c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(uintptr_t *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(uintptr_t *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (-288)))
-#define l_100 (*(struct o_10038720_11 *)(uintptr_t)(xi_my + (-256)))
+#define l_138 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-312)))
+#define l_134 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-308)))
+#define l_130 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-304)))
+#define l_12c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-300)))
+#define l_128 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (-288)))
+#define l_100 (*(struct o_1004e8d0_v14858 *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_144;
-    struct o_10010020_4 l_140;
+    struct o_10005a40_v6732 l_144;
+    struct o_10005a40_v6732 l_140;
     struct o_100013c0_t3 l_13c;
-    struct o_10010020_4 l_138;
-    struct o_10010020_4 l_134;
-    uintptr_t l_130;
-    struct o_10010020_4 l_12c;
-    uintptr_t l_128;
-    uintptr_t l_124;
-    struct o_10001e70_v187 l_120;
-    struct o_10038720_11 l_100;
+    struct o_10005a40_v6732 l_138;
+    struct o_10005a40_v6732 l_134;
+    struct o_10005a40_v6732 l_130;
+    struct o_10005a40_v6732 l_12c;
+    struct o_10005a40_v6732 l_128;
+    struct o_10005a40_v6732 l_124;
+    struct o_10001520_v178 l_120;
+    struct o_1004e8d0_v14858 l_100;
 #endif
     uintptr_t eax;
     uintptr_t ebx;
@@ -89,11 +89,11 @@ uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self,
             in_ebx = machine_ebx;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_130;
+            in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebp = l_128;
-            *out_ebp = l_128;
-            *out_edi = l_130;
+            in_ebp = l_128.f_0;
+            *out_ebp = l_128.f_0;
+            *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_10127407;
         case 2:
@@ -101,11 +101,11 @@ uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self,
             in_ebx = machine_ebx;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_130;
+            in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebp = l_128;
-            *out_ebp = l_128;
-            *out_edi = l_130;
+            in_ebp = l_128.f_0;
+            *out_ebp = l_128.f_0;
+            *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_1012740d;
         case 3:
@@ -113,11 +113,11 @@ uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self,
             in_ebx = machine_ebx;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_130;
+            in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebp = l_128;
-            *out_ebp = l_128;
-            *out_edi = l_130;
+            in_ebp = l_128.f_0;
+            *out_ebp = l_128.f_0;
+            *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_10127411;
         case 4:
@@ -125,13 +125,13 @@ uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self,
             ebx = machine_ebx;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_130;
+            in_edi = l_130.f_0;
             in_esi = l_12c.f_0;
-            in_ebp = l_128;
-            in_ebx = l_124;
-            *out_ebp = l_128;
-            *out_ebx = l_124;
-            *out_edi = l_130;
+            in_ebp = l_128.f_0;
+            in_ebx = l_124.f_0;
+            *out_ebp = l_128.f_0;
+            *out_ebx = l_124.f_0;
+            *out_edi = l_130.f_0;
             *out_esi = l_12c.f_0;
             goto E_10127413;
         case 5:
@@ -657,11 +657,11 @@ uintptr_t NetCellFont_BuildRecord(uint32_t pnx_entry, struct o_101273c0_1 *self,
         default:
             break;
     }
-    l_124 = in_ebx;
-    l_128 = in_ebp;
+    l_124.f_0 = in_ebx;
+    l_128.f_0 = in_ebp;
     l_12c.f_0 = in_esi;
-    l_130 = in_edi;
-    t1 = self->f_c;
+    l_130.f_0 = in_edi;
+    t1 = (uint32_t)self->f_c;
     ((struct o_101273c0_3 *)arg2)->f_8 = t1;
     ((struct o_101273c0_3 *)arg2)->f_0_2 = (uint16_t)((struct o_101273c0_4 *)arg3)->f_0_2;
     t2 = ((struct o_101273c0_4 *)arg3)->f_2;
@@ -1231,12 +1231,12 @@ E_10127706:;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    t42 = l_130;
+    t42 = l_130.f_0;
     ((struct o_101273c0_3 *)arg2)->f_37 = (uint8_t)0u;
-    *out_ebx = l_124;
+    *out_ebx = l_124.f_0;
     *out_esi = l_12c.f_0;
     *out_edi = t42;
-    *out_ebp = l_128;
+    *out_ebp = l_128.f_0;
     *out_edx = t41;
     return t40;
 L_10127497:;
@@ -1544,4 +1544,4 @@ E_101276f1:;
 #undef l_144
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_BuildRecord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) NetCellFont_BuildRecord(((a0) == 0x10127407u ? 1u : (a0) == 0x1012740du ? 2u : (a0) == 0x10127411u ? 3u : (a0) == 0x10127413u ? 4u : (a0) == 0x10127428u ? 5u : (a0) == 0x10127454u ? 6u : (a0) == 0x10127463u ? 7u : (a0) == 0x10127469u ? 8u : (a0) == 0x10127475u ? 9u : (a0) == 0x10127481u ? 10u : (a0) == 0x1012748eu ? 11u : (a0) == 0x10127497u ? 12u : (a0) == 0x1012749du ? 13u : (a0) == 0x101274a9u ? 14u : (a0) == 0x101274b3u ? 15u : (a0) == 0x101274c3u ? 16u : (a0) == 0x101274cbu ? 17u : (a0) == 0x101274d1u ? 18u : (a0) == 0x101274ddu ? 19u : (a0) == 0x101274e9u ? 20u : (a0) == 0x101274f6u ? 21u : (a0) == 0x101274ffu ? 22u : (a0) == 0x10127505u ? 23u : (a0) == 0x10127511u ? 24u : (a0) == 0x1012751du ? 25u : (a0) == 0x1012752au ? 26u : (a0) == 0x10127533u ? 27u : (a0) == 0x10127539u ? 28u : (a0) == 0x10127545u ? 29u : (a0) == 0x1012754fu ? 30u : (a0) == 0x1012755cu ? 31u : (a0) == 0x10127565u ? 32u : (a0) == 0x1012756bu ? 33u : (a0) == 0x10127577u ? 34u : (a0) == 0x10127583u ? 35u : (a0) == 0x10127592u ? 36u : (a0) == 0x1012759bu ? 37u : (a0) == 0x101275a1u ? 38u : (a0) == 0x101275adu ? 39u : (a0) == 0x101275b9u ? 40u : (a0) == 0x101275c6u ? 41u : (a0) == 0x101275cfu ? 42u : (a0) == 0x101275d8u ? 43u : (a0) == 0x101275e5u ? 44u : (a0) == 0x101275eeu ? 45u : (a0) == 0x101275f4u ? 46u : (a0) == 0x10127600u ? 47u : (a0) == 0x1012760au ? 48u : (a0) == 0x10127618u ? 49u : (a0) == 0x10127621u ? 50u : (a0) == 0x1012762bu ? 51u : (a0) == 0x1012763bu ? 52u : (a0) == 0x1012764cu ? 53u : (a0) == 0x10127656u ? 54u : (a0) == 0x10127666u ? 55u : (a0) == 0x10127677u ? 56u : (a0) == 0x1012767fu ? 57u : (a0) == 0x10127693u ? 58u : (a0) == 0x10127699u ? 59u : (a0) == 0x101276a5u ? 60u : (a0) == 0x101276b1u ? 61u : (a0) == 0x101276bcu ? 62u : (a0) == 0x101276c2u ? 63u : (a0) == 0x101276c8u ? 64u : (a0) == 0x101276d4u ? 65u : (a0) == 0x101276e0u ? 66u : (a0) == 0x101276ebu ? 67u : (a0) == 0x101276f1u ? 68u : (a0) == 0x10127706u ? 69u : 0u), (struct o_101273c0_1 *)(uintptr_t)(a1), (struct o_100a3f10_v110 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_101273c0_1 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define NetCellFont_BuildRecord(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) NetCellFont_BuildRecord(((a0) == 0x10127407u ? 1u : (a0) == 0x1012740du ? 2u : (a0) == 0x10127411u ? 3u : (a0) == 0x10127413u ? 4u : (a0) == 0x10127428u ? 5u : (a0) == 0x10127454u ? 6u : (a0) == 0x10127463u ? 7u : (a0) == 0x10127469u ? 8u : (a0) == 0x10127475u ? 9u : (a0) == 0x10127481u ? 10u : (a0) == 0x1012748eu ? 11u : (a0) == 0x10127497u ? 12u : (a0) == 0x1012749du ? 13u : (a0) == 0x101274a9u ? 14u : (a0) == 0x101274b3u ? 15u : (a0) == 0x101274c3u ? 16u : (a0) == 0x101274cbu ? 17u : (a0) == 0x101274d1u ? 18u : (a0) == 0x101274ddu ? 19u : (a0) == 0x101274e9u ? 20u : (a0) == 0x101274f6u ? 21u : (a0) == 0x101274ffu ? 22u : (a0) == 0x10127505u ? 23u : (a0) == 0x10127511u ? 24u : (a0) == 0x1012751du ? 25u : (a0) == 0x1012752au ? 26u : (a0) == 0x10127533u ? 27u : (a0) == 0x10127539u ? 28u : (a0) == 0x10127545u ? 29u : (a0) == 0x1012754fu ? 30u : (a0) == 0x1012755cu ? 31u : (a0) == 0x10127565u ? 32u : (a0) == 0x1012756bu ? 33u : (a0) == 0x10127577u ? 34u : (a0) == 0x10127583u ? 35u : (a0) == 0x10127592u ? 36u : (a0) == 0x1012759bu ? 37u : (a0) == 0x101275a1u ? 38u : (a0) == 0x101275adu ? 39u : (a0) == 0x101275b9u ? 40u : (a0) == 0x101275c6u ? 41u : (a0) == 0x101275cfu ? 42u : (a0) == 0x101275d8u ? 43u : (a0) == 0x101275e5u ? 44u : (a0) == 0x101275eeu ? 45u : (a0) == 0x101275f4u ? 46u : (a0) == 0x10127600u ? 47u : (a0) == 0x1012760au ? 48u : (a0) == 0x10127618u ? 49u : (a0) == 0x10127621u ? 50u : (a0) == 0x1012762bu ? 51u : (a0) == 0x1012763bu ? 52u : (a0) == 0x1012764cu ? 53u : (a0) == 0x10127656u ? 54u : (a0) == 0x10127666u ? 55u : (a0) == 0x10127677u ? 56u : (a0) == 0x1012767fu ? 57u : (a0) == 0x10127693u ? 58u : (a0) == 0x10127699u ? 59u : (a0) == 0x101276a5u ? 60u : (a0) == 0x101276b1u ? 61u : (a0) == 0x101276bcu ? 62u : (a0) == 0x101276c2u ? 63u : (a0) == 0x101276c8u ? 64u : (a0) == 0x101276d4u ? 65u : (a0) == 0x101276e0u ? 66u : (a0) == 0x101276ebu ? 67u : (a0) == 0x101276f1u ? 68u : (a0) == 0x10127706u ? 69u : 0u), (struct o_101273c0_1 *)(uintptr_t)(a1), (struct o_101273c0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_101273c0_1 *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

@@ -1,3 +1,5 @@
+/* free_CIfmod_wrapper_1004e200_1004e200 */
 #pragma once
-#include "pnx_mach.h"
-void pnxm_u1004e200_cow_adapter_1004e200(PnxMach* m);
+#include <stdint.h>
+#include "xi_native.h"
+void free_CIfmod_wrapper_1004e200_1004e200(uint32_t in_eax, uint32_t self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

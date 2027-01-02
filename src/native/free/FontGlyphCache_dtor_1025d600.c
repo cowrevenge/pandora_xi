@@ -24,12 +24,12 @@ uintptr_t FontGlyphCache_dtor(struct o_1025d600_0 *self, uint32_t arg1, uint32_t
     uint32_t t8;
     uintptr_t t9;
     t1 = self->f_48;
-    self->f_0 = (struct o_1000c050_v5 *)c_1033cf38;
+    self->f_0 = (struct o_1025c230_t32 *)c_1033cf38;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = (uint32_t)(XI_AT(-12) operator_delete(t1, out_eax, out_ecx));
     t3 = (uint32_t)(*out_edx);
-    t4 = self->f_44;
+    t4 = (uintptr_t)self->f_44;
     *out_ecx = t4;
     t5 = (uint32_t)(XI_AT(-16) operator_delete(t4, out_eax, out_ecx));
     t6 = (uint32_t)(*out_ecx);

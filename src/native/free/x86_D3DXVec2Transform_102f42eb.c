@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "x86_D3DXVec2Transform_102f42eb.h"
 
-uintptr_t x86_D3DXVec2Transform(struct o_10026ef0_0 *arg1, struct o_10026f50_0 *arg2, struct o_102d9852_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t x86_D3DXVec2Transform(struct o_10026ef0_0 *arg1, struct o_10021280_v129 *arg2, struct o_102d9852_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -23,4 +23,4 @@ uintptr_t x86_D3DXVec2Transform(struct o_10026ef0_0 *arg1, struct o_10026f50_0 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define x86_D3DXVec2Transform(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)x86_D3DXVec2Transform((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (struct o_102d9852_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))
+#define x86_D3DXVec2Transform(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)x86_D3DXVec2Transform((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10021280_v129 *)(uintptr_t)(a1), (struct o_102d9852_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

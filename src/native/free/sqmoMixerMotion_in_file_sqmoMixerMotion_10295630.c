@@ -1,41 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10295630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10295630 */
+#define XI_TYPED
 #include "sqmoMixerMotion_in_file_sqmoMixerMotion_10295630.h"
 #include "SqConnector_forward_indirect_1028d990.h"
+
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-
-uint32_t sqmoMixerMotion_in_file_sqmoMixerMotion(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+uintptr_t sqmoMixerMotion_in_file_sqmoMixerMotion(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x2cu)) + 0x1cu)) >= 1)
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_10023290_v4 *t5;
+    struct o_10023290_v4 **t6;
+    if (((int32_t)((struct o_10295630_3 *)arg_0x4)->f_2c->f_1c) >= 1)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x2cu));
+        eax = (uintptr_t)((struct o_10295630_3 *)arg_0x4)->f_2c;
         goto L_10295661;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x2cu));
+    eax = (uintptr_t)((struct o_10295630_3 *)arg_0x4)->f_2c;
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    { xi_st32(pnx_sp0 + (-8), (uint32_t)(0x103bb674u)); t1 = sq_debug_printf(0x103b379cu, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, out_edx); }
+    {
+        l_8.f_0 = (uintptr_t)(&g_103bb674);
+        t1 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    { xi_st32(pnx_sp0 + (-12), (uint32_t)(0x103b379cu)); sq_debug_printf(0x103bb838u, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx); }
+    {
+        l_c.f_0 = (uintptr_t)(&g_103b379c);
+        sq_debug_printf(-20, (uintptr_t)(&g_103bb838), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb838));
+    }
     t4 = (*out_edx);
     *out_edx = t4;
     return 0u;
-L_10295661: ;
-    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax + 0x20u))));
-    t6 = xi_ld32(XI_PTR(unsigned char *, eax + 0x20u));
-    arg_0x4 = t5;
-    return SqConnector_forward_indirect(XI_CAST(unsigned char *, t6), in_edx, (pnx_sp0_src - 0x0u), arg_0x4);
+L_10295661:;
+    t5 = *((struct o_10295630_v15 *)eax)->f_20;
+    t6 = ((struct o_10295630_v15 *)eax)->f_20;
+    arg_0x4 = (uintptr_t)t5;
+    return (uintptr_t)(XI_AT(0) SqConnector_forward_indirect((void *)t6, in_edx, (uintptr_t)((struct o_10023290_v4 *)arg_0x4)));
 }
+
+#undef sq_debug_printf
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoMixerMotion_in_file_sqmoMixerMotion(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a2) sqmoMixerMotion_in_file_sqmoMixerMotion((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

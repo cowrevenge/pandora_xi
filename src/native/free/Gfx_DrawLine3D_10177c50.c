@@ -9,7 +9,7 @@ uintptr_t Gfx_DrawLine3D(uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_1
 #ifdef XI_STACK
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
@@ -22,7 +22,7 @@ uintptr_t Gfx_DrawLine3D(uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_1
 #else
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
-    struct o_10010020_4 l_38;
+    struct o_10005a40_v6732 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
     struct o_100013c0_t3 l_2c;

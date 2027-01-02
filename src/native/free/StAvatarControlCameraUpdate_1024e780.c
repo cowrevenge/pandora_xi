@@ -17,7 +17,7 @@
 #include "vec3_scale_to_100272e0.h"
 #include "vec4_copy_1027a720.h"
 
-void StAvatarControlCameraUpdate(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatarControlCameraUpdate(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t in_c0)
 {
     uint32_t pnx_callee_eax = 0u;
 
@@ -995,7 +995,7 @@ E_1024ee2c:
     xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-100))));
     pnx_esp = pnx_sp0_src - 0x114u;
-    (StAvatarControlCameraUpdate_do_CrossProduct(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x40c90fdbu, in_esi, in_fswx, edi, (pnx_esp - 0x14u), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x40c90fdbu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (StAvatarControlCameraUpdate_do_CrossProduct(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x40c90fdbu, in_esi, in_fswx, edi, (pnx_esp - 0x14u), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x40c90fdbu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, 0u), 0u);
 E_1024ee4e:
     t124 = xi_ld32(pnx_sp0 + (-232)) + 0x68u;
     xi_st32(pnx_sp0 + (-296), (uint32_t)(t124));

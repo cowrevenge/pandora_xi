@@ -10,9 +10,9 @@ void DmsgText_AppendNode_wrapper(struct o_102591a0_1 *self, uintptr_t in_edx, ui
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uint32_t edx;
+    uintptr_t edx;
     struct o_10259340_v13 *t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     struct o_1018a760_0 *t4;
     uintptr_t t5;
@@ -21,7 +21,7 @@ void DmsgText_AppendNode_wrapper(struct o_102591a0_1 *self, uintptr_t in_edx, ui
         *out_edx = in_edx;
         t1 = ((struct o_10259340_v13 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0x10u), &pnx_callee_eax, out_ecx, out_edx)));
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     if (t1 == 0)
     {
         edx = t2;

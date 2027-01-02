@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TargetMenu_SetString_set_member_helper_10156bf0.h"
 
-void TargetMenu_SetString_set_member_helper(struct o_1010b4a0_v234 *param_1, uintptr_t param_2, uintptr_t *out_eax)
+void TargetMenu_SetString_set_member_helper(struct o_1000be50_v51 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     param_1->f_4 = param_2;
@@ -10,4 +10,4 @@ void TargetMenu_SetString_set_member_helper(struct o_1010b4a0_v234 *param_1, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_SetString_set_member_helper(a0, a1, a2) TargetMenu_SetString_set_member_helper((struct o_1010b4a0_v234 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define TargetMenu_SetString_set_member_helper(a0, a1, a2) TargetMenu_SetString_set_member_helper((struct o_1000be50_v51 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

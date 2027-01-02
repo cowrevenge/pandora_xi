@@ -7,8 +7,11 @@ uint32_t forward_to_DmsgText_reset_member_indirect_stub(struct o_10154a80_0 *par
 {
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
-    param_1->f_0 = (struct o_n18275 *)c_103350f8;
-    return DmsgText_reset_member_indirect((struct o_10002780_0 *)param_1);
+    param_1->f_0 = (struct o_n22248 *)c_103350f8;
+    {
+        DmsgText_reset_member_indirect((uintptr_t *)param_1);
+        return 0u;
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

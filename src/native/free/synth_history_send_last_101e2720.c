@@ -5,24 +5,24 @@
 #include "SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step_a_101e26b0.h"
 #include "YkWndCombine_Send_wrapper_101e2300.h"
 
-void synth_history_send_last(struct o_101e2720_0 *self, uint32_t in_ebx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
+void synth_history_send_last(struct o_101e1b10_v8 *self, uint32_t in_ebx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-128)))
 #define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_n18489 *)(uintptr_t)(xi_my + (-120)))
+#define l_78 (*(struct o_n22439 *)(uintptr_t)(xi_my + (-120)))
 #define l_6a (*(struct o_10004f10_18 *)(uintptr_t)(xi_my + (-106)))
 #define l_56 ((uint8_t *)(uintptr_t)(xi_my + (-86)))
 #define l_40 (*(struct o_101e2720_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_6 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-6)))
 #define l_2 (*(uint16_t *)(uintptr_t)(xi_my + (-2)))
 #else
-    struct o_10010020_4 l_84;
+    struct o_10005a40_v6732 l_84;
     struct o_100013c0_t3 l_80;
     struct o_100013c0_t3 l_7c;
-    struct o_n18489 l_78;
+    struct o_n22439 l_78;
     struct o_10004f10_18 l_6a;
     uint8_t l_56[22];
     struct o_101e2720_t3 l_40;
@@ -60,7 +60,7 @@ L_101e2738:;
     ((struct o_100013c0_t3 *)&l_40.p_c)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_10)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_20)->f_0 = 0u;
-    l_40.f_0 = (struct o_10017c20_3 *)(&l_78);
+    l_40.f_0 = (struct o_100991f0_r *)(&l_78);
     ((struct o_100013c0_t3 *)&l_40.p_14)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_24)->f_0 = 0u;
     ((struct o_100013c0_t3 *)&l_40.p_36)->f_0 = 0u;
@@ -80,13 +80,13 @@ L_101e2738:;
         *out_esi = (uintptr_t)self;
         *out_eax = (uintptr_t)(&l_40);
         *out_edx = edx;
-        t3 = ((XI_AT(-136) SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((void *)(&l_40), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+        t3 = ((XI_AT(-136) SynthFavoriteToggleMenu_update_cursor_help_inner_step_shared_step((struct o_101e2700_0 *)(&l_40), 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
         t4 = (*out_edx);
         if (t3 == 0)
         {
             eax = t3;
             edx = t4;
-            ((XI_AT(-132) YkWndCombine_Send_wrapper((struct o_10017c20_3 **)(&l_40), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+            ((XI_AT(-132) YkWndCombine_Send_wrapper((struct o_100991f0_r **)(&l_40), out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
         }
     }
     *out_ebx = l_7c.f_0;
@@ -105,4 +105,4 @@ L_101e2738:;
 #undef l_84
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define synth_history_send_last(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) synth_history_send_last((struct o_101e2720_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define synth_history_send_last(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) synth_history_send_last((struct o_101e1b10_v8 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

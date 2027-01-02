@@ -1,33 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9a30 */
 #define XI_TYPED
 #include "gcLoginCliinitProc_begin_zone_100f9a30.h"
+#include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_100f9940.h"
 #include "gcLogin_set_character_name_100fa150.h"
 #include "gcMainDivisionYouProcSet_100f0510.h"
-
-/* not converted yet: gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a */
-#ifdef XI_JUDGE32
-#include "gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_100f9940.h"
-#ifdef XI_STACK
-#define gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(sp, ...) (gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a)(__VA_ARGS__)
-#endif
-/* not converted yet: gcZoneInit */
-#ifdef XI_JUDGE32
 #include "gcZoneInit_100f9eb0.h"
-#ifdef XI_STACK
-#define gcZoneInit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(gcZoneInit)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#else
-#define gcZoneInit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26) ((uintptr_t)(uint32_t)(gcZoneInit)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26)))
-#endif
-#else
-extern uintptr_t gcZoneInit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define gcZoneInit(sp, ...) (gcZoneInit)(__VA_ARGS__)
-#endif
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -45,34 +23,34 @@ uint32_t gcLoginCliinitProc_begin_zone(uint32_t pnx_entry, void *self, uintptr_t
     XI_ENTER
 #ifdef XI_STACK
 #define l_130 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-304)))
-#define l_12c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-300)))
+#define l_12c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-300)))
 #define l_128 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-288)))
-#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
-#define l_118 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-288)))
+#define l_11c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-284)))
+#define l_118 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-280)))
+#define l_114 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
 #define l_108 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-260)))
+#define l_104 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-256)))
-#define l_fe (*(struct o_100c2d00_1 *)(uintptr_t)(xi_my + (-254)))
+#define l_fe (*(struct o_10005a40_v6162 *)(uintptr_t)(xi_my + (-254)))
 #else
     struct o_100013c0_t3 l_130;
-    struct o_10010020_4 l_12c;
+    struct o_10005a40_v6732 l_12c;
     struct o_100013c0_t3 l_128;
-    struct o_10010020_4 l_124;
-    struct o_10010020_4 l_120;
-    struct o_10010020_4 l_11c;
-    struct o_10010020_4 l_118;
-    struct o_10010020_4 l_114;
-    struct o_10010020_4 l_110;
-    struct o_10010020_4 l_10c;
+    struct o_10005a40_v6732 l_124;
+    struct o_10005a40_v6732 l_120;
+    struct o_10005a40_v6732 l_11c;
+    struct o_10005a40_v6732 l_118;
+    struct o_10005a40_v6732 l_114;
+    struct o_10005a40_v6732 l_110;
+    struct o_10005a40_v6732 l_10c;
     struct o_100013c0_t3 l_108;
-    struct o_10010020_4 l_104;
+    struct o_10005a40_v6732 l_104;
     struct x_YmMcb l_100;
-    struct o_100c2d00_1 l_fe;
+    struct o_10005a40_v6162 l_fe;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -213,7 +191,7 @@ E_100f9a5b:;
 E_100f9a65:;
     l_11c.f_0 = arg9;
     *out_eax = eax;
-    t9 = gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(-288, (uintptr_t)((void *)(*out_ecx)), arg9, in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    t9 = (XI_AT(-288) gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(((void *)(*out_ecx)), arg9, in_df, (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     eax = t9;
 E_100f9a72:;
     if (((uint8_t)eax) == 0u)
@@ -221,9 +199,9 @@ E_100f9a72:;
         goto L_100f9ad1;
     }
 E_100f9a79:;
-    if (g_104e0af0->f_15c != 0u)
+    if (((struct o_100f9cc0_t3 *)g_104e0af0)->f_15c != 0u)
     {
-        eax = g_104e0af0->f_15c;
+        eax = ((struct o_100f9cc0_t3 *)g_104e0af0)->f_15c;
     }
     else
     {
@@ -245,7 +223,7 @@ E_100f9a90:;
     *out_ecx = arg1;
     {
         pnx_callee_eax = (*out_eax);
-        t10 = gcZoneInit(-308, 0x0u, arg3, eax, arg4, arg5, arg8, arg9, arg10, 0u, arg1, arg2, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_esi), reg_ebp, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t10 = (XI_AT(-308) gcZoneInit(0u, arg3, eax, arg4, arg5, arg8, arg9, arg10, 0u, arg1, arg2, in_df, reg_ebp, reg_ebx, (uint32_t)(*out_edi), (*out_esi), reg_ebp, (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t11 = (*out_ecx);
     eax = t10;
@@ -262,13 +240,13 @@ E_100f9ad1:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f9adc:;
 E_100f9adc:;
-    if (g_104e0af0->f_140 != 0u)
+    if (((struct o_100f9cc0_t3 *)g_104e0af0)->f_140 != 0u)
     {
-        eax = (uintptr_t)(&g_104e0af0->f_140);
-        edx = (uintptr_t)g_104e0af0;
+        eax = g_104e0af0 + 0x140u;
+        edx = g_104e0af0;
     E_100f9af2:;
         l_10c.f_0 = eax;
-        t12 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_0;
+        t12 = ((struct o_100f9940_v16 *)g_104dfd94)->f_0;
         l_110.f_0 = t12;
         {
             l_108.f_0 = l_108.f_0;
@@ -277,7 +255,7 @@ E_100f9adc:;
     E_100f9b00:;
     }
 E_100f9b03:;
-    t13 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_0;
+    t13 = ((struct o_100f9940_v16 *)g_104dfd94)->f_0;
     t14 = l_104.f_0;
     t15 = l_108.f_0;
     g_104dfd98 = t13;
@@ -286,8 +264,6 @@ E_100f9b03:;
     return ((uint32_t)t13 & 0xffffff00u) | 1u;
 }
 
-#undef gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a
-#undef gcZoneInit
 #undef fn_10312031
 #undef l_100
 #undef l_104

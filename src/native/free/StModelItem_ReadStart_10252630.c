@@ -156,7 +156,7 @@ E_10252650:;
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = g_10662dcc;
-    t2 = (XI_AT(-76) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t1, arg2, arg2, 0u, 0u, arg1, (uintptr_t)c_10252860, (uintptr_t)c_10252710));
+    t2 = (XI_AT(-76) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t1, arg2, arg2, 0u, 0u, arg1, (uintptr_t)c_10252860, (uintptr_t)c_10252710));
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
     if (((int32_t)t2) >= 0)
@@ -180,7 +180,7 @@ E_1025268e:;
     *out_eax = eax;
     *out_edx = edx;
     t6 = g_10662dcc;
-    t7 = (XI_AT(-76) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t6, (uint32_t)arg2 + 1u, (uint32_t)arg2 + 1u, 0u, 0u, arg1, (uintptr_t)c_102528a0, (uintptr_t)c_102527b0));
+    t7 = (XI_AT(-76) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t6, (uint32_t)arg2 + 1u, (uint32_t)arg2 + 1u, 0u, 0u, arg1, (uintptr_t)c_102528a0, (uintptr_t)c_102527b0));
     t8 = (uintptr_t)((void *)(*out_ecx));
     t9 = (*out_edx);
     if (((int32_t)t7) >= 0)

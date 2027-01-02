@@ -60,7 +60,7 @@ E_10259eaa:;
     {
         eax = (uintptr_t)t1;
     E_10259eb4:;
-        XI_CALL_AT(-4, (uintptr_t)((struct o_100108b0_v278 *)ecx)->f_0->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100108b0_v278 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100013c0_t3 **)ecx))->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_t3 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
     }
 E_10259eba:;
     if (self->f_4 != 0)

@@ -27,7 +27,7 @@ uintptr_t gcPMsgDebug_inner_step_a(struct o_10067330_0 *self, uintptr_t old_esi,
     edx = t2;
     *out_esi = old_esi;
     *out_edx = edx;
-    return ((XI_AT(0) gcPMsgDebug_inner_step_a_shared_step((struct o_100641b0_0 *)(&self->a_0[1]), edx, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
+    return ((XI_AT(0) gcPMsgDebug_inner_step_a_shared_step((struct o_100641b0_0 *)(&self->a_4[0]), edx, &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

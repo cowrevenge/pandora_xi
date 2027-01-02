@@ -3,7 +3,7 @@
 #include "XiDoorActor_SetDoorMatrix_shared_step_10171130.h"
 #include "VCalibrate2_es_anmo_inner_step_b_shared_step_10171440.h"
 
-void XiDoorActor_SetDoorMatrix_shared_step(struct o_10171130_0 *self, uintptr_t arg1, struct o_1016fb80_0 *arg2, uintptr_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void XiDoorActor_SetDoorMatrix_shared_step(struct o_10171130_0 *self, uintptr_t arg1, struct o_10171130_2 *arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t cf;
     double d17;
@@ -112,7 +112,7 @@ void XiDoorActor_SetDoorMatrix_shared_step(struct o_10171130_0 *self, uintptr_t 
         t1->f_78 = t15;
         t16 = arg2->f_3c;
         t1->f_7c = t16;
-        if (arg3 != 0)
+        if (arg3 != 0u)
         {
             edi = t1;
             if (edi->f_18 != 0)
@@ -175,12 +175,12 @@ void XiDoorActor_SetDoorMatrix_shared_step(struct o_10171130_0 *self, uintptr_t 
                 t53 = *(uint32_t *)&ebx->f_58;
                 t54 = *(uint32_t *)&ebx->f_54;
                 t55 = *(uint32_t *)&ebx->f_4c;
-                VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_1001e6d0_1 *)(&edi->p_13c), (struct o_10028170_0 *)arg2, xi_as_f32(t55), xi_as_f32(t54), xi_as_f32(t53), pnx_st, pnx_top, pnx_fcw);
+                VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_10003890_v392 *)(&edi->p_13c), (struct o_10171440_1 *)arg2, xi_as_f32(t55), xi_as_f32(t54), xi_as_f32(t53), pnx_st, pnx_top, pnx_fcw);
                 d56 = xi_fpop(pnx_st, pnx_top);
                 t57 = *(uint32_t *)&ebx->f_58;
                 t58 = *(uint32_t *)&ebx->f_54;
                 t59 = *(uint32_t *)&ebx->f_48;
-                VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_1001e6d0_1 *)(&edi->p_148), (struct o_10028170_0 *)arg2, xi_as_f32(t59), xi_as_f32(t58), xi_as_f32(t57), pnx_st, pnx_top, pnx_fcw);
+                VCalibrate2_es_anmo_inner_step_b_shared_step((struct o_10003890_v392 *)(&edi->p_148), (struct o_10171440_1 *)arg2, xi_as_f32(t59), xi_as_f32(t58), xi_as_f32(t57), pnx_st, pnx_top, pnx_fcw);
                 d60 = xi_fpop(pnx_st, pnx_top);
             }
         }
@@ -189,4 +189,4 @@ void XiDoorActor_SetDoorMatrix_shared_step(struct o_10171130_0 *self, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDoorActor_SetDoorMatrix_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) XiDoorActor_SetDoorMatrix_shared_step((struct o_10171130_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1016fb80_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7))
+#define XiDoorActor_SetDoorMatrix_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) XiDoorActor_SetDoorMatrix_shared_step((struct o_10171130_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10171130_2 *)(uintptr_t)(a2), (a3), (a5), (a6), (a7))

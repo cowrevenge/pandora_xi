@@ -11,16 +11,15 @@ uintptr_t CBaseOutputPin_Inactive(uint32_t pnx_entry, struct o_10263260_1 *self,
     switch (pnx_entry)
     {
         case 1:
-            ecx = (uintptr_t)((struct x_YmMusicLoadTask *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10029cd0_v30 *)(*out_ecx));
             goto E_1026326e;
         case 2:
-            ecx = (uintptr_t)((struct x_YmMusicLoadTask *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10029cd0_v30 *)(*out_ecx));
             goto E_10263274;
         default:
             break;
     }
-E_10263260:;
-    self->f_24 = (uint8_t)0u;
+    self->a_0[1].f_4_1 = (uint8_t)0u;
     if (self->f_98 != 0)
     {
         ecx = (uintptr_t)self->f_98;
@@ -30,11 +29,10 @@ E_1026326e:;
     return 0x8004020au;
 L_10263274:;
 E_10263274:;
-    *out_eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
-    t1 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)((struct x_YmMusicLoadTask *)ecx));
+    *out_eax = (uintptr_t)((struct o_10029cd0_v30 *)ecx)->f_0;
+    t1 = ((struct o_10029cd0_v30 *)ecx)->f_0;
+    t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10029cd0_v30 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)((struct o_10029cd0_v30 *)ecx));
     return t2;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

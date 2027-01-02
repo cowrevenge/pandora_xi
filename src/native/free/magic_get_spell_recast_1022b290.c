@@ -2,15 +2,9 @@
 #define XI_TYPED
 #include "magic_get_spell_recast_1022b290.h"
 #include "KaMenuMagicCancelCallBack_1022b3b0.h"
+#include "NetCellFont_FindTimerKind10_100fcd70.h"
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 
-/* not converted yet: NetCellFont_FindTimerKind10 */
-#ifdef XI_JUDGE32
-#include "NetCellFont_FindTimerKind10_100fcd70.h"
-#define NetCellFont_FindTimerKind10(a0) (NetCellFont_FindTimerKind10)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void NetCellFont_FindTimerKind10(uintptr_t *);
-#endif
 uint32_t magic_get_spell_recast(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -76,8 +70,6 @@ L_1022b2df:;
 L_1022b2e9:;
     return eax;
 }
-
-#undef NetCellFont_FindTimerKind10
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define magic_get_spell_recast(a0, a1, a2, a3, a4) magic_get_spell_recast((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

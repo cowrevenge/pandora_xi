@@ -1,25 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002d680.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002d680 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CYyOs2VtxBuffer_ctor_alt_1002d680.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "YmResource_YmResource_add_root_ref_10071f50.h"
 
-uint32_t CYyOs2VtxBuffer_ctor_alt(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CYyOs2VtxBuffer_ctor_alt(struct o_1002d680_0 *self, struct o_100013c0_t3 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = in_eax;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
-    CMoTask_Constructor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), in_eax, in_edx, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx);
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    (XI_AT(-12) CMoTask_Constructor((struct o_10074740_0 *)self, in_eax, in_edx, &pnx_callee_eax, out_edx));
     t1 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self)), (uint32_t)(0x1032a7b0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x38u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), (uint32_t)(arg1));
-    if (arg1 == 0u)
+    self->f_0 = (uintptr_t)c_1032a7b0;
+    self->f_38 = 0u;
+    self->f_34 = (struct o_1002d310_v4 *)arg1;
+    if (arg1 == 0)
     {
         edx = t1;
         ecx = 0u;
@@ -27,26 +28,32 @@ uint32_t CYyOs2VtxBuffer_ctor_alt(unsigned char *self, uint32_t arg1, uint32_t i
     else
     {
         edx = t1;
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg1));
+        ecx = arg1->f_0;
     }
-    { reg_ecx = ecx; YmResource_YmResource_add_root_ref(reg_eax, &reg_ecx, out_edx); }
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x60u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x40u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x44u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x48u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x4cu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x54u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x58u), (uint32_t)(0u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu)) + 0xcu));
-    pnx_gcall_at((pnx_sp0_src - 0x8u), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu)) + 0xcu)))) + 0x12cu)), 0x12u, 0u, (uint32_t)(uintptr_t)(self) + 0x64u, 0u, 5u, t2, 0x10351628u, 0u, (uint32_t)(uintptr_t)(self) + 0x64u, 0u);
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x68u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x69u), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6au), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x6eu), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x72u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x76u), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x7au), (uint32_t)(0u));
-    return (uint32_t)(uintptr_t)(self);
+    {
+        reg_ecx = ecx;
+        YmResource_YmResource_add_root_ref(reg_eax, &reg_ecx, out_edx);
+    }
+    self->f_5c = 0;
+    self->f_60 = 0u;
+    self->f_40 = 0;
+    self->f_44 = 0u;
+    self->f_48 = 0u;
+    self->f_4c = 0;
+    self->f_50 = 0u;
+    self->f_54 = 0u;
+    self->f_58 = 0u;
+    t2 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)((struct o_10002040_t3 *)g_1045666c)->f_c)->f_0)->f_12c, 0x12u, (uintptr_t)0u, (uintptr_t)(&self->f_64), (uintptr_t)0u, 5u, (uintptr_t)t2, (uintptr_t)(&g_10351628), (uintptr_t)0u, (uintptr_t)(&self->f_64), (uintptr_t)0u);
+    self->f_68_1 = (uint8_t)0u;
+    self->f_69_1 = (uint8_t)0u;
+    *(uint32_t *)((unsigned char *)self + XI_BY(0x6a, 0xd2)) = 0u;
+    *(struct o_1002d340_v185 **)((unsigned char *)self + XI_BY(0x6e, 0xda)) = 0;
+    *(uint32_t *)((unsigned char *)self + XI_BY(0x72, 0xe2)) = 0u;
+    *(uint32_t *)((unsigned char *)self + XI_BY(0x76, 0xea)) = 0u;
+    *(struct o_1002ce20_v991 **)((unsigned char *)self + XI_BY(0x7a, 0xf2)) = 0;
+    return (uintptr_t)self;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyOs2VtxBuffer_ctor_alt(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) CYyOs2VtxBuffer_ctor_alt((struct o_1002d680_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

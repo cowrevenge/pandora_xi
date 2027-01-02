@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b4360 */
 #define XI_TYPED
 #include "FsTextInput_fn_101b4360_101b4360.h"
-
-/* not converted yet: FsTextInput_FsTextInput_changeMode */
-#ifdef XI_JUDGE32
 #include "FsTextInput_FsTextInput_changeMode_101b5850.h"
-#ifdef XI_STACK
-#define FsTextInput_FsTextInput_changeMode(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25) ((uintptr_t)(uint32_t)(FsTextInput_FsTextInput_changeMode)((a0), (struct FsTextInput *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25)))
-#else
-#define FsTextInput_FsTextInput_changeMode(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25) ((uintptr_t)(uint32_t)(FsTextInput_FsTextInput_changeMode)((a0), (struct FsTextInput *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25)))
-#endif
-#else
-extern uintptr_t FsTextInput_FsTextInput_changeMode(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsTextInput_FsTextInput_changeMode(sp, ...) (FsTextInput_FsTextInput_changeMode)(__VA_ARGS__)
-#endif
+
 uintptr_t FsTextInput_fn_101b4360(uint32_t pnx_entry, struct o_101b4360_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, struct o_101b4360_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -45,7 +34,7 @@ uintptr_t FsTextInput_fn_101b4360(uint32_t pnx_entry, struct o_101b4360_1 *self,
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_100611e0_v23 *t12;
+    struct o_10057fb0_v25993 *t12;
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
@@ -409,7 +398,7 @@ uintptr_t FsTextInput_fn_101b4360(uint32_t pnx_entry, struct o_101b4360_1 *self,
             goto L_101b43d2;
         }
     E_101b4387:;
-        t1 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+        t1 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
         *out_eax = eax;
         *out_ecx = g_103d3c64;
         *out_edx = t1;
@@ -454,7 +443,7 @@ uintptr_t FsTextInput_fn_101b4360(uint32_t pnx_entry, struct o_101b4360_1 *self,
             }
         }
     E_101b43c4:;
-        t11 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+        t11 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
         eax = g_103d3c64;
         ecx = t11;
         loc_10 = edi;
@@ -468,7 +457,7 @@ E_101b4419:;
     *out_edx = arg4;
     {
         pnx_callee_eax = arg3;
-        t24 = ((uint32_t)FsTextInput_FsTextInput_changeMode(-48, 0x0u, (uintptr_t)self, arg4, arg5, arg6, arg7, arg8, arg1, arg2, arg3, reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t24 = (XI_AT(-48) FsTextInput_FsTextInput_changeMode(0u, (struct o_101b5850_1 *)self, arg4, arg5, arg6, arg7, arg8, arg1, arg2, arg3, reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_edx), (*out_esi), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (struct o_101b5850_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t25 = (*out_edx);
     eax = t24;
@@ -499,7 +488,7 @@ E_101b43d9:;
     t13 = (*out_edx);
     edx = t13;
 E_101b43e0:;
-    t14 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+    t14 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
     *out_eax = g_103d3c64;
     *out_ecx = t14;
     *out_edx = edx;
@@ -533,7 +522,7 @@ E_101b43f6:;
         self->f_f121 = (uint8_t)1u;
     }
 E_101b4409:;
-    t23 = ((struct o_10016320_v26 *)g_103d3c64)->f_18;
+    t23 = ((struct o_10016300_v3 *)g_103d3c64)->f_18;
     eax = t23;
     edx = g_103d3c64;
     loc_10 = edi;
@@ -542,7 +531,6 @@ E_101b4409:;
     return 0u;
 }
 
-#undef FsTextInput_FsTextInput_changeMode
 #undef l_10
 #undef l_14
 #undef l_4

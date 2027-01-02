@@ -51,8 +51,8 @@ uintptr_t YkWndTrack_YkWndTrack_free_lists(struct o_101fb330_0 *self, uintptr_t 
     else
     {
         eax = g_10663888;
-        ((struct o_1007d2c0_v32 *)eax)->f_94 = 0u;
-        ((struct o_1007d2c0_v32 *)eax)->f_7a = (uint16_t)0u;
+        ((struct o_1007d2c0_v32 *)eax)->a_0[1].f_0_4 = 0u;
+        ((struct o_1007d2c0_v32 *)eax)->a_0[0].f_7a_2 = (uint16_t)0u;
     }
     return eax;
 }

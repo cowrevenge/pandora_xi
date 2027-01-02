@@ -57,7 +57,7 @@ L_10115739:;
     {
         l_c.f_0 = t2;
         pnx_callee_eax = (*out_eax);
-        t3 = (nt_do_perror_fragment(-20, 0x0u, (uintptr_t)(&param_1->p_2f0d4), reg_ebp, (uint32_t)(*out_edx), reg_esi, reg_esi, t1, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf, (uintptr_t)(&param_1->p_2f0d4), 0u, t1), pnx_callee_eax);
+        t3 = (nt_do_perror_fragment(-20, 0x0u, (uintptr_t)(&param_1->p_2f0d4), reg_ebp, (*out_edx), reg_esi, reg_esi, t1, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf, (uintptr_t)(&param_1->p_2f0d4), 0u, t1), pnx_callee_eax);
     }
     t4 = (uint32_t)(*out_edx);
     eax = t3;

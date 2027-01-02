@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtSubSlot_FDtSubSlot_set_range_10110a70.h"
 
-uintptr_t FDtSubSlot_FDtSubSlot_set_range(struct o_10110a70_0 *param_1, struct o_1010b4a0_v234 *param_2, struct o_10110a70_2 *param_3)
+uintptr_t FDtSubSlot_FDtSubSlot_set_range(struct o_10110a70_0 *param_1, struct o_1000be50_v51 *param_2, struct o_10110a70_2 *param_3)
 {
     uint32_t t1;
     uintptr_t t2;
@@ -32,4 +32,4 @@ L_10110aa0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtSubSlot_FDtSubSlot_set_range(a0, a1, a2) ((uint32_t)(uintptr_t)FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)(uintptr_t)(a0), (struct o_1010b4a0_v234 *)(uintptr_t)(a1), (struct o_10110a70_2 *)(uintptr_t)(a2)))
+#define FDtSubSlot_FDtSubSlot_set_range(a0, a1, a2) ((uint32_t)(uintptr_t)FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)(uintptr_t)(a0), (struct o_1000be50_v51 *)(uintptr_t)(a1), (struct o_10110a70_2 *)(uintptr_t)(a2)))

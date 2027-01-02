@@ -7,12 +7,12 @@ uintptr_t StDancer_GetClosestJob(struct o_101d9640_0 *self)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -25,10 +25,10 @@ uintptr_t StDancer_GetClosestJob(struct o_101d9640_0 *self)
         goto L_102519b8;
     }
     l_8.f_0 = (uintptr_t)(&l_4);
-    l_c.f_0 = (uintptr_t)(&g_10669158);
+    l_c.f_0 = (uintptr_t)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0));
     {
         pnx_callee_eax = reg_eax;
-        t1 = (StAvatarGetClosestMonolith((struct o_10250c20_0 *)(&g_10669158), (struct o_10004ed0_0 *)(&l_4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t1 = (StAvatarGetClosestMonolith((struct o_10250c20_0 *)(((struct o_10669158 *)&g_10668c78.a_0[0].p_4e0)), (struct o_10004ed0_0 *)(&l_4), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     if (t1 != 0u)
     {

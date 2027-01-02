@@ -8,7 +8,7 @@ uint32_t CTkMenuMng_SetMenuPhase(struct o_1015ec20_0 *self, uint32_t arg1, uint3
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t t1;
-    CTkMenuMng_fn_10126510((struct o_1000be50_v51 *)self, &pnx_callee_eax);
+    CTkMenuMng_fn_10126510((struct o_1000d400_0 *)self, &pnx_callee_eax);
     t1 = (uint32_t)pnx_callee_eax;
     if (((uint8_t)arg2) != 0u)
     {

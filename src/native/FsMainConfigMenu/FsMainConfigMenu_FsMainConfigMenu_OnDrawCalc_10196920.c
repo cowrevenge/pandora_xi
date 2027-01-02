@@ -94,13 +94,13 @@ E_10196920:;
         goto L_10196971;
     }
 E_1019692c:;
-    if (self->a_0[0].f_8 == 0)
+    if (self->a_0[0].f_8_4 == 0)
     {
-        eax = self->a_0[0].f_8;
+        eax = self->a_0[0].f_8_4;
         edx = in_edx;
         goto L_10196971;
     }
-    eax = self->a_0[0].f_8;
+    eax = self->a_0[0].f_8_4;
 E_10196933:;
     *out_eax = eax;
     t1 = FsMainConfigMenu_OnDrawCalc_shared_step();
@@ -108,12 +108,12 @@ E_10196933:;
     if (((uint8_t)t1) == 0u)
     {
         eax = t1;
-        ecx = self->a_0[0].f_8;
+        ecx = self->a_0[0].f_8_4;
         edx = t2;
         goto L_1019695b;
     }
     eax = t1;
-    ecx = self->a_0[0].f_8;
+    ecx = self->a_0[0].f_8_4;
     edx = t2;
 E_10196941:;
     *out_eax = (uint32_t)eax;
@@ -131,7 +131,7 @@ E_10196941:;
 E_1019694b:;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 0xdu, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t5 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 0xdu, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
@@ -154,7 +154,7 @@ E_1019695b:;
     E_10196965:;
         *out_eax = eax;
         *out_edx = edx;
-        t9 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 0xbu, 0xdu, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t9 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 0xbu, 0xdu, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;

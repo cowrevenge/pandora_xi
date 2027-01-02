@@ -3,32 +3,32 @@
 #include "gcPolChrIndexGet_100efdf0.h"
 #include "sqPlayOnlineGetCharacterInfo_1030ffe1.h"
 
-uintptr_t gcPolChrIndexGet(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t gcPolChrIndexGet(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(uint8_t *)(uintptr_t)(xi_my + (-104)))
 #define l_66 (*(uint16_t *)(uintptr_t)(xi_my + (-102)))
 #define l_64 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
+#define l_60 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-96)))
 #define l_5c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-92)))
 #else
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    struct o_10010020_4 l_78;
-    struct o_10010020_4 l_74;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6732 l_78;
+    struct o_10005a40_v6732 l_74;
     struct o_100013c0_t3 l_70;
-    struct o_10010020_4 l_6c;
+    struct o_10005a40_v6732 l_6c;
     uint8_t l_68;
     uint16_t l_66;
     struct o_100013c0_t3 l_64;
-    uintptr_t l_60;
+    struct o_10005a40_v6146 l_60;
     struct o_100013c0_t3 l_5c;
 #endif
     uintptr_t eax;
@@ -142,13 +142,13 @@ E_100efe2c:;
         goto L_100efe6f;
     }
 E_100efe34:;
-    if (l_60 != arg1)
+    if (l_60.f_0 != arg1)
     {
         eax = 0u;
-        edx = l_60;
+        edx = l_60.f_0;
         goto L_100efe6f;
     }
-    edx = l_60;
+    edx = l_60.f_0;
 E_100efe3e:;
     if (l_5c.f_0 != 0u)
     {
@@ -213,4 +213,4 @@ E_100efe91:;
 #undef l_80
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPolChrIndexGet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a10) gcPolChrIndexGet(((a0) == 0x100efe13u ? 1u : (a0) == 0x100efe25u ? 2u : (a0) == 0x100efe2cu ? 3u : (a0) == 0x100efe34u ? 4u : (a0) == 0x100efe3eu ? 5u : (a0) == 0x100efe46u ? 6u : (a0) == 0x100efe6fu ? 7u : (a0) == 0x100efe75u ? 8u : (a0) == 0x100efe7au ? 9u : (a0) == 0x100efe91u ? 10u : 0u), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))
+#define gcPolChrIndexGet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a10) gcPolChrIndexGet(((a0) == 0x100efe13u ? 1u : (a0) == 0x100efe25u ? 2u : (a0) == 0x100efe2cu ? 3u : (a0) == 0x100efe34u ? 4u : (a0) == 0x100efe3eu ? 5u : (a0) == 0x100efe46u ? 6u : (a0) == 0x100efe6fu ? 7u : (a0) == 0x100efe75u ? 8u : (a0) == 0x100efe7au ? 9u : (a0) == 0x100efe91u ? 10u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

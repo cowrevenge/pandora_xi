@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x067_pet_sync_inner_step_a_100f98a0.h"
 
-void recv_0x067_pet_sync_inner_step_a(struct o_100f98a0_0 *target, uintptr_t value)
+void recv_0x067_pet_sync_inner_step_a(struct o_100f9880_v2 *target, uintptr_t value)
 {
     if (target != 0)
     {
@@ -11,4 +11,4 @@ void recv_0x067_pet_sync_inner_step_a(struct o_100f98a0_0 *target, uintptr_t val
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x067_pet_sync_inner_step_a(a0, a1) recv_0x067_pet_sync_inner_step_a((struct o_100f98a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define recv_0x067_pet_sync_inner_step_a(a0, a1) recv_0x067_pet_sync_inner_step_a((struct o_100f9880_v2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

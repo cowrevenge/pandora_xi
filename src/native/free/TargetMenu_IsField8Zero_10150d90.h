@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t TargetMenu_IsField8Zero(struct o_10038e10_v580 *self);
+uint32_t TargetMenu_IsField8Zero(struct o_10004a80_1 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenu_IsField8Zero(a0) TargetMenu_IsField8Zero((struct o_10038e10_v580 *)(uintptr_t)(a0))
+#define TargetMenu_IsField8Zero(a0) TargetMenu_IsField8Zero((struct o_10004a80_1 *)(uintptr_t)(a0))
 #endif

@@ -13,7 +13,7 @@ uint32_t CKaTarget_bit_math_small(struct o_10159640_0 *self)
     eax = self->f_8;
     return (uint32_t)eax & 0xffffff00u;
 L_1015964a:;
-    return (((struct o_10062900_v170 *)eax)->f_78 & 0xff000000u) | ((((struct o_10062900_v170 *)eax)->f_78 & 0xff000000u) == 0x1000000u);
+    return (((struct o_10062900_v174 *)eax)->f_78 & 0xff000000u) | ((((struct o_10062900_v174 *)eax)->f_78 & 0xff000000u) == 0x1000000u);
     return (uint32_t)eax;
 }
 

@@ -3,43 +3,21 @@
 #include "YkWndClinkItem_OpenClinkItem_101e4470.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
 #include "YkWndClinkItem_OnCalc_101e35f0.h"
 #include "YkWndList_SetLine_101f6700.h"
 #include "get_font_by_index_101c8c30.h"
-
-/* not converted yet: YkWndClinkItem_CloseClinkItem */
-#ifdef XI_JUDGE32
-#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
-#ifdef XI_STACK
-#define YkWndClinkItem_CloseClinkItem(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndClinkItem_CloseClinkItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define YkWndClinkItem_CloseClinkItem(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndClinkItem_CloseClinkItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t YkWndClinkItem_CloseClinkItem(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YkWndClinkItem_CloseClinkItem(sp, ...) (YkWndClinkItem_CloseClinkItem)(__VA_ARGS__)
-#endif
-/* not converted yet: menu_link6_open */
-#ifdef XI_JUDGE32
 #include "menu_link6_open_101e5b50.h"
-#ifdef XI_STACK
-#define menu_link6_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (menu_link6_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define menu_link6_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (menu_link6_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void menu_link6_open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define menu_link6_open(sp, ...) (menu_link6_open)(__VA_ARGS__)
-#endif
+
 void YkWndClinkItem_OpenClinkItem(uintptr_t self, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -70,18 +48,18 @@ void YkWndClinkItem_OpenClinkItem(uintptr_t self, uintptr_t in_cf, uintptr_t in_
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t3;
-    struct o_10095900_v517 **t4;
+    struct o_10083430_v363 **t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    t1 = YkWndClinkItem_CloseClinkItem(-12, self, (*out_edx), (*out_esi), out_edx, &pnx_callee_esi);
+    t1 = (XI_AT(-12) YkWndClinkItem_CloseClinkItem((struct o_101e4570_0 *)self, (*out_edx), (*out_esi), out_edx, &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_10095900_v517 **)pnx_callee_eax));
+    t4 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_10083430_v363 **)pnx_callee_eax));
     t5 = (*out_edx);
     t6 = (*t4)->f_12c;
     ((struct o_101e4470_0 *)self)->f_5c = t6;
@@ -184,7 +162,7 @@ void YkWndClinkItem_OpenClinkItem(uintptr_t self, uintptr_t in_cf, uintptr_t in_
         t22 = arg_0xc;
         *out_eax = eax;
         *out_edx = t22;
-        t23 = (menu_link6_open(-20, (uintptr_t)((struct o_101e4470_v88 *)ecx), edi, t22, reg_ebx, reg_edi, (*out_esi), in_zf, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t23 = ((XI_AT(-20) menu_link6_open((struct o_101df440_0 *)((struct o_101e42b0_v9 *)ecx), edi, t22, reg_ebx, reg_edi, (*out_esi), in_zf, &pnx_callee_eax, out_edx)), pnx_callee_eax);
         t24 = (*out_edx);
         eax = t23;
         edx = t24;
@@ -202,8 +180,6 @@ void YkWndClinkItem_OpenClinkItem(uintptr_t self, uintptr_t in_cf, uintptr_t in_
     return;
 }
 
-#undef YkWndClinkItem_CloseClinkItem
-#undef menu_link6_open
 #undef l_4
 #undef l_8
 

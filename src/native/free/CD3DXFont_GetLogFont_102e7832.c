@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXFont_GetLogFont_102e7832.h"
 
-uint32_t CD3DXFont_GetLogFont(uint32_t arg1, struct o_10001e70_v187 *arg2, uint32_t in_df)
+uint32_t CD3DXFont_GetLogFont(uint32_t arg1, struct o_10001520_v178 *arg2, uint32_t in_df)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -31,4 +31,4 @@ uint32_t CD3DXFont_GetLogFont(uint32_t arg1, struct o_10001e70_v187 *arg2, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFont_GetLogFont(a0, a1, a2) CD3DXFont_GetLogFont((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (a2))
+#define CD3DXFont_GetLogFont(a0, a1, a2) CD3DXFont_GetLogFont((a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2))

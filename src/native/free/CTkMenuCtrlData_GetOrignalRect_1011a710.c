@@ -7,9 +7,9 @@ uintptr_t CTkMenuCtrlData_GetOrignalRect(struct o_1011a710_0 *self, uintptr_t de
     uint32_t v1;
     uint32_t v2;
     v1 = self->f_42;
-    ((struct o_1000da80_t3 *)dest)->f_0 = v1;
+    ((struct o_100033c0_v18 *)dest)->f_0 = v1;
     v2 = self->f_46;
-    ((struct o_1000da80_t3 *)dest)->f_4 = v2;
+    ((struct o_100033c0_v18 *)dest)->f_4 = v2;
     return ((uint32_t)dest & 0xFFFFFF00u) | 0x00000001u;
     return 0u;
 }

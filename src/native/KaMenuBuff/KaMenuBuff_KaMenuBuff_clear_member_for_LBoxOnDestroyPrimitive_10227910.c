@@ -4,7 +4,7 @@
 
 void KaMenuBuff_KaMenuBuff_clear_member_for_LBoxOnDestroyPrimitive(struct o_10227910_0 *param_1)
 {
-    param_1->f_64 = (uint8_t)0;
+    param_1->f_64_1 = (uint8_t)0;
     return;
 }
 

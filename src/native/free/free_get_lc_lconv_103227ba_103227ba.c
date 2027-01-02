@@ -58,19 +58,19 @@ uint32_t free_get_lc_lconv_103227ba(void *self, struct o_103227ba_1 *arg1, uintp
     if (arg1 != 0)
     {
         edi = g_109b2a0c;
-        t1 = XI_CALL_AT(0, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->p_c), (uintptr_t)self, (uintptr_t)in_edx, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x15u, (uintptr_t)(&arg1->p_c));
+        t1 = XI_CALL_AT(0, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->a_0[3]), (uintptr_t)self, (uintptr_t)in_edx, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x15u, (uintptr_t)(&arg1->a_0[3]));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         *out_ebx = t1;
-        t4 = XI_CALL_AT(-12, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->p_10), (uintptr_t)t2, (uintptr_t)t3, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x14u, (uintptr_t)(&arg1->p_10));
+        t4 = XI_CALL_AT(-12, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->a_0[4]), (uintptr_t)t2, (uintptr_t)t3, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x14u, (uintptr_t)(&arg1->a_0[4]));
         t5 = (uint32_t)(*out_ecx);
         t6 = (uint32_t)(*out_edx);
         *out_ebx = (uint32_t)t1 | (uint32_t)t4;
-        t7 = XI_CALL_AT(-28, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->p_14), (uintptr_t)t5, (uintptr_t)t6, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x16u, (uintptr_t)(&arg1->p_14));
+        t7 = XI_CALL_AT(-28, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->a_0[5]), (uintptr_t)t5, (uintptr_t)t6, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x16u, (uintptr_t)(&arg1->a_0[5]));
         t8 = (uint32_t)(*out_ecx);
         t9 = (uint32_t)(*out_edx);
         *out_ebx = ((uint32_t)t1 | (uint32_t)t4) | (uint32_t)t7;
-        t10 = XI_CALL_AT(-44, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->p_18), (uintptr_t)t8, (uintptr_t)t9, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x17u, (uintptr_t)(&arg1->p_18));
+        t10 = XI_CALL_AT(-44, (uintptr_t)c_10325a60, 0x7u, (uintptr_t)(&arg1->a_0[6]), (uintptr_t)t8, (uintptr_t)t9, 4u, (uintptr_t)1u, (uintptr_t)edi, (uintptr_t)0x17u, (uintptr_t)(&arg1->a_0[6]));
         t11 = (uint32_t)(*out_ecx);
         t12 = (uint32_t)(*out_edx);
         *out_ebx = (((uint32_t)t1 | (uint32_t)t4) | (uint32_t)t7) | (uint32_t)t10;
@@ -79,7 +79,7 @@ uint32_t free_get_lc_lconv_103227ba(void *self, struct o_103227ba_1 *arg1, uintp
         t15 = (uint32_t)(*out_edx);
         t16 = arg1->f_1c;
         *out_ecx = t14;
-        (fix_grouping(0u, (struct o_10064440_0 *)t16, t13, (struct o_10004f10_18 *)(*out_ecx), t15, t13, t15, &pnx_callee_esi), 0u);
+        (fix_grouping(0u, (struct o_10067de0_1 *)t16, t13, (struct o_10004f10_18 *)(*out_ecx), t15, t13, t15, &pnx_callee_esi), 0u);
         t17 = (*out_ecx);
         t18 = (uint32_t)(*out_edx);
         *out_ebx = ((((uint32_t)t1 | (uint32_t)t4) | (uint32_t)t7) | (uint32_t)t10) | (uint32_t)t13;

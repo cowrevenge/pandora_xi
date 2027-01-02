@@ -21,12 +21,12 @@ uint32_t GameMode_OpenTacticsUrl(struct o_100dbb50_0 *self, struct o_100dbb50_1 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1cc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-460)))
+#define l_1cc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-460)))
 #define l_1c8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-456)))
-#define l_1c4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-452)))
-#define l_1c0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-448)))
-#define l_1bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-444)))
-#define l_1b8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-440)))
+#define l_1c4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-452)))
+#define l_1c0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-448)))
+#define l_1bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-444)))
+#define l_1b8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-440)))
 #define l_1b4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-436)))
 #define l_1b0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-432)))
 #define l_1ac (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-428)))
@@ -38,19 +38,19 @@ uint32_t GameMode_OpenTacticsUrl(struct o_100dbb50_0 *self, struct o_100dbb50_1 
 #define l_194 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-404)))
 #define l_190 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-400)))
 #define l_18c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-396)))
-#define l_188 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-392)))
+#define l_188 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-392)))
 #define l_184 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-388)))
-#define l_180 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-384)))
-#define l_17c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-380)))
-#define l_178 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-376)))
+#define l_180 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-384)))
+#define l_17c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-380)))
+#define l_178 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-376)))
 #define l_174 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-372)))
 #else
-    struct o_10010020_4 l_1cc;
+    struct o_10005a40_v6732 l_1cc;
     struct o_100013c0_t3 l_1c8;
-    struct o_10010020_4 l_1c4;
-    struct o_10010020_4 l_1c0;
-    struct o_10010020_4 l_1bc;
-    struct o_10010020_4 l_1b8;
+    struct o_10005a40_v6732 l_1c4;
+    struct o_10005a40_v6732 l_1c0;
+    struct o_10005a40_v6732 l_1bc;
+    struct o_10005a40_v6732 l_1b8;
     struct o_100013c0_t3 l_1b4;
     struct o_100013c0_t3 l_1b0;
     struct o_100013c0_t3 l_1ac;
@@ -62,11 +62,11 @@ uint32_t GameMode_OpenTacticsUrl(struct o_100dbb50_0 *self, struct o_100dbb50_1 
     struct o_100013c0_t3 l_194;
     struct o_100013c0_t3 l_190;
     struct o_100013c0_t3 l_18c;
-    struct o_10010020_4 l_188;
+    struct o_10005a40_v6732 l_188;
     struct o_100013c0_t3 l_184;
-    struct o_10010020_4 l_180;
-    struct o_10010020_4 l_17c;
-    struct o_10010020_4 l_178;
+    struct o_10005a40_v6732 l_180;
+    struct o_10005a40_v6732 l_17c;
+    struct o_10005a40_v6732 l_178;
     struct x_YmMcb l_174;
 #endif
     uintptr_t pnx_callee_eax = 0u;

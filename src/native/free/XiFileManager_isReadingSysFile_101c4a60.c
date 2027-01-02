@@ -3,13 +3,19 @@
 #include "XiFileManager_isReadingSysFile_101c4a60.h"
 #include "XiFileImpl_isReadingSysFile_101c15f0.h"
 
-uint32_t XiFileManager_isReadingSysFile(struct o_10029f50_0 *self, uint32_t in_eax, struct o_101c2d90_3 *in_edx)
+uint32_t XiFileManager_isReadingSysFile(struct o_101c4a60_0 *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
 {
     XI_ENTER
-    uintptr_t pnx_callee_edx = 0u;
-    return (XI_AT(0) XiFileImpl_isReadingSysFile((struct o_101c1460_0 *)in_edx, self->f_4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
-    return 0u;
+    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
+    {
+        reg_edx = in_edx;
+        return (XI_AT(0) XiFileImpl_isReadingSysFile((struct o_101c1460_0 *)self->f_4, arg_0x4, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &reg_edx));
+    }
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_isReadingSysFile(a0, a1, a2, a3) (XI_SP(a3) XiFileManager_isReadingSysFile((struct o_10029f50_0 *)(uintptr_t)(a0), (a1), (struct o_101c2d90_3 *)(uintptr_t)(a2)))
+#define XiFileManager_isReadingSysFile(a0, a1, a2, a3, a4) (XI_SP(a3) XiFileManager_isReadingSysFile((struct o_101c4a60_0 *)(uintptr_t)(a0), (a1), (a2), (a4)))

@@ -12,7 +12,7 @@ void XiEvent_CodeCopyString(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_100b0a00_v80 *t3;
+    struct o_1005ed30_1 *t3;
     struct o_100bc000_v16 *t4;
     uint32_t t5;
     uint32_t t6;
@@ -28,7 +28,7 @@ void XiEvent_CodeCopyString(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr
         if (((int32_t)eax) < 8)
         {
             *out_eax = (uint32_t)eax * 5u;
-            t3 = ((XI_AT(-16) XiEvent_XiEvent_get_work_wrapper(3u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_100b0a00_v80 *)(*out_eax)));
+            t3 = (XiEvent_XiEvent_get_work_wrapper(3u, out_eax, &pnx_callee_ecx, out_edx), ((struct o_1005ed30_1 *)(*out_eax)));
             t4 = &g_10488210.a_0[(int32_t)((uint32_t)eax)];
             t4->f_0 = t3->f_0;
             t5 = t3->f_4;

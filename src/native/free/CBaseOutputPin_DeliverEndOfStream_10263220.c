@@ -5,7 +5,7 @@
 uintptr_t CBaseOutputPin_DeliverEndOfStream(struct o_10263220_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1001b230_v8 **eax;
+    struct o_1000b460_v72 **eax;
     uintptr_t t1;
     uint32_t t2;
     if (self->f_18 != 0)
@@ -17,12 +17,11 @@ uintptr_t CBaseOutputPin_DeliverEndOfStream(struct o_10263220_0 *self, uint32_t 
 L_1026322d:;
     *out_eax = (uintptr_t)eax;
     *out_edx = in_edx;
-    XI_CALL_AT(0, (uintptr_t)(*eax)->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
-    t1 = (uint32_t)(*out_eax);
+    t1 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
-    return (uintptr_t)(eax);
+    return (uintptr_t)((uintptr_t)(eax));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

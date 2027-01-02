@@ -1,60 +1,88 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102004b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102004b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndMessageReply1_OnKeyDown_102004b0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
-#include "YkWndMessageReply1_OnKeyDown_shared_step_100f7590.h"
 #include "YkWndMessageReply_OpenYesno_102001a0.h"
 #include "YkWndMessage_Send_Uli_101ffbc0.h"
 
-uint32_t YkWndMessageReply1_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: YkWndMessageReply1_OnKeyDown_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndMessageReply1_OnKeyDown_shared_step_100f7590.h"
+#ifdef XI_STACK
+#define YkWndMessageReply1_OnKeyDown_shared_step(sp, a0, a1, a2, a3, a5, ...) ((uintptr_t)(uint32_t)(YkWndMessageReply1_OnKeyDown_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define YkWndMessageReply1_OnKeyDown_shared_step(sp, a0, a1, a2, a3, a5, ...) ((uintptr_t)(uint32_t)(YkWndMessageReply1_OnKeyDown_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t YkWndMessageReply1_OnKeyDown_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, ...);
+#define YkWndMessageReply1_OnKeyDown_shared_step(sp, ...) (YkWndMessageReply1_OnKeyDown_shared_step)(__VA_ARGS__)
+#endif
+uintptr_t YkWndMessageReply1_OnKeyDown(struct o_102004b0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebx = 0u;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#else
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
     uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-
-    if ((uint16_t)arg1 != 5u)
+    if (((uint16_t)arg1) != 5u)
     {
         eax = in_eax;
         edx = in_edx;
         goto L_1020053f;
     }
-    if ((uint32_t)(int16_t)arg2 == 1u) goto L_10200510;
-    if ((uint32_t)(int16_t)arg2 == 2u) goto L_10200508;
-    if ((uint32_t)(int16_t)arg2 - 2u != 2u)
+    if (((uint32_t)((int16_t)arg2)) == 1u)
     {
-        eax = (uint32_t)(int16_t)arg2 - 4u;
+        goto L_10200510;
+    }
+    if (((uint32_t)((int16_t)arg2)) == 2u)
+    {
+        goto L_10200508;
+    }
+    if ((((uint32_t)((int16_t)arg2)) - 2u) != 2u)
+    {
+        eax = ((uint32_t)((int16_t)arg2)) - 4u;
         edx = in_edx;
         goto L_10200530;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-    t3 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
-    t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+    t1 = self->a_0[0].f_24_4;
+    t2 = self->a_0[0].f_20_4;
+    t3 = self->a_0[0].f_1c_4;
+    t4 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x18, 0x30));
     *out_eax = t3;
     *out_edx = t2;
-    { xi_st32(pnx_sp0 + (-24), (uint32_t)(t4)); xi_st32(pnx_sp0 + (-20), (uint32_t)(t3)); t5 = YkWndMessageReply1_OnKeyDown_shared_step(t1, 0x10200230u, 0x19u, t2, (pnx_sp0_src - 0x1cu), &pnx_callee_eax); }
+    {
+        l_18.f_0 = t4;
+        l_14.f_0 = t3;
+        t5 = ((uint32_t)YkWndMessageReply1_OnKeyDown_shared_step(-28, t1, (uintptr_t)c_10200230, 0x19u, t2, &pnx_callee_eax, 0u, 0u, t2, t1, (uintptr_t)c_10200230, 0x19u));
+    }
     t6 = (*out_edx);
     if (t5 != 0u)
     {
@@ -64,47 +92,54 @@ uint32_t YkWndMessageReply1_OnKeyDown(unsigned char *self, uint32_t arg1, uint32
     }
     eax = t5;
     edx = t6;
-    XI_GLOBAL(uint8_t, 0x10663ac8u) = (uint8_t)(1u);
-    *out_eax = eax;
+    g_10663ac8 = (uint8_t)1u;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    t7 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103851e8), reg_esi, out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;
-L_10200508: ;
-    *out_eax = (uint32_t)(int16_t)arg2 - 2u;
+L_10200508:;
+    *out_eax = ((uint32_t)((int16_t)arg2)) - 2u;
     *out_edx = in_edx;
-    t9 = YkWndMessageReply_OpenYesno(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_sp0_src - 0x4u), out_edx);
+    t9 = (XI_AT(-4) YkWndMessageReply_OpenYesno((void *)self, (*out_edx), out_edx));
     t10 = (*out_edx);
     *out_edx = t10;
     return t9;
-L_10200510: ;
-    if ((XI_GLOBAL(uint32_t, 0x10663ab8u)) == 0u)
+L_10200510:;
+    if (g_10663ab8 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10663ab8u));
+        eax = (uintptr_t)g_10663ab8;
         edx = in_edx;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10663ab8u));
-        t11 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x24u));
-        t12 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-        t13 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
-        t14 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x18u));
+        eax = (uintptr_t)g_10663ab8;
+        t11 = self->a_0[0].f_24_4;
+        t12 = self->a_0[0].f_20_4;
+        t13 = self->a_0[0].f_1c_4;
+        t14 = *(uintptr_t *)((unsigned char *)self + XI_BY(0x18, 0x30));
         *out_edx = t13;
-        t15 = YkWndMessage_Send_Uli(XI_CAST(unsigned char *, eax), t11, t14, t13, t12, reg_ebx, reg_edi, reg_esi, 0u, (pnx_sp0_src - 0x14u));
+        t15 = (uint32_t)(XI_AT(-20) YkWndMessage_Send_Uli((struct o_101ffbc0_0 *)((struct o_101d1e90_v203 *)eax), t11, t14, t13, t12, reg_ebx, reg_edi, reg_esi, 0u));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
     }
-L_10200530: ;
+L_10200530:;
     *out_eax = eax;
     *out_edx = edx;
-    t17 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103851e8u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    t17 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_103851e8), reg_esi, out_edx));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;
-L_1020053f: ;
+L_1020053f:;
     *out_edx = edx;
     return eax;
 }
+
+#undef YkWndMessageReply1_OnKeyDown_shared_step
+#undef l_14
+#undef l_18
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMessageReply1_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a5) YkWndMessageReply1_OnKeyDown((struct o_102004b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

@@ -42,7 +42,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = menu_miss00_fn_1022dad0(1u);
+    t1 = (uint32_t)menu_miss00_fn_1022dad0(1u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -55,7 +55,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         eax = t1;
         edx = t3;
         *out_edx = edx;
-        t4 = self->a_0[0].f_8;
+        t4 = self->a_0[0].f_8_4;
         (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t4, 5u, 2u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -64,7 +64,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t7 = menu_miss00_fn_1022dad0(2u);
+    t7 = (uint32_t)menu_miss00_fn_1022dad0(2u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (((uint8_t)t7) != 0u)
@@ -77,7 +77,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         eax = t7;
         edx = t9;
         *out_edx = edx;
-        t10 = self->a_0[0].f_8;
+        t10 = self->a_0[0].f_8_4;
         (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t10, 5u, 3u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t11 = (*out_ecx);
         t12 = (*out_edx);
@@ -86,7 +86,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t13 = menu_miss00_fn_1022dad0(3u);
+    t13 = (uint32_t)menu_miss00_fn_1022dad0(3u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if (((uint8_t)t13) != 0u)
@@ -99,7 +99,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         eax = t13;
         edx = t15;
         *out_edx = edx;
-        t16 = self->a_0[0].f_8;
+        t16 = self->a_0[0].f_8_4;
         (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t16, 5u, 4u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t17 = (*out_ecx);
         t18 = (*out_edx);
@@ -108,7 +108,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t19 = menu_miss00_fn_1022dad0(4u);
+    t19 = (uint32_t)menu_miss00_fn_1022dad0(4u);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if (((uint8_t)t19) != 0u)
@@ -121,7 +121,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         eax = t19;
         edx = t21;
         *out_edx = edx;
-        t22 = self->a_0[0].f_8;
+        t22 = self->a_0[0].f_8_4;
         (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t22, 5u, 5u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t23 = (*out_ecx);
         t24 = (*out_edx);
@@ -129,7 +129,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         edx = t24;
     }
     *out_edx = edx;
-    t25 = menu_miss00_fn_1022dad0(0xbu);
+    t25 = (uint32_t)menu_miss00_fn_1022dad0(0xbu);
     t26 = (*out_edx);
     if (((uint8_t)t25) != 0u)
     {
@@ -142,7 +142,7 @@ uintptr_t KaMenuMagicSel_fn_1022da40(struct o_1012e6d0_v172 *self, uintptr_t in_
         edx = t26;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t27 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 7u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t27 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 7u, 0u, edx, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t28 = (*out_edx);
         eax = t27;
         edx = t28;

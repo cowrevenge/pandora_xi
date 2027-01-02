@@ -2,56 +2,27 @@
 #define XI_TYPED
 #include "CTkMenuData_menu_frames_b_1011b3b0.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "fn_103128b2_103128b2.h"
-
-/* not converted yet: CTkMenuData_menu_frames_a_shared_step */
-#ifdef XI_JUDGE32
 #include "CTkMenuData_menu_frames_a_shared_step_1011b5f0.h"
-#define CTkMenuData_menu_frames_a_shared_step(a0, a1, a2, a3, a4, a5, a6) (CTkMenuData_menu_frames_a_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-extern void CTkMenuData_menu_frames_a_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: YkMyroom_SetJobChange */
-#ifdef XI_JUDGE32
 #include "YkMyroom_SetJobChange_1025b5c0.h"
-#define YkMyroom_SetJobChange(a0) ((uintptr_t)(uint32_t)(YkMyroom_SetJobChange)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t YkMyroom_SetJobChange(uintptr_t);
-#endif
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
+#include "fn_103128b2_103128b2.h"
 #include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_esi, uintptr_t machine_ebp, uint32_t machine_ebx, struct o_1011b3b0_1 *machine_edi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -69,39 +40,39 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
     uintptr_t t13;
     uint32_t t14;
     uintptr_t t15;
-    struct o_1011b3b0_v237 *t16;
-    struct o_1011b3b0_v236 *t17;
-    uintptr_t t18;
-    uintptr_t t19;
+    struct o_1000f790_1 *t16;
+    struct o_1000f790_1 *t17;
+    uint32_t t18;
+    uint32_t t19;
     uintptr_t *t2;
-    uintptr_t t20;
+    uint32_t t20;
     uintptr_t t21;
     uint32_t t22;
     uintptr_t t23;
     uintptr_t t24;
-    struct o_1011b3b0_v237 *t25;
-    struct o_1011b3b0_v236 *t26;
-    uintptr_t t27;
-    uintptr_t t28;
-    uintptr_t t29;
+    struct o_1000f790_1 *t25;
+    struct o_1000f790_1 *t26;
+    uint32_t t27;
+    uint32_t t28;
+    uint32_t t29;
     uintptr_t t3;
     uintptr_t t30;
     uint32_t t31;
     uintptr_t t32;
     uintptr_t t33;
-    struct o_1011b3b0_v237 *t34;
-    struct o_1011b3b0_v236 *t35;
-    uintptr_t t36;
-    uintptr_t t37;
-    uintptr_t t38;
+    struct o_1000f790_1 *t34;
+    struct o_1000f790_1 *t35;
+    uint32_t t36;
+    uint32_t t37;
+    uint32_t t38;
     uintptr_t t39;
     uintptr_t t4;
     uint32_t t40;
     uintptr_t t41;
     uintptr_t t42;
-    struct o_1011b3b0_v236 *t43;
-    uintptr_t t44;
-    uintptr_t t45;
+    struct o_1000f790_1 *t43;
+    uint32_t t44;
+    uint32_t t45;
     uintptr_t t46;
     uintptr_t t47;
     uintptr_t t48;
@@ -140,7 +111,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -158,7 +129,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -176,7 +147,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -194,7 +165,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -212,7 +183,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -229,7 +200,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -247,7 +218,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -265,7 +236,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -283,7 +254,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -301,7 +272,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -319,7 +290,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -337,7 +308,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -355,7 +326,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -373,7 +344,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -391,7 +362,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -409,7 +380,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -426,7 +397,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -443,7 +414,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -460,7 +431,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -477,7 +448,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -495,7 +466,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -513,7 +484,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -530,7 +501,7 @@ uint32_t CTkMenuData_menu_frames_b(uint32_t pnx_entry, struct o_1011b3b0_1 *self
             in_esi = l_10.f_0;
             in_ebp = l_c.f_0;
             in_ebx = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_c.f_0;
             *out_ebx = l_8.f_0;
             *out_edi = l_14.f_0;
@@ -615,20 +586,20 @@ E_1011b42b:;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
             pnx_callee_ebx = (uint32_t)(*out_ebx);
-            t8 = (CTkMenuData_menu_frames_a_shared_step((uint32_t)ebp - 4u, (uintptr_t)((struct o_1011b3b0_v236 **)esi), 2u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+            t8 = (CTkMenuData_menu_frames_a_shared_step((uint32_t)ebp - 4u, (struct o_n22167 **)((struct o_1000f790_1 **)esi), 2u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
         }
         t9 = (uint32_t)(*out_edx);
         *out_ecx = (uint32_t)ebp - 2u;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
             pnx_callee_ebx = (uint32_t)(*out_ebx);
-            t10 = (CTkMenuData_menu_frames_a_shared_step((uint32_t)ebp - 2u, (uintptr_t)((struct o_1011b3b0_v236 **)esi), 2u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+            t10 = (CTkMenuData_menu_frames_a_shared_step((uint32_t)ebp - 2u, (struct o_n22167 **)((struct o_1000f790_1 **)esi), 2u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
         }
         t11 = (uint32_t)(*out_ecx);
         *out_ecx = t11;
-        *out_edx = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
-        t12 = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
-        t13 = fn_10312980(t12, (uintptr_t)(&g_1036c1e4), 0xeu, 0u);
+        *out_edx = (uintptr_t)(*((struct o_1000f790_1 **)esi));
+        t12 = (uintptr_t)(*((struct o_1000f790_1 **)esi));
+        t13 = fn_10312980((struct x_menu_conf1 *)t12, (void *)(&g_1036c1e4), 0xeu, 0u);
         t14 = (uint32_t)(*out_ecx);
         t15 = (*out_edx);
         if (t13 != 0)
@@ -644,8 +615,8 @@ E_1011b42b:;
         E_1011b46f:;
             *out_ebx = ebx;
             *out_eax = eax;
-            t16 = ((struct o_1011b3b0_v237 *)YkMyroom_SetJobChange(eax));
-            t17 = *((struct o_1011b3b0_v236 **)esi);
+            t16 = ((struct o_1000f790_1 *)YkMyroom_SetJobChange(eax));
+            t17 = *((struct o_1000f790_1 **)esi);
             t17->f_0 = t16->f_0;
             t18 = t16->f_4;
             t17->f_4 = t18;
@@ -658,10 +629,10 @@ E_1011b42b:;
         }
     E_1011b490:;
         *out_eax = eax;
-        *out_ecx = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
+        *out_ecx = (uintptr_t)(*((struct o_1000f790_1 **)esi));
         *out_edx = edx;
-        t21 = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
-        t22 = ((uint32_t)fn_10312980(t21, (uintptr_t)(((struct o_1036c1d4 *)&g_1036c19c.a_4[13])), 0xeu, 0u));
+        t21 = (uintptr_t)(*((struct o_1000f790_1 **)esi));
+        t22 = (uint32_t)fn_10312980((struct x_menu_conf1 *)t21, (void *)(&g_1036c1d4), 0xeu, 0u);
         t23 = (*out_ecx);
         t24 = (*out_edx);
         if (t22 != 0u)
@@ -677,8 +648,8 @@ E_1011b42b:;
         E_1011b4a6:;
             *out_ebx = ebx;
             *out_eax = eax;
-            t25 = ((struct o_1011b3b0_v237 *)YkMyroom_SetJobChange(1u));
-            t26 = *((struct o_1011b3b0_v236 **)esi);
+            t25 = ((struct o_1000f790_1 *)YkMyroom_SetJobChange(1u));
+            t26 = *((struct o_1000f790_1 **)esi);
             t26->f_0 = t25->f_0;
             t27 = t25->f_4;
             t26->f_4 = t27;
@@ -691,10 +662,10 @@ E_1011b42b:;
         }
     E_1011b4c8:;
         *out_eax = eax;
-        *out_ecx = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
+        *out_ecx = (uintptr_t)(*((struct o_1000f790_1 **)esi));
         *out_edx = edx;
-        t30 = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
-        t31 = ((uint32_t)fn_10312980(t30, (uintptr_t)(((struct o_1036c1c4 *)&g_1036c19c.a_4[9])), 0xfu, 0u));
+        t30 = (uintptr_t)(*((struct o_1000f790_1 **)esi));
+        t31 = (uint32_t)fn_10312980((struct x_menu_conf1 *)t30, (void *)(&g_1036c1c4), 0xfu, 0u);
         t32 = (*out_ecx);
         t33 = (*out_edx);
         if (t31 != 0u)
@@ -710,8 +681,8 @@ E_1011b42b:;
         E_1011b4de:;
             *out_ebx = ebx;
             *out_eax = eax;
-            t34 = ((struct o_1011b3b0_v237 *)YkMyroom_SetJobChange(5u));
-            t35 = *((struct o_1011b3b0_v236 **)esi);
+            t34 = ((struct o_1000f790_1 *)YkMyroom_SetJobChange(5u));
+            t35 = *((struct o_1000f790_1 **)esi);
             t35->f_0 = t34->f_0;
             t36 = t34->f_4;
             t35->f_4 = t36;
@@ -724,10 +695,10 @@ E_1011b42b:;
         }
     E_1011b500:;
         *out_eax = eax;
-        *out_ecx = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
+        *out_ecx = (uintptr_t)(*((struct o_1000f790_1 **)esi));
         *out_edx = edx;
-        t39 = (uintptr_t)(*((struct o_1011b3b0_v236 **)esi));
-        t40 = ((uint32_t)fn_10312980(t39, (uintptr_t)(((struct o_1036c1b0 *)&g_1036c19c.a_4[4])), 0x10u, 0u));
+        t39 = (uintptr_t)(*((struct o_1000f790_1 **)esi));
+        t40 = (uint32_t)fn_10312980((struct x_menu_conf1 *)t39, (void *)(&g_1036c1b0), 0x10u, 0u);
         t41 = (*out_ecx);
         t42 = (*out_edx);
         if (t40 != 0u)
@@ -739,12 +710,12 @@ E_1011b42b:;
         else
         {
         E_1011b516:;
-            t43 = *((struct o_1011b3b0_v236 **)esi);
-            t43->f_0 = g_1036c19c.f_0;
-            t43->f_4 = *(&g_1036c19c.a_4[0]);
-            t44 = ((struct o_1036c1a4 *)&g_1036c19c.a_4[1])->f_0;
+            t43 = *((struct o_1000f790_1 **)esi);
+            t43->f_0 = g_1036c19c;
+            t43->f_4 = g_1036c1a0;
+            t44 = g_1036c1a4;
             t43->f_8 = t44;
-            t45 = *(&g_1036c19c.a_4[2]);
+            t45 = g_1036c1a8;
             t43->f_c = t45;
             eax = t44;
             ecx = t45;
@@ -755,7 +726,7 @@ E_1011b42b:;
         {
             pnx_callee_eax = (*out_eax);
             pnx_callee_ebx = (uint32_t)(*out_ebx);
-            (CTkMenuData_menu_frames_a_shared_step(ebp, (uintptr_t)((struct o_1011b3b0_v236 **)esi), 0x10u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
+            (CTkMenuData_menu_frames_a_shared_step(ebp, (struct o_n22167 **)((struct o_1000f790_1 **)esi), 0x10u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx), pnx_callee_eax);
         }
         t46 = (*out_ecx);
         if (((int32_t)(ebx + 1u)) < ((int32_t)((struct o_1011b3b0_v192 *)self->f_0)->f_14))
@@ -795,7 +766,7 @@ E_1011b558:;
             edx = t52;
         E_1011b57c:;
             *out_eax = eax;
-            t53 = StringPageDestroyAll(-32, (*out_ecx), eax, (*out_edx), 0xeu, eax, &pnx_callee_eax, out_ecx, out_edx);
+            t53 = StringPageDestroyAll((void *)(*out_ecx), eax, (*out_edx), 0xeu, eax, &pnx_callee_eax, out_ecx, out_edx);
             self->f_8 = t53;
         }
     }
@@ -827,7 +798,7 @@ E_1011b58a:;
             edx = t61;
         E_1011b5b3:;
             *out_eax = eax;
-            t62 = StringPageDestroyAll(-32, (*out_ecx), eax, (*out_edx), 0xdu, eax, &pnx_callee_eax, out_ecx, out_edx);
+            t62 = StringPageDestroyAll((void *)(*out_ecx), eax, (*out_edx), 0xdu, eax, &pnx_callee_eax, out_ecx, out_edx);
             self->f_c = t62;
         }
     }
@@ -850,10 +821,6 @@ E_1011b5e6:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef CTkMenuData_menu_frames_a_shared_step
-#undef StringPageDestroyAll
-#undef YkMyroom_SetJobChange
-#undef fn_10312980
 #undef l_10
 #undef l_14
 #undef l_4

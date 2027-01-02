@@ -12,7 +12,7 @@ uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_a(uintptr_t arg1, uintptr_t in_ed
     uintptr_t reg_eax = 0u;
     uintptr_t reg_ebp = 0u;
     uintptr_t reg_ebx = 0u;
-    struct o_100e3070_v95 **reg_edi = 0;
+    struct o_1014a460_v6 *reg_edi = 0;
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;

@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023c0d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023c0d0 */
+#define XI_TYPED
 #include "CIwYesNoMenu_DrawMessageText_1023c0d0.h"
 #include "CIwHnListNew_OnDrawPrimitive_shared_step_1011d7f0.h"
 #include "KaBuffData_ctor_1018d2b0.h"
@@ -7,43 +7,60 @@
 #include "XiString_c_str_1018d470.h"
 #include "XiString_dtor_1018d250.h"
 
-void CIwYesNoMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void CIwYesNoMenu_DrawMessageText(struct o_1023c0d0_0 *arg1, struct o_1023c000_1 *arg2, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_20;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg2 + 4u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
-    xi_st16(pnx_sp0 + (-14), (uint16_t)((uint16_t)((t1 >> 0x10u) + 0xffe4u)));
-    *out_eax = arg2;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_100016c0_v840 *)(uintptr_t)(xi_my + (-20)))
+#define l_c (*(struct o_10018370_0 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_100016c0_v840 l_14;
+    struct o_10018370_0 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t loc_20;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    struct o_10004f10_18 *t8;
+    uintptr_t t9;
+    l_18.f_0 = in_esi;
+    l_14.f_0 = arg2->f_0;
+    t1 = arg2->f_4;
+    *(&l_14.f_4) = t1;
+    *((uint16_t *)((unsigned char *)&l_14.f_4 + 2)) = (uint16_t)((uint16_t)(((uint32_t)t1 >> 0x10u) + 0xffe4u));
+    *out_eax = (uintptr_t)arg2;
     *out_edx = t1;
-    { pnx_callee_eax = (*out_eax); t2 = (KaBuffData_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_edx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = ((XI_AT(-28) KaBuffData_ctor((uintptr_t)(&l_c), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+    }
     t3 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, arg1)) == 0u)
+    if (arg1->a_0[0].f_0 == 0)
     {
         eax = t2;
         edi = in_edi;
@@ -51,55 +68,77 @@ void CIwYesNoMenu_DrawMessageText(uint32_t arg1, uint32_t arg2, uint32_t in_edi,
     else
     {
         edx = t3;
-        xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
-        esi = arg1;
-        edi = arg1;
-L_1023c100: ;
-        xi_st32(pnx_sp0 + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, edi))));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, edi));
+        l_1c.f_0 = in_edi;
+        esi = (uintptr_t)arg1;
+        edi = (uintptr_t)arg1;
+    L_1023c100:;
+        l_20.f_0 = (uintptr_t)((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0;
+        *out_eax = (uintptr_t)((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0;
         *out_edx = edx;
-        t4 = xi_ld32(XI_PTR(unsigned char *, edi));
-        { *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)); t5 = (TextInputFiles_Append(t4, 0u, 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-        t6 = (*out_edx);
-        if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi)))) != 0u)
+        t4 = (uintptr_t)((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0;
         {
-            eax = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi))));
+            *out_ecx = (uintptr_t)(&l_c);
+            t5 = ((XI_AT(-36) TextInputFiles_Append(t4, 0u, 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        }
+        t6 = (*out_edx);
+        if ((*((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0) != 0u)
+        {
+            eax = ((uint32_t)t5 & 0xffffff00u) | (*((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0);
             edx = t6;
-            xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1034f2b8u));
-            loc_20 = 0x1034f2b8u;
+            l_20.f_0 = (uintptr_t)(&g_1034f2b8);
+            loc_20 = (uintptr_t)(&g_1034f2b8);
         }
         else
         {
-            eax = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi))));
+            eax = ((uint32_t)t5 & 0xffffff00u) | (*((struct o_1023c0d0_v19 *)edi)->a_0[0].f_0);
             edx = t6;
-            xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10388368u));
-            loc_20 = 0x10388368u;
+            l_20.f_0 = (uintptr_t)(&g_10388368);
+            loc_20 = (uintptr_t)(&g_10388368);
         }
         *out_edx = edx;
-        { *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)); (TextInputFiles_Append(loc_20, 0u, 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, 0u, 0u, 0u, 0u, (pnx_sp0_src - 0x24u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+        {
+            *out_ecx = (uintptr_t)(&l_c);
+            ((XI_AT(-36) TextInputFiles_Append(loc_20, 0u, 0u, reg_ebp, reg_ebx, (*out_edi), reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        }
         t7 = (*out_edx);
-        if (xi_ld32(XI_PTR(unsigned char *, esi + 4u)) != 0u)
+        if (((struct o_1023c0d0_v51 *)esi)[1].f_0 != 0)
         {
             edx = t7;
-            edi = esi + 4u;
-            esi = esi + 4u;
+            edi = (uintptr_t)((((struct o_1023c0d0_v51 *)esi) + (1)));
+            esi = (uintptr_t)((((struct o_1023c0d0_v51 *)esi) + (1)));
             goto L_1023c100;
         }
-        eax = xi_ld32(XI_PTR(unsigned char *, esi + 4u));
-        edi = xi_ld32(pnx_sp0 + (-28));
+        eax = (uintptr_t)((struct o_1023c0d0_v51 *)esi)[1].f_0;
+        edi = l_1c.f_0;
     }
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
+    l_1c.f_0 = 0u;
+    l_20.f_0 = (uintptr_t)(&l_14);
     *out_eax = eax;
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
-    { pnx_callee_eax = (*out_eax); t8 = (XiString_c_str(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), &pnx_callee_eax), pnx_callee_eax); }
+    *out_edx = (uintptr_t)(&l_14);
+    {
+        pnx_callee_eax = (*out_eax);
+        t8 = (XiString_c_str((struct o_1018d470_0 *)(&l_c), &pnx_callee_eax), ((struct o_10004f10_18 *)pnx_callee_eax));
+    }
     t9 = (*out_ecx);
     t10 = (*out_edx);
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
+    l_24.f_0 = (uintptr_t)t8;
     *out_edx = t10;
-    CIwHnListNew_OnDrawPrimitive_shared_step(t8, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, (pnx_sp0_src - 0x28u), out_ecx, &pnx_callee_edi, out_edx); t11 = 0u;
+    t11 = (XI_AT(-40) CIwHnListNew_OnDrawPrimitive_shared_step(t8, (uintptr_t)(&l_14), 0u, reg_ebp, reg_ebx, (uint32_t)(*out_edi), (*out_edx), reg_esi, out_ecx, &pnx_callee_edi, out_edx));
     t12 = (*out_edx);
-    { pnx_callee_esi = reg_esi; XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (*out_eax), (pnx_sp0_src - 0x1cu), out_ecx, out_edx, &pnx_callee_esi); }
+    {
+        pnx_callee_esi = reg_esi;
+        (XI_AT(-28) XiString_dtor((uintptr_t)(&l_c), (*out_eax), out_ecx, out_edx, &pnx_callee_esi));
+    }
     *out_edi = edi;
     return;
 }
+
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwYesNoMenu_DrawMessageText(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) CIwYesNoMenu_DrawMessageText((struct o_1023c0d0_0 *)(uintptr_t)(a0), (struct o_1023c000_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

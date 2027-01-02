@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "XiEvent_CodeResetClockAndWeather_100b87b0.h"
 #include "EnableGameTimer_10XiDateTimeFv_native_1018c4d0.h"
-
-/* not converted yet: XiEvent_reset_place_and_weather */
-#ifdef XI_JUDGE32
 #include "XiEvent_reset_place_and_weather_100940f0.h"
-#ifdef XI_STACK
-#define XiEvent_reset_place_and_weather(sp, a0, a1, a2, a4, a5, a6, a7) (XiEvent_reset_place_and_weather)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define XiEvent_reset_place_and_weather(sp, a0, a1, a2, a4, a5, a6, a7) (XiEvent_reset_place_and_weather)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void XiEvent_reset_place_and_weather(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiEvent_reset_place_and_weather(sp, ...) (XiEvent_reset_place_and_weather)(__VA_ARGS__)
-#endif
+
 void XiEvent_CodeResetClockAndWeather(struct o_100afcf0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -44,12 +33,10 @@ void XiEvent_CodeResetClockAndWeather(struct o_100afcf0_0 *self, uint32_t in_eax
         ecx = t2;
         edx = t3;
     }
-    (XiEvent_reset_place_and_weather(-8, eax, edx, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-8) XiEvent_reset_place_and_weather(eax, edx, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
     return;
 }
-
-#undef XiEvent_reset_place_and_weather
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiEvent_CodeResetClockAndWeather(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiEvent_CodeResetClockAndWeather((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

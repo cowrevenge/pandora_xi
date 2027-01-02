@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_10099210.h"
 
-struct o_1001d940_3 *YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b(void)
+struct o_10023290_v27 *YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b(void)
 {
     uint32_t flag_byte = g_10485824.f_0_1;
     if ((flag_byte & 0x08u) != 0u)
     {
-        return (struct o_1001d940_3 *)(&g_104858c4);
+        return (struct o_10023290_v27 *)(&g_104858c4);
     }
     return 0;
     return 0;

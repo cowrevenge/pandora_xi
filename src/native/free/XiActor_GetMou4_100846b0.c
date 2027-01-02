@@ -9,7 +9,7 @@ void XiActor_GetMou4(struct o_100846b0_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0x34756f6d;
         return;
     }
-    *out_eax = param_1->f_70->f_168;
+    *out_eax = param_1->f_70->a_0[3].f_0_4;
     return;
 }
 

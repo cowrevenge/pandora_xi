@@ -3,7 +3,7 @@
 #include "YkWndBazarSellCtrl_DispFilter_shared_step_a_101cb960.h"
 #include "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_a_101cb8a0.h"
 
-uintptr_t YkWndBazarSellCtrl_DispFilter_shared_step_a(uintptr_t arg1, struct o_1013cc50_17 *arg2, struct x_menu_conf1 *arg3)
+uintptr_t YkWndBazarSellCtrl_DispFilter_shared_step_a(uintptr_t arg1, struct o_101cb960_1 *arg2, struct x_menu_conf1 *arg3)
 {
     uintptr_t reg_eax = 0u;
     uintptr_t reg_edx = 0u;
@@ -20,4 +20,4 @@ uintptr_t YkWndBazarSellCtrl_DispFilter_shared_step_a(uintptr_t arg1, struct o_1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBazarSellCtrl_DispFilter_shared_step_a(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndBazarSellCtrl_DispFilter_shared_step_a((uintptr_t)(uintptr_t)(a0), (struct o_1013cc50_17 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2)))
+#define YkWndBazarSellCtrl_DispFilter_shared_step_a(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndBazarSellCtrl_DispFilter_shared_step_a((uintptr_t)(uintptr_t)(a0), (struct o_101cb960_1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2)))

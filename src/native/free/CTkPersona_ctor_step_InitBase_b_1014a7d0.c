@@ -8,8 +8,8 @@ void CTkPersona_ctor_step_InitBase_b(uintptr_t param_1, uint32_t in_ebx, uintptr
 {
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uintptr_t in_edx = in0_edx;
-    uint32_t in0_esi = (uint32_t)(*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
@@ -25,9 +25,9 @@ void CTkPersona_ctor_step_InitBase_b(uintptr_t param_1, uint32_t in_ebx, uintptr
     ((struct o_1014a7d0_0 *)param_1)->f_5e = (uint8_t)0u;
     ((struct o_1014a7d0_0 *)param_1)->f_60 = (uint16_t)0u;
     ((struct o_1014a7d0_0 *)param_1)->f_62 = (uint16_t)0u;
-    ((struct o_1014a7d0_0 *)param_1)->f_0 = (struct o_n18263 *)c_10334b28;
+    ((struct o_1014a7d0_0 *)param_1)->f_0 = (struct o_n22240 *)c_10334b28;
     YkWndList_SetLine((struct o_101f6700_0 *)param_1, 0xau, eax);
-    ((struct o_1014a7d0_0 *)param_1)->f_16 = (uint16_t)5u;
+    ((struct o_1014a7d0_0 *)param_1)->f_16_2 = (uint16_t)5u;
     ((struct o_1014a7d0_0 *)param_1)->f_26 = (uint16_t)0x11u;
     ((struct o_1014a7d0_0 *)param_1)->f_2d = (uint8_t)0x11u;
     ((struct o_1014a7d0_0 *)param_1)->f_30 = (uintptr_t)(&g_10371864);

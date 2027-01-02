@@ -3,17 +3,14 @@
 #include "CRendererInputPin_inner_release_adjustor_4_10260c80.h"
 #include "CRendererInputPin_inner_release_1025fcc0.h"
 
-uint32_t CRendererInputPin_inner_release_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
+uintptr_t CRendererInputPin_inner_release_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4)
 {
     XI_ENTER
     uint32_t t1;
     t1 = (uint32_t)arg_0x4;
     arg_0x4 = t1 - 4u;
-    {
-        (XI_AT(0) CRendererInputPin_inner_release(in_edx, arg_0x4));
-        return 0u;
-    }
+    return (XI_AT(0) CRendererInputPin_inner_release(in_edx, arg_0x4));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererInputPin_inner_release_adjustor_4(a0, a1, a2, a3, a4) (XI_SP(a3) CRendererInputPin_inner_release_adjustor_4((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4)))
+#define CRendererInputPin_inner_release_adjustor_4(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CRendererInputPin_inner_release_adjustor_4((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4))))

@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102add50 */
 #define XI_TYPED
 #include "SqshCurves_in_file_sqshCurves_102add50.h"
+#include "SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_102adea0.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -14,32 +15,20 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone */
-#ifdef XI_JUDGE32
-#include "SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_102adea0.h"
-#ifdef XI_STACK
-#define SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#else
-#define SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#endif
-#else
-extern void SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(sp, ...) (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone)(__VA_ARGS__)
-#endif
 uintptr_t SqshCurves_in_file_sqshCurves(struct o_102add50_0 *arg0, uintptr_t arg1, uint32_t arg2, struct o_102add50_3 *arg3, uintptr_t *out_eax, uint32_t in_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #else
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -244,7 +233,7 @@ L_102ade26:;
     t16 = (((uint32_t)eax) * 0xcu) + ebx;
     *out_eax = (uint32_t)eax;
     reg_edx = t16;
-    t17 = (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(-36, reg_ebp, reg_ebx, reg_edi, reg_esi, t16, edi, arg2 + 2u, (uintptr_t)arg3, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi), pnx_callee_eax);
+    t17 = ((XI_AT(-36) SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(reg_ebp, reg_ebx, reg_edi, reg_esi, t16, edi, arg2 + 2u, (uintptr_t)arg3, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi)), pnx_callee_eax);
     t18 = reg_edx;
     eax = t17;
     edx = t18;
@@ -319,7 +308,6 @@ L_102ade68:;
 }
 
 #undef sq_debug_printf
-#undef SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone
 #undef l_14
 #undef l_18
 #undef l_1c

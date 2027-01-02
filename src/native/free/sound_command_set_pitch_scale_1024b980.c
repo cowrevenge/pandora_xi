@@ -6,7 +6,7 @@ uintptr_t sound_command_set_pitch_scale(uint32_t *arg1, double *pnx_st, unsigned
 {
     double d1;
     d1 = xi_fr(pnx_fcw, ((double)((int32_t)(*arg1))) * ((double)g_10330250));
-    g_106690ec = (float)d1;
+    *((float *)&g_10668c78.a_0[0].p_474) = (float)d1;
     return (uintptr_t)arg1;
 }
 

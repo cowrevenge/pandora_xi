@@ -18,7 +18,7 @@ void forward_to_call_atexit_stub_p_stub(uintptr_t *out_eax, uintptr_t *out_ecx, 
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
     uint32_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;

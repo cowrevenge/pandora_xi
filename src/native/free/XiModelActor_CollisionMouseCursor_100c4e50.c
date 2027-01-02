@@ -6,11 +6,11 @@ uint32_t XiModelActor_CollisionMouseCursor(struct o_100c4e50_0 *self, uintptr_t 
 {
     uint32_t eax;
     uint32_t t1;
-    if (self->f_778 == 0u)
+    if (self->f_778_1 == 0u)
     {
         goto L_100c4e5f;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_778;
+    eax = (in_eax & 0xffffff00u) | self->f_778_1;
     return eax & 0xffffff00u;
 L_100c4e5f:;
     t1 = ((struct o_100057d0_v234 *)arg1)->f_c;

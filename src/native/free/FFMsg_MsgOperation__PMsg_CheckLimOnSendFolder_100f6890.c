@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder_100f6890.h"
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
+#include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
 #include "sqPlayOnlineGetDirectoryName_1030ff10.h"
 #include "sqPlayOnlineGetMessageFileNameAfterSend_10310443.h"
 
-/* not converted yet: FFMsg_MsgOperation_checkMessageLimit */
-#ifdef XI_JUDGE32
-#include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
-#ifdef XI_STACK
-#define FFMsg_MsgOperation_checkMessageLimit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, ...) (FFMsg_MsgOperation_checkMessageLimit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#else
-#define FFMsg_MsgOperation_checkMessageLimit(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, ...) (FFMsg_MsgOperation_checkMessageLimit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#endif
-#else
-extern void FFMsg_MsgOperation_checkMessageLimit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define FFMsg_MsgOperation_checkMessageLimit(sp, ...) (FFMsg_MsgOperation_checkMessageLimit)(__VA_ARGS__)
-#endif
 uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, struct o_100f6890_1 *arg1, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, void *machine_ebx, uint32_t machine_edi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -239,7 +228,7 @@ uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, stru
     }
     ebx = (uintptr_t)((void *)arg_0x8);
 E_100f689f:;
-    if (((struct o_n18117 *)arg1->f_0)->f_16 > 0xc8u)
+    if (((struct o_n22109 *)arg1->f_0)->f_16 > 0xc8u)
     {
         goto L_100f68b2;
     }
@@ -273,7 +262,7 @@ E_100f68e6:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t3 = (FFMsg_MsgOperation_checkMessageLimit(-20, 0x0u, (uintptr_t)arg1, (uintptr_t)((void *)ebx), in_df, reg_ebp, (*out_ebx), (*out_edi), (uint32_t)(*out_esi), in_sf, (*out_ebx), (*out_edi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)((void *)ebx)), pnx_callee_eax);
+        t3 = ((XI_AT(-20) FFMsg_MsgOperation_checkMessageLimit(0u, (struct o_100f6980_1 *)arg1, (uintptr_t)((void *)ebx), in_df, reg_ebp, (*out_ebx), (*out_edi), (uint32_t)(*out_esi), in_sf, (struct o_100f6980_1 *)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t4 = (*out_edx);
     arg_0x8 = t3;
@@ -345,14 +334,14 @@ E_100f68e6:;
             edx = t12;
         L_100f6951:;
         E_100f6951:;
-            if (((struct o_n18117 *)arg1->f_0)->f_16 == 0u)
+            if (((struct o_n22109 *)arg1->f_0)->f_16 == 0u)
             {
                 eax = arg1->f_0;
             }
             else
             {
                 eax = arg1->f_0;
-                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_n18117 *)arg1->f_0)->f_16;
+                ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_n22109 *)arg1->f_0)->f_16;
             E_100f695c:;
                 ((struct o_10076ab0_v1449 *)eax)->f_16 = (uint16_t)((uint16_t)((uint32_t)ecx - 1u));
             }
@@ -374,7 +363,6 @@ E_100f696a:;
     return arg_0x8;
 }
 
-#undef FFMsg_MsgOperation_checkMessageLimit
 #undef l_10
 #undef l_14
 #undef l_4

@@ -2,28 +2,11 @@
 #define XI_TYPED
 #include "YmTask_OnMove_100a2840.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "YmTask_YmTask_OnMove_step_ntTimeGetSec_100a2a20.h"
 #include "YmTask_YmTask_wraps_WriteHeader_100a2b20.h"
 #include "YmTask_fn_100a28e0_100a28e0.h"
-
-/* not converted yet: getMOTDSigForLang */
-#ifdef XI_JUDGE32
 #include "getMOTDSigForLang_100a29f0.h"
-#ifdef XI_STACK
-#define getMOTDSigForLang(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(getMOTDSigForLang)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define getMOTDSigForLang(sp, a0, a1, a2, a3, a4, a6, a7) ((uintptr_t)(uint32_t)(getMOTDSigForLang)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t getMOTDSigForLang(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define getMOTDSigForLang(sp, ...) (getMOTDSigForLang)(__VA_ARGS__)
-#endif
-/* not converted yet: YmTask_YmTask_OnMove_step_ntTimeGetSec */
-#ifdef XI_JUDGE32
-#include "YmTask_YmTask_OnMove_step_ntTimeGetSec_100a2a20.h"
-#define YmTask_YmTask_OnMove_step_ntTimeGetSec(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(YmTask_YmTask_OnMove_step_ntTimeGetSec)((struct YmTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t YmTask_YmTask_OnMove_step_ntTimeGetSec(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -51,7 +34,7 @@ uint32_t YmTask_OnMove(struct o_100a2840_0 *self, uintptr_t in_eax, uint32_t in_
     uintptr_t t15;
     uintptr_t t16;
     uintptr_t t17;
-    struct o_100013c0_v172 *t18;
+    struct o_10035940_v52 *t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
@@ -96,31 +79,31 @@ uint32_t YmTask_OnMove(struct o_100a2840_0 *self, uintptr_t in_eax, uint32_t in_
     eax = t9;
     edx = t10;
 L_100a28a2:;
-    if (self->f_58 != 0xeu)
+    if (self->f_58_1 != 0xeu)
     {
         goto L_100a28b5;
     }
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t18 = self->f_0;
-    t19 = XI_CALL_AT(-4, (uintptr_t)t18->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t19 = XI_CALL_AT(-4, (uintptr_t)t18->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t20 = (*out_edx);
     *out_edx = t20;
     return ((uint32_t)t19 & 0xffffff00u) | 1u;
 L_100a2871:;
     *out_eax = eax;
-    t11 = getMOTDSigForLang(-8, 0x0u, (uintptr_t)self, (*out_eax), reg_esi, reg_esi, out_ecx, &pnx_callee_esi);
+    t11 = (XI_AT(-8) getMOTDSigForLang(0u, (struct o_100a29f0_1 *)self, (*out_eax), reg_esi, (struct o_100a29f0_1 *)reg_esi, out_ecx, &pnx_callee_esi));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
     goto L_100a28a2;
 L_100a287a:;
-    if ((self->f_58 - 1u) > 0xcu)
+    if ((self->f_58_1 - 1u) > 0xcu)
     {
-        eax = self->f_58 - 1u;
+        eax = self->f_58_1 - 1u;
         goto L_100a28a2;
     }
-    eax = self->f_58 - 1u;
+    eax = self->f_58_1 - 1u;
     switch ((uint32_t)eax)
     {
         case 0:
@@ -163,7 +146,7 @@ L_100a2894:;
 L_100a289b:;
     *out_eax = eax;
     *out_edx = edx;
-    t16 = YmTask_YmTask_OnMove_step_ntTimeGetSec((uintptr_t)self, 0u, (uintptr_t)self, (*out_edx), (*out_edx), out_ecx, out_edx);
+    t16 = YmTask_YmTask_OnMove_step_ntTimeGetSec((struct o_100a2a20_0 *)self, 0u, (uintptr_t)self, (*out_edx), (*out_edx), out_ecx, out_edx);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -173,8 +156,6 @@ L_100a28b5:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef getMOTDSigForLang
-#undef YmTask_YmTask_OnMove_step_ntTimeGetSec
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

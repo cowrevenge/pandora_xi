@@ -21,7 +21,7 @@ void CBaseRenderer_Inactive(struct o_1025ed50_0 *param_1, uintptr_t *out_eax, ui
     else
     {
         ecx = param_1->f_50;
-        (XI_AT(-8) CRendererPosPassThru_ResetMediaTime((struct o_10267d90_0 *)ecx, in_edx, out_ecx, out_edx));
+        (XI_AT(-8) CRendererPosPassThru_ResetMediaTime((struct o_10267be0_1 *)ecx, in_edx, out_ecx, out_edx));
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }

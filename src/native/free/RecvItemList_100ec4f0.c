@@ -1,49 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec4f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ec4f0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "RecvItemList_100ec4f0.h"
 #include "gcZoneFlgClear_100fc2b0.h"
 
-uint32_t RecvItemList(uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t RecvItemList(uintptr_t arg3, uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3 + 4u));
-    t2 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    t3 = xi_ld8(XI_PTR(unsigned char *, arg3 + 8u));
-    t4 = xi_ld8(XI_PTR(unsigned char *, arg3 + 9u));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg3 + 4u));
-    xi_st32(XI_PTR(unsigned char *, t2 + t3 * 0xdecu + t4 * 0x2cu + 0x986cu), (uint32_t)(t1));
-    t6 = xi_ld8(XI_PTR(unsigned char *, arg3 + 0xau));
-    xi_st8(XI_PTR(unsigned char *, t2 + t3 * 0xdecu + t4 * 0x2cu + 0x9870u), (uint8_t)((uint8_t)t6));
+    uintptr_t t8;
+    t1 = ((struct o_100ec4f0_0 *)arg3)->f_4;
+    t2 = g_104dfd98;
+    t3 = ((struct o_100ec4f0_0 *)arg3)->f_8;
+    t4 = ((struct o_100ec4f0_0 *)arg3)->f_9;
+    t5 = ((struct o_100ec4f0_0 *)arg3)->f_4;
+    *(uint32_t *)((unsigned char *)t2 + XI_BY(0x986c, 0x98a4) + ((int32_t)t3) * XI_BY(3564, 3892) + ((int32_t)t4) * XI_BY(44, 48)) = t1;
+    t6 = ((struct o_100ec4f0_0 *)arg3)->f_a;
+    *(uint8_t *)((unsigned char *)t2 + XI_BY(0x9870, 0x98a8) + ((int32_t)t3) * XI_BY(3564, 3892) + ((int32_t)t4) * XI_BY(44, 48)) = (uint8_t)((uint8_t)t6);
     if (t5 != 0u)
     {
         eax = t1;
-        ecx = (arg3 & 0xffffff00u) | t6;
+        ecx = ((uint32_t)arg3 & 0xffffff00u) | t6;
         edx = t2;
     }
     else
     {
         edx = t2;
-        edi = t2 + t3 * 0xdecu + t4 * 0x2cu + 0x9868u;
+        edi = (uintptr_t)(((unsigned char *)t2 + XI_BY(0x9868, 0x98a0) + ((int32_t)t3) * XI_BY(3564, 3892) + ((int32_t)t4) * XI_BY(44, 48)));
         eax = 0u;
         ecx = 0xbu;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx)
+        {
+            ((struct o_100013c0_t3 *)edi)->f_0 = eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
     *out_eax = eax;
     *out_edx = edx;
-    t7 = gcZoneFlgClear((pnx_sp0_src - 0xcu), 0x800u, out_edx);
+    t7 = (XI_AT(-12) gcZoneFlgClear(0x800u, out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     return (t7 & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvItemList(a0, a1, a2, a3, a4) (XI_SP(a2) RecvItemList((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

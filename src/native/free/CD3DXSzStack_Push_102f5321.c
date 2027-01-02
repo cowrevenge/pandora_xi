@@ -4,15 +4,15 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = self;
@@ -25,13 +25,13 @@ uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintp
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t *t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     struct o_10109000_v5 *t8;
-    uint32_t t9;
+    uintptr_t t9;
     if (((struct o_102f5321_0 *)self)->f_4 != ((struct o_102f5321_0 *)self)->f_8)
     {
         ecx = self;
@@ -39,7 +39,7 @@ uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintp
         goto L_102f536d;
     }
     eax = ((struct o_102f5321_0 *)self)->f_8;
-    t1 = (((uint32_t)eax) * 4u) + 0x40u;
+    t1 = ((uint32_t)eax * 4u) + 0x40u;
     {
         l_10.f_0 = in_edi;
         l_c.f_0 = in_esi;
@@ -47,7 +47,7 @@ uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintp
         *out_edx = in_edx;
         t2 = ((uintptr_t *)(XI_AT(-24) Allocator_Generic(XI_ROOM(t1), &pnx_callee_eax, &reg_ecx, out_edx)));
     }
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t2 == 0)
     {
         goto L_102f5392;
@@ -58,7 +58,7 @@ uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintp
     if (((struct o_102f5321_0 *)self)->f_0 != 0)
     {
         esi = ((struct o_102f5321_0 *)self)->f_0;
-        t4 = ((struct o_102f5321_0 *)self)->f_4 << 2u;
+        t4 = (uint32_t)((struct o_102f5321_0 *)self)->f_4 << 2u;
         edi = (uintptr_t)((uintptr_t *)ebp);
         ecx = t4 >> 2u;
         while ((uint32_t)ecx)
@@ -71,18 +71,18 @@ uint32_t CD3DXSzStack_Push(uintptr_t self, uintptr_t arg1, uint32_t in_df, uintp
         ecx = t4 & 3u;
         while ((uint32_t)ecx)
         {
-            ((struct o_1027ba20_v1563 *)edi)->f_0_1 = (uint8_t)((struct o_1027ba20_v1563 *)esi)->f_0_1;
+            ((struct o_102b1a20_v1363 *)edi)->f_0_1 = (uint8_t)((struct o_102b1a20_v1363 *)esi)->f_0_1;
             esi = (uint32_t)esi + (in_df ? (-1) : 1u);
             edi = (uint32_t)edi + (in_df ? (-1) : 1u);
             ecx--;
         }
         t5 = ((struct o_102f5321_0 *)self)->f_0;
         (XI_AT(-24) operator_delete(t5, &pnx_callee_eax, &reg_ecx));
-        t6 = (uint32_t)(*out_edx);
+        t6 = (*out_edx);
         ecx = t5;
         edx = t6;
     }
-    ((struct o_102f5321_0 *)self)->f_8 = (uint32_t)(((struct o_102f5321_0 *)self)->f_8 + 0x10u);
+    ((struct o_102f5321_0 *)self)->f_8 = (uint32_t)((uint32_t)((struct o_102f5321_0 *)self)->f_8 + 0x10u);
     ((struct o_102f5321_0 *)self)->f_0 = (uintptr_t)((uintptr_t *)ebp);
 L_102f536d:;
     if (arg1 == 0)
@@ -141,13 +141,13 @@ L_102f539c:;
     t9 = ((struct o_102f5321_0 *)self)->f_4;
     t10 = ((struct o_102f5321_0 *)self)->f_0;
     ((struct o_102f5321_0 *)self)->f_10 = (uint32_t)(((uint32_t)ebp) + ((struct o_102f5321_0 *)self)->f_10);
-    ((uintptr_t *)t10)[(int32_t)t9] = (uintptr_t)((struct o_10109000_v5 *)eax);
+    ((uintptr_t *)t10)[(int32_t)((uint32_t)t9)] = (uintptr_t)((struct o_10109000_v5 *)eax);
 L_102f53c8:;
-    ((struct o_102f5321_0 *)self)->f_4 = (uint32_t)(((struct o_102f5321_0 *)self)->f_4 + 1u);
+    ((struct o_102f5321_0 *)self)->f_4 = (uint32_t)((uint32_t)((struct o_102f5321_0 *)self)->f_4 + 1u);
     eax = 0u;
     goto L_102f53cd;
 L_102f53bf:;
-    ((uintptr_t *)((struct o_102f5321_0 *)self)->f_0)[(int32_t)(((struct o_102f5321_0 *)self)->f_4)] = 0u;
+    ((uintptr_t *)((struct o_102f5321_0 *)self)->f_0)[(int32_t)((uint32_t)((struct o_102f5321_0 *)self)->f_4)] = 0u;
     goto L_102f53c8;
     return 0u;
 }
@@ -156,4 +156,4 @@ L_102f53bf:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXSzStack_Push(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) CD3DXSzStack_Push((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CD3DXSzStack_Push(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) CD3DXSzStack_Push((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

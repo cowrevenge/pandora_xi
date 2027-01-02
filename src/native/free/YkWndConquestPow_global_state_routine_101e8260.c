@@ -28,7 +28,7 @@ L_101e827f:;
         eax = (uintptr_t)(((uint8_t *)eax) + (3));
         goto L_101e827f;
     }
-    eax = (uintptr_t)(&g_10381b93);
+    eax = (uintptr_t)(((struct o_10381b93 *)&g_10381b70.a_1c[0].a_0[0].p_7));
 L_101e8295:;
     ((uint8_t *)eax)[-1] = (uint8_t)3u;
     *((uint8_t *)eax) = (uint8_t)3u;

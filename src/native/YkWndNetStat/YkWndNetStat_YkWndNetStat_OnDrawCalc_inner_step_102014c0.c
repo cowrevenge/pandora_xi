@@ -1,33 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102014c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102014c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h"
 
-void YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax)
+void YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(struct o_101df440_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if (param_2 == -1) {
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 20u)) + 1);
-        *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(iVar1);
-;
-        if (1 < iVar1) {
-          *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
-;
-          *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-          return;
+    *out_eax = param_2;
+    uintptr_t iVar1;
+    if (param_2 == -1)
+    {
+        iVar1 = (uint32_t)((uint32_t)((uint32_t)param_1->a_0[0].f_14_4 + 1));
+        param_1->a_0[0].f_14_4 = iVar1;
+        if (1 < (uint32_t)iVar1)
+        {
+            param_1->a_0[0].f_14_4 = 0;
+            *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = 0;
+            return;
         }
-      }
-      else {
-        *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(param_2);
-;
-      }
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    }
+    else
+    {
+        param_1->a_0[0].f_14_4 = param_2;
+    }
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(a0, a1, a2) YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((struct o_101df440_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

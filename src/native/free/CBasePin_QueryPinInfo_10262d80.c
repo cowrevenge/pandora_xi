@@ -9,7 +9,7 @@ uint32_t CBasePin_QueryPinInfo(void *self, struct o_10262d80_1 *arg1, struct o_1
     uintptr_t eax;
     void *ecx;
     uint32_t edx;
-    struct o_1000be50_v51 *t1;
+    struct o_1000d400_0 *t1;
     void *t2;
     uint32_t t3;
     uintptr_t t4;
@@ -40,8 +40,8 @@ L_10262d92:;
     {
         eax = (uintptr_t)arg1->f_1c;
         *out_edx = in_edx;
-        t1 = ((struct o_10261800_v116 *)eax)->f_c;
-        XI_CALL_AT(0, (uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&((struct o_10261800_v116 *)eax)->f_c));
+        t1 = ((struct o_1025ebf0_v40 *)eax)->f_c;
+        XI_CALL_AT(0, (uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&((struct o_1025ebf0_v40 *)eax)->f_c));
         t2 = ((void *)(*out_ecx));
         t3 = (uint32_t)(*out_edx);
         ecx = t2;

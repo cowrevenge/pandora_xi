@@ -4,7 +4,7 @@
 
 void CTkEquip_CTkEquip_CloseWindow(struct o_101333a0_0 *param_1)
 {
-    param_1->f_4_1 = (uint8_t)0;
+    param_1->a_0[0].f_4_1 = (uint8_t)0;
     return;
 }
 

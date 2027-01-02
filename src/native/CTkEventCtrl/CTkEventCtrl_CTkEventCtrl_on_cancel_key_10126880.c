@@ -10,7 +10,7 @@ void CTkEventCtrl_CTkEventCtrl_on_cancel_key(struct o_10126880_0 *param_1, uintp
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
+    uintptr_t reg_ebp = in_ebp;
     uintptr_t reg_ebx = in_ebx;
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = in_esi;

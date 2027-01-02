@@ -17,7 +17,7 @@ void CMoSpline_ReleaseRef(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ec
         if (((struct o_10063b20_0 *)param_1)->f_4 != 0)
         {
             ecx = ((struct o_10063b20_0 *)param_1)->f_4;
-            XI_CALL((uintptr_t)(*ecx)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+            XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)(*ecx) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         }
         ((struct o_10063b20_0 *)param_1)->f_4 = 0;
     }

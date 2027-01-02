@@ -21,18 +21,18 @@ uint32_t TargetMenu_Is1FFDifferentFromActer(uintptr_t self, uintptr_t arg1)
         eax = arg1;
         goto L_10133a70;
     }
-    if (((struct o_10077cf0_v12 *)edx)->f_1ff == 8u)
+    if (((struct o_10077950_v12 *)edx)->f_1ff == 8u)
     {
-        eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_10077cf0_v12 *)edx)->f_1ff;
+        eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_10077950_v12 *)edx)->f_1ff;
         goto L_10133a70;
     }
-    eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_10077cf0_v12 *)edx)->f_1ff;
+    eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_10077950_v12 *)edx)->f_1ff;
     if (((uint8_t)eax) != 9u)
     {
         goto L_10133a7b;
     }
 L_10133a70:;
-    if (((struct o_1008e8d0_1 *)edx)->f_1ff == ((uint8_t)ecx))
+    if (((struct o_1008e8d0_1 *)edx)->a_0[15].f_1f_1 == ((uint8_t)ecx))
     {
         goto L_10133a7b;
     }

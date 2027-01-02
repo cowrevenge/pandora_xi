@@ -29,7 +29,7 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    self->f_0 = (uintptr_t)c_10338e18;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10338e18;
     if (g_10663484 == 0)
     {
         eax = in_eax;
@@ -54,7 +54,7 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
         {
             *out_edx = edx;
             pnx_callee_esi = reg_esi;
-            (XI_AT(-12) YkWndBazarList_dtor((struct o_101de000_0 *)esi, (*out_eax), out_ecx, out_edx, &pnx_callee_esi));
+            (XI_AT(-12) YkWndBazarList_dtor((struct o_10112000_v120 *)esi, (*out_eax), out_ecx, out_edx, &pnx_callee_esi));
             t4 = 0u;
         }
         t5 = (uint32_t)(*out_ecx);
@@ -83,7 +83,7 @@ void YkWndBazarMenu_dtor(struct o_101dcf00_0 *self, uint32_t in_eax, uint32_t in
         eax = t12;
         edx = t13;
     }
-    self->f_0 = (uintptr_t)c_10333360;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;

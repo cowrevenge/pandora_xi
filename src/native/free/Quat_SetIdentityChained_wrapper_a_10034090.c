@@ -23,7 +23,7 @@ L_1003409c:;
     reg_edx = edx;
     {
         pnx_callee_eax = reg_eax;
-        t1 = (Quat_SetIdentityChained((struct x_KzFQuat *)esi, &pnx_callee_eax, &reg_edx), pnx_callee_eax);
+        t1 = (Quat_SetIdentityChained((struct o_10003710_v59 *)esi, &pnx_callee_eax, &reg_edx), pnx_callee_eax);
     }
     t2 = (uint32_t)reg_edx;
     eax = t1;

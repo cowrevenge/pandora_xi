@@ -1,32 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10286780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10286780 */
+#define XI_TYPED
 #include "sqmdDMBUpdaterEncode_inner_step_10286780.h"
 
-uint32_t sqmdDMBUpdaterEncode_inner_step(uint32_t arg1, uint32_t arg2)
+uintptr_t sqmdDMBUpdaterEncode_inner_step(struct o_10286780_0 *arg1, uintptr_t arg2)
 {
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1 + 0x58u)) <= 0) goto L_102867ad;
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x58u));
-    eax = 0u;
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1 + 0x54u));
-    esi = 0u;
-L_10286799: ;
-    if ((xi_ld32(XI_PTR(unsigned char *, edx)) >> 8u & 4u) == 0u) goto L_102867a5;
-    if (esi == arg2) goto L_102867b2;
-    esi = esi + 1u;
-L_102867a5: ;
-    if ((int32_t)(eax + 1u) < (int32_t)ecx)
+    if (((int32_t)arg1->f_58) <= 0)
     {
-        eax = eax + 1u;
-        edx = edx + 4u;
+        goto L_102867ad;
+    }
+    ecx = arg1->f_58;
+    eax = 0u;
+    edx = (uintptr_t)arg1->f_54;
+    esi = 0u;
+L_10286799:;
+    if ((((*((uint32_t *)edx)) >> 8u) & 4u) == 0u)
+    {
+        goto L_102867a5;
+    }
+    if (esi == arg2)
+    {
+        goto L_102867b2;
+    }
+    esi = esi + 1u;
+L_102867a5:;
+    if (((int32_t)((uint32_t)eax + 1u)) < ((int32_t)ecx))
+    {
+        eax = (uint32_t)eax + 1u;
+        edx = (uintptr_t)(((uint32_t *)edx) + (1));
         goto L_10286799;
     }
-L_102867ad: ;
+L_102867ad:;
     eax = 0xefbeddbau;
-L_102867b2: ;
+L_102867b2:;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdDMBUpdaterEncode_inner_step(a0, a1) ((uint32_t)(uintptr_t)sqmdDMBUpdaterEncode_inner_step((struct o_10286780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

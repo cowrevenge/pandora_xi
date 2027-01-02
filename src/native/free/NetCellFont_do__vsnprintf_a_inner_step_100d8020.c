@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d8020 */
 #define XI_TYPED
 #include "NetCellFont_do__vsnprintf_a_inner_step_100d8020.h"
-
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uint32_t NetCellFont_do__vsnprintf_a_inner_step(uintptr_t arg1, uintptr_t arg2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -66,12 +60,10 @@ L_100d802f:;
         eax = ((uint32_t)arg2 & 0xffffff00u) | (*((uint8_t *)arg2));
     }
     ((struct o_100d8020_v14 *)ecx)->f_3 = (uint8_t)((uint8_t)eax);
-    t8 = fn_10312090((uintptr_t)(&((struct o_100d8020_v14 *)ecx)->p_4), arg1, 0x40u, eax, (*out_edx), out_edx);
+    t8 = fn_10312090((struct o_10001520_v178 *)(&((struct o_100d8020_v14 *)ecx)->p_4), arg1, 0x40u, eax, (*out_edx), out_edx);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
-
-#undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define NetCellFont_do__vsnprintf_a_inner_step(a0, a1, a2, a3, a4, a5) NetCellFont_do__vsnprintf_a_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

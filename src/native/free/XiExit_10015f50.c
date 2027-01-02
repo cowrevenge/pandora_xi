@@ -22,7 +22,7 @@ uintptr_t XiExit(uintptr_t in_edx, uintptr_t *out_edx, uintptr_t in_eax)
     {
         ecx = g_10662dcc;
         reg_eax = in_eax;
-        t1 = (XI_AT(-4) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)ecx));
+        t1 = (XI_AT(-4) XiFileManager_fileSystemUninit((struct o_1015bc40_v133 *)ecx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

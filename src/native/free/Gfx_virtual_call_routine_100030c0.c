@@ -45,10 +45,10 @@ void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintpt
     else
     {
         eax = (uintptr_t)self->f_4;
-        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
-        *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
-        t5 = *((struct o_100030c0_v5 **)eax);
-        t6 = XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        *out_eax = (uintptr_t)((struct o_100030c0_v11 *)eax);
+        *out_edx = (uintptr_t)((struct o_100030c0_v11 *)eax)->a_0[0].f_0;
+        t5 = ((struct o_100030c0_v11 *)eax)->a_0[0].f_0;
+        t6 = XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v11 *)eax));
         t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
         self->f_4 = 0;
@@ -56,7 +56,7 @@ void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintpt
         ecx = t7;
         edx = t8;
     }
-    if (self->f_44 != 0u)
+    if (self->f_44 != 0)
     {
         esi = self->f_44;
         (XI_AT(-12) operator_delete(esi, &pnx_callee_eax, out_ecx));

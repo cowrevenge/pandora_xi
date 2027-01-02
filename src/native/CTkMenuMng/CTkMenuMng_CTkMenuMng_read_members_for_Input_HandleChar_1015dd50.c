@@ -8,8 +8,8 @@ uintptr_t CTkMenuMng_CTkMenuMng_read_members_for_Input_HandleChar(struct o_1015d
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = in_eax;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     struct o_101185c0_0 *ecx;
     uintptr_t t1;
     if (param_1->f_54 == 0)

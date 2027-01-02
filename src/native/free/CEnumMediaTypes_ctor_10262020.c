@@ -28,7 +28,7 @@ uintptr_t CEnumMediaTypes_ctor(uint32_t pnx_entry, struct o_10262020_1 *self, ui
         default:
             break;
     }
-    self->f_8 = (struct o_1000c050_v5 **)arg1;
+    self->f_8 = (struct o_100083d0_v160 **)arg1;
     self->f_4 = 0u;
     self->f_10 = 1u;
     self->f_0 = (uintptr_t)c_10340780;

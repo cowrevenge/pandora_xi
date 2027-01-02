@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "gcGroupNumGet_100e8f70.h"
 
-uintptr_t gcGroupNumGet(uint32_t arg1, uint32_t in_eax)
+uintptr_t gcGroupNumGet(uint32_t arg1, uintptr_t in_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uint32_t edi;
     uintptr_t edx;
@@ -24,13 +24,13 @@ uintptr_t gcGroupNumGet(uint32_t arg1, uint32_t in_eax)
         edi = 0u;
         goto L_100e8f92;
     }
-    eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
+    eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg1);
 L_100e8f89:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 L_100e8f8d:;
     edi = 1u;
 L_100e8f92:;
-    eax = in_eax & 0xffffff00u;
+    eax = (uint32_t)in_eax & 0xffffff00u;
     ecx = edx + 0x580cu;
     esi = 0x14u;
 L_100e8fa2:;
@@ -45,7 +45,7 @@ L_100e8fa2:;
             goto L_100e8fbe;
         }
     L_100e8fbc:;
-        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
+        eax = (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(((uint8_t)((uint32_t)eax)) + 1u));
     }
 L_100e8fbe:;
     if (esi != 1u)
@@ -54,9 +54,9 @@ L_100e8fbe:;
         esi = esi - 1u;
         goto L_100e8fa2;
     }
-    return eax;
+    return (uint32_t)eax;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupNumGet(a0, a1) ((uint32_t)(uintptr_t)gcGroupNumGet((a0), (a1)))
+#define gcGroupNumGet(a0, a1) ((uint32_t)(uintptr_t)gcGroupNumGet((a0), (uintptr_t)(uintptr_t)(a1)))

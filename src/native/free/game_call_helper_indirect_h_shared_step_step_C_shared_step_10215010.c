@@ -6,7 +6,7 @@ void game_call_helper_indirect_h_shared_step_step_C_shared_step(struct o_1021501
 {
     if (param_1->f_10c == 0)
     {
-        ((struct o_100088f0_v38 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4c = (uint8_t)2;
+        ((struct o_100016c0_v725 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)))->f_4c = (uint8_t)2;
     }
     return;
 }

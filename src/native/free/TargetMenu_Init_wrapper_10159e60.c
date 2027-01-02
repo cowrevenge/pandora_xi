@@ -18,10 +18,10 @@ uintptr_t TargetMenu_Init_wrapper(uint32_t in_eax, uintptr_t *out_edx, uintptr_t
     uint32_t in_edi = 0u;
     uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     eax = in_eax;
     edx = in_edx;
     esi = (uintptr_t)(&g_10579d38);
@@ -33,7 +33,7 @@ L_10159e6c:;
         *out_edx = edx;
         t1 = ((XI_AT(-12) TargetMenu_Init((struct o_1015af80_0 *)((struct o_10159e60_v10 *)esi), (*out_esi), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     eax = t1;
     edx = t2;
     if (edi != 1u)

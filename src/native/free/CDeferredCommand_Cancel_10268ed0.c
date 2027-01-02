@@ -48,7 +48,6 @@ uintptr_t CDeferredCommand_Cancel(uint32_t pnx_entry, struct o_10268ed0_1 *arg1,
         default:
             break;
     }
-E_10268ed0:;
     if (arg1->f_4 != 0)
     {
         ecx = (uintptr_t)arg1->f_4;
@@ -60,9 +59,9 @@ E_10268edc:;
 L_10268ee5:;
 E_10268ee5:;
     *out_eax = (uintptr_t)(*((struct o_100057d0_v234 **)ecx));
-    *out_edx = (uintptr_t)(((struct o_n18709 *)((unsigned char *)arg1 - 12)));
+    *out_edx = (uintptr_t)(((struct o_n22642 *)((unsigned char *)arg1 - 12)));
     t1 = *((struct o_100057d0_v234 **)ecx);
-    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100057d0_v234 **)ecx), (uintptr_t)(((struct o_n18709 *)((unsigned char *)arg1 - 12))));
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_c, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100057d0_v234 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)(((struct o_n22642 *)((unsigned char *)arg1 - 12))));
     t3 = (*out_edx);
     if (((int32_t)t2) < 0)
     {
@@ -79,7 +78,6 @@ E_10268ee5:;
 E_10268efb:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return eax;
     return eax;
 }
 

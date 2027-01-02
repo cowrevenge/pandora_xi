@@ -4,7 +4,7 @@
 #include "CEnv_CEnv_IsStereoMode_1000d660.h"
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 
-void KO_MapLocation_fn_1000bb90(struct o_1000bb90_0 *self, struct o_1000bb90_1 *arg1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void KO_MapLocation_fn_1000bb90(struct o_1000bb90_0 *self, struct o_10002130_13 *arg1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -16,24 +16,24 @@ void KO_MapLocation_fn_1000bb90(struct o_1000bb90_0 *self, struct o_1000bb90_1 *
     uint32_t eax;
     uintptr_t ecx;
     uint32_t t1;
-    struct o_1000bb90_v21 **t10;
-    struct o_1000bb90_v21 *t11;
+    struct o_1000bb90_v19 *t10;
+    uintptr_t t11;
     uintptr_t t12;
-    struct o_1000bb90_v21 **t13;
-    struct o_1000bb90_v21 *t14;
+    struct o_1000bb90_v19 *t13;
+    uintptr_t t14;
     uint32_t t15;
-    struct o_1000bb90_v21 **t16;
-    struct o_1000bb90_v21 *t17;
+    struct o_1000bb90_v19 *t16;
+    uintptr_t t17;
     uintptr_t t18;
-    struct o_1000bb90_v21 **t19;
+    struct o_1000bb90_v19 *t19;
     uint32_t t2;
     uintptr_t t20;
     uint32_t t21;
-    struct o_1000bb90_v21 **t22;
-    struct o_1000bb90_v21 *t23;
+    struct o_1000bb90_v19 *t22;
+    uintptr_t t23;
     uint32_t t24;
     uintptr_t t25;
-    struct o_1000bb90_v21 **t26;
+    struct o_1000bb90_v19 *t26;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -92,33 +92,33 @@ void KO_MapLocation_fn_1000bb90(struct o_1000bb90_0 *self, struct o_1000bb90_1 *
             {
                 ecx = self->f_82c;
                 t10 = self->f_c;
-                *out_edx = (uintptr_t)(*t10);
-                t11 = *t10;
-                XI_CALL_AT(-4, (uintptr_t)t11->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)ecx);
+                *out_edx = t10->f_0;
+                t11 = t10->f_0;
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t11)->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t10, (uintptr_t)0u, (uintptr_t)ecx);
                 t12 = (*out_edx);
                 t13 = self->f_c;
-                t14 = *t13;
-                XI_CALL_AT(-4, (uintptr_t)t14->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)t14, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)0x144u);
+                t14 = t13->f_0;
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t14)->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)t14, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)0x144u);
                 t15 = (uint32_t)(*out_ecx);
                 t16 = self->f_c;
-                *out_edx = (uintptr_t)(*t16);
-                t17 = *t16;
-                XI_CALL_AT(-4, (uintptr_t)t17->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t15, (uintptr_t)0u, 3u, (uintptr_t)t16, (uintptr_t)7u, (uintptr_t)0u);
+                *out_edx = t16->f_0;
+                t17 = t16->f_0;
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t17)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t15, (uintptr_t)0u, 3u, (uintptr_t)t16, (uintptr_t)7u, (uintptr_t)0u);
                 t18 = (*out_edx);
                 t19 = self->f_c;
                 *out_edx = t18;
-                XI_CALL_AT(-4, (uintptr_t)(*t19)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*t19), (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)0xeu, (uintptr_t)0u);
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t19->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t19->f_0, (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)0xeu, (uintptr_t)0u);
                 t20 = (*out_edx);
                 (XI_AT(-24) KO_MapLocation_fn_1000cd00((struct o_1000cd00_0 *)self, 0x1cu, 5u, 2u, (uintptr_t)(&g_10456678), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
                 t21 = (uint32_t)(*out_ecx);
                 t22 = self->f_c;
-                *out_edx = (uintptr_t)(*t22);
-                t23 = *t22;
-                XI_CALL_AT(-4, (uintptr_t)t23->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t21, (uintptr_t)0u, 3u, (uintptr_t)t22, (uintptr_t)7u, (uintptr_t)1u);
+                *out_edx = t22->f_0;
+                t23 = t22->f_0;
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t23)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t21, (uintptr_t)0u, 3u, (uintptr_t)t22, (uintptr_t)7u, (uintptr_t)1u);
                 t24 = (uint32_t)(*out_ecx);
                 t25 = (*out_edx);
                 t26 = self->f_c;
-                XI_CALL_AT(-4, (uintptr_t)(*t26)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 3u, (uintptr_t)t26, (uintptr_t)0xeu, (uintptr_t)1u);
+                XI_CALL_AT(-4, (uintptr_t)((struct o_1000bb90_v21 *)t26->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 3u, (uintptr_t)t26, (uintptr_t)0xeu, (uintptr_t)1u);
             }
         }
     }
@@ -126,4 +126,4 @@ void KO_MapLocation_fn_1000bb90(struct o_1000bb90_0 *self, struct o_1000bb90_1 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_MapLocation_fn_1000bb90(a0, a1, a2, a3, a4, a5) (XI_SP(a3) KO_MapLocation_fn_1000bb90((struct o_1000bb90_0 *)(uintptr_t)(a0), (struct o_1000bb90_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define KO_MapLocation_fn_1000bb90(a0, a1, a2, a3, a4, a5) (XI_SP(a3) KO_MapLocation_fn_1000bb90((struct o_1000bb90_0 *)(uintptr_t)(a0), (struct o_10002130_13 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

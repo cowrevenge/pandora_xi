@@ -4,7 +4,7 @@
 
 void CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a(struct o_10136500_0 *param_1)
 {
-    param_1->f_60_2 = (uint16_t)0;
+    param_1->a_0[0].f_60_2 = (uint16_t)0;
     return;
 }
 

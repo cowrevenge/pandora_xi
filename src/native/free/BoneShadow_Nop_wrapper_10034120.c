@@ -18,7 +18,8 @@ uint32_t BoneShadow_Nop_wrapper(uint32_t in_edi, uint32_t in_esi, uint32_t resul
 L_1003412c:;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (uint32_t)KzFQuat_fn_10032a70();
+    KzFQuat_fn_10032a70();
+    t1 = 0u;
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

@@ -7,7 +7,7 @@ uintptr_t CBaseOutputPin_CompleteConnect(struct o_10263010_0 *param_1, uint32_t 
     uintptr_t reg_eax = in_eax;
     uintptr_t eax;
     uintptr_t t1;
-    struct o_1001b230_v8 *t2;
+    struct o_10263010_v4 *t2;
     uintptr_t t3;
     t1 = param_1->f_9c;
     reg_eax = (uintptr_t)param_1->f_0;

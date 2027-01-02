@@ -15,27 +15,27 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     float l_4;
-    struct x_XiDateTime a_4;
-    a_4.tick_count = (uint32_t)arg1;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg1;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = in_ebp;
@@ -65,14 +65,14 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
     uintptr_t t21;
     uintptr_t t22;
     uintptr_t t23;
-    uintptr_t t24;
+    uint32_t t24;
     uint32_t t25;
-    uintptr_t t26;
-    uintptr_t t27;
-    uintptr_t t28;
+    uint32_t t26;
+    struct o_100aca30_v26 *t27;
+    uint32_t t28;
     uint32_t t29;
     uintptr_t t3;
-    uintptr_t t30;
+    uint32_t t30;
     uintptr_t t31;
     uintptr_t t4;
     uintptr_t t5;
@@ -84,7 +84,7 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
     l_18.f_0 = arg1;
     self->f_5f0 = arg1;
     *out_edx = in_edx;
-    t1 = VCalibrate2_fn_1017ad90((struct o_1017ad90_0 *)g_10631f24, arg1);
+    t1 = ((struct o_100c3a60_v11 *)VCalibrate2_fn_1017ad90((struct o_100426f0_1 *)g_10631f24, arg1));
     t2 = (*out_edx);
     self->f_5c4 = t1;
     if (t1 == 0)
@@ -168,7 +168,7 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
         t22 = (*out_edx);
         l_20.f_0 = (uint32_t)(t20 << 6u);
         t23 = (XI_AT(-36) Mem_AllocObject(t21, t20 << 6u, 4u, t22, out_ecx, out_edx));
-        t24 = (*out_edx);
+        t24 = (uint32_t)(*out_edx);
         self->f_5c8 = t23;
         if (t23 == 0)
         {
@@ -177,12 +177,12 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
         else
         {
             edx = t24;
-            *out_edx = edx;
+            *out_edx = (uint32_t)edx;
             {
                 pnx_callee_eax = (*out_eax);
                 t25 = (XiLiftActor_GetModelNum((struct o_100c3be0_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
             }
-            t26 = (*out_edx);
+            t26 = (uint32_t)(*out_edx);
             if (((int32_t)t25) <= 0)
             {
                 goto L_100c3b86;
@@ -192,19 +192,19 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
             ebx = 0u;
             edi = 0u;
         L_100c3b66:;
-            t27 = ebx + (uint32_t)self->f_5c8;
-            l_18.f_0 = t27;
+            t27 = (struct o_100aca30_v26 *)XI_NARROW(ebx + (uint32_t)self->f_5c8);
+            l_18.f_0 = (uintptr_t)t27;
             l_1c.f_0 = edi;
             *out_ebx = ebx;
-            *out_edx = edx;
-            XiLiftActor_GetLiftMatrix((struct o_100c3c00_0 *)self, (struct x_YmKeyFrame *)(*out_eax), out_ecx, out_edx);
-            t28 = (*out_edx);
+            *out_edx = (uint32_t)edx;
+            XiLiftActor_GetLiftMatrix((struct o_100c3c00_0 *)self, (*out_eax), out_ecx, out_edx, edi, t27);
+            t28 = (uint32_t)(*out_edx);
             *out_edx = t28;
             {
                 pnx_callee_eax = (*out_eax);
                 t29 = (XiLiftActor_GetModelNum((struct o_100c3be0_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
             }
-            t30 = (*out_edx);
+            t30 = (uint32_t)(*out_edx);
             if (((int32_t)((uint32_t)edi + 1u)) < ((int32_t)t29))
             {
                 eax = t29;
@@ -216,8 +216,8 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
         L_100c3b86:;
             l_18.f_0 = arg1;
             l_1c.f_0 = 1u;
-            l_20.f_0 = (uintptr_t)(&a_4);
-            t31 = (XI_AT(-36) SqsSePlay((void *)((struct o_10046380_v14 *)g_1065cb04)->f_1ac, &a_4, 1u, arg1, reg_ebp, (*out_ebx), reg_edi, reg_esi, out_edx));
+            l_20.f_0 = (uintptr_t)(&arg_at_4);
+            t31 = (XI_AT(-36) SqsSePlay((void *)((struct o_1003d9a0_v19 *)g_1065cb04)->f_1ac, (struct x_XiDateTime *)(&arg_at_4), 1u, arg1, reg_ebp, (*out_ebx), reg_edi, reg_esi, out_edx));
             self->f_5f4 = arg1;
             eax = t31;
         }
@@ -226,7 +226,7 @@ uintptr_t XiLiftActor_SetLift(struct o_100c3a60_0 *self, uintptr_t arg1, uintptr
     return eax;
 }
 
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

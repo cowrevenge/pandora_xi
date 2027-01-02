@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
 
-uint32_t TextInputFiles_ReleaseSemaphoreAt4(struct o_1001b0f0_v31 *self, uintptr_t eax)
+uint32_t TextInputFiles_ReleaseSemaphoreAt4(struct o_1001af60_v5 *self, uintptr_t eax)
 {
     uint32_t reg_eax = 0u;
     uint32_t reg_edx = 0u;
@@ -24,4 +24,4 @@ uint32_t TextInputFiles_ReleaseSemaphoreAt4(struct o_1001b0f0_v31 *self, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_ReleaseSemaphoreAt4(a0, a1) TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define TextInputFiles_ReleaseSemaphoreAt4(a0, a1) TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

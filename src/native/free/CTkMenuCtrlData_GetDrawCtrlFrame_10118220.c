@@ -2,25 +2,19 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-
-/* not converted yet: CTkObList_GetNext */
-#ifdef XI_JUDGE32
 #include "CTkObList_GetNext_10126520.h"
-#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(struct o_101181d0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t saved_ebp, uintptr_t saved_ebx, uintptr_t saved_edi, uintptr_t saved_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = eax;
@@ -56,7 +50,7 @@ L_10118230:;
     }
     l_c.f_0 = (uintptr_t)(&l_4);
     reg_eax = (uintptr_t)(&l_4);
-    t3 = ((uint16_t *)CTkObList_GetNext((uintptr_t)(&l_4), edx, &reg_edx));
+    t3 = ((uint16_t *)CTkObList_GetNext((struct o_100016c0_v553 **)(&l_4), edx, &reg_edx));
     t4 = reg_edx;
     v_eax = (uintptr_t)t3;
     edx = t4;
@@ -74,7 +68,6 @@ L_1011824d:;
     return 0u;
 }
 
-#undef CTkObList_GetNext
 #undef l_4
 #undef l_8
 #undef l_c

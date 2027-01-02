@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t menu_iteminfo_fn_1013d760(struct o_1013d760_0 *param_1, uint32_t esi, uint32_t in_eax, uint32_t arg_0x0, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
+void menu_iteminfo_fn_1013d760_1013d760(uint32_t in_eax, struct o_1013d760_1 *self, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_iteminfo_fn_1013d760(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) menu_iteminfo_fn_1013d760((struct o_1013d760_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define menu_iteminfo_fn_1013d760_1013d760(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) menu_iteminfo_fn_1013d760_1013d760((a0), (struct o_1013d760_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
 #endif

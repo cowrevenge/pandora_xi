@@ -2,10 +2,11 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_clear_member_helper_1005e4d0.h"
 
-void CMoSchedularTask_Interpret_clear_member_helper(struct o_1005e4d0_0 *param_1)
+uint32_t CMoSchedularTask_Interpret_clear_member_helper(struct o_1005e4d0_0 *param_1)
 {
-    param_1->f_200 = 0;
-    return;
+    uint32_t in_eax = 0u;
+    param_1->f_200 = 0u;
+    return in_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

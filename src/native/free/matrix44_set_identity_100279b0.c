@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t matrix44_set_identity(struct o_100279b0_0 *param_1)
+uint32_t matrix44_set_identity(struct o_10003890_v407 *param_1)
 {
     param_1->f_4 = 0u;
     param_1->f_8 = 0u;
@@ -24,4 +24,4 @@ uint32_t matrix44_set_identity(struct o_100279b0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define matrix44_set_identity(a0) matrix44_set_identity((struct o_100279b0_0 *)(uintptr_t)(a0))
+#define matrix44_set_identity(a0) matrix44_set_identity((struct o_10003890_v407 *)(uintptr_t)(a0))

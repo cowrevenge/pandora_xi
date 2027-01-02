@@ -11,7 +11,7 @@ void sqmdModel_GetItemName_wrapper_b(uintptr_t param_1, uintptr_t param_2, uintp
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)(*out_ecx), 2u, (*out_eax), param_2, (*out_edx), (struct o_10001e70_v187 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)(*out_ecx), 2u, (*out_eax), param_2, (*out_edx), (struct o_10001520_v178 *)in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     return;
 }
 

@@ -9,7 +9,7 @@ void FsTextInput_fn_101b94e0(struct o_100141c0_0 *param_1, uint32_t param_2, uin
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) FsSemaphoreSubA_deleting_dtor_inner_step((struct o_1001b4e0_0 *)param_1, (uint32_t)(*out_edx), out_eax, out_edx)), (uint32_t)(*out_eax));
+    *out_eax = ((XI_AT(-8) FsSemaphoreSubA_deleting_dtor_inner_step((struct o_10119550_v414 *)param_1, (uint32_t)(*out_edx), out_eax, out_edx)), (uint32_t)(*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

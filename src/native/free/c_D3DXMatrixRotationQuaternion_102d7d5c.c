@@ -21,7 +21,7 @@ uintptr_t c_D3DXMatrixRotationQuaternion(uintptr_t arg_0x4, uintptr_t arg_0x8, d
     double d7;
     double d8;
     double d9;
-    struct o_10028170_0 *t14;
+    struct o_10027e90_1 *t14;
     struct o_10026ef0_0 *t2;
     d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_10026ef0_0 *)arg_0x8)->f_0) * ((double)g_10329990)));
     t2 = ((struct o_10026ef0_0 *)arg_0x8);
@@ -38,7 +38,7 @@ uintptr_t c_D3DXMatrixRotationQuaternion(uintptr_t arg_0x4, uintptr_t arg_0x8, d
     d12 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x8)) * ((double)t2->f_c));
     d13 = xi_fr(pnx_fcw, d1 * ((double)t2->f_c));
     arg_0x8 = xi_as_u32((float)((float)d10));
-    t14 = ((struct o_10028170_0 *)arg_0x4);
+    t14 = ((struct o_10027e90_1 *)arg_0x4);
     d15 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, 1.0 - d9) - xi_fr(pnx_fcw, d5 * ((double)t2->f_8)));
     d16 = xi_fr(pnx_fcw, d5 * ((double)t2->f_8));
     t14->f_0 = (float)((float)d15);

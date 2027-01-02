@@ -2,53 +2,25 @@
 #define XI_TYPED
 #include "gcLoginChrCreatePreProc_100ee900.h"
 #include "NetCellFont_ResetCounter_100edea0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "gcLoginGetError_100ef8f0.h"
+#include "gcLoginSetInfoMationString_100f0000.h"
 #include "net_connection_timeout_poll_100edeb0.h"
 #include "ntTcpDLLRequestCreateChrPre_10115b20.h"
 #include "ntTcpDLLRequestGetWork_10115970.h"
 #include "ntTcpDLLRequestResetError_10115820.h"
 #include "ntTcpDLLRequestSetWork_10115930.h"
-
-/* not converted yet: gcLoginSetInfoMationString */
-#ifdef XI_JUDGE32
-#include "gcLoginSetInfoMationString_100f0000.h"
-#define gcLoginSetInfoMationString(a0) ((uintptr_t)(uint32_t)(gcLoginSetInfoMationString)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcLoginSetInfoMationString(uintptr_t);
-#endif
-/* not converted yet: ntTcpDLLStatus */
-#ifdef XI_JUDGE32
 #include "ntTcpDLLStatus_10115d50.h"
-#ifdef XI_STACK
-#define ntTcpDLLStatus(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(ntTcpDLLStatus)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define ntTcpDLLStatus(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(ntTcpDLLStatus)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t ntTcpDLLStatus(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ntTcpDLLStatus(sp, ...) (ntTcpDLLStatus)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
+
 uintptr_t gcLoginChrCreatePreProc(uint32_t pnx_entry, void *self, uintptr_t arg1, void *arg2, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -501,14 +473,14 @@ E_100ee944:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t22 = StringPageDestroyAll(-20, (uintptr_t)((void *)(*out_ecx)), 0x17u, (*out_edx), 8u, 0x17u, &pnx_callee_eax, out_ecx, out_edx);
+    t22 = StringPageDestroyAll(((void *)(*out_ecx)), 0x17u, (*out_edx), 8u, 0x17u, &pnx_callee_eax, out_ecx, out_edx);
     t23 = (*out_ecx);
     t24 = (*out_edx);
-    ((uint32_t)gcLoginSetInfoMationString(t22));
+    gcLoginSetInfoMationString(t22);
     ((struct o_100e19a0_v0 *)g_104df770)->f_136ac = 0u;
     t25 = g_104df770 + 0x136dcu;
     t26 = ((struct o_100e19a0_v0 *)g_104df770)->f_13690;
-    (ntTcpDLLRequestSetWork((struct o_10115930_0 *)t26, (struct o_10001e70_v187 *)t25, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (ntTcpDLLRequestSetWork((struct o_10115930_0 *)t26, (struct o_10002760_0 *)t25, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t27 = (uint32_t)(*((uintptr_t *)arg1)) + 1u;
     *((uintptr_t *)arg1) = t27;
     *out_esi = in_esi;
@@ -517,7 +489,7 @@ E_100ee944:;
 L_100ee987:;
 E_100ee987:;
     t21 = ((struct o_100edfb0_v102 *)edx)->f_13690;
-    ((uint32_t)ntTcpDLLStatus(-20, 0x0u, (uintptr_t)t21, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)t21, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-20) ntTcpDLLStatus(0u, (uintptr_t)t21, (struct o_100013c0_t3 *)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)reg_ebx, (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t21, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
     {
     E_100ee9ad:;
@@ -552,7 +524,7 @@ E_100ee9d8:;
 L_100ee9dd:;
 E_100ee9dd:;
     t17 = ((struct o_100edfb0_v102 *)edx)->f_13690;
-    ((uint32_t)ntTcpDLLStatus(-20, 0x0u, (uintptr_t)t17, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)t17, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-20) ntTcpDLLStatus(0u, (uintptr_t)t17, (struct o_100013c0_t3 *)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)reg_ebx, (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t17, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
     {
     E_100eea03:;
@@ -572,7 +544,7 @@ E_100eea13:;
 L_100eea1f:;
 E_100eea1f:;
     t16 = ((struct o_100edfb0_v92 *)edx)->f_13690;
-    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t16, (struct o_10001e70_v187 *)(&((struct o_100edfb0_v92 *)edx)->p_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t16, (struct o_10002760_0 *)(&((struct o_100edfb0_v92 *)edx)->f_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
 L_100eeabc:;
 E_100eeabc:;
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
@@ -586,7 +558,7 @@ E_100eead0:;
 L_100eea37:;
 E_100eea37:;
     t15 = ((struct o_100edfb0_v102 *)edx)->f_13690;
-    ((uint32_t)ntTcpDLLStatus(-20, 0x0u, (uintptr_t)t15, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)t15, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-20) ntTcpDLLStatus(0u, (uintptr_t)t15, (struct o_100013c0_t3 *)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)reg_ebx, (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t15, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
     {
     E_100eea5d:;
@@ -624,12 +596,12 @@ E_100eea79:;
 L_100eeaa9:;
 E_100eeaa9:;
     t10 = ((struct o_100edfb0_v102 *)edx)->f_13690;
-    ((uint32_t)ntTcpDLLStatus(-20, 0x0u, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)t10, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-20) ntTcpDLLStatus(0u, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), (struct o_100013c0_t3 *)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)reg_ebx, (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t10, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     goto L_100eeabc;
 L_100eeae3:;
 E_100eeae3:;
     t8 = ((struct o_100edfb0_v92 *)edx)->f_13690;
-    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t8, (struct o_10001e70_v187 *)(&((struct o_100edfb0_v92 *)edx)->p_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (ntTcpDLLRequestGetWork((struct o_10115970_0 *)t8, (struct o_10002760_0 *)(&((struct o_100edfb0_v92 *)edx)->f_136dc), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t9 = (uint32_t)(*((uintptr_t *)arg1)) + 1u;
     *((uintptr_t *)arg1) = t9;
     *out_esi = in_esi;
@@ -638,7 +610,7 @@ E_100eeae3:;
 L_100eeb03:;
 E_100eeb03:;
     t7 = ((struct o_100edfb0_v102 *)edx)->f_13690;
-    ((uint32_t)ntTcpDLLStatus(-20, 0x0u, (uintptr_t)t7, (uintptr_t)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, reg_ebx, (*out_edi), (*out_esi), (uintptr_t)t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-20) ntTcpDLLStatus(0u, (uintptr_t)t7, (struct o_100013c0_t3 *)(&((struct o_100edfb0_v102 *)edx)->p_13698), reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_zf, (struct o_10115d50_9 *)reg_ebx, (struct o_10115d50_10 *)(*out_edi), (struct o_10115d50_11 *)(*out_esi), (uintptr_t)t7, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     if (((struct o_100e19a0_v0 *)g_104df770)->f_13698 == 0u)
     {
         goto L_100eeb31;
@@ -661,9 +633,6 @@ E_100eeb36:;
     return 1u;
 }
 
-#undef gcLoginSetInfoMationString
-#undef ntTcpDLLStatus
-#undef StringPageDestroyAll
 #undef l_4
 #undef l_8
 

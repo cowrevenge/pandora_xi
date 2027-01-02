@@ -33,7 +33,7 @@ L_1003955c:;
     else
     {
         eax = *((uintptr_t *)ecx);
-        ((struct o_10039550_v5 *)eax)->f_5 = (uint8_t)1u;
+        ((struct o_10039550_v5 *)eax)->f_5_1 = (uint8_t)1u;
     }
     if (((uint32_t)edx) != 1u)
     {

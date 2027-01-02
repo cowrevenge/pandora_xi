@@ -9,22 +9,22 @@ void MenuPanels_SetTargetValuesFor(uintptr_t arg1, uintptr_t in_eax, uintptr_t i
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_10067bf0_v13 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint8_t *)(uintptr_t)(xi_my + (-4)))
 #define l_3 (*(uint8_t *)(uintptr_t)(xi_my + (-3)))
 #define l_2 (*(uint8_t *)(uintptr_t)(xi_my + (-2)))
 #define l_1 (*(uint8_t *)(uintptr_t)(xi_my + (-1)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_10067bf0_v13 l_8;
     uint8_t l_4;
     uint8_t l_3;
@@ -87,12 +87,12 @@ void MenuPanels_SetTargetValuesFor(uintptr_t arg1, uintptr_t in_eax, uintptr_t i
             edx = t2;
             ebx = ((uint32_t)in_ebx & 0xffffff00u) | g_103644a8.a_0[((struct o_102233e0_v17 *)eax)->f_10].f_0;
         }
-        if (((struct o_1005e2a0_0 *)eax)->f_2 != 6u)
+        if (((struct o_1003ebf0_v275 *)eax)->f_2 != 6u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)eax)->f_2;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)eax)->f_2;
             goto L_10223443;
         }
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1005e2a0_0 *)eax)->f_2;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_1003ebf0_v275 *)eax)->f_2;
         l_18.f_0 = 0x25bu;
         loc_18 = 0x25bu;
     L_1022344c:;
@@ -131,9 +131,9 @@ void MenuPanels_SetTargetValuesFor(uintptr_t arg1, uintptr_t in_eax, uintptr_t i
     l_1c.f_0 = esi;
     {
         pnx_callee_eax = (*out_eax);
-        (CTkInputCtrl_fn_10157860((struct o_10157860_0 *)g_1057876c, esi, arg1, &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (CTkInputCtrl_fn_10157860((struct o_10157860_0 *)g_1057876c, esi, arg1, &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
     }
-    ((struct o_10079810_v28 *)g_1057876c)->f_58 = (uint8_t)0u;
+    ((struct o_10020ba0_v258 *)g_1057876c)->f_58 = (uint8_t)0u;
     return;
 L_10223443:;
     if (((uint8_t)((uint32_t)eax)) != 0xau)

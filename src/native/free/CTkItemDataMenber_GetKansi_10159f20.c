@@ -3,7 +3,7 @@
 #include "CTkItemDataMenber_GetKansi_10159f20.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *arg2, uint32_t in_cf, uintptr_t in_ebx, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
+void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *arg2, uintptr_t in_cf, uintptr_t in_ebx, uint32_t in_zf, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -31,84 +31,84 @@ void CTkItemDataMenber_GetKansi(uint32_t pnx_entry, uintptr_t arg1, uintptr_t *a
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f28;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f3a;
         case 3:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f3f;
         case 4:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f44;
         case 5:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f4b;
         case 6:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f4e;
         case 7:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f50;
         case 8:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f57;
         case 9:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f67;
         case 10:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f77;
         case 11:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f86;
         case 12:
             eax = (*out_eax);
             edx = (*out_edx);
             in_ebx = machine_ebx;
-            cf = in_cf;
+            cf = (uint32_t)in_cf;
             zf = in_zf;
             goto E_10159f95;
         default:
@@ -221,4 +221,4 @@ E_10159f95:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemDataMenber_GetKansi(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CTkItemDataMenber_GetKansi(((a0) == 0x10159f28u ? 1u : (a0) == 0x10159f3au ? 2u : (a0) == 0x10159f3fu ? 3u : (a0) == 0x10159f44u ? 4u : (a0) == 0x10159f4bu ? 5u : (a0) == 0x10159f4eu ? 6u : (a0) == 0x10159f50u ? 7u : (a0) == 0x10159f57u ? 8u : (a0) == 0x10159f67u ? 9u : (a0) == 0x10159f77u ? 10u : (a0) == 0x10159f86u ? 11u : (a0) == 0x10159f95u ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CTkItemDataMenber_GetKansi(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CTkItemDataMenber_GetKansi(((a0) == 0x10159f28u ? 1u : (a0) == 0x10159f3au ? 2u : (a0) == 0x10159f3fu ? 3u : (a0) == 0x10159f44u ? 4u : (a0) == 0x10159f4bu ? 5u : (a0) == 0x10159f4eu ? 6u : (a0) == 0x10159f50u ? 7u : (a0) == 0x10159f57u ? 8u : (a0) == 0x10159f67u ? 9u : (a0) == 0x10159f77u ? 10u : (a0) == 0x10159f86u ? 11u : (a0) == 0x10159f95u ? 12u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

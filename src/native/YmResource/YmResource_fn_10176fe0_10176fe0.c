@@ -3,16 +3,16 @@
 #include "YmResource_fn_10176fe0_10176fe0.h"
 #include "CMoResource_ConstructBase_10071d80.h"
 
-void YmResource_fn_10176fe0(struct o_10176f60_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void YmResource_fn_10176fe0(struct o_10176fe0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     (CMoResource_ConstructBase((struct o_10071d80_0 *)param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-    param_1->f_0 = (struct o_100721f0_v22 *)c_103366f0;
+    param_1->f_0 = (uintptr_t)c_103366f0;
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_fn_10176fe0(a0, a1, a2, a3, a4) YmResource_fn_10176fe0((struct o_10176f60_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YmResource_fn_10176fe0(a0, a1, a2, a3, a4) YmResource_fn_10176fe0((struct o_10176fe0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -10,7 +10,7 @@ void XiEvent_GetSingleton(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
     uintptr_t in0_eax = (*out_eax);
     uintptr_t in_eax = in0_eax;

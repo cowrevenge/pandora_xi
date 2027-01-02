@@ -18,16 +18,16 @@ uint32_t CTkMsgWinData_SetColorFujito(uintptr_t arg_0x4, uintptr_t *out_ecx, uin
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (4)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_4;
-    a_4.f_0_4 = (uint32_t)arg_0x4;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_4;
+    arg_at_4.f_0_4 = (uint32_t)arg_0x4;
 #endif
     uintptr_t reg_ebp = 0u;
     uint32_t in0_edx = (uint32_t)(*out_edx);
@@ -39,14 +39,14 @@ uint32_t CTkMsgWinData_SetColorFujito(uintptr_t arg_0x4, uintptr_t *out_ecx, uin
     uint32_t t2;
     uint32_t t3;
     uintptr_t t4;
-    l_4.f_0 = (uintptr_t)(&a_4);
+    l_4.f_0 = (uintptr_t)(&arg_at_4);
     l_8.f_0 = (uintptr_t)(&g_1036f1a0);
     t1 = arg_0x4;
     l_c.f_0 = t1;
     *out_ecx = t1;
     *out_edx = in_edx;
     {
-        l_4.f_0 = (uintptr_t)(&a_4);
+        l_4.f_0 = (uintptr_t)(&arg_at_4);
         ((uint32_t)fn_10313683(-16, (*out_ecx), t1, (uintptr_t)(&g_1036f1a0), reg_ebp, (*out_edx), out_ecx, out_edx, t1, (uintptr_t)(&g_1036f1a0)));
     }
     t2 = (uint32_t)(*out_ecx);
@@ -72,14 +72,14 @@ L_10129d65:;
     eax = eax + 1u;
 L_10129d71:;
     t4 = arg_0x4;
-    *((uint8_t *)((unsigned char *)&g_1036e888.a_0[0].f_0 + 2)) = (uint8_t)((uint8_t)ecx);
+    *((uint8_t *)((unsigned char *)&g_1036e888.a_0[0].tick_count + 2)) = (uint8_t)((uint8_t)ecx);
     ((struct o_1036e6ec *)&g_1036e6e8.f_4)->a_0[(int32_t)eax].f_0 = t4;
     *out_edx = t4;
     return eax;
 }
 
 #undef fn_10313683
-#undef a_4
+#undef arg_at_4
 #undef l_4
 #undef l_8
 #undef l_c

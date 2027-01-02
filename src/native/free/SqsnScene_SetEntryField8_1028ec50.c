@@ -1,9 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028ec50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028ec50 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SqsnScene_SetEntryField8_1028ec50.h"
 
-uint32_t SqsnScene_SetEntryField8(uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t SqsnScene_SetEntryField8(struct o_102789b0_3 *arg1, uint32_t arg2, uintptr_t arg3)
 {
-    xi_st32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1 + 0x48u)) + 8u), (uint32_t)(arg3));
+    *(uintptr_t *)((unsigned char *)(arg1->f_48) + 8 + ((int32_t)arg2) * XI_BY(44, 56)) = arg3;
     return arg3;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_SetEntryField8(a0, a1, a2) ((uint32_t)(uintptr_t)SqsnScene_SetEntryField8((struct o_102789b0_3 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))

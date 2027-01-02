@@ -38,7 +38,7 @@ void App_SubStateInitCamera(struct o_10014200_0 *param_1, uintptr_t *out_eax, ui
     }
 L_10014215:;
     *out_eax = eax;
-    t4 = (uint32_t)App_AdvanceSeqStep((struct o_10010d00_0 *)param_1);
+    t4 = (uint32_t)App_AdvanceSeqStep((struct o_10010ce0_0 *)param_1);
     eax = t4;
     *out_esi = in_esi;
     {

@@ -1,41 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101114d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101114d0 */
+#define XI_TYPED
 #include "FDtNode_addSlot_101114d0.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
 #include "FDtNode_createSlot_10110680.h"
 
-uint32_t FDtNode_addSlot(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+struct o_100db8f0_0 *FDtNode_addSlot(struct o_101114d0_0 *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-
-    if (arg1 == 0u) goto L_10111563;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    struct o_1010b4a0_v134 *t6;
+    struct o_10110ca0_v202 *t7;
+    if (arg1 == 0u)
+    {
+        goto L_10111563;
+    }
     *out_eax = in_eax;
-    { pnx_callee_eax = (*out_eax); *out_edx = in_edx; t1 = (FDtDataSet_fn_101085e0(0x5cu, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_edx = in_edx;
+        t1 = ((XI_AT(-20) FDtDataSet_fn_101085e0((void *)(intptr_t)0x5cu, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+    }
     t2 = (*out_edx);
-    if (t1 == 0u) goto L_10111522;
+    if (t1 == 0u)
+    {
+        goto L_10111522;
+    }
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    { pnx_callee_eax = (*out_eax); t3 = (FDtNode_createSlot(eax, arg1, arg2, reg_esi, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        t3 = ((XI_AT(-24) FDtNode_createSlot((struct o_10110680_0 *)eax, arg1, arg2, (uint32_t)reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    if (t3 == 0u)
+    if (t3 == 0)
     {
         edi = t3;
     }
@@ -46,40 +59,47 @@ uint32_t FDtNode_addSlot(unsigned char *self, uint32_t arg1, uint32_t arg2, uint
         edx = t5;
         edi = t3;
         *out_eax = eax;
-        { pnx_callee_eax = (*out_eax); *out_edx = edx; t6 = (FDtDataSet_fn_101085e0(0xcu, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-        if (t6 == 0u)
+        {
+            pnx_callee_eax = (*out_eax);
+            *out_edx = edx;
+            t6 = ((XI_AT(-20) FDtDataSet_fn_101085e0((void *)(intptr_t)0xcu, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_1010b4a0_v134 *)pnx_callee_eax));
+        }
+        if (t6 == 0)
         {
             eax = 0u;
         }
         else
         {
-            eax = t6;
-            xi_st32(XI_PTR(unsigned char *, eax), (uint32_t)(edi));
-            xi_st32(XI_PTR(unsigned char *, eax + 8u), (uint32_t)(0u));
-            xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(0u));
+            eax = (uintptr_t)t6;
+            ((struct o_1010b4a0_v134 *)eax)->f_0 = edi;
+            ((struct o_1010b4a0_v134 *)eax)->f_8 = 0u;
+            ((struct o_1010b4a0_v134 *)eax)->f_4 = 0u;
         }
-        t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x3cu));
-        xi_st32(XI_PTR(unsigned char *, eax + 8u), (uint32_t)((uint32_t)(uintptr_t)(self) + 0x38u));
-        xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(t7));
-        if (t7 != 0u)
+        t7 = self->f_3c;
+        ((struct o_101114d0_v48 *)eax)->f_8 = (struct o_10005a40_v7412 *)(&self->a_2c[3]);
+        ((struct o_101114d0_v48 *)eax)->f_4 = (uintptr_t)t7;
+        if (t7 != 0)
         {
-            ecx = t7;
-            xi_st32(XI_PTR(unsigned char *, ecx + 8u), (uint32_t)(eax));
+            ecx = (uintptr_t)t7;
+            ((struct o_10110ca0_v202 *)ecx)->f_8 = (uintptr_t)((struct o_101114d0_v48 *)eax);
         }
-        if (xi_ld32(XI_PTR(unsigned char *, eax + 8u)) != 0u)
+        if (((struct o_101114d0_v48 *)eax)->f_8 != 0)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
-            xi_st32(XI_PTR(unsigned char *, ecx + 4u), (uint32_t)(eax));
+            ecx = (uintptr_t)((struct o_101114d0_v48 *)eax)->f_8;
+            ((struct o_10005a40_v7412 *)ecx)->f_4 = (uintptr_t)((struct o_101114d0_v48 *)eax);
         }
-        xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2au), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x2au)) + 1u)));
-        if (arg1 > xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)))
+        self->f_2a = (uint16_t)((uint16_t)(self->f_2a + 1u));
+        if (arg1 > self->f_20)
         {
-            xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), (uint32_t)(arg1));
+            self->f_20 = arg1;
         }
     }
-    return edi;
-L_10111522: ;
-    return 0u;
-L_10111563: ;
-    return 0u;
+    return ((struct o_100db8f0_0 *)edi);
+L_10111522:;
+    return 0;
+L_10111563:;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNode_addSlot(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) FDtNode_addSlot((struct o_101114d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

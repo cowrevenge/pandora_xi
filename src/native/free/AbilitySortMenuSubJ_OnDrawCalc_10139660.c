@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10139660 */
 #define XI_TYPED
 #include "AbilitySortMenuSubJ_OnDrawCalc_10139660.h"
-
-/* not converted yet: YkWndPartyLeader1_fn_100e8b80 */
-#ifdef XI_JUDGE32
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
-#ifdef XI_STACK
-#define YkWndPartyLeader1_fn_100e8b80(sp, a1, a2, a3) ((uintptr_t)(uint32_t)(YkWndPartyLeader1_fn_100e8b80)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define YkWndPartyLeader1_fn_100e8b80(sp, a1, a2, a3) ((uintptr_t)(uint32_t)(YkWndPartyLeader1_fn_100e8b80)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t YkWndPartyLeader1_fn_100e8b80(uintptr_t, uintptr_t *, uintptr_t *);
-#define YkWndPartyLeader1_fn_100e8b80(sp, ...) (YkWndPartyLeader1_fn_100e8b80)(__VA_ARGS__)
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -23,7 +12,6 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 uintptr_t AbilitySortMenuSubJ_OnDrawCalc(struct o_10139660_0 *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     double d3;
     double d4;
     double d5;
@@ -39,7 +27,7 @@ uintptr_t AbilitySortMenuSubJ_OnDrawCalc(struct o_10139660_0 *self, uint32_t in_
     uint32_t t9;
     double x0;
     *out_edx = in_edx;
-    t1 = YkWndPartyLeader1_fn_100e8b80(-16, 0u, out_ecx, out_edx);
+    t1 = YkWndPartyLeader1_fn_100e8b80(0u, out_ecx, out_edx);
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -147,8 +135,7 @@ L_101396c3:;
     return 0u;
 }
 
-#undef YkWndPartyLeader1_fn_100e8b80
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubJ_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a3) AbilitySortMenuSubJ_OnDrawCalc((struct o_10139660_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define AbilitySortMenuSubJ_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)AbilitySortMenuSubJ_OnDrawCalc((struct o_10139660_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

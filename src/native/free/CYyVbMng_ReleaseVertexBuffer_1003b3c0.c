@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
 
-uintptr_t CYyVbMng_ReleaseVertexBuffer(struct o_10002780_0 *arg1)
+uintptr_t CYyVbMng_ReleaseVertexBuffer(struct o_10010d20_v859 *arg1)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -37,4 +37,4 @@ L_1003b3f4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyVbMng_ReleaseVertexBuffer(a0) ((uint32_t)(uintptr_t)CYyVbMng_ReleaseVertexBuffer((struct o_10002780_0 *)(uintptr_t)(a0)))
+#define CYyVbMng_ReleaseVertexBuffer(a0) ((uint32_t)(uintptr_t)CYyVbMng_ReleaseVertexBuffer((struct o_10010d20_v859 *)(uintptr_t)(a0)))

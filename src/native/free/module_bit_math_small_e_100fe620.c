@@ -3,7 +3,7 @@
 #include "module_bit_math_small_e_100fe620.h"
 #include "module_bit_math_routine_a_100fe570.h"
 
-uint32_t module_bit_math_small_e(uint32_t arg1, uint32_t arg2, struct o_1005e020_0 *arg3, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t module_bit_math_small_e(uint32_t arg1, uint32_t arg2, struct o_100fe5f0_2 *arg3, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
@@ -28,4 +28,4 @@ L_100fe646:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define module_bit_math_small_e(a0, a1, a2, a3, a4, a5) module_bit_math_small_e((a0), (a1), (struct o_1005e020_0 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define module_bit_math_small_e(a0, a1, a2, a3, a4, a5) module_bit_math_small_e((a0), (a1), (struct o_100fe5f0_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

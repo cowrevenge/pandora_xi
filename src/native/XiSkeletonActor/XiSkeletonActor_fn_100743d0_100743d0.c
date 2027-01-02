@@ -23,12 +23,12 @@ uintptr_t XiSkeletonActor_fn_100743d0(uint32_t pnx_entry, uintptr_t self, uintpt
     uintptr_t t1;
     uintptr_t t10;
     struct o_100743d0_v300 *t11;
-    struct o_10072610_v92 *t2;
+    struct o_100743d0_v291 *t2;
     struct o_100743d0_t3 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_10072610_v92 *t7;
+    struct o_100743d0_v291 *t7;
     struct o_100743d0_t3 *t8;
     uintptr_t t9;
     switch (pnx_entry)
@@ -798,13 +798,13 @@ E_10074413:;
     edx = self;
 L_10074418:;
 E_10074418:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu) != 1u)
+    if ((((struct o_n21969 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu) != 1u)
     {
         eax = ((struct o_100743d0_v247 *)edx)->f_14;
         goto L_1007444e;
     }
     eax = ((struct o_100743d0_v247 *)edx)->f_14;
-    ecx = ((struct o_n17950 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu;
+    ecx = ((struct o_n21969 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu;
 E_10074425:;
     if (((struct o_100743d0_v251 *)eax)->f_38 != esi)
     {
@@ -824,7 +824,7 @@ E_1007442a:;
     }
 L_1007446b:;
 E_1007446b:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu) != ((struct o_100743d0_v247 *)edx)->f_8)
+    if ((((struct o_n21969 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_4 & 0x7fu) != ((struct o_100743d0_v247 *)edx)->f_8)
     {
         eax = ((struct o_100743d0_v247 *)edx)->f_14;
         goto L_1007448d;
@@ -873,7 +873,7 @@ E_1007443f:;
     }
 L_1007444e:;
 E_1007444e:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_1 & 0x7fu) != 0u)
+    if ((((struct o_n21969 *)((struct o_100743d0_v247 *)edx)->f_14)->f_24_1 & 0x7fu) != 0u)
     {
         goto L_1007446b;
     }
@@ -883,7 +883,7 @@ E_10074456:;
     *out_edx = (uintptr_t)((struct o_100743d0_t3 *)edx);
     {
         pnx_callee_eax = (*out_eax);
-        t2 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), ((struct o_10072610_v92 *)pnx_callee_eax));
+        t2 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), ((struct o_100743d0_v291 *)pnx_callee_eax));
     }
     t3 = ((struct o_100743d0_t3 *)(*out_edx));
     t2->f_38 = esi;
@@ -921,13 +921,13 @@ E_100744bd:;
     edx = self;
 L_100744c2:;
 E_100744c2:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu) != 1u)
+    if ((((struct o_n21969 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu) != 1u)
     {
         eax = ((struct o_100743d0_v302 *)edx)->f_14;
         goto L_100744f8;
     }
     eax = ((struct o_100743d0_v302 *)edx)->f_14;
-    ecx = ((struct o_n17950 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu;
+    ecx = ((struct o_n21969 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu;
 E_100744cf:;
     if (((struct o_100743d0_v251 *)eax)->f_38 != esi)
     {
@@ -947,7 +947,7 @@ E_100744d4:;
     }
 L_10074511:;
 E_10074511:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu) == ((struct o_100743d0_v302 *)edx)->f_8)
+    if ((((struct o_n21969 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_4 & 0x7fu) == ((struct o_100743d0_v302 *)edx)->f_8)
     {
         eax = ((struct o_100743d0_v302 *)edx)->f_14;
         goto L_1007459e;
@@ -991,7 +991,7 @@ E_100744e9:;
     }
 L_100744f8:;
 E_100744f8:;
-    if ((((struct o_n17950 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_1 & 0x7fu) != 0u)
+    if ((((struct o_n21969 *)((struct o_100743d0_v302 *)edx)->f_14)->f_24_1 & 0x7fu) != 0u)
     {
         goto L_10074511;
     }
@@ -1001,7 +1001,7 @@ E_10074500:;
     *out_edx = (uintptr_t)((struct o_100743d0_t3 *)edx);
     {
         pnx_callee_eax = (*out_eax);
-        t7 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), ((struct o_10072610_v92 *)pnx_callee_eax));
+        t7 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), ((struct o_100743d0_v291 *)pnx_callee_eax));
     }
     t8 = ((struct o_100743d0_t3 *)(*out_edx));
     t7->f_38 = esi;
@@ -1052,7 +1052,7 @@ E_1007455e:;
     ecx = ((struct o_100743d0_1 *)self)->f_10;
 L_10074561:;
 E_10074561:;
-    if (((struct o_n17950 *)((struct o_100743d0_1 *)self)->f_14)->f_20 & (uint32_t)ecx == esi)
+    if (((struct o_n21969 *)((struct o_100743d0_1 *)self)->f_14)->f_20 & (uint32_t)ecx == esi)
     {
         eax = ((struct o_100743d0_1 *)self)->f_14;
         edx = self;

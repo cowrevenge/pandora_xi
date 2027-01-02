@@ -9,7 +9,7 @@ uintptr_t KzObject_fn_1002b380(struct o_1002b380_0 *self, uint32_t in_edx, doubl
     struct o_1002b380_v2 *t1;
     uint32_t t2;
     *out_edx = in_edx;
-    KzMotionQueList_GetTail((struct o_1001b1a0_0 *)(&self->a_24[0]), &pnx_callee_eax);
+    KzMotionQueList_GetTail((struct o_1001b1a0_0 *)(&self->a_0[9]), &pnx_callee_eax);
     t1 = ((struct o_1002b380_v2 *)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;

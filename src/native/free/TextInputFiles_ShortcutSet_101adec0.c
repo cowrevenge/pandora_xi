@@ -1,41 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101adec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101adec0 */
+#define XI_TYPED
 #include "TextInputFiles_ShortcutSet_101adec0.h"
 
-void TextInputFiles_ShortcutSet(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t *out_eax, uint32_t *out_edx)
+void TextInputFiles_ShortcutSet(struct o_101adec0_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uint32_t param_6, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-
-    xi_st32(XI_PTR(unsigned char *, param_1 + 4u), (uint32_t)(param_2));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 8u), (uint32_t)(param_3));
+    param_1->f_4 = param_2;
+    param_1->f_8 = param_3;
     eax = param_4;
     edx = param_3;
-L_101aded8: ;
-    t1 = xi_ld8(XI_PTR(unsigned char *, eax));
-    xi_st8(XI_PTR(unsigned char *, eax + param_1 - param_4 + 0xcu), (uint8_t)((uint8_t)t1));
-    if ((uint8_t)t1 != 0u)
+L_101aded8:;
+    t1 = *((uint8_t *)eax);
+    *(uint8_t *)((uintptr_t)((uint8_t *)eax) + (uintptr_t)param_1 - param_4 + 12) = (uint8_t)((uint8_t)t1);
+    if (((uint8_t)t1) != 0u)
     {
-        eax = eax + 1u;
-        edx = (edx & 0xffffff00u) | t1;
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        edx = ((uint32_t)edx & 0xffffff00u) | t1;
         goto L_101aded8;
     }
-    edx = (edx & 0xffffff00u) | t1;
+    edx = ((uint32_t)edx & 0xffffff00u) | t1;
     eax = param_5;
-L_101adeee: ;
-    t2 = xi_ld8(XI_PTR(unsigned char *, eax));
-    xi_st8(XI_PTR(unsigned char *, eax + param_1 - param_5 + 0x85u), (uint8_t)((uint8_t)t2));
-    if ((uint8_t)t2 != 0u)
+L_101adeee:;
+    t2 = *((uint8_t *)eax);
+    *(uint8_t *)((uintptr_t)((uint8_t *)eax) + (uintptr_t)param_1 - param_5 + 133) = (uint8_t)((uint8_t)t2);
+    if (((uint8_t)t2) != 0u)
     {
-        eax = eax + 1u;
-        edx = (edx & 0xffffff00u) | t2;
+        eax = (uintptr_t)(((uint8_t *)eax) + (1));
+        edx = (((uint32_t)edx) & 0xffffff00u) | t2;
         goto L_101adeee;
     }
-    edx = (edx & 0xffffff00u) | t2;
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x104u), (uint8_t)((uint8_t)edx));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x100u), (uint32_t)(param_6));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x105u), (uint8_t)(2u));
+    edx = (((uint32_t)edx) & 0xffffff00u) | t2;
+    param_1->f_104 = (uint8_t)((uint8_t)((uint32_t)edx));
+    param_1->f_100 = param_6;
+    param_1->f_105 = (uint8_t)2u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_ShortcutSet(a0, a1, a2, a3, a4, a5, a6, a7) TextInputFiles_ShortcutSet((struct o_101adec0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

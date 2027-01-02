@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10271610 */
 #define XI_TYPED
 #include "StAvatar_ApplyEffectFlags_10271610.h"
-
-/* not converted yet: StAvatar_UpdateAngles */
-#ifdef XI_JUDGE32
 #include "StAvatar_UpdateAngles_10271650.h"
-#ifdef XI_STACK
-#define StAvatar_UpdateAngles(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10, a11, a12) (StAvatar_UpdateAngles)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
-#else
-#define StAvatar_UpdateAngles(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10, a11, a12) (StAvatar_UpdateAngles)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
-#endif
-#else
-extern void StAvatar_UpdateAngles(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StAvatar_UpdateAngles(sp, ...) (StAvatar_UpdateAngles)(__VA_ARGS__)
-#endif
+
 void StAvatar_ApplyEffectFlags(uintptr_t self, uintptr_t arg1)
 {
     XI_ENTER
@@ -49,13 +38,12 @@ void StAvatar_ApplyEffectFlags(uintptr_t self, uintptr_t arg1)
     {
         {
             l_8.f_0 = eax;
-            (StAvatar_UpdateAngles(-20, reg_edi, reg_esi, 0u, g_1099b0e4[0], g_1099b0ec[0], arg1, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &reg_edx), pnx_callee_eax);
+            ((XI_AT(-20) StAvatar_UpdateAngles(reg_edi, reg_esi, 0u, g_1099b0e4[0], g_1099b0ec[0], arg1, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &reg_ecx, &reg_edx)), pnx_callee_eax);
         }
     }
     return;
 }
 
-#undef StAvatar_UpdateAngles
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */

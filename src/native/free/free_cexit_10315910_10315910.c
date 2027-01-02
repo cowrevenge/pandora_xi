@@ -11,7 +11,7 @@ uint32_t free_cexit_10315910(uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_ed
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    return ((XI_AT(-16) doexit(0u, (void *)(*out_ecx), 0u, 0u, 1u, 1u, in_edi, (*out_edx), in_esi, in_ebx, (struct o_10001e70_v187 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+    return ((XI_AT(-16) doexit(0u, (void *)(*out_ecx), 0u, 0u, 1u, 1u, in_edi, (*out_edx), in_esi, in_ebx, (struct o_10001520_v178 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

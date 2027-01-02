@@ -1,28 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10135ba0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10135ba0 */
+#define XI_TYPED
 #include "FFwFontSubA_wraps_assign_next_row_index_a_10135ba0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "FFwFont_menu_mcresed_10134e70.h"
 
-uint32_t FFwFontSubA_wraps_assign_next_row_index_a(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FFwFontSubA_wraps_assign_next_row_index_a(struct o_10135ba0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t in0_eax = (*out_eax);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t in0_eax = (uint32_t)(*out_eax);
     uint32_t in_eax = in0_eax;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x1cu));
-    if (t1 != 1u) goto L_10135bc6;
-    t2 = (XI_GLOBAL(uint32_t, 0x105781c8u));
-    xi_st8(XI_PTR(unsigned char *, t2 + 4u), (uint8_t)(0u));
-    t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u)) + 8u));
-    CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t3, 0u, t3, out_edx);
-    return (*out_eax);
-L_10135bc6: ;
-    { pnx_callee_eax = in_eax; *out_ecx = (uint32_t)(uintptr_t)(param_1); *out_edx = in_edx; *out_eax = (FFwFont_menu_mcresed((pnx_sp0_src - 0x0u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t t1;
+    struct o_10135ab0_v24 *t2;
+    uintptr_t t3;
+    t1 = param_1->a_0[0].f_1c_4;
+    if (t1 != 1u)
+    {
+        goto L_10135bc6;
+    }
+    t2 = g_105781c8;
+    t2->f_4 = (uint8_t)0u;
+    t3 = ((struct o_10130a80_v322 *)g_10663740)->f_8;
+    CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t3, 0u, t3, out_edx);
+    return (uint32_t)(*out_eax);
+L_10135bc6:;
+    {
+        pnx_callee_eax = in_eax;
+        *out_ecx = (uintptr_t)param_1;
+        *out_edx = in_edx;
+        *out_eax = ((XI_AT(0) FFwFont_menu_mcresed(&pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     return (*out_eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFwFontSubA_wraps_assign_next_row_index_a(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) FFwFontSubA_wraps_assign_next_row_index_a((struct o_10135ba0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

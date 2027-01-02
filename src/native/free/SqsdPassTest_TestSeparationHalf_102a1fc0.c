@@ -1,51 +1,83 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a1fc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a1fc0 */
+#define XI_TYPED
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
 #include "SqBounds_GetCenter_1028dbd0.h"
 #include "SqVec_Length_102746e0.h"
 #include "SqgxContext_TestClipBounds_10284020.h"
 
-uint32_t SqsdPassTest_TestSeparationHalf(uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t SqsdPassTest_TestSeparationHalf(uintptr_t in_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-double d1;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_n22725 *)(uintptr_t)(xi_my + (-12)))
+#else
+    struct o_10005a40_v6732 l_30;
+    struct o_100013c0_t3 l_2c;
+    uint32_t l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6653 l_18;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_n22725 l_c;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    double d1;
     double d2;
     double d3;
     double d7;
     double d8;
     uint32_t t10;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
-    d1 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (20)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (32)));
-    xi_stf32(pnx_sp0 + (-24), (float)((float)d1));
-    d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (24)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (36)));
-    xi_stf32(pnx_sp0 + (-20), (float)((float)d2));
-    d3 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (28)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (40)));
-    xi_stf32(pnx_sp0 + (-16), (float)((float)d3));
-    *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
-    t4 = arg_0x4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    t5 = SqVec_Length((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    uintptr_t t6;
+    uintptr_t t9;
+    l_1c.f_0 = in_esi;
+    l_20.f_0 = (uintptr_t)(&l_18);
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_14) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_20)));
+    l_18.f_0 = (float)((float)d1);
+    d2 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_18) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_24)));
+    l_14.f_0 = (float)((float)d2);
+    d3 = (double)((float)xi_fr(pnx_fcw, ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_1c) - ((double)((struct o_102a1fc0_2 *)arg_0x4)->f_28)));
+    l_10.f_0 = (float)((float)d3);
+    *out_ecx = (uintptr_t)(&l_18);
+    t4 = (uintptr_t)((struct o_102a1fc0_2 *)arg_0x4);
+    t5 = SqVec_Length((struct o_10003640_1 *)(&l_18), (*out_edx), pnx_st, pnx_top, 0u, out_edx);
     t6 = (*out_ecx);
     d7 = xi_fpop(pnx_st, pnx_top);
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(t4 + 0x14u));
-    d8 = xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(float, 0x10329a08u)));
+    l_24.f_0 = (uintptr_t)(&l_c);
+    l_28 = (uint32_t)((uint32_t)t4 + 0x14u);
+    d8 = xi_fr(pnx_fcw, d7 * ((double)g_10329a08));
     arg_0x4 = xi_as_u32((float)((float)d8));
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    (SqBounds_GetCenter(t4 + 0x14u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), pnx_st, pnx_top, 0u), 0u);
+    *out_edx = (uintptr_t)(&l_c);
+    (SqBounds_GetCenter((uint32_t)t4 + 0x14u, (struct o_10083b40_v353 *)(&l_c), pnx_st, pnx_top, 0u), 0u);
     t9 = (*out_edx);
-    t10 = arg_0x4;
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    pnx_esp = pnx_sp0_src - 0x20u;
-    return (uint32_t)(SqgxContext_TestClipBounds((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), t10, 0u, (pnx_sp0_src - 0x34u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t10 = (uint32_t)arg_0x4;
+    l_2c.f_0 = t10;
+    l_30.f_0 = (uintptr_t)(&l_c);
+    return (XI_AT(-52) SqgxContext_TestClipBounds((uintptr_t)(&l_c), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, out_edx));
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+#undef l_30
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsdPassTest_TestSeparationHalf(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a1) SqsdPassTest_TestSeparationHalf((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

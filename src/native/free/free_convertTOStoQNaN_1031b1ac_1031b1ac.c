@@ -14,5 +14,4 @@ L_1031b1b9:;
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 + g_1034a380));
     return 1u;
-    return 0u;
 }

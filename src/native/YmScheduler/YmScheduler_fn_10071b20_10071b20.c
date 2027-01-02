@@ -5,7 +5,7 @@
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-uintptr_t YmScheduler_fn_10071b20(struct o_10056270_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YmScheduler_fn_10071b20(struct o_10041af0_v6 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -23,7 +23,7 @@ uintptr_t YmScheduler_fn_10071b20(struct o_10056270_0 *self, uint32_t arg1, uint
     }
     else
     {
-        ecx = (uintptr_t)(&self->p_30);
+        ecx = (uintptr_t)(&self->a_0[12]);
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
@@ -52,4 +52,4 @@ uintptr_t YmScheduler_fn_10071b20(struct o_10056270_0 *self, uint32_t arg1, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmScheduler_fn_10071b20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YmScheduler_fn_10071b20((struct o_10056270_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define YmScheduler_fn_10071b20(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YmScheduler_fn_10071b20((struct o_10041af0_v6 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

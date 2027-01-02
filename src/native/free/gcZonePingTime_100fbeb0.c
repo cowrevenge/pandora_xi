@@ -30,28 +30,28 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_70;
     struct o_100013c0_t3 l_6c;
     struct o_100013c0_t3 l_68;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -171,7 +171,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fbef0;
         case 5:
@@ -183,7 +183,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fbf20;
         case 6:
@@ -195,7 +195,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fbf29;
         case 7:
@@ -207,7 +207,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fbf36;
         case 8:
@@ -222,7 +222,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -240,7 +240,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -258,7 +258,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -276,7 +276,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -294,7 +294,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -312,7 +312,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -330,7 +330,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -348,7 +348,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -366,7 +366,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -384,7 +384,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -402,7 +402,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -420,7 +420,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -438,7 +438,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -456,7 +456,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -474,7 +474,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_ebp = l_10.f_0;
             in_ebx = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_ebp = l_10.f_0;
             *out_ebx = l_c.f_0;
             *out_edi = l_14.f_0;
@@ -489,7 +489,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc09e;
         case 24:
@@ -501,7 +501,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0a3;
         case 25:
@@ -513,7 +513,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0a7;
         case 26:
@@ -526,7 +526,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_edi = machine_edi;
             loc_c = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0ad;
         case 27:
@@ -539,7 +539,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_edi = machine_edi;
             loc_c = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0bf;
         case 28:
@@ -551,7 +551,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             esi = machine_esi;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0ca;
         case 29:
@@ -564,7 +564,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_edi = machine_edi;
             loc_c = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0db;
         case 30:
@@ -577,7 +577,7 @@ uintptr_t gcZonePingTime(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_ebx,
             in_edi = machine_edi;
             loc_c = l_c.f_0;
             in_esi = l_8.f_0;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             *out_esi = l_8.f_0;
             goto E_100fc0de;
         default:

@@ -23,43 +23,43 @@ void sqmdIOWriteSnap(void *self, struct o_1028d050_1 *arg1, uintptr_t arg2, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -112,12 +112,12 @@ void sqmdIOWriteSnap(void *self, struct o_1028d050_1 *arg1, uintptr_t arg2, uint
     uintptr_t t41;
     uintptr_t t42;
     uint32_t t43;
-    struct o_10001e70_v187 *t44;
+    struct o_10001520_v178 *t44;
     uintptr_t t45;
     uintptr_t t46;
     uint32_t t47;
     uint32_t t48;
-    struct o_10001e70_v187 *t49;
+    struct o_10001520_v178 *t49;
     uint32_t t5;
     uintptr_t t50;
     void *t51;
@@ -148,13 +148,13 @@ void sqmdIOWriteSnap(void *self, struct o_1028d050_1 *arg1, uintptr_t arg2, uint
     uintptr_t t74;
     uintptr_t t75;
     uint32_t t76;
-    struct o_10001e70_v187 *t77;
+    struct o_10001520_v178 *t77;
     uintptr_t t78;
     uintptr_t t79;
     void *t8;
     uint32_t t80;
     uint32_t t81;
-    struct o_10001e70_v187 *t82;
+    struct o_10001520_v178 *t82;
     uintptr_t t83;
     uintptr_t t84;
     uint32_t t85;
@@ -279,7 +279,7 @@ void sqmdIOWriteSnap(void *self, struct o_1028d050_1 *arg1, uintptr_t arg2, uint
                         l_14.f_0 = (uintptr_t)(&g_103ba32c);
                         l_10.f_0 = in_edi;
                         l_c.f_0 = in_esi;
-                        ((XI_AT(-40) sqmdIOWriteSnap_step_fprintf((void *)((struct o_10001e70_v187 *)(*out_ecx)), arg2, t78, (uint32_t *)t77, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
+                        ((XI_AT(-40) sqmdIOWriteSnap_step_fprintf((void *)((struct o_10001520_v178 *)(*out_ecx)), arg2, t78, (uint32_t *)t77, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
                     }
                     t79 = (*out_ecx);
                     t80 = (uint32_t)(*out_edx);
@@ -403,7 +403,7 @@ void sqmdIOWriteSnap(void *self, struct o_1028d050_1 *arg1, uintptr_t arg2, uint
                             l_14.f_0 = (uintptr_t)(&g_103ba32c);
                             l_10.f_0 = in_edi;
                             l_c.f_0 = in_esi;
-                            ((XI_AT(-40) sqmdIOWriteSnap_step_fprintf((void *)((struct o_10001e70_v187 *)(*out_ecx)), arg2, t45, (uint32_t *)t44, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
+                            ((XI_AT(-40) sqmdIOWriteSnap_step_fprintf((void *)((struct o_10001520_v178 *)(*out_ecx)), arg2, t45, (uint32_t *)t44, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
                         }
                         t46 = (*out_ecx);
                         t47 = (uint32_t)(*out_edx);

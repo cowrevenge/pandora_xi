@@ -4,59 +4,37 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
+#include "XiFileImpl_execUserDirectory_102442f0.h"
+#include "YkZip_Get_10211c60.h"
 #include "YkZip_ctor_inner_step_102117e0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: YkZip_Get */
-#ifdef XI_JUDGE32
-#include "YkZip_Get_10211c60.h"
-#ifdef XI_STACK
-#define YkZip_Get(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(YkZip_Get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define YkZip_Get(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(YkZip_Get)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t YkZip_Get(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkZip_Get(sp, ...) (YkZip_Get)(__VA_ARGS__)
-#endif
-/* not converted yet: XiFileImpl_execUserDirectory */
-#ifdef XI_JUDGE32
-#include "XiFileImpl_execUserDirectory_102442f0.h"
-#ifdef XI_STACK
-#define XiFileImpl_execUserDirectory(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(XiFileImpl_execUserDirectory)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define XiFileImpl_execUserDirectory(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(XiFileImpl_execUserDirectory)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t XiFileImpl_execUserDirectory(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiFileImpl_execUserDirectory(sp, ...) (XiFileImpl_execUserDirectory)(__VA_ARGS__)
-#endif
-uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_128 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-296)))
-#define l_124 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-292)))
-#define l_120 (*(uintptr_t *)(uintptr_t)(xi_my + (-288)))
-#define l_11c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-284)))
-#define l_118 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-280)))
-#define l_114 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-276)))
-#define l_110 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-272)))
-#define l_10c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-268)))
-#define l_108 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-264)))
-#define l_104 (*(struct o_1020f960_v511 *)(uintptr_t)(xi_my + (-260)))
+#define l_128 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-296)))
+#define l_124 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-292)))
+#define l_120 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-288)))
+#define l_11c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-284)))
+#define l_118 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-280)))
+#define l_114 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-276)))
+#define l_110 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-272)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
+#define l_108 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-264)))
+#define l_104 (*(struct o_100669d0_v1636 *)(uintptr_t)(xi_my + (-260)))
 #define l_100 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-256)))
 #else
-    struct o_10010020_4 l_128;
-    struct o_10010020_4 l_124;
-    uintptr_t l_120;
-    struct o_10010020_4 l_11c;
-    struct o_10010020_4 l_118;
-    struct o_10010020_4 l_114;
-    struct o_10010020_4 l_110;
-    struct o_100013c0_t3 l_10c;
-    struct o_10010020_4 l_108;
-    struct o_1020f960_v511 l_104;
+    struct o_10005a40_v6732 l_128;
+    struct o_10005a40_v6732 l_124;
+    struct o_10005a40_v6146 l_120;
+    struct o_10005a40_v6732 l_11c;
+    struct o_10005a40_v6732 l_118;
+    struct o_10005a40_v6732 l_114;
+    struct o_10005a40_v6732 l_110;
+    struct o_10005a40_v6732 l_10c;
+    struct o_10005a40_v6732 l_108;
+    struct o_100669d0_v1636 l_104;
     struct x_menu_conf1 l_100;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -70,7 +48,7 @@ uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintp
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_102441e0_v10 *t1;
+    struct o_10010d20_v1456 *t1;
     uintptr_t t10;
     uintptr_t t11;
     struct o_102441e0_v73 *t12;
@@ -107,7 +85,7 @@ uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintp
         *out_eax = eax;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = ((struct o_102441e0_v10 *)(XI_AT(-276) Mem_AllocDefault(0x18u, (*out_edx), out_ecx, out_edx)));
+        t1 = ((struct o_10010d20_v1456 *)(XI_AT(-276) Mem_AllocDefault(0x18u, (*out_edx), out_ecx, out_edx)));
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         if (t1 == 0)
@@ -121,10 +99,10 @@ uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintp
             ecx = t2;
             edi = (uintptr_t)t1;
             t4 = arg1->f_4;
-            l_104.f_0_1 = (uint8_t)(((uint8_t)arg3) != g_10669091);
+            l_104.f_0_1 = (uint8_t)(((uint8_t)arg3) != (*((uint8_t *)&g_10668c78.a_0[0].p_419)));
             t5 = arg1->f_10;
             t6 = l_104.f_0_4;
-            ((struct o_102441e0_v10 *)edi)->f_0 = (uintptr_t)c_1033cb80;
+            ((struct o_10010d20_v1456 *)edi)->f_0 = (uintptr_t)c_1033cb80;
             l_110.f_0 = t6;
             l_114.f_0 = arg2;
             l_118.f_0 = t4;
@@ -133,7 +111,7 @@ uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintp
             {
                 pnx_callee_eax = (*out_eax);
                 pnx_callee_esi = (*out_esi);
-                ((XI_AT(-288) YkZip_ctor_inner_step((struct o_102117b0_0 *)((struct o_102441e0_v10 *)edi), t5, t4, arg2, t6, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+                ((XI_AT(-288) YkZip_ctor_inner_step((struct o_102117b0_0 *)((struct o_10010d20_v1456 *)edi), t5, t4, arg2, t6, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
             }
             t7 = (*out_edx);
             edx = t7;
@@ -144,13 +122,13 @@ uint32_t YkZip_ctor(void *self, struct o_102441e0_1 *arg1, uintptr_t arg2, uintp
     l_114.f_0 = in_ebp;
     l_118.f_0 = 0x100u;
     l_11c.f_0 = (uintptr_t)(&l_100);
-    l_120 = 0u;
+    l_120.f_0 = 0u;
     l_124.f_0 = 0u;
     l_128.f_0 = 0u;
     *out_eax = (uintptr_t)(&l_100);
     *out_edx = edx;
     t8 = arg1->f_c;
-    t9 = YkZip_Get(-300, t8, (uintptr_t)(&l_100), 0x100u, 0u, 0u, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t9 = (XI_AT(-300) YkZip_Get((struct o_10211c60_0 *)t8, (uintptr_t)(&l_100), 0x100u, 0, 0u, 0u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0)
@@ -177,21 +155,21 @@ L_10244264:;
     t13 = (uint32_t)(*out_edx);
     l_118.f_0 = 0x100u;
     l_11c.f_0 = (uintptr_t)(&l_100);
-    l_120 = ebx;
+    l_120.f_0 = ebx;
     l_124.f_0 = ebp;
     l_128.f_0 = (uintptr_t)t12;
-    t14 = YkZip_Get(-300, arg1->f_c, (uintptr_t)(&l_100), 0x100u, (uintptr_t)t12, ebp, ebx, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t14 = (XI_AT(-300) YkZip_Get((struct o_10211c60_0 *)arg1->f_c, (uintptr_t)(&l_100), 0x100u, (struct o_100384b0_1 *)t12, ebp, ebx, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     l_118.f_0 = arg3;
     t15 = arg1->f_8;
     l_11c.f_0 = (uintptr_t)t15;
-    l_120 = t14;
+    l_120.f_0 = t14;
     l_124.f_0 = (uintptr_t)t12;
     l_128.f_0 = (uintptr_t)(&l_100);
     *out_edx = (uintptr_t)(&l_100);
     {
         l_114.f_0 = l_114.f_0;
         l_110.f_0 = l_110.f_0;
-        t16 = ((uint32_t)XiFileImpl_execUserDirectory(-300, (uintptr_t)t15, (uintptr_t)t15, arg3, (uintptr_t)(&l_100), (uintptr_t)t12, 0u, (*out_eax), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), t14, &pnx_callee_eax, out_ecx, out_edx));
+        t16 = (XI_AT(-300) XiFileImpl_execUserDirectory(t15, (uintptr_t)t15, arg3, (uintptr_t)(&l_100), t12, 0u, (*out_eax), (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), t14, &pnx_callee_eax, out_ecx, out_edx));
     }
     t17 = (*out_ecx);
     t18 = (*out_edx);
@@ -212,13 +190,13 @@ L_10244264:;
     }
     l_118.f_0 = 0x100u;
     l_11c.f_0 = (uintptr_t)(&l_100);
-    l_120 = (uint32_t)((uint32_t)ebx + 1u);
+    l_120.f_0 = (uint32_t)((uint32_t)ebx + 1u);
     l_124.f_0 = 0u;
     l_128.f_0 = 0u;
     *out_eax = (uintptr_t)(&l_100);
     *out_edx = edx;
     t20 = arg1->f_c;
-    t21 = YkZip_Get(-300, t20, (uintptr_t)(&l_100), 0x100u, 0u, 0u, (uint32_t)ebx + 1u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t21 = (XI_AT(-300) YkZip_Get((struct o_10211c60_0 *)t20, (uintptr_t)(&l_100), 0x100u, 0, 0u, (uint32_t)ebx + 1u, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (t21 != 0)
@@ -257,8 +235,6 @@ L_102442ca:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef YkZip_Get
-#undef XiFileImpl_execUserDirectory
 #undef l_100
 #undef l_104
 #undef l_108
@@ -272,4 +248,4 @@ L_102442ca:;
 #undef l_128
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkZip_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a9) YkZip_ctor((void *)(uintptr_t)(a0), (struct o_102441e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))
+#define YkZip_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) (XI_SP(a9) YkZip_ctor((void *)(uintptr_t)(a0), (struct o_102441e0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16)))

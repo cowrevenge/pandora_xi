@@ -1,36 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084fb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084fb0 */
+#define XI_TYPED
 #include "CXiActor_FindTimerTask_10084fb0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-uint32_t CXiActor_FindTimerTask(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CXiActor_FindTimerTask(struct o_10084fb0_0 *self, uint32_t arg1, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x68u)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_100013c0_v172 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (self->f_68 == 0)
     {
         eax = in_eax;
         edx = in_edx;
         goto L_10084fe7;
     }
-    esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x68u));
+    esi = (uintptr_t)self->f_68;
     edx = in_edx;
-L_10084fbe: ;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, esi));
+L_10084fbe:;
+    *out_eax = (uintptr_t)((struct o_10084fb0_v3 *)esi)->f_0;
     *out_edx = edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi));
-    t2 = pnx_gcall_at((pnx_sp0_src - 0xcu), xi_ld32(XI_PTR(unsigned char *, t1 + 0x18u)), 0x12u, 0u, esi, 0u, 0u);
+    t1 = ((struct o_10084fb0_v3 *)esi)->f_0;
+    t2 = XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10084fb0_v3 *)esi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         eax = t2;
         edx = t3;
@@ -38,9 +38,9 @@ L_10084fbe: ;
     }
     edx = t3;
     edi = t2;
-    t4 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x1032cfa0u, edx, &pnx_callee_eax, out_edx);
+    t4 = CYyObject_IsKindOf((uintptr_t *)edi, (uintptr_t)(&g_1032cfa0), edx, &pnx_callee_eax, out_edx);
     t5 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
         edx = t5;
@@ -48,17 +48,23 @@ L_10084fbe: ;
     }
     eax = t4;
     edx = t5;
-    if (xi_ld32(XI_PTR(unsigned char *, edi + 0x78u)) == arg1) goto L_10084fef;
-L_10084fe0: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi + 0x2cu)) != 0u)
+    if (((struct o_10057c20_v82 *)edi)->f_78 == arg1)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi + 0x2cu));
+        goto L_10084fef;
+    }
+L_10084fe0:;
+    if (((struct o_10084fb0_v3 *)esi)->f_2c != 0)
+    {
+        esi = (uintptr_t)((struct o_10084fb0_v3 *)esi)->f_2c;
         goto L_10084fbe;
     }
-L_10084fe7: ;
+L_10084fe7:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-L_10084fef: ;
+    return (uint32_t)eax & 0xffffff00u;
+L_10084fef:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_FindTimerTask(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CXiActor_FindTimerTask((struct o_10084fb0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

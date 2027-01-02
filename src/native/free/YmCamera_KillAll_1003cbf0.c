@@ -32,7 +32,7 @@ L_1003cc0c:;
     *out_eax = eax;
     *out_edx = ((struct o_1003cbf0_v1 *)esi)->f_0;
     t1 = ((struct o_1003cbf0_v1 *)esi)->f_0;
-    t2 = XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbb0_v31 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 0u);
+    t2 = XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbf0_t3 *)t1)->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 != (uintptr_t)(&g_1032ab34))
     {
@@ -58,7 +58,7 @@ L_1003cc0c:;
     edx = t5;
     edi = (uintptr_t)(&((struct o_1003cbf0_v1 *)esi)->a_34[0]);
     *out_edx = edx;
-    t6 = (uintptr_t)(XI_AT(-24) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)edi, (*out_edx), out_edx));
+    t6 = (XI_AT(-24) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)edi, (*out_edx), out_edx));
     t7 = (*out_edx);
     if (t6 == arg2)
     {
@@ -73,7 +73,7 @@ L_1003cc41:;
 L_1003cc46:;
     *out_edx = ((struct o_1003cbf0_v1 *)esi)->f_0;
     t8 = ((struct o_1003cbf0_v1 *)esi)->f_0;
-    XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbb0_v31 *)t8)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
+    XI_CALL_AT(-20, (uintptr_t)((struct o_1003cbf0_t3 *)t8)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1003cbf0_v1 *)esi), (uintptr_t)0u, 1u, (uintptr_t)1u);
     t9 = (*out_edx);
     edx = t9;
     goto L_1003cc01;

@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "c_D3DXVec4Transform_102d6d9a.h"
 
-uintptr_t c_D3DXVec4Transform(struct o_100013c0_t3 *arg1, struct o_10026ef0_0 *arg2, struct o_10028170_0 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t c_D3DXVec4Transform(struct o_100013c0_t3 *arg1, struct o_10026ef0_0 *arg2, struct o_10027e90_1 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10014390_v713 l_14;
-    struct o_10014390_v713 l_10;
-    struct o_10014390_v713 l_c;
-    struct o_10014390_v713 l_8;
+    struct o_10005a40_v6653 l_14;
+    struct o_10005a40_v6653 l_10;
+    struct o_10005a40_v6653 l_c;
+    struct o_10005a40_v6653 l_8;
     struct o_100013c0_t3 l_4;
     double d1;
     double d2;
     double d3;
     double d4;
     struct o_100013c0_t3 *edi;
-    struct o_10014390_v713 *esi;
+    struct o_10005a40_v6653 *esi;
     l_4.f_0 = in_ebp;
     l_18.f_0 = in_esi;
     l_1c.f_0 = in_edi;
@@ -38,4 +38,4 @@ uintptr_t c_D3DXVec4Transform(struct o_100013c0_t3 *arg1, struct o_10026ef0_0 *a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec4Transform(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)c_D3DXVec4Transform((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10)))
+#define c_D3DXVec4Transform(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)c_D3DXVec4Transform((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (struct o_10027e90_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10)))

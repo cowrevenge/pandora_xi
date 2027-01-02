@@ -15,7 +15,7 @@ void XiEvent_CodePlayAnimationAndWait(struct o_100b7520_0 *param_1, uintptr_t in
         goto L_100b759f;
     }
     eax = g_10480af0.a_0[param_1->f_2_2];
-    if (((struct o_10077cf0_v12 *)eax)->f_1bc != 0u)
+    if (((struct o_10077950_v12 *)eax)->f_1bc != 0u)
     {
         goto L_100b75a9;
     }
@@ -26,8 +26,8 @@ void XiEvent_CodePlayAnimationAndWait(struct o_100b7520_0 *param_1, uintptr_t in
         t1 = ((XI_AT(-12) XiEvent_getwork(1u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     eax = t1;
-    ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_1c0 = (uint16_t)((uint16_t)eax);
-    ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_1bc = (uint8_t)9u;
+    ((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_1c0 = (uint16_t)((uint16_t)eax);
+    ((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_1bc = (uint8_t)9u;
 L_100b759f:;
     t2 = param_1->f_256;
     param_1->f_256 = (uint16_t)((uint16_t)(t2 + 3u));

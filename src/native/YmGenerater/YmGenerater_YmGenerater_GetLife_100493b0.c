@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmGenerater_YmGenerater_GetLife_100493b0.h"
 
-uint32_t YmGenerater_YmGenerater_GetLife(struct o_100493b0_0 *self)
+uintptr_t YmGenerater_YmGenerater_GetLife(struct o_100493b0_0 *self)
 {
     uintptr_t ptr = 0u;
     ptr = (uintptr_t)self->f_e4;
@@ -12,4 +12,4 @@ uint32_t YmGenerater_YmGenerater_GetLife(struct o_100493b0_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_YmGenerater_GetLife(a0) YmGenerater_YmGenerater_GetLife((struct o_100493b0_0 *)(uintptr_t)(a0))
+#define YmGenerater_YmGenerater_GetLife(a0) ((uint32_t)(uintptr_t)YmGenerater_YmGenerater_GetLife((struct o_100493b0_0 *)(uintptr_t)(a0)))

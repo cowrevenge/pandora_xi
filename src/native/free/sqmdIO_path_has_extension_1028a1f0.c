@@ -1,28 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028a1f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028a1f0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "sqmdIO_path_has_extension_1028a1f0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 
-uint32_t sqmdIO_path_has_extension(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebx)
+uint32_t sqmdIO_path_has_extension(struct o_1026ea20_2 *arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_ebx, uintptr_t *out_ebx)
 {
-    uint32_t reg_eax = 0u;
-    uint32_t reg_ecx = 0u;
-    uint32_t reg_edx = 0u;
-    unsigned af;
-    unsigned cf;
+    XI_ENTER
+    uintptr_t reg_eax = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = 0u;
+    uint32_t af;
+    uint32_t cf;
     uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
-    uint32_t t2;
+    struct o_100384b0_1 *t2;
     uint32_t t3;
-    unsigned zf;
-
-    edi = arg1;
+    uint32_t zf;
+    edi = (uintptr_t)arg1;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -31,8 +32,27 @@ uint32_t sqmdIO_path_has_extension(uint32_t arg1, uint32_t arg2, uint32_t in_df,
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t1 = ~ecx - 1u;
+    while ((uint32_t)ecx)
+    {
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = ((struct o_1027a310_1 *)edi)->f_0_1;
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t1 = (~((uint32_t)ecx)) - 1u;
     edi = arg2;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -41,18 +61,40 @@ uint32_t sqmdIO_path_has_extension(uint32_t arg1, uint32_t arg2, uint32_t in_df,
     zf = 0u;
     sf = 1u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    if ((int32_t)t1 > (int32_t)(~ecx - 1u))
+    while ((uint32_t)ecx)
     {
-        ecx = ~ecx - 1u;
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    if (((int32_t)t1) > ((int32_t)((~((uint32_t)ecx)) - 1u)))
+    {
+        ecx = (~((uint32_t)ecx)) - 1u;
         edx = t1;
         goto L_1028a21d;
     }
     return eax & 0xffffff00u;
-L_1028a21d: ;
-    t2 = arg1 + edx - ecx;
+L_1028a21d:;
+    t2 = (struct o_100384b0_1 *)XI_NARROW((uint32_t)(((uintptr_t)(((unsigned char *)arg1 + ((int32_t)edx) * XI_BY(1, 5))) - ecx) / XI_BY(1, 1) * XI_BY(1, 1)));
     *out_ebx = arg2;
-    t3 = sqScript_TokenEquals(XI_CAST(unsigned char *, ecx), arg2, reg_eax, (*out_ebx), reg_edx, (pnx_sp0_src - 0x18u), t2, &reg_ecx, &reg_edx);
+    t3 = (uint32_t)(XI_AT(-24) sqScript_TokenEquals(ecx, (struct o_10108b50_v680 *)arg2, reg_eax, (*out_ebx), reg_edx, (uintptr_t)t2, &reg_ecx, &reg_edx));
     *out_ebx = in_ebx;
-    return (-t3 & 0xffffff00u) | (uint8_t)((-(t3 != 0u) & 1u) - 1u);
+    return ((-t3) & 0xffffff00u) | ((uint8_t)(((-(t3 != 0u)) & 1u) - 1u));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdIO_path_has_extension(a0, a1, a2, a3, a4, a5) (XI_SP(a4) sqmdIO_path_has_extension((struct o_1026ea20_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

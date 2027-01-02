@@ -22,12 +22,12 @@ void SqIOHooks_CallHook2C(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx
         default:
             break;
     }
-    if (((struct o_1005e0e0_0 *)arg_0x4)->f_2c == 0u)
+    if (((struct o_10005a40_v6471 *)arg_0x4)->f_2c == 0u)
     {
         goto L_102912c1;
     }
-    eax = ((struct o_1005e0e0_0 *)arg_0x4)->f_2c;
-    ecx = (uintptr_t)((struct o_1005e0e0_0 *)arg_0x4);
+    eax = ((struct o_10005a40_v6471 *)arg_0x4)->f_2c;
+    ecx = (uintptr_t)((struct o_10005a40_v6471 *)arg_0x4);
 E_102912bb:;
     arg_0x4 = ecx;
     reg_eax = XI_CALL_AT(0, (uintptr_t)eax, 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);

@@ -1,28 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eef80 */
 #define XI_TYPED
 #include "gcHnCreateProc_100eef80.h"
+#include "StringPageDestroyAll_10152f20.h"
+#include "gcLoginSetInfoMationString_100f0000.h"
 #include "sqPlayOnlineStoreHandleNameListCheck_10310018.h"
 #include "sqPlayOnlineStoreHandleNameList_1031000d.h"
 
-/* not converted yet: gcLoginSetInfoMationString */
-#ifdef XI_JUDGE32
-#include "gcLoginSetInfoMationString_100f0000.h"
-#define gcLoginSetInfoMationString(a0) ((uintptr_t)(uint32_t)(gcLoginSetInfoMationString)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t gcLoginSetInfoMationString(uintptr_t);
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
 uintptr_t gcHnCreateProc(uint32_t pnx_entry, struct o_100da750_v902 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -171,11 +154,11 @@ E_100eefc8:;
     *out_eax = t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t5 = StringPageDestroyAll(-16, (uintptr_t)((struct o_100da750_v902 *)(*out_ecx)), 0x1bu, (*out_edx), 8u, 0x1bu, &pnx_callee_eax, out_ecx, out_edx);
+    t5 = StringPageDestroyAll((void *)((struct o_100da750_v902 *)(*out_ecx)), 0x1bu, (*out_edx), 8u, 0x1bu, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (uintptr_t)((struct o_100da750_v902 *)(*out_ecx));
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = ((uint32_t)gcLoginSetInfoMationString(t5));
+    t8 = gcLoginSetInfoMationString(t5);
     t9 = (uintptr_t)((struct o_100da750_v902 *)(*out_ecx));
     t10 = (*out_edx);
     t11 = sqPlayOnlineStoreHandleNameList((void *)((struct o_100da750_v902 *)(*out_ecx)), (*out_edx));
@@ -199,8 +182,6 @@ E_100ef017:;
     return 0u;
 }
 
-#undef gcLoginSetInfoMationString
-#undef StringPageDestroyAll
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

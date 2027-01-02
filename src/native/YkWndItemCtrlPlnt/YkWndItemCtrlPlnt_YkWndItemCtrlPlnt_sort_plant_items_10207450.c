@@ -13,7 +13,7 @@ void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(struct o_10207450_0 *p
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
-    struct o_10055780_v108 *t1;
+    struct o_1002dc10_v2434 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -37,7 +37,7 @@ void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(struct o_10207450_0 *p
     }
     *out_eax = eax;
     *out_edx = edx;
-    t4 = KmItem_SortSet((struct o_101f4160_2 *)((struct o_10207450_v14 *)ecx), 0u, 1u);
+    t4 = (uint32_t)KmItem_SortSet((struct o_101f4160_2 *)((struct o_10207450_v14 *)ecx), 0u, 1u);
     t5 = (uint32_t)(*out_edx);
     eax = t4;
     edx = t5;

@@ -6,12 +6,10 @@
 uint32_t ntTcpDLLRequestShutDown(struct o_101157e0_0 *arg1, uintptr_t *out_eax)
 {
     XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#else
-    struct o_10010020_4 l_8;
-#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uint32_t reg_ebp = 0u;
     uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = 0u;
     uint32_t t1;
     if (arg1->f_4f1a8 == 0u)
     {
@@ -19,12 +17,8 @@ uint32_t ntTcpDLLRequestShutDown(struct o_101157e0_0 *arg1, uintptr_t *out_eax)
     }
     return 0u;
 L_101157f3:;
-    *out_eax = (uintptr_t)(&arg1->p_2f0d4);
-    {
-        l_8.f_0 = (uintptr_t)(&arg1->p_2f0d4);
-        (XI_AT(-12) ntTcpDLLRequestShutDown_step_nt_queue_push((struct o_1026cfc0_0 *)((struct o_101157e0_v3 *)reg_ecx), &reg_ecx));
-        t1 = 0u;
-    }
+    *out_eax = (uintptr_t)(&arg1->a_2f0d4[0]);
+    t1 = (XI_AT(-12) ntTcpDLLRequestShutDown_step_nt_queue_push_1026cfc0((uint32_t)reg_edx, reg_ebp, (uintptr_t)(&arg1->a_2f0d4[0]), &reg_ecx, &reg_edx, &pnx_callee_ebp));
     if (((int32_t)t1) >= 0)
     {
         goto L_1011580a;
@@ -34,8 +28,6 @@ L_1011580a:;
     arg1->f_4f1a8 = 8u;
     return 1u;
 }
-
-#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define ntTcpDLLRequestShutDown(a0, a1, a2) (XI_SP(a1) ntTcpDLLRequestShutDown((struct o_101157e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

@@ -59,7 +59,8 @@ uint32_t StChannelItem_Load(uint32_t pnx_entry, struct o_10250dd0_1 *arg1, uintp
     ecx = arg1->f_18;
 E_10250ddc:;
     *out_eax = (uintptr_t)arg1;
-    t1 = (uint32_t)ErrorReport_NoOpVarargsA();
+    ErrorReport_NoOpVarargsA();
+    t1 = 0u;
     *out_esi = in_esi;
     return 0xffffffffu;
 L_10250dee:;
@@ -68,7 +69,7 @@ E_10250dee:;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
     t2 = g_10662dcc;
-    t3 = (XI_AT(-32) TextInputFiles_FileMngQueueFileNumKind2((struct o_101c4820_0 *)t2, (*out_edx), arg2, 0u, 0u, (uintptr_t)arg1, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30));
+    t3 = (XI_AT(-32) TextInputFiles_FileMngQueueFileNumKind2((struct o_1015bc40_v133 *)t2, (*out_edx), arg2, 0u, 0u, (uintptr_t)arg1, (uintptr_t)c_10250ee0, (uintptr_t)c_10250e30));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (((int32_t)t3) >= 0)
@@ -80,7 +81,8 @@ E_10250dee:;
     edx = t5;
 E_10250e14:;
     *out_eax = eax;
-    t6 = (uint32_t)ErrorReport_NoOpVarargsA();
+    ErrorReport_NoOpVarargsA();
+    t6 = 0u;
     *out_esi = in_esi;
     return 0xffffffffu;
 L_10250e27:;

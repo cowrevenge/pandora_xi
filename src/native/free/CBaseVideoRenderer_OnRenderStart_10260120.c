@@ -7,7 +7,7 @@ uintptr_t CBaseVideoRenderer_OnRenderStart(struct o_10260120_0 *self, uintptr_t 
     XI_ENTER
     uintptr_t t1;
     uintptr_t t2;
-    struct o_102600e0_1 *t3;
+    struct o_10082200_0 *t3;
     uintptr_t t4;
     uint32_t t5;
     uintptr_t t6;

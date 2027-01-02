@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015eb40 */
 #define XI_TYPED
 #include "GmTellMenu_deleting_dtor_1015eb40.h"
+#include "NpcChoiceListMenu_dtor_1014dde0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: NpcChoiceListMenu_dtor */
-#ifdef XI_JUDGE32
-#include "NpcChoiceListMenu_dtor_1014dde0.h"
-#ifdef XI_STACK
-#define NpcChoiceListMenu_dtor(sp, a0, a1, a3) (NpcChoiceListMenu_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3))
-#else
-#define NpcChoiceListMenu_dtor(sp, a0, a1, a3) (NpcChoiceListMenu_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void NpcChoiceListMenu_dtor(uintptr_t, uintptr_t, uintptr_t *);
-#define NpcChoiceListMenu_dtor(sp, ...) (NpcChoiceListMenu_dtor)(__VA_ARGS__)
-#endif
 uintptr_t GmTellMenu_deleting_dtor(struct o_1015ea80_0 *self, uint32_t arg1, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -27,7 +16,7 @@ uintptr_t GmTellMenu_deleting_dtor(struct o_1015ea80_0 *self, uint32_t arg1, uin
     uintptr_t t3;
     uintptr_t t4;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(NpcChoiceListMenu_dtor(-8, (uintptr_t)self, edx, out_edx), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-8) NpcChoiceListMenu_dtor((struct o_1014dde0_0 *)self, edx, out_edx)), 0u));
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))
@@ -47,8 +36,6 @@ uintptr_t GmTellMenu_deleting_dtor(struct o_1015ea80_0 *self, uint32_t arg1, uin
     return (uintptr_t)self;
     return eax;
 }
-
-#undef NpcChoiceListMenu_dtor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define GmTellMenu_deleting_dtor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) GmTellMenu_deleting_dtor((struct o_1015ea80_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

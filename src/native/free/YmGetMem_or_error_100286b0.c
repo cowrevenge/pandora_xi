@@ -8,10 +8,10 @@ uintptr_t YmGetMem_or_error(uint32_t pnx_entry, void *self, uintptr_t arg1, uint
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;

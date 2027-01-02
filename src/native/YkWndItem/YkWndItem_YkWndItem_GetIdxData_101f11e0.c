@@ -12,7 +12,7 @@ uintptr_t YkWndItem_YkWndItem_GetIdxData(struct o_101f11e0_0 *self, uintptr_t in
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_1005e2a0_0 *t1;
+    struct o_1003ebf0_v275 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -25,7 +25,7 @@ uintptr_t YkWndItem_YkWndItem_GetIdxData(struct o_101f11e0_0 *self, uintptr_t in
     edi = 0u;
 L_101f11ec:;
     *out_edx = edx;
-    t1 = ((struct o_1005e2a0_0 *)YkWndItem_fn_101f1160((struct o_101f1160_0 *)self, edi, eax));
+    t1 = ((struct o_1003ebf0_v275 *)YkWndItem_fn_101f1160((struct o_101f1160_0 *)self, edi, eax));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -33,17 +33,17 @@ L_101f11ec:;
         goto L_101f121b;
     }
     eax = (uintptr_t)t1;
-    if (((struct o_1005e2a0_0 *)eax)->f_2 != ((uint32_t)((int8_t)self->f_88)))
+    if (((struct o_1003ebf0_v275 *)eax)->f_2 != ((uint32_t)((int8_t)self->f_88)))
     {
-        edx = ((struct o_1005e2a0_0 *)eax)->f_2;
+        edx = ((struct o_1003ebf0_v275 *)eax)->f_2;
         goto L_101f121b;
     }
     ecx = (uint32_t)((int8_t)self->f_88);
-    edx = ((struct o_1005e2a0_0 *)eax)->f_2;
+    edx = ((struct o_1003ebf0_v275 *)eax)->f_2;
     *out_edx = (uint32_t)edx;
     {
         pnx_callee_eax = reg_eax;
-        t3 = (CTkItemInfo_show_for_item_shared_step(((struct o_1005e2a0_0 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        t3 = (CTkItemInfo_show_for_item_shared_step(((struct o_1003ebf0_v275 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     t4 = (uint32_t)(*out_edx);
     if (self->f_98 == t3)

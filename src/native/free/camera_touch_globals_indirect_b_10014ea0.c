@@ -4,7 +4,7 @@
 
 uintptr_t camera_touch_globals_indirect_b(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014cf0_v5 *)g_104568fc)->f_314);
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10001520_v99 *)g_104568fc)->f_314);
     return g_104568fc;
     return 0u;
 }

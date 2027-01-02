@@ -16,20 +16,20 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t M3fInverse(void *self, struct o_10032fe0_1 *arg1, struct o_100282c0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t M3fInverse(void *self, struct o_1027edd0_0 *arg1, struct o_100282c0_0 *arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -101,7 +101,7 @@ uint32_t M3fInverse(void *self, struct o_10032fe0_1 *arg1, struct o_100282c0_0 *
         l_c.f_0 = (uintptr_t)(&g_103b475c);
         l_8.f_0 = 0x252u;
         pnx_callee_eax = (uint32_t)(*out_eax);
-        ((XI_AT(-36) M4fPrint(0u, (void *)(*out_ecx), (struct o_10028170_0 *)arg2, 0u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-36) M4fPrint(0u, (void *)(*out_ecx), (struct o_10027e90_1 *)arg2, 0u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     t10 = (uint32_t)(*out_edx);
     *out_edx = t10;
@@ -146,4 +146,4 @@ L_1027fc00:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define M3fInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) M3fInverse((void *)(uintptr_t)(a0), (struct o_10032fe0_1 *)(uintptr_t)(a1), (struct o_100282c0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define M3fInverse(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a7) M3fInverse((void *)(uintptr_t)(a0), (struct o_1027edd0_0 *)(uintptr_t)(a1), (struct o_100282c0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

@@ -3,7 +3,7 @@
 #include "YkWndImage_SetPosAuto_101ef990.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-uintptr_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uintptr_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d11;
@@ -52,28 +52,28 @@ uintptr_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uin
     t12 = CTkInputCtrl_fn_10014cf0((uint32_t)((int16_t)t3), 0u, pnx_st, pnx_top, 0u);
     d13 = xi_fpop(pnx_st, pnx_top);
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d13 * ((double)g_10329a08)) * ((double)g_10329a34));
-    if ((xi_fsw(d14, d11, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
+    if ((xi_fsw(d14, d11, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) == 0u)
     {
         loc_4_f = d11;
     }
     else
     {
-        eax = xi_fsw(d14, d11, (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d14, d11, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
         loc_4_f = d11;
         d15 = (double)self->f_24;
         d16 = (double)self->f_34;
         if (!(d15 < d16))
         {
-            eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d15, d16, (*pnx_top), 0u, in_fswx));
+            eax = (((uint32_t)eax) & 0xffff0000u) | ((uint16_t)xi_fsw(d15, d16, (*pnx_top), 0u, (uint32_t)in_fswx));
             d18 = (double)self->f_24;
             d19 = (double)self->f_3c;
-            if ((xi_fsw(d18, d19, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+            if ((xi_fsw(d18, d19, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) != 0u)
             {
-                eax = xi_fsw(d18, d19, (*pnx_top), 0u, in_fswx) & 0x4100u;
+                eax = xi_fsw(d18, d19, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
             }
             else
             {
-                eax = xi_fsw(d18, d19, (*pnx_top), 0u, in_fswx) & 0x4100u;
+                eax = xi_fsw(d18, d19, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
                 t20 = *(uint32_t *)&self->f_3c;
                 *(uint32_t *)&self->f_24 = (uint32_t)t20;
             }
@@ -88,10 +88,10 @@ uintptr_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uin
         d22 = (double)self->f_38;
         if (!(d21 < d22))
         {
-            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d21, d22, (*pnx_top), 0u, in_fswx));
+            eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d21, d22, (*pnx_top), 0u, (uint32_t)in_fswx));
             d24 = (double)self->f_28;
             d25 = (double)self->f_40;
-            if ((xi_fsw(d24, d25, (*pnx_top), 0u, in_fswx) & 0x4100u) == 0u)
+            if ((xi_fsw(d24, d25, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) == 0u)
             {
                 t26 = *(uint32_t *)&self->f_40;
                 *(uint32_t *)&self->f_28 = t26;
@@ -117,4 +117,4 @@ uintptr_t YkWndImage_SetPosAuto(struct o_101ef990_0 *self, uint32_t in_fswx, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndImage_SetPosAuto(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)YkWndImage_SetPosAuto((struct o_101ef990_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define YkWndImage_SetPosAuto(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)YkWndImage_SetPosAuto((struct o_101ef990_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

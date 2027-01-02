@@ -1,8 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10099250.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10099250 */
+#define XI_TYPED
 #include "recv_global_state_small_10099250.h"
 
-uint32_t recv_global_state_small()
+uint32_t recv_global_state_small(void)
 {
-    return -(((XI_GLOBAL(uint8_t, 0x10485824u)) & 0x20u) != 0u) & 0x104859c4u;
+    return (uint32_t)(-((g_10485824.f_0_1 & 0x20u) != 0u) & (uintptr_t)(&g_104859c4));
 }

@@ -22,7 +22,7 @@ uintptr_t YkPartyListBaseSubA_OnDrawPrimitive_step_menu_raid2_call_helper_for_CT
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    uintptr_t t12;
+    uint32_t t12;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
@@ -77,14 +77,14 @@ L_10202a6b:;
     eax = t6;
     return ((uint32_t)eax) & 0xffffff00u;
 L_10202a7d:;
-    if (((struct o_10202960_v8 *)esi)->f_a0 == 0)
+    if (((struct o_10202a40_v8 *)esi)->a_0[5].f_0_4 == 0)
     {
         ebx = arg_0x4;
     }
     else
     {
         ebx = arg_0x4;
-        t9 = ((struct o_10202960_v8 *)esi)->f_ec;
+        t9 = ((struct o_10202a40_v8 *)esi)->a_0[7].f_c_1;
         arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)t9))) << 0);
         self->f_39 = (uint8_t)((uint8_t)t9);
         t10 = arg_0x4;
@@ -94,7 +94,7 @@ L_10202a7d:;
         t11 = (*out_edx);
         edx = t11;
     }
-    if (((struct o_10202960_v8 *)esi)->f_210 != 0u)
+    if (((struct o_10202a40_v8 *)esi)->f_210 != 0u)
     {
         eax = esi + 0x214u;
         ecx = *((uintptr_t *)&g_104e1958.a_0[0].p_250);
@@ -105,9 +105,9 @@ L_10202a7d:;
         eax = esi + 0x7cu;
     }
     *out_eax = eax;
-    t12 = (XI_AT(-40) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), eax, ebx, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_eax), 0x66u, ebx, arg2, eax, ecx, out_ecx, out_edx));
+    t12 = (uint32_t)(XI_AT(-40) YkWndFriendMenuMess_fn_101c9d50(0u, ((void *)(*out_ecx)), eax, ebx, 0u, 0u, 0u, (*out_eax), reg_ebp, (*out_ebx), reg_edi, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, (*out_eax), 0x66u, ebx, arg2, eax, ecx, out_ecx, out_edx));
     *out_ebx = in_ebx;
-    return ((uint32_t)t12 & 0xffffff00u) | 1u;
+    return (t12 & 0xffffff00u) | 1u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

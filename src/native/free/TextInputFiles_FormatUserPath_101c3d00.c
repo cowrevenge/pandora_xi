@@ -15,19 +15,19 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uint32_t TextInputFiles_FormatUserPath(struct o_101c3d00_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t TextInputFiles_FormatUserPath(struct o_101c3d00_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -39,7 +39,7 @@ uint32_t TextInputFiles_FormatUserPath(struct o_101c3d00_0 *self, uintptr_t arg1
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
@@ -50,9 +50,9 @@ uint32_t TextInputFiles_FormatUserPath(struct o_101c3d00_0 *self, uintptr_t arg1
         goto L_101c3da5;
     }
     eax = g_103d3cb8;
-    if (((struct o_10014cf0_v5 *)g_104568fc)->f_9_1 == 0u)
+    if (((struct o_10001520_v99 *)g_104568fc)->f_9_1 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10014cf0_v5 *)g_104568fc)->f_9_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10001520_v99 *)g_104568fc)->f_9_1;
         goto L_101c3da5;
     }
     ecx = g_104568fc;
@@ -102,7 +102,7 @@ L_101c3d7e:;
         l_c.f_0 = (uintptr_t)(&self->p_1f4);
         l_8.f_0 = arg1;
         l_4.f_0 = in_esi;
-        pnx_callee_eax = (*out_eax);
+        pnx_callee_eax = (uint32_t)(*out_eax);
         ((uint32_t)fn_10312031(-24, 0x0u, (*out_ecx), arg2, (uintptr_t)(&g_1037cba0), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg2, (uintptr_t)(&g_1037cba0)));
     }
     t7 = (uint32_t)(*out_edx);
@@ -119,4 +119,4 @@ L_101c3da5:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_FormatUserPath(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) TextInputFiles_FormatUserPath((struct o_101c3d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define TextInputFiles_FormatUserPath(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) TextInputFiles_FormatUserPath((struct o_101c3d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

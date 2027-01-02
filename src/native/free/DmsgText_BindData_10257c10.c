@@ -1,57 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10257c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10257c10 */
+#define XI_TYPED
 #include "DmsgText_BindData_10257c10.h"
-#include "DmsgText_SwapEndianPair_102573e0.h"
 #include "DmsgText_InvertBytes_10257300.h"
+#include "DmsgText_SwapEndianPair_102573e0.h"
 
-uint32_t DmsgText_BindData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uintptr_t DmsgText_BindData(struct o_10257c10_0 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = in_eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_eax = in_eax;
     uint32_t reg_edi = in_edi;
-    uint32_t reg_edx = 0u;
+    uintptr_t reg_edx = 0u;
     uint32_t reg_esi = in_esi;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_10257c10_v4 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(arg1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, t1 + 0x28u)) << 3u;
-    t3 = xi_ld16(XI_PTR(unsigned char *, t1 + 0xau));
+    struct o_100141c0_0 *t5;
+    t1 = self->f_4;
+    self->f_c = arg1;
+    t2 = t1->f_28 << 3u;
+    t3 = t1->f_a;
     DmsgText_InvertBytes(t3, arg1, t2, t2, &reg_edx);
-    t4 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 8u));
-    if ((uint16_t)t4 == 1u)
+    t4 = self->f_4->f_8;
+    if (((uint16_t)t4) == 1u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+        eax = (uintptr_t)self->f_4;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
-        if (xi_ld32(XI_PTR(unsigned char *, eax + 0x28u)) == 0u) goto L_10257c67;
-        edi = 0u;
-L_10257c48: ;
-        if (xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu)) != 0u)
+        eax = (uintptr_t)self->f_4;
+        if (((struct o_10257c10_v4 *)eax)->f_28 == 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu));
-            t5 = edi * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
-            DmsgText_SwapEndianPair(t5, reg_edx, (pnx_sp0_src - 0x10u), &pnx_callee_eax, &reg_edx);
+            goto L_10257c67;
         }
-        if (edi + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 0x28u)))
+        edi = 0u;
+    L_10257c48:;
+        if (((struct o_100446a0_v319 *)eax)->f_1c != 0u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+            ecx = ((struct o_100446a0_v319 *)eax)->f_1c;
+            t5 = (struct o_100141c0_0 *)XI_NARROW((edi * 8u) + (uint32_t)self->f_c);
+            DmsgText_SwapEndianPair((struct o_10088bd0_v731 *)t5, reg_edx, &pnx_callee_eax, &reg_edx);
+        }
+        if ((edi + 1u) < self->f_4->f_28)
+        {
+            eax = (uintptr_t)self->f_4;
             edi = edi + 1u;
             goto L_10257c48;
         }
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+        eax = (uintptr_t)self->f_4;
     }
-L_10257c67: ;
+L_10257c67:;
     reg_esi = in_esi;
     reg_edi = in_edi;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_BindData(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)DmsgText_BindData((struct o_10257c10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

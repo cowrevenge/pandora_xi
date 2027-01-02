@@ -9,7 +9,7 @@ void CTkPersonaMainSubB_OnCalc_inner_step(struct o_100e4c60_0 *param_1, uintptr_
         *out_eax = 0;
         return;
     }
-    *out_eax = param_1->a_2cfe4[8];
+    *out_eax = param_1->f_2d004;
     return;
 }
 

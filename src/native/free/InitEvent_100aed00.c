@@ -9,13 +9,13 @@ uintptr_t InitEvent(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t ar
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -45,19 +45,19 @@ uintptr_t InitEvent(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t ar
     g_10487034 = (uint8_t)0u;
     g_10488100.f_0_1 = (uint8_t)1u;
     g_104808fc.f_0_2 = (uint16_t)0u;
-    ((struct o_104898f8 *)&g_10489108.a_6f0[64])->f_0_1 = (uint8_t)0u;
-    ((struct o_104897f4 *)&g_10489108.a_5e0[67])->f_0_1 = (uint8_t)0u;
+    g_104898f8.f_0_1 = (uint8_t)0u;
+    g_104897f4 = (uint8_t)0u;
     g_104886f4 = (uint8_t)0u;
     g_104899b2 = (uint16_t)0u;
     g_104899b0 = (uint16_t)0u;
     g_10488b00.f_0_1 = (uint8_t)0u;
     g_104886b8.f_0_1 = (uint8_t)1u;
     g_104882b4 = (uint8_t)8u;
-    *((uint16_t *)((unsigned char *)&g_10489108.a_0[375] + 2)) = (uint16_t)0u;
-    *((uint16_t *)((unsigned char *)&g_10489108.a_5e0[67] + 2)) = (uint16_t)0u;
+    g_104896e6 = (uint16_t)0u;
+    g_104897f6 = (uint16_t)0u;
     g_104886da = (uint8_t)0u;
     g_104886db = (uint8_t)0u;
-    *((uintptr_t *)&g_10489108.a_6f0[65]) = 0u;
+    g_104898fc = 0u;
     g_10488978 = 0u;
     g_10489910 = 0u;
     g_10489918 = 0u;
@@ -73,7 +73,7 @@ uintptr_t InitEvent(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t ar
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    edi = (uintptr_t)((&g_10489108.a_5e0[0]));
+    edi = (uintptr_t)(g_104896e8);
     ecx = 0x40u;
     while ((uint32_t)ecx)
     {
@@ -81,7 +81,7 @@ uintptr_t InitEvent(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t ar
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    edi = (uintptr_t)((&g_10489108.a_6f0[0]));
+    edi = (uintptr_t)(g_104897f8);
     ecx = 0x40u;
     while ((uint32_t)ecx)
     {
@@ -135,11 +135,11 @@ L_100aee1d:;
     {
         eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)t5))];
         ecx = (uint32_t)((int16_t)t5);
-        if (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u)
+        if (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u)
         {
-            edx = (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u;
-            g_1035cfa0 = (uint8_t)g_10487f80;
-            XI_CALL_AT(-12, (uintptr_t)c_100a6070, 0x7u, (uintptr_t)eax, (uintptr_t)(*out_ecx), (uintptr_t)(*out_edx), 1u, (uintptr_t)0u);
+            edx = (uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u;
+            g_1035cfa0 = (uint8_t)((struct o_10487f80 *)&g_10487f58.a_4[9])->f_0_1;
+            XI_CALL_AT(-12, (uintptr_t)c_100a6070, 0x7u, (uintptr_t)eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(*out_edx), 1u, (uintptr_t)0u);
         }
     }
     eax = (uintptr_t)(&g_10480af0);

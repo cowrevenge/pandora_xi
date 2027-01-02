@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cb860 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkChat_OnDrawPrimitive_shared_step_a_101cb860.h"
 
-uint32_t CTkChat_OnDrawPrimitive_shared_step_a(uint32_t arg1, uint32_t arg2, uint32_t in_eax)
+uintptr_t CTkChat_OnDrawPrimitive_shared_step_a(uintptr_t arg1, uintptr_t arg2, uintptr_t in_eax)
 {
-    uint32_t ecx;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
+    uintptr_t ecx;
+    if (g_104dfd98 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        ecx = g_104dfd98;
         goto L_101cb86e;
     }
-    return in_eax & 0xffff0000u;
-L_101cb86e: ;
-    return (arg2 * 0xbu + (uint8_t)arg1 * 0x37bu & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg2 * 0x2cu + ecx + (uint8_t)arg1 * 0xdecu + 0x9868u));
+    return (uint32_t)in_eax & 0xffff0000u;
+L_101cb86e:;
+    return ((((uint32_t)arg2 * 0xbu) + (((uint8_t)arg1) * 0x37bu)) & 0xffff0000u) | (*(uint16_t *)((unsigned char *)ecx + XI_BY(0x9868, 0x98a0) + ((int32_t)((uint32_t)arg2)) * XI_BY(44, 48) + ((uint8_t)arg1) * XI_BY(3564, 3892)));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkChat_OnDrawPrimitive_shared_step_a(a0, a1, a2) ((uint32_t)(uintptr_t)CTkChat_OnDrawPrimitive_shared_step_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

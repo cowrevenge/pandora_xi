@@ -7,12 +7,12 @@ uintptr_t LobbyMenuProc_shared_step(struct o_1023ffd0_0 *self, uintptr_t in_eax)
     uintptr_t eax = in_eax;
     uintptr_t edx;
     uint32_t t1;
-    if (g_10669078 == 0)
+    if ((*((uintptr_t *)&g_10668c78.a_0[0].p_400)) == 0)
     {
         eax = in_eax;
         goto L_10240011;
     }
-    edx = g_10669078;
+    edx = *((uintptr_t *)&g_10668c78.a_0[0].p_400);
     if (((uint32_t)self->f_18 - 1u) > 3u)
     {
         eax = (uint32_t)self->f_18 - 1u;

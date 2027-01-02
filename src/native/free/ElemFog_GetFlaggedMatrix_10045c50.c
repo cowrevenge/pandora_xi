@@ -56,7 +56,7 @@ L_10045c6f:;
     t5 = (uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 - 1u;
     t6 = g_1047cf7c;
     ((struct o_10027de0_v40 *)t6)->f_a90 = t5;
-    ((struct o_10027de0_v40 *)t6)->a_a10[(int32_t)((uint32_t)t5)].f_0 = (uintptr_t)((struct o_10027de0_9 *)ecx);
+    ((struct o_10027de0_v40 *)t6)->a_a10[(int32_t)((uint32_t)t5)].f_0 = ecx;
     {
         *out_eax = eax;
         return;

@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "FsCSKLogic_initialUpdate_10190bb0.h"
 
-uint32_t FsCSKLogic_initialUpdate(struct o_10190bb0_0 *self)
+uintptr_t FsCSKLogic_initialUpdate(struct o_10190bb0_0 *self)
 {
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uintptr_t edx;
     uint32_t t1;
     uint32_t zf;
-    if (self->f_18->f_f10c != 0u)
+    if (self->f_18->f_f10c != 0)
     {
         eax = self->f_18->f_f10c;
         edx = (uintptr_t)self->f_18;
@@ -33,7 +33,7 @@ L_10190bdb:;
     {
         goto L_10190c4a;
     }
-    if (((struct o_10190bb0_v3 *)edx)->f_f110 > 5u)
+    if ((uint32_t)((struct o_10190bb0_v3 *)edx)->f_f110 > 5u)
     {
         goto L_10190c4a;
     }
@@ -104,4 +104,4 @@ L_10190c4a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCSKLogic_initialUpdate(a0) FsCSKLogic_initialUpdate((struct o_10190bb0_0 *)(uintptr_t)(a0))
+#define FsCSKLogic_initialUpdate(a0) ((uint32_t)(uintptr_t)FsCSKLogic_initialUpdate((struct o_10190bb0_0 *)(uintptr_t)(a0)))

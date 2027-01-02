@@ -1,111 +1,198 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102016e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102016e0 */
+#define XI_TYPED
 #include "OpenPartyMenu_102016e0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkPartyListBase_GetPartyInfo_10203120.h"
 
-void OpenPartyMenu(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void OpenPartyMenu(uint32_t pnx_entry, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = in_ebx;
-    uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     switch (pnx_entry)
     {
-    case 0x102016edu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); goto E_102016ed;
-    case 0x102016fbu: eax = (*out_eax); ecx = (*out_ecx); in_edx = (*out_edx); goto E_102016fb;
-    case 0x10201707u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201707;
-    case 0x1020172au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1020172a;
-    case 0x10201740u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201740;
-    case 0x10201750u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201750;
-    case 0x10201757u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201757;
-    case 0x10201760u: eax = (*out_eax); edx = (*out_edx); goto E_10201760;
-    case 0x1020176bu: eax = (*out_eax); edx = (*out_edx); goto E_1020176b;
-    case 0x10201776u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201776;
-    case 0x1020177au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1020177a;
-    case 0x1020178au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1020178a;
-    case 0x10201799u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10201799;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
+            goto E_102016ed;
+        case 2:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
+            goto E_102016fb;
+        case 3:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201707;
+        case 4:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_1020172a;
+        case 5:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201740;
+        case 6:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201750;
+        case 7:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201757;
+        case 8:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_10201760;
+        case 9:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_1020176b;
+        case 10:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201776;
+        case 11:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_1020177a;
+        case 12:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_1020178a;
+        case 13:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            goto E_10201799;
+        default:
+            break;
     }
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u) goto L_10201799;
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    E_102016ed: ;
-    if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0u) goto L_10201799;
-    ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
-    E_102016fb: ;
+    if (g_104dfd98 == 0)
+    {
+        goto L_10201799;
+    }
+    eax = g_104dfd98;
+E_102016ed:;
+    if (g_106643a8 == 0)
+    {
+        goto L_10201799;
+    }
+    ecx = g_106643a8;
+E_102016fb:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    { pnx_callee_eax = (*out_eax); t1 = (YkPartyListBase_GetPartyInfo(&pnx_callee_eax), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (YkPartyListBase_GetPartyInfo(&pnx_callee_eax), pnx_callee_eax);
+    }
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (xi_ld8(XI_PTR(unsigned char *, t1 + 0x16u)) == 0u)
+    if (((struct o_102016e0_v45 *)t1)->f_16 == 0u)
     {
         eax = t1;
         goto L_1020172a;
     }
     eax = t1;
     edx = t3;
-    E_10201707: ;
+E_10201707:;
     *out_eax = eax;
     *out_edx = edx;
-    t4 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385400u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    t4 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10385400), reg_esi, out_edx));
     t5 = (*out_edx);
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x103853ecu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
-    return;
-L_1020172a: ;
-    E_1020172a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax)) != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c390u)))
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x3c390u));
-        edx = xi_ld32(XI_PTR(unsigned char *, eax));
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103853ec), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    return;
+L_1020172a:;
+E_1020172a:;
+    if (((struct o_10004ed0_0 *)eax)->f_0 != ((struct o_10014220_v6 *)g_104dfd98)->f_3c390)
+    {
+        ecx = ((struct o_10014220_v6 *)g_104dfd98)->f_3c390;
+        edx = ((struct o_10004ed0_0 *)eax)->f_0;
         goto L_10201750;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax));
-    E_10201740: ;
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x103853d8u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
-    return;
-L_10201750: ;
-    E_10201750: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 4u)) != ecx)
+    edx = ((struct o_10004ed0_0 *)eax)->f_0;
+E_10201740:;
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103853d8), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    return;
+L_10201750:;
+E_10201750:;
+    if (((struct o_102016e0_v89 *)eax)->a_4[0] != ecx)
+    {
+        eax = ((struct o_102016e0_v89 *)eax)->a_4[0];
         goto L_10201776;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax + 4u));
-    E_10201757: ;
-    if (edx == 0u) goto L_1020176b;
-    E_10201760: ;
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x103853c4u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+    eax = ((struct o_102016e0_v89 *)eax)->a_4[0];
+E_10201757:;
+    if (edx == 0)
+    {
+        goto L_1020176b;
+    }
+E_10201760:;
+    {
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103853c4), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     return;
-L_1020176b: ;
-    E_1020176b: ;
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x103853d8u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+L_1020176b:;
+E_1020176b:;
+    {
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103853d8), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     return;
-L_10201776: ;
-    E_10201776: ;
-    if (eax == 0u) goto L_1020178a;
-    E_1020177a: ;
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x103853b0u, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
+L_10201776:;
+E_10201776:;
+    if (eax == 0)
+    {
+        goto L_1020178a;
+    }
+E_1020177a:;
+    {
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_103853b0), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
     return;
-L_1020178a: ;
-    E_1020178a: ;
-    { pnx_callee_eax = (*out_eax); CTkMenuMng_CreateDrawMenu(0u, XI_CAST(unsigned char *, 0x10621838u), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x10u), 0x1038539cu, 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
-L_10201799: ;
-    E_10201799: ;
+L_1020178a:;
+E_1020178a:;
+    {
+        pnx_callee_eax = (*out_eax);
+        (XI_AT(-16) CTkMenuMng_CreateDrawMenu(0u, (struct o_1015e350_1 *)(&g_10621838), 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_ebx, (struct o_1015e350_1 *)reg_edi, reg_esi, (uintptr_t)(&g_1038539c), 1u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+L_10201799:;
+E_10201799:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define OpenPartyMenu(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) OpenPartyMenu(((a0) == 0x102016edu ? 1u : (a0) == 0x102016fbu ? 2u : (a0) == 0x10201707u ? 3u : (a0) == 0x1020172au ? 4u : (a0) == 0x10201740u ? 5u : (a0) == 0x10201750u ? 6u : (a0) == 0x10201757u ? 7u : (a0) == 0x10201760u ? 8u : (a0) == 0x1020176bu ? 9u : (a0) == 0x10201776u ? 10u : (a0) == 0x1020177au ? 11u : (a0) == 0x1020178au ? 12u : (a0) == 0x10201799u ? 13u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

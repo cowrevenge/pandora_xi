@@ -1,43 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015b1f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015b1f0 */
+#define XI_TYPED
 #include "IsBothHandSkill_1015b1f0.h"
 
-uint32_t IsBothHandSkill(unsigned char *self, uint32_t arg1, uint32_t arg2)
+uintptr_t IsBothHandSkill(struct o_1015b1f0_0 *self, uint32_t arg1, uintptr_t arg2)
 {
-    uint32_t eax;
-    uint32_t ebx;
-    uint32_t edi;
-    uint32_t edx;
-
-    if ((int32_t)arg2 < (int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + (uint32_t)(uintptr_t)(self) + 4u))) goto L_1015b20a;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t edi;
+    uintptr_t edx;
+    if (((int32_t)arg2) < ((int8_t)self->a_4[(int32_t)arg1]))
+    {
+        goto L_1015b20a;
+    }
     return 0u;
-L_1015b20a: ;
-    if ((int32_t)arg2 <= 0)
+L_1015b20a:;
+    if (((int32_t)arg2) <= 0)
     {
         edx = 0u;
     }
     else
     {
-        eax = arg1 * 0x50u + (uint32_t)(uintptr_t)(self) + 0x10u;
+        eax = (uintptr_t)(&self->a_10[(int32_t)arg1]);
         edx = 0u;
-        ebx = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 8u));
+        ebx = self->a_8[(int32_t)arg1];
         edi = arg2;
-L_1015b21f: ;
-        if (xi_ld8(XI_PTR(unsigned char *, ebx + edx + xi_ld32(XI_PTR(unsigned char *, eax)))) != 0xau)
+    L_1015b21f:;
+        if ((*(uint8_t *)(ebx + edx + *((uintptr_t *)eax))) != 0xau)
         {
-            edx = edx + xi_ld32(XI_PTR(unsigned char *, eax));
+            edx = (uint32_t)edx + (uint32_t)(*((uintptr_t *)eax));
         }
         else
         {
-            edx = edx + xi_ld32(XI_PTR(unsigned char *, eax));
-            edx = edx + 1u;
+            edx = (uint32_t)edx + (uint32_t)(*((uintptr_t *)eax));
+            edx = ((uint32_t)edx) + 1u;
         }
         if (edi != 1u)
         {
-            eax = eax + 4u;
-            edi = edi - 1u;
+            eax = (uintptr_t)(((uintptr_t *)eax) + (1));
+            edi = (uint32_t)edi - 1u;
             goto L_1015b21f;
         }
     }
-    return edx + xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 8u));
+    return (uint32_t)edx + self->a_8[(int32_t)arg1];
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IsBothHandSkill(a0, a1, a2) ((uint32_t)(uintptr_t)IsBothHandSkill((struct o_1015b1f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2)))

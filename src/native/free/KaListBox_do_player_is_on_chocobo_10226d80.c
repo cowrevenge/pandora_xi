@@ -4,25 +4,13 @@
 #include "KmItem_fn_100fc160_100fc160.h"
 #include "YkMyroom_fn_101cbe90_101cbe90.h"
 #include "call_player_actor_status_is_stub_101cbe70.h"
+#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
 #include "player_is_on_chocobo_101cbe50.h"
 #include "player_is_on_mount_101cbe60.h"
 #include "player_status_blocks_action_101cbec0.h"
 
-/* not converted yet: menu_abisortw_DrawStr_shared_step */
-#ifdef XI_JUDGE32
-#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
-#ifdef XI_STACK
-#define menu_abisortw_DrawStr_shared_step(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_DrawStr_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#else
-#define menu_abisortw_DrawStr_shared_step(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_DrawStr_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
-#endif
-#else
-extern uintptr_t menu_abisortw_DrawStr_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define menu_abisortw_DrawStr_shared_step(sp, ...) (menu_abisortw_DrawStr_shared_step)(__VA_ARGS__)
-#endif
 void KaListBox_do_player_is_on_chocobo(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
@@ -150,7 +138,7 @@ L_10226dbf:;
     }
 L_10226dcf:;
     *out_eax = param_1;
-    t18 = menu_abisortw_DrawStr_shared_step(-16, (uintptr_t)(&g_10667044), param_1, 0u, edx, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
+    t18 = menu_abisortw_DrawStr_shared_step((struct o_10226e50_0 *)(&g_10667044), param_1, 0u, edx, 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, out_ecx, out_edx);
     eax = t18;
     {
         *out_eax = 0u < (uint32_t)eax;
@@ -163,7 +151,5 @@ L_10226deb:;
     }
 }
 
-#undef menu_abisortw_DrawStr_shared_step
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_do_player_is_on_chocobo(a0, a1, a2, a3, a4) (XI_SP(a1) KaListBox_do_player_is_on_chocobo((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define KaListBox_do_player_is_on_chocobo(a0, a1, a2, a3, a4) KaListBox_do_player_is_on_chocobo((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

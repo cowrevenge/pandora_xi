@@ -4,7 +4,7 @@
 #include "pol_viewer_api_slot_ae4_10310b70.h"
 #include "pol_viewer_api_slot_ae8_10310b7b.h"
 
-uintptr_t FsConfig_fn_10195810(uint32_t pnx_entry, struct x_menu_conf1 *arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_esi)
+struct o_10195350_t3 *FsConfig_fn_10195810(uint32_t pnx_entry, uintptr_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -321,7 +321,7 @@ uintptr_t FsConfig_fn_10195810(uint32_t pnx_entry, struct x_menu_conf1 *arg1, ui
         default:
             break;
     }
-    esi = (uintptr_t)arg1;
+    esi = arg1;
     edi = (uintptr_t)(&g_1037997c);
     ecx = 9u;
     cf = 0u;
@@ -334,7 +334,7 @@ uintptr_t FsConfig_fn_10195810(uint32_t pnx_entry, struct x_menu_conf1 *arg1, ui
     {
         {
             uint8_t a = *((uint8_t *)esi);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100091b0_v1021 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -382,13 +382,13 @@ E_10195839:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return 0u;
+    return 0;
 L_10195841:;
 E_10195841:;
-    g_106626c4 = 2u;
+    *((uintptr_t *)&g_106626ac.f_18) = 2u;
 L_10195863:;
 E_10195863:;
-    esi = (uintptr_t)arg1;
+    esi = arg1;
     edi = (uintptr_t)(&g_10379970);
     ecx = 9u;
     cf = 0u;
@@ -401,7 +401,7 @@ E_10195863:;
     {
         {
             uint8_t a = *((uint8_t *)esi);
-            uint8_t b = *((uint8_t *)edi);
+            uint8_t b = ((struct o_100091b0_v1021 *)edi)->f_0_1;
             uint8_t r = (uint8_t)(a - b);
             cf = a < b;
             of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
@@ -440,31 +440,31 @@ E_10195882:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return 0u;
+    return 0;
 L_1019584d:;
 E_1019584d:;
-    g_106626c4 = 1u;
+    *((uintptr_t *)&g_106626ac.f_18) = 1u;
     goto L_10195863;
 L_10195859:;
 E_10195859:;
-    g_106626c4 = 0u;
+    *((uintptr_t *)&g_106626ac.f_18) = 0u;
     goto L_10195863;
 L_1019588a:;
 E_1019588a:;
-    g_106626c4 = 1u;
+    *((uintptr_t *)&g_106626ac.f_18) = 1u;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (uintptr_t)(&g_106626ac);
+    return (struct o_10195350_t3 *)(&g_106626ac);
 L_1019589f:;
 E_1019589f:;
-    g_106626c4 = 0u;
+    *((uintptr_t *)&g_106626ac.f_18) = 0u;
 L_101958a9:;
 E_101958a9:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    return (uintptr_t)(&g_106626ac);
+    return (struct o_10195350_t3 *)(&g_106626ac);
 }
 
 #undef l_4
@@ -472,4 +472,4 @@ E_101958a9:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsConfig_fn_10195810(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a14) FsConfig_fn_10195810(((a0) == 0x10195829u ? 1u : (a0) == 0x1019582eu ? 2u : (a0) == 0x10195833u ? 3u : (a0) == 0x10195836u ? 4u : (a0) == 0x10195839u ? 5u : (a0) == 0x10195841u ? 6u : (a0) == 0x1019584du ? 7u : (a0) == 0x10195859u ? 8u : (a0) == 0x10195863u ? 9u : (a0) == 0x10195875u ? 10u : (a0) == 0x1019587au ? 11u : (a0) == 0x1019587fu ? 12u : (a0) == 0x10195882u ? 13u : (a0) == 0x1019588au ? 14u : (a0) == 0x1019589fu ? 15u : (a0) == 0x101958a9u ? 16u : 0u), (struct x_menu_conf1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define FsConfig_fn_10195810(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a14) FsConfig_fn_10195810(((a0) == 0x10195829u ? 1u : (a0) == 0x1019582eu ? 2u : (a0) == 0x10195833u ? 3u : (a0) == 0x10195836u ? 4u : (a0) == 0x10195839u ? 5u : (a0) == 0x10195841u ? 6u : (a0) == 0x1019584du ? 7u : (a0) == 0x10195859u ? 8u : (a0) == 0x10195863u ? 9u : (a0) == 0x10195875u ? 10u : (a0) == 0x1019587au ? 11u : (a0) == 0x1019587fu ? 12u : (a0) == 0x10195882u ? 13u : (a0) == 0x1019588au ? 14u : (a0) == 0x1019589fu ? 15u : (a0) == 0x101958a9u ? 16u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

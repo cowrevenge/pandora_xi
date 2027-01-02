@@ -1,30 +1,30 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ca150 */
 #define XI_TYPED
 #include "atrac3_dec_create_102ca150.h"
+#include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 
-/* not converted yet: fn_10312eed */
-#ifdef XI_JUDGE32
-#include "fn_10312eed_10312eed.h"
-#ifdef XI_STACK
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define fn_10312eed(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) ((uintptr_t)(uint32_t)(fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define fn_10312eed(sp, ...) (fn_10312eed)(__VA_ARGS__)
-#endif
-uint32_t atrac3_dec_create(void *self, struct o_10010020_4 *arg1, uint32_t in_eax, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t atrac3_dec_create(void *self, struct o_10005a40_v6732 *arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t in_fs_base)
 {
     XI_ENTER
-    uintptr_t pnx_callee_ecx = 0u;
+#ifdef XI_STACK
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+#endif
     uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = in_eax;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_102ca150_v5 *esi;
-    struct o_102ca150_v5 *t1;
+    struct o_102b4500_v1673 *esi;
+    struct o_102b4500_v1673 *t1;
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -32,7 +32,11 @@ uint32_t atrac3_dec_create(void *self, struct o_10010020_4 *arg1, uint32_t in_ea
     uint32_t t6;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((struct o_102ca150_v5 *)(XI_AT(0) fn_10312fd6(0x30u, &pnx_callee_ecx)));
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        t1 = ((struct o_102b4500_v1673 *)(XI_AT(-16) fn_10312fd6(0x30u, out_ecx)));
+    }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     arg1->f_0 = 0u;
@@ -48,7 +52,11 @@ L_102ca174:;
     esi->f_18 = 0x46e3u;
     *out_ecx = ecx;
     *out_edx = (uint32_t)edx;
-    t4 = (uint32_t)(XI_AT(0) fn_10312fd6(0x46e3u, &pnx_callee_ecx));
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        t4 = (uint32_t)(XI_AT(-16) fn_10312fd6(0x46e3u, out_ecx));
+    }
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     esi->f_24 = t4;
@@ -59,15 +67,19 @@ L_102ca174:;
     eax = t4;
     ecx = t5;
     edx = t6;
-    ((uint32_t)fn_10312eed(-16, ecx, (uintptr_t)esi, 0u, 0u, in_edi, edx, (uintptr_t)esi, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        (XI_AT(-16) fn_10312eed((void *)ecx, (uintptr_t)esi, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, (struct o_10005a40_v6732 *)in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
+    }
     return 0x80000003u;
 L_102ca1a0:;
     arg1->f_0 = (uintptr_t)esi;
     return 0u;
-    return eax;
 }
 
-#undef fn_10312eed
+#undef l_4
+#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_dec_create(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) atrac3_dec_create((void *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define atrac3_dec_create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) atrac3_dec_create((void *)(uintptr_t)(a0), (struct o_10005a40_v6732 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9)))

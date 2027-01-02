@@ -10,7 +10,7 @@ void D3DX_png_set_interlace_handling(struct o_102effa2_0 *param_1, uintptr_t *ou
         *out_eax = 1;
         return;
     }
-    param_1->f_60 = (uint32_t)(param_1->f_60 | 2);
+    param_1->f_60 = (uint32_t)((uint32_t)param_1->f_60 | 2);
     *out_eax = 7;
     return;
 }

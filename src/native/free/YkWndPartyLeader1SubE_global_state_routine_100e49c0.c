@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e49c0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkWndPartyLeader1SubE_global_state_routine_100e49c0.h"
 
@@ -26,19 +27,19 @@ uint32_t YkWndPartyLeader1SubE_global_state_routine(uint32_t arg1, uint32_t arg2
         goto L_100e4a58;
     }
     t1 = ((struct o_10014220_v6 *)edx)->f_2cfdc;
-    ((struct o_10014220_v6 *)edx)->a_2cfe4[0] = t1;
+    ((struct o_10014220_v6 *)edx)->f_2cfe4 = t1;
     t2 = ((struct o_10014220_v6 *)g_104dfd98)->f_2cfe0;
-    ((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[1] = t2;
-    t3 = (uint32_t)((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[(int32_t)(arg1 >> 0x1eu)] & (~(arg1 & 0x3fffffffu));
+    ((struct o_10014220_v6 *)g_104dfd98)->f_2cfe8 = t2;
+    t3 = (uint32_t)(*(uintptr_t *)((unsigned char *)g_104dfd98 + XI_BY(0x2cfe4, 0x2dd68) + ((int32_t)(arg1 >> 0x1eu)) * XI_BY(4, 8))) & (~(arg1 & 0x3fffffffu));
     t4 = g_104dfd98;
-    ((struct o_10014220_v6 *)t4)->a_2cfe4[(int32_t)(arg1 >> 0x1eu)] = t3;
+    *(uintptr_t *)((unsigned char *)t4 + XI_BY(0x2cfe4, 0x2dd68) + ((int32_t)(arg1 >> 0x1eu)) * XI_BY(4, 8)) = t3;
     if (((uint8_t)arg2) != 0u)
     {
-        ((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[(int32_t)(arg1 >> 0x1eu)] = (uint32_t)((uint32_t)((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[(int32_t)(arg1 >> 0x1eu)] | (arg1 & 0x3fffffffu));
+        *(uintptr_t *)((unsigned char *)g_104dfd98 + XI_BY(0x2cfe4, 0x2dd68) + ((int32_t)(arg1 >> 0x1eu)) * XI_BY(4, 8)) = (uint32_t)((uint32_t)(*(uintptr_t *)((unsigned char *)g_104dfd98 + XI_BY(0x2cfe4, 0x2dd68) + ((int32_t)(arg1 >> 0x1eu)) * XI_BY(4, 8))) | (arg1 & 0x3fffffffu));
     }
-    t5 = ((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[0];
+    t5 = ((struct o_10014220_v6 *)g_104dfd98)->f_2cfe4;
     ((struct o_10014220_v6 *)g_104dfd98)->f_2cfdc = t5;
-    t6 = ((struct o_10014220_v6 *)g_104dfd98)->a_2cfe4[1];
+    t6 = ((struct o_10014220_v6 *)g_104dfd98)->f_2cfe8;
     t7 = g_104dfd98;
     ((struct o_10014220_v6 *)t7)->f_2cfe0 = t6;
     *out_edx = t6;

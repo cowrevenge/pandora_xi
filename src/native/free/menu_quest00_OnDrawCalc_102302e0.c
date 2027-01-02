@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102302e0 */
 #define XI_TYPED
 #include "menu_quest00_OnDrawCalc_102302e0.h"
+#include "KaHelpMes_ResetLoadMes_wrapper_10230280.h"
 #include "menu_abisortw_fn_10222110_10222110.h"
 #include "menu_quest00_OnDrawCalc_inner_step_102302b0.h"
 
-/* not converted yet: KaHelpMes_ResetLoadMes_wrapper */
-#ifdef XI_JUDGE32
-#include "KaHelpMes_ResetLoadMes_wrapper_10230280.h"
-#ifdef XI_STACK
-#define KaHelpMes_ResetLoadMes_wrapper(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(KaHelpMes_ResetLoadMes_wrapper)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define KaHelpMes_ResetLoadMes_wrapper(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(KaHelpMes_ResetLoadMes_wrapper)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t KaHelpMes_ResetLoadMes_wrapper(uintptr_t, uintptr_t, uintptr_t *);
-#define KaHelpMes_ResetLoadMes_wrapper(sp, ...) (KaHelpMes_ResetLoadMes_wrapper)(__VA_ARGS__)
-#endif
-uintptr_t menu_quest00_OnDrawCalc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t menu_quest00_OnDrawCalc(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t in_edx, uint32_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -32,7 +21,7 @@ uintptr_t menu_quest00_OnDrawCalc(uint32_t pnx_entry, uintptr_t self, uintptr_t 
     uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uintptr_t t5;
     switch (pnx_entry)
     {
@@ -98,7 +87,7 @@ L_10230303:;
 E_10230303:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t4 = KaHelpMes_ResetLoadMes_wrapper(-8, self, (*out_edx), out_edx);
+    t4 = (XI_AT(-8) KaHelpMes_ResetLoadMes_wrapper((struct o_10230280_0 *)self, (*out_edx), out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -106,11 +95,10 @@ L_1023030a:;
 E_1023030a:;
     *out_esi = in_esi;
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 }
 
-#undef KaHelpMes_ResetLoadMes_wrapper
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_quest00_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) menu_quest00_OnDrawCalc(((a0) == 0x102302f5u ? 1u : (a0) == 0x102302f8u ? 2u : (a0) == 0x10230303u ? 3u : (a0) == 0x1023030au ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define menu_quest00_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) menu_quest00_OnDrawCalc(((a0) == 0x102302f5u ? 1u : (a0) == 0x102302f8u ? 2u : (a0) == 0x10230303u ? 3u : (a0) == 0x1023030au ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

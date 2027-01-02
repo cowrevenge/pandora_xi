@@ -1,36 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10056d90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10056d90 */
+#define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_find_caster_command_10056d90.h"
 
-uint32_t YmSchedulerTask_YmSchedulerTask_find_caster_command(struct YmSchedulerTask *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t YmSchedulerTask_YmSchedulerTask_find_caster_command(struct o_10056d90_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x70u)) == 0u)
+    if (self->f_70 == 0)
     {
         edx = in_edx;
         goto L_10056dbb;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x70u));
-L_10056d9c: ;
-    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, eax)) == arg1)
+    eax = self->f_70;
+L_10056d9c:;
+    if (((uint8_t)((struct o_100492f0_v1 *)eax)->a_0[0].f_0_4) == arg1)
     {
-        edx = (uint8_t)xi_ld32(XI_PTR(unsigned char *, eax));
+        edx = (uint8_t)((struct o_100492f0_v1 *)eax)->a_0[0].f_0_4;
         goto L_10056dbd;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax));
-    edx = (uint8_t)xi_ld32(XI_PTR(unsigned char *, eax));
-    if (edx == 0u) goto L_10056dbb;
-    if (eax + (ecx >> 8u & 0x1fu) * 4u != 0u)
+    ecx = ((struct o_100492f0_v1 *)eax)->a_0[0].f_0_4;
+    edx = (uint8_t)((struct o_100492f0_v1 *)eax)->a_0[0].f_0_4;
+    if (edx == 0u)
     {
-        eax = eax + (ecx >> 8u & 0x1fu) * 4u;
+        goto L_10056dbb;
+    }
+    if (((uintptr_t)(&((struct o_100492f0_v1 *)eax)->a_0[(int32_t)((ecx >> 8u) & 0x1fu)])) != 0)
+    {
+        eax = (uintptr_t)(&((struct o_100492f0_v1 *)eax)->a_0[(int32_t)((ecx >> 8u) & 0x1fu)]);
         goto L_10056d9c;
     }
-L_10056dbb: ;
+L_10056dbb:;
     eax = 0u;
-L_10056dbd: ;
+L_10056dbd:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_YmSchedulerTask_find_caster_command(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YmSchedulerTask_YmSchedulerTask_find_caster_command((struct o_10056d90_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

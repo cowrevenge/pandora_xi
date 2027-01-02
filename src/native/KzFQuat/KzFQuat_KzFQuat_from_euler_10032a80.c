@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzFQuat_KzFQuat_from_euler_10032a80.h"
 
-void KzFQuat_KzFQuat_from_euler(struct o_10026ef0_0 *self, float arg_0x4, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void KzFQuat_KzFQuat_from_euler(struct o_10032a80_0 *self, float arg_0x4, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -37,4 +37,4 @@ void KzFQuat_KzFQuat_from_euler(struct o_10026ef0_0 *self, float arg_0x4, float 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzFQuat_KzFQuat_from_euler(a0, a1, a2, a3, a4, a5, a6, a7) KzFQuat_KzFQuat_from_euler((struct o_10026ef0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6), (a7))
+#define KzFQuat_KzFQuat_from_euler(a0, a1, a2, a3, a4, a5, a6, a7) KzFQuat_KzFQuat_from_euler((struct o_10032a80_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6), (a7))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsSleeper_ctor_101b9570.h"
 
-uintptr_t FsSleeper_ctor(struct o_1001b4e0_0 *self, uintptr_t in_esi, uintptr_t *out_esi)
+uintptr_t FsSleeper_ctor(struct o_10119550_v414 *self, uintptr_t in_esi, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t t1;
@@ -15,4 +15,4 @@ uintptr_t FsSleeper_ctor(struct o_1001b4e0_0 *self, uintptr_t in_esi, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsSleeper_ctor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) FsSleeper_ctor((struct o_1001b4e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))
+#define FsSleeper_ctor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) FsSleeper_ctor((struct o_10119550_v414 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

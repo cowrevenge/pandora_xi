@@ -3,34 +3,12 @@
 #include "CXiOpening_do_sys_get_frame_delta_clamped_10018d00.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "ShapeMng_FindShape_10120450.h"
 #include "YmMenuShape_Draw_1011fb60.h"
+#include "YmResourceFile_ReferenceLoad_100731b0.h"
 #include "YmResource_AddRef_10071e90.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-/* not converted yet: YmResourceFile_ReferenceLoad */
-#ifdef XI_JUDGE32
-#include "YmResourceFile_ReferenceLoad_100731b0.h"
-#ifdef XI_STACK
-#define YmResourceFile_ReferenceLoad(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(YmResourceFile_ReferenceLoad)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#else
-#define YmResourceFile_ReferenceLoad(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19, a20, ...) ((uintptr_t)(uint32_t)(YmResourceFile_ReferenceLoad)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
-#endif
-#else
-extern uintptr_t YmResourceFile_ReferenceLoad(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define YmResourceFile_ReferenceLoad(sp, ...) (YmResourceFile_ReferenceLoad)(__VA_ARGS__)
-#endif
-/* not converted yet: ShapeMng_FindShape */
-#ifdef XI_JUDGE32
-#include "ShapeMng_FindShape_10120450.h"
-#ifdef XI_STACK
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define ShapeMng_FindShape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(ShapeMng_FindShape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t ShapeMng_FindShape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define ShapeMng_FindShape(sp, ...) (ShapeMng_FindShape)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -42,18 +20,18 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_10018d00_v63 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    uintptr_t l_18;
-    struct o_10010020_4 l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6146 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_10018d00_v63 l_4;
@@ -79,7 +57,7 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
     uintptr_t t11;
     struct o_10018d00_v63 *t12;
     uintptr_t t13;
-    struct o_10004eb0_0 *t14;
+    struct x_XiDateTime *t14;
     uintptr_t t15;
     struct o_10018d00_v90 ***t16;
     uintptr_t t17;
@@ -96,7 +74,7 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    l_4.f_0 = (struct o_10004eb0_0 *)self;
+    l_4.f_0 = (struct x_XiDateTime *)self;
     l_8.f_0 = in_esi;
     if (((int32_t)self->f_34) >= 6)
     {
@@ -157,13 +135,13 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
         {
             eax = (uintptr_t)self->a_4[(int32_t)((uint32_t)self->f_34)];
             edi = self->f_34;
-            l_10 = (uint32_t)((uint32_t)edi + 0x9a6eu);
+            l_10.f_0 = (uint32_t)((uint32_t)edi + 0x9a6eu);
             l_14.f_0 = (uintptr_t)(&l_4);
             *out_eax = eax;
             *out_edx = (uintptr_t)(&l_4);
             {
                 pnx_callee_eax = (*out_eax);
-                t12 = ((struct o_10018d00_v63 *)YmResourceFile_ReferenceLoad(-24, 0x0u, (uintptr_t)g_1047d128, (uintptr_t)(&l_4), (uint32_t)edi + 0x9a6eu, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4), (uint32_t)edi + 0x9a6eu));
+                t12 = ((struct o_10018d00_v63 *)(XI_AT(-24) YmResourceFile_ReferenceLoad(0u, (struct o_10072fd0_1 *)g_1047d128, (struct o_10010d20_v859 *)(&l_4), (uint32_t)edi + 0x9a6eu, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, (struct o_10072fd0_1 *)reg_ebp, reg_edi, (struct o_10072fd0_12 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
             }
             t13 = (*out_edx);
             t14 = t12->f_0;
@@ -173,9 +151,9 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
                 edx = t13;
                 (YmResource_AddRef(self->a_4[(int32_t)((uint32_t)self->f_34)]->f_0, self->f_34, self->a_4[(int32_t)((uint32_t)self->f_34)]->f_0, (*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
                 t15 = g_10350f20[(int32_t)((uint32_t)self->f_34)];
-                l_10 = t15;
+                l_10.f_0 = t15;
                 *out_eax = t15;
-                t16 = ((struct o_10018d00_v90 ***)ShapeMng_FindShape(-20, (uintptr_t)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), t15, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t16 = ((struct o_10018d00_v90 ***)(XI_AT(-20) ShapeMng_FindShape((struct o_101203f0_0 *)(((struct o_104e1bf8 *)&g_104e1958.a_0[0].p_2a0)), t15, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
                 self->a_1c[(int32_t)((uint32_t)self->f_34)] = t16;
             }
         }
@@ -189,14 +167,14 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
             edx = self->f_34;
             esi = *(*self->a_1c[(int32_t)((uint32_t)self->f_34)]);
             l_c.f_0 = 0u;
-            l_10 = 0u;
+            l_10.f_0 = 0u;
             l_14.f_0 = 0x80808080u;
             t17 = (uint32_t)(((int32_t)((((uint32_t)((int16_t)((*((uint16_t *)((unsigned char *)&g_10621838.a_7c[1] + 2))) - (*((uint16_t *)((unsigned char *)&g_10621838.a_7c[0] + 2)))))) * 0x190u) + (((uint32_t)(((int32_t)(((uint32_t)((int16_t)((*((uint16_t *)((unsigned char *)&g_10621838.a_7c[1] + 2))) - (*((uint16_t *)((unsigned char *)&g_10621838.a_7c[0] + 2)))))) * 0x190u)) >> 0x1fu)) & 0x1ffu))) >> 9u);
-            l_18 = t17;
+            l_18.f_0 = t17;
             t18 = (uint32_t)(((int32_t)(((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4))) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4)))) >> 0x1fu)))) >> 1u);
-            l_4.f_0 = (struct o_10004eb0_0 *)t18;
+            l_4.f_0 = (struct x_XiDateTime *)t18;
             t19 = ((uint32_t)((int16_t)esi->f_22)) - ((uint32_t)((int16_t)esi->f_20));
-            l_4.f_0 = (struct o_10004eb0_0 *)t19;
+            l_4.f_0 = (struct x_XiDateTime *)t19;
             *out_edx = (uint32_t)((int16_t)esi->f_20);
             t20 = esi->f_20;
             d21 = xi_fr(pnx_fcw, ((double)((int32_t)t18)) - xi_fr(pnx_fcw, ((double)((int32_t)t19)) * ((double)g_10329a08)));
@@ -207,7 +185,7 @@ uintptr_t CXiOpening_do_sys_get_frame_delta_clamped(struct o_10018d00_0 *self, u
             *out_edx = t23;
             {
                 pnx_callee_eax = (*out_eax);
-                t24 = (XI_AT(-32) YmMenuShape_Draw(0u, (uintptr_t)esi, 0u, t22, l_18, 0x80808080u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t24 = (XI_AT(-32) YmMenuShape_Draw(0u, (uintptr_t)esi, 0u, t22, l_18.f_0, 0x80808080u, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             }
             t25 = (*out_edx);
             eax = t24;
@@ -219,8 +197,6 @@ L_10018e4b:;
     return eax;
 }
 
-#undef YmResourceFile_ReferenceLoad
-#undef ShapeMng_FindShape
 #undef free_ftol_10311c6c
 #undef l_10
 #undef l_14

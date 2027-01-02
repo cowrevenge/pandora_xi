@@ -6,7 +6,7 @@ void CTkMenuCtrlData_OnTargetLost(struct o_10117f30_0 *self, uintptr_t *out_ecx)
 {
     uintptr_t reg_eax = 0u;
     uint32_t in_edx = 0u;
-    struct o_1004e3a0_0 **ecx;
+    struct o_1002a3b0_v535 **ecx;
     if (self->f_c == 0)
     {
         goto L_10117f3c;

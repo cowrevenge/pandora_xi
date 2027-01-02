@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012aed0 */
 #define XI_TYPED
 #include "menu_actionm1_fn_1012aed0_1012aed0.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "XiActor_get_target_actor_1008e220.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 uint32_t menu_actionm1_fn_1012aed0(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -49,7 +38,7 @@ L_1012aef9:;
     *out_edx = in_edx;
     t1 = (XiActor_get_target_actor((struct o_1008e220_0 *)ecx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
-    t3 = XiActorHandle_GetActor(-8, (uintptr_t)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
+    t3 = (XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     if (t3 != 0)
     {
         eax = t3;
@@ -59,18 +48,16 @@ L_1012aef9:;
     eax = t3;
     return (uint32_t)eax & 0xffffff00u;
 L_1012af12:;
-    if (((struct o_1012aed0_t3 *)eax)->f_70 != 0u)
+    if (((struct o_1003d220_v301 *)eax)->f_70 != 0u)
     {
-        eax = ((struct o_1012aed0_t3 *)eax)->f_70;
+        eax = ((struct o_1003d220_v301 *)eax)->f_70;
         goto L_1012af1d;
     }
-    eax = ((struct o_1012aed0_t3 *)eax)->f_70;
+    eax = ((struct o_1003d220_v301 *)eax)->f_70;
     return ((uint32_t)eax) & 0xffffff00u;
 L_1012af1d:;
     return (((uint32_t)eax) & 0xffffff00u) | (esi == (uint32_t)eax);
 }
-
-#undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_actionm1_fn_1012aed0(a0, a1, a2, a3) (XI_SP(a2) menu_actionm1_fn_1012aed0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

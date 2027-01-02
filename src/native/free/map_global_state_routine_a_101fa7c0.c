@@ -21,7 +21,7 @@ uintptr_t map_global_state_routine_a(struct o_101fa7c0_0 *arg1, uintptr_t *out_e
     uint32_t t8;
     uint32_t t9;
     *((uint8_t *)((unsigned char *)&g_106637a8.f_0_4 + 1)) = (uint8_t)0u;
-    eax = (uintptr_t)(((struct o_106637e8 *)&g_106637e4.a_0[0].p_4));
+    eax = (uintptr_t)(((struct o_106637e8 *)&g_106637e4.f_4));
 L_101fa7cd:;
     ((uint32_t *)eax)[-1] = 0u;
     *((uint32_t *)eax) = 3u;
@@ -41,7 +41,7 @@ L_101fa7cd:;
     {
         *((uint8_t *)((unsigned char *)&g_106637a8.f_0_4 + 1)) = (uint8_t)1u;
         t1 = arg1->f_0_4;
-        g_106637e4.a_0[0].f_0 = (uint32_t)((uint8_t)t1);
+        g_106637e4.f_0 = (uint32_t)((uint8_t)t1);
         t2 = arg1->f_1_1;
         *((uint32_t *)&g_106637e4.p_10) = t2;
         t3 = arg1->f_2_1;
@@ -60,7 +60,7 @@ L_101fa7cd:;
         g_10663864 = t9;
         t10 = arg1->f_9_1;
         g_10663874 = t10;
-        eax = (uintptr_t)(((struct o_106637ec *)&g_106637e4.a_0[0].p_8));
+        eax = (uintptr_t)(((struct o_106637ec *)&g_106637e4.p_8));
         ecx = (uintptr_t)(&arg1->p_c);
     L_101fa878:;
         t11 = (*((uint32_t *)ecx)) & 3u;

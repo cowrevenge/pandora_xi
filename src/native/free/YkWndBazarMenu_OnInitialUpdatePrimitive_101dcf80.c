@@ -10,7 +10,7 @@ void YkWndBazarMenu_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *param_1, ui
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    if (param_1->a_0[0].f_8 != 0)
+    if (param_1->a_0[0].f_8_4 != 0)
     {
         (XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)(*out_ecx), 16u, 3u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }

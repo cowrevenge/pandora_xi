@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Vec3_Length_FPU_10070870.h"
 
-uintptr_t Vec3_Length_FPU(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t Vec3_Length_FPU(struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -23,4 +23,4 @@ uintptr_t Vec3_Length_FPU(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec3_Length_FPU(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Vec3_Length_FPU((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4)))
+#define Vec3_Length_FPU(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Vec3_Length_FPU((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (a2), (a3), (a4)))

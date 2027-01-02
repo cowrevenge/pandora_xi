@@ -8,7 +8,7 @@ void Entry_IsActorFieldMatch_wrapper(struct o_1007e220_0 *param_1, uint32_t in_e
     uint32_t reg_esi = in_esi;
     uint32_t eax;
     uint32_t t1;
-    t1 = CKaTarget_fn_10159e10((struct o_100037d0_3 *)param_1, (*out_eax));
+    t1 = CKaTarget_fn_10159e10((struct o_10005a40_v7900 *)param_1, (*out_eax));
     eax = t1;
     if (((uint8_t)eax) != 0u)
     {
@@ -22,7 +22,7 @@ void Entry_IsActorFieldMatch_wrapper(struct o_1007e220_0 *param_1, uint32_t in_e
 L_1007e236:;
     reg_esi = in_esi;
     {
-        *out_eax = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)(param_1->f_0)])->f_a0;
+        *out_eax = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)(param_1->f_0)])->f_a0;
         return;
     }
 }

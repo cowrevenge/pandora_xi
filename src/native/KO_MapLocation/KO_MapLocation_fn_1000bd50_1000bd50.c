@@ -15,7 +15,7 @@ uintptr_t KO_MapLocation_fn_1000bd50(struct o_1000bd50_0 *param_1, uintptr_t par
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
-    struct o_100563e0_2 **t1;
+    struct o_10046070_v371 **t1;
     uintptr_t t2;
     if (param_2 == 2u)
     {

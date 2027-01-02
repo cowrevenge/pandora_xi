@@ -3,32 +3,32 @@
 #include "Actor_CompareNames_1008b2b0.h"
 #include "normalize_player_name_case_10077c30.h"
 
-uint32_t Actor_CompareNames(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, struct o_1007a4c0_v232 *arg2, uint32_t arg3, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10076830_v119 **machine_edi, struct o_10076830_v119 **machine_esi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t Actor_CompareNames(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, struct o_1002a3b0_v477 *arg2, uint32_t arg3, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1002a3b0_v477 *machine_edi, struct o_100574a0_v143 *machine_esi, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-76)))
-#define l_48 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-72)))
-#define l_44 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_10257690_19 *)(uintptr_t)(xi_my + (-56)))
+#define l_4c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_100a98d0_v48 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
 #define l_30 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-48)))
 #define l_21 (*(uint8_t *)(uintptr_t)(xi_my + (-33)))
-#define l_1c (*(struct o_1007a4c0_v232 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_1002a3b0_v477 *)(uintptr_t)(xi_my + (-28)))
 #define l_5 (*(uint8_t *)(uintptr_t)(xi_my + (-5)))
 #else
-    struct o_10010020_4 l_4c;
-    struct o_10010020_4 l_48;
-    struct o_10010020_4 l_44;
-    struct o_10010020_4 l_40;
-    struct o_10010020_4 l_3c;
-    struct o_10257690_19 l_38;
+    struct o_10005a40_v6732 l_4c;
+    struct o_10005a40_v6732 l_48;
+    struct o_10005a40_v6732 l_44;
+    struct o_10005a40_v6732 l_40;
+    struct o_10005a40_v6732 l_3c;
+    struct o_100a98d0_v48 l_38;
     struct o_100013c0_t3 l_34;
     struct o_100013c0_t3 l_30;
     uint8_t l_21;
-    struct o_1007a4c0_v232 l_1c;
+    struct o_1002a3b0_v477 l_1c;
     uint8_t l_5;
 #endif
     uintptr_t cf;
@@ -264,14 +264,14 @@ uint32_t Actor_CompareNames(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, 
     edi = (uintptr_t)arg2;
 L_1008b2c2:;
 E_1008b2c2:;
-    if (((struct o_1007a4c0_2 *)eax)->f_0_1 != ((struct o_1007a4c0_2 *)edi)->f_0_1)
+    if (((struct o_10078350_v11 *)eax)->f_0_1 != ((struct o_10078350_v11 *)edi)->f_0_1)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
-        cf = ((struct o_1007a4c0_2 *)eax)->f_0_1 < ((struct o_1007a4c0_2 *)edi)->f_0_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
+        cf = ((struct o_10078350_v11 *)eax)->f_0_1 < ((struct o_10078350_v11 *)edi)->f_0_1;
         goto L_1008b2e6;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
 E_1008b2ca:;
     if (((uint8_t)ecx) == 0u)
     {
@@ -328,7 +328,7 @@ E_1008b300:;
     ecx = 6u;
     while ((uint32_t)ecx)
     {
-        ((struct o_1007a1c0_v542 *)edi)->f_0 = ((struct o_1007a1c0_v542 *)esi)->f_0;
+        ((struct o_10010d20_v859 *)edi)->f_0 = ((struct o_10010d20_v859 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -338,7 +338,7 @@ E_1008b300:;
     ecx = 6u;
     while (ecx)
     {
-        ((struct o_1007a1c0_v542 *)edi)->f_0 = ((struct o_1007a1c0_v542 *)esi)->f_0;
+        ((struct o_10010d20_v859 *)edi)->f_0 = ((struct o_10010d20_v859 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -376,14 +376,14 @@ E_1008b300:;
     esi = (uintptr_t)(&l_38);
 L_1008b341:;
 E_1008b341:;
-    if (((struct o_1007a4c0_2 *)eax)->f_0_1 != ((struct o_1007a4c0_2 *)esi)->f_0_1)
+    if (((struct o_10078350_v11 *)eax)->f_0_1 != ((struct o_10078350_v11 *)esi)->f_0_1)
     {
-        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
-        cf = ((struct o_1007a4c0_2 *)eax)->f_0_1 < ((struct o_1007a4c0_2 *)esi)->f_0_1;
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
+        cf = ((struct o_10078350_v11 *)eax)->f_0_1 < ((struct o_10078350_v11 *)esi)->f_0_1;
         goto L_1008b365;
     }
-    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_1007a4c0_2 *)eax)->f_0_1;
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
+    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10078350_v11 *)eax)->f_0_1;
 E_1008b349:;
     if (((uint8_t)ecx) == 0u)
     {
@@ -449,4 +449,4 @@ E_1008b377:;
 #undef l_5
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Actor_CompareNames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) Actor_CompareNames(((a0) == 0x1008b2c2u ? 1u : (a0) == 0x1008b2cau ? 2u : (a0) == 0x1008b2ceu ? 3u : (a0) == 0x1008b2d8u ? 4u : (a0) == 0x1008b2e2u ? 5u : (a0) == 0x1008b2e6u ? 6u : (a0) == 0x1008b2ebu ? 7u : (a0) == 0x1008b2efu ? 8u : (a0) == 0x1008b2f8u ? 9u : (a0) == 0x1008b300u ? 10u : (a0) == 0x1008b341u ? 11u : (a0) == 0x1008b349u ? 12u : (a0) == 0x1008b34du ? 13u : (a0) == 0x1008b357u ? 14u : (a0) == 0x1008b361u ? 15u : (a0) == 0x1008b365u ? 16u : (a0) == 0x1008b36au ? 17u : (a0) == 0x1008b36eu ? 18u : (a0) == 0x1008b377u ? 19u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1007a4c0_v232 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_10076830_v119 **)(uintptr_t)(a12), (struct o_10076830_v119 **)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define Actor_CompareNames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) Actor_CompareNames(((a0) == 0x1008b2c2u ? 1u : (a0) == 0x1008b2cau ? 2u : (a0) == 0x1008b2ceu ? 3u : (a0) == 0x1008b2d8u ? 4u : (a0) == 0x1008b2e2u ? 5u : (a0) == 0x1008b2e6u ? 6u : (a0) == 0x1008b2ebu ? 7u : (a0) == 0x1008b2efu ? 8u : (a0) == 0x1008b2f8u ? 9u : (a0) == 0x1008b300u ? 10u : (a0) == 0x1008b341u ? 11u : (a0) == 0x1008b349u ? 12u : (a0) == 0x1008b34du ? 13u : (a0) == 0x1008b357u ? 14u : (a0) == 0x1008b361u ? 15u : (a0) == 0x1008b365u ? 16u : (a0) == 0x1008b36au ? 17u : (a0) == 0x1008b36eu ? 18u : (a0) == 0x1008b377u ? 19u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1002a3b0_v477 *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (struct o_1002a3b0_v477 *)(uintptr_t)(a12), (struct o_100574a0_v143 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

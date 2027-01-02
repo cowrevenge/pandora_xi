@@ -39,7 +39,6 @@ uintptr_t menu_abisortw_fn_10221f30(uint32_t pnx_entry, struct o_10221f30_t3 **s
         default:
             break;
     }
-E_10221f30:;
     if (((uint8_t)arg1) != 1u)
     {
         eax = in_eax;
@@ -49,14 +48,14 @@ E_10221f30:;
     E_10221f3d:;
         *out_eax = (uintptr_t)(*self);
         t1 = *self;
-        t2 = XI_CALL_AT(-8, (uintptr_t)t1->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        t2 = XI_CALL_AT(-8, (uintptr_t)t1->f_4c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 0u);
         eax = t2;
     }
 E_10221f42:;
     *out_eax = eax;
     *out_edx = (uintptr_t)(*self);
     t3 = *self;
-    t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_5c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_5c, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t5 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

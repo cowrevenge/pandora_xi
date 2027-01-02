@@ -12,7 +12,7 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_100013c0_v172 *t1;
+    struct o_10035f00_v5 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -31,7 +31,7 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_100013c0_v172 *t7;
+    struct o_10035f00_v12 *t7;
     uintptr_t t8;
     uintptr_t t9;
     if (g_1046392c == 0)
@@ -42,10 +42,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     else
     {
         ecx = (uintptr_t)g_1046392c;
-        *out_eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v9 *)ecx)->f_0;
         *out_edx = in_edx;
-        t1 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)1u);
+        t1 = ((struct o_10035a00_v9 *)ecx)->f_0;
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v9 *)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         g_1046392c = 0;
         eax = t2;
@@ -55,9 +55,9 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     {
         ecx = (uintptr_t)g_10463928;
         *out_eax = eax;
-        *out_edx = *((uintptr_t *)ecx);
-        t4 = *((uintptr_t *)ecx);
-        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_v172 *)t4)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10035a00_v15 *)ecx)->f_0;
+        t4 = ((struct o_10035a00_v15 *)ecx)->f_0;
+        t5 = XI_CALL_AT(-4, (uintptr_t)((struct o_10035f00_v12 *)t4)->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v15 *)ecx), (uintptr_t)1u);
         t6 = (*out_edx);
         g_10463928 = 0;
         eax = t5;
@@ -66,10 +66,10 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     if (g_10463930 != 0)
     {
         ecx = (uintptr_t)g_10463930;
-        *out_eax = (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_10035a00_v19 *)ecx)->f_0;
         *out_edx = edx;
-        t7 = ((struct x_YmMusicLoadTask *)ecx)->f_0;
-        t8 = XI_CALL_AT(-4, (uintptr_t)t7->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)1u);
+        t7 = ((struct o_10035a00_v19 *)ecx)->f_0;
+        t8 = XI_CALL_AT(-4, (uintptr_t)t7->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v19 *)ecx), (uintptr_t)1u);
         t9 = (*out_edx);
         g_10463930 = 0;
         eax = t8;
@@ -83,9 +83,9 @@ void MoTask_KillAllGlobalSlots(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ed
     {
         ecx = (uintptr_t)g_10463934;
         *out_eax = eax;
-        *out_edx = *((uintptr_t *)ecx);
-        t10 = *((uintptr_t *)ecx);
-        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_100013c0_v172 *)t10)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uintptr_t *)ecx), (uintptr_t)1u);
+        *out_edx = ((struct o_10035a00_v15 *)ecx)->f_0;
+        t10 = ((struct o_10035a00_v15 *)ecx)->f_0;
+        t11 = XI_CALL_AT(-4, (uintptr_t)((struct o_10035f00_v12 *)t10)->a_0[0].f_18_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10035a00_v15 *)ecx), (uintptr_t)1u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         g_10463934 = 0;

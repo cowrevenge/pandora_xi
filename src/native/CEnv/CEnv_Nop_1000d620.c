@@ -2,8 +2,7 @@
 #define XI_TYPED
 #include "CEnv_Nop_1000d620.h"
 
-uint32_t CEnv_Nop(void)
+void CEnv_Nop(void)
 {
-    uint32_t in_eax = 0u;
-    return in_eax;
+    return;
 }

@@ -1,63 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b96c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b96c0 */
+#define XI_TYPED
 #include "FsTinyString_do_Draw_101b96c0.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 
-uint32_t FsTinyString_do_Draw(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsTinyString_do_Draw(struct o_101b96c0_0 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, struct o_100ec5d0_v3 *arg3, uintptr_t in_ebp, uint32_t in_edx, uintptr_t in_fswx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) != 0u)
+    uintptr_t esi;
+    uintptr_t t1;
+    if (self->f_4 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+        eax = self->f_4;
         goto L_101b96d1;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+    eax = self->f_4;
     return 0xffffffffu;
-L_101b96d1: ;
-    if (xi_ld8(XI_PTR(unsigned char *, arg3)) == 0u)
+L_101b96d1:;
+    if (arg3->a_0[0] == 0u)
     {
         edx = in_edx;
         ebx = 0u;
     }
     else
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3));
+        eax = ((uint32_t)eax & 0xffffff00u) | arg3->a_0[0];
         edx = in_edx;
         ebx = 0u;
         edi = arg1;
-L_101b96e4: ;
-        if (xi_ld8(XI_PTR(unsigned char *, arg3 + ebx)) != 0x30u)
+    L_101b96e4:;
+        if (arg3->a_0[(int32_t)ebx] != 0x30u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + ebx));
+            eax = (((uint32_t)eax) & 0xffffff00u) | arg3->a_0[(int32_t)ebx];
             goto L_101b96f5;
         }
-        esi = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)))) + 0x24u));
-L_101b9722: ;
+        esi = (uintptr_t)(*((struct o_n22372 **)self->f_4))->f_24;
+    L_101b9722:;
         *out_eax = arg2;
-        { pnx_callee_eax = (*out_eax); t1 = YmMenuShape_Draw(0u, XI_CAST(unsigned char *, esi), 0u, edi, arg2, arg4, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, (pnx_sp0_src - 0x28u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
-        eax = t1;
-        edx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi + 0x20u));
-        edi = edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi + 0x22u)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi + 0x20u)) + 1u;
-L_101b974a: ;
-        if (xi_ld8(XI_PTR(unsigned char *, arg3 + ebx + 1u)) != 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + ebx + 1u));
+            pnx_callee_eax = (*out_eax);
+            t1 = (XI_AT(-40) YmMenuShape_Draw(0u, (uintptr_t)((struct o_10018d00_v90 *)esi), 0u, edi, arg2, arg4, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        }
+        eax = t1;
+        edx = (uint32_t)((int16_t)((struct o_10018d00_v90 *)esi)->f_20);
+        edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_10018d00_v90 *)esi)->f_22))) - ((uint32_t)((int16_t)((struct o_10018d00_v90 *)esi)->f_20))) + 1u;
+    L_101b974a:;
+        if (arg3->a_1[(int32_t)ebx] != 0u)
+        {
+            eax = ((uint32_t)eax & 0xffffff00u) | arg3->a_1[(int32_t)ebx];
             ebx = ebx + 1u;
             goto L_101b96e4;
         }
@@ -65,15 +68,30 @@ L_101b974a: ;
     }
     *out_edx = edx;
     return ebx;
-L_101b96f5: ;
-    if ((int8_t)eax < 97) goto L_101b970e;
-    if ((int8_t)eax > 122) goto L_101b970e;
-    esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int8_t)eax * 4u + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)))) - 0x15cu));
+L_101b96f5:;
+    if (((int8_t)eax) < 97)
+    {
+        goto L_101b970e;
+    }
+    if (((int8_t)eax) > 122)
+    {
+        goto L_101b970e;
+    }
+    esi = *(uint32_t *)((unsigned char *)(*((struct o_n22372 **)self->f_4)) - 348 + ((int32_t)((uint32_t)((int8_t)eax))) * 4);
     goto L_101b9722;
-L_101b970e: ;
-    if ((int8_t)eax < 65) goto L_101b974a;
-    if ((int8_t)eax > 90) goto L_101b974a;
-    esi = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(int8_t)eax * 4u + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)))) - 0x74u));
+L_101b970e:;
+    if (((int8_t)eax) < 65)
+    {
+        goto L_101b974a;
+    }
+    if (((int8_t)eax) > 90)
+    {
+        goto L_101b974a;
+    }
+    esi = *(uint32_t *)((unsigned char *)(*((struct o_n22372 **)self->f_4)) - 116 + ((int32_t)((uint32_t)((int8_t)eax))) * 4);
     goto L_101b9722;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTinyString_do_Draw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a8) FsTinyString_do_Draw((struct o_101b96c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_100ec5d0_v3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

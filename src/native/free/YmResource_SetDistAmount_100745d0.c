@@ -8,7 +8,7 @@ void YmResource_SetDistAmount(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *ou
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    (XI_AT(0) YmResource_GetCameraDistance((struct o_10071180_0 *)((struct o_10070f60_0 *)(*out_ecx)), (*out_edx), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    (XI_AT(0) YmResource_GetCameraDistance((struct o_10071180_0 *)((struct o_10070f80_0 *)(*out_ecx)), (*out_edx), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     return;
     return;
 }

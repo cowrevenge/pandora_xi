@@ -8,7 +8,7 @@
 void game_do_Create(void *self, struct o_102b7270_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_102b7270_v4 *t1;
+    struct o_10299d80_v146 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -25,7 +25,7 @@ void game_do_Create(void *self, struct o_102b7270_1 *arg1, uintptr_t arg2, uintp
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-12) SqVtx_Create(out_eax, out_ecx, out_edx)), ((struct o_102b7270_v4 *)(*out_eax)));
+    t1 = ((XI_AT(-12) SqVtx_Create(out_eax, out_ecx, out_edx)), ((struct o_10299d80_v146 *)(*out_eax)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t1->f_14 = arg2;
@@ -47,7 +47,7 @@ void game_do_Create(void *self, struct o_102b7270_1 *arg1, uintptr_t arg2, uintp
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    t13 = game_in_file_sqshSuQuadMesh_a_shared_step(0u, (uintptr_t)t1, in_eax, (struct o_10001e70_v187 *)(*out_ecx));
+    t13 = game_in_file_sqshSuQuadMesh_a_shared_step(0u, (uintptr_t)t1, in_eax, (struct o_10001520_v178 *)(*out_ecx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     arg1->f_44 = t13;

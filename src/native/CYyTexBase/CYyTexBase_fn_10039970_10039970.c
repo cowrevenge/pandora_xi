@@ -19,7 +19,7 @@ uint32_t CYyTexBase_fn_10039970(struct o_10039970_0 *self, uint32_t in_edx, uint
     uint32_t t2;
     struct o_10039970_t3 *t3;
     uintptr_t t4;
-    struct o_10039970_v16 *t5;
+    struct o_100030c0_v5 *t5;
     uintptr_t t6;
     uintptr_t t7;
     struct o_100030c0_v5 *t8;
@@ -52,8 +52,8 @@ uint32_t CYyTexBase_fn_10039970(struct o_10039970_0 *self, uint32_t in_edx, uint
             eax = (uintptr_t)self->f_40;
             edx = (uintptr_t)t3;
             *out_edx = edx;
-            t5 = *((struct o_10039970_v16 **)eax);
-            XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t5, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10039970_v16 **)eax));
+            t5 = *((struct o_100030c0_v5 **)eax);
+            XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)t5, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)eax));
             t6 = (*out_ecx);
             t7 = (*out_edx);
             self->f_40 = 0;
@@ -75,7 +75,7 @@ uint32_t CYyTexBase_fn_10039970(struct o_10039970_0 *self, uint32_t in_edx, uint
     t10 = TexMgr_GetField8_wrapper_b((struct o_1003ac40_0 *)g_1047b970, out_ecx);
     t11 = (*out_edx);
     *out_edx = t11;
-    CYyTexBase_ctor((struct o_10002780_0 *)self);
+    CYyTexBase_ctor((struct o_10010d20_v1456 *)self);
     return reg_eax;
 }
 

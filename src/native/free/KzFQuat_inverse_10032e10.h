@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t KzFQuat_inverse(struct o_1001e6d0_1 *param_1);
+uint32_t KzFQuat_inverse(struct o_10032e10_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KzFQuat_inverse(a0) KzFQuat_inverse((struct o_1001e6d0_1 *)(uintptr_t)(a0))
+#define KzFQuat_inverse(a0) KzFQuat_inverse((struct o_10032e10_0 *)(uintptr_t)(a0))
 #endif

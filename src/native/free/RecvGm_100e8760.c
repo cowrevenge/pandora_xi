@@ -2,6 +2,7 @@
 #define XI_TYPED
 #include "RecvGm_100e8760.h"
 #include "enQueAddSizeGet_100dddb0.h"
+#include "fn_10312090_10312090.h"
 
 /* not converted yet: ntSysChatPrint */
 #ifdef XI_JUDGE32
@@ -15,13 +16,6 @@
 extern uintptr_t ntSysChatPrint(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define ntSysChatPrint(sp, ...) (ntSysChatPrint)(__VA_ARGS__)
 #endif
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
-#include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t RecvGm(struct o_100e8760_0 *arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -31,11 +25,11 @@ uint32_t RecvGm(struct o_100e8760_0 *arg3, uint32_t in_edi, uint32_t in_edx, uin
 #define l_c8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-200)))
 #define l_c4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-196)))
 #define l_c0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-192)))
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
-#define l_b8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-172)))
+#define l_bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-188)))
+#define l_b8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-184)))
+#define l_b4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-172)))
 #define l_a8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-168)))
 #define l_a4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-164)))
 #define l_a0 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-160)))
@@ -47,11 +41,11 @@ uint32_t RecvGm(struct o_100e8760_0 *arg3, uint32_t in_edi, uint32_t in_edx, uin
     struct o_100013c0_t3 l_c8;
     struct o_100013c0_t3 l_c4;
     struct o_100013c0_t3 l_c0;
-    struct o_10010020_4 l_bc;
-    struct o_10010020_4 l_b8;
-    struct o_10010020_4 l_b4;
-    struct o_10010020_4 l_b0;
-    struct o_10010020_4 l_ac;
+    struct o_10005a40_v6732 l_bc;
+    struct o_10005a40_v6732 l_b8;
+    struct o_10005a40_v6732 l_b4;
+    struct o_10005a40_v6732 l_b0;
+    struct o_10005a40_v6732 l_ac;
     struct o_100013c0_t3 l_a8;
     struct o_100013c0_t3 l_a4;
     struct o_100013c0_t3 l_a0;
@@ -88,7 +82,7 @@ uint32_t RecvGm(struct o_100e8760_0 *arg3, uint32_t in_edi, uint32_t in_edx, uin
     l_b0.f_0 = (uintptr_t)(&arg3->p_4);
     l_b4.f_0 = (uintptr_t)(l_98);
     *out_ecx = (uintptr_t)(l_98);
-    fn_10312090((uintptr_t)(l_98), (uintptr_t)(&arg3->p_4), t2, t2, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)(l_98), (uintptr_t)(&arg3->p_4), t2, t2, (*out_edx), out_edx);
     t4 = (*out_ecx);
     l_98[(int32_t)((uint32_t)t2)] = (uint8_t)0u;
     l_b8.f_0 = (uintptr_t)(l_98);
@@ -110,7 +104,6 @@ uint32_t RecvGm(struct o_100e8760_0 *arg3, uint32_t in_edi, uint32_t in_edx, uin
 }
 
 #undef ntSysChatPrint
-#undef fn_10312090
 #undef l_98
 #undef l_9c
 #undef l_a0

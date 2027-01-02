@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "sqmdDMBResolveTextures_102886f0.h"
 #include "SqmdDMB_TraceDelta_10288680.h"
+#include "sqgxTextureClutAdd_102819f0.h"
 #include "sqmdDMBAlignMem_102886a0.h"
 
-/* not converted yet: sqgxTextureClutAdd */
-#ifdef XI_JUDGE32
-#include "sqgxTextureClutAdd_102819f0.h"
-#ifdef XI_STACK
-#define sqgxTextureClutAdd(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13) ((uintptr_t)(uint32_t)(sqgxTextureClutAdd)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define sqgxTextureClutAdd(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13) ((uintptr_t)(uint32_t)(sqgxTextureClutAdd)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t sqgxTextureClutAdd(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxTextureClutAdd(sp, ...) (sqgxTextureClutAdd)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -49,7 +38,7 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_10002760_0 **)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10002760_0 **)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_1c;
@@ -57,7 +46,7 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_10002760_0 *l_c;
-    struct o_10001e70_v187 *l_8;
+    struct o_10002760_0 *l_8;
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_ebx = 0u;
@@ -129,7 +118,7 @@ uintptr_t sqmdDMBResolveTextures(uint32_t pnx_entry, void *self, struct o_102886
     uintptr_t t58;
     uint32_t t59;
     uint32_t t6;
-    uint32_t t60;
+    uintptr_t t60;
     uintptr_t t7;
     uintptr_t t8;
     uint32_t t9;
@@ -786,7 +775,7 @@ E_10288718:;
             *out_eax = ((uint32_t)fn_10314d95(-48, (*out_ecx), t12, (uintptr_t)(&g_103b8fec), ebx, edi, t12, esi, out_eax, out_ecx, out_edx, t12, (uintptr_t)(&g_103b8fec)));
         }
     E_10288793:;
-        arg1->f_1c[(int32_t)((uint32_t)edi)] = (struct o_n18745 *)((struct o_102886f0_v278 *)ebx);
+        arg1->f_1c[(int32_t)((uint32_t)edi)] = (struct o_n22685 *)((struct o_102886f0_v278 *)ebx);
         if ((uintptr_t)((struct o_102886f0_v278 *)ebx)->f_1c != 0xffffffffu)
         {
             eax = (uintptr_t)((struct o_102886f0_v278 *)ebx)->f_1c;
@@ -877,7 +866,7 @@ E_10288718:;
             *out_edx = t28;
             t30 = XI_CALL_AT(-12, (uintptr_t)c_10281850, 0x2u, (uintptr_t)0u, (uintptr_t)t27, (uintptr_t)0u, 9u, (uintptr_t)t29, (uintptr_t)t28, (uintptr_t)t27, (uintptr_t)t26, (uintptr_t)0u, (uintptr_t)in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi);
             t31 = (*out_edx);
-            ((struct o_10002780_0 *)loc_c)->f_0 = t30;
+            *((uintptr_t *)loc_c) = t30;
             t32 = (uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 | 1u;
             ((struct o_102886f0_v381 *)ebx)->f_20 = t32;
             eax = t30;
@@ -925,9 +914,9 @@ E_10288718:;
                 t59 = ((struct o_102886f0_v428 *)edi)->f_34;
                 *out_ebx = ebx;
                 *out_eax = t57;
-                t60 = ((uint32_t)sqgxTextureClutAdd(-44, 0x0u, t58, t57, eax, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), esi, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi));
-                ((struct o_100013c0_t3 *)loc_8)->f_0 = t60;
-                ecx = (uintptr_t)((struct o_100013c0_t3 *)loc_8);
+                t60 = (XI_AT(-44) sqgxTextureClutAdd(0u, t58, t57, eax, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), esi, ebx, (uintptr_t)((struct o_102886f0_v428 *)edi), &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_esi));
+                *((uintptr_t *)loc_8) = t60;
+                ecx = (uintptr_t)((uintptr_t *)loc_8);
                 esi = (uint32_t)ebx + (uint32_t)esi;
             }
             else
@@ -1016,7 +1005,7 @@ E_102888a9:;
     t43 = XI_CALL_AT(-12, (uintptr_t)c_10281850, 0x2u, (uintptr_t)0u, (uintptr_t)t40, (uintptr_t)0u, 9u, (uintptr_t)t41, (uintptr_t)t40, (uintptr_t)t42, (uintptr_t)t39, (uintptr_t)0u, (uintptr_t)in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, (uintptr_t)in_esi);
     t44 = ((void *)(*out_ecx));
     t45 = (*out_edx);
-    ((struct o_10002780_0 *)ebp)->f_0 = t43;
+    *((uintptr_t *)ebp) = t43;
     t46 = ((uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 & 0xffffff00u) | ((uint8_t)((uint32_t)((struct o_102886f0_v381 *)ebx)->f_20 | 1u));
     ((struct o_102886f0_v381 *)ebx)->f_20 = t46;
     eax = t46;
@@ -1039,7 +1028,6 @@ E_102888d3:;
     return eax;
 }
 
-#undef sqgxTextureClutAdd
 #undef sq_debug_printf
 #undef fn_10314d95
 #undef l_10

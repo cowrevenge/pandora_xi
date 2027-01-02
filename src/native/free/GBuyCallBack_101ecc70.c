@@ -1,32 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ecc70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ecc70 */
+#define XI_TYPED
 #include "GBuyCallBack_101ecc70.h"
 #include "menu_holdtime_fn_10210e30_10210e30.h"
 
-uint32_t GBuyCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t GBuyCallBack(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    if ((int32_t)arg1 <= 0) goto L_101ecc9d;
-    t1 = (XI_GLOBAL(uint32_t, 0x10664510u));
-    XI_GLOBAL(uint32_t, 0x106636a4u) = (uint32_t)(arg1);
-;
+    uintptr_t t3;
+    struct o_101ecc70_v10 *t4;
+    if (((int32_t)arg1) <= 0)
+    {
+        goto L_101ecc9d;
+    }
+    t1 = (uintptr_t)g_10664510;
+    g_106636a4 = arg1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t1), 0u, 0u, 1u, 0u, 0x101eccc0u, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (uint32_t)(XI_AT(-32) menu_holdtime_fn_10210e30((struct o_10210e30_0 *)t1, 0u, 0u, 1u, 0u, (uintptr_t)c_101eccc0, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebx, out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
-L_101ecc9d: ;
-    t4 = (XI_GLOBAL(uint32_t, 0x106636b0u));
-    XI_GLOBAL(uint32_t, 0x106636a4u) = (uint32_t)(0xffffffffu);
-;
-    xi_st8(XI_PTR(unsigned char *, t4) + (16), (uint8_t)(0u));
+L_101ecc9d:;
+    t4 = g_106636b0;
+    g_106636a4 = 0xffffffffu;
+    t4->f_10 = (uint8_t)0u;
     return arg1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GBuyCallBack(a0, a1, a2, a3, a4) (XI_SP(a3) GBuyCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

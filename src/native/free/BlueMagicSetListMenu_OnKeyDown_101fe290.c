@@ -7,19 +7,8 @@
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "SetMusicTrackVolume_B_10037bf0.h"
 #include "YmSePlayBeep_10037c50.h"
-
-/* not converted yet: menu_bluinven_fn_101fda30 */
-#ifdef XI_JUDGE32
 #include "menu_bluinven_fn_101fda30_101fda30.h"
-#ifdef XI_STACK
-#define menu_bluinven_fn_101fda30(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_bluinven_fn_101fda30)((struct menu_bluinven *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define menu_bluinven_fn_101fda30(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(menu_bluinven_fn_101fda30)((struct menu_bluinven *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t menu_bluinven_fn_101fda30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define menu_bluinven_fn_101fda30(sp, ...) (menu_bluinven_fn_101fda30)(__VA_ARGS__)
-#endif
+
 uintptr_t BlueMagicSetListMenu_OnKeyDown(uint32_t pnx_entry, struct o_101fe290_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, struct o_101fe290_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -59,7 +48,7 @@ uintptr_t BlueMagicSetListMenu_OnKeyDown(uint32_t pnx_entry, struct o_101fe290_1
     uint32_t t29;
     uint32_t t3;
     uint32_t t30;
-    uint32_t t31;
+    uintptr_t t31;
     uint32_t t32;
     uintptr_t t33;
     uintptr_t t34;
@@ -210,8 +199,8 @@ E_101fe2a9:;
     t29 = ((uint32_t)t26 & 0xffff0000u) | self->f_32;
     *out_eax = t28;
     *out_edx = t27;
-    t30 = ((uint32_t)menu_bluinven_fn_101fda30(-28, (uintptr_t)self, t26, t25, t29, t28, t27, out_ecx));
-    t31 = (uint32_t)(*out_ecx);
+    t30 = menu_bluinven_fn_101fda30((struct o_101fda30_0 *)self, (uint8_t *)t26, t25, t29, t28, t27, out_ecx);
+    t31 = (*out_ecx);
     t32 = (uint32_t)(*out_edx);
     if (((uint8_t)t30) == 0u)
     {
@@ -325,7 +314,6 @@ E_101fe389:;
     return eax;
 }
 
-#undef menu_bluinven_fn_101fda30
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

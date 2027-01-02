@@ -1,56 +1,77 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10151040 */
+#define XI_TYPED
 #include "CTkTrade_ctor_10151040.h"
+#include "Allocator_Generic_10311bfb.h"
 #include "CTkTrade_ClearAllStatus_10151140.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t CTkTrade_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkTrade_ctor(struct o_10151040_0 *self, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6732 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t reg_eax = 0u;
+    struct o_1002dc10_v2434 **eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_1002dc10_v2434 **t5;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), 0u));
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)(&self->p_4));
     t2 = (*out_edx);
-    xi_st16(self + (14), (uint16_t)(0xffffu));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st8(self + (12), (uint8_t)(1u));
-    xi_st16(self + (24), (uint16_t)(0u));
-    xi_st16(self + (26), (uint16_t)(0u));
-    xi_st16(self + (28), (uint16_t)(0u));
-    xi_st16(self + (30), (uint16_t)(0u));
-    xi_st32(self + (0), (uint32_t)(0x10335060u));
+    self->f_e = (uint16_t)0xffffu;
+    self->f_8 = 0;
+    self->f_c = (uint8_t)1u;
+    self->f_18 = (uint16_t)0u;
+    self->f_1a = (uint16_t)0u;
+    self->f_1c = (uint16_t)0u;
+    self->f_1e = (uint16_t)0u;
+    self->f_0 = (struct o_100013c0_v172 *)c_10335060;
     *out_edx = t2;
-    (CTkTrade_ClearAllStatus((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
+    CTkTrade_ClearAllStatus((struct o_10151140_0 *)self);
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    xi_st32(self + (40), (uint32_t)(0u));
-    xi_st32(self + (116), (uint32_t)(0u));
-    xi_st32(self + (120), (uint32_t)(0u));
-    xi_st32(self + (196), (uint32_t)(0u));
-    if ((XI_GLOBAL(uint32_t, 0x10578488u)) != 0u) goto L_101510b3;
+    self->f_28 = 0u;
+    self->f_74 = 0u;
+    self->f_78 = 0u;
+    self->f_c4 = 0u;
+    if (g_10578488 != 0)
+    {
+        goto L_101510b3;
+    }
     ecx = t3;
     edx = t4;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 4u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
-    if (t5 == 0u) goto L_101510ad;
+    {
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        pnx_callee_eax = reg_eax;
+        t5 = ((struct o_1002dc10_v2434 **)(XI_AT(-16) Allocator_Generic(XI_ROOM(4u), &pnx_callee_eax, out_ecx, out_edx)));
+    }
+    if (t5 == 0)
+    {
+        goto L_101510ad;
+    }
     eax = t5;
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10334ff8u));
-    XI_GLOBAL(uint32_t, 0x10578488u) = (uint32_t)(eax);
-;
-    return (uint32_t)(uintptr_t)(self);
-L_101510ad: ;
-    XI_GLOBAL(uint32_t, 0x10578488u) = (uint32_t)(0u);
-;
-L_101510b3: ;
-    return (uint32_t)(uintptr_t)(self);
-    return eax;
+    *eax = (struct o_1002dc10_v2434 *)c_10334ff8;
+    g_10578488 = (uintptr_t)eax;
+    return (uintptr_t)self;
+L_101510ad:;
+    g_10578488 = 0u;
+L_101510b3:;
+    return (uintptr_t)self;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkTrade_ctor((struct o_10151040_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

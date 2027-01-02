@@ -3,7 +3,7 @@
 #include "CTkMsgWinData_fn_10127ee0_10127ee0.h"
 #include "CTkMsgWinData_fn_10127f00_10127f00.h"
 
-void CTkMsgWinData_fn_10127ee0(struct o_10015510_v188 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void CTkMsgWinData_fn_10127ee0(struct o_10010d20_v1130 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ecx = (uintptr_t)param_1;
@@ -18,4 +18,4 @@ void CTkMsgWinData_fn_10127ee0(struct o_10015510_v188 *param_1, uintptr_t *out_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_fn_10127ee0(a0, a1, a2) CTkMsgWinData_fn_10127ee0((struct o_10015510_v188 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CTkMsgWinData_fn_10127ee0(a0, a1, a2) CTkMsgWinData_fn_10127ee0((struct o_10010d20_v1130 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

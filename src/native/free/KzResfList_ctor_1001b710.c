@@ -10,7 +10,7 @@ uintptr_t KzResfList_ctor(struct o_1001b710_0 *param_1)
     param_1->f_10 = 0xffffffffu;
     param_1->f_18 = 0u;
     param_1->f_1c = 0;
-    param_1->f_20 = (uint8_t)0u;
+    param_1->f_20_1 = (uint8_t)0u;
     return (uintptr_t)param_1;
 }
 

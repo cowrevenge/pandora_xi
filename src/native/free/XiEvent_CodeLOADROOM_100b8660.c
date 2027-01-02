@@ -26,7 +26,7 @@ void XiEvent_CodeLOADROOM(uint32_t pnx_entry, struct o_100b62b0_0 *self, uintptr
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)

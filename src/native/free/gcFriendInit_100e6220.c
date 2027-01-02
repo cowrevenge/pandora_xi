@@ -4,7 +4,7 @@
 #include "gcFriendUpdateCycleSet_100e6880.h"
 #include "gcFrinedSearchClear_100e7260.h"
 
-uint32_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx)
+uintptr_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx)
 {
     uintptr_t t1;
     uintptr_t t2;
@@ -15,7 +15,7 @@ uint32_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx)
     ((struct o_100e19a0_v0 *)g_104df770)->f_5f0 = 0u;
     ((struct o_100e19a0_v0 *)g_104df770)->f_5ec = 0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_3d4 = 0u;
-    ((struct o_100e19a0_v0 *)g_104df770)->f_5e8 = 0u;
+    ((struct o_100e19a0_v0 *)g_104df770)->f_5e8 = 0;
     ((struct o_100e19a0_v0 *)g_104df770)->f_5dc = 0u;
     ((struct o_100e19a0_v0 *)g_104df770)->f_804 = 0u;
     t1 = g_104df770;
@@ -27,4 +27,4 @@ uint32_t gcFriendInit(uint32_t arg1, uintptr_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcFriendInit(a0, a1) gcFriendInit((a0), (uintptr_t *)(uintptr_t)(a1))
+#define gcFriendInit(a0, a1) ((uint32_t)(uintptr_t)gcFriendInit((a0), (uintptr_t *)(uintptr_t)(a1)))

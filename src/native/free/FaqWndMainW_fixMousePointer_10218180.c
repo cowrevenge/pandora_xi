@@ -63,15 +63,15 @@ uintptr_t FaqWndMainW_fixMousePointer(uintptr_t self, uintptr_t arg1, uintptr_t 
         ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_10218180_0 *)self)->f_4a;
         goto L_102182bd;
     }
-    if (((int32_t)(((uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_0)) + (((struct o_102167d0_14 *)arg1)->f_8 >> 1u))) < ((int16_t)((struct o_10218180_0 *)self)->f_52))
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_0_2)) + (((struct o_10218180_1 *)arg1)->f_8_2 >> 1u))) < ((int16_t)((struct o_10218180_0 *)self)->f_52))
     {
-        eax = (uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_2);
+        eax = (uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_2_2);
         goto L_102182b1;
     }
-    eax = (uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_2);
-    edx = ((uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_0)) + (((struct o_102167d0_14 *)arg1)->f_8 >> 1u);
-    ebx = (uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_0);
-    ebp = ((uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_2)) + 0xeu;
+    eax = (uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_2_2);
+    edx = ((uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_0_2)) + (((struct o_10218180_1 *)arg1)->f_8_2 >> 1u);
+    ebx = (uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_0_2);
+    ebp = ((uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_2_2)) + 0xeu;
     edi = (uint32_t)((int16_t)((struct o_10218180_0 *)self)->f_52);
     if (((int32_t)edx) > ((int32_t)(((uint32_t)edi) + ((struct o_10218180_0 *)self)->f_5a)))
     {
@@ -139,11 +139,11 @@ L_102182bd:;
     {
         goto L_10218332;
     }
-    t10 = ((uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_2)) + 4u;
+    t10 = ((uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_2_2)) + 4u;
     *out_eax = eax;
     {
         pnx_callee_eax = (*out_eax);
-        t11 = (XI_AT(-44) YmMenuShape_Draw(0u, eax, 0u, (uint32_t)((int16_t)((struct o_102167d0_14 *)arg1)->f_0), t10, 0x80808080u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        t11 = (XI_AT(-44) YmMenuShape_Draw(0u, eax, 0u, (uint32_t)((int16_t)((struct o_10218180_1 *)arg1)->f_0_2), t10, 0x80808080u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, in_fswx, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
     return t11;
 L_102182ed:;

@@ -7,10 +7,10 @@ void D3DX_jinit_d_post_controller(void *self, struct o_103054c2_1 *arg1, uint32_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -44,7 +44,7 @@ void D3DX_jinit_d_post_controller(void *self, struct o_103054c2_1 *arg1, uint32_
     *out_eax = (uintptr_t)arg1->f_4;
     *out_edx = in_edx;
     t1 = arg1->f_4;
-    t2 = (struct o_103054c2_v9 *)((struct o_103054c2_v9 *)(XI_CALL_AT(-12, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x1cu)));
+    t2 = (struct o_103054c2_v9 *)XI_CALL_AT(-12, (uintptr_t)t1->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)1u, (uintptr_t)0x1cu);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     arg1->f_188 = (uintptr_t)t2;

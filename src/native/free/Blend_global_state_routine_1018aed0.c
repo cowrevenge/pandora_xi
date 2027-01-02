@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018aed0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "Blend_global_state_routine_1018aed0.h"
 
@@ -8,7 +9,7 @@ uint32_t Blend_global_state_routine(void)
     uint32_t t2;
     t1 = g_1065ca58.f_0;
     *(&g_1065ca58.a_1c[0]) = 0x3f800000u;
-    *((uint32_t *)&g_1065ca58.p_3c) = 0x3f800000u;
+    *(uintptr_t *)(r_1065ca58 + XI_BY(0x3c, 0x48)) = 0x3f800000u;
     t2 = (t1 & 0xffffff00u) | (t1 & 0xf8u);
     g_1065ca58.f_0 = t2;
     *((uint32_t *)&g_1065ca58.p_4) = 0u;

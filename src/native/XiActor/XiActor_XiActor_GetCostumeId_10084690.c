@@ -11,7 +11,7 @@ void XiActor_XiActor_GetCostumeId(struct o_10084690_0 *param_1, uintptr_t *out_e
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10084690_v0 *)iVar1)->f_166) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10084690_v0 *)iVar1)->a_0[2].f_76_2) & 0xffffu));
     return;
 }
 

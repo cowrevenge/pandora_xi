@@ -11,7 +11,7 @@ void menu_do_doKeydown_inner_step_a(struct o_10214660_0 *self, uint32_t arg1, ui
 #else
     struct o_100013c0_t3 l_c;
 #endif
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t reg_edx = 0u;
     uint32_t t1;
     t1 = ((self->f_16a + self->f_16c) + self->a_c[(int32_t)((uint32_t)self->f_150)]->f_1a) + ((uint32_t)((int16_t)self->a_c[(int32_t)((uint32_t)self->f_150)]->f_16));

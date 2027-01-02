@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c6fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c6fe0 */
+#define XI_TYPED
 #include "crc32_102c6fe0.h"
 
-uint32_t crc32(uint32_t seed, uint32_t ptr, uint32_t len, uint32_t edi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_edx)
+uintptr_t crc32(uintptr_t seed, struct o_10003710_t3 *ptr, uintptr_t len, uintptr_t edi, uintptr_t arg_0xc, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t v_edi;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    uintptr_t t11;
+    uintptr_t t12;
     uint32_t t13;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -20,58 +20,66 @@ uint32_t crc32(uint32_t seed, uint32_t ptr, uint32_t len, uint32_t edi, uint32_t
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    if (ptr != 0u) goto L_102c6fee;
-    *out_edx = ptr;
-    return 0u;
-L_102c6fee: ;
-    t1 = len;
-    if (t1 < 8u)
+    if (ptr != 0)
     {
-        eax = ~seed;
-        edx = ptr;
+        goto L_102c6fee;
+    }
+    *out_edx = (uintptr_t)ptr;
+    return 0u;
+L_102c6fee:;
+    t1 = len;
+    if ((uint32_t)t1 < 8u)
+    {
+        eax = ~(uint32_t)seed;
+        edx = (uintptr_t)ptr;
     }
     else
     {
-        eax = ~seed;
-        edx = ptr;
-        v_edi = len >> 3u;
-L_102c700b: ;
+        eax = ~(uint32_t)seed;
+        edx = (uintptr_t)ptr;
+        v_edi = (uint32_t)len >> 3u;
+    L_102c700b:;
         t2 = len;
-        t3 = xi_ld8(XI_PTR(unsigned char *, edx));
-        len = t2 - 8u;
-        t4 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)eax ^ t3) * 4u)) ^ eax >> 8u;
-        t5 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t4 ^ xi_ld8(XI_PTR(unsigned char *, edx + 1u))) * 4u)) ^ t4 >> 8u;
-        t6 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t5 ^ xi_ld8(XI_PTR(unsigned char *, edx + 2u))) * 4u)) ^ t5 >> 8u;
-        t7 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t6 ^ xi_ld8(XI_PTR(unsigned char *, edx + 3u))) * 4u)) ^ t6 >> 8u;
-        t8 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t7 ^ xi_ld8(XI_PTR(unsigned char *, edx + 4u))) * 4u)) ^ t7 >> 8u;
-        t9 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t8 ^ xi_ld8(XI_PTR(unsigned char *, edx + 5u))) * 4u)) ^ t8 >> 8u;
-        t10 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t9 ^ xi_ld8(XI_PTR(unsigned char *, edx + 6u))) * 4u)) ^ t9 >> 8u;
+        t3 = ((struct o_102c6fe0_v10 *)edx)->f_0;
+        len = (uint32_t)t2 - 8u;
+        t4 = g_10342f88[(int32_t)(((uint8_t)eax) ^ t3)] ^ (eax >> 8u);
+        t5 = g_10342f88[(int32_t)(((uint8_t)t4) ^ ((struct o_102c6fe0_v10 *)edx)->f_1)] ^ (t4 >> 8u);
+        t6 = g_10342f88[(int32_t)(((uint8_t)t5) ^ ((struct o_102c6fe0_v10 *)edx)->f_2)] ^ (t5 >> 8u);
+        t7 = g_10342f88[(int32_t)(((uint8_t)t6) ^ ((struct o_102c6fe0_v10 *)edx)->f_3)] ^ (t6 >> 8u);
+        t8 = g_10342f88[(int32_t)(((uint8_t)t7) ^ ((struct o_102c6fe0_v10 *)edx)->f_4)] ^ (t7 >> 8u);
+        t9 = g_10342f88[(int32_t)(((uint8_t)t8) ^ ((struct o_102c6fe0_v10 *)edx)->f_5)] ^ (t8 >> 8u);
+        t10 = g_10342f88[(int32_t)(((uint8_t)t9) ^ ((struct o_102c6fe0_v10 *)edx)->f_6)] ^ (t9 >> 8u);
         if (v_edi != 1u)
         {
-            eax = t10 >> 8u ^ xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t10 ^ xi_ld8(XI_PTR(unsigned char *, edx + 7u))) * 4u));
-            edx = edx + 8u;
+            eax = (t10 >> 8u) ^ g_10342f88[(int32_t)(((uint8_t)t10) ^ ((struct o_102c6fe0_v10 *)edx)->f_7)];
+            edx = (uintptr_t)((((struct o_102c6fe0_v10 *)edx) + (1)));
             v_edi = v_edi - 1u;
             goto L_102c700b;
         }
-        eax = t10 >> 8u ^ xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)t10 ^ xi_ld8(XI_PTR(unsigned char *, edx + 7u))) * 4u));
-        edx = edx + 8u;
+        eax = (t10 >> 8u) ^ g_10342f88[(int32_t)(((uint8_t)t10) ^ ((struct o_102c6fe0_v10 *)edx)->f_7)];
+        edx = (uintptr_t)((((struct o_102c6fe0_v10 *)edx) + (1)));
     }
     t11 = len;
-    if (t11 == 0u) goto L_102c70ea;
-L_102c70cf: ;
+    if (t11 == 0)
+    {
+        goto L_102c70ea;
+    }
+L_102c70cf:;
     t12 = len;
-    t13 = xi_ld32(XI_PTR(unsigned char *, 0x10342f88u + ((uint8_t)eax ^ xi_ld8(XI_PTR(unsigned char *, edx))) * 4u));
-    len = t12 - 1u;
+    t13 = g_10342f88[(int32_t)(((uint8_t)eax) ^ (*((uint8_t *)edx)))];
+    len = (uint32_t)t12 - 1u;
     if (t12 != 1u)
     {
-        eax = eax >> 8u ^ t13;
-        edx = edx + 1u;
+        eax = (eax >> 8u) ^ t13;
+        edx = (uintptr_t)(((uint8_t *)edx) + (1));
         goto L_102c70cf;
     }
-    eax = eax >> 8u ^ t13;
-    edx = edx + 1u;
-L_102c70ea: ;
+    eax = (eax >> 8u) ^ t13;
+    edx = (uintptr_t)(((uint8_t *)edx) + (1));
+L_102c70ea:;
     *out_edx = edx;
     return ~eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define crc32(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)crc32((uintptr_t)(uintptr_t)(a0), (struct o_10003710_t3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -18,11 +18,11 @@ void CApp_CApp_start_main_loop_flag(uint32_t pnx_entry, struct o_10001c80_1 *sel
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     struct o_10001c80_1 *t3;
     uintptr_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     switch (pnx_entry)
     {
         case 1:
@@ -95,13 +95,13 @@ void CApp_CApp_start_main_loop_flag(uint32_t pnx_entry, struct o_10001c80_1 *sel
         default:
             break;
     }
-    t1 = (uint32_t)self->f_38;
-    self->f_3d = (uint8_t)1u;
-    if (t1 != 0u)
+    t1 = self->f_38;
+    self->f_3d_1 = (uint8_t)1u;
+    if (t1 != 0)
     {
         eax = t1;
     E_10001c93:;
-        if (self->f_3c != 1u)
+        if (self->f_3c_1 != 1u)
         {
             ecx = (uintptr_t)self;
             edx = in_edx;
@@ -119,7 +119,7 @@ void CApp_CApp_start_main_loop_flag(uint32_t pnx_entry, struct o_10001c80_1 *sel
             t2 = XI_CALL_AT(-12, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
             t3 = ((struct o_10001c80_1 *)(*out_ecx));
             t4 = (*out_edx);
-            if (self->f_3c == 1u)
+            if (self->f_3c_1 == 1u)
             {
                 eax = t2;
                 ecx = (uintptr_t)t3;
@@ -131,7 +131,7 @@ void CApp_CApp_start_main_loop_flag(uint32_t pnx_entry, struct o_10001c80_1 *sel
         E_10001ca7:;
         }
     E_10001ca8:;
-        t5 = (uint32_t)self->f_38;
+        t5 = self->f_38;
         XI_CALL_AT(-8, (uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
         self->f_38 = 0u;
     }

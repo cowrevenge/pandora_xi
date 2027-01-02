@@ -4,7 +4,7 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "MenuPanelsSubD_wraps_SetButtonStatus_inner_step_102306e0.h"
 
-void MenuPanelsSubD_wraps_SetButtonStatus(struct o_102324f0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void MenuPanelsSubD_wraps_SetButtonStatus(struct o_102324f0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -20,7 +20,7 @@ void MenuPanelsSubD_wraps_SetButtonStatus(struct o_102324f0_0 *self, uint32_t in
     uintptr_t t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (MenuPanelsSubD_wraps_SetButtonStatus_inner_step((struct o_102306e0_0 *)(&self->p_70), out_eax), (uint32_t)(*out_eax));
+    t1 = (MenuPanelsSubD_wraps_SetButtonStatus_inner_step((struct o_102306e0_0 *)(&self->a_64[3]), out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -48,4 +48,4 @@ L_10232519:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanelsSubD_wraps_SetButtonStatus(a0, a1, a2, a3, a4, a5) (XI_SP(a3) MenuPanelsSubD_wraps_SetButtonStatus((struct o_102324f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define MenuPanelsSubD_wraps_SetButtonStatus(a0, a1, a2, a3, a4, a5) (XI_SP(a3) MenuPanelsSubD_wraps_SetButtonStatus((struct o_102324f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

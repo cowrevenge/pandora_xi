@@ -1,26 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b0760.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b0760 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "XiEvent_CodeReturn_100b0760.h"
 
-void XiEvent_CodeReturn(uint32_t param_1, uint32_t *out_edx)
+void XiEvent_CodeReturn(struct o_100b0760_0 *param_1, uintptr_t *out_edx, uint32_t in_eax)
 {
-    uint32_t in_eax = 0u;
     uint32_t eax;
-
-    if (xi_ld16(XI_PTR(unsigned char *, param_1 + 0x244u)) != 0u)
+    if (param_1->f_244 != 0u)
     {
-        eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, param_1 + 0x244u));
+        eax = (in_eax & 0xffff0000u) | param_1->f_244;
         goto L_100b07d0;
     }
-    xi_st16(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x26u), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x24u), (uint16_t)(0xffu));
-    xi_st32(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x3cu), (uint32_t)(0xbf800000u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x40u), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + xi_ld16(XI_PTR(unsigned char *, param_1 + 0x258u)) * 0x20u + 0x3au), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x25au), (uint8_t)(1u));
+    *(uint16_t *)((unsigned char *)param_1 + XI_BY(0x26, 0x3e) + (param_1->a_246[9]) * XI_BY(32, 36)) = (uint16_t)0u;
+    *(uint16_t *)((unsigned char *)param_1 + XI_BY(0x24, 0x3c) + (param_1->a_246[9]) * XI_BY(32, 36)) = (uint16_t)0xffu;
+    *(uint32_t *)((unsigned char *)param_1 + XI_BY(0x3c, 0x54) + (param_1->a_246[9]) * XI_BY(32, 36)) = 0xbf800000u;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x40, 0x58) + (param_1->a_246[9]) * XI_BY(32, 36)) = 0u;
+    *(uint8_t *)((unsigned char *)param_1 + XI_BY(0x3a, 0x52) + (param_1->a_246[9]) * XI_BY(32, 36)) = (uint8_t)0u;
+    param_1->f_25a = (uint8_t)1u;
     return;
-L_100b07d0: ;
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x244u), (uint16_t)((uint16_t)(eax - 1u)));
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x256u), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1 + (uint16_t)(eax - 1u) * 2u + 0x246u))));
+L_100b07d0:;
+    param_1->f_244 = (uint16_t)((uint16_t)(eax - 1u));
+    param_1->a_246[8] = (uint16_t)param_1->a_246[(uint16_t)(eax - 1u)];
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeReturn(a0, a1, a2) XiEvent_CodeReturn((struct o_100b0760_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2))

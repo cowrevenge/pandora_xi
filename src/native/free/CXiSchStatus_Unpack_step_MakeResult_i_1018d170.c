@@ -10,15 +10,15 @@ void CXiSchStatus_Unpack_step_MakeResult_i(struct o_1018d170_0 *param_1, struct 
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_eax = in_eax;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = in_edi;
+    uintptr_t reg_edi = in_edi;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     uint32_t in_ebx = 0u;
     uintptr_t ebx;
-    uintptr_t t1;
-    uintptr_t t2;
+    uint32_t t1;
+    uint32_t t2;
     uint32_t t3;
-    uintptr_t t4;
+    uint32_t t4;
     uint32_t t5;
     if (param_2->f_18_4 != 1u)
     {

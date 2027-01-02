@@ -7,7 +7,7 @@ void CMoSchedularTask_Interpret_step_ctor_shared_step(struct o_1018d0d0_0 *param
     uint32_t iVar1;
     uintptr_t puVar2;
     param_1->f_0 = (uintptr_t)c_10336868;
-    puVar2 = (uintptr_t)(&param_1->p_24);
+    puVar2 = (uintptr_t)(&param_1->a_24[0]);
     for (iVar1 = 0x10; iVar1 != 0; iVar1 = iVar1 + (-1))
     {
         *((uint32_t *)puVar2) = 0;
@@ -18,8 +18,8 @@ void CMoSchedularTask_Interpret_step_ctor_shared_step(struct o_1018d0d0_0 *param
     param_1->f_8 = 0;
     param_1->f_c = 0;
     param_1->f_18 = 0;
-    param_1->f_1c = (uint16_t)0;
-    param_1->f_1e = (uint16_t)0;
+    param_1->f_1c_2 = (uint16_t)0;
+    param_1->f_1e_2 = (uint16_t)0;
     *out_eax = (uintptr_t)param_1;
     return;
 }

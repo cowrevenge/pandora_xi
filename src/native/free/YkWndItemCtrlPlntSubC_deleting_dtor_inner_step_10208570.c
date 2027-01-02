@@ -21,7 +21,7 @@ void YkWndItemCtrlPlntSubC_deleting_dtor_inner_step(struct o_10208570_0 *param_1
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;
-    param_1->f_0 = (struct o_100446a0_v233 *)c_1033b28c;
+    param_1->f_0 = (struct o_10005a40_v7194 *)c_1033b28c;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
         pnx_callee_ebx = reg_ebx;
@@ -34,7 +34,7 @@ void YkWndItemCtrlPlntSubC_deleting_dtor_inner_step(struct o_10208570_0 *param_1
     ecx = t1;
     edx = t2;
     t3 = param_1->f_c;
-    param_1->f_0 = (struct o_100446a0_v233 *)c_10334178;
+    param_1->f_0 = (struct o_10005a40_v7194 *)c_10334178;
     if (t3 != 0)
     {
         eax = t3;

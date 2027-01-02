@@ -11,7 +11,7 @@ void BoneShadow_ReleaseTargets(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *
     }
     if (g_1045b81c != 0)
     {
-        XI_CALL((uintptr_t)(*g_1045b81c)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_1045b81c);
+        XI_CALL((uintptr_t)((struct o_10025260_v42 *)g_1045b81c->f_0)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)g_1045b81c);
         g_1045b81c = 0;
     }
     return;

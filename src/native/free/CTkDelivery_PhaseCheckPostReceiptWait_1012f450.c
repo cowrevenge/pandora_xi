@@ -25,12 +25,12 @@ void CTkDelivery_PhaseCheckPostReceiptWait(struct o_1012f410_0 *self, uintptr_t 
     }
     eax = g_104dfd98;
     edx = ((struct o_10014220_v6 *)g_104dfd98)->f_2ca18;
-    self->f_1b4 = (uint16_t)3u;
+    self->a_0[2].f_8c_2 = (uint16_t)3u;
     *out_edx = edx;
     CTkDelivery_commonTimeOutCheck(self);
     return;
 L_1012f495:;
-    self->f_1b4 = (uint16_t)5u;
+    self->a_0[2].f_8c_2 = (uint16_t)5u;
 L_1012f49e:;
     *out_edx = edx;
     CTkDelivery_commonTimeOutCheck(self);

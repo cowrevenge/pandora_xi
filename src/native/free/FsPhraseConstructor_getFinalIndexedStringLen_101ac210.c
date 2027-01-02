@@ -4,11 +4,11 @@
 
 uintptr_t FsPhraseConstructor_getFinalIndexedStringLen(struct o_101ac210_0 *self)
 {
-    if (((uint8_t)self->f_c24) == 0u)
+    if (((uint8_t)self->a_0[0].f_c24) == 0u)
     {
-        return self->f_c20;
+        return self->a_0[0].f_c20;
     }
-    return (uintptr_t)self->f_888;
+    return (uintptr_t)self->a_0[0].f_888;
     return 0u;
 }
 

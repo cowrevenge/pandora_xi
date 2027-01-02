@@ -2,33 +2,27 @@
 #define XI_TYPED
 #include "FFMsgSubB_state_step_find_friend_first_100f47c0.h"
 #include "FFPMsg_Ctrl_FindFriend_UlicR11sqPolFriend_100f6df0.h"
+#include "NetCellFont_CopyBounded_100f3010.h"
 #include "free_aullshr_103152d0_103152d0.h"
 
-/* not converted yet: NetCellFont_CopyBounded */
-#ifdef XI_JUDGE32
-#include "NetCellFont_CopyBounded_100f3010.h"
-#define NetCellFont_CopyBounded(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(NetCellFont_CopyBounded)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t NetCellFont_CopyBounded(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
 uint32_t FFMsgSubB_state_step_find_friend_first(struct o_100f47c0_0 *arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_cc (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-204)))
 #define l_c8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-200)))
-#define l_c4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-196)))
-#define l_c0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-192)))
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
+#define l_c4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-196)))
+#define l_c0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-192)))
+#define l_bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-188)))
 #define l_b8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-184)))
 #define l_b4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-180)))
 #define l_b0 (*(struct o_100f47c0_v29 *)(uintptr_t)(xi_my + (-176)))
 #else
     struct o_100013c0_t3 l_cc;
     struct o_100013c0_t3 l_c8;
-    struct o_10010020_4 l_c4;
-    struct o_10010020_4 l_c0;
-    struct o_10010020_4 l_bc;
+    struct o_10005a40_v6732 l_c4;
+    struct o_10005a40_v6732 l_c0;
+    struct o_10005a40_v6732 l_bc;
     struct o_100013c0_t3 l_b8;
     struct o_100013c0_t3 l_b4;
     struct o_100f47c0_v29 l_b0;
@@ -101,10 +95,10 @@ L_100f47f5:;
     }
     eax = ((struct o_100f47c0_v29 *)esi)->f_98 & 1u;
     l_bc.f_0 = 0x10u;
-    l_c0.f_0 = (uintptr_t)(&((struct o_100f47c0_v29 *)esi)->f_a0);
-    l_c4.f_0 = (uintptr_t)(&arg1->f_44);
-    *out_ecx = (uintptr_t)(&((struct o_100f47c0_v29 *)esi)->f_a0);
-    NetCellFont_CopyBounded((uintptr_t)(&arg1->f_44), (uintptr_t)(&((struct o_100f47c0_v29 *)esi)->f_a0), 0x10u, 0u);
+    l_c0.f_0 = (uintptr_t)(&((struct o_100f47c0_v29 *)esi)->p_a0);
+    l_c4.f_0 = (uintptr_t)(&arg1->p_44);
+    *out_ecx = (uintptr_t)(&((struct o_100f47c0_v29 *)esi)->p_a0);
+    NetCellFont_CopyBounded((uintptr_t)(&arg1->p_44), (struct o_10001520_v178 *)(&((struct o_100f47c0_v29 *)esi)->p_a0), 0x10u, 0u);
     t7 = (*out_ecx);
     t8 = ((struct o_100f47c0_v29 *)esi)->f_98;
     t9 = (uintptr_t)((struct o_100f47c0_v29 *)esi)->f_9c;
@@ -132,7 +126,6 @@ L_100f4892:;
     return eax;
 }
 
-#undef NetCellFont_CopyBounded
 #undef l_b0
 #undef l_b4
 #undef l_b8

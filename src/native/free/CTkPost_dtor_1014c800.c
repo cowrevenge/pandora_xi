@@ -4,17 +4,15 @@
 #include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkPost_dtor(struct o_1014c800_0 *param_1, uint32_t esi, uint32_t arg_0x0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CTkPost_dtor_1014c800(struct o_1014c800_0 *self, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    param_1->f_0 = (uintptr_t)c_10334d00;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10334d00;
     if (g_10578454 == 0)
     {
         eax = g_10578454;
@@ -30,12 +28,12 @@ void CTkPost_dtor(struct o_1014c800_0 *param_1, uint32_t esi, uint32_t arg_0x0, 
         edx = t2;
         g_10578454 = 0u;
     }
-    param_1->f_0 = (uintptr_t)c_10333360;
-    *out_esi = esi;
+    self->a_0[0].f_0_4 = (uintptr_t)c_10333360;
+    *out_esi = in_esi;
     *out_edx = edx;
     *out_eax = CTkObject_dtor();
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPost_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) CTkPost_dtor((struct o_1014c800_0 *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CTkPost_dtor_1014c800(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) CTkPost_dtor_1014c800((struct o_1014c800_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

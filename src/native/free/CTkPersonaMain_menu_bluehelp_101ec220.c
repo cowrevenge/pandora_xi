@@ -18,11 +18,11 @@ uintptr_t CTkPersonaMain_menu_bluehelp(struct o_101ec220_0 *self, uint32_t arg4,
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
-    struct o_101424e0_v57 *esi;
+    struct o_10134250_v558 *esi;
     uintptr_t t1;
     uintptr_t t2;
     self->f_18 = arg2;
-    self->f_24_2 = (uint16_t)0u;
+    self->f_24 = (uint16_t)0u;
     self->f_14 = arg1;
     self->f_40 = (uint8_t)((uint8_t)arg4);
     self->f_44 = (uint8_t)0u;

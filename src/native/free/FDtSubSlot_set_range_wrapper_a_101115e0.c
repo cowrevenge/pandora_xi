@@ -40,7 +40,7 @@ L_10111604:;
     edx = t2;
     if (((struct o_101115e0_v12 *)eax) != 0)
     {
-        FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)((struct o_101115e0_v12 *)eax), (struct o_1010b4a0_v234 *)param_2, (struct o_10110a70_2 *)param_3);
+        FDtSubSlot_FDtSubSlot_set_range((struct o_10110a70_0 *)((struct o_101115e0_v12 *)eax), (struct o_1000be50_v51 *)param_2, (struct o_10110a70_2 *)param_3);
     }
 L_1011161b:;
     reg_esi = in_esi;

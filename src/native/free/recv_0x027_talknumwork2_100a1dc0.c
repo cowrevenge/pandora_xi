@@ -2,31 +2,20 @@
 #define XI_TYPED
 #include "recv_0x027_talknumwork2_100a1dc0.h"
 #include "battle_message_dispatch_by_kind_100964a0.h"
+#include "recv_do_SearthPcNameIndex_100a1eb2.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-/* not converted yet: recv_do_SearthPcNameIndex */
-#ifdef XI_JUDGE32
-#include "recv_do_SearthPcNameIndex_100a1eb2.h"
-#ifdef XI_STACK
-#define recv_do_SearthPcNameIndex(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(recv_do_SearthPcNameIndex)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#else
-#define recv_do_SearthPcNameIndex(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) ((uintptr_t)(uint32_t)(recv_do_SearthPcNameIndex)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17)))
-#endif
-#else
-extern uintptr_t recv_do_SearthPcNameIndex(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define recv_do_SearthPcNameIndex(sp, ...) (recv_do_SearthPcNameIndex)(__VA_ARGS__)
-#endif
 uintptr_t recv_0x027_talknumwork2(uint32_t pnx_entry, uintptr_t self, struct o_100a1dc0_2 *arg3, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_190 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-400)))
 #define l_18c (*(uint32_t *)(uintptr_t)(xi_my + (-396)))
-#define l_188 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-392)))
+#define l_188 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-392)))
 #else
     struct o_100013c0_t3 l_190;
     uint32_t l_18c;
-    struct o_10010020_4 l_188;
+    struct o_10005a40_v6732 l_188;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -337,11 +326,10 @@ E_100100a1eb2:;
         pnx_callee_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        return ((uint32_t)recv_do_SearthPcNameIndex(0, 0x0u, 0u, (*out_ebp), reg_ebx, reg_edi, reg_esi, (*out_ebp), reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        return (XI_AT(0) recv_do_SearthPcNameIndex(0u, 0u, (*out_ebp), reg_ebx, reg_edi, reg_esi, (*out_ebp), reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
 }
 
-#undef recv_do_SearthPcNameIndex
 #undef l_188
 #undef l_18c
 #undef l_190

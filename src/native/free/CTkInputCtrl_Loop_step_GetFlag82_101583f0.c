@@ -7,7 +7,7 @@
 #include "config_get_value_10193850.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void CTkInputCtrl_Loop_step_GetFlag82(uint32_t pnx_entry, struct o_101583f0_1 *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_eax, struct o_101583f0_7 *machine_edi, struct o_101583f0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void CTkInputCtrl_Loop_step_GetFlag82(uint32_t pnx_entry, struct o_101583f0_1 *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_eax, struct o_10057fb0_v30922 *machine_edi, struct o_101583f0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -203,7 +203,7 @@ void CTkInputCtrl_Loop_step_GetFlag82(uint32_t pnx_entry, struct o_101583f0_1 *s
     E_10158443:;
         {
             *out_edx = (uint8_t)loc_4;
-            (XI_AT(-32) CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0((struct o_1005e700_0 *)((struct o_101583f0_7 *)edi), eax, (uint8_t)loc_4, (uint8_t)loc_8, reg_eax, (struct o_1009af60_5 *)reg_ebx, (*out_esi), &pnx_callee_ebx, out_ecx, out_edx));
+            (XI_AT(-32) CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0((struct o_1005e700_0 *)((struct o_10057fb0_v30922 *)edi), eax, (uint8_t)loc_4, (uint8_t)loc_8, reg_eax, (struct o_1009af60_5 *)reg_ebx, (*out_esi), &pnx_callee_ebx, out_ecx, out_edx));
         }
     }
 E_10158461:;
@@ -223,4 +223,4 @@ E_10158441:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_Loop_step_GetFlag82(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) CTkInputCtrl_Loop_step_GetFlag82(((a0) == 0x10158402u ? 1u : (a0) == 0x10158422u ? 2u : (a0) == 0x10158429u ? 3u : (a0) == 0x1015842du ? 4u : (a0) == 0x1015843fu ? 5u : (a0) == 0x10158441u ? 6u : (a0) == 0x10158443u ? 7u : (a0) == 0x10158461u ? 8u : 0u), (struct o_101583f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_101583f0_7 *)(uintptr_t)(a7), (struct o_101583f0_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define CTkInputCtrl_Loop_step_GetFlag82(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a9) CTkInputCtrl_Loop_step_GetFlag82(((a0) == 0x10158402u ? 1u : (a0) == 0x10158422u ? 2u : (a0) == 0x10158429u ? 3u : (a0) == 0x1015842du ? 4u : (a0) == 0x1015843fu ? 5u : (a0) == 0x10158441u ? 6u : (a0) == 0x10158443u ? 7u : (a0) == 0x10158461u ? 8u : 0u), (struct o_101583f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (struct o_10057fb0_v30922 *)(uintptr_t)(a7), (struct o_101583f0_1 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

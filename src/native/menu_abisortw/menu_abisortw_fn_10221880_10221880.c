@@ -21,12 +21,12 @@ uintptr_t menu_abisortw_fn_10221880(struct o_10221880_0 *param_1, uint32_t in_ea
         goto L_10221892;
     }
     eax = (uintptr_t)param_1->f_8;
-    t1 = ((struct o_1005e000_0 *)eax)->f_10;
+    t1 = ((struct o_10064230_v99 *)eax)->f_10;
     if (t1 == 0xeu)
     {
         goto L_10221892;
     }
-    return (XI_AT(0) menu_abisortw_fn_10221ed0((uintptr_t)param_1, (uintptr_t)((struct o_1005e000_0 *)eax), (uintptr_t)param_1, in_edx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx));
+    return (XI_AT(0) menu_abisortw_fn_10221ed0((uintptr_t)param_1, (uintptr_t)((struct o_10064230_v99 *)eax), (uintptr_t)param_1, in_edx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_edx));
 L_10221892:;
     return eax;
 }

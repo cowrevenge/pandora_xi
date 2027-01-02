@@ -1,34 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021f480 */
 #define XI_TYPED
 #include "MenuPanels_DrawActorPanelFigures_1021f480.h"
+#include "MenuPanels_GetWindowRect_1021f360.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "draw_string_101c9780.h"
 #include "get_font_by_index_101c8c30.h"
 
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: MenuPanels_GetWindowRect */
-#ifdef XI_JUDGE32
-#include "MenuPanels_GetWindowRect_1021f360.h"
-#ifdef XI_STACK
-#define MenuPanels_GetWindowRect(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (MenuPanels_GetWindowRect)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define MenuPanels_GetWindowRect(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (MenuPanels_GetWindowRect)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void MenuPanels_GetWindowRect(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_GetWindowRect(sp, ...) (MenuPanels_GetWindowRect)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -45,62 +23,62 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_f0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-240)))
-#define l_ec (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-236)))
-#define l_e8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-232)))
+#define l_f0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-240)))
+#define l_ec (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-236)))
+#define l_e8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-232)))
 #define l_e4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-228)))
-#define l_e0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-224)))
-#define l_dc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-220)))
+#define l_e0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-224)))
+#define l_dc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-220)))
 #define l_d8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-216)))
-#define l_d4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-212)))
-#define l_d0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-208)))
-#define l_cc (*(uintptr_t *)(uintptr_t)(xi_my + (-204)))
-#define l_c8 (*(uintptr_t *)(uintptr_t)(xi_my + (-200)))
-#define l_c4 (*(uintptr_t *)(uintptr_t)(xi_my + (-196)))
-#define l_c0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-192)))
-#define l_bc (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-188)))
-#define l_b8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-184)))
-#define l_b4 (*(uintptr_t *)(uintptr_t)(xi_my + (-180)))
-#define l_b0 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-176)))
-#define l_ac (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-172)))
-#define l_a8 (*(uintptr_t *)(uintptr_t)(xi_my + (-168)))
-#define l_a4 (*(uintptr_t *)(uintptr_t)(xi_my + (-164)))
+#define l_d4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-212)))
+#define l_d0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-208)))
+#define l_cc (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-204)))
+#define l_c8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-200)))
+#define l_c4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-196)))
+#define l_c0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-192)))
+#define l_bc (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-188)))
+#define l_b8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-184)))
+#define l_b4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-172)))
+#define l_a8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-164)))
 #define l_a0 (*(uintptr_t *)(uintptr_t)(xi_my + (-160)))
-#define l_9c (*(uintptr_t *)(uintptr_t)(xi_my + (-156)))
+#define l_9c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-156)))
 #define l_98 (*(uint32_t *)(uintptr_t)(xi_my + (-152)))
-#define l_94 (*(uintptr_t *)(uintptr_t)(xi_my + (-148)))
-#define l_90 (*(struct o_n18587 *)(uintptr_t)(xi_my + (-144)))
-#define l_88 (*(uintptr_t *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(uintptr_t *)(uintptr_t)(xi_my + (-132)))
+#define l_94 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-148)))
+#define l_90 (*(struct o_n22538 *)(uintptr_t)(xi_my + (-144)))
+#define l_88 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-132)))
 #define l_80 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-128)))
 #else
-    struct o_10010020_4 l_f0;
-    struct o_10010020_4 l_ec;
-    struct o_10010020_4 l_e8;
+    struct o_10005a40_v6732 l_f0;
+    struct o_10005a40_v6732 l_ec;
+    struct o_10005a40_v6732 l_e8;
     struct o_100013c0_t3 l_e4;
-    struct o_10010020_4 l_e0;
-    struct o_10010020_4 l_dc;
+    struct o_10005a40_v6732 l_e0;
+    struct o_10005a40_v6732 l_dc;
     struct o_100013c0_t3 l_d8;
-    struct o_10010020_4 l_d4;
-    struct o_10010020_4 l_d0;
-    uintptr_t l_cc;
-    uintptr_t l_c8;
-    uintptr_t l_c4;
-    struct o_10010020_4 l_c0;
-    struct o_10010020_4 l_bc;
-    struct o_10010020_4 l_b8;
-    uintptr_t l_b4;
-    struct o_10010020_4 l_b0;
-    struct o_10010020_4 l_ac;
-    uintptr_t l_a8;
-    uintptr_t l_a4;
+    struct o_10005a40_v6732 l_d4;
+    struct o_10005a40_v6732 l_d0;
+    struct o_10005a40_v6146 l_cc;
+    struct o_10005a40_v6146 l_c8;
+    struct o_10005a40_v6146 l_c4;
+    struct o_10005a40_v6732 l_c0;
+    struct o_10005a40_v6732 l_bc;
+    struct o_10005a40_v6732 l_b8;
+    struct o_10005a40_v6146 l_b4;
+    struct o_10005a40_v6732 l_b0;
+    struct o_10005a40_v6732 l_ac;
+    struct o_10005a40_v6146 l_a8;
+    struct o_10005a40_v6146 l_a4;
     uintptr_t l_a0;
-    uintptr_t l_9c;
+    struct o_10005a40_v6146 l_9c;
     uint32_t l_98;
-    uintptr_t l_94;
-    struct o_n18587 l_90;
-    uintptr_t l_88;
-    uintptr_t l_84;
+    struct o_10005a40_v6146 l_94;
+    struct o_n22538 l_90;
+    struct o_10005a40_v6146 l_88;
+    struct o_10005a40_v6146 l_84;
     struct o_10002f00_r l_80;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -137,7 +115,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
-    struct o_n18586 **t14;
+    struct o_n22537 **t14;
     uintptr_t t15;
     uintptr_t t16;
     uint32_t t17;
@@ -174,7 +152,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
     uintptr_t t45;
     uintptr_t t46;
     uintptr_t t47;
-    struct o_n18586 **t48;
+    struct o_n22537 **t48;
     uintptr_t t49;
     uintptr_t t5;
     uintptr_t t50;
@@ -198,15 +176,15 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f4d7;
         case 2:
@@ -220,16 +198,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f4ec;
         case 3:
@@ -243,16 +221,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f4f5;
         case 4:
@@ -266,16 +244,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f509;
         case 5:
@@ -289,16 +267,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f50c;
         case 6:
@@ -312,16 +290,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f511;
         case 7:
@@ -335,16 +313,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f517;
         case 8:
@@ -358,16 +336,16 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f521;
         case 9:
@@ -381,15 +359,15 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_9c = l_9c;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_9c = l_9c.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f52b;
         case 10:
@@ -403,17 +381,17 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f539;
         case 11:
@@ -427,17 +405,17 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f54d;
         case 12:
@@ -451,17 +429,17 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f562;
         case 13:
@@ -475,17 +453,17 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f564;
         case 14:
@@ -499,18 +477,18 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f574;
         case 15:
@@ -525,18 +503,18 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f585;
         case 16:
@@ -551,18 +529,18 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f587;
         case 17:
@@ -577,19 +555,19 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_b4;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
-            loc_84 = l_84;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
+            loc_84 = l_84.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f59d;
         case 18:
@@ -604,21 +582,21 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            in_edi = l_b4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            in_edi = l_b4.f_0;
             in_esi = l_b0.f_0;
             in_ebp = l_ac.f_0;
-            in_ebx = l_a8;
-            loc_a4 = l_a4;
-            loc_9c = l_9c;
+            in_ebx = l_a8.f_0;
+            loc_a4 = l_a4.f_0;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
-            loc_84 = l_84;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
+            loc_84 = l_84.f_0;
             *out_ebp = l_ac.f_0;
-            *out_ebx = l_a8;
-            *out_edi = l_b4;
+            *out_ebx = l_a8.f_0;
+            *out_edi = l_b4.f_0;
             *out_esi = l_b0.f_0;
             goto E_1021f5d3;
         case 19:
@@ -709,7 +687,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f67c;
         case 25:
             eax = (*out_eax);
@@ -724,7 +702,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f691;
         case 26:
             eax = (*out_eax);
@@ -739,7 +717,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f693;
         case 27:
             eax = (*out_eax);
@@ -754,7 +732,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f699;
         case 28:
             eax = (*out_eax);
@@ -769,7 +747,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f6af;
         case 29:
             eax = (*out_eax);
@@ -784,7 +762,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f6b1;
         case 30:
             eax = (*out_eax);
@@ -799,7 +777,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
+            loc_c8 = l_c8.f_0;
             goto E_1021f710;
         case 31:
             eax = (*out_eax);
@@ -814,8 +792,8 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
             goto E_1021f725;
         case 32:
             eax = (*out_eax);
@@ -830,8 +808,8 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
             goto E_1021f729;
         case 33:
             eax = (*out_eax);
@@ -846,8 +824,8 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
             goto E_1021f73e;
         case 34:
             eax = (*out_eax);
@@ -861,8 +839,8 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
             goto E_1021f756;
         case 35:
             eax = (*out_eax);
@@ -876,8 +854,8 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
             goto E_1021f75e;
         case 36:
             eax = (*out_eax);
@@ -892,9 +870,9 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_98 = l_98;
             goto E_1021f787;
         case 37:
@@ -910,9 +888,9 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_98 = l_98;
             goto E_1021f796;
         case 38:
@@ -928,9 +906,9 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_98 = l_98;
             goto E_1021f79b;
         case 39:
@@ -946,9 +924,9 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_98 = l_98;
             goto E_1021f7a3;
         case 40:
@@ -962,12 +940,12 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f7d1;
         case 41:
             eax = (*out_eax);
@@ -982,13 +960,13 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f7d9;
         case 42:
             eax = (*out_eax);
@@ -1003,13 +981,13 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f7fb;
         case 43:
             eax = (*out_eax);
@@ -1024,13 +1002,13 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f7fd;
         case 44:
             eax = (*out_eax);
@@ -1060,13 +1038,13 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f826;
         case 46:
             eax = (*out_eax);
@@ -1079,13 +1057,13 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             pf = in_pf;
             zf = in_zf;
             sf = in_sf;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f83d;
         case 47:
             eax = (*out_eax);
@@ -1100,7 +1078,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             goto E_1021f84b;
         case 48:
             eax = (*out_eax);
@@ -1115,14 +1093,14 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f84f;
         case 49:
             eax = (*out_eax);
@@ -1137,14 +1115,14 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f86b;
         case 50:
             eax = (*out_eax);
@@ -1159,14 +1137,14 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f86d;
         case 51:
             eax = (*out_eax);
@@ -1181,14 +1159,14 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f88e;
         case 52:
             eax = (*out_eax);
@@ -1202,14 +1180,14 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_a4 = l_a4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_a4 = l_a4.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
+            loc_9c = l_9c.f_0;
             loc_98 = l_98;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f898;
         case 53:
             eax = (*out_eax);
@@ -1266,7 +1244,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f91d;
         case 57:
             eax = (*out_eax);
@@ -1281,7 +1259,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c4 = l_c4;
+            loc_c4 = l_c4.f_0;
             goto E_1021f92d;
         case 58:
             eax = (*out_eax);
@@ -1296,36 +1274,36 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            loc_c8 = l_c8;
-            loc_c4 = l_c4;
-            loc_b4 = l_b4;
+            loc_c8 = l_c8.f_0;
+            loc_c4 = l_c4.f_0;
+            loc_b4 = l_b4.f_0;
             loc_b0 = l_b0.f_0;
             loc_ac = l_ac.f_0;
-            loc_a8 = l_a8;
+            loc_a8 = l_a8.f_0;
             loc_a0 = l_a0;
-            loc_9c = l_9c;
-            loc_94 = l_94;
-            loc_88 = l_88;
+            loc_9c = l_9c.f_0;
+            loc_94 = l_94.f_0;
+            loc_88 = l_88.f_0;
             goto E_1021f93d;
         default:
             break;
     }
-    l_a8 = in_ebx;
+    l_a8.f_0 = in_ebx;
     l_ac.f_0 = in_ebp;
     l_b0.f_0 = in_esi;
-    l_b4 = in_edi;
+    l_b4.f_0 = in_edi;
     l_b8.f_0 = (uintptr_t)(&l_90);
     l_90.f_0_2 = (uint16_t)0u;
     *((uint16_t *)((unsigned char *)&l_90.f_0_4 + 2)) = (uint16_t)0u;
-    ((struct o_101284f0_v13 *)&l_90.f_4)->f_0_2 = (uint16_t)0u;
+    ((struct o_100bdbe0_2 *)&l_90.f_4)->f_0_2 = (uint16_t)0u;
     *((uint16_t *)((unsigned char *)&l_90.f_4 + 2)) = (uint16_t)0u;
     *out_edx = in_edx;
-    (MenuPanels_GetWindowRect(-188, (uintptr_t)(&l_90), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-188) MenuPanels_GetWindowRect((struct o_10119020_4 *)(&l_90), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t1 = (*out_edx);
     t2 = arg1->f_28c;
-    l_88 = t2;
+    l_88.f_0 = t2;
     t3 = arg1->f_28c == 0u;
-    l_9c = t3;
+    l_9c.f_0 = t3;
     if ((arg1->f_28e & 7u) == 0u)
     {
         ebp = t2;
@@ -1341,7 +1319,7 @@ void MenuPanels_DrawActorPanelFigures(uint32_t pnx_entry, struct o_1021f480_1 *a
     loc_9c = t3;
 E_1021f4d7:;
     t4 = arg1->f_1ff - 2u;
-    l_94 = t4;
+    l_94.f_0 = t4;
     if (((int32_t)(arg1->f_1ff - 2u)) < 0)
     {
         loc_a8 = in_ebx;
@@ -1380,7 +1358,7 @@ E_1021f50c:;
     }
 L_1021f511:;
 E_1021f511:;
-    l_a4 = 0u;
+    l_a4.f_0 = 0u;
     loc_a4 = 0u;
 L_1021f539:;
 E_1021f539:;
@@ -1414,7 +1392,7 @@ E_1021f564:;
         ecx = arg1->a_290[(uint16_t)edi];
     }
 E_1021f587:;
-    l_84 = (uint32_t)((uint8_t)ecx);
+    l_84.f_0 = (uint32_t)((uint8_t)ecx);
     if (eax == 0)
     {
         esi = ((uint32_t)((int16_t)(*((uint16_t *)((unsigned char *)&l_90.f_4 + 2))))) + 4u;
@@ -1433,7 +1411,7 @@ E_1021f587:;
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        t6 = StringPageDestroyAll(-196, (uintptr_t)((void *)(*out_ecx)), 0x63u, (*out_edx), 0xau, 0x63u, &pnx_callee_eax, out_ecx, out_edx);
+        t6 = StringPageDestroyAll(((void *)(*out_ecx)), 0x63u, (*out_edx), 0xau, 0x63u, &pnx_callee_eax, out_ecx, out_edx);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         l_bc.f_0 = t6;
@@ -1442,14 +1420,14 @@ E_1021f587:;
         *out_eax = (uintptr_t)(&l_80);
         {
             l_b8.f_0 = l_b8.f_0;
-            l_b4 = in_edi;
+            l_b4.f_0 = in_edi;
             l_b0.f_0 = in_esi;
             pnx_callee_eax = (*out_eax);
             t9 = ((uint32_t)fn_10312031(-196, 0x0u, (*out_ecx), (uintptr_t)(&l_80), t6, (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_80), t6));
         }
-        l_c4 = 0x80808080u;
-        l_c8 = (uintptr_t)(&l_80);
-        l_cc = esi;
+        l_c4.f_0 = 0x80808080u;
+        l_c8.f_0 = (uintptr_t)(&l_80);
+        l_cc.f_0 = esi;
         t10 = (uint32_t)l_90.f_0_4 + 0x12u;
         l_d0.f_0 = t10;
         *out_ecx = (uintptr_t)(&l_80);
@@ -1458,7 +1436,7 @@ E_1021f587:;
             l_c0.f_0 = (uintptr_t)(&l_80);
             l_bc.f_0 = l_bc.f_0;
             l_b8.f_0 = l_b8.f_0;
-            l_b4 = in_edi;
+            l_b4.f_0 = in_edi;
             l_b0.f_0 = in_esi;
             pnx_callee_eax = (*out_eax);
             t11 = ((XI_AT(-212) draw_string(t10, esi, (uintptr_t)(&l_80), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
@@ -1468,19 +1446,19 @@ E_1021f587:;
         eax = t11;
         ecx = t12;
         edx = t13;
-        esi = (uint32_t)esi + 0xeu;
-        loc_88 = l_88;
-        loc_9c = l_9c;
-        loc_94 = l_94;
-        loc_a4 = l_a4;
+        esi = esi + 0xeu;
+        loc_88 = l_88.f_0;
+        loc_9c = l_9c.f_0;
+        loc_94 = l_94.f_0;
+        loc_a4 = l_a4.f_0;
         loc_98 = l_98;
-        loc_84 = l_84;
+        loc_84 = l_84.f_0;
     }
 E_1021f5d3:;
     l_b8.f_0 = 1u;
     *out_eax = eax;
     *out_edx = edx;
-    t14 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n18586 **)pnx_callee_eax));
+    t14 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n22537 **)pnx_callee_eax));
     t15 = (*out_edx);
     l_a0 = (uintptr_t)t14;
     if (t14 == 0)
@@ -1498,20 +1476,20 @@ E_1021f5d3:;
     E_1021f5e9:;
         if (((int32_t)l_98) <= 1)
         {
-            ebx = (*((struct o_1005e740_0 **)eax))->f_7c8;
+            ebx = (*((struct o_n22974 **)eax))->f_7c8;
             edi = ((uint32_t)((int16_t)l_90.f_0_2)) + 4u;
         }
         else
         {
-            ebx = (*((struct o_1005e740_0 **)eax))->f_7c8;
+            ebx = (*((struct o_n22974 **)eax))->f_7c8;
             eax = l_98;
             edi = ((uint32_t)((int16_t)l_90.f_0_2)) + 4u;
         E_1021f602:;
             l_b8.f_0 = 0u;
             l_bc.f_0 = 0u;
             l_c0.f_0 = 0x80808080u;
-            l_c4 = (uint32_t)((uint32_t)esi - 1u);
-            l_c8 = edi;
+            l_c4.f_0 = (uint32_t)((uint32_t)esi - 1u);
+            l_c8.f_0 = edi;
             {
                 pnx_callee_eax = (*out_eax);
                 (XI_AT(-204) YmMenuShape_Draw(0u, ebx, 0u, edi, (uint32_t)esi - 1u, 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -1526,8 +1504,8 @@ E_1021f5d3:;
             l_b8.f_0 = 0u;
             l_bc.f_0 = 0u;
             l_c0.f_0 = 0x80808080u;
-            l_c4 = (uint32_t)((uint32_t)esi + 7u);
-            l_c8 = edi;
+            l_c4.f_0 = (uint32_t)((uint32_t)esi + 7u);
+            l_c8.f_0 = edi;
             {
                 pnx_callee_eax = (*out_eax);
                 (XI_AT(-204) YmMenuShape_Draw(0u, ebx, 0u, edi, (uint32_t)esi + 7u, 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -1535,7 +1513,7 @@ E_1021f5d3:;
             loc_a0 = l_a0;
         }
     E_1021f634:;
-        t16 = (uint32_t)l_94 + 0x9eu;
+        t16 = (uint32_t)l_94.f_0 + 0x9eu;
         l_b8.f_0 = t16;
         l_bc.f_0 = (uintptr_t)(&g_10370084);
         l_c0.f_0 = (uintptr_t)(&l_80);
@@ -1546,15 +1524,15 @@ E_1021f5d3:;
         t18 = ((struct o_10018d00_v90 *)ebx)->f_20;
         {
             l_b8.f_0 = t16;
-            l_b4 = l_b4;
+            l_b4.f_0 = l_b4.f_0;
             l_b0.f_0 = l_b0.f_0;
             pnx_callee_eax = (*out_eax);
             t19 = ((uint32_t)fn_10312031(-196, 0x0u, (*out_ecx), (uintptr_t)(&l_80), (uintptr_t)(&g_10370084), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_80), (uintptr_t)(&g_10370084)));
         }
         t20 = (*out_edx);
-        l_c4 = 0x80808080u;
-        l_c8 = (uintptr_t)(&l_80);
-        l_cc = esi;
+        l_c4.f_0 = 0x80808080u;
+        l_c8.f_0 = (uintptr_t)(&l_80);
+        l_cc.f_0 = esi;
         t21 = (((uint32_t)edi + ((uint32_t)((int16_t)t17))) - ((uint32_t)((int16_t)t18))) + 5u;
         l_d0.f_0 = t21;
         *out_edx = t20;
@@ -1562,13 +1540,13 @@ E_1021f5d3:;
             l_c0.f_0 = (uintptr_t)(&l_80);
             l_bc.f_0 = (uintptr_t)(&g_10370084);
             l_b8.f_0 = l_b8.f_0;
-            l_b4 = l_b4;
+            l_b4.f_0 = l_b4.f_0;
             l_b0.f_0 = l_b0.f_0;
             pnx_callee_eax = (*out_eax);
             t22 = ((XI_AT(-212) draw_string(t21, esi, (uintptr_t)(&l_80), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t23 = (*out_edx);
-        if (((uint16_t)l_9c) >= 3u)
+        if (((uint16_t)l_9c.f_0) >= 3u)
         {
             edx = t23;
             edi = t22;
@@ -1577,7 +1555,7 @@ E_1021f5d3:;
         }
         else
         {
-            eax = l_9c;
+            eax = l_9c.f_0;
             edi = t22;
         E_1021f67c:;
             ecx = arg1->a_280[(uint16_t)eax];
@@ -1598,34 +1576,34 @@ E_1021f5d3:;
         l_b8.f_0 = ecx;
         l_bc.f_0 = eax;
         l_c0.f_0 = (uintptr_t)(&g_10385f08);
-        l_c4 = (uintptr_t)(&l_80);
+        l_c4.f_0 = (uintptr_t)(&l_80);
         *out_ebx = ebx;
         *out_eax = eax;
         *out_ecx = (uintptr_t)(&l_80);
         {
             l_bc.f_0 = eax;
             l_b8.f_0 = ecx;
-            l_b4 = l_b4;
+            l_b4.f_0 = l_b4.f_0;
             pnx_callee_eax = (*out_eax);
             t24 = ((uint32_t)fn_10312031(-200, 0x0u, (*out_ecx), (uintptr_t)(&l_80), (uintptr_t)(&g_10385f08), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_80), (uintptr_t)(&g_10385f08)));
         }
         t25 = (uint32_t)(*out_ecx);
-        l_c8 = 0x80808080u;
-        l_cc = (uintptr_t)(&l_80);
+        l_c8.f_0 = 0x80808080u;
+        l_cc.f_0 = (uintptr_t)(&l_80);
         l_d0.f_0 = esi;
         l_d4.f_0 = edi;
         *out_edx = (uintptr_t)(&l_80);
         {
-            l_c4 = (uintptr_t)(&l_80);
+            l_c4.f_0 = (uintptr_t)(&l_80);
             l_c0.f_0 = (uintptr_t)(&g_10385f08);
             l_bc.f_0 = l_bc.f_0;
             l_b8.f_0 = l_b8.f_0;
-            l_b4 = l_b4;
+            l_b4.f_0 = l_b4.f_0;
             pnx_callee_eax = (*out_eax);
             t26 = ((XI_AT(-216) draw_string(edi, esi, (uintptr_t)(&l_80), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t27 = (*out_edx);
-        t28 = (uint32_t)l_a4 + 0x9eu;
+        t28 = (uint32_t)l_a4.f_0 + 0x9eu;
         l_d8.f_0 = t28;
         l_dc.f_0 = (uintptr_t)(&g_10370084);
         l_e0.f_0 = (uintptr_t)(&l_80);
@@ -1657,25 +1635,25 @@ E_1021f5d3:;
         }
         t32 = (*out_ecx);
         t33 = (*out_edx);
-        if (((int32_t)l_84) <= 1)
+        if (((int32_t)l_84.f_0) <= 1)
         {
             eax = t31;
             ecx = t32;
             edx = t33;
-            ebp = l_84;
+            ebp = l_84.f_0;
             edi = (uint32_t)t31 + 4u;
         }
         else
         {
             edx = t33;
-            ebp = l_84;
+            ebp = l_84.f_0;
             edi = (uint32_t)t31 + 4u;
         E_1021f710:;
             l_b8.f_0 = 0u;
             l_bc.f_0 = 0u;
             l_c0.f_0 = 0x80808080u;
-            l_c4 = (uint32_t)((uint32_t)esi - 1u);
-            l_c8 = edi;
+            l_c4.f_0 = (uint32_t)((uint32_t)esi - 1u);
+            l_c8.f_0 = edi;
             *out_eax = (uint32_t)esi - 1u;
             *out_edx = edx;
             {
@@ -1695,8 +1673,8 @@ E_1021f5d3:;
             l_b8.f_0 = 0u;
             l_bc.f_0 = 0u;
             l_c0.f_0 = 0x80808080u;
-            l_c4 = (uint32_t)((uint32_t)esi + 7u);
-            l_c8 = edi;
+            l_c4.f_0 = (uint32_t)((uint32_t)esi + 7u);
+            l_c8.f_0 = edi;
             *out_eax = eax;
             *out_edx = edx;
             {
@@ -1728,12 +1706,12 @@ E_1021f5d3:;
                 sf = ((int8_t)(((uint8_t)eax) - 6u)) < 0;
                 of = ((((uint8_t)eax) ^ 6u) & (((uint8_t)eax) ^ ((uint8_t)(((uint8_t)eax) - 6u)))) >> 7u;
             E_1021f75e:;
-                l_a4 = 0u;
-                t40 = (*((struct o_n18586 **)l_a0))->f_7b4;
+                l_a4.f_0 = 0u;
+                t40 = (*((struct o_n22537 **)l_a0))->f_7b4;
                 l_98 = t40;
                 eax = arg1->f_298;
                 ecx = 2u;
-                ebx = (*((struct o_n18586 **)l_a0))->f_7cc;
+                ebx = (*((struct o_n22537 **)l_a0))->f_7cc;
                 loc_a4 = 0u;
                 loc_98 = t40;
             L_1021f787:;
@@ -1746,7 +1724,7 @@ E_1021f5d3:;
                 {
                     ebp = loc_a4;
                 E_1021f796:;
-                    l_a4 = (uint32_t)((uint32_t)ebp + 1u);
+                    l_a4.f_0 = (uint32_t)((uint32_t)ebp + 1u);
                     loc_a4 = (uint32_t)ebp + 1u;
                     ebp = (uint32_t)ebp + 1u;
                 }
@@ -1762,10 +1740,10 @@ E_1021f5d3:;
                     goto L_1021f787;
                 }
             E_1021f7a3:;
-                t41 = (uint16_t)((uint32_t)(((int32_t)eax) >> (((((uint32_t)l_88 << 4u) & 0x1fu) < 0x20u) ? (((uint32_t)l_88 << 4u) & 0x1fu) : 0x1fu)));
-                l_94 = t41;
-                t42 = (uint16_t)((uint32_t)(((int32_t)eax) >> (((((uint32_t)l_9c << 4u) & 0x1fu) < 0x20u) ? (((uint32_t)l_9c << 4u) & 0x1fu) : 0x1fu)));
-                l_88 = t42;
+                t41 = (uint16_t)((uint32_t)(((int32_t)eax) >> (((((uint32_t)l_88.f_0 << 4u) & 0x1fu) < 0x20u) ? (((uint32_t)l_88.f_0 << 4u) & 0x1fu) : 0x1fu)));
+                l_94.f_0 = t41;
+                t42 = (uint16_t)((uint32_t)(((int32_t)eax) >> (((((uint32_t)l_9c.f_0 << 4u) & 0x1fu) < 0x20u) ? (((uint32_t)l_9c.f_0 << 4u) & 0x1fu) : 0x1fu)));
+                l_88.f_0 = t42;
                 if (((int32_t)ebp) <= 0)
                 {
                     edx = t41;
@@ -1790,8 +1768,8 @@ E_1021f5d3:;
                     l_b8.f_0 = 0u;
                     l_bc.f_0 = 0u;
                     l_c0.f_0 = 0x80808080u;
-                    l_c4 = esi;
-                    l_c8 = edi;
+                    l_c4.f_0 = esi;
+                    l_c8.f_0 = edi;
                     if (((uint32_t)loc_88 & (1u << ((uint32_t)loc_a0 & 0x1fu))) != 0u)
                     {
                         eax = loc_88;
@@ -1826,19 +1804,19 @@ E_1021f5d3:;
                         sf = ((int32_t)((uint32_t)ebp - 1u)) < 0;
                         of = ebp == 0x80000000u;
                         ebp = (uint32_t)ebp - 1u;
-                        loc_a4 = l_a4;
+                        loc_a4 = l_a4.f_0;
                         loc_98 = l_98;
-                        loc_94 = l_94;
-                        loc_88 = l_88;
+                        loc_94 = l_94.f_0;
+                        loc_88 = l_88.f_0;
                         loc_a0 = t44;
                         goto L_1021f7d9;
                     }
                 E_1021f81e:;
-                    edx = l_94;
-                    ebp = l_a4;
-                    loc_a4 = l_a4;
+                    edx = l_94.f_0;
+                    ebp = l_a4.f_0;
+                    loc_a4 = l_a4.f_0;
                     loc_98 = l_98;
-                    loc_94 = l_94;
+                    loc_94 = l_94.f_0;
                 }
             E_1021f826:;
                 if (((int32_t)ebp) <= 0)
@@ -1853,7 +1831,7 @@ E_1021f5d3:;
                     zf = ebp == 0;
                     sf = ((int32_t)ebp) < 0;
                 E_1021f83d:;
-                    l_9c = loc_a4;
+                    l_9c.f_0 = loc_a4;
                     ebp = ((uint32_t)ebp * 3u) - 3u;
                     cf = 0u;
                     of = 0u;
@@ -1863,8 +1841,8 @@ E_1021f5d3:;
                     l_b8.f_0 = 0u;
                     l_bc.f_0 = 0u;
                     l_c0.f_0 = 0x80808080u;
-                    l_c4 = esi;
-                    l_c8 = edi;
+                    l_c4.f_0 = esi;
+                    l_c8.f_0 = edi;
                     if (((uint32_t)edx & (1u << ((uint32_t)ebp & 0x1fu))) != 0u)
                     {
                         eax = 1u << ((uint32_t)ebp & 0x1fu);
@@ -1885,9 +1863,9 @@ E_1021f5d3:;
                         pnx_callee_eax = (*out_eax);
                         (XI_AT(-204) YmMenuShape_Draw(0u, ecx, 0u, loc_c8, loc_c4, 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     }
-                    t46 = (uint32_t)l_9c - 1u;
-                    t47 = l_9c;
-                    l_9c = t46;
+                    t46 = (uint32_t)l_9c.f_0 - 1u;
+                    t47 = l_9c.f_0;
+                    l_9c.f_0 = t46;
                     if (t47 != 1u)
                     {
                         edi = (((uint32_t)edi + ((uint32_t)((int16_t)((struct o_10018d00_v90 *)ebx)->f_22))) - ((uint32_t)((int16_t)((struct o_10018d00_v90 *)ebx)->f_20))) + 2u;
@@ -1912,15 +1890,15 @@ E_1021f5d3:;
         l_b8.f_0 = 2u;
         *out_eax = eax;
         *out_edx = edx;
-        t48 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n18586 **)pnx_callee_eax));
+        t48 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n22537 **)pnx_callee_eax));
         t49 = (*out_edx);
         l_a0 = (uintptr_t)t48;
         if (t48 == 0)
         {
-            loc_a8 = l_a8;
+            loc_a8 = l_a8.f_0;
             loc_ac = l_ac.f_0;
             loc_b0 = l_b0.f_0;
-            loc_b4 = l_b4;
+            loc_b4 = l_b4.f_0;
         }
         else
         {
@@ -1928,22 +1906,22 @@ E_1021f5d3:;
             edx = t49;
             loc_a0 = (uintptr_t)t48;
         E_1021f8ae:;
-            if ((*((struct o_n19018 **)eax))->f_59c == 0)
+            if ((*((struct o_n22975 **)eax))->f_59c == 0)
             {
-                ebx = (*((struct o_n19018 **)eax))->f_59c;
+                ebx = (*((struct o_n22975 **)eax))->f_59c;
                 edi = ((uint32_t)((int16_t)l_90.f_0_2)) + 0x12u;
             }
             else
             {
-                ebx = (*((struct o_n19018 **)eax))->f_59c;
-                eax = (uintptr_t)(*((struct o_n19018 **)eax));
+                ebx = (*((struct o_n22975 **)eax))->f_59c;
+                eax = (uintptr_t)(*((struct o_n22975 **)eax));
                 edi = ((uint32_t)((int16_t)l_90.f_0_2)) + 0x12u;
             E_1021f8c2:;
                 l_b8.f_0 = 0u;
                 l_bc.f_0 = 0u;
                 l_c0.f_0 = 0x80808080u;
-                l_c4 = esi;
-                l_c8 = edi;
+                l_c4.f_0 = esi;
+                l_c8.f_0 = edi;
                 {
                     pnx_callee_eax = (*out_eax);
                     (XI_AT(-204) YmMenuShape_Draw(0u, (uintptr_t)((struct o_10018d00_v90 *)ebx), 0u, edi, esi, 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -1961,62 +1939,62 @@ E_1021f5d3:;
             *out_ecx = (uintptr_t)(&l_80);
             {
                 l_b8.f_0 = t50;
-                l_b4 = l_b4;
+                l_b4.f_0 = l_b4.f_0;
                 l_b0.f_0 = l_b0.f_0;
                 pnx_callee_eax = (*out_eax);
                 ((uint32_t)fn_10312031(-196, 0x0u, (*out_ecx), (uintptr_t)(&l_80), (uintptr_t)(&g_1036f890), (*out_ebp), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_80), (uintptr_t)(&g_1036f890)));
             }
             t51 = (uint32_t)(*out_ecx);
-            l_c4 = 0x80808080u;
-            l_c8 = (uintptr_t)(&l_80);
-            l_cc = (uint32_t)((uint32_t)esi + 4u);
+            l_c4.f_0 = 0x80808080u;
+            l_c8.f_0 = (uintptr_t)(&l_80);
+            l_cc.f_0 = (uint32_t)((uint32_t)esi + 4u);
             l_d0.f_0 = edi;
             *out_eax = (uint32_t)esi + 4u;
             {
                 l_c0.f_0 = (uintptr_t)(&l_80);
                 l_bc.f_0 = (uintptr_t)(&g_1036f890);
                 l_b8.f_0 = l_b8.f_0;
-                l_b4 = l_b4;
+                l_b4.f_0 = l_b4.f_0;
                 l_b0.f_0 = l_b0.f_0;
                 pnx_callee_eax = (uint32_t)(*out_eax);
                 t52 = ((XI_AT(-212) draw_string(edi, (uint32_t)esi + 4u, (uintptr_t)(&l_80), 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
             }
             if (!((arg1->f_130 >> 8u) & 1u))
             {
-                loc_a8 = l_a8;
+                loc_a8 = l_a8.f_0;
                 loc_ac = l_ac.f_0;
                 loc_b0 = l_b0.f_0;
-                loc_b4 = l_b4;
+                loc_b4 = l_b4.f_0;
             }
             else
             {
                 eax = t52;
             E_1021f91d:;
-                if ((*((struct o_n18586 **)l_a0))->f_5a0 == 0u)
+                if ((*((struct o_n22537 **)l_a0))->f_5a0 == 0u)
                 {
-                    loc_a8 = l_a8;
+                    loc_a8 = l_a8.f_0;
                     loc_ac = l_ac.f_0;
                     loc_b0 = l_b0.f_0;
-                    loc_b4 = l_b4;
+                    loc_b4 = l_b4.f_0;
                 }
                 else
                 {
-                    ecx = (*((struct o_n18586 **)l_a0))->f_5a0;
+                    ecx = (*((struct o_n22537 **)l_a0))->f_5a0;
                     edx = l_a0;
                 E_1021f92d:;
                     l_b8.f_0 = 0u;
                     l_bc.f_0 = 0u;
                     l_c0.f_0 = 0x80808080u;
-                    l_c4 = esi;
-                    l_c8 = eax;
+                    l_c4.f_0 = esi;
+                    l_c8.f_0 = eax;
                     {
                         pnx_callee_eax = (*out_eax);
                         (XI_AT(-204) YmMenuShape_Draw(0u, ecx, 0u, eax, esi, 0x80808080u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                     }
-                    loc_a8 = l_a8;
+                    loc_a8 = l_a8.f_0;
                     loc_ac = l_ac.f_0;
                     loc_b0 = l_b0.f_0;
-                    loc_b4 = l_b4;
+                    loc_b4 = l_b4.f_0;
                 }
             }
         }
@@ -2030,32 +2008,30 @@ E_1021f93d:;
     return;
 L_1021f517:;
 E_1021f517:;
-    l_a4 = 2u;
+    l_a4.f_0 = 2u;
     loc_a4 = 2u;
     goto L_1021f539;
 L_1021f521:;
 E_1021f521:;
-    l_a4 = 1u;
+    l_a4.f_0 = 1u;
     loc_a4 = 1u;
     goto L_1021f539;
 L_1021f52b:;
 E_1021f52b:;
-    l_94 = (uint32_t)((uint32_t)ebp + 5u);
-    l_a4 = (uint32_t)((uint32_t)edi + 5u);
+    l_94.f_0 = (uint32_t)((uint32_t)ebp + 5u);
+    l_a4.f_0 = (uint32_t)((uint32_t)edi + 5u);
     loc_94 = (uint32_t)ebp + 5u;
     loc_a4 = (uint32_t)edi + 5u;
     goto L_1021f539;
 L_1021f84b:;
 E_1021f84b:;
-    edx = l_94;
+    edx = l_94.f_0;
     loc_98 = l_98;
-    loc_94 = l_94;
+    loc_94 = l_94.f_0;
     goto L_1021f84f;
     return;
 }
 
-#undef StringPageDestroyAll
-#undef MenuPanels_GetWindowRect
 #undef fn_10312031
 #undef l_80
 #undef l_84

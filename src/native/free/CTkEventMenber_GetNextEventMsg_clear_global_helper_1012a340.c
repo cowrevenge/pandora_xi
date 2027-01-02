@@ -2,9 +2,11 @@
 #define XI_TYPED
 #include "CTkEventMenber_GetNextEventMsg_clear_global_helper_1012a340.h"
 
-uint32_t CTkEventMenber_GetNextEventMsg_clear_global_helper(void)
+void CTkEventMenber_GetNextEventMsg_clear_global_helper(uintptr_t in_eax)
 {
-    uint32_t in_eax = 0u;
-    g_10578164 = (uint16_t)0u;
-    return in_eax;
+    g_10578164 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkEventMenber_GetNextEventMsg_clear_global_helper(a0) CTkEventMenber_GetNextEventMsg_clear_global_helper((uintptr_t)(uintptr_t)(a0))

@@ -1,29 +1,18 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b5b10 */
 #define XI_TYPED
 #include "FsTextInput_FsTextInput_returnToSoftKey_101b5b10.h"
+#include "FsCSKLogic_openCSK_10190980.h"
 #include "FsSkb_openSoftKeyboard_101aeb30.h"
 
-/* not converted yet: FsCSKLogic_openCSK */
-#ifdef XI_JUDGE32
-#include "FsCSKLogic_openCSK_10190980.h"
-#ifdef XI_STACK
-#define FsCSKLogic_openCSK(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (FsCSKLogic_openCSK)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define FsCSKLogic_openCSK(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (FsCSKLogic_openCSK)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void FsCSKLogic_openCSK(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define FsCSKLogic_openCSK(sp, ...) (FsCSKLogic_openCSK)(__VA_ARGS__)
-#endif
 uintptr_t FsTextInput_FsTextInput_returnToSoftKey(uint32_t pnx_entry, struct o_101b5b10_1 *self, uintptr_t in_edx, uintptr_t in_esi, struct o_101b5b10_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -35,7 +24,7 @@ uintptr_t FsTextInput_FsTextInput_returnToSoftKey(uint32_t pnx_entry, struct o_1
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t loc_8;
-    struct o_10026c70_v26 *t1;
+    struct o_100224d0_v1167 *t1;
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
@@ -49,25 +38,25 @@ uintptr_t FsTextInput_FsTextInput_returnToSoftKey(uint32_t pnx_entry, struct o_1
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b5b23;
         case 2:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b5b2c;
         case 3:
             eax = (uint32_t)(*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            loc_8 = l_8;
-            in_esi = l_4;
-            *out_esi = l_4;
+            loc_8 = l_8.f_0;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_101b5b40;
         default:
             break;
@@ -96,7 +85,7 @@ E_101b5b23:;
 E_101b5b2c:;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = (FsCSKLogic_openCSK(-12, (uintptr_t)g_1066269c, loc_8, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t5 = ((XI_AT(-12) FsCSKLogic_openCSK((struct o_10190980_0 *)g_1066269c, loc_8, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t6 = (*out_edx);
     self->f_f100 = (uint8_t)1u;
     *out_esi = in_esi;
@@ -114,7 +103,6 @@ E_101b5b40:;
     return t7;
 }
 
-#undef FsCSKLogic_openCSK
 #undef l_4
 #undef l_8
 

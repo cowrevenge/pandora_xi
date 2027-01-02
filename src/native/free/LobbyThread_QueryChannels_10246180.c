@@ -11,11 +11,11 @@ uint32_t LobbyThread_QueryChannels(uint32_t arg1, uintptr_t arg2, uint32_t arg3,
     if (arg1 > 5u)
     {
         eax = 0xffffffffu;
-        edx = g_106690c8;
+        edx = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
         goto L_102462ee;
     }
-    ecx = g_106690c8;
-    edx = g_106690c8;
+    ecx = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
+    edx = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
     switch (arg1)
     {
         case 0:

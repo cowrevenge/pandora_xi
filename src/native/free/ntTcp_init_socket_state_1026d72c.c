@@ -18,7 +18,7 @@ void ntTcp_init_socket_state(struct o_1026d72c_0 *param_1, uintptr_t in_esi, uin
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = (uintptr_t)param_1;
     param_1->f_30 = 0xffffffff;
-    ((XI_AT(-12) perror_fragment_wrapper_k(0u, ((void *)(*out_ecx)), (struct o_1026d654_2 *)(&param_1->p_20), (uintptr_t)(&param_1->p_20), (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
+    ((XI_AT(-12) perror_fragment_wrapper_k(0u, ((void *)(*out_ecx)), (struct o_1026d32b_v300 *)(&param_1->f_20), (uintptr_t)(&param_1->f_20), (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
     (perror_fragment(0u), 0u);
     return;
 }

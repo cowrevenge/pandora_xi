@@ -20,7 +20,7 @@ uintptr_t MogLayout1Menu_set_target_furniture(uintptr_t self, uintptr_t in_edx, 
     uint32_t reg_ebx = 0u;
     uintptr_t reg_ecx = self;
     uintptr_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uint32_t t1;
     uint32_t t2;
     uintptr_t t3;

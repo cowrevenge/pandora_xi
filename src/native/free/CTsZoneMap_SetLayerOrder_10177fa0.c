@@ -6,20 +6,20 @@ void CTsZoneMap_SetLayerOrder(struct o_10177fa0_0 *param_1, uintptr_t *out_eax, 
 {
     *out_eax = 0u;
     *out_edx = 4u;
-    param_1->f_394ac = 0;
-    param_1->f_394a8 = 0;
-    param_1->f_394b0 = 1;
-    param_1->f_394b4 = 2;
-    param_1->f_394b8 = 3;
-    param_1->f_394bc = 4;
-    if (param_1->f_394a4 != 0)
+    param_1->a_39480[11] = 0;
+    param_1->a_39480[10] = 0;
+    param_1->a_39480[12] = 1;
+    param_1->a_39480[13] = 2;
+    param_1->a_39480[14] = 3;
+    param_1->a_39480[15] = 4;
+    if (param_1->a_39480[9] != 0)
     {
-        param_1->f_394a8 = 0;
-        param_1->f_394ac = 1;
-        param_1->f_394b0 = 2;
-        param_1->f_394b4 = 3;
-        param_1->f_394b8 = 4;
-        param_1->f_394bc = 5;
+        param_1->a_39480[10] = 0;
+        param_1->a_39480[11] = 1;
+        param_1->a_39480[12] = 2;
+        param_1->a_39480[13] = 3;
+        param_1->a_39480[14] = 4;
+        param_1->a_39480[15] = 5;
     }
     return;
 }

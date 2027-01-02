@@ -22,7 +22,7 @@ void CTkMenuResource_get_entry(struct o_101c8020_0 *param_1, uintptr_t param_2, 
     iVar1 = (XI_AT(-16) CTkMenuResource_find_entry((struct o_101c7e70_0 *)((struct o_101c8020_8 *)(*out_ecx)), param_2, out_eax));
     if (iVar1 == 0)
     {
-        *out_eax = (XI_AT(-16) CTkMenuResource_request_file(0u, (uintptr_t)((struct o_101c8020_8 *)(*out_ecx)), param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        *out_eax = (XI_AT(-16) CTkMenuResource_request_file(0u, (struct o_101c7ed0_1 *)((struct o_101c8020_8 *)(*out_ecx)), param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, (struct o_101c7ed0_1 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     return;
 }

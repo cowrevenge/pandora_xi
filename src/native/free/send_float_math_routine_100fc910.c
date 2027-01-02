@@ -11,7 +11,7 @@ void send_float_math_routine(uintptr_t *out_eax)
     double d5;
     uintptr_t t1;
     uintptr_t t6;
-    t1 = ((struct o_100f9ca0_v1 *)g_104dfd94)->f_0;
+    t1 = ((struct o_100f9940_v16 *)g_104dfd94)->f_0;
     g_104dfd98 = t1;
     d2 = (double)((struct o_100f9a30_v130 *)t1)->f_3c370;
     ((struct o_100f9a30_v130 *)t1)->f_3c360 = (float)((float)d2);

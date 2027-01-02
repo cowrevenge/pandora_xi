@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSkeletonActor_GetArrowPos_100d06f0.h"
 
-uintptr_t CXiSkeletonActor_GetArrowPos(struct o_100d06f0_0 *self, struct o_100277c0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CXiSkeletonActor_GetArrowPos(struct o_100d06f0_0 *self, struct o_10020ba0_v534 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     double d4;
@@ -29,4 +29,4 @@ uintptr_t CXiSkeletonActor_GetArrowPos(struct o_100d06f0_0 *self, struct o_10027
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_GetArrowPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) CXiSkeletonActor_GetArrowPos((struct o_100d06f0_0 *)(uintptr_t)(a0), (struct o_100277c0_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))
+#define CXiSkeletonActor_GetArrowPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a5) CXiSkeletonActor_GetArrowPos((struct o_100d06f0_0 *)(uintptr_t)(a0), (struct o_10020ba0_v534 *)(uintptr_t)(a1), (a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

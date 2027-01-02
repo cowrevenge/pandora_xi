@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t ErrorReport_NoOpVarargsB(void);
+void ErrorReport_NoOpVarargsB(void);

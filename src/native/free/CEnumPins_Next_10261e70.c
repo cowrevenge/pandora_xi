@@ -15,7 +15,7 @@ uint32_t CEnumPins_Next(struct o_100013c0_t3 *arg4, struct o_10261e70_1 *arg1, u
     uint32_t ebp;
     uintptr_t ecx;
     uintptr_t edx;
-    struct o_10261800_v116 *esi;
+    struct o_1025ebf0_v40 *esi;
     uint32_t loc_4;
     struct o_10261e70_v7 *t1;
     uintptr_t t10;
@@ -27,7 +27,7 @@ uint32_t CEnumPins_Next(struct o_100013c0_t3 *arg4, struct o_10261e70_1 *arg1, u
     uint32_t t5;
     struct o_10261e70_v7 **t6;
     struct o_10261e70_v7 *t7;
-    struct o_10261800_v116 *t8;
+    struct o_1025ebf0_v40 *t8;
     uintptr_t t9;
     if (arg_0xc != 0)
     {
@@ -93,7 +93,7 @@ L_10261eee:;
     *out_eax = eax;
     *out_edx = (uintptr_t)(*t6);
     t7 = *t6;
-    t8 = (struct o_10261800_v116 *)((struct o_10261800_v116 *)(XI_CALL_AT(-20, (uintptr_t)t7->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)eax)));
+    t8 = (struct o_1025ebf0_v40 *)XI_CALL_AT(-20, (uintptr_t)t7->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)eax);
     t9 = (*out_edx);
     if (t8 == 0)
     {

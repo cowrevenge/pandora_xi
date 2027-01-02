@@ -75,7 +75,7 @@ E_103148b4:;
     return eax;
 L_103148b7:;
 E_103148b7:;
-    return ((struct o_1032435e_v185 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x117u;
+    return ((struct o_1031d2b7_v3597 *)g_103d0030)->a_0[(int32_t)((uint32_t)arg1)].f_0_2 & 0x117u;
 }
 
 #undef free_isctype_10315180

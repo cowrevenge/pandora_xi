@@ -16,12 +16,12 @@ uint32_t CTkDelivery_MoveToDelivery(struct o_1012f380_0 *self, struct o_1012f380
         goto L_1012f3fa;
     }
     eax = self->f_8;
-    if (((int32_t)(((uint32_t)((int16_t)((struct o_1012f380_v0 *)eax)->f_4c)) - 1u)) < 0)
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_1012b4b0_t3 *)eax)->f_4c)) - 1u)) < 0)
     {
-        eax = ((uint32_t)((int16_t)((struct o_1012f380_v0 *)eax)->f_4c)) - 1u;
+        eax = ((uint32_t)((int16_t)((struct o_1012b4b0_t3 *)eax)->f_4c)) - 1u;
         goto L_1012f3fa;
     }
-    eax = ((uint32_t)((int16_t)((struct o_1012f380_v0 *)eax)->f_4c)) - 1u;
+    eax = ((uint32_t)((int16_t)((struct o_1012b4b0_t3 *)eax)->f_4c)) - 1u;
     if (((int32_t)eax) >= 8)
     {
         goto L_1012f3fa;
@@ -42,7 +42,7 @@ uint32_t CTkDelivery_MoveToDelivery(struct o_1012f380_0 *self, struct o_1012f380
     {
         goto L_1012f3fa;
     }
-    self->a_14[(int32_t)((uint32_t)eax)].f_0 = (uint8_t)1u;
+    self->a_14[(int32_t)((uint32_t)eax)].f_0_1 = (uint8_t)1u;
     self->a_14[(int32_t)((uint32_t)eax)].f_4 = 0u;
     t1 = arg1->f_0;
     self->a_14[(int32_t)((uint32_t)eax)].f_c = arg2;

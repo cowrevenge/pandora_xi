@@ -23,7 +23,7 @@ void VCalibrate2_es_anmo_inner_step_a(struct o_1017af30_0 *param_1)
             edi = *((uint32_t *)ecx);
             ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
         L_1017af50:;
-            t1 = ((*((uint32_t *)ecx)) * 0x16cu) + param_1->f_28;
+            t1 = ((*((uint32_t *)ecx)) * 0x16cu) + (uint32_t)param_1->f_28;
             *((uint32_t *)ecx) = t1;
             if (edi != 1u)
             {

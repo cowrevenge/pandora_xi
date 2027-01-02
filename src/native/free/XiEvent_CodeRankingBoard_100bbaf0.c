@@ -7,81 +7,18 @@
 #include "XiEvent_CodeRankingBoard_get_global_helper_c_100a3460.h"
 #include "XiEvent_CodeRankingBoard_get_global_helper_d_100a3470.h"
 #include "XiEvent_CodeRankingBoard_get_global_helper_e_100a3480.h"
+#include "XiEvent_CodeRankingBoard_get_global_helper_f_100a34b0.h"
+#include "XiEvent_CodeRankingBoard_inner_step_100a34e0.h"
+#include "XiEvent_CodeRankingBoard_inner_step_a_100a3490.h"
+#include "XiEvent_CodeRankingBoard_inner_step_b_100a3410.h"
+#include "XiEvent_CodeRankingBoard_step_InitRecord_100a3310.h"
+#include "XiEvent_CodeRankingBoard_touch_globals_helper_100a34d0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
-
-/* not converted yet: XiEvent_CodeRankingBoard_step_InitRecord */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_step_InitRecord_100a3310.h"
-#ifdef XI_STACK
-#define XiEvent_CodeRankingBoard_step_InitRecord(sp, a0, a1, a2, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(XiEvent_CodeRankingBoard_step_InitRecord)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define XiEvent_CodeRankingBoard_step_InitRecord(sp, a0, a1, a2, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(XiEvent_CodeRankingBoard_step_InitRecord)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t XiEvent_CodeRankingBoard_step_InitRecord(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiEvent_CodeRankingBoard_step_InitRecord(sp, ...) (XiEvent_CodeRankingBoard_step_InitRecord)(__VA_ARGS__)
-#endif
-/* not converted yet: XiEvent_CodeRankingBoard_inner_step_b */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_inner_step_b_100a3410.h"
-#define XiEvent_CodeRankingBoard_inner_step_b(a0) (XiEvent_CodeRankingBoard_inner_step_b)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void XiEvent_CodeRankingBoard_inner_step_b(uintptr_t *);
-#endif
-/* not converted yet: XiEvent_CodeRankingBoard_inner_step_a */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_inner_step_a_100a3490.h"
-#define XiEvent_CodeRankingBoard_inner_step_a() ((uintptr_t)(uint32_t)(XiEvent_CodeRankingBoard_inner_step_a)())
-#else
-extern uintptr_t XiEvent_CodeRankingBoard_inner_step_a(void);
-#endif
-/* not converted yet: XiEvent_CodeRankingBoard_get_global_helper_f */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_get_global_helper_f_100a34b0.h"
-#define XiEvent_CodeRankingBoard_get_global_helper_f(a0) (XiEvent_CodeRankingBoard_get_global_helper_f)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void XiEvent_CodeRankingBoard_get_global_helper_f(uintptr_t *);
-#endif
-/* not converted yet: XiEvent_CodeRankingBoard_touch_globals_helper */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_touch_globals_helper_100a34d0.h"
-#define XiEvent_CodeRankingBoard_touch_globals_helper(a0) ((uintptr_t)(uint32_t)(XiEvent_CodeRankingBoard_touch_globals_helper)((uint32_t)(uintptr_t)(a0)))
-#else
-extern uintptr_t XiEvent_CodeRankingBoard_touch_globals_helper(uintptr_t);
-#endif
-/* not converted yet: XiEvent_CodeRankingBoard_inner_step */
-#ifdef XI_JUDGE32
-#include "XiEvent_CodeRankingBoard_inner_step_100a34e0.h"
-#define XiEvent_CodeRankingBoard_inner_step() ((uintptr_t)(uint32_t)(XiEvent_CodeRankingBoard_inner_step)())
-#else
-extern uintptr_t XiEvent_CodeRankingBoard_inner_step(void);
-#endif
-/* not converted yet: ranking_board_open_list */
-#ifdef XI_JUDGE32
-#include "ranking_board_open_list_1020a2a0.h"
-#ifdef XI_STACK
-#define ranking_board_open_list(sp, a0, a1, a2, a3, a4, a5, a6, a8) (ranking_board_open_list)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8))
-#else
-#define ranking_board_open_list(sp, a0, a1, a2, a3, a4, a5, a6, a8) (ranking_board_open_list)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void ranking_board_open_list(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define ranking_board_open_list(sp, ...) (ranking_board_open_list)(__VA_ARGS__)
-#endif
-/* not converted yet: ranking_board_close_list */
-#ifdef XI_JUDGE32
 #include "ranking_board_close_list_1020a330.h"
-#ifdef XI_STACK
-#define ranking_board_close_list(sp, a0, a1, a2, a4, a5) (ranking_board_close_list)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define ranking_board_close_list(sp, a0, a1, a2, a4, a5) (ranking_board_close_list)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void ranking_board_close_list(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define ranking_board_close_list(sp, ...) (ranking_board_close_list)(__VA_ARGS__)
-#endif
-void XiEvent_CodeRankingBoard(struct o_100bbaf0_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+#include "ranking_board_open_list_1020a2a0.h"
+
+void XiEvent_CodeRankingBoard(struct o_100b8b80_1 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -232,14 +169,14 @@ L_100bbb1e:;
     loc_c = t84;
     loc_10 = 1u;
 L_100bbccb:;
-    ((uint32_t)XiEvent_CodeRankingBoard_step_InitRecord(-20, loc_10, eax, (*out_edx), loc_c, &pnx_callee_eax, out_ecx, out_edx));
+    (XI_AT(-20) XiEvent_CodeRankingBoard_step_InitRecord(loc_10, eax, (*out_edx), loc_c, &pnx_callee_eax, out_ecx, out_edx));
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 4u));
     self->f_25a = (uint8_t)1u;
     return;
 L_100bbb2f:;
     *out_ecx = (uint32_t)ecx;
     *out_edx = edx;
-    t56 = ((uint32_t)XiEvent_CodeRankingBoard_touch_globals_helper((uint32_t)eax));
+    t56 = XiEvent_CodeRankingBoard_touch_globals_helper((uint32_t)eax);
     t57 = (uint32_t)(*out_ecx);
     t58 = (*out_edx);
     if (((uint8_t)t56) == 0u)
@@ -336,9 +273,9 @@ L_100bbbba:;
     {
         eax = (uintptr_t)g_10664444;
         *out_edx = edx;
-        t54 = ((uint32_t)XiEvent_CodeRankingBoard_inner_step_a());
+        t54 = XiEvent_CodeRankingBoard_inner_step_a();
         t55 = (*out_edx);
-        ranking_board_open_list(-16, (uintptr_t)g_10664444, t54, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, out_edx);
+        (XI_AT(-16) ranking_board_open_list((struct o_1020a2a0_0 *)g_10664444, t54, reg_ebx, reg_edi, (*out_edx), reg_esi, 0u, out_edx));
     }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 2u));
     self->f_25a = (uint8_t)1u;
@@ -377,7 +314,7 @@ L_100bbbf7:;
     goto L_100bbccb;
 L_100bbc08:;
     *out_edx = edx;
-    t10 = ((uint32_t)XiEvent_CodeRankingBoard_inner_step());
+    t10 = XiEvent_CodeRankingBoard_inner_step();
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (((uint8_t)t10) == 0u)
@@ -533,7 +470,7 @@ L_100bbce5:;
     if (g_10664444 != 0)
     {
         ecx = (uintptr_t)g_10664444;
-        ranking_board_close_list(-12, (uintptr_t)((struct o_100bbaf0_v307 *)ecx), edx, reg_esi, out_edx, &pnx_callee_esi);
+        (XI_AT(-12) ranking_board_close_list((struct o_101dc5a0_0 *)((struct o_100bbaf0_v307 *)ecx), edx, reg_esi, out_edx, &pnx_callee_esi));
     }
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 2u));
     self->f_25a = (uint8_t)1u;
@@ -569,14 +506,5 @@ L_100bbd41:;
     return;
 }
 
-#undef XiEvent_CodeRankingBoard_step_InitRecord
-#undef XiEvent_CodeRankingBoard_inner_step_b
-#undef XiEvent_CodeRankingBoard_inner_step_a
-#undef XiEvent_CodeRankingBoard_get_global_helper_f
-#undef XiEvent_CodeRankingBoard_touch_globals_helper
-#undef XiEvent_CodeRankingBoard_inner_step
-#undef ranking_board_open_list
-#undef ranking_board_close_list
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeRankingBoard(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiEvent_CodeRankingBoard((struct o_100bbaf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define XiEvent_CodeRankingBoard(a0, a1, a2, a3, a4, a5) (XI_SP(a2) XiEvent_CodeRankingBoard((struct o_100b8b80_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -9,7 +9,7 @@ void KaMenuEvitem_lock_list(struct o_1022a7b0_0 *param_1, uintptr_t in_esi, uint
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (*out_ecx);
-    *out_eax = ((XI_AT(-8) KaListBox_DisableDrawButton((struct o_10154b10_0 *)param_1)), 0u);
+    *out_eax = ((XI_AT(-8) KaListBox_DisableDrawButton((struct o_102041d0_v600 *)param_1)), 0u);
     *out_eax = (KaListBox_DisableDrawScroll((struct o_10221c50_0 *)in_esi, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
     param_1->f_90 = 3;
     return;

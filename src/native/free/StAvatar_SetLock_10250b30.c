@@ -1,36 +1,29 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10250b30 */
 #define XI_TYPED
 #include "StAvatar_SetLock_10250b30.h"
-
-/* not converted yet: Mdl_SetSlotLock */
-#ifdef XI_JUDGE32
 #include "Mdl_SetSlotLock_102701d0.h"
-#ifdef XI_STACK
-#define Mdl_SetSlotLock(sp, a0, a1, a2, a3, a4) (Mdl_SetSlotLock)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)))
-#else
-#define Mdl_SetSlotLock(sp, a0, a1, a2, a3, a4) (Mdl_SetSlotLock)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
-#endif
-#else
-extern void Mdl_SetSlotLock(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define Mdl_SetSlotLock(sp, ...) (Mdl_SetSlotLock)(__VA_ARGS__)
-#endif
+
 uint32_t StAvatar_SetLock(struct o_10250b30_0 *arg1, uintptr_t arg2, uint32_t arg3)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_n19026 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_n19026 l_c;
+    struct o_100013c0_t3 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t eax;
     uintptr_t ecx;
@@ -40,11 +33,11 @@ uint32_t StAvatar_SetLock(struct o_10250b30_0 *arg1, uintptr_t arg2, uint32_t ar
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    uintptr_t t6;
+    uint32_t t6;
     uintptr_t t7;
     l_c.f_0 = 0u;
-    ((struct o_100013c0_t3 *)&l_c.p_4)->f_0 = 0u;
-    ((struct o_10002780_0 *)&l_c.f_8)->f_0 = 0u;
+    l_8.f_0 = 0u;
+    l_4.f_0 = 0u;
     if (arg3 != 0xffffffffu)
     {
         goto L_10250b6f;
@@ -76,15 +69,15 @@ L_10250b91:;
     ecx = arg1->a_28[43].a_0[0].f_0;
     l_10.f_0 = 1u;
     l_14.f_0 = 0x3f91361eu;
-    ((struct o_100013c0_t3 *)&l_c.p_4)->f_0 = 0x41200000u;
+    l_8.f_0 = 0x41200000u;
     t6 = *(uint32_t *)&((struct o_103890f4 *)&g_103890e8.p_c)->a_0[(int32_t)((uint32_t)arg1->f_24)].f_0;
     l_c.f_0 = t6;
     l_18.f_0 = (uintptr_t)(&l_c);
     l_1c.f_0 = 2u;
     l_20.f_0 = ecx;
     t7 = *(uint32_t *)&((struct o_103890f8 *)&g_103890e8.a_10[0])->a_0[(int32_t)((uint32_t)arg1->f_24)].f_0;
-    ((struct o_10002780_0 *)&l_c.f_8)->f_0 = t7;
-    Mdl_SetSlotLock(-36, 0x3f91361eu, 1u, ecx, 2u, (uintptr_t)(&l_c));
+    l_4.f_0 = t7;
+    Mdl_SetSlotLock(0x3f91361eu, 1u, ecx, 2u, (uintptr_t)(&l_c));
     return 0u;
 L_10250b6f:;
     if (arg3 == 0u)
@@ -113,20 +106,21 @@ L_10250be4:;
         l_1c.f_0 = 2u;
         l_20.f_0 = eax;
         l_c.f_0 = 0u;
-        ((struct o_100013c0_t3 *)&l_c.p_4)->f_0 = 0u;
-        ((struct o_10002780_0 *)&l_c.f_8)->f_0 = 0u;
-        Mdl_SetSlotLock(-36, 0u, 0u, eax, 2u, (uintptr_t)(&l_c));
+        l_8.f_0 = 0u;
+        l_4.f_0 = 0u;
+        Mdl_SetSlotLock(0u, 0u, eax, 2u, (uintptr_t)(&l_c));
     }
 L_10250c1a:;
     return 0u;
 }
 
-#undef Mdl_SetSlotLock
 #undef l_10
 #undef l_14
 #undef l_18
 #undef l_1c
 #undef l_20
+#undef l_4
+#undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CTkEventMenber_GetNextEventMsg_clear_global_helper(void);
+void CTkEventMenber_GetNextEventMsg_clear_global_helper(uintptr_t in_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define CTkEventMenber_GetNextEventMsg_clear_global_helper(a0) CTkEventMenber_GetNextEventMsg_clear_global_helper((uintptr_t)(uintptr_t)(a0))
+#endif

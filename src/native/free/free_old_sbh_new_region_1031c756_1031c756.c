@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031c756 */
 #define XI_TYPED
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
-
-/* not converted yet: fn_10316dd0 */
-#ifdef XI_JUDGE32
 #include "fn_10316dd0_10316dd0.h"
-#define fn_10316dd0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(fn_10316dd0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t fn_10316dd0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uintptr_t free_old_sbh_new_region_1031c756(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_edi, struct o_1031c756_10 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -394,7 +388,7 @@ E_1031c787:;
     *out_ecx = ecx;
     *out_edx = edx;
     t4 = g_10329228;
-    t5 = (struct o_1031c756_9 *)((struct o_1031c756_9 *)(XI_CALL_AT(-16, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0x400000u, (uintptr_t)0x2000u, (uintptr_t)4u)));
+    t5 = (struct o_1031c756_9 *)XI_CALL_AT(-16, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0x400000u, (uintptr_t)0x2000u, (uintptr_t)4u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0)
@@ -427,7 +421,7 @@ E_1031c7bf:;
     {
     E_1031c7e6:;
         ((struct o_1031c756_v148 *)esi)->f_0 = (uintptr_t)(&g_103d09b8);
-        ((struct o_1031c756_v148 *)esi)->f_4 = (struct o_n18958 *)(*((struct o_1031c8f0_v147 **)&g_103d09b8.f_4));
+        ((struct o_1031c756_v148 *)esi)->f_4 = (struct o_n22907 *)(*((struct o_1031c8f0_v147 **)&g_103d09b8.f_4));
         *((struct o_1031c8f0_v147 **)&g_103d09b8.f_4) = (struct o_1031c8f0_v147 *)((struct o_1031c756_v148 *)esi);
         ((struct o_1031c756_v148 *)esi)->f_4->f_0 = (uintptr_t)((struct o_1031c756_v148 *)esi);
     }
@@ -437,7 +431,7 @@ E_1031c7bf:;
         if (g_103d09b8.f_0 == 0)
         {
         E_1031c7d1:;
-            g_103d09b8.f_0 = (struct o_n18957 *)(&g_103d09b8);
+            g_103d09b8.f_0 = (struct o_n22906 *)(&g_103d09b8);
         }
     E_1031c7d6:;
         if ((*((struct o_1031c8f0_v147 **)&g_103d09b8.f_4)) == 0)
@@ -488,7 +482,7 @@ E_1031c76a:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (struct o_1031c756_10 *)((struct o_1031c756_10 *)(XI_CALL_AT(-16, (uintptr_t)g_1032928c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)0x2020u)));
+    t1 = (struct o_1031c756_10 *)XI_CALL_AT(-16, (uintptr_t)g_1032928c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_109f8404, (uintptr_t)0u, (uintptr_t)0x2020u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -540,7 +534,6 @@ E_1031c893:;
     return 0u;
 }
 
-#undef fn_10316dd0
 #undef l_10
 #undef l_4
 #undef l_8

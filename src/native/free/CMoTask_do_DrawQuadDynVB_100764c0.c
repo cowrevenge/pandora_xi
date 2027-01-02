@@ -7,17 +7,17 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10034c70_t32 *)(uintptr_t)(xi_my + (-32)))
-#define l_10 (*(struct o_10034c70_t32 *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_10111f10_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_10 (*(struct o_10111f10_t3 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10034c70_t32 l_20;
-    struct o_10034c70_t32 l_10;
+    struct o_10111f10_t3 l_20;
+    struct o_10111f10_t3 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebx = 0u;
@@ -29,11 +29,11 @@ uintptr_t CMoTask_do_DrawQuadDynVB(struct o_10025860_0 **self, uint32_t arg4, ui
     uintptr_t t1;
     uintptr_t t2;
     l_10.f_0 = arg1;
-    ((struct o_100013c0_t3 *)&l_10.p_4)->f_0 = arg2;
+    ((struct o_100013c0_t3 *)&l_10.f_4)->f_0 = arg2;
     ((struct o_100013c0_t3 *)&l_10.p_8)->f_0 = arg3;
     ((struct o_100013c0_t3 *)&l_10.p_c)->f_0 = arg4;
     l_20.f_0 = arg1;
-    ((struct o_100013c0_t3 *)&l_20.p_4)->f_0 = arg2;
+    ((struct o_100013c0_t3 *)&l_20.f_4)->f_0 = arg2;
     ((struct o_100013c0_t3 *)&l_20.p_8)->f_0 = arg3;
     ((struct o_100013c0_t3 *)&l_20.p_c)->f_0 = arg4;
     l_24.f_0 = arg9;

@@ -3,19 +3,8 @@
 #include "YkWndPartyLeader1_fn_10205660_10205660.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "FsTextInput_fn_10202d10_10202d10.h"
-
-/* not converted yet: TargetMenu_SetText */
-#ifdef XI_JUDGE32
 #include "TargetMenu_SetText_10150ce0.h"
-#ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
-#endif
+
 uint32_t YkWndPartyLeader1_fn_10205660(struct o_10205660_0 *self, uint32_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -103,13 +92,11 @@ uint32_t YkWndPartyLeader1_fn_10205660(struct o_10205660_0 *self, uint32_t in_ea
     }
     *out_eax = eax;
     *out_edx = edx;
-    t11 = ((uint32_t)TargetMenu_SetText(-12, g_1057847c, 0u, 2u, (*out_eax), (*out_edx), reg_esi, out_edx));
+    t11 = (uint32_t)(XI_AT(-12) TargetMenu_SetText((struct o_10150cd0_0 *)g_1057847c, 0u, 2u, (*out_eax), (*out_edx), reg_esi, out_edx));
     t12 = (*out_edx);
     *out_edx = t12;
     return t11;
 }
-
-#undef TargetMenu_SetText
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndPartyLeader1_fn_10205660(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) YkWndPartyLeader1_fn_10205660((struct o_10205660_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

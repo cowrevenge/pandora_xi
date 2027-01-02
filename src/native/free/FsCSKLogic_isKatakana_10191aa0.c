@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCSKLogic_isKatakana_10191aa0.h"
 
-uint32_t FsCSKLogic_isKatakana(struct o_10028ba0_t3 *self, uint32_t eax, uintptr_t ecx)
+uint32_t FsCSKLogic_isKatakana(struct o_10191aa0_0 *self, uint32_t eax, uintptr_t ecx)
 {
     uint32_t val = self->f_c;
     return (val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
@@ -10,4 +10,4 @@ uint32_t FsCSKLogic_isKatakana(struct o_10028ba0_t3 *self, uint32_t eax, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCSKLogic_isKatakana(a0, a1, a2) FsCSKLogic_isKatakana((struct o_10028ba0_t3 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))
+#define FsCSKLogic_isKatakana(a0, a1, a2) FsCSKLogic_isKatakana((struct o_10191aa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))

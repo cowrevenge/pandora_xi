@@ -9,7 +9,7 @@
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
 
-void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, struct o_1003b4e0_4 *machine_edi, struct o_100afee0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiEvent_CodeChocoboRace(uint32_t pnx_entry, struct o_100afee0_0 *self, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t machine_ebx, struct o_100ab9a0_v6 *machine_edi, struct o_100afee0_0 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -701,7 +701,7 @@ E_100bbdb8:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t26 = (XiEvent_CodeChocoboRace_inner_step_c(0, &pnx_callee_eax), ((struct o_100bbd80_v181 *)pnx_callee_eax));
+        t26 = (XiEvent_CodeChocoboRace_inner_step_c(0u, &pnx_callee_eax), ((struct o_100bbd80_v181 *)pnx_callee_eax));
     }
     t27 = (*out_edx);
     if (t26 == 0)
@@ -736,7 +736,7 @@ E_100bbde0:;
     if (ecx == 1u)
     {
     E_100bbdf6:;
-        ebx = ((struct o_1003b210_v286 *)edi)->f_4;
+        ebx = ((struct o_10038a80_1 *)edi)->f_4;
     }
     else
     {
@@ -744,7 +744,8 @@ E_100bbde0:;
     E_100bbde3:;
         *out_eax = eax;
         *out_edx = edx;
-        t30 = (uint32_t)ErrorReport_NoOpVarargsA();
+        ErrorReport_NoOpVarargsA();
+        t30 = 0u;
         t31 = (*out_edx);
         eax = t30;
         edx = t31;
@@ -770,7 +771,7 @@ E_100bbdfe:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t17 = (XiEvent_CodeChocoboRace_inner_step_b(0, &pnx_callee_eax), pnx_callee_eax);
+        t17 = (XiEvent_CodeChocoboRace_inner_step_b(0u, &pnx_callee_eax), pnx_callee_eax);
     }
     t18 = (*out_edx);
     if (t17 == 0)
@@ -838,7 +839,8 @@ L_100bbea2:;
 E_100bbea2:;
     *out_eax = eax;
     *out_edx = edx;
-    t24 = (uint32_t)ErrorReport_NoOpVarargsA();
+    ErrorReport_NoOpVarargsA();
+    t24 = 0u;
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
@@ -861,7 +863,7 @@ E_100bbe44:;
     goto L_100bbeaa;
 L_100bbe49:;
 E_100bbe49:;
-    ebx = ((struct o_1003b210_v286 *)edi)->f_4;
+    ebx = ((struct o_10038a80_1 *)edi)->f_4;
     goto L_100bbeaa;
 L_100bbe4e:;
 E_100bbe4e:;
@@ -876,7 +878,7 @@ E_100bbe5a:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t10 = (XiEvent_CodeChocoboRace_inner_step_a(0, &pnx_callee_eax), pnx_callee_eax);
+        t10 = (XiEvent_CodeChocoboRace_inner_step_a(0u, &pnx_callee_eax), pnx_callee_eax);
     }
     t11 = (*out_edx);
     if (t10 == 0)
@@ -951,7 +953,7 @@ E_100bbec0:;
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t3 = (XiEvent_CodeChocoboRace_inner_step(0, &pnx_callee_eax), ((struct o_10002760_0 *)pnx_callee_eax));
+        t3 = (XiEvent_CodeChocoboRace_inner_step(0u, &pnx_callee_eax), ((struct o_10002760_0 *)pnx_callee_eax));
     }
     t4 = (*out_edx);
     if (t3 == 0)
@@ -986,7 +988,8 @@ E_100bbed1:;
 E_100bbede:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = (uint32_t)ErrorReport_NoOpVarargsA();
+    ErrorReport_NoOpVarargsA();
+    t8 = 0u;
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -1004,4 +1007,4 @@ E_100bbeee:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeChocoboRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) XiEvent_CodeChocoboRace(((a0) == 0x100bbda9u ? 1u : (a0) == 0x100bbdb8u ? 2u : (a0) == 0x100bbdcdu ? 3u : (a0) == 0x100bbde0u ? 4u : (a0) == 0x100bbde3u ? 5u : (a0) == 0x100bbdf6u ? 6u : (a0) == 0x100bbdfeu ? 7u : (a0) == 0x100bbe13u ? 8u : (a0) == 0x100bbe21u ? 9u : (a0) == 0x100bbe36u ? 10u : (a0) == 0x100bbe39u ? 11u : (a0) == 0x100bbe3cu ? 12u : (a0) == 0x100bbe44u ? 13u : (a0) == 0x100bbe49u ? 14u : (a0) == 0x100bbe4eu ? 15u : (a0) == 0x100bbe52u ? 16u : (a0) == 0x100bbe5au ? 17u : (a0) == 0x100bbe6bu ? 18u : (a0) == 0x100bbe79u ? 19u : (a0) == 0x100bbe8eu ? 20u : (a0) == 0x100bbe91u ? 21u : (a0) == 0x100bbe94u ? 22u : (a0) == 0x100bbe9cu ? 23u : (a0) == 0x100bbea2u ? 24u : (a0) == 0x100bbeaau ? 25u : (a0) == 0x100bbec0u ? 26u : (a0) == 0x100bbed1u ? 27u : (a0) == 0x100bbedeu ? 28u : (a0) == 0x100bbeeeu ? 29u : (a0) == 0x100bbef0u ? 30u : (a0) == 0x100bbf02u ? 31u : 0u), (struct o_100afee0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_1003b4e0_4 *)(uintptr_t)(a6), (struct o_100afee0_0 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define XiEvent_CodeChocoboRace(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a8) XiEvent_CodeChocoboRace(((a0) == 0x100bbda9u ? 1u : (a0) == 0x100bbdb8u ? 2u : (a0) == 0x100bbdcdu ? 3u : (a0) == 0x100bbde0u ? 4u : (a0) == 0x100bbde3u ? 5u : (a0) == 0x100bbdf6u ? 6u : (a0) == 0x100bbdfeu ? 7u : (a0) == 0x100bbe13u ? 8u : (a0) == 0x100bbe21u ? 9u : (a0) == 0x100bbe36u ? 10u : (a0) == 0x100bbe39u ? 11u : (a0) == 0x100bbe3cu ? 12u : (a0) == 0x100bbe44u ? 13u : (a0) == 0x100bbe49u ? 14u : (a0) == 0x100bbe4eu ? 15u : (a0) == 0x100bbe52u ? 16u : (a0) == 0x100bbe5au ? 17u : (a0) == 0x100bbe6bu ? 18u : (a0) == 0x100bbe79u ? 19u : (a0) == 0x100bbe8eu ? 20u : (a0) == 0x100bbe91u ? 21u : (a0) == 0x100bbe94u ? 22u : (a0) == 0x100bbe9cu ? 23u : (a0) == 0x100bbea2u ? 24u : (a0) == 0x100bbeaau ? 25u : (a0) == 0x100bbec0u ? 26u : (a0) == 0x100bbed1u ? 27u : (a0) == 0x100bbedeu ? 28u : (a0) == 0x100bbeeeu ? 29u : (a0) == 0x100bbef0u ? 30u : (a0) == 0x100bbf02u ? 31u : 0u), (struct o_100afee0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_100ab9a0_v6 *)(uintptr_t)(a6), (struct o_100afee0_0 *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

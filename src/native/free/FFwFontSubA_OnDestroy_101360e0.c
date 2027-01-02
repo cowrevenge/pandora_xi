@@ -1,61 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101360e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101360e0 */
+#define XI_TYPED
 #include "FFwFontSubA_OnDestroy_101360e0.h"
 #include "CTkItemInfo_CTkItemInfo_do_reset_state_1013e200.h"
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-uint32_t FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t FFwFontSubA_OnDestroy(uintptr_t self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = self;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) == 0u)
+    uintptr_t t7;
+    if (((struct o_101360e0_0 *)self)->a_0[0].f_8 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
+        eax = ((struct o_101360e0_0 *)self)->a_0[0].f_8;
         edx = in_edx;
         goto L_1013611e;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-    t1 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax + 0x4cu));
+    eax = ((struct o_101360e0_0 *)self)->a_0[0].f_8;
+    t1 = ((uint32_t)eax & 0xffff0000u) | ((struct o_101360e0_v1 *)eax)->f_4c;
     *out_edx = in_edx;
     t2 = equip_slot_index_from_id(t1, out_edx);
     t3 = (*out_edx);
-    if (xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)t2 * 4u + 0x7au)) != 0u)
+    if (((struct o_101360e0_0 *)self)->a_7a[(int32_t)((uint32_t)((int16_t)t2))].f_0 != 0u)
     {
-        eax = (uint32_t)(int16_t)t2;
-        ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
+        eax = (uint32_t)((int16_t)t2);
+        ecx = g_10578204;
         edx = t3;
-        esi = ((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)t2 * 4u + 0x7au));
+        esi = ((uint32_t)self & 0xffff0000u) | ((struct o_101360e0_0 *)self)->a_7a[(int32_t)((uint32_t)((int16_t)t2))].f_0;
         goto L_10136114;
     }
-    eax = (uint32_t)(int16_t)t2;
-    ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
+    eax = (uint32_t)((int16_t)t2);
+    ecx = g_10578204;
     edx = t3;
     *out_edx = edx;
-    t4 = CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_sp0_src - 0x10u), &reg_ecx, out_edx);
+    t4 = (uint32_t)CTkItemInfo_CTkItemInfo_show_for_item(ecx, 0, 0u, eax, (*out_edx), &reg_ecx, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;
-L_10136114: ;
-    *out_eax = eax;
+L_10136114:;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t6 = CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), 0u, esi, 0u, 3u, (*out_eax), (pnx_sp0_src - 0x18u), &pnx_callee_eax, &reg_ecx);
+    t6 = (uint32_t)CTkItemInfo_CTkItemInfo_do_reset_state((struct o_1013e200_0 *)ecx, 0u, esi, 0u, 3u, (*out_eax), &pnx_callee_eax, &reg_ecx);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-L_1013611e: ;
+L_1013611e:;
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFwFontSubA_OnDestroy(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FFwFontSubA_OnDestroy((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

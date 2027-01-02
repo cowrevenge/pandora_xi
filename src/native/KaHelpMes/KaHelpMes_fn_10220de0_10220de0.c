@@ -13,8 +13,8 @@ uint32_t KaHelpMes_fn_10220de0(struct o_10220de0_0 *self, uintptr_t **arg1, stru
     self->f_14 = 0x80808080u;
     self->f_8 = 0xffffffffu;
     self->f_c = 1u;
-    self->f_10 = (uint16_t)0u;
-    self->f_12 = (uint16_t)0u;
+    self->f_10_2 = (uint16_t)0u;
+    self->f_12_2 = (uint16_t)0u;
     if (((int32_t)arg2->f_0) >= 0)
     {
         eax = (uintptr_t)arg2;
@@ -24,11 +24,11 @@ uint32_t KaHelpMes_fn_10220de0(struct o_10220de0_0 *self, uintptr_t **arg1, stru
         {
             edx = (*arg1)[(int32_t)(*((uint32_t *)eax))];
             eax = *((uint32_t *)eax);
-            if (((int16_t)self->f_10) < ((int32_t)(((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_22)) - ((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_20)))))
+            if (((int16_t)self->f_10_2) < ((int32_t)(((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_22)) - ((uint32_t)((int16_t)((struct o_10220de0_v10 *)edx)->f_20)))))
             {
                 eax = (((uint32_t)eax) & 0xffff0000u) | ((struct o_10220de0_v10 *)edx)->f_22;
                 edx = ((uint32_t)edx & 0xffff0000u) | ((struct o_10220de0_v10 *)edx)->f_20;
-                self->f_10 = (uint16_t)((uint16_t)(((uint32_t)eax) - ((uint32_t)edx)));
+                self->f_10_2 = (uint16_t)((uint16_t)(((uint32_t)eax) - ((uint32_t)edx)));
             }
         }
         if (((int32_t)((struct o_10220de0_v18 *)esi)[1].f_0) >= 0)
@@ -38,8 +38,8 @@ uint32_t KaHelpMes_fn_10220de0(struct o_10220de0_0 *self, uintptr_t **arg1, stru
             goto L_10220e19;
         }
     }
-    t1 = self->f_10;
-    self->f_10 = (uint16_t)((uint16_t)((uint32_t)(((int32_t)(((uint32_t)((int16_t)t1)) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)t1))) >> 0x1fu)))) >> 1u)));
+    t1 = self->f_10_2;
+    self->f_10_2 = (uint16_t)((uint16_t)((uint32_t)(((int32_t)(((uint32_t)((int16_t)t1)) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)t1))) >> 0x1fu)))) >> 1u)));
     return (uint32_t)(((int32_t)(((uint32_t)((int16_t)t1)) - ((uint32_t)(((int32_t)((uint32_t)((int16_t)t1))) >> 0x1fu)))) >> 1u);
 }
 

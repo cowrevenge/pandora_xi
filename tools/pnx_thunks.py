@@ -26,7 +26,7 @@ def through(root, callee, stub, lift):
     """The stub text of `callee`, calling it the way the original of this unit does (`lift` is that original)."""
     if not stub or not lift:
         return stub
-    called = set(re.findall(r'COW_IMG\(0x([0-9a-f]{8})u', lift))
+    called = set(x.lower() for x in re.findall(r'(?:COW_IMG\(0x|\bcow_bridge_(?:tail_)?)([0-9a-fA-F]{8})(?:u\b|\b)', lift))
     if callee in called:
         return stub
     hit = [d for d in called if doors(root).get(d) == callee]

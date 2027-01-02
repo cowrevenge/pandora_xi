@@ -13,7 +13,7 @@ void YmAttachments_fn_1003b610(struct o_1003b5e0_0 *self, uintptr_t in_edx, uint
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    struct o_1003b610_v16 *t6;
+    struct o_1003b830_v19 **t6;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
@@ -25,15 +25,15 @@ void YmAttachments_fn_1003b610(struct o_1003b5e0_0 *self, uintptr_t in_edx, uint
         edx = t3;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = (uintptr_t)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
+        t4 = (XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx));
         t5 = (*out_edx);
         if (t4 != 0)
         {
             eax = t4;
             edx = t5;
             *out_eax = eax;
-            t6 = ((struct o_1003b610_v16 *)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx)));
-            XI_CALL_AT(-4, (uintptr_t)t6->f_0->f_3ec, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)self);
+            t6 = ((struct o_1003b830_v19 **)(XI_AT(-8) YmAttachments_YmAttachments_GetTarget((struct o_1003b700_0 *)self, (*out_edx), out_edx)));
+            XI_CALL_AT(-4, (uintptr_t)(*t6)->f_3ec, 0x12u, (uintptr_t)0u, (uintptr_t)t6, (uintptr_t)0u, 1u, (uintptr_t)self);
         }
     }
     return;

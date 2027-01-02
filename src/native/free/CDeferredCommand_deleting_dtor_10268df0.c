@@ -15,24 +15,24 @@ void CDeferredCommand_deleting_dtor(struct o_10268df0_0 *param_1, uint32_t param
     uint32_t in_edx = in0_edx;
     uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t1 = ((XI_AT(-8) CDeferredCommand_dtor(0u, (struct o_10268e10_1 *)param_1, reg_ebx, reg_edi, in_edx, (*out_esi), (struct o_10010020_4 *)in_fs_base, (struct o_10268e10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t1 = ((XI_AT(-8) CDeferredCommand_dtor(0u, (struct o_10268e10_1 *)param_1, reg_ebx, reg_edi, in_edx, (*out_esi), (struct o_10005a40_v6146 *)in_fs_base, (struct o_10268e10_1 *)(*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
     if (param_2 & 1u)
     {
         (XI_AT(-12) operator_delete((uintptr_t)param_1, &pnx_callee_eax, out_ecx));
-        t4 = (uint32_t)(*out_edx);
+        t4 = (*out_edx);
         edx = t4;
     }
     *out_esi = in_esi;

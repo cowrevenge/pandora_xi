@@ -5,7 +5,7 @@
 void FsFriendSetting_ctor(struct o_101962d0_0 *param_1)
 {
     param_1->f_0 = (uintptr_t)c_10336a0c;
-    param_1->f_4 = (uint8_t)0;
+    param_1->f_4_1 = (uint8_t)0;
     return;
 }
 

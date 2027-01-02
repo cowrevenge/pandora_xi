@@ -5,8 +5,8 @@
 uintptr_t call_inet_ntoa(uint32_t pnx_entry, uintptr_t arg1)
 {
     uintptr_t reg_eax = 0u;
-    uintptr_t eax;
-    uintptr_t t1;
+    struct o_100da750_v752 *eax;
+    struct o_100da750_v752 *t1;
     switch (pnx_entry)
     {
         case 1:
@@ -15,10 +15,10 @@ uintptr_t call_inet_ntoa(uint32_t pnx_entry, uintptr_t arg1)
             break;
     }
     reg_eax = arg1;
-    t1 = XI_CALL((uintptr_t)g_1032946c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t1 = (struct o_100da750_v752 *)XI_CALL((uintptr_t)g_1032946c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     eax = t1;
 E_100dc3ab:;
-    return eax;
+    return (uintptr_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

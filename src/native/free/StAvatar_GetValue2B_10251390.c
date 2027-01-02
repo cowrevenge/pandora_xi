@@ -7,18 +7,18 @@ uint32_t StAvatar_GetValue2B(uintptr_t obj, struct o_10251390_1 *out, uintptr_t 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
-    struct o_10010020_4 l_4;
-    struct o_10002760_0 a_8;
-    a_8.f_0 = (uint32_t)arg_0x8;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct x_XiDateTime arg_at_8;
+    arg_at_8.tick_count = (uint32_t)arg_0x8;
 #endif
     struct o_10251390_1 *v_edi;
     uintptr_t v_esi;
@@ -27,7 +27,7 @@ uint32_t StAvatar_GetValue2B(uintptr_t obj, struct o_10251390_1 *out, uintptr_t 
     uint32_t t3;
     uintptr_t t4;
     l_4.f_0 = esi;
-    l_8 = edi;
+    l_8.f_0 = edi;
     t1 = obj;
     t2 = out;
     t2->f_0 = 0u;
@@ -43,20 +43,20 @@ uint32_t StAvatar_GetValue2B(uintptr_t obj, struct o_10251390_1 *out, uintptr_t 
         goto L_102513d3;
     }
     l_c.f_0 = 0u;
-    l_10.f_0 = (uintptr_t)(&a_8);
-    Mdl_GetEntryTable((struct o_10002780_0 *)(&a_8), 0);
-    t4 = *(uintptr_t *)((uintptr_t)(uint32_t)a_8.f_0 + (uintptr_t)((uint32_t)((struct o_10251390_0 *)v_esi)->f_c) * 3u * 64u + 0xACu);
+    l_10.f_0 = (uintptr_t)(&arg_at_8);
+    Mdl_GetEntryTable((struct o_10004ed0_0 *)(&arg_at_8), 0);
+    t4 = out->a_ac[(int32_t)((uint32_t)((struct o_10251390_0 *)v_esi)->f_c)].f_0;
     v_edi->f_0 = t4;
     *out_esi = l_4.f_0;
-    *out_edi = l_8;
+    *out_edi = l_8.f_0;
     return 0u;
 L_102513d3:;
     *out_esi = l_4.f_0;
-    *out_edi = l_8;
+    *out_edi = l_8.f_0;
     return 0xffffffffu;
 }
 
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_4
 #undef l_8

@@ -3,7 +3,7 @@
 #include "XiActor_XiActor_forward_10084560.h"
 #include "XiActor_forward_inner_step_1009af20.h"
 
-uint32_t XiActor_XiActor_forward(struct o_10084560_0 *self, uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiActor_XiActor_forward(struct o_10084540_0 *self, uintptr_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     struct o_10084540_v0 *ecx;
     if (self->f_70 == 0)
@@ -20,4 +20,4 @@ L_1008456c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_forward(a0, a1, a2, a3, a4, a5, a6) XiActor_XiActor_forward((struct o_10084560_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6))
+#define XiActor_XiActor_forward(a0, a1, a2, a3, a4, a5, a6) XiActor_XiActor_forward((struct o_10084540_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6))

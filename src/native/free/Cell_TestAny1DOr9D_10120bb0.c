@@ -1,21 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10120bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10120bb0 */
+#define XI_TYPED
 #include "Cell_TestAny1DOr9D_10120bb0.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 
-void Cell_TestAny1DOr9D(uint32_t *out_eax, uint32_t *out_edx)
+void Cell_TestAny1DOr9D(uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (FsKeyboard_isCtrlDown(273554496u, 29u, out_eax), (*out_eax));
-      if (cVar1 == '\0') {
-        cVar1 = (FsKeyboard_isCtrlDown(273554496u, 157u, out_eax), (*out_eax));
-        if (cVar1 == '\0') {
-          *out_eax = (uint32_t)(0); return;
+    cVar1 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 29u, out_eax), (*out_eax));
+    if (cVar1 == '\0')
+    {
+        cVar1 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 157u, out_eax), (uint32_t)(*out_eax));
+        if (cVar1 == '\0')
+        {
+            *out_eax = 0;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Cell_TestAny1DOr9D(a0, a1) Cell_TestAny1DOr9D((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

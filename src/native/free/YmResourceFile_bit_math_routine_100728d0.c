@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmResourceFile_bit_math_routine_100728d0.h"
 
-uintptr_t YmResourceFile_bit_math_routine(uint32_t pnx_entry, struct o_100728d0_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, struct o_100728d0_11 *machine_esi, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YmResourceFile_bit_math_routine(uint32_t pnx_entry, struct o_100728d0_1 *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, struct o_10072850_7 *machine_esi, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -322,7 +322,7 @@ uintptr_t YmResourceFile_bit_math_routine(uint32_t pnx_entry, struct o_100728d0_
     }
 E_100728d0:;
     t1 = arg_0x8 & arg3;
-    t2 = self->f_24;
+    t2 = self->f_24_1;
     arg_0x8 = t1;
     t3 = (((uint8_t)((t2 & 0x7fu) - 1u)) != 0u) - 1u;
     edx = t1;
@@ -330,13 +330,13 @@ E_100728d0:;
     loc_4 = t3;
 L_10072909:;
 E_10072909:;
-    if ((((struct o_100728d0_v92 *)esi)->f_24 & 0x7fu) != 1u)
+    if ((((struct o_10072850_v22 *)esi)->f_24 & 0x7fu) != 1u)
     {
-        eax = ((struct o_100728d0_v92 *)esi)->f_24 & 0x7fu;
+        eax = ((struct o_10072850_v22 *)esi)->f_24 & 0x7fu;
     }
     else
     {
-        eax = ((struct o_100728d0_v92 *)esi)->f_24 & 0x7fu;
+        eax = ((struct o_10072850_v22 *)esi)->f_24 & 0x7fu;
     E_10072914:;
         loc_4 = loc_4 + 1u;
     }
@@ -359,8 +359,8 @@ E_10072927:;
         goto L_10072938;
     }
 E_1007292f:;
-    ecx = ((struct o_100728d0_v101 *)esi)->f_20 & arg3;
-    zf = (((struct o_100728d0_v101 *)esi)->f_20 & arg3) == edx;
+    ecx = ((struct o_10072850_v16 *)esi)->f_20 & arg3;
+    zf = (((struct o_10072850_v16 *)esi)->f_20 & arg3) == edx;
 L_10072947:;
 E_10072947:;
     if (!zf)
@@ -369,7 +369,7 @@ E_10072947:;
     }
 L_10072949:;
 E_10072949:;
-    t4 = ((struct o_100728d0_v107 *)esi)->f_14;
+    t4 = ((struct o_10072850_v19 *)esi)->f_14;
     *out_eax = t4;
     *out_edx = edx;
     t5 = XI_CALL_AT(-20, (uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)arg5);
@@ -383,16 +383,16 @@ E_10072950:;
     }
 L_10072957:;
 E_10072957:;
-    if (((struct o_100728d0_v117 *)esi)->f_8 == 0)
+    if (((struct o_10072850_v28 *)esi)->f_8 == 0)
     {
     E_10072962:;
         esi = 0u;
     }
     else
     {
-        esi = (uintptr_t)((struct o_100728d0_v117 *)esi)->f_8;
+        esi = (uintptr_t)((struct o_10072850_v28 *)esi)->f_8;
     E_1007295e:;
-        esi = (uintptr_t)(*((struct o_n17943 **)esi));
+        esi = (uintptr_t)(*((struct o_10072770_v25 **)esi));
     }
 E_10072964:;
     if (esi != 0)
@@ -424,9 +424,9 @@ E_1007293c:;
         goto L_10072949;
     }
 E_10072940:;
-    eax = ((struct o_100728d0_v101 *)esi)->f_20 & arg3;
+    eax = ((struct o_10072850_v16 *)esi)->f_20 & arg3;
     ecx = arg1;
-    zf = (((struct o_100728d0_v101 *)esi)->f_20 & arg3) == edx;
+    zf = (((struct o_10072850_v16 *)esi)->f_20 & arg3) == edx;
     goto L_10072947;
 }
 
@@ -437,4 +437,4 @@ E_10072940:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_bit_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a12) YmResourceFile_bit_math_routine(((a0) == 0x10072901u ? 1u : (a0) == 0x10072909u ? 2u : (a0) == 0x10072914u ? 3u : (a0) == 0x10072918u ? 4u : (a0) == 0x1007291cu ? 5u : (a0) == 0x10072927u ? 6u : (a0) == 0x1007292fu ? 7u : (a0) == 0x10072938u ? 8u : (a0) == 0x1007293cu ? 9u : (a0) == 0x10072940u ? 10u : (a0) == 0x10072947u ? 11u : (a0) == 0x10072949u ? 12u : (a0) == 0x10072950u ? 13u : (a0) == 0x10072957u ? 14u : (a0) == 0x1007295eu ? 15u : (a0) == 0x10072962u ? 16u : (a0) == 0x10072964u ? 17u : (a0) == 0x10072968u ? 18u : 0u), (struct o_100728d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (struct o_100728d0_11 *)(uintptr_t)(a11), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define YmResourceFile_bit_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a12) YmResourceFile_bit_math_routine(((a0) == 0x10072901u ? 1u : (a0) == 0x10072909u ? 2u : (a0) == 0x10072914u ? 3u : (a0) == 0x10072918u ? 4u : (a0) == 0x1007291cu ? 5u : (a0) == 0x10072927u ? 6u : (a0) == 0x1007292fu ? 7u : (a0) == 0x10072938u ? 8u : (a0) == 0x1007293cu ? 9u : (a0) == 0x10072940u ? 10u : (a0) == 0x10072947u ? 11u : (a0) == 0x10072949u ? 12u : (a0) == 0x10072950u ? 13u : (a0) == 0x10072957u ? 14u : (a0) == 0x1007295eu ? 15u : (a0) == 0x10072962u ? 16u : (a0) == 0x10072964u ? 17u : (a0) == 0x10072968u ? 18u : 0u), (struct o_100728d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (struct o_10072850_7 *)(uintptr_t)(a11), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

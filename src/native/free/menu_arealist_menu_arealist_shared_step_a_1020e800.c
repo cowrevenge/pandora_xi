@@ -13,7 +13,7 @@ void menu_arealist_menu_arealist_shared_step_a(uintptr_t param_1, uintptr_t para
         *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
         return;
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(((int8_t)((struct o_1005e2b0_0 *)iVar1)->f_4) != '\0')) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(((int8_t)((struct o_10005a40_v6148 *)iVar1)->f_4) != '\0')) & 0xffu));
     return;
 }
 

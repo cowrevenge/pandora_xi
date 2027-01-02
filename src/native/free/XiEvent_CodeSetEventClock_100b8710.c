@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b8710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b8710 */
+#define XI_TYPED
 #include "XiEvent_CodeSetEventClock_100b8710.h"
 #include "Time_FromHours_1018bf50.h"
 #include "Time_Normalize_1018bc40.h"
@@ -11,114 +11,147 @@
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_set_area_weather_100940b0.h"
 
-void XiEvent_CodeSetEventClock(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiEvent_CodeSetEventClock(struct o_100afcf0_0 *self, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = in_edi;
-    uint32_t eax;
-    uint32_t ebp;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(void **)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    void *l_8;
+    struct x_XiDateTime l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t *t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    void *t19;
+    uintptr_t t2;
     uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
+    void *t21;
+    uintptr_t t22;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    struct o_100afcf0_0 *t6;
+    uintptr_t t7;
+    struct o_100afcf0_0 *t8;
+    uintptr_t t9;
+    l_c.f_0 = in_ebp;
+    l_10.f_0 = in_esi;
+    l_14.f_0 = in_edi;
     *out_edx = in_edx;
-    t1 = XiDateTime_ctor_v(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    t1 = XiDateTime_ctor_v((struct o_100013c0_t3 *)(&l_8));
     t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
+    l_18.f_0 = 1u;
     *out_edx = t2;
-    { pnx_callee_eax = (*out_eax); *out_ecx = (uint32_t)(uintptr_t)(self); t3 = (XiEvent_getwork(1u, (*out_esi), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t3 = ((XI_AT(-28) XiEvent_getwork(1u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
     t4 = (*out_edx);
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
+    l_18.f_0 = 3u;
     *out_edx = t4;
-    { pnx_callee_eax = (*out_eax); *out_ecx = (uint32_t)(uintptr_t)(self); t5 = (XiEvent_getwork(3u, (*out_esi), (pnx_sp0_src - 0x1cu), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
-    t6 = (*out_ecx);
+    {
+        pnx_callee_eax = (*out_eax);
+        *out_ecx = (uintptr_t)self;
+        t5 = ((XI_AT(-28) XiEvent_getwork(3u, (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    }
+    t6 = ((struct o_100afcf0_0 *)(*out_ecx));
     t7 = (*out_edx);
     if (t3 == 0xffu)
     {
         eax = t5;
-        ecx = t6;
+        ecx = (uintptr_t)t6;
         edx = t7;
         ebp = t5;
     }
     else
     {
         eax = t5;
-        ecx = t6;
+        ecx = (uintptr_t)t6;
         edx = t7;
         ebp = t5;
         edi = t3;
-        XI_GLOBAL(uint8_t, 0x104886dau) = (uint8_t)(1u);
-        *out_ecx = ecx;
+        g_104886da = (uint8_t)1u;
+        *out_ecx = (uintptr_t)((struct o_100afcf0_0 *)ecx);
         *out_edx = edx;
         XiDateTime_DisableGameTimer((*out_eax));
-        t8 = (*out_ecx);
+        t8 = ((struct o_100afcf0_0 *)(*out_ecx));
         t9 = (*out_edx);
-        xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+        l_18.f_0 = (uintptr_t)(&l_4);
+        *out_eax = (uintptr_t)(&l_4);
         *out_edx = t9;
-        t10 = XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, t8), (pnx_sp0_src - 0x1cu), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)));
+        t10 = ((uintptr_t *)(XI_AT(-28) XiDateTime_GetCurrentDateTime((void *)t8, (struct o_10004ed0_0 *)(&l_4))));
         t11 = (*out_edx);
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t10))));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, t10));
+        l_18.f_0 = *t10;
+        *out_eax = *t10;
         *out_edx = t11;
-        t12 = xi_ld32(XI_PTR(unsigned char *, t10));
-        t13 = Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t12, (*out_eax), (*out_edx), out_edx);
+        t12 = *t10;
+        t13 = Time_Normalize((struct o_10005a40_v6732 *)(&l_8), t12, (*out_eax), (*out_edx), out_edx);
         t14 = (*out_edx);
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
+        l_18.f_0 = edi;
         *out_edx = t14;
-        t15 = Time_FromHours(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edi, (pnx_sp0_src - 0x1cu));
+        t15 = Time_FromHours((uintptr_t *)(&l_8), edi);
         t16 = (*out_edx);
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
+        l_18.f_0 = 0u;
         *out_edx = t16;
-        t17 = XiDateTime_SetMinute(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, (pnx_sp0_src - 0x1cu));
+        t17 = XiDateTime_SetMinute((uintptr_t *)(&l_8), 0u);
         t18 = (*out_edx);
-        t19 = xi_ld32(pnx_sp0 + (-8));
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(t19));
-        *out_ecx = t19;
+        t19 = l_8;
+        l_18.f_0 = (uintptr_t)t19;
+        *out_ecx = (uintptr_t)t19;
         *out_edx = t18;
-        XiDateTime_SetCurrentDateTime(t19, (*out_eax), out_ecx, out_edx); t20 = 0u;
-        t21 = (*out_ecx);
+        XiDateTime_SetCurrentDateTime((uintptr_t)t19, (*out_eax), out_ecx, out_edx);
+        t20 = 0u;
+        t21 = ((void *)(*out_ecx));
         t22 = (*out_edx);
         eax = t20;
-        ecx = t21;
+        ecx = (uintptr_t)t21;
         edx = t22;
     }
     if (ebp != 0xffu)
     {
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(ebp));
-        XI_GLOBAL(uint8_t, 0x104886dbu) = (uint8_t)(1u);
-        *out_esi = (uint32_t)(uintptr_t)(self);
-        XiEvent_set_area_weather(XI_CAST(unsigned char *, ecx), ebp, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), (pnx_sp0_src - 0x1cu), out_ecx, out_edx);
+        l_18.f_0 = ebp;
+        g_104886db = (uint8_t)1u;
+        *out_esi = (uintptr_t)self;
+        (XI_AT(-28) XiEvent_set_area_weather(((void *)ecx), ebp, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), out_ecx, out_edx));
     }
-    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u)) + 5u)));
+    self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
     *out_esi = in_esi;
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetEventClock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) XiEvent_CodeSetEventClock((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

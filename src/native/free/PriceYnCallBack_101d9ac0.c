@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d9ac0 */
 #define XI_TYPED
 #include "PriceYnCallBack_101d9ac0.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "PriceYnCallBack_step_gcItemIndex_101d7330.h"
 
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
-#include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
 uint32_t PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -53,7 +42,7 @@ uint32_t PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_
         *out_edx = edx;
         {
             reg_ecx = ecx;
-            t5 = ((uint32_t)CTkHelp_SetHelpString(-12, (*out_eax), 0u, 2u, &reg_ecx, out_edx));
+            t5 = (uint32_t)(XI_AT(-12) CTkHelp_SetHelpString((*out_eax), 0u, 2u, &reg_ecx, out_edx));
         }
         t6 = (*out_edx);
         eax = t5;
@@ -62,8 +51,6 @@ uint32_t PriceYnCallBack(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkHelp_SetHelpString
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define PriceYnCallBack(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) PriceYnCallBack((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

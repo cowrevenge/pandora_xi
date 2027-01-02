@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102832a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102832a0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SqgxContext_StoreEntryVec_102832a0.h"
 
-void SqgxContext_StoreEntryVec(uint32_t *param_1, uint32_t *out_eax)
+void SqgxContext_StoreEntryVec(struct o_1000d950_0 *param_1, uintptr_t *out_eax)
 {
     uint32_t t1;
     uint32_t t2;
-
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x78cu)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x790u)) * 0x60u + 0x794u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 4u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x78cu)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x790u)) * 0x60u + 0x798u), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 8u));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x78cu)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x790u)) * 0x60u + 0x79cu), (uint32_t)(t2));
-    XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1u);
+    *(uint32_t *)((unsigned char *)g_1099d200 + XI_BY(0x794, 0x7c8) + ((int32_t)((uint32_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_78c)) * 12 + ((int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_790)) * 96) = param_1->f_0;
+    t1 = param_1->f_4;
+    *(uint32_t *)((unsigned char *)g_1099d200 + XI_BY(0x798, 0x7cc) + ((int32_t)((uint32_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_78c)) * 12 + ((int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_790)) * 96) = t1;
+    t2 = param_1->f_8;
+    *(uint32_t *)((unsigned char *)g_1099d200 + XI_BY(0x79c, 0x7d0) + ((int32_t)((uint32_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_78c)) * 12 + ((int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_790)) * 96) = t2;
+    g_109a2720 = 1u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqgxContext_StoreEntryVec(a0, a1) SqgxContext_StoreEntryVec((struct o_1000d950_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

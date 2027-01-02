@@ -13,7 +13,7 @@ void text_is_vowel_wrapper(struct o_101550b0_0 *param_1, uintptr_t *out_eax, uin
         *out_eax = param_1->f_4;
         return;
     }
-    uVar1 = text_is_vowel(((void *)(*out_ecx)), (struct o_102589b0_1 *)param_1->f_10, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    uVar1 = (uint32_t)text_is_vowel(((void *)(*out_ecx)), (struct o_102589b0_1 *)param_1->f_10, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
     *out_eax = uVar1;
     return;
 }

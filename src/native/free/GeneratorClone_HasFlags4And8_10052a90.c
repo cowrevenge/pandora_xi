@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorClone_HasFlags4And8_10052a90.h"
 
-uint32_t GeneratorClone_HasFlags4And8(struct o_10052a90_0 *self)
+uintptr_t GeneratorClone_HasFlags4And8(struct o_10052a90_0 *self)
 {
     uint32_t eax = self->f_10c;
     uint32_t al = eax & 0xFFu;
@@ -15,4 +15,4 @@ uint32_t GeneratorClone_HasFlags4And8(struct o_10052a90_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_HasFlags4And8(a0) GeneratorClone_HasFlags4And8((struct o_10052a90_0 *)(uintptr_t)(a0))
+#define GeneratorClone_HasFlags4And8(a0) ((uint32_t)(uintptr_t)GeneratorClone_HasFlags4And8((struct o_10052a90_0 *)(uintptr_t)(a0)))

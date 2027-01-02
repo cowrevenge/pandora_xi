@@ -4,7 +4,7 @@
 
 uint32_t event_touch_globals_indirect_a(void)
 {
-    uint32_t eax = g_104807ec.f_0_4 >> 2u;
+    uint32_t eax = (uint32_t)g_104807ec.f_0_4 >> 2u;
     eax = (eax & 0xFFFFFF00u) | (eax & 1u);
     return eax;
     return eax;

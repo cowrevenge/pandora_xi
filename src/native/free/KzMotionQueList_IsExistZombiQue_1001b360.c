@@ -8,7 +8,7 @@ uintptr_t KzMotionQueList_IsExistZombiQue(struct o_1001b360_0 *self, uintptr_t i
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_1001b360_v5 *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     if (self->f_4 == 0)
@@ -19,10 +19,10 @@ uintptr_t KzMotionQueList_IsExistZombiQue(struct o_1001b360_0 *self, uintptr_t i
     edx = in_edx;
     esi = (uintptr_t)self->f_4;
 L_1001b368:;
-    *out_eax = (uintptr_t)((struct o_1001b360_v2 *)esi)->f_0;
+    *out_eax = ((struct o_1001b360_v2 *)esi)->f_0;
     *out_edx = edx;
     t1 = ((struct o_1001b360_v2 *)esi)->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1001b360_v2 *)esi));
+    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_100035b0_v27 *)t1)->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1001b360_v2 *)esi));
     t3 = (*out_edx);
     if (((uint8_t)t2) != 0u)
     {

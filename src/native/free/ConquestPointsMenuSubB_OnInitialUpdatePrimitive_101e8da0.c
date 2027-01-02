@@ -7,12 +7,12 @@ void ConquestPointsMenuSubB_OnInitialUpdatePrimitive(struct o_101e8da0_0 *self, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_102e5039_v51 l_8;
     struct o_102e5039_v51 l_4;

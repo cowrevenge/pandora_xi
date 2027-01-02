@@ -12,7 +12,7 @@ uint32_t XiControlActor_XiControlActor_forward_to_ActorHandle_Destructor_a(uintp
     }
     ecx = ((uint32_t)self & 0xffffff00u) | g_10487f18;
     g_10487f18 = (uint8_t)((uint8_t)(ecx | 2u));
-    return ActorHandle_Destructor((struct o_10002780_0 *)(&g_10487f74));
+    return (uint32_t)ActorHandle_Destructor((struct o_10004ed0_0 *)(((struct o_10487f74 *)&g_10487f58.a_4[6])));
 L_100a56ee:;
     return (in_eax & 0xffffff00u) | 2u;
 }

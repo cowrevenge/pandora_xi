@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a2350 */
 #define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_fill_default_names_101a2350.h"
-
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
+
 void FsMacroContainer_FsMacroContainer_fill_default_names(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t *arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -157,7 +146,7 @@ E_101a2360:;
     t1 = arg2[(int32_t)esi];
     *out_eax = t1;
     *out_ecx = ecx;
-    t2 = ((struct x_menu_conf1 *)StringPageDestroyAll(-28, (*out_ecx), t1, (*out_edx), 9u, t1, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = ((struct x_menu_conf1 *)StringPageDestroyAll((void *)(*out_ecx), t1, (*out_edx), 9u, t1, &pnx_callee_eax, out_ecx, out_edx));
     t3 = (*out_ecx);
     eax = (uintptr_t)t2;
     ecx = t3;
@@ -203,7 +192,6 @@ E_101a2390:;
     return;
 }
 
-#undef StringPageDestroyAll
 #undef l_10
 #undef l_4
 #undef l_8

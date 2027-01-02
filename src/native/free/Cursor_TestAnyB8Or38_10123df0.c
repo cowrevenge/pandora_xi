@@ -1,22 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10123df0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10123df0 */
+#define XI_TYPED
 #include "Cursor_TestAnyB8Or38_10123df0.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 
-void Cursor_TestAnyB8Or38(uint32_t *out_eax, uint32_t *out_edx)
+void Cursor_TestAnyB8Or38(uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
     char cVar1;
-    FsKeyboard_isCtrlDown(273554496u, 184u, &pnx_callee_eax);
-      if (pnx_callee_eax == 0u) {
-        FsKeyboard_isCtrlDown(273554496u, 56u, &pnx_callee_eax);
-        if (pnx_callee_eax == 0u) {
-          *out_eax = (uint32_t)((pnx_callee_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+    FsKeyboard_isCtrlDown((struct o_10123f40_0 *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 184u, &pnx_callee_eax);
+    if (pnx_callee_eax == 0)
+    {
+        FsKeyboard_isCtrlDown((struct o_10123f40_0 *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 56u, &pnx_callee_eax);
+        if (((uint32_t)pnx_callee_eax) == 0u)
+        {
+            *out_eax = (uint32_t)((((uint32_t)pnx_callee_eax) & 0xffffff00u) | (0 & 0xffu));
+            return;
         }
-      }
-      *out_eax = (uint32_t)((pnx_callee_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)((((uint32_t)pnx_callee_eax) & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Cursor_TestAnyB8Or38(a0, a1) Cursor_TestAnyB8Or38((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

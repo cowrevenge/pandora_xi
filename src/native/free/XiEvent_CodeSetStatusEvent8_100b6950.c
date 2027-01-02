@@ -10,10 +10,10 @@ void XiEvent_CodeSetStatusEvent8(struct o_100b3540_0 *param_1, uintptr_t *out_ea
     if (g_10480af0.a_0[param_1->f_2_2] != 0)
     {
         eax = g_10480af0.a_0[param_1->f_2_2];
-        t1 = ((struct o_10077cf0_v12 *)eax)->f_120_1;
+        t1 = ((struct o_10077950_v12 *)eax)->f_120_1;
         if ((t1 & 4u) == 0u)
         {
-            ((struct o_10077cf0_v12 *)eax)->f_174 = 8u;
+            ((struct o_10077950_v12 *)eax)->f_174 = 8u;
         }
     }
     t2 = param_1->f_256;

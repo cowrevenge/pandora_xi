@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d8b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CTkPost_PhaseGiveup_1014d8b0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 
-void CTkPost_PhaseGiveup(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPost_PhaseGiveup(struct o_1014d8b0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
-    uint32_t ecx;
-
-    if ((XI_GLOBAL(uint32_t, 0x10578158u)) != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
+    struct o_100024f0_v65 *ecx;
+    if (g_10578158 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x10578158u));
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, (pnx_sp0_src - 0xcu), 0x85u, (0x85u >> 8), (0x85u >> 16), &pnx_callee_eax, out_edx);
+        ecx = g_10578158;
+        (XI_AT(-12) ChatLog_AddMessage7Code37B((uintptr_t)ecx, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x85u, 0x85u >> 8, 0x85u >> 16, &pnx_callee_eax, out_edx));
     }
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x5du), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(0x12u));
+    (*(struct o_1012f620_v20 **)((unsigned char *)param_1 + XI_BY(0x8, 0x10)))->f_5d = (uint8_t)0u;
+    param_1->a_0[0].f_14_4 = 0x12u;
     *out_esi = in_esi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_PhaseGiveup(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkPost_PhaseGiveup((struct o_1014d8b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

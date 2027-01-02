@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqScript_TokenEquals_1028a170.h"
 
-uintptr_t sqScript_TokenEquals(uintptr_t self, struct o_1010c590_v74 *arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqScript_TokenEquals(uintptr_t self, struct o_10108b50_v680 *arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t reg_eax = in_eax;
@@ -29,7 +29,7 @@ uintptr_t sqScript_TokenEquals(uintptr_t self, struct o_1010c590_v74 *arg2, uint
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    t1 = (uint32_t)((int8_t)((struct o_10038720_v130 *)arg_0x4)->f_0_1);
+    t1 = (uint32_t)((int8_t)((struct o_100384b0_v27 *)arg_0x4)->f_0_1);
     t2 = arg_0x4;
     t3 = XI_CALL_AT(-16, (uintptr_t)c_103145e4, 0x7u, (uintptr_t)reg_eax, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)t1);
     t4 = (*out_ecx);
@@ -82,4 +82,4 @@ L_1028a1e4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqScript_TokenEquals(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) sqScript_TokenEquals((uintptr_t)(uintptr_t)(a0), (struct o_1010c590_v74 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))
+#define sqScript_TokenEquals(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) sqScript_TokenEquals((uintptr_t)(uintptr_t)(a0), (struct o_10108b50_v680 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

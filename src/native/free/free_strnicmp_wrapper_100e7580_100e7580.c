@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_strnicmp_wrapper_100e7580_100e7580.h"
 
-uint32_t free_strnicmp_wrapper_100e7580(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uintptr_t *out_ecx)
+uint32_t free_strnicmp_wrapper_100e7580(uintptr_t arg1, uintptr_t arg2, uint32_t in_df, uint32_t in_eax, uintptr_t *out_ecx)
 {
     XI_ENTER
     uint32_t reg_eax = in_eax;
@@ -16,7 +16,7 @@ uint32_t free_strnicmp_wrapper_100e7580(uint32_t arg1, uint32_t arg2, uint32_t i
     uint32_t sf;
     uint32_t t1;
     uint32_t zf;
-    edi = arg2 + 0xb4u;
+    edi = (uint32_t)arg2 + 0xb4u;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -46,9 +46,9 @@ uint32_t free_strnicmp_wrapper_100e7580(uint32_t arg1, uint32_t arg2, uint32_t i
         }
     }
     t1 = (~ecx) - 1u;
-    XI_CALL_AT(-4, (uintptr_t)c_10325d40, 0x7u, (uintptr_t)reg_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)(arg2 + 0xb4u), 3u, (uintptr_t)(arg1 + 0xb4u), (uintptr_t)(arg2 + 0xb4u), (uintptr_t)t1);
+    XI_CALL_AT(-4, (uintptr_t)c_10325d40, 0x7u, (uintptr_t)reg_eax, (uintptr_t)(*out_ecx), (uintptr_t)((uint32_t)arg2 + 0xb4u), 3u, (uintptr_t)((uint32_t)arg1 + 0xb4u), (uintptr_t)((uint32_t)arg2 + 0xb4u), (uintptr_t)t1);
     return reg_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_strnicmp_wrapper_100e7580(a0, a1, a2, a3, a4, a5) (XI_SP(a4) free_strnicmp_wrapper_100e7580((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define free_strnicmp_wrapper_100e7580(a0, a1, a2, a3, a4, a5) (XI_SP(a4) free_strnicmp_wrapper_100e7580((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

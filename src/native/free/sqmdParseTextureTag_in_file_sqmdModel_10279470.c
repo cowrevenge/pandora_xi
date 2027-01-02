@@ -1,48 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10279470.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10279470 */
+#define XI_TYPED
 #include "sqmdParseTextureTag_in_file_sqmdModel_10279470.h"
 #include "sqMemRealloc_10275eb0.h"
 
-void sqmdParseTextureTag_in_file_sqmdModel(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void sqmdParseTextureTag_in_file_sqmdModel(void *self, struct o_10279470_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ebx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (40)))
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t ebx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10001520_v178 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t *t6;
+    uintptr_t t7;
+    if (((int32_t)arg1->f_24) < ((int32_t)arg1->f_28))
     {
-        ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
+        ebx = arg1->f_24;
     }
     else
     {
-        ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-        t1 = ebx * 4u + 4u;
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+        ebx = arg1->f_24;
+        t1 = ((uint32_t)ebx * 4u) + 4u;
+        t2 = (uintptr_t)arg1->f_20;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)(sqMemRealloc(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x514u, t1, 0x103b37ecu, 0x514u, in_eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_sp0_src - 0x20u), t2, t1, 0x103b37ecu, 0x514u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+        t3 = ((struct o_10001520_v178 *)(XI_AT(-32) sqMemRealloc(0u, (struct o_102751f0_9 *)self, (void *)(intptr_t)0x514u, t1, (uintptr_t)(&g_103b37ec), 0x514u, in_eax, in_ebp, ebx, in_edi, (*out_edx), in_esi, (struct o_1010beb0_21 *)in_ebp, ebx, in_edi, (struct x_XiDateTime *)in_esi, t2, t1, (uintptr_t)(&g_103b37ec), 0x514u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
         t4 = (*out_edx);
-        t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t3));
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t6 = sqMemRealloc(0u, XI_CAST(unsigned char *, t5), 0x516u, t1, 0x103b37ecu, 0x516u, t2, in_ebp, 0x103b37ecu, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_sp0_src - 0x30u), t5, t1, 0x103b37ecu, 0x516u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-        xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t6));
+        t5 = (uintptr_t)arg1->f_1c;
+        arg1->f_20 = (uint32_t *)t3;
+        t6 = ((uintptr_t *)(XI_AT(-48) sqMemRealloc(0u, (struct o_102751f0_9 *)t5, (void *)(intptr_t)0x516u, t1, (uintptr_t)(&g_103b37ec), 0x516u, t2, in_ebp, (uintptr_t)(&g_103b37ec), in_edi, (*out_edx), in_esi, (struct o_1010beb0_21 *)in_ebp, ebx, in_edi, (struct x_XiDateTime *)in_esi, t5, t1, (uintptr_t)(&g_103b37ec), 0x516u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
+        arg1->f_1c = t6;
     }
-    xi_st32(XI_PTR(unsigned char *, ebx * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32))), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, ebx * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (28))), (uint32_t)(arg2));
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(t7));
+    arg1->f_20[(int32_t)((uint32_t)ebx)] = 0u;
+    arg1->f_1c[(int32_t)((uint32_t)ebx)] = arg2;
+    t7 = (uint32_t)arg1->f_24 + 1u;
+    arg1->f_24 = t7;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdParseTextureTag_in_file_sqmdModel(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a8) sqmdParseTextureTag_in_file_sqmdModel((void *)(uintptr_t)(a0), (struct o_10279470_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9)))

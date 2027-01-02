@@ -13,7 +13,7 @@ uint32_t KzAfb_check_version_thunk(struct o_10071a20_0 *self, uint32_t in_eax, u
     {
         pnx_callee_eax = in_eax;
         reg_edx = in_edx;
-        return (KzAfb_check_version((struct o_1001cfa0_0 *)(&self->p_30), reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+        return (KzAfb_check_version((struct o_1001cfa0_0 *)(&self->a_0[12]), reg_esi, &pnx_callee_eax, &reg_ecx, &reg_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     }
 }
 

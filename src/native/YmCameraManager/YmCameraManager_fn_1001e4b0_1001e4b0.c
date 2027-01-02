@@ -6,7 +6,7 @@ void YmCameraManager_fn_1001e4b0(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t
 {
     if (g_10456d6c != 0)
     {
-        XI_CALL((uintptr_t)(*((struct o_1001e5b0_v25 **)g_10456d6c))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10351224));
+        XI_CALL((uintptr_t)((struct o_1001e470_v27 *)g_10456d6c)->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10351224));
     }
     return;
 }

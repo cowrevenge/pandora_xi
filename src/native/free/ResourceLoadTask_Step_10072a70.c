@@ -1,8 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072a70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "ResourceLoadTask_Step_10072a70.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
+#include "MeshResourceMng_ResolveTree_10073430.h"
 #include "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h"
 #include "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_101c4ad0.h"
 #include "XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_a_101c4bc0.h"
@@ -11,37 +13,25 @@
 #include "YmResourceFile_fn_10074180_10074180.h"
 #include "YmResourceFile_fn_10074280_10074280.h"
 
-/* not converted yet: MeshResourceMng_ResolveTree */
-#ifdef XI_JUDGE32
-#include "MeshResourceMng_ResolveTree_10073430.h"
-#ifdef XI_STACK
-#define MeshResourceMng_ResolveTree(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, ...) (MeshResourceMng_ResolveTree)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#else
-#define MeshResourceMng_ResolveTree(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a16, a17, a18, a19, a20, a21, a22, ...) (MeshResourceMng_ResolveTree)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
-#endif
-#else
-extern void MeshResourceMng_ResolveTree(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define MeshResourceMng_ResolveTree(sp, ...) (MeshResourceMng_ResolveTree)(__VA_ARGS__)
-#endif
-uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t machine_edi, struct o_10072a70_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, uint32_t machine_edi, struct o_10072a70_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-4)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10010d20_v859 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
-    struct o_10004ed0_0 l_4;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6146 l_8;
+    struct o_10010d20_v859 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -57,10 +47,10 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
     uintptr_t loc_10;
     uintptr_t loc_4;
     uintptr_t loc_8;
-    uint32_t loc_c;
+    uintptr_t loc_c;
     uintptr_t t1;
     uintptr_t t10;
-    struct o_100013c0_v172 *t11;
+    struct o_10037730_v6 *t11;
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
@@ -70,15 +60,15 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
-    struct o_10029240_0 *t20;
+    struct o_10072a70_v216 *t20;
     uint32_t t21;
     uintptr_t t22;
     uint32_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    uint32_t t26;
+    uintptr_t t26;
     uintptr_t t27;
-    struct o_100013c0_v172 *t28;
+    struct o_10037730_v6 *t28;
     uintptr_t t29;
     uint32_t t3;
     uintptr_t t30;
@@ -90,17 +80,17 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
     uint32_t t36;
     uintptr_t t37;
     uintptr_t t38;
-    uint32_t t39;
+    uintptr_t t39;
     uintptr_t t4;
     uintptr_t t40;
-    struct o_100013c0_v172 *t41;
+    struct o_10037730_v6 *t41;
     uintptr_t t42;
     uintptr_t t43;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10029240_0 *t8;
-    struct o_10004ed0_0 *t9;
+    struct o_10072a70_v216 *t8;
+    struct o_10010d20_v859 *t9;
     switch (pnx_entry)
     {
         case 1:
@@ -110,9 +100,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072a81;
         case 2:
             eax = (*out_eax);
@@ -121,9 +111,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072a88;
         case 3:
             eax = (*out_eax);
@@ -132,9 +122,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072a8b;
         case 4:
             eax = (*out_eax);
@@ -143,9 +133,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072a96;
         case 5:
             eax = (*out_eax);
@@ -154,9 +144,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072a9c;
         case 6:
             eax = (*out_eax);
@@ -218,9 +208,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             self = machine_esi;
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072b36;
         case 14:
             eax = (*out_eax);
@@ -288,9 +278,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             in_edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072bb6;
         case 23:
             eax = (*out_eax);
@@ -298,9 +288,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             in_edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072bbd;
         case 24:
             eax = (*out_eax);
@@ -308,9 +298,9 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             in_edx = (*out_edx);
             edi = machine_edi;
             in_edi = l_c.f_0;
-            in_esi = l_8;
+            in_esi = l_8.f_0;
             *out_edi = l_c.f_0;
-            *out_esi = l_8;
+            *out_esi = l_8.f_0;
             goto E_10072bc7;
         case 25:
             eax = (*out_eax);
@@ -359,7 +349,7 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             edi = machine_edi;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             goto E_10072c0c;
         case 31:
@@ -370,7 +360,7 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             edi = machine_edi;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             goto E_10072c13;
         case 32:
@@ -381,7 +371,7 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             edi = machine_edi;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             goto E_10072c16;
         case 33:
@@ -392,7 +382,7 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             edi = machine_edi;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             goto E_10072c21;
         case 34:
@@ -402,21 +392,21 @@ uintptr_t ResourceLoadTask_Step(uint32_t pnx_entry, struct o_10072a70_1 *self, u
             edi = machine_edi;
             loc_10 = l_10.f_0;
             loc_c = l_c.f_0;
-            loc_8 = l_8;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             goto E_10072c2a;
         default:
             break;
     }
     l_4.f_0 = (uintptr_t)self;
-    l_8 = in_esi;
+    l_8.f_0 = in_esi;
     l_c.f_0 = in_edi;
-    if (self->f_41 == 0)
+    if ((*(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81))) == 0)
     {
-        eax = self->f_41;
+        eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81));
         goto L_10072bb6;
     }
-    eax = self->f_41;
+    eax = *(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81));
 E_10072a81:;
     if (eax == 1u)
     {
@@ -429,15 +419,15 @@ E_10072a88:;
         goto L_10072a9c;
     }
 E_10072a8b:;
-    if (self->f_3d == 0u)
+    if ((*(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79))) == 0u)
     {
-        eax = self->f_3d;
+        eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
         loc_4 = (uintptr_t)self;
         loc_8 = in_esi;
         loc_c = in_edi;
         goto L_10072c21;
     }
-    eax = self->f_3d;
+    eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
 E_10072a96:;
     l_10.f_0 = eax;
     edx = in_edx;
@@ -448,10 +438,10 @@ E_10072a96:;
 L_10072c16:;
 E_10072c16:;
     *out_eax = (uint32_t)eax;
-    t40 = YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (uintptr_t *)loc_10, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
+    t40 = YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (struct o_10005a40_v6146 *)loc_10, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
     eax = t40;
     loc_4 = l_4.f_0;
-    loc_8 = l_8;
+    loc_8 = l_8.f_0;
     loc_c = l_c.f_0;
 L_10072c21:;
 E_10072c21:;
@@ -459,12 +449,12 @@ E_10072c21:;
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t41 = self->f_0;
-    t42 = XI_CALL_AT(-12, (uintptr_t)t41->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t42 = XI_CALL_AT(-12, (uintptr_t)t41->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t43 = (*out_edx);
     eax = t42;
     edx = t43;
     loc_4 = l_4.f_0;
-    loc_8 = l_8;
+    loc_8 = l_8.f_0;
     loc_c = l_c.f_0;
 L_10072c2a:;
 E_10072c2a:;
@@ -503,10 +493,10 @@ E_10072a9c:;
     ecx = t4;
     edx = t5;
 E_10072ab7:;
-    if (self->f_3c != 0u)
+    if (self->f_3c_1 != 0u)
     {
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c0c;
     }
@@ -524,18 +514,18 @@ E_10072ac2:;
     loc_10 = t6;
 E_10072acd:;
     YmResourceFile_fn_10074280(loc_10);
-    t7 = self->f_3d;
+    t7 = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
     l_10.f_0 = t7;
     t8 = self->f_38;
     l_14.f_0 = (uintptr_t)t8;
     l_18.f_0 = (uintptr_t)(&l_4);
     *out_eax = t7;
-    t9 = (MeshResourceMng_ResolveTree(-28, 0x0u, (uintptr_t)g_1047d128, (uintptr_t)(&l_4), (uintptr_t)t8, t7, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4), (uintptr_t)t8, t7), ((struct o_10004ed0_0 *)pnx_callee_eax));
+    t9 = ((XI_AT(-28) MeshResourceMng_ResolveTree(0u, (struct o_10073430_1 *)g_1047d128, &l_4, (struct o_10073430_3 *)t8, (struct o_10071270_v407 *)t7, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_fswx, reg_ebp, (struct o_10073430_1 *)reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), ((struct o_10010d20_v859 *)pnx_callee_eax));
     if (t9->f_0 == 0)
     {
         eax = t9->f_0;
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c21;
     }
@@ -545,7 +535,7 @@ E_10072af7:;
     {
         eax = ((struct o_100013c0_t3 *)eax)->f_0;
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c21;
     }
@@ -558,9 +548,9 @@ E_10072b01:;
     *out_eax = (uintptr_t)((struct o_10072a70_v244 *)eax);
     *out_edx = (uintptr_t)self->f_0;
     t11 = self->f_0;
-    t12 = XI_CALL_AT(-12, (uintptr_t)t11->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t12 = XI_CALL_AT(-12, (uintptr_t)t11->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t13 = (*out_edx);
-    *out_esi = l_8;
+    *out_esi = l_8.f_0;
     *out_edi = l_c.f_0;
     *out_edx = t13;
     return t12;
@@ -570,20 +560,20 @@ E_10072b18:;
     *out_edx = edx;
     ErrorReport_NoOpVarargsA();
     t14 = (*out_edx);
-    if (self->f_3d == 0u)
+    if ((*(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79))) == 0u)
     {
-        eax = self->f_3d;
+        eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c21;
     }
-    eax = self->f_3d;
+    eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
     edx = t14;
 E_10072b30:;
     l_10.f_0 = eax;
     loc_4 = l_4.f_0;
-    loc_8 = l_8;
+    loc_8 = l_8.f_0;
     loc_c = l_c.f_0;
     loc_10 = eax;
     goto L_10072c16;
@@ -595,10 +585,8 @@ E_10072b36:;
     *out_edx = in_edx;
     t16 = g_10662dcc;
     {
-        l_10.f_0 = t15;
         *out_ecx = t16;
-        (XI_AT(-20) XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step((*out_eax), out_ecx, out_edx));
-        t17 = 0u;
+        t17 = (XI_AT(-20) XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step((*out_eax), out_ecx, out_edx, t15));
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -615,29 +603,29 @@ E_10072b36:;
     ecx = t18;
     edx = t19;
 E_10072b4d:;
-    if (self->f_3c != 0u)
+    if (self->f_3c_1 != 0u)
     {
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c0c;
     }
 E_10072b58:;
-    if (((int32_t)self->f_45->f_4) <= 0)
+    if (((int32_t)(*(struct o_10005a40_v6916 **)((unsigned char *)self + XI_BY(0x45, 0x89)))->f_4) <= 0)
     {
         goto L_10072b94;
     }
-    eax = (uintptr_t)self->f_45;
-    edi = self->f_45->f_4;
+    eax = (uintptr_t)(*(struct o_10005a40_v6916 **)((unsigned char *)self + XI_BY(0x45, 0x89)));
+    edi = (*(struct o_10005a40_v6916 **)((unsigned char *)self + XI_BY(0x45, 0x89)))->f_4;
 E_10072b62:;
     l_10.f_0 = edi;
     *out_eax = eax;
     {
         l_c.f_0 = l_c.f_0;
-        l_8 = l_8;
+        l_8.f_0 = l_8.f_0;
         pnx_callee_eax = (*out_eax);
         *out_edx = edx;
-        t20 = ((struct o_10029240_0 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(edi), &pnx_callee_eax, out_ecx, out_edx)));
+        t20 = ((struct o_10072a70_v216 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(edi), &pnx_callee_eax, out_ecx, out_edx)));
     }
     t21 = (uint32_t)(*out_edx);
     self->f_38 = t20;
@@ -657,11 +645,8 @@ E_10072b72:;
     *out_eax = eax;
     *out_edx = edx;
     {
-        l_14.f_0 = edi;
-        l_10.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-32) XiFileManager_readFile((*out_eax), t22, eax, out_ecx, out_edx));
-        t23 = 0u;
+        t23 = (uint32_t)(XI_AT(-32) XiFileManager_readFile((*out_eax), t22, eax, out_ecx, out_edx, edi, 0u));
     }
     t24 = (*out_edx);
     if (((int32_t)t23) < 0)
@@ -671,22 +656,22 @@ E_10072b72:;
     }
     edx = t24;
 E_10072b89:;
-    t25 = (uint32_t)self->f_41 + 1u;
+    t25 = (uint32_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81))) + 1u;
     t26 = l_c.f_0;
-    self->f_41 = t25;
-    *out_esi = l_8;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81)) = t25;
+    *out_esi = l_8.f_0;
     *out_edi = t26;
     *out_edx = edx;
     return t25;
 L_10072b94:;
 E_10072b94:;
-    if (self->f_3d != 0u)
+    if ((*(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79))) != 0u)
     {
-        eax = self->f_3d;
+        eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
     E_10072b9b:;
         l_10.f_0 = eax;
         *out_edx = eax;
-        YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (uintptr_t *)eax, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
+        YmResourceFile_fn_10074180(0u, (struct o_10074180_1 *)g_1047d128, (struct o_10005a40_v6146 *)eax, (*out_eax), (struct o_10074180_1 *)g_1047d128, out_edx, &pnx_callee_esi);
         t27 = (*out_edx);
         edx = t27;
     }
@@ -695,15 +680,15 @@ E_10072ba9:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t28 = self->f_0;
-    t29 = XI_CALL_AT(-12, (uintptr_t)t28->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t29 = XI_CALL_AT(-12, (uintptr_t)t28->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t30 = (*out_edx);
-    *out_esi = l_8;
+    *out_esi = l_8.f_0;
     *out_edi = l_c.f_0;
     *out_edx = t30;
     return t29;
 L_10072bb6:;
 E_10072bb6:;
-    if (self->f_3c != 0u)
+    if (self->f_3c_1 != 0u)
     {
         edx = in_edx;
         loc_4 = (uintptr_t)self;
@@ -728,7 +713,7 @@ E_10072bc7:;
     *out_eax = ((uint32_t)eax) + 1u;
     {
         l_c.f_0 = in_edi;
-        l_8 = in_esi;
+        l_8.f_0 = in_esi;
         pnx_callee_eax = (uint32_t)(*out_eax);
         *out_edx = in_edx;
         t31 = (uint32_t)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x20u), &pnx_callee_eax, out_ecx, out_edx));
@@ -745,19 +730,19 @@ E_10072bc7:;
         eax = t31;
         edx = t32;
     E_10072bdb:;
-        *out_eax = (uintptr_t)((struct o_10004eb0_0 *)eax);
+        *out_eax = (uintptr_t)((struct x_XiDateTime *)eax);
         *out_edx = edx;
-        t33 = XiFileStat_ctor((uintptr_t *)((struct o_10004eb0_0 *)eax), &pnx_callee_eax, out_ecx, out_edx);
+        t33 = XiFileStat_ctor((uintptr_t *)((struct x_XiDateTime *)eax), &pnx_callee_eax, out_ecx, out_edx);
         t34 = (*out_edx);
         eax = t33;
         edx = t34;
     }
 E_10072be6:;
-    self->f_45 = (struct o_10028cd0_v170 *)((struct o_10003710_t3 *)eax);
+    *(struct o_10005a40_v6916 **)((unsigned char *)self + XI_BY(0x45, 0x89)) = (struct o_10005a40_v6916 *)((struct o_10003710_t3 *)eax);
     if (((struct o_10003710_t3 *)eax) == 0)
     {
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c0c;
     }
@@ -768,38 +753,35 @@ E_10072bed:;
     *out_eax = t35;
     *out_edx = edx;
     {
-        l_14.f_0 = t35;
-        l_10.f_0 = eax;
         *out_ecx = g_10662dcc;
-        (XI_AT(-24) XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_a((*out_eax), out_ecx, out_edx));
-        t36 = 0u;
+        t36 = (XI_AT(-24) XiFileManager_XiFileManager_forward_for_ResourceLoadTask_Step_a((*out_eax), out_ecx, out_edx, t35, eax));
     }
     t37 = (*out_edx);
     if (((int32_t)t36) < 0)
     {
         edx = t37;
         loc_4 = l_4.f_0;
-        loc_8 = l_8;
+        loc_8 = l_8.f_0;
         loc_c = l_c.f_0;
         goto L_10072c0c;
     }
     edx = t37;
 E_10072c01:;
-    t38 = (uint32_t)self->f_41 + 1u;
+    t38 = (uint32_t)(*(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81))) + 1u;
     t39 = l_c.f_0;
-    self->f_41 = t38;
-    *out_esi = l_8;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x41, 0x81)) = t38;
+    *out_esi = l_8.f_0;
     *out_edi = t39;
     *out_edx = edx;
     return t38;
 L_10072c0c:;
 E_10072c0c:;
-    if (self->f_3d == 0u)
+    if ((*(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79))) == 0u)
     {
-        eax = self->f_3d;
+        eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
         goto L_10072c21;
     }
-    eax = self->f_3d;
+    eax = *(uint32_t *)((unsigned char *)self + XI_BY(0x3d, 0x79));
 E_10072c13:;
     l_10.f_0 = eax;
     loc_10 = eax;
@@ -807,7 +789,6 @@ E_10072c13:;
     return 0u;
 }
 
-#undef MeshResourceMng_ResolveTree
 #undef l_10
 #undef l_14
 #undef l_18
@@ -817,4 +798,4 @@ E_10072c13:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ResourceLoadTask_Step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ResourceLoadTask_Step(((a0) == 0x10072a81u ? 1u : (a0) == 0x10072a88u ? 2u : (a0) == 0x10072a8bu ? 3u : (a0) == 0x10072a96u ? 4u : (a0) == 0x10072a9cu ? 5u : (a0) == 0x10072ab7u ? 6u : (a0) == 0x10072ac2u ? 7u : (a0) == 0x10072acdu ? 8u : (a0) == 0x10072af7u ? 9u : (a0) == 0x10072b01u ? 10u : (a0) == 0x10072b18u ? 11u : (a0) == 0x10072b30u ? 12u : (a0) == 0x10072b36u ? 13u : (a0) == 0x10072b4du ? 14u : (a0) == 0x10072b58u ? 15u : (a0) == 0x10072b62u ? 16u : (a0) == 0x10072b72u ? 17u : (a0) == 0x10072b89u ? 18u : (a0) == 0x10072b94u ? 19u : (a0) == 0x10072b9bu ? 20u : (a0) == 0x10072ba9u ? 21u : (a0) == 0x10072bb6u ? 22u : (a0) == 0x10072bbdu ? 23u : (a0) == 0x10072bc7u ? 24u : (a0) == 0x10072bdbu ? 25u : (a0) == 0x10072be4u ? 26u : (a0) == 0x10072be6u ? 27u : (a0) == 0x10072bedu ? 28u : (a0) == 0x10072c01u ? 29u : (a0) == 0x10072c0cu ? 30u : (a0) == 0x10072c13u ? 31u : (a0) == 0x10072c16u ? 32u : (a0) == 0x10072c21u ? 33u : (a0) == 0x10072c2au ? 34u : 0u), (struct o_10072a70_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_10072a70_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define ResourceLoadTask_Step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a10) ResourceLoadTask_Step(((a0) == 0x10072a81u ? 1u : (a0) == 0x10072a88u ? 2u : (a0) == 0x10072a8bu ? 3u : (a0) == 0x10072a96u ? 4u : (a0) == 0x10072a9cu ? 5u : (a0) == 0x10072ab7u ? 6u : (a0) == 0x10072ac2u ? 7u : (a0) == 0x10072acdu ? 8u : (a0) == 0x10072af7u ? 9u : (a0) == 0x10072b01u ? 10u : (a0) == 0x10072b18u ? 11u : (a0) == 0x10072b30u ? 12u : (a0) == 0x10072b36u ? 13u : (a0) == 0x10072b4du ? 14u : (a0) == 0x10072b58u ? 15u : (a0) == 0x10072b62u ? 16u : (a0) == 0x10072b72u ? 17u : (a0) == 0x10072b89u ? 18u : (a0) == 0x10072b94u ? 19u : (a0) == 0x10072b9bu ? 20u : (a0) == 0x10072ba9u ? 21u : (a0) == 0x10072bb6u ? 22u : (a0) == 0x10072bbdu ? 23u : (a0) == 0x10072bc7u ? 24u : (a0) == 0x10072bdbu ? 25u : (a0) == 0x10072be4u ? 26u : (a0) == 0x10072be6u ? 27u : (a0) == 0x10072bedu ? 28u : (a0) == 0x10072c01u ? 29u : (a0) == 0x10072c0cu ? 30u : (a0) == 0x10072c13u ? 31u : (a0) == 0x10072c16u ? 32u : (a0) == 0x10072c21u ? 33u : (a0) == 0x10072c2au ? 34u : 0u), (struct o_10072a70_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (struct o_10072a70_1 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

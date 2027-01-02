@@ -9,7 +9,7 @@ void CTkDrawCtrlCursol_ctor(struct o_10119da0_0 *param_1, uintptr_t *out_eax, ui
     *out_edx = 0x0u;
     uintptr_t puVar1;
     uint32_t iVar2;
-    (NetCellFont_ClearWords((struct o_10023290_v50 *)param_1), 0u);
+    (NetCellFont_ClearWords((struct o_100224d0_v747 *)param_1), 0u);
     param_1->f_0 = (uint16_t)2;
     iVar2 = 2;
     puVar1 = (uintptr_t)param_1;

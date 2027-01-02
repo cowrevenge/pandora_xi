@@ -22,7 +22,7 @@ uintptr_t YkWndMessage_Send_Uli(struct o_101ffbc0_0 *self, uintptr_t arg4, uintp
     {
         goto L_101ffbd9;
     }
-    (XI_AT(-8) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, in_zf, 0x7au, 0x7au >> 8, 0x7au >> 16, &pnx_callee_eax, &reg_edx));
+    (XI_AT(-8) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, reg_ebp, reg_ebx, reg_edi, reg_edx, reg_esi, 0u, 0u, 0u, in_zf, 0x7au, 0x7au >> 8, 0x7au >> 16, &pnx_callee_eax, &reg_edx));
     return reg_eax;
 L_101ffbd9:;
     self->f_1e0 = arg1;

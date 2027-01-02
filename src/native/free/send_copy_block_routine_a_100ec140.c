@@ -17,21 +17,21 @@ uint32_t send_copy_block_routine_a(uint32_t pnx_entry, uint32_t arg3, uint32_t i
     {
         case 1:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec140_10 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
             goto E_100ec149;
         case 2:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec140_10 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
             goto E_100ec171;
         case 3:
             eax = (*out_eax);
-            ecx = (uintptr_t)((struct o_100ec140_10 *)(*out_ecx));
+            ecx = (uint32_t)(*out_ecx);
             edx = (uint32_t)(*out_edx);
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -68,7 +68,7 @@ uint32_t send_copy_block_routine_a(uint32_t pnx_entry, uint32_t arg3, uint32_t i
             eax = ((struct o_10014220_v6 *)g_104dfd98)->f_3c130;
             ecx = g_104dfd98;
         E_100ec171:;
-            t1 = (uint32_t)((struct o_100ec140_v27 *)ecx)->f_3c134;
+            t1 = ((struct o_100ec140_v27 *)ecx)->f_3c134;
             *out_eax = eax;
             *out_edx = (uintptr_t)(&((struct o_100ec140_v27 *)ecx)->p_3bfd8);
             t2 = XI_CALL_AT(0, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)t1, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&((struct o_100ec140_v27 *)ecx)->p_3bfd8));

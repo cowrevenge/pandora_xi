@@ -6,11 +6,11 @@ void Processor_ApplyPair(uintptr_t param_1, uintptr_t param_2, uint32_t in_esi, 
 {
     if (param_1 == param_2)
     {
-        XI_CALL((uintptr_t)((struct o_1003b980_v6 *)((struct o_10027de0_v40 *)g_1047cf7c)->f_0)->f_b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_esi);
+        XI_CALL((uintptr_t)((struct o_100364e0_v203 *)((struct o_10027de0_v40 *)g_1047cf7c)->f_0)->f_b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_esi);
         *out_eax = param_1;
         return;
     }
-    XI_CALL((uintptr_t)((struct o_1003b980_v6 *)((struct o_10027de0_v40 *)g_1047cf7c)->f_0)->f_b4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)param_2);
+    XI_CALL((uintptr_t)((struct o_100364e0_v203 *)((struct o_10027de0_v40 *)g_1047cf7c)->f_0)->f_b4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)param_2);
     *out_eax = param_1;
     return;
 }

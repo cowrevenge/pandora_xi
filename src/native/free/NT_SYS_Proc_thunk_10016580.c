@@ -15,7 +15,7 @@ uint32_t NT_SYS_Proc_thunk(uint32_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, u
     uintptr_t reg_esi = in_esi;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
-    return (XI_AT(0) NT_SYS_Proc(0u, g_103601bc, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi));
+    return (uint32_t)(XI_AT(0) NT_SYS_Proc(0u, g_103601bc, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, in_fswx, in_of, in_pf, in_sf, in_zf, reg_ebx, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

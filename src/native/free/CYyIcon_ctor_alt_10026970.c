@@ -12,7 +12,7 @@ void CYyIcon_ctor_alt(struct o_10026970_0 *self)
     if (t1 != 0)
     {
         ecx = t1;
-        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)(ecx->f_0) + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         self->f_8 = 0;
     }
     return;

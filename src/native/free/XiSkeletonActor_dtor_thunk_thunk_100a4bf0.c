@@ -7,14 +7,14 @@ void XiSkeletonActor_dtor_thunk_thunk(struct o_100a4bd0_0 *param_1, uintptr_t in
 {
     XI_ENTER
     uintptr_t reg_eax = in_eax;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     param_1->f_0 = (struct o_100d4560_v312 *)c_1032d710;
     {
         *out_edx = in_edx;
-        reg_eax = (XI_AT(0) XiSkeletonActor_dtor_thunk((struct o_100ab290_0 *)param_1, (struct o_10054360_0 **)in_eax, reg_edi, reg_esi, 0u, 0u, 0u, 0u, out_ecx, out_edx));
+        reg_eax = (XI_AT(0) XiSkeletonActor_dtor_thunk((struct o_100ab270_0 *)param_1, in_eax, reg_edi, reg_esi, 0u, 0u, 0u, 0u, out_ecx, out_edx));
     }
     return;
 }

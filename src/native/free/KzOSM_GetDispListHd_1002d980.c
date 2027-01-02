@@ -17,15 +17,15 @@ void KzOSM_GetDispListHd(struct o_1002d980_0 *param_1, uint32_t in_ebp, uint32_t
     uintptr_t in_edx = in0_edx;
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10001e70_v187 *t1;
+    struct o_10001520_v178 *t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t4;
-    struct o_10001e70_v187 *t5;
+    struct o_10001520_v178 *t5;
     uintptr_t t6;
     uintptr_t t7;
     t1 = param_1->f_36;
-    t2 = ((XI_AT(-12) KzOSM_GetDispListHd_inner_step(0u, (uintptr_t)param_1, (struct o_1002d9a0_2 *)t1, (uintptr_t)t1, reg_ebp, reg_ebx, reg_edi, in_edx, (*out_esi), in_zf, reg_ebx, reg_edi, (struct o_10001e70_v187 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    t2 = ((XI_AT(-12) KzOSM_GetDispListHd_inner_step(0u, (uintptr_t)param_1, (struct o_1002d9a0_2 *)t1, (uintptr_t)t1, reg_ebp, reg_ebx, reg_edi, in_edx, (*out_esi), in_zf, reg_ebx, reg_edi, (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -33,7 +33,7 @@ void KzOSM_GetDispListHd(struct o_1002d980_0 *param_1, uint32_t in_ebp, uint32_t
     if (((uint16_t)t4) != 0u)
     {
         t5 = param_1->f_54;
-        t6 = ((XI_AT(-12) KzOSM_GetDispListHd_inner_step(0u, (uintptr_t)param_1, (struct o_1002d9a0_2 *)t5, eax, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), in_zf, reg_ebx, reg_edi, (struct o_10001e70_v187 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t6 = ((XI_AT(-12) KzOSM_GetDispListHd_inner_step(0u, (uintptr_t)param_1, (struct o_1002d9a0_2 *)t5, eax, reg_ebp, reg_ebx, reg_edi, edx, (*out_esi), in_zf, reg_ebx, reg_edi, (struct o_10001520_v178 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;

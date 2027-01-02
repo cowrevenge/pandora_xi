@@ -6,7 +6,7 @@
 #include "CD3DXRenderToSurface_ctor_102e88b8.h"
 #include "CD3DXRenderToSurface_scalar_deleting_dtor_102da783.h"
 
-uintptr_t D3DXCreateRenderToSurface(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_10010020_4 *arg7, struct o_1019f740_11 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t D3DXCreateRenderToSurface(void *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, struct o_10005a40_v6732 *arg7, struct o_1000d400_0 **arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -112,4 +112,4 @@ uintptr_t D3DXCreateRenderToSurface(void *self, uint32_t arg4, uint32_t arg5, ui
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCreateRenderToSurface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) D3DXCreateRenderToSurface((void *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10010020_4 *)(uintptr_t)(a4), (struct o_1019f740_11 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define D3DXCreateRenderToSurface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a12) D3DXCreateRenderToSurface((void *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10005a40_v6732 *)(uintptr_t)(a4), (struct o_1000d400_0 **)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

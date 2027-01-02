@@ -4,7 +4,7 @@
 
 void XiAtelBuff_fn_1008e130(struct o_1008e130_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(0x6ff < param_1->f_74)) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(0x6ff < param_1->f_74_2)) & 0xffu))));
     return;
 }
 

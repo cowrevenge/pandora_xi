@@ -10,7 +10,7 @@ uintptr_t ConfigSoftKeyboardMenu_OnInitialUpdatePrimitive(struct x_menu_conf13wi
     XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;

@@ -54,7 +54,7 @@ uintptr_t XiActor_CXiActor_GetName(struct o_10082f60_0 *self, uintptr_t in_edx, 
     *out_edx = edx;
     return (uintptr_t)(&g_1047d4f8);
 L_10082f98:;
-    return (uintptr_t)(&self->p_b8);
+    return (uintptr_t)(&self->a_74[17]);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

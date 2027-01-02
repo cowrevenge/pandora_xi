@@ -17,9 +17,9 @@ void XiEvent_CodeSetOwnRenderFlags0And1(struct o_100b3540_0 *param_1, uintptr_t 
     {
         eax = param_1->f_2_2;
         ecx = g_10480af0.a_0[param_1->f_2_2];
-        XiAtelBuff_SetEventHideFlag((struct o_1008aec0_0 *)ecx, 1u);
-        t1 = ((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 & 0xffff00ffu) | (((uint32_t)((uint8_t)(((uint32_t)((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 >> 8u) | 0x10u))) << 8u);
-        ((struct o_10077cf0_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 = t1;
+        XiAtelBuff_SetEventHideFlag((struct o_10003890_v365 *)ecx, 1u);
+        t1 = ((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 & 0xffff00ffu) | (((uint32_t)((uint8_t)(((uint32_t)((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 >> 8u) | 0x10u))) << 8u);
+        ((struct o_10077950_v12 *)g_10480af0.a_0[param_1->f_2_2])->f_124 = t1;
     }
     t2 = param_1->f_256;
     param_1->f_256 = (uint16_t)((uint16_t)(t2 + 1u));

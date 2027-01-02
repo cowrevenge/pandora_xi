@@ -23,8 +23,8 @@ L_100a1d5a:;
         goto L_100a1d73;
     }
     eax = g_10480af0.a_0[(int32_t)((uint32_t)ecx)];
-    t1 = ((struct o_10077cf0_v12 *)eax)->f_74;
-    if (((struct o_10077cf0_v12 *)eax)->f_78 == param_1)
+    t1 = ((struct o_10077950_v12 *)eax)->f_74;
+    if (((struct o_10077950_v12 *)eax)->f_78 == param_1)
     {
         goto L_100a1d93;
     }
@@ -56,7 +56,7 @@ L_100a1d8e:;
         return;
     }
 L_100a1d93:;
-    t2 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ecx)])->f_210;
+    t2 = ((struct o_10077950_v12 *)g_10480af0.a_0[(int32_t)((uint32_t)ecx)])->f_210;
     if (((uint16_t)t2) != 0u)
     {
         eax = g_10480af0.a_0[(int32_t)((uint32_t)ecx)] + 0x214u;

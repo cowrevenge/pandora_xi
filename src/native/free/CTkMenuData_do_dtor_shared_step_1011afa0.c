@@ -25,16 +25,16 @@ uintptr_t CTkMenuData_do_dtor_shared_step(struct o_1011afa0_0 *self, uint32_t ar
     {
         goto L_1011afe5;
     }
-    if (((int32_t)(((struct o_n18118 *)((unsigned char *)self - 4))->f_0 - 1u)) < 0)
+    if (((int32_t)(((struct o_n22110 *)((unsigned char *)self - 4))->f_0 - 1u)) < 0)
     {
-        eax = ((struct o_n18118 *)((unsigned char *)self - 4))->f_0 - 1u;
-        ecx = ((struct o_n18118 *)((unsigned char *)self - 4))->f_0 * 5u;
+        eax = ((struct o_n22110 *)((unsigned char *)self - 4))->f_0 - 1u;
+        ecx = ((struct o_n22110 *)((unsigned char *)self - 4))->f_0 * 5u;
         edx = in_edx;
     }
     else
     {
-        eax = ((struct o_n18118 *)((unsigned char *)self - 4))->f_0 - 1u;
-        esi = (uintptr_t)(&self->a_0_20[(int32_t)(((struct o_n18118 *)((unsigned char *)self - 4))->f_0)]);
+        eax = ((struct o_n22110 *)((unsigned char *)self - 4))->f_0 - 1u;
+        esi = (uintptr_t)(&self->a_0[(int32_t)(((struct o_n22110 *)((unsigned char *)self - 4))->f_0)]);
         edx = in_edx;
         edi = eax + 1u;
     L_1011afc1:;
@@ -58,12 +58,12 @@ uintptr_t CTkMenuData_do_dtor_shared_step(struct o_1011afa0_0 *self, uint32_t ar
     if (arg1 & 1u)
     {
         *out_edx = edx;
-        (XI_AT(-20) operator_delete((uintptr_t)(((struct o_n18118 *)((unsigned char *)self - 4))), out_eax, out_ecx));
+        (XI_AT(-20) operator_delete((uintptr_t)(((struct o_n22110 *)((unsigned char *)self - 4))), out_eax, out_ecx));
         t4 = (uint32_t)(*out_edx);
         edx = t4;
     }
     *out_edx = edx;
-    return (uintptr_t)(((struct o_n18118 *)((unsigned char *)self - 4)));
+    return (uintptr_t)(((struct o_n22110 *)((unsigned char *)self - 4)));
 L_1011afe5:;
     *out_eax = in_eax;
     *out_edx = in_edx;

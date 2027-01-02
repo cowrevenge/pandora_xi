@@ -1,29 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008e260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008e260 */
+#define XI_TYPED
 #include "Actor_FindByField2a4_1008e260.h"
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 
-uint32_t Actor_FindByField2a4(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Actor_FindByField2a4(struct o_1008e220_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = YkWndPartyLeader1_fn_100e8b80(0u, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         eax = t1;
         edx = t3;
@@ -32,19 +30,18 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t1;
     ecx = t2;
     edx = t3;
-L_1008e271: ;
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (24)) == xi_ld16(self + (676)))
+L_1008e271:;
+    if (((struct o_100446a0_v238 *)eax)->f_18 == self->f_2a4)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (24));
+        eax = ((uint32_t)eax & 0xffff0000u) | ((struct o_100446a0_v238 *)eax)->f_18;
         goto L_1008e28b;
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (XI_AT(-8) NetCellFont_SelectNext((*out_edx), (*out_edx), &pnx_callee_eax, out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (t4 != 0u)
+    if (t4 != 0)
     {
         eax = t4;
         ecx = t5;
@@ -53,11 +50,13 @@ L_1008e271: ;
     }
     eax = t4;
     edx = t6;
-L_1008e287: ;
+L_1008e287:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-L_1008e28b: ;
+    return (uint32_t)eax & 0xffffff00u;
+L_1008e28b:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Actor_FindByField2a4(a0, a1, a2, a3, a4) (XI_SP(a2) Actor_FindByField2a4((struct o_1008e220_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -1,51 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10076520 */
 #define XI_TYPED
 #include "CMoTask_DrawQuadDynVB_10076520.h"
+#include "CMoVuElem_Draw_10043f40.h"
+#include "DynVB_Lock_10044130.h"
+#include "DynVB_Reserve_10044010.h"
+#include "DynVB_Unlock_100441a0.h"
 #include "TexRef_SetTexture_10075960.h"
 
-/* not converted yet: CMoVuElem_Draw */
-#ifdef XI_JUDGE32
-#include "CMoVuElem_Draw_10043f40.h"
-#ifdef XI_STACK
-#define CMoVuElem_Draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(CMoVuElem_Draw)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CMoVuElem_Draw(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(CMoVuElem_Draw)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CMoVuElem_Draw(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CMoVuElem_Draw(sp, ...) (CMoVuElem_Draw)(__VA_ARGS__)
-#endif
-/* not converted yet: DynVB_Reserve */
-#ifdef XI_JUDGE32
-#include "DynVB_Reserve_10044010.h"
-#ifdef XI_STACK
-#define DynVB_Reserve(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(DynVB_Reserve)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define DynVB_Reserve(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(DynVB_Reserve)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t DynVB_Reserve(uintptr_t, uintptr_t, uintptr_t *);
-#define DynVB_Reserve(sp, ...) (DynVB_Reserve)(__VA_ARGS__)
-#endif
-/* not converted yet: DynVB_Lock */
-#ifdef XI_JUDGE32
-#include "DynVB_Lock_10044130.h"
-#ifdef XI_STACK
-#define DynVB_Lock(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(DynVB_Lock)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#else
-#define DynVB_Lock(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(DynVB_Lock)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
-#endif
-#else
-extern uintptr_t DynVB_Lock(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define DynVB_Lock(sp, ...) (DynVB_Lock)(__VA_ARGS__)
-#endif
-/* not converted yet: DynVB_Unlock */
-#ifdef XI_JUDGE32
-#include "DynVB_Unlock_100441a0.h"
-#define DynVB_Unlock(a0) ((uintptr_t)(uint32_t)(DynVB_Unlock)((unsigned char *)(uintptr_t)(a0)))
-#else
-extern uintptr_t DynVB_Unlock(uintptr_t);
-#endif
 void CMoTask_DrawQuadDynVB(struct o_10025860_0 **self, struct o_10026ef0_0 *arg1, struct o_10026ef0_0 *arg2, uint32_t arg3, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -109,10 +70,10 @@ void CMoTask_DrawQuadDynVB(struct o_10025860_0 **self, struct o_10026ef0_0 *arg1
     uintptr_t t45;
     uintptr_t t46;
     *out_edx = in_edx;
-    t1 = ((uint32_t)DynVB_Reserve(-16, (uintptr_t)((struct o_1003d640_21 *)(*out_ecx)), 4u, out_ecx));
+    t1 = (uint32_t)DynVB_Reserve((struct o_10044010_0 *)((struct o_1003e6b0_v121 *)(*out_ecx)), 4u, out_ecx);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = ((struct o_10076520_t3 *)DynVB_Lock(-12, 0x0u, (uintptr_t)g_1047bba8, (*out_eax), reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, reg_esi, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t3 = ((struct o_10076520_t3 *)(XI_AT(-12) DynVB_Lock(0u, (struct o_1003fee0_v743 *)g_1047bba8, (*out_eax), reg_ebx, reg_edi, reg_esi, reg_ebx, reg_edi, (struct o_100224d0_v779 **)reg_esi, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     t4 = (*out_edx);
     t3->f_60 = 0x3f800000u;
     t3->f_44 = 0x3f800000u;
@@ -151,7 +112,7 @@ void CMoTask_DrawQuadDynVB(struct o_10025860_0 **self, struct o_10026ef0_0 *arg1
     t3->f_6c = (float)((float)d12);
     t3->f_50 = (float)((float)d12);
     *out_edx = t4;
-    t13 = DynVB_Unlock((uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx)));
+    t13 = DynVB_Unlock(((struct o_1003e6b0_v181 *)(*out_ecx)));
     t14 = (*out_edx);
     if (((uint8_t)arg3) == 0u)
     {
@@ -166,63 +127,59 @@ void CMoTask_DrawQuadDynVB(struct o_10025860_0 **self, struct o_10026ef0_0 *arg1
         t15 = (*out_edx);
         edx = t15;
     }
-    t16 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t16 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     t17 = *((uintptr_t *)t16);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t17)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t17, (uintptr_t)0u, 4u, (uintptr_t)t16, (uintptr_t)0u, (uintptr_t)0x18u, (uintptr_t)0u);
-    t18 = (uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx));
-    t19 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t17)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t17, (uintptr_t)0u, 4u, (uintptr_t)t16, (uintptr_t)0u, (uintptr_t)0x18u, (uintptr_t)0u);
+    t18 = (uintptr_t)((struct o_1003e6b0_v181 *)(*out_ecx));
+    t19 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_edx = *((uintptr_t *)t19);
     t20 = *((uintptr_t *)t19);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t20)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t18, (uintptr_t)0u, 4u, (uintptr_t)t19, (uintptr_t)0u, (uintptr_t)0xbu, (uintptr_t)0u);
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t20)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t18, (uintptr_t)0u, 4u, (uintptr_t)t19, (uintptr_t)0u, (uintptr_t)0xbu, (uintptr_t)0u);
     t21 = (*out_edx);
-    t22 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t22 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     t23 = *((uintptr_t *)t22);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t23)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t23, (uintptr_t)0u, 4u, (uintptr_t)t22, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)2u);
-    t24 = (uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx));
-    t25 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t23)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t23, (uintptr_t)0u, 4u, (uintptr_t)t22, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)2u);
+    t24 = (uintptr_t)((struct o_1003e6b0_v181 *)(*out_ecx));
+    t25 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_edx = *((uintptr_t *)t25);
     t26 = *((uintptr_t *)t25);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t26)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 4u, (uintptr_t)t25, (uintptr_t)0u, (uintptr_t)2u, (uintptr_t)2u);
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t26)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t24, (uintptr_t)0u, 4u, (uintptr_t)t25, (uintptr_t)0u, (uintptr_t)2u, (uintptr_t)2u);
     t27 = (*out_edx);
-    t28 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t28 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     t29 = *((uintptr_t *)t28);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t29)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t29, (uintptr_t)0u, 4u, (uintptr_t)t28, (uintptr_t)0u, (uintptr_t)4u, (uintptr_t)2u);
-    t30 = (uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx));
-    t31 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t29)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t29, (uintptr_t)0u, 4u, (uintptr_t)t28, (uintptr_t)0u, (uintptr_t)4u, (uintptr_t)2u);
+    t30 = (uintptr_t)((struct o_1003e6b0_v181 *)(*out_ecx));
+    t31 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_edx = *((uintptr_t *)t31);
     t32 = *((uintptr_t *)t31);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t32)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t30, (uintptr_t)0u, 4u, (uintptr_t)t31, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)0u);
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t32)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t30, (uintptr_t)0u, 4u, (uintptr_t)t31, (uintptr_t)0u, (uintptr_t)5u, (uintptr_t)0u);
     t33 = (*out_edx);
-    t34 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t34 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     t35 = *((uintptr_t *)t34);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t35)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t35, (uintptr_t)0u, 4u, (uintptr_t)t34, (uintptr_t)0u, (uintptr_t)0x10u, (uintptr_t)2u);
-    t36 = (uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx));
-    t37 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t35)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t35, (uintptr_t)0u, 4u, (uintptr_t)t34, (uintptr_t)0u, (uintptr_t)0x10u, (uintptr_t)2u);
+    t36 = (uintptr_t)((struct o_1003e6b0_v181 *)(*out_ecx));
+    t37 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_edx = *((uintptr_t *)t37);
     t38 = *((uintptr_t *)t37);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t38)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t36, (uintptr_t)0u, 4u, (uintptr_t)t37, (uintptr_t)0u, (uintptr_t)0x11u, (uintptr_t)2u);
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t38)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t36, (uintptr_t)0u, 4u, (uintptr_t)t37, (uintptr_t)0u, (uintptr_t)0x11u, (uintptr_t)2u);
     t39 = (*out_edx);
-    t40 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t40 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     t41 = *((uintptr_t *)t40);
-    XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t41)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t41, (uintptr_t)0u, 4u, (uintptr_t)t40, (uintptr_t)1u, (uintptr_t)1u, (uintptr_t)1u);
-    t42 = (uintptr_t)((struct o_1003e6b0_v75 *)(*out_ecx));
-    t43 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t41)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t41, (uintptr_t)0u, 4u, (uintptr_t)t40, (uintptr_t)1u, (uintptr_t)1u, (uintptr_t)1u);
+    t42 = (uintptr_t)((struct o_1003e6b0_v181 *)(*out_ecx));
+    t43 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_eax = t43;
     *out_edx = *((uintptr_t *)t43);
     t44 = *((uintptr_t *)t43);
-    t45 = XI_CALL_AT(-8, (uintptr_t)((struct o_1003e9a0_v67 *)t44)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t42, (uintptr_t)0u, 4u, (uintptr_t)t43, (uintptr_t)1u, (uintptr_t)4u, (uintptr_t)1u);
+    t45 = XI_CALL_AT(-8, (uintptr_t)((struct o_1003d9a0_v172 *)t44)->f_fc, 0x12u, (uintptr_t)0u, (uintptr_t)t42, (uintptr_t)0u, 4u, (uintptr_t)t43, (uintptr_t)1u, (uintptr_t)4u, (uintptr_t)1u);
     t46 = (*out_edx);
     {
         l_c.f_0 = 0xffffffffu;
-        CMoVuElem_Draw(-32, (uintptr_t)g_1047bba8, 0u, 0u, 2u, 5u, reg_ebx, &pnx_callee_ebx, out_ecx, out_edx);
+        (XI_AT(-32) CMoVuElem_Draw((struct o_10043f40_0 *)g_1047bba8, 0u, 0u, 2u, 5u, reg_ebx, &pnx_callee_ebx, out_ecx, out_edx));
     }
     return;
 }
 
-#undef CMoVuElem_Draw
-#undef DynVB_Reserve
-#undef DynVB_Lock
-#undef DynVB_Unlock
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

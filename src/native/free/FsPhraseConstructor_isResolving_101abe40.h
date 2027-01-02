@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsPhraseConstructor_isResolving(struct o_10038720_v130 *param_1, uintptr_t *out_eax);
+void FsPhraseConstructor_isResolving(struct o_101abe40_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsPhraseConstructor_isResolving(a0, a1) FsPhraseConstructor_isResolving((struct o_10038720_v130 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FsPhraseConstructor_isResolving(a0, a1) FsPhraseConstructor_isResolving((struct o_101abe40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

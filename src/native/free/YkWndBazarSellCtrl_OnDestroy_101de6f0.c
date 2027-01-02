@@ -14,8 +14,8 @@ uintptr_t YkWndBazarSellCtrl_OnDestroy(uint32_t pnx_entry, struct o_101de6f0_1 *
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_eax = in_eax;
     uint32_t eax;
-    uintptr_t edx;
-    uintptr_t t1;
+    uint32_t edx;
+    uint32_t t1;
     switch (pnx_entry)
     {
         case 1:
@@ -48,7 +48,7 @@ uintptr_t YkWndBazarSellCtrl_OnDestroy(uint32_t pnx_entry, struct o_101de6f0_1 *
             pnx_callee_eax = reg_eax;
             (gcBazaarOpenSet(&pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
         }
-        t1 = (*out_edx);
+        t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
 E_101de6ff:;

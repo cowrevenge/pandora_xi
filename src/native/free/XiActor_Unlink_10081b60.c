@@ -8,7 +8,7 @@ void XiActor_Unlink(struct o_10081b60_0 *param_1)
     {
         if (param_1->f_58 == 0)
         {
-            g_1047d578 = param_1->f_54;
+            g_1047d578 = (struct o_10081ae0_v7 *)param_1->f_54;
         }
         else
         {
@@ -16,7 +16,7 @@ void XiActor_Unlink(struct o_10081b60_0 *param_1)
         }
         if (param_1->f_54 != 0)
         {
-            param_1->f_54->f_58 = (struct o_n17970 *)param_1->f_58;
+            param_1->f_54->f_58 = (uintptr_t)param_1->f_58;
         }
         param_1->f_88_4 = (uint32_t)(param_1->f_88_4 & 0xfffffffd);
     }

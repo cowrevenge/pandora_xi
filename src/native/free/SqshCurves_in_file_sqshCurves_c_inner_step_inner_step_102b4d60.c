@@ -17,30 +17,30 @@ uint32_t SqshCurves_in_file_sqshCurves_c_inner_step_inner_step(void *self, uint3
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101768a0_v76 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_100c63d0_v5265 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     uint32_t l_1c;
-    struct o_10014390_v713 l_18;
+    struct o_10005a40_v6653 l_18;
     uint32_t l_14;
     uint32_t l_10;
-    struct o_101768a0_v76 l_c;
+    struct o_100c63d0_v5265 l_c;
 #endif
     double d1;
     double d15;
@@ -206,7 +206,7 @@ L_102b4dfc:;
 L_102b4e13:;
     l_10 = (uint32_t)(ebx + 1u);
     d23 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0x8) - ((double)((int32_t)loc_10))));
-    ((struct o_10014390_v713 *)&l_c.p_4)->f_0 = (float)((float)d23);
+    ((struct o_10005a40_v6653 *)&l_c.p_4)->f_0 = (float)((float)d23);
     if (((int32_t)(ebx + 1u)) < ((int32_t)ebx))
     {
         goto L_102b4e57;
@@ -219,7 +219,7 @@ L_102b4e2a:;
     l_38.f_0 = edi;
     l_3c.f_0 = ebp;
     d24 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0xc) - ((double)((int32_t)loc_10))));
-    ((struct o_10014390_v713 *)&l_c.p_8)->f_0 = (float)((float)d24);
+    ((struct o_10005a40_v6653 *)&l_c.p_8)->f_0 = (float)((float)d24);
     *out_ecx = ecx;
     *out_edx = edx;
     SqshCurves_in_file_sqshCurves_c_inner_step_inner_step_inner_step((struct o_102b4e80_0 *)(&l_c), ebp, edi, esi, pnx_st, pnx_top, 0u, out_ecx, out_edx);

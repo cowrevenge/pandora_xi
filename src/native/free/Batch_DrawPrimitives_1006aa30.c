@@ -25,19 +25,19 @@ uint32_t Batch_DrawPrimitives(uint32_t pnx_entry, struct o_1006aa30_1 *self, uin
     uint32_t ebp;
     uint32_t edi;
     uintptr_t edx;
-    uint32_t loc_4;
-    uint32_t t1;
+    uintptr_t loc_4;
+    uintptr_t t1;
     uint32_t t10;
     uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
-    struct o_1006aa30_t3 **t14;
+    uintptr_t t13;
+    uintptr_t t14;
     struct o_1006aa30_t3 *t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t18;
     struct o_1006aa30_t3 *t19;
-    struct o_1006aa30_t3 **t2;
+    uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
     uint32_t t22;
@@ -149,34 +149,34 @@ uint32_t Batch_DrawPrimitives(uint32_t pnx_entry, struct o_1006aa30_1 *self, uin
         loc_4 = 0u;
     L_1006aa51:;
     E_1006aa51:;
-        t1 = (uint32_t)self->f_20;
+        t1 = self->f_20;
         t2 = ((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t3 = *t2;
+        t3 = *((struct o_1006aa30_t3 **)t2);
         XI_CALL_AT(-20, (uintptr_t)t3->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)t1);
         t4 = (uint32_t)(*out_ecx);
         t5 = self->f_20;
         *out_eax = t5;
-        *out_edx = (uintptr_t)((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t6 = (uintptr_t)((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t7 = *((struct o_1006aa30_2 *)arg1)->f_ebc;
+        *out_edx = ((struct o_1006aa30_2 *)arg1)->f_ebc;
+        t6 = ((struct o_1006aa30_2 *)arg1)->f_ebc;
+        t7 = *((struct o_1006aa30_t3 **)((struct o_1006aa30_2 *)arg1)->f_ebc);
         {
-            pnx_callee_eax = (uint32_t)(*out_eax);
+            pnx_callee_eax = (*out_eax);
             t8 = (Gfx_CalcFVFStride(t5, &pnx_callee_eax), pnx_callee_eax);
         }
         t9 = (*out_edx);
         t10 = self->f_4;
         XI_CALL_AT(-20, (uintptr_t)t7->f_14c, 0x12u, (uintptr_t)0u, (uintptr_t)t10, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)0u, (uintptr_t)t10, (uintptr_t)t8);
-        t11 = ((uint32_t)((int16_t)self->f_18->a_0[(int32_t)edi])) - 2u;
+        t11 = ((uint32_t)((int16_t)self->f_18[(int32_t)edi])) - 2u;
         *out_ebx = arg1;
-        (XI_AT(-36) KO_MapLocation_fn_1000cb20((struct o_1000cb20_0 *)((struct o_1006aa30_2 *)arg1)->f_dc8, 5u, loc_4, t11, (uint32_t)(*out_ebp), (*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_edx));
-        t12 = loc_4 + ((uint32_t)((int16_t)self->f_18->a_0[(int32_t)edi]));
+        (XI_AT(-36) KO_MapLocation_fn_1000cb20((struct o_1000cb20_0 *)((struct o_1006aa30_2 *)arg1)->f_dc8, 5u, loc_4, t11, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_edx));
+        t12 = (uint32_t)loc_4 + ((uint32_t)((int16_t)self->f_18[(int32_t)edi]));
         if (((int32_t)(edi + 1u)) < ((int32_t)self->f_c))
         {
             edi = edi + 1u;
             loc_4 = t12;
             goto L_1006aa51;
         }
-        edx = (uint32_t)((int16_t)self->f_18->a_0[(int32_t)edi]);
+        edx = (uint32_t)((int16_t)self->f_18[(int32_t)edi]);
         ebp = t12;
         loc_4 = t12;
     }
@@ -185,18 +185,18 @@ E_1006aab8:;
     if (self->f_8 != 0u)
     {
     E_1006aabf:;
-        t13 = (uint32_t)self->f_20;
+        t13 = self->f_20;
         t14 = ((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t15 = *t14;
+        t15 = *((struct o_1006aa30_t3 **)t14);
         XI_CALL_AT(-20, (uintptr_t)t15->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)t15, (uintptr_t)0u, 2u, (uintptr_t)t14, (uintptr_t)t13);
         t16 = (uint32_t)(*out_ecx);
         t17 = self->f_20;
         *out_eax = t17;
-        *out_edx = (uintptr_t)((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t18 = (uintptr_t)((struct o_1006aa30_2 *)arg1)->f_ebc;
-        t19 = *((struct o_1006aa30_2 *)arg1)->f_ebc;
+        *out_edx = ((struct o_1006aa30_2 *)arg1)->f_ebc;
+        t18 = ((struct o_1006aa30_2 *)arg1)->f_ebc;
+        t19 = *((struct o_1006aa30_t3 **)((struct o_1006aa30_2 *)arg1)->f_ebc);
         {
-            pnx_callee_eax = (uint32_t)(*out_eax);
+            pnx_callee_eax = (*out_eax);
             t20 = (Gfx_CalcFVFStride(t17, &pnx_callee_eax), pnx_callee_eax);
         }
         t21 = (*out_edx);
@@ -205,7 +205,7 @@ E_1006aab8:;
         t24 = self->f_14;
         *out_ebx = arg1;
         *out_edx = t24;
-        (XI_AT(-36) KO_MapLocation_fn_1000cb20((struct o_1000cb20_0 *)((struct o_1006aa30_2 *)arg1)->f_dc8, 4u, 0u, t24, (uint32_t)(*out_ebp), (*out_ebx), (uint32_t)(*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_edx));
+        (XI_AT(-36) KO_MapLocation_fn_1000cb20((struct o_1000cb20_0 *)((struct o_1006aa30_2 *)arg1)->f_dc8, 4u, 0u, t24, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, &pnx_callee_ebx, out_edx));
         t25 = (*out_edx);
         edx = t25;
     }
@@ -215,7 +215,7 @@ E_1006ab07:;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return ebp + self->f_14;
+    return ebp + (uint32_t)self->f_14;
 }
 
 #undef l_10

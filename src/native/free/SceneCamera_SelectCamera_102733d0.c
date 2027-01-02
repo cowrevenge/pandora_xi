@@ -1,106 +1,97 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102733d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102733d0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "SceneCamera_SelectCamera_102733d0.h"
 #include "SceneCamera_SetCameraEntry_102734b0.h"
 #include "SqsnScene_SetCursorIfInRange_1028f4c0.h"
 #include "SqsnScene_SetEntryField8_1028ec50.h"
 
-void SceneCamera_SelectCamera(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SceneCamera_SelectCamera(uintptr_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    XI_ENTER
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
+    double d2;
     double d3;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = (XI_GLOBAL(uint32_t, 0x1099b0f4u));
-    d2 = (double)(XI_GLOBAL(float, 0x1099b138u));
-    d3 = (double)(XI_GLOBAL(float, 0x103295d8u));
-    XI_GLOBAL(uint32_t, 0x1099b12cu) = (uint32_t)(t1);
-;
-    XI_GLOBAL(uint32_t, 0x1099b0f4u) = (uint32_t)(arg1);
-;
-    XI_GLOBAL(uint32_t, 0x1099b130u) = (uint32_t)(arg1);
-;
+    uintptr_t t1;
+    struct o_102710d0_v26 *t10;
+    struct o_102710d0_v20 *t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = g_1099b0f4;
+    d2 = (double)g_1099b138;
+    d3 = (double)g_103295d8;
+    g_1099b12c = t1;
+    g_1099b0f4 = arg1;
+    g_1099b130 = arg1;
     if (!(d2 <= d3))
     {
         ecx = t1;
         goto L_1027343b;
     }
     ecx = t1;
-    t4 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + arg1 * 4u));
+    t4 = g_1099b1b4.a_0[(int32_t)((uint32_t)arg1)];
     *out_eax = t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t4), 0u);
+    t5 = SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t4);
     eax = t5;
     esi = 0u;
-L_10273417: ;
-    t6 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + (XI_GLOBAL(uint32_t, 0x1099b0f4u)) * 4u));
+L_10273417:;
+    t6 = g_1099b1b4.a_0[(int32_t)((uint32_t)g_1099b0f4)];
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, t6), 0u);
-    if ((int32_t)(esi + 1u) < 4)
+    t7 = SqsnScene_SetEntryField8((struct o_102789b0_3 *)(&g_1099b13c), esi, t6);
+    if (((int32_t)(esi + 1u)) < 4)
     {
         eax = t7;
         esi = esi + 1u;
         goto L_10273417;
     }
     return;
-L_1027343b: ;
-    t8 = (XI_GLOBAL(uint32_t, 0x1099b0d8u));
-    XI_GLOBAL(uint32_t, 0x1099b134u) = (uint32_t)(0u);
-;
-    t9 = (t8 & 0xffff00ffu) | (uint8_t)(t8 >> 8u | 1u) << 8u;
-    XI_GLOBAL(uint32_t, 0x1099b0d8u) = (uint32_t)(t9);
-;
-    t10 = 0x1099b33cu + ecx * 0x7cu;
-    t11 = 0x1099b1d0u + ecx * 0x34u;
-    *out_ecx = ecx * 0xdu;
-    *out_edx = t11;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (SceneCamera_SetCameraEntry(6u, t11, t10, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+L_1027343b:;
+    t8 = g_1099b0d8.f_0_4;
+    *(uint32_t *)&g_1099b134 = 0u;
+    t9 = ((uint32_t)t8 & 0xffff00ffu) | (((uint8_t)(((uint32_t)t8 >> 8u) | 1u)) << 8u);
+    g_1099b0d8.f_0_4 = t9;
+    t10 = (struct o_102710d0_v26 *)((r_1099b1d0 + XI_BY(0x16c, 0x2c4) + ((int32_t)((uint32_t)ecx)) * XI_BY(124, 220)));
+    t11 = (struct o_102710d0_v20 *)((r_1099b1d0 + ((int32_t)((uint32_t)ecx)) * XI_BY(52, 84)));
+    *out_ecx = (uint32_t)ecx * 0xdu;
+    *out_edx = (uintptr_t)t11;
+    ((XI_AT(-20) SceneCamera_SetCameraEntry(6u, (struct o_102734b0_1 *)t11, (struct o_102734b0_2 *)t10, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (uint32_t)pnx_callee_eax);
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
+    *out_eax = g_1099b1cc;
     *out_edx = t13;
-    t14 = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t15 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t14), 0u);
+    t14 = g_1099b1cc;
+    t15 = SqsnScene_SetCursorIfInRange((struct o_1028f4c0_0 *)(&g_1099b13c), t14);
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
     esi = 0u;
-L_1027348b: ;
+L_1027348b:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t17 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, (XI_GLOBAL(uint32_t, 0x1099b1ccu))), 0u);
+    t17 = SqsnScene_SetEntryField8((struct o_102789b0_3 *)(&g_1099b13c), esi, g_1099b1cc);
     t18 = (*out_edx);
-    if ((int32_t)(esi + 1u) < 4)
+    if (((int32_t)(esi + 1u)) < 4)
     {
         eax = t17;
         edx = t18;
@@ -109,3 +100,6 @@ L_1027348b: ;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SceneCamera_SelectCamera(a0, a1, a2, a3, a4) (XI_SP(a1) SceneCamera_SelectCamera((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

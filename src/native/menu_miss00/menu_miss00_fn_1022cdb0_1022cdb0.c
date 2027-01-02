@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "menu_miss00_fn_1022cdb0_1022cdb0.h"
 #include "KaMenuAbilitySel_wraps_mojishadow_10220d90.h"
-
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -25,16 +14,16 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
-#define l_40 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-64)))
+#define l_40 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
 #define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_n18598 *)(uintptr_t)(xi_my + (-48)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_30 (*(struct o_n22545 *)(uintptr_t)(xi_my + (-48)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_n18598 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_n22545 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
@@ -44,16 +33,16 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
-    struct o_10010020_4 l_40;
+    struct o_10005a40_v6732 l_40;
     struct o_100013c0_t3 l_3c;
     struct o_100013c0_t3 l_38;
     struct o_100013c0_t3 l_34;
-    struct o_n18598 l_30;
-    struct o_10010020_4 l_24;
+    struct o_n22545 l_30;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_n18598 l_18;
-    struct o_10010020_4 l_c;
+    struct o_n22545 l_18;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -67,7 +56,7 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t12;
     struct o_1022cdb0_1 *t2;
     uintptr_t t3;
@@ -97,7 +86,7 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     l_40.f_0 = 9u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = StringPageDestroyAll(-68, (uintptr_t)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4au, (*out_edx), 9u, 0x4au, &pnx_callee_eax, out_ecx, out_edx);
+    t1 = StringPageDestroyAll((void *)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4au, (*out_edx), 9u, 0x4au, &pnx_callee_eax, out_ecx, out_edx);
     t2 = ((struct o_1022cdb0_1 *)(*out_ecx));
     t3 = (*out_edx);
     l_44.f_0 = 0xecu;
@@ -107,7 +96,7 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     ((struct o_100013c0_t3 *)&l_30.a_0[0].f_8)->f_0 = 0x14u;
     *out_ecx = (uintptr_t)t2;
     *out_edx = t3;
-    t4 = StringPageDestroyAll(-76, (uintptr_t)((struct o_1022cdb0_1 *)(*out_ecx)), 0xecu, (*out_edx), 9u, 0xecu, &pnx_callee_eax, out_ecx, out_edx);
+    t4 = StringPageDestroyAll((void *)((struct o_1022cdb0_1 *)(*out_ecx)), 0xecu, (*out_edx), 9u, 0xecu, &pnx_callee_eax, out_ecx, out_edx);
     t5 = ((struct o_1022cdb0_1 *)(*out_ecx));
     t6 = (*out_edx);
     l_4c.f_0 = 0x4bu;
@@ -117,7 +106,7 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     l_1c.f_0 = 0x28u;
     *out_ecx = (uintptr_t)t5;
     *out_edx = t6;
-    t7 = StringPageDestroyAll(-84, (uintptr_t)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4bu, (*out_edx), 9u, 0x4bu, &pnx_callee_eax, out_ecx, out_edx);
+    t7 = StringPageDestroyAll((void *)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4bu, (*out_edx), 9u, 0x4bu, &pnx_callee_eax, out_ecx, out_edx);
     t8 = (uintptr_t)((struct o_1022cdb0_1 *)(*out_ecx));
     t9 = (*out_edx);
     l_54.f_0 = 0x4cu;
@@ -125,7 +114,7 @@ uint32_t menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct o_1022cdb0_1 *self, 
     l_18.a_0[0].f_0 = t7;
     ((struct o_100013c0_t3 *)&l_18.a_0[0].f_4)->f_0 = 0xau;
     ((struct o_100013c0_t3 *)&l_18.a_0[0].f_8)->f_0 = 0x14u;
-    t10 = StringPageDestroyAll(-92, (uintptr_t)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4cu, (*out_edx), 9u, 0x4cu, &pnx_callee_eax, out_ecx, out_edx);
+    t10 = StringPageDestroyAll((void *)((struct o_1022cdb0_1 *)(*out_ecx)), 0x4cu, (*out_edx), 9u, 0x4cu, &pnx_callee_eax, out_ecx, out_edx);
     l_c.f_0 = t10;
     l_8.f_0 = 0xau;
     l_4.f_0 = 0x28u;
@@ -157,7 +146,6 @@ E_1022ce46:;
     return t11;
 }
 
-#undef StringPageDestroyAll
 #undef l_18
 #undef l_1c
 #undef l_20
@@ -178,4 +166,4 @@ E_1022ce46:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_miss00_fn_1022cdb0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a9) menu_miss00_fn_1022cdb0(((a0) == 0x1022ce42u ? 1u : (a0) == 0x1022ce46u ? 2u : 0u), (struct o_1022cdb0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define menu_miss00_fn_1022cdb0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) menu_miss00_fn_1022cdb0(((a0) == 0x1022ce42u ? 1u : (a0) == 0x1022ce46u ? 2u : 0u), (struct o_1022cdb0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

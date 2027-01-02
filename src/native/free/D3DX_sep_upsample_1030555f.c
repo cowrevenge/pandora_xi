@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_sep_upsample_1030555f.h"
 
-uintptr_t D3DX_sep_upsample(uint32_t pnx_entry, uint32_t arg5, uintptr_t *arg6, uint32_t *arg2, uint32_t *arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_1030555f_9 *machine_ebx, uintptr_t machine_edi, struct o_1030555f_11 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x1c, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t D3DX_sep_upsample(uint32_t pnx_entry, uint32_t arg5, struct o_10005a40_v6146 *arg6, uint32_t *arg2, uint32_t *arg3, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_1030555f_9 *machine_ebx, uintptr_t machine_edi, struct o_1030555f_11 *machine_esi, uintptr_t arg_0x4, uintptr_t arg_0x1c, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -208,9 +208,9 @@ uintptr_t D3DX_sep_upsample(uint32_t pnx_entry, uint32_t arg5, uintptr_t *arg6, 
         L_10305590:;
         E_10305590:;
             t2 = ((((struct o_1030555f_v65 *)edi)[22].f_0 * (*arg3)) * 4u) + arg2[(int32_t)((uint32_t)arg_0x4)];
-            XI_CALL_AT(-20, (uintptr_t)((struct o_1030555f_v65 *)edi)[10].f_0, 0x12u, (uintptr_t)0u, (uintptr_t)arg2[(int32_t)((uint32_t)arg_0x4)], (uintptr_t)0u, 4u, (uintptr_t)((struct o_10074380_v20 *)ebx), (uintptr_t)loc_8, (uintptr_t)t2, (uintptr_t)((struct o_1030555f_v65 *)edi));
+            XI_CALL_AT(-20, (uintptr_t)((struct o_1030555f_v65 *)edi)[10].f_0, 0x12u, (uintptr_t)0u, (uintptr_t)arg2[(int32_t)((uint32_t)arg_0x4)], (uintptr_t)0u, 4u, (uintptr_t)((struct o_10057fb0_v31065 *)ebx), (uintptr_t)loc_8, (uintptr_t)t2, (uintptr_t)((struct o_1030555f_v65 *)edi));
             arg_0x4 = (uint32_t)arg_0x4 + 1u;
-            if (((int32_t)arg_0x4) < ((int32_t)((struct o_10074380_v20 *)ebx)->f_20))
+            if (((int32_t)arg_0x4) < ((int32_t)((struct o_10057fb0_v31065 *)ebx)->f_20))
             {
                 edi = (uintptr_t)((((struct o_1030555f_v65 *)edi) + (1)));
                 loc_8 = loc_8 + 0x54u;
@@ -218,7 +218,7 @@ uintptr_t D3DX_sep_upsample(uint32_t pnx_entry, uint32_t arg5, uintptr_t *arg6, 
             }
         }
     E_103055c3:;
-        ((struct o_100611e0_v23 *)esi)->f_5c = 0u;
+        ((struct o_10057fb0_v25993 *)esi)->f_5c = 0u;
     }
 E_103055c7:;
     if ((((struct o_1030555f_v82 *)ebx)->f_110 - ((struct o_1030555f_v83 *)esi)->f_5c) <= (uint32_t)((struct o_1030555f_v83 *)esi)->f_60)
@@ -232,7 +232,7 @@ E_103055c7:;
         edi = eax;
     }
 E_103055d9:;
-    t3 = *arg6;
+    t3 = arg6->f_0;
     arg_0x1c = (uint32_t)arg_0x1c - (uint32_t)t3;
     if ((uint32_t)edi <= (uint32_t)arg_0x1c)
     {
@@ -250,7 +250,7 @@ E_103055e9:;
     *out_edx = arg5;
     XI_CALL_AT(-20, (uintptr_t)((struct o_1030555f_v98 *)ebx)->f_1a0->f_4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1030555f_v98 *)ebx)->f_1a0, (uintptr_t)0u, 5u, (uintptr_t)((struct o_1030555f_v98 *)ebx), (uintptr_t)(&((struct o_1030555f_v96 *)esi)->p_c), (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)edi);
     t6 = (uint32_t)(*out_edx);
-    *arg6 = (uint32_t)((uint32_t)edi + (uint32_t)(*arg6));
+    arg6->f_0 = (uint32_t)((uint32_t)edi + (uint32_t)arg6->f_0);
     ((struct o_1030555f_v96 *)esi)->f_60 = (uint32_t)((uint32_t)((struct o_1030555f_v96 *)esi)->f_60 - (uint32_t)edi);
     ((struct o_1030555f_v96 *)esi)->f_5c = (uint32_t)((uint32_t)edi + ((struct o_1030555f_v96 *)esi)->f_5c);
     if (((int32_t)((struct o_1030555f_v96 *)esi)->f_5c) < ((int32_t)((struct o_1030555f_v98 *)ebx)->f_110))
@@ -280,4 +280,4 @@ E_10305623:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_sep_upsample(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) D3DX_sep_upsample(((a0) == 0x1030557au ? 1u : (a0) == 0x1030558du ? 2u : (a0) == 0x10305590u ? 3u : (a0) == 0x103055c3u ? 4u : (a0) == 0x103055c7u ? 5u : (a0) == 0x103055d7u ? 6u : (a0) == 0x103055d9u ? 7u : (a0) == 0x103055e6u ? 8u : (a0) == 0x103055e9u ? 9u : (a0) == 0x1030561eu ? 10u : (a0) == 0x10305623u ? 11u : 0u), (a1), (uintptr_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_1030555f_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_1030555f_11 *)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define D3DX_sep_upsample(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a12) D3DX_sep_upsample(((a0) == 0x1030557au ? 1u : (a0) == 0x1030558du ? 2u : (a0) == 0x10305590u ? 3u : (a0) == 0x103055c3u ? 4u : (a0) == 0x103055c7u ? 5u : (a0) == 0x103055d7u ? 6u : (a0) == 0x103055d9u ? 7u : (a0) == 0x103055e6u ? 8u : (a0) == 0x103055e9u ? 9u : (a0) == 0x1030561eu ? 10u : (a0) == 0x10305623u ? 11u : 0u), (a1), (struct o_10005a40_v6146 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_1030555f_9 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (struct o_1030555f_11 *)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

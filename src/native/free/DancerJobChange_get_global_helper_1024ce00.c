@@ -4,7 +4,7 @@
 
 void DancerJobChange_get_global_helper(uintptr_t *out_eax)
 {
-    *out_eax = g_10669130;
+    *out_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_4b8);
     return;
 }
 

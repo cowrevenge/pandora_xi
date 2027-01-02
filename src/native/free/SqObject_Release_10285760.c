@@ -18,27 +18,27 @@ uintptr_t SqObject_Release(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_e
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_eax = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    if ((*((struct o_n17769 **)arg_0x4))->f_c == 0)
+    if (((struct o_100057d0_t3 *)arg_0x4)->f_0->f_c == 0u)
     {
-        eax = (*((struct o_n17769 **)arg_0x4))->f_c;
+        eax = ((struct o_100057d0_t3 *)arg_0x4)->f_0->f_c;
         ecx = arg_0x4;
-        esi = (uintptr_t)(*((struct o_n17769 **)arg_0x4));
+        esi = (uintptr_t)((struct o_100057d0_t3 *)arg_0x4)->f_0;
         goto L_10285775;
     }
-    eax = (*((struct o_n17769 **)arg_0x4))->f_c;
+    eax = ((struct o_100057d0_t3 *)arg_0x4)->f_0->f_c;
     ecx = arg_0x4;
     arg_0x4 = ecx;
     reg_eax = XI_CALL_AT(0, (uintptr_t)eax, 0x17u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx, 1u, (uintptr_t)arg_0x4);

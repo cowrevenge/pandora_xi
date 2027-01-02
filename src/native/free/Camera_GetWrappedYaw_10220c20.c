@@ -4,7 +4,7 @@
 #include "YmCameraManager_fn_1001e4d0_1001e4d0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Camera_GetWrappedYaw(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     double d7;
@@ -119,9 +119,9 @@ E_10220c2e:;
     }
 E_10220c44:;
     d8 = xi_fr(pnx_fcw, ((double)g_10331360) - x0);
-    if ((xi_fsw(d8, (double)g_1032df98, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d8, (double)g_1032df98, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d8, (double)g_1032df98, (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d8, (double)g_1032df98, (*pnx_top), 1u, (uint32_t)in_fswx) & 0x4100u;
         x0 = d8;
         goto L_10220c61;
     }
@@ -142,4 +142,4 @@ E_10220c74:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Camera_GetWrappedYaw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)Camera_GetWrappedYaw(((a0) == 0x10220c2eu ? 1u : (a0) == 0x10220c32u ? 2u : (a0) == 0x10220c37u ? 3u : (a0) == 0x10220c3eu ? 4u : (a0) == 0x10220c40u ? 5u : (a0) == 0x10220c44u ? 6u : (a0) == 0x10220c59u ? 7u : (a0) == 0x10220c61u ? 8u : (a0) == 0x10220c6eu ? 9u : (a0) == 0x10220c74u ? 10u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define Camera_GetWrappedYaw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)Camera_GetWrappedYaw(((a0) == 0x10220c2eu ? 1u : (a0) == 0x10220c32u ? 2u : (a0) == 0x10220c37u ? 3u : (a0) == 0x10220c3eu ? 4u : (a0) == 0x10220c40u ? 5u : (a0) == 0x10220c44u ? 6u : (a0) == 0x10220c59u ? 7u : (a0) == 0x10220c61u ? 8u : (a0) == 0x10220c6eu ? 9u : (a0) == 0x10220c74u ? 10u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

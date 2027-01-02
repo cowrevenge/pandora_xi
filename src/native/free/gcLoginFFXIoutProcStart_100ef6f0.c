@@ -3,20 +3,9 @@
 #include "gcLoginFFXIoutProcStart_100ef6f0.h"
 #include "NetCellFont_AcquireIfFree_100f1280.h"
 #include "NetCellFont_InitEntry_100f1340.h"
-
-/* not converted yet: PolSysComAllRepeat */
-#ifdef XI_JUDGE32
 #include "PolSysComAllRepeat_100f10f0.h"
-#ifdef XI_STACK
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define PolSysComAllRepeat(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(PolSysComAllRepeat)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t PolSysComAllRepeat(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define PolSysComAllRepeat(sp, ...) (PolSysComAllRepeat)(__VA_ARGS__)
-#endif
-uint32_t gcLoginFFXIoutProcStart(struct o_100013c0_t3 *arg1, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uint32_t gcLoginFFXIoutProcStart(struct o_100013c0_t3 *arg1, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -24,7 +13,7 @@ uint32_t gcLoginFFXIoutProcStart(struct o_100013c0_t3 *arg1, uintptr_t in_ebx, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t edx;
-    uintptr_t t1;
+    uint32_t t1;
     uintptr_t t2;
     uint32_t t3;
     struct o_100e7a20_v7 *t4;
@@ -32,9 +21,9 @@ uint32_t gcLoginFFXIoutProcStart(struct o_100013c0_t3 *arg1, uintptr_t in_ebx, u
     uintptr_t t6;
     uintptr_t t7;
     *out_edx = in_edx;
-    t1 = PolSysComAllRepeat(-4, 0x0u, (uintptr_t)((void *)(*out_ecx)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t1 = (uint32_t)(XI_AT(-4) PolSysComAllRepeat(0u, ((void *)(*out_ecx)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, (struct o_100f10f0_8 *)in_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
-    if (t1 != 0)
+    if (t1 != 0u)
     {
         edx = t2;
     }
@@ -58,7 +47,5 @@ uint32_t gcLoginFFXIoutProcStart(struct o_100013c0_t3 *arg1, uintptr_t in_ebx, u
     return 0u;
 }
 
-#undef PolSysComAllRepeat
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcLoginFFXIoutProcStart(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) gcLoginFFXIoutProcStart((struct o_100013c0_t3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define gcLoginFFXIoutProcStart(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) gcLoginFFXIoutProcStart((struct o_100013c0_t3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

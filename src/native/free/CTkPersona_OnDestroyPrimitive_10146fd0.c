@@ -1,34 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10146fd0 */
+#define XI_TYPED
 #include "CTkPersona_OnDestroyPrimitive_10146fd0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-uint32_t CTkPersona_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CTkPersona_OnDestroyPrimitive(struct o_10146fd0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-
+    uintptr_t t3;
     *out_edx = in_edx;
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10371518u, reg_esi, (pnx_sp0_src - 0xcu), out_edx);
+    (XI_AT(-12) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_10371518), reg_esi, out_edx));
     t1 = (*out_edx);
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu), (uint8_t)(1u));
-    if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
+    self->a_0[0].f_1e_1 = (uint8_t)1u;
+    if (g_105781f8 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        eax = g_105781f8;
         edx = t1;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        eax = g_105781f8;
         edx = t1;
         *out_eax = eax;
         *out_edx = edx;
-        t2 = KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x40u);
+        t2 = (uint32_t)KaHelpMes_ResetLoadMes((struct o_10221270_0 *)(eax + 0x20u), 0x40u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -36,3 +36,6 @@ uint32_t CTkPersona_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uin
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersona_OnDestroyPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkPersona_OnDestroyPrimitive((struct o_10146fd0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

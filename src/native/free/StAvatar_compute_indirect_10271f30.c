@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "StAvatar_compute_indirect_10271f30.h"
 
-void StAvatar_compute_indirect(struct o_10010020_4 *param_1)
+void StAvatar_compute_indirect(struct o_10005a40_v6732 *param_1)
 {
     if (param_1 != 0)
     {
@@ -12,4 +12,4 @@ void StAvatar_compute_indirect(struct o_10010020_4 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_compute_indirect(a0) StAvatar_compute_indirect((struct o_10010020_4 *)(uintptr_t)(a0))
+#define StAvatar_compute_indirect(a0) StAvatar_compute_indirect((struct o_10005a40_v6732 *)(uintptr_t)(a0))

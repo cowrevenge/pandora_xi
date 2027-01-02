@@ -2,45 +2,23 @@
 #define XI_TYPED
 #include "FDtNode_do_read_members_10110700.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "FDtCondition_dtor_1010a6a0.h"
 #include "FDtSubSlot_FDtSubSlot_read_members_10112590.h"
+#include "GNString__shareData_10109260.h"
 #include "operator_delete_10311bf0.h"
 #include "text_ctor_wrapper_a_1010a6e0.h"
 
-/* not converted yet: GNString__shareData */
-#ifdef XI_JUDGE32
-#include "GNString__shareData_10109260.h"
-#ifdef XI_STACK
-#define GNString__shareData(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(GNString__shareData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define GNString__shareData(sp, a0, a1, a2, a4, a5, a6) ((uintptr_t)(uint32_t)(GNString__shareData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t GNString__shareData(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define GNString__shareData(sp, ...) (GNString__shareData)(__VA_ARGS__)
-#endif
-/* not converted yet: FDtCondition_dtor */
-#ifdef XI_JUDGE32
-#include "FDtCondition_dtor_1010a6a0.h"
-#ifdef XI_STACK
-#define FDtCondition_dtor(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(FDtCondition_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-#define FDtCondition_dtor(sp, a0, a2, a3) ((uintptr_t)(uint32_t)(FDtCondition_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#endif
-#else
-extern uintptr_t FDtCondition_dtor(uintptr_t, uintptr_t *, uintptr_t *);
-#define FDtCondition_dtor(sp, ...) (FDtCondition_dtor)(__VA_ARGS__)
-#endif
 uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self, struct o_10110700_2 *arg1, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t machine_ebx, struct o_10110700_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -49,26 +27,26 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
-    struct x_FsWordEntry *t15;
+    struct o_100031f0_4 *t15;
     uint32_t t16;
     uint32_t t17;
-    uintptr_t t18;
+    struct o_10023290_v4 *t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    uint32_t t23;
+    uintptr_t t23;
     uintptr_t t24;
     uint32_t t25;
     uintptr_t t26;
-    struct x_FsWordEntry *t27;
+    struct o_100031f0_4 *t27;
     uint32_t t28;
-    uintptr_t t29;
+    struct o_10023290_v4 *t29;
     uintptr_t t3;
     uintptr_t t30;
     uintptr_t t4;
@@ -88,7 +66,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_10110710;
         case 2:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -101,7 +79,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_10110760;
         case 3:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -114,7 +92,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_10110770;
         case 4:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -127,7 +105,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_1011077e;
         case 5:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -140,7 +118,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_1011078c;
         case 6:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -153,7 +131,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_10110799;
         case 7:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -166,7 +144,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_1011079b;
         case 8:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -179,7 +157,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_1011079e;
         case 9:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -192,7 +170,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_101107a5;
         case 10:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
@@ -205,7 +183,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_101107b5;
         case 11:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
@@ -216,7 +194,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_101107c4;
         case 12:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
@@ -227,7 +205,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_101107d2;
         case 13:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
@@ -238,7 +216,7 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
             *out_esi = l_4.f_0;
             goto E_101107e7;
         case 14:
-            eax = (uintptr_t)((struct x_FsWordEntry *)(*out_eax));
+            eax = (uintptr_t)((struct o_100031f0_4 *)(*out_eax));
             ecx = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_ebx = machine_ebx;
@@ -256,19 +234,19 @@ uintptr_t FDtNode_do_read_members(uint32_t pnx_entry, struct o_10110700_1 *self,
         goto L_101107ec;
     }
 E_10110710:;
-    FDtSubSlot_FDtSubSlot_read_members((struct o_1010b4a0_v234 *)self, (struct o_100720b0_v34 *)arg1);
+    FDtSubSlot_FDtSubSlot_read_members((struct o_1000be50_v51 *)self, (struct o_1002c7e0_v5 *)arg1);
     t1 = (uintptr_t)((struct o_10110700_1 *)(*out_ecx));
     t2 = arg1->f_2c;
     self->f_2c = t2;
     self->f_8 = (uint8_t)arg1->f_8;
     *out_edx = (uintptr_t)(&arg1->p_c);
-    GNString__shareData(-20, (uintptr_t)(&self->a_c[0]), (uintptr_t)(&arg1->p_c), (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    (XI_AT(-20) GNString__shareData((uintptr_t)(&self->a_c[0]), (uintptr_t)(&arg1->p_c), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t3 = (*out_edx);
     *out_eax = (uintptr_t)(&arg1->p_14);
     *out_edx = t3;
-    t4 = GNString__shareData(-20, (uintptr_t)(&self->p_14), (uintptr_t)(&arg1->p_14), (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    t4 = (XI_AT(-20) GNString__shareData((uintptr_t)(&self->a_c[2]), (uintptr_t)(&arg1->p_14), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t5 = (*out_edx);
-    GNString__shareData(-20, (uintptr_t)(&self->p_1c), (uintptr_t)(&arg1->p_1c), (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
+    (XI_AT(-20) GNString__shareData((uintptr_t)(&self->a_c[4]), (uintptr_t)(&arg1->p_1c), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t6 = arg1->f_50;
     t7 = self->f_24;
     self->f_50 = t6;
@@ -291,9 +269,9 @@ E_10110710:;
         *out_edx = (uint32_t)edx;
         {
             *out_ecx = ebx;
-            t10 = FDtCondition_dtor(-16, (*out_eax), out_ecx, out_edx);
+            t10 = (XI_AT(-16) FDtCondition_dtor((*out_eax), out_ecx, out_edx));
         }
-        t11 = (uint32_t)(*out_ecx);
+        t11 = (*out_ecx);
         t12 = (uint32_t)(*out_edx);
         (XI_AT(-20) operator_delete(ebx, &pnx_callee_eax, out_ecx));
         t13 = (uint32_t)(*out_ecx);
@@ -303,13 +281,13 @@ E_10110710:;
     }
 E_10110770:;
     self->f_24 = 0u;
-    if (arg1->f_24 == 0u)
+    if (arg1->f_24 == 0)
     {
-        eax = arg1->f_24;
+        eax = (uintptr_t)arg1->f_24;
     }
     else
     {
-        eax = arg1->f_24;
+        eax = (uintptr_t)arg1->f_24;
     E_1011077e:;
         *out_eax = eax;
         {
@@ -317,7 +295,7 @@ E_10110770:;
             l_8.f_0 = in_edi;
             pnx_callee_eax = (*out_eax);
             *out_edx = (uint32_t)edx;
-            t15 = ((struct x_FsWordEntry *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x28u), &pnx_callee_eax, out_ecx, out_edx)));
+            t15 = ((struct o_100031f0_4 *)(XI_AT(-20) Allocator_Generic(XI_ROOM(0x28u), &pnx_callee_eax, out_ecx, out_edx)));
         }
         t16 = (uint32_t)(*out_ecx);
         t17 = (uint32_t)(*out_edx);
@@ -333,11 +311,11 @@ E_10110770:;
             eax = (uintptr_t)t15;
         E_1011078c:;
             t18 = arg1->f_24;
-            *out_eax = (uintptr_t)((struct x_FsWordEntry *)eax);
-            *out_edx = t18;
+            *out_eax = (uintptr_t)((struct o_100031f0_4 *)eax);
+            *out_edx = (uintptr_t)t18;
             {
                 pnx_callee_eax = (*out_eax);
-                t19 = ((XI_AT(-20) text_ctor_wrapper_a((struct o_10022fd0_0 *)((struct x_FsWordEntry *)eax), t18, (struct o_1010a6b0_1 *)(*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+                t19 = ((XI_AT(-20) text_ctor_wrapper_a((struct o_10022fd0_0 *)((struct o_100031f0_4 *)eax), t18, (struct o_1010a6b0_1 *)(*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
             }
             t20 = (*out_ecx);
             t21 = (*out_edx);
@@ -357,9 +335,9 @@ E_1011079e:;
         *out_edx = edx;
         {
             *out_ecx = ebx;
-            t22 = FDtCondition_dtor(-16, (*out_eax), out_ecx, out_edx);
+            t22 = (XI_AT(-16) FDtCondition_dtor((*out_eax), out_ecx, out_edx));
         }
-        t23 = (uint32_t)(*out_ecx);
+        t23 = (*out_ecx);
         t24 = (*out_edx);
         (XI_AT(-20) operator_delete(ebx, &pnx_callee_eax, out_ecx));
         t25 = (uint32_t)(*out_ecx);
@@ -369,11 +347,11 @@ E_1011079e:;
     }
 E_101107b5:;
     self->f_28 = 0u;
-    if (arg1->f_28 == 0u)
+    if (arg1->f_28 == 0)
     {
         goto L_101107ec;
     }
-    eax = arg1->f_28;
+    eax = (uintptr_t)arg1->f_28;
 E_101107c4:;
     *out_eax = eax;
     {
@@ -381,7 +359,7 @@ E_101107c4:;
         l_4.f_0 = in_esi;
         pnx_callee_eax = (*out_eax);
         *out_edx = edx;
-        t27 = ((struct x_FsWordEntry *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x28u), &pnx_callee_eax, out_ecx, out_edx)));
+        t27 = ((struct o_100031f0_4 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(0x28u), &pnx_callee_eax, out_ecx, out_edx)));
     }
     t28 = (uint32_t)(*out_edx);
     if (t27 == 0)
@@ -392,10 +370,10 @@ E_101107c4:;
     edx = t28;
 E_101107d2:;
     t29 = arg1->f_28;
-    *out_eax = (uintptr_t)((struct x_FsWordEntry *)eax);
+    *out_eax = (uintptr_t)((struct o_100031f0_4 *)eax);
     {
         pnx_callee_eax = (*out_eax);
-        t30 = ((XI_AT(-16) text_ctor_wrapper_a((struct o_10022fd0_0 *)((struct x_FsWordEntry *)eax), t29, (struct o_1010a6b0_1 *)(*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
+        t30 = ((XI_AT(-16) text_ctor_wrapper_a((struct o_10022fd0_0 *)((struct o_100031f0_4 *)eax), t29, (struct o_1010a6b0_1 *)(*out_esi), &pnx_callee_eax, out_edx)), pnx_callee_eax);
     }
     self->f_28 = t30;
     *out_ebx = in_ebx;
@@ -413,8 +391,6 @@ E_101107ec:;
     return (uintptr_t)self;
 }
 
-#undef GNString__shareData
-#undef FDtCondition_dtor
 #undef l_4
 #undef l_8
 #undef l_c

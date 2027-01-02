@@ -12,7 +12,7 @@ uintptr_t CYyObject_IsKindOf(uintptr_t *self, uintptr_t arg1, uintptr_t in_edx, 
     *out_eax = *self;
     *out_edx = in_edx;
     t1 = *self;
-    t2 = XI_CALL((uintptr_t)((struct o_100013c0_t3 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = XI_CALL((uintptr_t)((struct o_1002c8f0_v1 *)t1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     t3 = (*out_edx);
     if (t2 == 0)
     {

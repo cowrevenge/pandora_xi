@@ -4,20 +4,9 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "YkWndMapList_EnableEdit_101fbd90.h"
+#include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
 #include "YkWndMapMain_YkWndMapMain_end_marker_edit_101f8b00.h"
 
-/* not converted yet: YkWndMapMain_AddMark_iiss */
-#ifdef XI_JUDGE32
-#include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
-#ifdef XI_STACK
-#define YkWndMapMain_AddMark_iiss(sp, a0, a1, a2, a3, a4, a6, a7, a8) (YkWndMapMain_AddMark_iiss)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8))
-#else
-#define YkWndMapMain_AddMark_iiss(sp, a0, a1, a2, a3, a4, a6, a7, a8) (YkWndMapMain_AddMark_iiss)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8))
-#endif
-#else
-extern void YkWndMapMain_AddMark_iiss(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
-#define YkWndMapMain_AddMark_iiss(sp, ...) (YkWndMapMain_AddMark_iiss)(__VA_ARGS__)
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -88,7 +77,7 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
         edx = t1;
     }
     t2 = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-    ((struct o_100088f0_v38 *)t2)->f_87 = (uint8_t)0u;
+    ((struct o_100016c0_v725 *)t2)->f_87 = (uint8_t)0u;
     *out_edx = edx;
     YkWndMapMain_YkWndMapMain_end_marker_edit((struct o_101f8b00_0 *)self);
     t3 = (*out_ecx);
@@ -108,7 +97,7 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
             t5 = ((uint32_t)((int16_t)self->f_118->f_22)) - ((uint32_t)((int16_t)self->f_118->f_20));
             t6 = (uintptr_t)self->f_118;
             t7 = self->f_118->f_20;
-            d8 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58_4));
+            d8 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->a_0_148[0].f_58_4));
             arg_0x4 = t5;
             *out_ecx = t5;
             *out_edx = (uint32_t)((int16_t)t7);
@@ -117,14 +106,14 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
             t10 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
             t11 = (uint32_t)(*out_ecx);
             t12 = (uint32_t)(*out_edx);
-            t13 = (uint32_t)((int16_t)self->f_1e_2);
+            t13 = (uint32_t)((int16_t)self->a_0_148[0].f_1e_2);
             arg_0x4 = t13;
             *out_edx = t12;
             d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * d8) + ((double)self->f_28_4)) + ((double)g_10329a08));
             xi_fpush(pnx_st, pnx_top, d14);
             t15 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
             t16 = (uint32_t)(*out_edx);
-            t17 = (uint32_t)((int16_t)self->f_1c_2);
+            t17 = (uint32_t)((int16_t)self->a_0_148[0].f_1c_2);
             arg_0x4 = t17;
             d18 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * d8) + ((double)self->f_24_4)) + ((double)g_10329a08));
             xi_fpush(pnx_st, pnx_top, d18);
@@ -135,7 +124,7 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
             *out_ebp = ebp;
             *out_eax = t10 + t19;
             *out_edx = t20;
-            t21 = (YkWndMapMain_AddMark_iiss(-36, (uintptr_t)self, 0u, t20, t10 + t19, t10 + t15, &pnx_callee_eax, out_edx, (uint32_t)(*out_edi)), (uint32_t)pnx_callee_eax);
+            t21 = (YkWndMapMain_AddMark_iiss((struct o_101f8cf0_0 *)self, 0u, t20, t10 + t19, t10 + t15, &pnx_callee_eax, out_edx, (uint32_t)(*out_edi)), (uint32_t)pnx_callee_eax);
             t22 = (*out_edx);
             *out_edx = t22;
             t23 = g_1066388c;
@@ -146,7 +135,7 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
             edx = t25;
         }
     }
-    self->f_16_2 = (uint16_t)0u;
+    self->a_0_148[0].f_16_2 = (uint16_t)0u;
     if (g_1066388c != 0)
     {
         eax = g_1066388c;
@@ -183,15 +172,14 @@ void YkWndMapMain_YkWndMapMain_edit_mark_input(struct o_101f8b90_0 *self, uintpt
     d38 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_1032ac88)) * ((double)g_10331390));
     xi_fpush(pnx_st, pnx_top, d38);
     t39 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    self->f_1e_2 = (uint16_t)((uint16_t)t34);
-    self->f_1c_2 = (uint16_t)((uint16_t)t39);
+    self->a_0_148[0].f_1e_2 = (uint16_t)((uint16_t)t34);
+    self->a_0_148[0].f_1c_2 = (uint16_t)((uint16_t)t39);
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     return;
 }
 
-#undef YkWndMapMain_AddMark_iiss
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

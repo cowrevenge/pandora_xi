@@ -32,40 +32,40 @@ void build_Hostname(void *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_ea
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
 #define l_7c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-124)))
 #define l_78 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
-#define l_6c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-108)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-108)))
 #define l_68 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
 #define l_54 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-84)))
 #define l_50 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-80)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
     struct o_100013c0_t3 l_7c;
     struct o_100013c0_t3 l_78;
-    struct o_10010020_4 l_74;
-    struct o_10010020_4 l_70;
-    struct o_10010020_4 l_6c;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6732 l_70;
+    struct o_10005a40_v6732 l_6c;
     struct o_100013c0_t3 l_68;
-    struct o_10010020_4 l_64;
-    struct o_10010020_4 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
     struct o_100013c0_t3 l_54;
     struct x_YmMcb l_50;
-    struct o_10001e70_v187 a_8;
-    a_8.f_0_4 = (uint32_t)arg_0x8;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_8.f_0_4 = (uint32_t)arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -112,9 +112,9 @@ L_102a5292:;
     l_58.f_0 = esi;
     l_5c.f_0 = 1u;
     l_60.f_0 = 4u;
-    l_64.f_0 = (uintptr_t)(&a_8);
+    l_64.f_0 = (uintptr_t)(&arg_at_8);
     arg_0x8 = 2u;
-    (XI_AT(-104) sqIOWrite(0u, ((void *)(*out_ecx)), esi, (uintptr_t)(&a_8), 4u, 1u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_100da750_v752 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-104) sqIOWrite(0u, ((void *)(*out_ecx)), esi, (uintptr_t)(&arg_at_8), 4u, 1u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_1027d6e0_3 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (uint32_t)arg_0x8;
     l_68.f_0 = t4;
     l_6c.f_0 = (uintptr_t)(&g_103bdd7c);
@@ -123,7 +123,7 @@ L_102a5292:;
     *out_edx = (uintptr_t)(&l_50);
     {
         l_68.f_0 = t4;
-        l_64.f_0 = (uintptr_t)(&a_8);
+        l_64.f_0 = (uintptr_t)(&arg_at_8);
         l_60.f_0 = 4u;
         pnx_callee_eax = (*out_eax);
         ((uint32_t)fn_10312031(-116, 0x0u, (*out_ecx), (uintptr_t)(&l_50), (uintptr_t)(&g_103bdd7c), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_50), (uintptr_t)(&g_103bdd7c)));
@@ -135,7 +135,7 @@ L_102a5292:;
     l_7c.f_0 = 1u;
     l_80.f_0 = (uintptr_t)(&l_50);
     *out_edx = t6;
-    (XI_AT(-132) sqIOWrite(0u, ((void *)(*out_ecx)), esi, (uintptr_t)(&l_50), 1u, 0x50u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_100da750_v752 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-132) sqIOWrite(0u, ((void *)(*out_ecx)), esi, (uintptr_t)(&l_50), 1u, 0x50u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_1027d6e0_3 *)reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
     l_84.f_0 = esi;
     l_88.f_0 = arg1;
@@ -153,7 +153,7 @@ L_102a5292:;
 
 #undef sq_debug_printf
 #undef fn_10312031
-#undef a_8
+#undef arg_at_8
 #undef l_50
 #undef l_54
 #undef l_58

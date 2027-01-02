@@ -15,14 +15,14 @@ uintptr_t TkMyroomJobKind_OnInitialUpdatePrimitive(struct o_10145850_0 *self, ui
     uintptr_t reg_esi = 0u;
     uint32_t cf;
     uintptr_t eax;
-    struct o_10038e10_v580 *ebx;
+    struct o_10004a80_1 *ebx;
     uintptr_t ecx;
     uintptr_t edi;
     uintptr_t edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_10038e10_v580 *t1;
+    struct o_10004a80_1 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -41,7 +41,7 @@ uintptr_t TkMyroomJobKind_OnInitialUpdatePrimitive(struct o_10145850_0 *self, ui
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (gcMyroomDancerGet(&pnx_callee_eax), ((struct o_10038e10_v580 *)pnx_callee_eax));
+        t1 = (gcMyroomDancerGet(&pnx_callee_eax), ((struct o_10004a80_1 *)pnx_callee_eax));
     }
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);

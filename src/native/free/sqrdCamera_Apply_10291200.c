@@ -7,13 +7,13 @@ void sqrdCamera_Apply(struct o_10291200_0 *param_1, uintptr_t *out_eax, uintptr_
 {
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     t1 = param_1->f_1c;
     t2 = param_1->f_18;
     t3 = param_1->f_14;
-    SqgxContext_SetPerspective(xi_as_f32(t3), xi_as_f32(t2), xi_as_f32(t1), pnx_callee_st, &pnx_callee_top, 0x27fu);
+    SqgxContext_SetPerspective(xi_as_f32((uint32_t)t3), xi_as_f32((uint32_t)t2), xi_as_f32((uint32_t)t1), pnx_callee_st, &pnx_callee_top, 0x27fu);
     return;
 }
 

@@ -15,7 +15,7 @@ void Acter_GetCurrentIdRef(uintptr_t *out_eax)
         goto L_10077d64;
     }
     eax = g_10480af0.a_0[(int32_t)((uint32_t)eax)];
-    if (((struct o_10077cf0_v12 *)eax)->f_a0 == 0)
+    if (((struct o_10077950_v12 *)eax)->f_a0 == 0)
     {
         goto L_10077d64;
     }

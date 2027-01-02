@@ -4,5 +4,5 @@
 #include "objects64.h"
 uintptr_t glow_call_helper_indirect_a(struct o_100749d0_0 *self, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define glow_call_helper_indirect_a(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) glow_call_helper_indirect_a((struct o_100749d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))
+#define glow_call_helper_indirect_a(a0, a1, a2, a3) ((uint32_t)(uintptr_t)glow_call_helper_indirect_a((struct o_100749d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
 #endif

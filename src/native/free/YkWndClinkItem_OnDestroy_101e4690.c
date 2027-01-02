@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e4690 */
 #define XI_TYPED
 #include "YkWndClinkItem_OnDestroy_101e4690.h"
+#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
 #include "YkWndClinkItem_OnDestroy_inner_step_10087cd0.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 
-/* not converted yet: YkWndClinkItem_CloseClinkItem */
-#ifdef XI_JUDGE32
-#include "YkWndClinkItem_CloseClinkItem_101e4570.h"
-#ifdef XI_STACK
-#define YkWndClinkItem_CloseClinkItem(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndClinkItem_CloseClinkItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define YkWndClinkItem_CloseClinkItem(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkWndClinkItem_CloseClinkItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t YkWndClinkItem_CloseClinkItem(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YkWndClinkItem_CloseClinkItem(sp, ...) (YkWndClinkItem_CloseClinkItem)(__VA_ARGS__)
-#endif
 uint32_t YkWndClinkItem_OnDestroy(uint32_t pnx_entry, struct o_101e4690_1 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_101e4690_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -121,7 +110,7 @@ E_101e4690:;
         }
     E_101e46c7:;
         *out_eax = eax;
-        t9 = (uint32_t)((uint32_t)(YkWndClinkItem_CloseClinkItem(-8, (uintptr_t)self, edx, 0u, out_edx, &pnx_callee_esi), 0u));
+        t9 = (uint32_t)((uint32_t)((XI_AT(-8) YkWndClinkItem_CloseClinkItem((struct o_101e4570_0 *)self, edx, 0u, out_edx, &pnx_callee_esi)), 0u));
         eax = t9;
     }
 E_101e46ce:;
@@ -130,7 +119,6 @@ E_101e46ce:;
     return (uint32_t)eax;
 }
 
-#undef YkWndClinkItem_CloseClinkItem
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

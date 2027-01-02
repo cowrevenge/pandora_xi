@@ -8,11 +8,11 @@ uintptr_t YkCommon_MeasureText(uint32_t pnx_entry, uintptr_t self, uintptr_t in_
     XI_ENTER
 #ifdef XI_STACK
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_c;
-    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -357,7 +357,7 @@ E_101c9585:;
             goto L_101c95a2;
         }
     E_101c9598:;
-        ecx = (*((struct o_n18434 **)eax))->a_0[95];
+        ecx = (*((struct o_n22394 **)eax))->a_0[95];
     L_101c95cf:;
     E_101c95cf:;
         if (ecx != 0)
@@ -369,10 +369,10 @@ E_101c9585:;
     }
 L_101c95e1:;
 E_101c95e1:;
-    if (((struct o_10076ab0_v1470 *)esi)->f_1 != 0u)
+    if (((struct o_10038520_v118 *)esi)->f_1 != 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10076ab0_v1470 *)esi)->f_1;
-        esi = (uintptr_t)(&((struct o_10076ab0_v1470 *)esi)->f_1);
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10038520_v118 *)esi)->f_1;
+        esi = (uintptr_t)(&((struct o_10038520_v118 *)esi)->f_1);
         goto L_101c9579;
     }
 L_101c95e9:;
@@ -388,7 +388,7 @@ E_101c95a2:;
         goto L_101c95b1;
     }
 E_101c95a7:;
-    ecx = (*((struct o_n18434 **)eax))->a_0[96];
+    ecx = (*((struct o_n22394 **)eax))->a_0[96];
     goto L_101c95cf;
 L_101c95b1:;
 E_101c95b1:;
@@ -404,7 +404,7 @@ E_101c95c2:;
         goto L_101c95e1;
     }
 E_101c95ca:;
-    ecx = (*((struct o_n18434 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
+    ecx = (*((struct o_n22394 **)eax))->a_0[(int32_t)((uint32_t)ecx)];
     goto L_101c95cf;
     return 0u;
 }

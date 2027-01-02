@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "GetLcidFromLangCountry_10322dff.h"
 #include "GetPrimaryLen_103234b0.h"
-
-/* not converted yet: fn_10317480 */
-#ifdef XI_JUDGE32
 #include "fn_10317480_10317480.h"
-#define fn_10317480(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10317480)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void GetLcidFromLangCountry(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -123,8 +117,8 @@ void GetLcidFromLangCountry(uint32_t pnx_entry, void *self, uintptr_t in_eax, ui
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (uintptr_t)g_109b2a2c;
-    t2 = ((uint32_t)fn_10317480(t1, in_eax, (*out_edx), out_edx));
+    t1 = g_109b2a2c;
+    t2 = (uint32_t)fn_10317480(t1, in_eax, (*out_edx), out_edx);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -136,7 +130,7 @@ E_10322e0a:;
     t6 = (uintptr_t)g_109b2a30;
     g_109b2a28 = t5;
     *out_edx = edx;
-    t7 = ((uint32_t)fn_10317480(t6, t5, (*out_edx), out_edx));
+    t7 = (uint32_t)fn_10317480(t6, t5, (*out_edx), out_edx);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -154,7 +148,7 @@ E_10322e22:;
     E_10322e4d:;
         *out_eax = eax;
         *out_edx = edx;
-        t12 = (uintptr_t)g_109b2a2c;
+        t12 = g_109b2a2c;
         t13 = GetPrimaryLen(ecx, (struct x_menu_conf1 *)t12);
         t14 = (*out_edx);
         eax = t13;
@@ -198,7 +192,6 @@ E_10322e85:;
     return;
 }
 
-#undef fn_10317480
 #undef l_4
 #undef l_8
 

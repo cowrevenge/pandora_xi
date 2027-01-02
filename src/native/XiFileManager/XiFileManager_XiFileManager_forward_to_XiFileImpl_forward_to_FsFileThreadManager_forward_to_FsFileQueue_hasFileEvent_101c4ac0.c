@@ -3,10 +3,10 @@
 #include "XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent_101c4ac0.h"
 #include "XiFileImpl_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent_101c1a40.h"
 
-uint32_t XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_1000be50_v51 *in0_ecx = ((struct o_1000be50_v51 *)(*out_ecx));
-    struct o_1000be50_v51 *self = in0_ecx;
+    struct o_1000d400_0 *in0_ecx = ((struct o_1000d400_0 *)(*out_ecx));
+    struct o_1000d400_0 *self = in0_ecx;
     uintptr_t in0_edx = (*out_edx);
     uintptr_t in_edx = in0_edx;
     {
@@ -17,4 +17,4 @@ uint32_t XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThre
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent(a0, a1, a2, a3) XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiFileManager_XiFileManager_forward_to_XiFileImpl_forward_to_FsFileThreadManager_forward_to_FsFileQueue_hasFileEvent((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

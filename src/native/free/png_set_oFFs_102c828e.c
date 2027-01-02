@@ -6,7 +6,7 @@ void png_set_oFFs(uintptr_t param_1, struct o_102c828e_1 *param_2, uint32_t para
 {
     if ((param_1 != 0) && (param_2 != 0))
     {
-        param_2->f_9 = (uint8_t)(param_2->f_9 | 1);
+        param_2->f_9_1 = (uint8_t)(param_2->f_9_1 | 1);
         param_2->f_64 = param_3;
         param_2->f_68 = param_4;
         param_2->f_6c = (uint8_t)param_5;

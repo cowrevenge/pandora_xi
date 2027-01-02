@@ -9,7 +9,7 @@ void CXiOpening_clear_state(struct o_10018ce0_0 *self, uintptr_t *out_eax, uintp
     self->f_38 = 0u;
     for (uint32_t n = 6u; n != 0u; --n)
     {
-        self->a_4[(int32_t)(6u - n)].f_0 = 0u;
+        self->a_4[(int32_t)(6u - n)] = 0;
     }
     *out_ecx = 0u;
 }

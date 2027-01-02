@@ -1,45 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019c5e0 */
 #define XI_TYPED
 #include "FsKeyboardConfigMenuInterface_OnDrawPrimitive_1019c5e0.h"
-#include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
-#include "YmDrawString_wrapper_101907e0.h"
-
-/* not converted yet: CTkMenuCtrlData_GetButtonLocate */
-#ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkMenuCtrlData_GetButtonLocate(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetButtonLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_GetButtonLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define CTkMenuCtrlData_GetButtonLocate(sp, ...) (CTkMenuCtrlData_GetButtonLocate)(__VA_ARGS__)
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
+#include "FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.h"
 #include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-/* not converted yet: font_find_gaiji_shape_for_char */
-#ifdef XI_JUDGE32
+#include "YmDrawString_wrapper_101907e0.h"
 #include "font_find_gaiji_shape_for_char_10190830.h"
-#ifdef XI_STACK
-#define font_find_gaiji_shape_for_char(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(font_find_gaiji_shape_for_char)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-#define font_find_gaiji_shape_for_char(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(font_find_gaiji_shape_for_char)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#endif
-#else
-extern uintptr_t font_find_gaiji_shape_for_char(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define font_find_gaiji_shape_for_char(sp, ...) (font_find_gaiji_shape_for_char)(__VA_ARGS__)
-#endif
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -56,17 +23,17 @@ uintptr_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, stru
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
-#define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
-#define l_70 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-112)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-96)))
-#define l_5c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-92)))
-#define l_58 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-88)))
-#define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
+#define l_68 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-76)))
 #define l_48 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-68)))
@@ -76,8 +43,8 @@ uintptr_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, stru
 #define l_36 (*(uint16_t *)(uintptr_t)(xi_my + (-54)))
 #define l_34 (*(uint16_t *)(uintptr_t)(xi_my + (-52)))
 #define l_32 (*(uint16_t *)(uintptr_t)(xi_my + (-50)))
-#define l_30 (*(struct o_n18360 *)(uintptr_t)(xi_my + (-48)))
-#define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
+#define l_30 (*(struct o_n22328 *)(uintptr_t)(xi_my + (-48)))
+#define l_20 (*(struct o_101906a0_v175 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint8_t *)(uintptr_t)(xi_my + (-28)))
 #define l_1b (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-27)))
 #define l_17 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-23)))
@@ -85,17 +52,17 @@ uintptr_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, stru
 #define l_11 (*(uint8_t *)(uintptr_t)(xi_my + (-17)))
 #define l_10 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_78;
-    struct o_100013c0_t3 l_74;
-    struct o_10010020_4 l_70;
+    struct o_10005a40_v6732 l_78;
+    struct o_10005a40_v6732 l_74;
+    struct o_10005a40_v6732 l_70;
     struct o_100013c0_t3 l_6c;
-    struct o_10010020_4 l_68;
-    struct o_10010020_4 l_64;
-    struct o_100013c0_t3 l_60;
-    struct o_10010020_4 l_5c;
-    struct o_10010020_4 l_58;
-    uintptr_t l_54;
-    struct o_10010020_4 l_50;
+    struct o_10005a40_v6732 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10005a40_v6732 l_60;
+    struct o_10005a40_v6732 l_5c;
+    struct o_10005a40_v6732 l_58;
+    struct o_10005a40_v6146 l_54;
+    struct o_10005a40_v6732 l_50;
     struct o_100013c0_t3 l_4c;
     struct o_100013c0_t3 l_48;
     struct o_100013c0_t3 l_44;
@@ -105,8 +72,8 @@ uintptr_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, stru
     uint16_t l_36;
     uint16_t l_34;
     uint16_t l_32;
-    struct o_n18360 l_30;
-    struct o_100013c0_t3 l_20;
+    struct o_n22328 l_30;
+    struct o_101906a0_v175 l_20;
     uint8_t l_1c;
     struct o_100013c0_t3 l_1b;
     struct o_100013c0_t3 l_17;
@@ -132,16 +99,16 @@ uintptr_t FsKeyboardConfigMenuInterface_OnDrawPrimitive(uint32_t pnx_entry, stru
     uintptr_t t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct o_100013c0_t3 *t15;
+    void *t15;
     uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
-    uint32_t t19;
-    uintptr_t t2;
+    uintptr_t t19;
+    struct o_10076ff0_v2252 *t2;
     uintptr_t t20;
     uintptr_t t21;
     uintptr_t t22;
-    uint32_t t23;
+    uintptr_t t23;
     uintptr_t t24;
     uintptr_t t3;
     uintptr_t t4;
@@ -360,45 +327,45 @@ L_1019c601:;
 E_1019c601:;
     l_4c.f_0 = 1u;
     l_50.f_0 = 1u;
-    l_54 = (uint32_t)((uint32_t)edi + 1u);
+    l_54.f_0 = (uint32_t)((uint32_t)edi + 1u);
     l_58.f_0 = (uintptr_t)(&l_38);
     *out_ebx = 0u;
     *out_edi = edi;
-    CTkMenuCtrlData_GetButtonLocate(-92, self->f_8, 1u, (uintptr_t)(&l_38), (uint32_t)edi + 1u, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx);
+    (XI_AT(-92) CTkMenuCtrlData_GetButtonLocate((struct o_10118900_0 *)self->f_8, 1u, (uintptr_t)(&l_38), (uint32_t)edi + 1u, 1u, (*out_ebx), (*out_edi), (*out_edx), out_edx));
     ebp = (uint32_t)edi + 1u;
 E_1019c616:;
     l_4c.f_0 = 0x80808080u;
     t1 = self->f_6c[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))];
     l_50.f_0 = t1;
-    l_54 = 0xbu;
+    l_54.f_0 = 0xbu;
     *out_eax = t1;
-    t2 = StringPageDestroyAll(-88, (uintptr_t)((void *)(*out_ecx)), t1, (*out_edx), 0xbu, t1, &pnx_callee_eax, out_ecx, out_edx);
-    eax = t2;
+    t2 = ((struct o_10076ff0_v2252 *)StringPageDestroyAll(((void *)(*out_ecx)), t1, (*out_edx), 0xbu, t1, &pnx_callee_eax, out_ecx, out_edx));
+    eax = (uintptr_t)t2;
 E_1019c62e:;
-    l_50.f_0 = eax;
+    l_50.f_0 = (uintptr_t)((struct o_10076ff0_v2252 *)eax);
     t3 = (uint32_t)((int16_t)l_36);
-    l_54 = t3;
+    l_54.f_0 = t3;
     t4 = ((uint32_t)((int16_t)l_38)) + 0x40u;
     l_58.f_0 = t4;
     *out_ecx = t3;
     *out_edx = t4;
     {
         pnx_callee_eax = (*out_eax);
-        ((XI_AT(-92) YmDrawString_wrapper(t4, t3, eax, 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-92) YmDrawString_wrapper(t4, t3, ((struct o_10076ff0_v2252 *)eax), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
     edx = t6;
 E_1019c646:;
-    if (self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))] == 0u)
+    if (self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))].f_0_1 == 0u)
     {
-        ecx = ((uint32_t)ecx & 0xffffff00u) | self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))];
+        ecx = ((uint32_t)ecx & 0xffffff00u) | self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))].f_0_1;
         goto L_1019c796;
     }
     eax = (uintptr_t)(&self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))]);
 E_1019c65e:;
-    l_20.f_0 = g_1037a800;
+    l_20.f_0 = g_1037a800.f_0;
     t7 = g_1037a804;
     l_1b.f_0 = 0u;
     l_1c = (uint8_t)((uint8_t)t7);
@@ -406,9 +373,9 @@ E_1019c65e:;
     l_4c.f_0 = 0u;
     l_13 = (uint16_t)0u;
     l_11 = (uint8_t)0u;
-    t8 = (((uint32_t)edx | t7) & 0xffffff00u) | (*((uint8_t *)eax));
+    t8 = (((uint32_t)edx | t7) & 0xffffff00u) | ((struct o_100dde40_v19 *)eax)->f_0_1;
     l_50.f_0 = t8;
-    *out_eax = (uintptr_t)((uint8_t *)eax);
+    *out_eax = (uintptr_t)((struct o_100dde40_v19 *)eax);
     {
         pnx_callee_eax = (*out_eax);
         t9 = (FsKeyLayoutMenu_menu_key_topu_shared_step(t8, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
@@ -467,10 +434,10 @@ E_1019c6b7:;
     *((uint8_t *)((unsigned char *)&l_30.f_0_4 + 2)) = (uint8_t)0u;
 L_1019c729:;
 E_1019c729:;
-    t11 = self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))];
+    t11 = self->a_29[((int32_t)((uint32_t)edi) + (int32_t)(self->f_14))].f_0_1;
     l_4c.f_0 = t11;
     l_50.f_0 = (uintptr_t)(&g_1037a7f8);
-    l_54 = (uintptr_t)(&l_10);
+    l_54.f_0 = (uintptr_t)(&l_10);
     *out_ebx = 0u;
     {
         l_4c.f_0 = t11;
@@ -481,34 +448,34 @@ E_1019c744:;
     l_58.f_0 = 0x80808080u;
     l_5c.f_0 = (uintptr_t)(&l_20);
     t12 = (uint32_t)((int16_t)l_36);
-    l_60.f_0 = (uint32_t)t12;
+    l_60.f_0 = t12;
     t13 = ((uint32_t)((int16_t)l_38)) + 4u;
     l_64.f_0 = t13;
     *out_eax = t12;
     *out_ecx = t13;
     {
-        pnx_callee_eax = (uint32_t)(*out_eax);
-        t14 = ((XI_AT(-104) YmDrawString_wrapper(t13, t12, (uintptr_t)(&l_20), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        pnx_callee_eax = (*out_eax);
+        t14 = ((XI_AT(-104) YmDrawString_wrapper(t13, t12, (struct o_10076ff0_v2252 *)(&l_20), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
-    t15 = ((struct o_100013c0_t3 *)(*out_ecx));
+    t15 = ((void *)(*out_ecx));
     eax = t14;
     ecx = (uintptr_t)t15;
 E_1019c762:;
     l_68.f_0 = (uintptr_t)(&l_30);
-    t16 = font_find_gaiji_shape_for_char(-108, (uintptr_t)((void *)ecx), (uintptr_t)(&l_30), eax, (*out_edx), out_ecx, out_edx);
+    t16 = (XI_AT(-108) font_find_gaiji_shape_for_char((uintptr_t)((void *)ecx), (struct o_10190830_1 *)(&l_30), eax, (*out_edx), out_ecx, out_edx));
     eax = t16;
 E_1019c76c:;
     l_6c.f_0 = 0x80808080u;
     l_70.f_0 = (uintptr_t)(&l_30);
     t17 = (uint32_t)((int16_t)l_36);
-    l_74.f_0 = (uint32_t)t17;
+    l_74.f_0 = t17;
     t18 = (((uint32_t)((int16_t)l_38)) - ((uint32_t)(((int32_t)((uint32_t)eax - ((uint32_t)(((int32_t)eax) >> 0x1fu)))) >> 1u))) + 0x13u;
     l_78.f_0 = t18;
     *out_eax = (uint32_t)(((int32_t)((uint32_t)eax - ((uint32_t)(((int32_t)eax) >> 0x1fu)))) >> 1u);
     *out_edx = (uint32_t)(((int32_t)eax) >> 0x1fu);
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t19 = ((XI_AT(-124) YmDrawString_wrapper(t18, t17, (uintptr_t)(&l_30), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t19 = ((XI_AT(-124) YmDrawString_wrapper(t18, t17, (struct o_10076ff0_v2252 *)(&l_30), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t20 = (*out_edx);
     eax = t19;
@@ -571,14 +538,14 @@ E_1019c796:;
     l_4c.f_0 = 0x80808080u;
     l_50.f_0 = (uintptr_t)(&g_1037a800);
     t21 = (uint32_t)((int16_t)l_36);
-    l_54 = t21;
+    l_54.f_0 = t21;
     t22 = ((uint32_t)((int16_t)l_38)) + 4u;
     l_58.f_0 = t22;
     *out_eax = t22;
     *out_edx = t21;
     {
         pnx_callee_eax = (*out_eax);
-        t23 = ((XI_AT(-92) YmDrawString_wrapper(t22, t21, (uintptr_t)(&g_1037a800), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        t23 = ((XI_AT(-92) YmDrawString_wrapper(t22, t21, (struct o_10076ff0_v2252 *)(&g_1037a800), 0x80808080u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     t24 = (*out_edx);
     eax = t23;
@@ -588,9 +555,6 @@ E_1019c7b4:;
     return 0u;
 }
 
-#undef CTkMenuCtrlData_GetButtonLocate
-#undef StringPageDestroyAll
-#undef font_find_gaiji_shape_for_char
 #undef fn_10312031
 #undef l_10
 #undef l_11

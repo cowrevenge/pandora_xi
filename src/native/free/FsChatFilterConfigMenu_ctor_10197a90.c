@@ -7,24 +7,24 @@
 void FsChatFilterConfigMenu_ctor(struct o_10197a90_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
-    *out_esi = (uintptr_t)((struct o_10023290_v50 *)(*out_ecx));
+    *out_esi = (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx));
     uintptr_t uVar1;
-    *out_eax = (NetCellFont_ClearWords(((struct o_10023290_v50 *)(*out_ecx))), 0u);
+    *out_eax = (NetCellFont_ClearWords(((struct o_100224d0_v747 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;
     param_1->f_0 = (struct o_101315c0_v9 *)c_10336b10;
     param_1->f_14 = 0;
     param_1->f_18 = 0;
-    uVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1835102822u, 88u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-16) menu_conf3win_fn_101addc0(1835102822u, 88u, (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->a_1c[1] = uVar1;
-    uVar1 = (XI_AT(-24) menu_conf3win_fn_101addc0(1835102822u, 89u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-24) menu_conf3win_fn_101addc0(1835102822u, 89u, (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->a_1c[0] = uVar1;
-    uVar1 = (XI_AT(-32) menu_conf3win_fn_101addc0(1835102822u, 83u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-32) menu_conf3win_fn_101addc0(1835102822u, 83u, (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->a_1c[2] = uVar1;
-    uVar1 = (XI_AT(-40) menu_conf3win_fn_101addc0(1835102822u, 136u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-40) menu_conf3win_fn_101addc0(1835102822u, 136u, (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->a_1c[3] = uVar1;
-    uVar1 = (XI_AT(-48) menu_conf3win_fn_101addc0(1835102822u, 137u, (uintptr_t)((struct o_10023290_v50 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
+    uVar1 = (XI_AT(-48) menu_conf3win_fn_101addc0(1835102822u, 137u, (uintptr_t)((struct o_100224d0_v747 *)(*out_ecx)), (*out_edx), out_eax, out_edx));
     param_1->a_1c[4] = uVar1;
     *out_eax = (uintptr_t)param_1;
     return;

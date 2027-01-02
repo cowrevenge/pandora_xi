@@ -13,7 +13,7 @@ void YmSchedulerTask_YmSchedulerTask_deleting_dtor(struct o_10057250_0 *param_1,
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_esi = (uint32_t)(*out_ecx);
+    *out_esi = (*out_ecx);
     *out_eax = ((XI_AT(-8) YmSchedulerTask_dtor(0u, (struct o_100574a0_1 *)param_1, (uintptr_t)param_1, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, (struct o_100574a0_1 *)in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     if ((param_2 & 1) != 0)
     {

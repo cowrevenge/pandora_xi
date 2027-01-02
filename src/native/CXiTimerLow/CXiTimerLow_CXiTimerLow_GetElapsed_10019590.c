@@ -8,7 +8,7 @@ uint32_t CXiTimerLow_CXiTimerLow_GetElapsed(struct o_10019590_0 *self, double *p
     uintptr_t t1;
     uint32_t t2;
     t1 = XI_CALL_AT(0, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
-    t2 = ((uint32_t)t1 - self->f_1c) - (uint32_t)self->f_c;
+    t2 = ((uint32_t)t1 - (uint32_t)self->f_1c) - (uint32_t)self->f_c;
     *out_edx = self->f_1c;
     xi_fpush(pnx_st, pnx_top, (double)((int64_t)cow_i64(t2, 0u)));
     return t2;

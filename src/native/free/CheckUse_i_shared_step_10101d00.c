@@ -3,7 +3,7 @@
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 
-uint32_t CheckUse_i_shared_step(uint16_t *arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_ecx)
+uintptr_t CheckUse_i_shared_step(uint16_t *arg4, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uintptr_t *out_ecx)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,7 +28,7 @@ uint32_t CheckUse_i_shared_step(uint16_t *arg4, uint32_t arg1, uint32_t arg2, ui
     uint32_t l_4;
 #endif
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;
@@ -40,7 +40,7 @@ uint32_t CheckUse_i_shared_step(uint16_t *arg4, uint32_t arg1, uint32_t arg2, ui
     uint32_t loc_8;
     uint32_t loc_c;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t zf;
     esi = 0u;
     loc_1c = l_1c & 0xffffff00u;
@@ -94,7 +94,7 @@ L_10101db7:;
         goto L_10101d33;
     }
     t2 = CheckUse_i_shared_step_inner_step(loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg1, arg2, arg3, arg3, arg1, out_ecx, &pnx_callee_edx);
-    return t2;
+    return eax;
 L_10101d64:;
     loc_1c = (loc_1c & 0xffffff00u) | 1u;
     goto L_10101db7;
@@ -105,7 +105,7 @@ L_10101d6a:;
     }
     else
     {
-        eax = eax - 0x168u;
+        eax = (uint32_t)eax - 0x168u;
         if (eax == 1u)
         {
             loc_10 = (loc_10 & 0xffffff00u) | 1u;
@@ -116,12 +116,12 @@ L_10101d80:;
     loc_c = (loc_c & 0xffffff00u) | 1u;
     goto L_10101db7;
 L_10101d86:;
-    if ((eax - 0x16fu) > 0xd8u)
+    if (((uint32_t)eax - 0x16fu) > 0xd8u)
     {
         goto L_10101db7;
     }
-    eax = eax - 0x16fu;
-    switch (eax)
+    eax = (uint32_t)eax - 0x16fu;
+    switch ((uint32_t)eax)
     {
         case 0:
             goto L_10101da1;
@@ -586,4 +586,4 @@ L_10101db3:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CheckUse_i_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a4) CheckUse_i_shared_step((uint16_t *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define CheckUse_i_shared_step(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) CheckUse_i_shared_step((uint16_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

@@ -4,7 +4,7 @@
 
 void CMoSchedularTask_bit_math_small(struct o_1018ce80_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((param_1->f_c->f_20->a_10[(int32_t)((uint32_t)param_1->f_3)].f_0 >> 1) & 1);
+    *out_eax = (uint32_t)((param_1->f_c->f_20->a_10[(int32_t)((uint32_t)param_1->f_3)].f_0_1 >> 1) & 1);
     return;
 }
 

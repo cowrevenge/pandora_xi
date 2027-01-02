@@ -25,7 +25,7 @@ uint32_t YkWndMapMain_OnActive(struct o_101fae20_0 *param_1, uint32_t param_2, u
         goto L_101fae3c;
     }
     eax = (in_eax & 0xffffff00u) | ((uint8_t)param_2);
-    t1 = param_1->f_16_2;
+    t1 = param_1->a_0[0].f_16_2;
     if (((uint16_t)t1) != 1u)
     {
         goto L_101fae3c;

@@ -1,90 +1,121 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10206c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10206c50 */
+#define XI_TYPED
 #include "Plant1Menu_OnKeyDown_10206c50.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
-#include "KoPlantCheck_10206830.h"
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
 #include "YkWndItem_Open_101f23a0.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-uint32_t Plant1Menu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KoPlantCheck */
+#ifdef XI_JUDGE32
+#include "KoPlantCheck_10206830.h"
+#ifdef XI_STACK
+#define KoPlantCheck(sp, a0, a1, a2, a3, a4, a6, a7, a8) (KoPlantCheck)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define KoPlantCheck(sp, a0, a1, a2, a3, a4, a6, a7, a8) (KoPlantCheck)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void KoPlantCheck(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define KoPlantCheck(sp, ...) (KoPlantCheck)(__VA_ARGS__)
+#endif
+uintptr_t Plant1Menu_OnKeyDown(uint32_t arg1, uint32_t arg2, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = in_ebx;
-    uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-
-    if ((uint16_t)arg1 != 6u) goto L_10206c96;
-L_10206c5b: ;
-    *out_eax = (XI_GLOBAL(uint32_t, 0x10664420u));
-    t1 = (XI_GLOBAL(uint32_t, 0x10664420u));
-    { pnx_callee_eax = (*out_eax); t2 = (YkWndItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t1, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, reg_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
-    t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664420u)) + 0xau));
-    t4 = YkWndList_SetCurPos(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663740u))), t3, 0u, in_df, t2, reg_ebp, reg_ebx, reg_edi, t3, reg_esi, 0u, 0u, 0u, 0u, in_zf, (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx);
+    uintptr_t t9;
+    if (((uint16_t)arg1) != 6u)
+    {
+        goto L_10206c96;
+    }
+L_10206c5b:;
+    *out_eax = g_10664420;
+    t1 = g_10664420;
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = ((XI_AT(-8) YkWndItem_Open(0u, (struct o_101f23a0_1 *)g_10663740, t1, in_df, reg_ebp, reg_ebx, reg_edi, reg_esi, in_zf, (struct o_101f23a0_1 *)reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+    }
+    t3 = (uint32_t)((int16_t)((struct o_101d3380_v442 *)g_10664420)->f_a);
+    t4 = (XI_AT(-12) YkWndList_SetCurPos(g_10663740, t3, 0u, in_df, t2, reg_ebp, reg_ebx, reg_edi, t3, reg_esi, 0u, 0u, 0u, 0u, in_zf, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
-L_10206c84: ;
+L_10206c84:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037e2d8u, reg_esi, (pnx_sp0_src - 0x8u), out_edx);
+    t6 = (XI_AT(-8) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1037e2d8), reg_esi, out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-L_10206c93: ;
+L_10206c93:;
     *out_edx = edx;
     return eax;
-L_10206c96: ;
-    if ((uint16_t)arg1 != 5u)
+L_10206c96:;
+    if (((uint16_t)arg1) != 5u)
     {
-        eax = (in_eax & 0xffff0000u) | (uint16_t)arg1;
+        eax = (in_eax & 0xffff0000u) | ((uint16_t)arg1);
         edx = in_edx;
         goto L_10206c93;
     }
-    if ((uint32_t)(int16_t)arg2 == 1u) goto L_10206cc3;
-    if ((uint32_t)(int16_t)arg2 == 2u) goto L_10206cac;
-    if ((uint32_t)(int16_t)arg2 != 3u)
+    if (((uint32_t)((int16_t)arg2)) == 1u)
     {
-        eax = (uint32_t)(int16_t)arg2 - 3u;
+        goto L_10206cc3;
+    }
+    if (((uint32_t)((int16_t)arg2)) == 2u)
+    {
+        goto L_10206cac;
+    }
+    if (((uint32_t)((int16_t)arg2)) != 3u)
+    {
+        eax = ((uint32_t)((int16_t)arg2)) - 3u;
         edx = in_edx;
         goto L_10206c84;
     }
     goto L_10206c5b;
-L_10206cac: ;
-    if ((XI_GLOBAL(uint32_t, 0x106631e4u)) == 0u)
+L_10206cac:;
+    if (g_106631e4 == 0)
     {
-        eax = (uint32_t)(int16_t)arg2 - 2u;
+        eax = ((uint32_t)((int16_t)arg2)) - 2u;
         edx = in_edx;
         goto L_10206c93;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x106631e4u));
-    *out_eax = (uint32_t)(int16_t)arg2 - 2u;
+    ecx = (uintptr_t)g_106631e4;
+    *out_eax = ((uint32_t)((int16_t)arg2)) - 2u;
     *out_edx = in_edx;
-    { pnx_callee_eax = (*out_eax); t8 = MyRoom_StartWithCallbackOnce(0u, XI_CAST(unsigned char *, ecx), 0x10206cd0u, reg_esi, reg_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_esi); }
+    {
+        pnx_callee_eax = (*out_eax);
+        t8 = (XI_AT(-8) MyRoom_StartWithCallbackOnce(0u, (struct o_101d6c90_1 *)ecx, (uintptr_t)c_10206cd0, reg_esi, (struct o_101d6c90_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_esi));
+    }
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;
-L_10206cc3: ;
-    *out_eax = (uint32_t)(int16_t)arg2 - 1u;
-    t10 = (KoPlantCheck(in_df, reg_ebp, reg_ebx, reg_edi, in_edx, (pnx_sp0_src - 0x4u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
-    t11 = (*out_edx);
+L_10206cc3:;
+    *out_eax = ((uint32_t)((int16_t)arg2)) - 1u;
+    t10 = (KoPlantCheck(-4, in_df, reg_ebp, reg_ebx, reg_edi, in_edx, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t11 = (uint32_t)(*out_edx);
     *out_edx = t11;
     return t10;
 }
+
+#undef KoPlantCheck
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Plant1Menu_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a10) Plant1Menu_OnKeyDown((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

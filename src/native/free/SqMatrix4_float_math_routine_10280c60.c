@@ -22,8 +22,8 @@ uintptr_t SqMatrix4_float_math_routine(uintptr_t arg_0x4, float arg_0x8, float a
     double d7;
     double d8;
     double d9;
-    struct o_10032fe0_1 *t1;
-    t1 = ((struct o_10032fe0_1 *)arg_0x4);
+    struct o_1027edd0_0 *t1;
+    t1 = ((struct o_1027edd0_0 *)arg_0x4);
     d2 = xi_fr(pnx_fcw, cos((double)arg_0x14));
     t1->f_c = 0u;
     t1->f_1c = 0u;

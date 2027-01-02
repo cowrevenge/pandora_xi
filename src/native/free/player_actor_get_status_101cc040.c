@@ -17,7 +17,7 @@ uintptr_t player_actor_get_status(uintptr_t in_eax)
         goto L_101cc065;
     }
     eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))];
-    return (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 5u) & 0xffffff00u) | (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 5u) & 1u);
+    return (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 5u) & 0xffffff00u) | (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 5u) & 1u);
 L_101cc065:;
     return (uint32_t)eax & 0xffffff00u;
 }

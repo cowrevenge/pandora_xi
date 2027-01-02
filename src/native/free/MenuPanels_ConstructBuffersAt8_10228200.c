@@ -21,7 +21,7 @@ uintptr_t MenuPanels_ConstructBuffersAt8(struct o_10228200_0 *self, uint32_t in_
 L_1022820d:;
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (XI_AT(-16) MenuPanels_ConstructBuffersAt8_shared_step((struct o_101eaec0_v172 *)((struct o_102278b0_v18 *)esi), eax, edx));
+    t1 = (XI_AT(-16) MenuPanels_ConstructBuffersAt8_shared_step((struct o_1001b990_3 *)((struct o_102278b0_v18 *)esi), eax, edx));
     t2 = (*out_edx);
     if (((uint32_t)edi) != 1u)
     {
@@ -42,7 +42,7 @@ L_1022820d:;
     ecx = 8u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

@@ -3,7 +3,7 @@
 #include "SqQuat_QuatFromEuler_wrapper_102915e0.h"
 #include "SqQuat_QuatFromEuler_1027ab00.h"
 
-void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, struct o_100c4c20_v7 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, struct o_1003f8a0_v79 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
@@ -32,4 +32,4 @@ void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, struct o_100c4c20_v7 *param_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_QuatFromEuler_wrapper(a0, a1, a2, a3, a4) SqQuat_QuatFromEuler_wrapper((a0), (struct o_100c4c20_v7 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define SqQuat_QuatFromEuler_wrapper(a0, a1, a2, a3, a4) SqQuat_QuatFromEuler_wrapper((a0), (struct o_1003f8a0_v79 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -1,38 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fb790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fb790 */
+#define XI_TYPED
 #include "YkWndTrack_RecvListEnd_101fb790.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-uint32_t YkWndTrack_RecvListEnd(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndTrack_RecvListEnd(uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-
-    if (xi_ld32(XI_PTR(unsigned char *, arg3 + 4u)) != 2u) goto L_101fb7c9;
-    if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
+    uintptr_t t3;
+    if (((struct o_10005a40_v6916 *)arg3)->f_4 != 2u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        goto L_101fb7c9;
+    }
+    if (g_105781f8 == 0)
+    {
+        eax = g_105781f8;
         edx = in_edx;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+        eax = g_105781f8;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x80u);
-        t2 = (*out_edx);
+        t1 = KaHelpMes_ResetLoadMes((struct o_10221270_0 *)(eax + 0x20u), 0x80u);
+        t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663894u)) + 0x64u), (uint8_t)(1u));
-    t3 = (XI_GLOBAL(uint32_t, 0x10663894u));
-    xi_st8(XI_PTR(unsigned char *, t3 + 0x65u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, t3 + 0x66u), (uint8_t)(1u));
+    ((struct o_101f8950_v35 *)g_10663894)->f_64 = (uint8_t)1u;
+    t3 = g_10663894;
+    ((struct o_101f8950_v35 *)t3)->f_65 = (uint8_t)0u;
+    ((struct o_101f8950_v35 *)t3)->f_66 = (uint8_t)1u;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_101fb7c9: ;
-    return (arg3 & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_101fb7c9:;
+    return ((uint32_t)arg3 & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndTrack_RecvListEnd(a0, a1, a2, a3, a4) YkWndTrack_RecvListEnd((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

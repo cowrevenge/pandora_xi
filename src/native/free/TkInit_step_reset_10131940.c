@@ -1,27 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10131940 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "TkInit_step_reset_10131940.h"
 #include "Allocator_Generic_10311bfb.h"
+#include "CTkInspect_CTkInspect_reset_10131530.h"
 #include "menu_mp_ctor_call_helper_helper_101312e0.h"
 
-/* not converted yet: CTkInspect_CTkInspect_reset */
-#ifdef XI_JUDGE32
-#include "CTkInspect_CTkInspect_reset_10131530.h"
-#define CTkInspect_CTkInspect_reset(a0, a1, a2, a3, a4) (CTkInspect_CTkInspect_reset)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void CTkInspect_CTkInspect_reset(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 uintptr_t TkInit_step_reset(uint32_t pnx_entry, struct o_10131940_1 *self, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10131940_1 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -149,20 +144,20 @@ uintptr_t TkInit_step_reset(uint32_t pnx_entry, struct o_10131940_1 *self, uintp
     *out_edx = in_edx;
     {
         pnx_callee_esi = (*out_esi);
-        t1 = (CTkInspect_CTkInspect_reset((uintptr_t)self, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t1 = (CTkInspect_CTkInspect_reset((struct o_10131530_0 *)self, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
     t2 = (*out_edx);
     {
         pnx_callee_eax = (*out_eax);
-        (menu_mp_ctor_call_helper_helper((struct o_10002760_0 *)(&self->a_34[16]), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        (menu_mp_ctor_call_helper_helper((struct o_10002760_0 *)(&self->a_34_4[16]), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
-    self->a_34[17].f_0 = 0u;
-    self->f_7c = (uint16_t)0u;
-    self->f_7e = (uint16_t)0u;
-    self->f_80 = (uint16_t)0u;
-    self->f_82 = (uint16_t)0u;
-    self->f_84 = (uint16_t)0u;
-    self->f_86 = (uint16_t)0u;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x78, 0xf0)) = 0u;
+    self->f_7c_2 = (uint16_t)0u;
+    self->f_7e_2 = (uint16_t)0u;
+    self->f_80_2 = (uint16_t)0u;
+    self->f_82_2 = (uint16_t)0u;
+    self->f_84_2 = (uint16_t)0u;
+    self->f_86_2 = (uint16_t)0u;
     eax = (uintptr_t)(&self->a_88[0]);
     ecx = 0xau;
 L_10131993:;
@@ -256,7 +251,6 @@ E_10131a39:;
     return (uintptr_t)self;
 }
 
-#undef CTkInspect_CTkInspect_reset
 #undef l_10
 #undef l_4
 #undef l_8

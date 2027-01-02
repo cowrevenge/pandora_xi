@@ -21,7 +21,7 @@ void Mdl_FindNthNegative(uintptr_t arg1, struct o_10004ed0_0 *arg2)
     eax = 0u;
     esi = 0u;
 L_1026ff6e:;
-    if (((int8_t)((struct o_1026fe80_v0 *)ecx)->f_0) >= 0)
+    if (((int8_t)((struct o_1026fe80_v0 *)ecx)->f_0_1) >= 0)
     {
         goto L_1026ff78;
     }

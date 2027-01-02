@@ -7,7 +7,7 @@ uint32_t YmMusicServer_IsReading(void)
     uintptr_t eax;
     uintptr_t t1;
     t1 = g_10463944;
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
     if (t1 != 0)
     {
         eax = t1;

@@ -3,7 +3,7 @@
 #include "sqmdIOLoadByFormat_wrapper_1028bdd0.h"
 #include "sqmdIOLoadByFormat_1028bd30.h"
 
-uintptr_t sqmdIOLoadByFormat_wrapper(void *self, struct o_100da750_v752 *arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t sqmdIOLoadByFormat_wrapper(void *self, struct o_1026ea20_2 *arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -32,4 +32,4 @@ uintptr_t sqmdIOLoadByFormat_wrapper(void *self, struct o_100da750_v752 *arg1, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdIOLoadByFormat_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) sqmdIOLoadByFormat_wrapper((void *)(uintptr_t)(a0), (struct o_100da750_v752 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define sqmdIOLoadByFormat_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) sqmdIOLoadByFormat_wrapper((void *)(uintptr_t)(a0), (struct o_1026ea20_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

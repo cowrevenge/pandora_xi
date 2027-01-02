@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036460.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036460 */
+#define XI_TYPED
 #include "YmSoundElem_fn_10036460_10036460.h"
 
-uint32_t YmSoundElem_fn_10036460(uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
+uint32_t YmSoundElem_fn_10036460(uintptr_t arg1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
-    uint32_t ecx;
-
-    if ((XI_GLOBAL(uint32_t, 0x1046390cu)) < 0x14u)
+    uintptr_t eax;
+    uintptr_t ecx;
+    if ((uint32_t)g_1046390c < 0x14u)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1046390cu));
+        ecx = g_1046390c;
         goto L_1003646e;
     }
     return in_eax & 0xffffff00u;
-L_1003646e: ;
-    if (ecx == 0u) goto L_10036486;
-    eax = 0u;
-L_10036478: ;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10462538u + eax * 4u)) == arg1) goto L_10036496;
-    if (eax + 1u < ecx)
+L_1003646e:;
+    if (ecx == 0)
     {
-        eax = eax + 1u;
+        goto L_10036486;
+    }
+    eax = 0u;
+L_10036478:;
+    if (g_10462538[(int32_t)((uint32_t)eax)] == arg1)
+    {
+        goto L_10036496;
+    }
+    if (((uint32_t)eax + 1u) < (uint32_t)ecx)
+    {
+        eax = (uint32_t)eax + 1u;
         goto L_10036478;
     }
-L_10036486: ;
-    XI_GLOBAL(uint32_t, 0x1046390cu) = (uint32_t)(ecx + 1u);
-    xi_st32(XI_PTR(unsigned char *, 0x10462538u + ecx * 4u), (uint32_t)(arg1));
-    eax = 0x10462538u + ecx * 4u;
-L_10036496: ;
+L_10036486:;
+    g_1046390c = (uint32_t)((uint32_t)ecx + 1u);
+    g_10462538[(int32_t)((uint32_t)ecx)] = arg1;
+    eax = (uintptr_t)(&g_10462538[(int32_t)((uint32_t)ecx)]);
+L_10036496:;
     *out_edx = arg1;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_fn_10036460(a0, a1, a2) YmSoundElem_fn_10036460((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

@@ -15,14 +15,14 @@ uintptr_t TargetMenu_bit_math_routine_a(struct o_10157310_0 *self, uint32_t arg1
     eax = 0u;
     edx = (uintptr_t)(&self->p_410);
 L_1015731d:;
-    if (((struct o_10157310_v0 *)edx)->f_0 == arg2)
+    if (((struct o_10156d90_v39 *)edx)->f_0 == arg2)
     {
         goto L_10157355;
     }
     if (((int32_t)(eax + 1u)) < 16)
     {
         eax = eax + 1u;
-        edx = (uintptr_t)((((struct o_10157310_v0 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_10156d90_v39 *)edx) + (1)));
         goto L_1015731d;
     }
     if (self->f_8 != arg1)
@@ -38,12 +38,12 @@ L_1015731d:;
     edx = (arg1 & 0xffffff00u) | self->a_c[(int32_t)(arg2 & 0xfu)].f_3f;
     t1 = &self->a_c[(int32_t)(arg2 & 0xfu)];
     *out_edx = (uint32_t)edx;
-    t2 = (TargetMenu_copy_block_routine((struct o_101572c0_0 *)self, (struct o_10001e70_v187 *)t1, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    t2 = (TargetMenu_copy_block_routine((struct o_101572c0_0 *)self, (struct o_10001520_v178 *)t1, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return (uint32_t)t2 + 4u;
 L_10157355:;
-    *out_edx = (uintptr_t)((struct o_10157310_v0 *)edx);
+    *out_edx = (uintptr_t)((struct o_10156d90_v39 *)edx);
     return (uintptr_t)(&self->a_414[(int32_t)eax]);
 L_10157363:;
     *out_edx = (uint32_t)edx;

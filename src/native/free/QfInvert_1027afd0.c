@@ -16,17 +16,17 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-uint32_t QfInvert(void *self, struct o_1027a9f0_2 *arg1, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t QfInvert(void *self, struct o_1005ed30_2 *arg1, uintptr_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_esi = 0u;
@@ -97,7 +97,7 @@ L_1027b03e:;
     }
     t17 = (*out_ecx);
     t18 = (*out_edx);
-    SqQuat_SetIdentity((struct o_1027ae70_0 *)arg1);
+    SqQuat_SetIdentity((struct o_1001b990_1 *)arg1);
     return 0u;
 }
 
@@ -107,4 +107,4 @@ L_1027b03e:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define QfInvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) QfInvert((void *)(uintptr_t)(a0), (struct o_1027a9f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define QfInvert(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) QfInvert((void *)(uintptr_t)(a0), (struct o_1005ed30_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

@@ -136,7 +136,7 @@ E_1018c998:;
     else
     {
     E_1018c9a0:;
-        edx = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
+        edx = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)ecx)->f_20;
     }
 E_1018c9b0:;
     if (((struct o_100013c0_t3 *)edx)->f_0 == 0u)
@@ -152,19 +152,19 @@ E_1018c9b5:;
     else
     {
     E_1018c9bd:;
-        edx = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
+        edx = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)ecx)->f_20;
     }
 E_1018c9cd:;
-    if (((struct o_100013c0_t3 *)(*((uintptr_t *)edx)))->f_0 == 0u)
+    if (((struct o_100013c0_t3 *)((struct o_1010afc0_v24 *)edx)->f_0)->f_0 == 0u)
     {
-        edx = *((uintptr_t *)edx);
+        edx = ((struct o_1010afc0_v24 *)edx)->f_0;
         goto L_1018ca0f;
     }
-    esi = ((struct o_100013c0_t3 *)(*((uintptr_t *)edx)))->f_0;
+    esi = ((struct o_100013c0_t3 *)((struct o_1010afc0_v24 *)edx)->f_0)->f_0;
 E_1018c9d5:;
-    if (!((((struct o_10087480_v148 *)esi)->f_120 >> 9u) & 1u))
+    if (!((((struct o_10084a80_v2 *)esi)->f_120 >> 9u) & 1u))
     {
-        edx = ((struct o_10087480_v148 *)esi)->f_120 >> 9u;
+        edx = ((struct o_10084a80_v2 *)esi)->f_120 >> 9u;
         goto L_1018ca0f;
     }
 E_1018c9e3:;
@@ -176,15 +176,15 @@ E_1018c9e3:;
     else
     {
     E_1018c9eb:;
-        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_1000fe50_1 *)ecx)->f_20;
+        eax = ((uint32_t)arg1 * 0x34u) + ((struct o_10005a40_v6463 *)ecx)->f_20;
     }
 E_1018c9fb:;
-    if (((struct o_1009e700_v151 *)esi)->f_78 != ((struct o_1000be50_v51 *)eax)->f_4)
+    if (((struct o_10056ce0_v68 *)esi)->f_78 != ((struct o_1000d400_0 *)eax)->f_4)
     {
-        edx = ((struct o_1009e700_v151 *)esi)->f_78;
+        edx = ((struct o_10056ce0_v68 *)esi)->f_78;
         goto L_1018ca0f;
     }
-    edx = ((struct o_1009e700_v151 *)esi)->f_78;
+    edx = ((struct o_10056ce0_v68 *)esi)->f_78;
 E_1018ca05:;
     *out_edx = edx;
     return ((struct o_1018c980_v80 *)esi)->f_a0;

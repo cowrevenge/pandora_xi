@@ -2,33 +2,11 @@
 #define XI_TYPED
 #include "buff_window_timer_callback_10228080.h"
 #include "buff_window_icon_callback_read_members_helper_a_10227100.h"
+#include "buff_window_icon_callback_shared_step_10227930.h"
 #include "config_get_value_10193850.h"
+#include "draw_string_centred_101c97b0.h"
 #include "ntGameTimeGet_101039e0.h"
 
-/* not converted yet: draw_string_centred */
-#ifdef XI_JUDGE32
-#include "draw_string_centred_101c97b0.h"
-#ifdef XI_STACK
-#define draw_string_centred(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36, a37) ((uintptr_t)(uint32_t)(draw_string_centred)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a23), (uint32_t)(uintptr_t)(a24), (uint32_t)(uintptr_t)(a25), (uint32_t)(uintptr_t)(a26), (a27), (a28), (a29), (a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32), (uint32_t *)(uintptr_t)(a33), (uint32_t *)(uintptr_t)(a34), (uint32_t *)(uintptr_t)(a35), (uint32_t *)(uintptr_t)(a36), (uint32_t *)(uintptr_t)(a37)))
-#else
-#define draw_string_centred(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32, a33, a34, a35, a36, a37) ((uintptr_t)(uint32_t)(draw_string_centred)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a23), (uint32_t)(uintptr_t)(a24), (uint32_t)(uintptr_t)(a25), (uint32_t)(uintptr_t)(a26), (a27), (a28), (a29), (a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32), (uint32_t *)(uintptr_t)(a33), (uint32_t *)(uintptr_t)(a34), (uint32_t *)(uintptr_t)(a35), (uint32_t *)(uintptr_t)(a36), (uint32_t *)(uintptr_t)(a37)))
-#endif
-#else
-extern uintptr_t draw_string_centred(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define draw_string_centred(sp, ...) (draw_string_centred)(__VA_ARGS__)
-#endif
-/* not converted yet: buff_window_icon_callback_shared_step */
-#ifdef XI_JUDGE32
-#include "buff_window_icon_callback_shared_step_10227930.h"
-#ifdef XI_STACK
-#define buff_window_icon_callback_shared_step(sp, a0, a1, a3, a4, a5) (buff_window_icon_callback_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define buff_window_icon_callback_shared_step(sp, a0, a1, a3, a4, a5) (buff_window_icon_callback_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void buff_window_icon_callback_shared_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define buff_window_icon_callback_shared_step(sp, ...) (buff_window_icon_callback_shared_step)(__VA_ARGS__)
-#endif
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -41,30 +19,30 @@ extern void buff_window_icon_callback_shared_step(uintptr_t, uintptr_t, uintptr_
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t buff_window_timer_callback(uint32_t pnx_entry, void *self, uint32_t arg4, uintptr_t arg5, uintptr_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t buff_window_timer_callback(uint32_t pnx_entry, void *self, uint32_t arg4, uintptr_t arg5, uintptr_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
 #define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_10002f00_r *)(uintptr_t)(xi_my + (-16)))
 #else
     uint32_t l_38;
     uint32_t l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_100013c0_t3 l_1c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_10002f00_r l_10;
@@ -83,7 +61,7 @@ uintptr_t buff_window_timer_callback(uint32_t pnx_entry, void *self, uint32_t ar
     uint32_t esi;
     uint32_t loc_14;
     uint32_t loc_18;
-    uint32_t loc_1c;
+    uintptr_t loc_1c;
     uintptr_t loc_20;
     uintptr_t loc_24;
     int64_t q11;
@@ -253,7 +231,7 @@ uintptr_t buff_window_timer_callback(uint32_t pnx_entry, void *self, uint32_t ar
         *out_edx = t5;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
-            t6 = (buff_window_icon_callback_shared_step(-36, arg1, arg5, &pnx_callee_eax, out_ecx, out_edx), ((struct o_1003e660_0 **)pnx_callee_eax));
+            t6 = ((XI_AT(-36) buff_window_icon_callback_shared_step((struct o_10227930_0 *)arg1, arg5, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_1003e660_0 **)pnx_callee_eax));
         }
         t7 = (*out_edx);
         if (t6 == 0)
@@ -361,7 +339,7 @@ uintptr_t buff_window_timer_callback(uint32_t pnx_entry, void *self, uint32_t ar
                             l_1c.f_0 = l_1c.f_0;
                             l_18.f_0 = l_18.f_0;
                             pnx_callee_eax = (*out_eax);
-                            t20 = draw_string_centred(-60, 0x0u, (uintptr_t)((void *)(*out_ecx)), 0x80808080u, 0x3f59999au, 1u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), arg3 + 0xeu, arg4 + 0x14u, (uintptr_t)(&l_10), 0x3f59999au, xi_as_f32(0x3f59999au), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                            t20 = (XI_AT(-60) draw_string_centred(0u, (uintptr_t)((void *)(*out_ecx)), 0x80808080u, 0x3f59999au, 1u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), (*out_edi), (*out_esi), arg3 + 0xeu, arg4 + 0x14u, (uintptr_t)(&l_10), 0x3f59999au, xi_as_f32(0x3f59999au), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                         }
                         t21 = (*out_edx);
                         eax = t20;
@@ -416,8 +394,6 @@ E_10228162:;
     return 0u;
 }
 
-#undef draw_string_centred
-#undef buff_window_icon_callback_shared_step
 #undef fn_10312031
 #undef l_10
 #undef l_14
@@ -432,4 +408,4 @@ E_10228162:;
 #undef l_38
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define buff_window_timer_callback(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) buff_window_timer_callback(((a0) == 0x1022809bu ? 1u : (a0) == 0x102280c1u ? 2u : (a0) == 0x102280d4u ? 3u : (a0) == 0x102280e6u ? 4u : (a0) == 0x1022810bu ? 5u : (a0) == 0x10228113u ? 6u : (a0) == 0x1022811au ? 7u : (a0) == 0x10228122u ? 8u : (a0) == 0x1022813du ? 9u : (a0) == 0x10228142u ? 10u : (a0) == 0x10228162u ? 11u : (a0) == 0x10228168u ? 12u : (a0) == 0x1022816du ? 13u : (a0) == 0x102281a3u ? 14u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))
+#define buff_window_timer_callback(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a13) buff_window_timer_callback(((a0) == 0x1022809bu ? 1u : (a0) == 0x102280c1u ? 2u : (a0) == 0x102280d4u ? 3u : (a0) == 0x102280e6u ? 4u : (a0) == 0x1022810bu ? 5u : (a0) == 0x10228113u ? 6u : (a0) == 0x1022811au ? 7u : (a0) == 0x10228122u ? 8u : (a0) == 0x1022813du ? 9u : (a0) == 0x10228142u ? 10u : (a0) == 0x10228162u ? 11u : (a0) == 0x10228168u ? 12u : (a0) == 0x1022816du ? 13u : (a0) == 0x102281a3u ? 14u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

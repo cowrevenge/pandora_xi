@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTsZoneMap_InitZBiasPresets(struct o_101781d0_0 *self);
+uint32_t CTsZoneMap_InitZBiasPresets(struct o_101781d0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define CTsZoneMap_InitZBiasPresets(a0) CTsZoneMap_InitZBiasPresets((struct o_101781d0_0 *)(uintptr_t)(a0))
 #endif

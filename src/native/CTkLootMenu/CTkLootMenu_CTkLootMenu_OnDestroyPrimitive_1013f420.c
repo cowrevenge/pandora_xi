@@ -43,7 +43,7 @@ uintptr_t CTkLootMenu_CTkLootMenu_OnDestroyPrimitive(uintptr_t in_ebp, uintptr_t
     else
     {
         eax = (uintptr_t)((struct o_1013f420_v6 *)ecx)->f_164;
-        t1 = (uintptr_t)((struct o_1013f0d0_v0 *)eax)->f_8;
+        t1 = ((struct o_1013f0d0_v0 *)eax)->f_8;
         t2 = CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (uintptr_t)(&g_10621838), t1, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, reg_ebp, reg_ebx, reg_edi, reg_esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, t1);
         t3 = (*out_edx);
         eax = t2;

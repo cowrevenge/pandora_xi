@@ -4,6 +4,8 @@
 #include "CTkEquip_CTkEquip_SetEquipPos_step_player_get_equip_lock_flags_10132180.h"
 #include "CTkEquip_CanEquipment_10132050.h"
 #include "CTkEquip_do_ResetState_1015a680.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
 #include "equip_slot_is_armor_1015aa70.h"
 #include "gcEquipChangeSet_100e5340.h"
@@ -11,45 +13,26 @@
 #include "gcEquipLookStart_100e5290.h"
 #include "menu_level_fn_100fd350_100fd350.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
-#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
 uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4, struct o_100eafc0_v8 *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -73,7 +56,7 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    struct o_10001e70_v187 *t16;
+    struct o_10001520_v178 *t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
@@ -83,7 +66,7 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
     uintptr_t t22;
     uintptr_t t23;
     uintptr_t t24;
-    struct o_10001e70_v187 *t25;
+    struct o_10001520_v178 *t25;
     uintptr_t t26;
     uintptr_t t27;
     uintptr_t t28;
@@ -119,11 +102,11 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             in_edx = (*out_edx);
             in_ebx = machine_ebx;
             ebp = machine_ebp;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             *out_ebp = l_18.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101327e5;
         case 2:
@@ -133,17 +116,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132802;
         case 3:
@@ -153,17 +136,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132808;
         case 4:
@@ -173,17 +156,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132812;
         case 5:
@@ -193,17 +176,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132816;
         case 6:
@@ -213,17 +196,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132826;
         case 7:
@@ -233,17 +216,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013282f;
         case 8:
@@ -253,17 +236,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132837;
         case 9:
@@ -272,34 +255,34 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013283f;
         case 10:
             eax = (*out_eax);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132855;
         case 11:
@@ -310,17 +293,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013286d;
         case 12:
@@ -331,17 +314,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132875;
         case 13:
@@ -350,17 +333,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132881;
         case 14:
@@ -369,17 +352,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132889;
         case 15:
@@ -388,17 +371,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013288e;
         case 16:
@@ -407,17 +390,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132892;
         case 17:
@@ -426,17 +409,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101328a8;
         case 18:
@@ -445,17 +428,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101328b1;
         case 19:
@@ -464,17 +447,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             edx = (*out_edx);
             ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101328bb;
         case 20:
@@ -484,17 +467,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101328d7;
         case 21:
@@ -505,17 +488,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101328f9;
         case 22:
@@ -526,17 +509,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132909;
         case 23:
@@ -547,17 +530,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132918;
         case 24:
@@ -568,17 +551,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132921;
         case 25:
@@ -589,17 +572,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013292c;
         case 26:
@@ -610,17 +593,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132935;
         case 27:
@@ -631,17 +614,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013293a;
         case 28:
@@ -652,17 +635,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013293e;
         case 29:
@@ -673,17 +656,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132943;
         case 30:
@@ -694,17 +677,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132947;
         case 31:
@@ -715,17 +698,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_1013294c;
         case 32:
@@ -736,17 +719,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132950;
         case 33:
@@ -757,17 +740,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132965;
         case 34:
@@ -778,17 +761,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132971;
         case 35:
@@ -799,17 +782,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132979;
         case 36:
@@ -820,17 +803,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132993;
         case 37:
@@ -841,17 +824,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101329ae;
         case 38:
@@ -862,17 +845,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_101329cd;
         case 39:
@@ -883,17 +866,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a05;
         case 40:
@@ -904,17 +887,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a17;
         case 41:
@@ -925,17 +908,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a27;
         case 42:
@@ -946,17 +929,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a3c;
         case 43:
@@ -967,17 +950,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a42;
         case 44:
@@ -988,17 +971,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a4e;
         case 45:
@@ -1008,17 +991,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a60;
         case 46:
@@ -1027,17 +1010,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a7d;
         case 47:
@@ -1048,17 +1031,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a83;
         case 48:
@@ -1067,17 +1050,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a8f;
         case 49:
@@ -1086,17 +1069,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132a94;
         case 50:
@@ -1107,17 +1090,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132aac;
         case 51:
@@ -1126,17 +1109,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132ab8;
         case 52:
@@ -1145,17 +1128,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132abd;
         case 53:
@@ -1166,17 +1149,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132ad5;
         case 54:
@@ -1185,17 +1168,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132ae1;
         case 55:
@@ -1204,17 +1187,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132ae6;
         case 56:
@@ -1225,17 +1208,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132afa;
         case 57:
@@ -1244,17 +1227,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b06;
         case 58:
@@ -1263,17 +1246,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b0b;
         case 59:
@@ -1284,17 +1267,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b1f;
         case 60:
@@ -1303,17 +1286,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b2b;
         case 61:
@@ -1322,17 +1305,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b30;
         case 62:
@@ -1343,17 +1326,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b44;
         case 63:
@@ -1362,17 +1345,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b50;
         case 64:
@@ -1381,17 +1364,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b55;
         case 65:
@@ -1402,17 +1385,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b69;
         case 66:
@@ -1421,17 +1404,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = machine_esi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b75;
         case 67:
@@ -1442,17 +1425,17 @@ uintptr_t CTkEquip_SetEquipPos(uint32_t pnx_entry, uintptr_t self, uint32_t arg4
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            in_edi = l_20;
+            in_edi = l_20.f_0;
             in_esi = l_1c.f_0;
             in_ebp = l_18.f_0;
             in_ebx = l_14.f_0;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_18.f_0;
             *out_ebx = l_14.f_0;
-            *out_edi = l_20;
+            *out_edi = l_20.f_0;
             *out_esi = l_1c.f_0;
             goto E_10132b80;
         default:
@@ -1468,8 +1451,8 @@ E_101327e5:;
     *out_eax = in_eax;
     *out_ecx = self;
     *out_edx = in_edx;
-    t1 = l_10;
-    t2 = l_c;
+    t1 = l_10.f_0;
+    t2 = l_c.f_0;
     t3 = (uintptr_t)gcEquipLookStart((*out_edx), &pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -1495,13 +1478,13 @@ E_101327e5:;
     loc_8 = 0u;
 L_10132802:;
 E_10132802:;
-    if (arg2 != *((uintptr_t *)eax))
+    if (arg2 != ((struct o_10005a40_v6146 *)eax)->f_0)
     {
-        ecx = *((uintptr_t *)eax);
+        ecx = ((struct o_10005a40_v6146 *)eax)->f_0;
     }
     else
     {
-        ecx = *((uintptr_t *)eax);
+        ecx = ((struct o_10005a40_v6146 *)eax)->f_0;
     E_10132808:;
         t6 = ((struct o_100e3570_v170 *)eax)->f_5;
         edx = t6;
@@ -1624,7 +1607,7 @@ E_101328bb:;
     t16 = g_10621808;
     {
         pnx_callee_eax = (*out_eax);
-        t17 = CTkItemData_LoadItemDataNow_NOICON(-40, 0x0u, (uintptr_t)t16, t15, (*out_edi), (*out_edx), (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t17 = (XI_AT(-40) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t16, t15, (*out_edi), (*out_edx), (*out_esi), (void *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t18 = (*out_ecx);
     t19 = (*out_edx);
@@ -1642,7 +1625,7 @@ E_101328d7:;
     ((struct o_101327d0_v537 *)esi)->f_1b3 = (uint8_t)((uint8_t)(t20 + 1u));
     *out_eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)(t20 + 1u));
     {
-        l_20 = in_edi;
+        l_20.f_0 = in_edi;
         l_1c.f_0 = in_esi;
         t21 = (uintptr_t)(XI_AT(-40) CTkEquip_do_ResetState((struct o_1015a680_0 *)((struct o_101327d0_v537 *)esi), (*out_edi), edx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx));
     }
@@ -1721,7 +1704,7 @@ E_1013294c:;
 E_10132950:;
     *out_ebx = ebx;
     *out_eax = eax;
-    t23 = (XI_AT(-40) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x8bu, 0x8bu >> 8, 0x8bu >> 16, &pnx_callee_eax, out_edx));
+    t23 = (XI_AT(-40) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x8bu, 0x8bu >> 8, 0x8bu >> 16, &pnx_callee_eax, out_edx));
     eax = t23;
 L_10132a3c:;
 E_10132a3c:;
@@ -1762,7 +1745,7 @@ E_10132993:;
     t26 = *((uint16_t *)eax);
     {
         pnx_callee_eax = (*out_eax);
-        t27 = CTkItemData_LoadItemDataNow_NOICON(-40, 0x0u, (uintptr_t)t25, t26, (*out_edi), (*out_edx), (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t27 = (XI_AT(-40) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t25, t26, (*out_edi), (*out_edx), (*out_esi), (void *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t28 = (*out_ecx);
     t29 = (*out_edx);
@@ -1795,7 +1778,7 @@ E_101329cd:;
     *out_ebx = ebx;
     *out_eax = eax;
     t34 = g_10578158;
-    t35 = (XI_AT(-40) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)t34, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x99u, 0x99u >> 8, 0x99u >> 16, &pnx_callee_eax, out_edx));
+    t35 = (XI_AT(-40) ChatLog_AddMessage7Code37B((uintptr_t)t34, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x99u, 0x99u >> 8, 0x99u >> 16, &pnx_callee_eax, out_edx));
     t36 = (*out_ecx);
     ((struct o_101327d0_v583 *)esi)->f_1b3 = (uint8_t)((uint8_t)(((struct o_101327d0_v583 *)esi)->f_1b3 - 1u));
     t37 = ((struct o_101327d0_v583 *)edi)->f_1b3;
@@ -1845,7 +1828,7 @@ L_10132a4e:;
 E_10132a4e:;
     *out_ebx = ebx;
     *out_eax = eax;
-    t39 = (XI_AT(-40) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x98u, 0x98u >> 8, 0x98u >> 16, &pnx_callee_eax, out_edx));
+    t39 = (XI_AT(-40) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, 0u, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), 0u, 0u, 0u, 0u, 0x98u, 0x98u >> 8, 0x98u >> 16, &pnx_callee_eax, out_edx));
     eax = t39;
     goto L_10132a3c;
 L_10132a60:;
@@ -1993,8 +1976,6 @@ E_10132b80:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 }
 
-#undef CTkInspect_fn_100eb490
-#undef CTkItemData_LoadItemDataNow_NOICON
 #undef l_10
 #undef l_14
 #undef l_18

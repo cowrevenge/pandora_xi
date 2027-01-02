@@ -12,7 +12,7 @@ void static_init_YkCommon_Clear_stub(uintptr_t *out_eax, uintptr_t *out_ecx, uin
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;

@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0d80 */
 #define XI_TYPED
 #include "event_do_LoadItemDataNow_NOICON_100a0d80.h"
-
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
+
 uintptr_t event_do_LoadItemDataNow_NOICON(uintptr_t in_edi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -33,7 +22,7 @@ uintptr_t event_do_LoadItemDataNow_NOICON(uintptr_t in_edi, uintptr_t arg_0x4, u
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
-    struct o_10001e70_v187 *t15;
+    struct o_10001520_v178 *t15;
     struct o_100a0d80_v46 *t16;
     uintptr_t t17;
     uintptr_t t18;
@@ -44,7 +33,7 @@ uintptr_t event_do_LoadItemDataNow_NOICON(uintptr_t in_edi, uintptr_t arg_0x4, u
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    struct o_10001e70_v187 *t8;
+    struct o_10001520_v178 *t8;
     struct o_100a0d80_v46 *t9;
     t1 = arg_0xc;
     t2 = arg_0x4;
@@ -105,7 +94,7 @@ L_100a0e12:;
     t8 = g_10621808;
     {
         pnx_callee_eax = reg_eax;
-        t9 = ((struct o_100a0d80_v46 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)t8, (uint16_t)eax, reg_edi, (*out_edx), reg_esi, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t9 = ((struct o_100a0d80_v46 *)(XI_AT(-12) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t8, (uint16_t)eax, reg_edi, (*out_edx), reg_esi, (void *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -154,7 +143,7 @@ L_100a0e9f:;
         t15 = g_10621808;
         {
             pnx_callee_eax = reg_eax;
-            t16 = ((struct o_100a0d80_v46 *)CTkItemData_LoadItemDataNow_NOICON(-12, 0x0u, (uintptr_t)t15, (uint16_t)eax, reg_edi, (*out_edx), reg_esi, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t16 = ((struct o_100a0d80_v46 *)(XI_AT(-12) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t15, (uint16_t)eax, reg_edi, (*out_edx), reg_esi, (void *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
         }
         t17 = (*out_ecx);
         t18 = (*out_edx);
@@ -181,8 +170,6 @@ L_100a0edf:;
     *out_edx = edx;
     return eax;
 }
-
-#undef CTkItemData_LoadItemDataNow_NOICON
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define event_do_LoadItemDataNow_NOICON(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a1) event_do_LoadItemDataNow_NOICON((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

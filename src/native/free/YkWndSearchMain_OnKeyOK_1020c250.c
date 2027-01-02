@@ -2,58 +2,14 @@
 #define XI_TYPED
 #include "YkWndSearchMain_OnKeyOK_1020c250.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
+#include "SearchCommentItemMenu_open_1020d9e0.h"
+#include "SearchCommentLinkshellMenu_open_1020dab0.h"
+#include "SearchCommentPartyMenu_open_1020d910.h"
+#include "YkWndSearchList_GetCurData_1020a420.h"
 #include "YkWndSearchList_ReadMessage_1020b3e0.h"
 #include "YkWndSearchMain_YkWndSearchMain_is_anonymous_search_1020c440.h"
 #include "YmSePlayBeep_10037c50.h"
 
-/* not converted yet: YkWndSearchList_GetCurData */
-#ifdef XI_JUDGE32
-#include "YkWndSearchList_GetCurData_1020a420.h"
-#ifdef XI_STACK
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define YkWndSearchList_GetCurData(sp, a0) ((uintptr_t)(uint32_t)(YkWndSearchList_GetCurData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t YkWndSearchList_GetCurData(uintptr_t);
-#define YkWndSearchList_GetCurData(sp, ...) (YkWndSearchList_GetCurData)(__VA_ARGS__)
-#endif
-/* not converted yet: SearchCommentPartyMenu_open */
-#ifdef XI_JUDGE32
-#include "SearchCommentPartyMenu_open_1020d910.h"
-#ifdef XI_STACK
-#define SearchCommentPartyMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentPartyMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define SearchCommentPartyMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentPartyMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void SearchCommentPartyMenu_open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SearchCommentPartyMenu_open(sp, ...) (SearchCommentPartyMenu_open)(__VA_ARGS__)
-#endif
-/* not converted yet: SearchCommentItemMenu_open */
-#ifdef XI_JUDGE32
-#include "SearchCommentItemMenu_open_1020d9e0.h"
-#ifdef XI_STACK
-#define SearchCommentItemMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentItemMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define SearchCommentItemMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentItemMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void SearchCommentItemMenu_open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SearchCommentItemMenu_open(sp, ...) (SearchCommentItemMenu_open)(__VA_ARGS__)
-#endif
-/* not converted yet: SearchCommentLinkshellMenu_open */
-#ifdef XI_JUDGE32
-#include "SearchCommentLinkshellMenu_open_1020dab0.h"
-#ifdef XI_STACK
-#define SearchCommentLinkshellMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentLinkshellMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define SearchCommentLinkshellMenu_open(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9) (SearchCommentLinkshellMenu_open)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void SearchCommentLinkshellMenu_open(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SearchCommentLinkshellMenu_open(sp, ...) (SearchCommentLinkshellMenu_open)(__VA_ARGS__)
-#endif
 uint32_t YkWndSearchMain_OnKeyOK(struct o_1020c250_0 *self, uintptr_t in_ebx, uintptr_t in_edx, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -96,7 +52,7 @@ uint32_t YkWndSearchMain_OnKeyOK(struct o_1020c250_0 *self, uintptr_t in_ebx, ui
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = YkWndSearchList_GetCurData(-12, (uintptr_t)self);
+    t1 = (uintptr_t)YkWndSearchList_GetCurData((void *)self);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -162,21 +118,21 @@ L_1020c2ac:;
     }
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t5 = (SearchCommentPartyMenu_open(-20, (uintptr_t)g_106644c8, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t5 = ((XI_AT(-20) SearchCommentPartyMenu_open((struct o_1020d910_0 *)g_106644c8, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
 L_1020c2d5:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t7 = (SearchCommentLinkshellMenu_open(-20, (uintptr_t)g_106644d0, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t7 = ((XI_AT(-20) SearchCommentLinkshellMenu_open((struct o_1020d910_0 *)g_106644d0, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
 L_1020c2e7:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t9 = (SearchCommentItemMenu_open(-20, (uintptr_t)g_106644cc, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t9 = ((XI_AT(-20) SearchCommentItemMenu_open((struct o_1020d910_0 *)g_106644cc, 2u, loc_c, reg_ebx, reg_edi, reg_esi, in_zf, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t10 = (*out_edx);
     *out_edx = t10;
     return ((uint32_t)t9 & 0xffffff00u) | 1u;
@@ -258,11 +214,6 @@ L_1020c369:;
     *out_edx = t22;
     return ((uint32_t)t21 & 0xffffff00u) | 1u;
 }
-
-#undef YkWndSearchList_GetCurData
-#undef SearchCommentPartyMenu_open
-#undef SearchCommentItemMenu_open
-#undef SearchCommentLinkshellMenu_open
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndSearchMain_OnKeyOK(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YkWndSearchMain_OnKeyOK((struct o_1020c250_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

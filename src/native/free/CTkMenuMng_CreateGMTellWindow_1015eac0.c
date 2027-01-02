@@ -4,28 +4,17 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_reset_gmtell_choices_1014e620.h"
-
-/* not converted yet: query_window_list_init */
-#ifdef XI_JUDGE32
 #include "query_window_list_init_1014dd30.h"
-#ifdef XI_STACK
-#define query_window_list_init(sp, a0, a2, a3, a4, a5) (query_window_list_init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define query_window_list_init(sp, a0, a2, a3, a4, a5) (query_window_list_init)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void query_window_list_init(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define query_window_list_init(sp, ...) (query_window_list_init)(__VA_ARGS__)
-#endif
+
 uintptr_t CTkMenuMng_CreateGMTellWindow(struct o_1015e350_1 *self, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -77,7 +66,7 @@ uintptr_t CTkMenuMng_CreateGMTellWindow(struct o_1015e350_1 *self, uintptr_t in_
     {
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = reg_esi;
-        t3 = (query_window_list_init(-12, esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t3 = ((XI_AT(-12) query_window_list_init((struct o_1014dd30_0 *)esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t4 = (*out_edx);
     ((struct o_1015eac0_t3 *)esi)->f_0 = (struct o_100013c0_t3 *)c_103352c8;
@@ -113,7 +102,6 @@ L_1015eb2e:;
     return (uintptr_t)g_10578460;
 }
 
-#undef query_window_list_init
 #undef l_4
 #undef l_8
 

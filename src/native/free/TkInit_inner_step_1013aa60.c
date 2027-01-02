@@ -10,11 +10,11 @@ void TkInit_inner_step(struct o_1013aa60_0 *param_1, uintptr_t *out_eax, uintptr
     uintptr_t in0_esi = (*out_esi);
     uintptr_t in_esi = in0_esi;
     {
-        pnx_callee_eax = (uint32_t)(*out_eax);
+        pnx_callee_eax = (*out_eax);
         pnx_callee_esi = (*out_esi);
         (CTkItemInfo_do_ClearWords((struct o_1013be50_0 *)param_1, (*out_edx), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     }
-    param_1->f_0 = (struct o_10055780_v86 *)c_10333e20;
+    param_1->f_0 = (struct o_1002dc10_v2383 *)c_10333e20;
     *out_esi = in_esi;
     {
         *out_eax = (uintptr_t)param_1;

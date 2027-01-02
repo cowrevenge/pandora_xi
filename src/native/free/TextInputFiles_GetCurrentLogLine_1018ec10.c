@@ -1,49 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ec10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018ec10 */
+#define XI_TYPED
 #include "TextInputFiles_GetCurrentLogLine_1018ec10.h"
 #include "FsBufferedLog_ctor_1018e620.h"
 #include "FsBufferedLog_pager_get_line_1018e7d0.h"
 
-uint32_t TextInputFiles_GetCurrentLogLine(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+struct x_menu_conf1 *TextInputFiles_GetCurrentLogLine(struct o_1018ec10_0 *self, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t loc_c;
+    uintptr_t loc_c;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t2;
+    struct x_menu_conf1 *t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) + 0x60u)) != 0u)
+    if (((struct o_1018eb00_v61 *)self->f_c)->f_60 != 0u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
+        ecx = self->f_c;
         goto L_1018ec23;
     }
-    return 0u;
-L_1018ec23: ;
-    t1 = xi_divs(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)), 0x32u);
-    t2 = xi_mods(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x10u)), 0x32u);
-    if ((int32_t)t1 >= (int32_t)xi_ld8(XI_PTR(unsigned char *, ecx + 0x54u)))
+    return 0;
+L_1018ec23:;
+    t1 = xi_divs((uint32_t)self->f_10, 0x32u);
+    t2 = xi_mods((uint32_t)self->f_10, 0x32u);
+    if (((int32_t)t1) >= ((int32_t)((struct o_1018eb00_v61 *)ecx)->f_54))
     {
-        edx = xi_ld8(XI_PTR(unsigned char *, ecx + 0x54u));
+        edx = ((struct o_1018eb00_v61 *)ecx)->f_54;
         loc_c = t2;
         goto L_1018ec43;
     }
     eax = t1;
-    edx = xi_ld8(XI_PTR(unsigned char *, ecx + 0x54u));
+    edx = ((struct o_1018eb00_v61 *)ecx)->f_54;
     loc_c = t2;
     *out_edx = edx;
-    t3 = FsBufferedLog_pager_get_line(XI_CAST(unsigned char *, ecx), eax, loc_c, (pnx_sp0_src - 0x14u), out_edx);
+    t3 = ((struct x_menu_conf1 *)FsBufferedLog_pager_get_line((struct o_1018e7d0_0 *)ecx, eax, loc_c, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
-L_1018ec43: ;
+L_1018ec43:;
     *out_edx = edx;
-    t5 = FsBufferedLog_ctor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u))), loc_c, (*out_edx), out_edx);
-    t6 = (*out_edx);
+    t5 = FsBufferedLog_ctor((struct o_1018e620_0 *)self->f_4, loc_c, (*out_edx), out_edx);
+    t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
-    return t5;
+    return (struct x_menu_conf1 *)XI_NARROW(t5);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_GetCurrentLogLine(a0, a1, a2) ((uint32_t)(uintptr_t)TextInputFiles_GetCurrentLogLine((struct o_1018ec10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

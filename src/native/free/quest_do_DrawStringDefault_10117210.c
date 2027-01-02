@@ -4,7 +4,7 @@
 #include "Font_DrawStringDefault_10129ee0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
-uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_101170f0_0 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct x_menu_conf1 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, struct o_101170f0_0 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+uintptr_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_101170f0_0 *self, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, struct o_10117210_5 *arg3, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, struct o_101170f0_0 *machine_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -17,8 +17,8 @@ uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_101170f0_0 *sel
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t eax = in_eax;
-    uint32_t t1;
+    uintptr_t eax = in_eax;
+    uintptr_t t1;
     switch (pnx_entry)
     {
         case 1:
@@ -40,11 +40,11 @@ uint32_t quest_do_DrawStringDefault(uint32_t pnx_entry, struct o_101170f0_0 *sel
             break;
     }
 E_10117210:;
-    t1 = ((XI_AT(-16) Font_DrawStringDefault(arg3, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-16) Font_DrawStringDefault(arg3, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)), pnx_callee_eax);
     eax = t1;
 E_1011721e:;
     *out_edi = (uintptr_t)arg3;
-    (XI_AT(-28) menu_button_draw_text_shadow(self, arg4, arg1 - eax, arg2, (uintptr_t)arg3, 0u));
+    (XI_AT(-28) menu_button_draw_text_shadow(self, arg4, arg1 - (uint32_t)eax, arg2, (uintptr_t)arg3, 0u));
 E_1011723a:;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -55,4 +55,4 @@ E_1011723a:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define quest_do_DrawStringDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) quest_do_DrawStringDefault(((a0) == 0x1011721eu ? 1u : (a0) == 0x1011723au ? 2u : 0u), (struct o_101170f0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct x_menu_conf1 *)(uintptr_t)(a5), (a6), (a7), (a8), (struct o_101170f0_0 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define quest_do_DrawStringDefault(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a10) quest_do_DrawStringDefault(((a0) == 0x1011721eu ? 1u : (a0) == 0x1011723au ? 2u : 0u), (struct o_101170f0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10117210_5 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_101170f0_0 *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

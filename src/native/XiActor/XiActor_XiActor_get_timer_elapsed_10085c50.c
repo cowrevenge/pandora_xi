@@ -3,7 +3,7 @@
 #include "XiActor_XiActor_get_timer_elapsed_10085c50.h"
 #include "cow_net_clock_ms_since_frame_100dc040.h"
 
-uintptr_t XiActor_XiActor_get_timer_elapsed(struct o_1001e6d0_1 *arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uintptr_t XiActor_XiActor_get_timer_elapsed(struct o_10003890_v392 *arg1, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d3;
     double d4;
@@ -26,4 +26,4 @@ uintptr_t XiActor_XiActor_get_timer_elapsed(struct o_1001e6d0_1 *arg1, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_get_timer_elapsed(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)XiActor_XiActor_get_timer_elapsed((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))
+#define XiActor_XiActor_get_timer_elapsed(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)XiActor_XiActor_get_timer_elapsed((struct o_10003890_v392 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

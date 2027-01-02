@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_abisortw_fn_10221f20(struct o_10221f20_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
+void menu_abisortw_fn_10221f20(struct o_101f4a00_v16 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_abisortw_fn_10221f20(a0, a1, a2, a3, a4) (XI_SP(a2) menu_abisortw_fn_10221f20((struct o_10221f20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define menu_abisortw_fn_10221f20(a0, a1, a2, a3, a4) (XI_SP(a2) menu_abisortw_fn_10221f20((struct o_101f4a00_v16 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
 #endif

@@ -5,19 +5,19 @@
 #include "TexObj_CreateAndUpload_10039a30.h"
 #include "TexObj_Reupload_10039a60.h"
 
-uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_n17854 **machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, struct o_n21876 **machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_10;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -45,10 +45,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abc2;
@@ -60,10 +60,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abc6;
@@ -75,10 +75,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abcf;
@@ -91,10 +91,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abd5;
@@ -107,10 +107,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abdd;
@@ -123,10 +123,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abf1;
@@ -139,10 +139,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abf8;
@@ -155,10 +155,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003abfe;
@@ -171,10 +171,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac00;
@@ -187,10 +187,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac05;
@@ -203,10 +203,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac0c;
@@ -219,10 +219,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac13;
@@ -235,10 +235,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac1a;
@@ -251,10 +251,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac1d;
@@ -267,10 +267,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac23;
@@ -283,10 +283,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac2e;
@@ -298,10 +298,10 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
             esi = (uintptr_t)machine_esi;
             in_edi = l_10.f_0;
             in_esi = l_c.f_0;
-            in_ebp = l_8;
-            in_ebx = l_4;
-            *out_ebp = l_8;
-            *out_ebx = l_4;
+            in_ebp = l_8.f_0;
+            in_ebx = l_4.f_0;
+            *out_ebp = l_8.f_0;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_1003ac39;
@@ -312,7 +312,7 @@ uint32_t TexMgr_UploadPump(uint32_t pnx_entry, uintptr_t self, uintptr_t in_ebp,
     {
         eax = ((struct o_1003abb0_1 *)self)->f_c;
     E_1003abc6:;
-        *out_eax = (uintptr_t)((uintptr_t *)eax);
+        *out_eax = eax;
         *out_edx = in_edx;
         {
             pnx_callee_eax = (*out_eax);
@@ -348,7 +348,7 @@ E_1003abd5:;
 E_1003abdd:;
     *out_edx = edx;
     {
-        pnx_callee_eax = (uintptr_t)((uintptr_t *)(*out_eax));
+        pnx_callee_eax = (*out_eax);
         ((XI_AT(-20) TexObj_CreateAndUpload((struct o_10039a30_0 *)((struct o_1001d800_5 *)ecx), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     t3 = (*out_edx);
@@ -378,10 +378,10 @@ E_1003abf8:;
 E_1003abfe:;
 L_1003ac2e:;
 E_1003ac2e:;
-    if ((*((struct o_n17854 **)esi))->f_38 != 0)
+    if ((*((struct o_n21876 **)esi))->f_38 != 0)
     {
-        ecx = (uintptr_t)(*((struct o_n17854 **)esi))->f_38;
-        esi = (uintptr_t)(&(*((struct o_n17854 **)esi))->f_38);
+        ecx = (uintptr_t)(*((struct o_n21876 **)esi))->f_38;
+        esi = (uintptr_t)(&(*((struct o_n21876 **)esi))->f_38);
         goto L_1003abd5;
     }
 L_1003ac39:;
@@ -396,7 +396,7 @@ E_1003ac00:;
     if (eax == 2u)
     {
     E_1003ac05:;
-        if (((struct o_10026990_v89 *)ecx)->f_40 != 0)
+        if (((struct o_1003abb0_v143 *)ecx)->f_40 != 0)
         {
             goto L_1003ac13;
         }
@@ -418,10 +418,10 @@ E_1003ac00:;
             eax = (uintptr_t)((struct o_1003abb0_v148 *)ecx)->f_44;
         }
     E_1003ac1d:;
-        *out_eax = (uintptr_t)((uintptr_t *)eax);
+        *out_eax = eax;
         *out_edx = *((uintptr_t *)eax);
         t5 = *((uintptr_t *)eax);
-        t6 = XI_CALL_AT(-16, (uintptr_t)((struct o_100108b0_v485 *)t5)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
+        t6 = XI_CALL_AT(-16, (uintptr_t)((struct o_1003abb0_v152 *)t5)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -431,7 +431,7 @@ E_1003ac00:;
         {
             pnx_callee_eax = eax;
             *out_edx = edx;
-            ((XI_AT(-20) TexObj_Reupload((struct o_10039a60_0 *)(*((uintptr_t *)esi)), (*out_ebp), (*out_ebx), (uint32_t)(*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+            ((XI_AT(-20) TexObj_Reupload((struct o_10039a60_0 *)(*((uintptr_t *)esi)), (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t8 = (*out_edx);
         t9 = *((uintptr_t *)esi);
@@ -449,4 +449,4 @@ E_1003ac00:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TexMgr_UploadPump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) TexMgr_UploadPump(((a0) == 0x1003abc2u ? 1u : (a0) == 0x1003abc6u ? 2u : (a0) == 0x1003abcfu ? 3u : (a0) == 0x1003abd5u ? 4u : (a0) == 0x1003abddu ? 5u : (a0) == 0x1003abf1u ? 6u : (a0) == 0x1003abf8u ? 7u : (a0) == 0x1003abfeu ? 8u : (a0) == 0x1003ac00u ? 9u : (a0) == 0x1003ac05u ? 10u : (a0) == 0x1003ac0cu ? 11u : (a0) == 0x1003ac13u ? 12u : (a0) == 0x1003ac1au ? 13u : (a0) == 0x1003ac1du ? 14u : (a0) == 0x1003ac23u ? 15u : (a0) == 0x1003ac2eu ? 16u : (a0) == 0x1003ac39u ? 17u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (struct o_n17854 **)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))
+#define TexMgr_UploadPump(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a10) TexMgr_UploadPump(((a0) == 0x1003abc2u ? 1u : (a0) == 0x1003abc6u ? 2u : (a0) == 0x1003abcfu ? 3u : (a0) == 0x1003abd5u ? 4u : (a0) == 0x1003abddu ? 5u : (a0) == 0x1003abf1u ? 6u : (a0) == 0x1003abf8u ? 7u : (a0) == 0x1003abfeu ? 8u : (a0) == 0x1003ac00u ? 9u : (a0) == 0x1003ac05u ? 10u : (a0) == 0x1003ac0cu ? 11u : (a0) == 0x1003ac13u ? 12u : (a0) == 0x1003ac1au ? 13u : (a0) == 0x1003ac1du ? 14u : (a0) == 0x1003ac23u ? 15u : (a0) == 0x1003ac2eu ? 16u : (a0) == 0x1003ac39u ? 17u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (struct o_n21876 **)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

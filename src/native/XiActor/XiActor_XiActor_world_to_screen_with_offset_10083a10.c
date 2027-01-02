@@ -16,34 +16,34 @@ uintptr_t XiActor_XiActor_world_to_screen_with_offset(uint32_t pnx_entry, struct
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-140)))
-#define l_88 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-136)))
-#define l_84 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-132)))
-#define l_80 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-128)))
-#define l_7c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-124)))
-#define l_78 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-120)))
+#define l_8c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-140)))
+#define l_88 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-136)))
+#define l_84 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-132)))
+#define l_80 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-120)))
 #define l_74 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-116)))
 #define l_70 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-112)))
 #define l_6c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-108)))
-#define l_68 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-104)))
-#define l_64 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-100)))
-#define l_60 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-96)))
-#define l_50 (*(struct o_1001e6d0_1 *)(uintptr_t)(xi_my + (-80)))
+#define l_68 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-104)))
+#define l_64 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-100)))
+#define l_60 (*(struct o_10003890_v392 *)(uintptr_t)(xi_my + (-96)))
+#define l_50 (*(struct o_10003890_v392 *)(uintptr_t)(xi_my + (-80)))
 #define l_40 (*(struct o_100235c0_2 *)(uintptr_t)(xi_my + (-64)))
 #else
-    struct o_10010020_4 l_8c;
-    struct o_10010020_4 l_88;
-    struct o_10010020_4 l_84;
-    struct o_10010020_4 l_80;
-    struct o_10010020_4 l_7c;
-    struct o_10010020_4 l_78;
+    struct o_10005a40_v6732 l_8c;
+    struct o_10005a40_v6732 l_88;
+    struct o_10005a40_v6732 l_84;
+    struct o_10005a40_v6732 l_80;
+    struct o_10005a40_v6732 l_7c;
+    struct o_10005a40_v6732 l_78;
     struct o_100013c0_t3 l_74;
     struct o_100013c0_t3 l_70;
     struct o_100013c0_t3 l_6c;
-    struct o_10014390_v713 l_68;
-    struct o_10010020_4 l_64;
-    struct o_1001e6d0_1 l_60;
-    struct o_1001e6d0_1 l_50;
+    struct o_10005a40_v6653 l_68;
+    struct o_10005a40_v6732 l_64;
+    struct o_10003890_v392 l_60;
+    struct o_10003890_v392 l_50;
     struct o_100235c0_2 l_40;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -94,7 +94,7 @@ uintptr_t XiActor_XiActor_world_to_screen_with_offset(uint32_t pnx_entry, struct
     uintptr_t t38;
     uint32_t t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     struct o_10014390_v530 *t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -341,22 +341,22 @@ E_10083a24:;
     l_78.f_0 = eax;
     *out_edx = edx;
     Matrix_Copy((struct o_100279f0_0 *)(&l_40), (struct o_100279f0_1 *)eax, out_edx);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     edx = t6;
 E_10083a2e:;
     *out_eax = (uintptr_t)(*arg1);
     *out_edx = edx;
     t7 = *arg1;
-    t8 = XI_CALL_AT(-116, (uintptr_t)t7->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 0u);
+    t8 = XI_CALL_AT(-116, (uintptr_t)(*(uint32_t *)((unsigned char *)t7 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 0u);
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_10083a3d:;
-    l_78.f_0 = (uintptr_t)((struct o_1001e6d0_1 *)eax);
+    l_78.f_0 = (uintptr_t)((struct o_10003890_v392 *)eax);
     l_7c.f_0 = (uintptr_t)(&l_50);
-    *out_eax = (uintptr_t)((struct o_1001e6d0_1 *)eax);
+    *out_eax = (uintptr_t)((struct o_10003890_v392 *)eax);
     *out_edx = edx;
-    t10 = KzObject_SetPos(&l_40, &l_50, ((struct o_1001e6d0_1 *)eax), pnx_st, pnx_top, pnx_fcw, out_edx);
+    t10 = KzObject_SetPos(&l_40, &l_50, ((struct o_10003890_v392 *)eax), pnx_st, pnx_top, pnx_fcw, out_edx);
     t11 = (uint32_t)(*out_ecx);
     t12 = (uint32_t)(*out_edx);
     eax = t10;
@@ -418,7 +418,7 @@ E_10083a68:;
             *out_edx = arg2;
             {
                 pnx_callee_eax = (*out_eax);
-                t19 = (XI_AT(-144) CXiActor_ComputeDrawState(0u, arg3, 1u, edi, arg2, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (struct o_10083430_11 *)(*out_ebp), (struct o_10083430_12 *)(*out_edi), (struct o_10076ab0_v1962 *)(*out_esi), esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t19 = (XI_AT(-144) CXiActor_ComputeDrawState(0u, arg3, 1u, edi, arg2, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_edi), (*out_esi), esi, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             }
             t20 = (*out_edx);
             eax = t19;
@@ -436,7 +436,7 @@ E_10083a68:;
                 *out_eax = (uintptr_t)(*((struct o_10014390_v530 **)esi));
                 *out_edx = edx;
                 t21 = *((struct o_10014390_v530 **)esi);
-                t22 = XI_CALL_AT(-120, (uintptr_t)t21->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
+                t22 = XI_CALL_AT(-120, (uintptr_t)(*(uint32_t *)((unsigned char *)t21 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
                 t23 = (*out_edx);
                 eax = t22;
                 edx = t23;
@@ -445,7 +445,7 @@ E_10083a68:;
                 l_80.f_0 = (uintptr_t)(&l_60);
                 *out_eax = eax;
                 *out_edx = edx;
-                t24 = KzObject_SetPos(&l_40, &l_60, (struct o_1001e6d0_1 *)eax, pnx_st, pnx_top, pnx_fcw, out_edx);
+                t24 = KzObject_SetPos(&l_40, &l_60, (struct o_10003890_v392 *)eax, pnx_st, pnx_top, pnx_fcw, out_edx);
                 t25 = (*out_ecx);
                 t26 = (*out_edx);
                 eax = t24;
@@ -485,8 +485,8 @@ E_10083a68:;
                     {
                         eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, (double)g_1032d3e0, (*pnx_top), 0u, in_fswx));
                     E_10083ae5:;
-                        d31 = (double)((struct o_10014390_v713 *)&l_60.f_4)->f_0;
-                        d32 = (double)((struct o_10014390_v713 *)&l_50.f_4)->f_0;
+                        d31 = (double)((struct o_10005a40_v6653 *)&l_60.f_4)->f_0;
+                        d32 = (double)((struct o_10005a40_v6653 *)&l_50.f_4)->f_0;
                         if (!(d31 <= d32))
                         {
                             eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d31, d32, (*pnx_top), 0u, in_fswx));

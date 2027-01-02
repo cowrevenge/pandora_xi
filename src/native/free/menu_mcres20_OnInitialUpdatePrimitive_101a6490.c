@@ -30,7 +30,7 @@ uintptr_t menu_mcres20_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *self, ui
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        t3 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 2u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t3 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 2u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

@@ -6,15 +6,15 @@
 
 uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     *out_eax = arg2;
     *out_edx = in_edx;
-    t1 = FFWCaSetQueryJob((struct o_10107c90_0 *)arg1, arg2);
+    t1 = FFWCaSetQueryJob((uintptr_t)arg1, arg2);
     t2 = (uint32_t)(*out_edx);
     if (((int32_t)t1) <= 0)
     {
@@ -24,9 +24,9 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
     eax = t1;
     edx = t2;
     *out_eax = eax;
-    t3 = FFWCaSetQueryJob_wrapper_inner_step((struct o_10107720_0 *)arg1, arg3, (uint32_t)(*out_eax), edx);
+    t3 = FFWCaSetQueryJob_wrapper_inner_step((struct o_10107860_1 *)arg1, arg3, (*out_eax), edx);
     t4 = (uint32_t)(*out_edx);
-    if (t3 == 0u)
+    if (t3 == 0)
     {
         edx = t4;
         goto L_10107d20;
@@ -37,7 +37,7 @@ uint32_t FFWCaSetQueryJob_wrapper(struct o_10107cf0_0 *arg1, uint32_t arg2, uint
 L_10107d20:;
     *out_edx = edx;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

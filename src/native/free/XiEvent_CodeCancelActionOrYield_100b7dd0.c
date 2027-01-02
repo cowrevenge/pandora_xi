@@ -18,9 +18,9 @@ void XiEvent_CodeCancelActionOrYield(struct o_100b7520_0 *param_1, uintptr_t in_
     }
     eax = param_1->f_2_2;
     ecx = g_10480af0.a_0[param_1->f_2_2];
-    if (!(((uint32_t)((struct o_10077cf0_v12 *)ecx)->f_12c >> 1u) & 1u))
+    if (!(((uint32_t)((struct o_10077950_v12 *)ecx)->f_12c >> 1u) & 1u))
     {
-        edx = (uint32_t)((struct o_10077cf0_v12 *)ecx)->f_12c >> 1u;
+        edx = (uint32_t)((struct o_10077950_v12 *)ecx)->f_12c >> 1u;
         goto L_100b7dfa;
     }
     param_1->f_25a = (uint8_t)1u;

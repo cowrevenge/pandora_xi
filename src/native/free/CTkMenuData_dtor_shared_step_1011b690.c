@@ -14,17 +14,17 @@ uint32_t CTkMenuData_dtor_shared_step(uintptr_t param_1, uint32_t in_eax, uintpt
     uint32_t in_esi = in0_esi;
     uintptr_t eax;
     uint32_t t1;
-    if (((struct o_1000be50_v51 *)param_1)->f_4 == 0u)
+    if (((struct o_1000d400_0 *)param_1)->f_4 == 0u)
     {
-        eax = ((struct o_1000be50_v51 *)param_1)->f_4;
+        eax = ((struct o_1000d400_0 *)param_1)->f_4;
     }
     else
     {
-        eax = ((struct o_1000be50_v51 *)param_1)->f_4;
+        eax = ((struct o_1000d400_0 *)param_1)->f_4;
         reg_eax = eax;
         t1 = (uint32_t)(XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
         eax = t1;
-        ((struct o_1000be50_v51 *)param_1)->f_4 = 0u;
+        ((struct o_1000d400_0 *)param_1)->f_4 = 0u;
     }
     *out_esi = in_esi;
     return (uint32_t)eax;

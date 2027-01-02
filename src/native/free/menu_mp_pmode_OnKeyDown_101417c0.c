@@ -12,9 +12,9 @@ uintptr_t menu_mp_pmode_OnKeyDown(uint32_t pnx_entry, struct o_101417c0_1 *self,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_4;
+    struct o_10005a40_v6732 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebp = 0u;

@@ -1,17 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5b40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e5b40 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "YkWndClinkData_YkWndClinkData_OnDestroyPrimitive_101e5b40.h"
 
-void YkWndClinkData_YkWndClinkData_OnDestroyPrimitive(uint32_t *param_1)
+void YkWndClinkData_YkWndClinkData_OnDestroyPrimitive(struct o_101df440_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->a_0[0].f_14_4 = 0;
+    *(uintptr_t *)((unsigned char *)param_1 + XI_BY(0x18, 0x30)) = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkData_YkWndClinkData_OnDestroyPrimitive(a0) YkWndClinkData_YkWndClinkData_OnDestroyPrimitive((struct o_101df440_0 *)(uintptr_t)(a0))

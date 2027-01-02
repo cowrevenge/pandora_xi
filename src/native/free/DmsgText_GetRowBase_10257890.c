@@ -1,23 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10257890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10257890 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "DmsgText_GetRowBase_10257890.h"
 
-uint32_t DmsgText_GetRowBase(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uintptr_t DmsgText_GetRowBase(struct o_10257890_0 *self, uintptr_t arg1, uintptr_t *out_edx)
 {
-    uint32_t eax;
-
-    if (arg1 < xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) + 0x28u)))
+    struct o_10257890_v2 *eax;
+    if ((uint32_t)arg1 < (uint32_t)self->f_4->f_28)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+        eax = self->f_4;
         goto L_102578a3;
     }
     *out_edx = arg1;
     return 0u;
-L_102578a3: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax + 0x1cu)) == 0u) goto L_102578b9;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
-    return xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) + xi_ld32(XI_PTR(unsigned char *, arg1 * 8u + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u))));
-L_102578b9: ;
+L_102578a3:;
+    if (eax->f_1c == 0)
+    {
+        goto L_102578b9;
+    }
+    *out_edx = self->f_c;
+    return (uintptr_t)(((unsigned char *)(self->f_8->a_0[(int32_t)((uint32_t)arg1)].f_0) + ((int32_t)((uint32_t)self->f_c)) * XI_BY(1, 5)));
+L_102578b9:;
     *out_edx = arg1;
-    return xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu)) + xi_ld32(XI_PTR(unsigned char *, eax + 0x20u)) * arg1;
+    return (uint32_t)self->f_c + ((uint32_t)eax->f_20 * (uint32_t)arg1);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_GetRowBase(a0, a1, a2) ((uint32_t)(uintptr_t)DmsgText_GetRowBase((struct o_10257890_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

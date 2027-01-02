@@ -5,7 +5,7 @@
 
 void menu_fulllog_fn_101389b0(struct o_1012ac00_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    param_1->f_0 = (uintptr_t)c_10333360;
+    param_1->a_0[0].f_0_4 = (uintptr_t)c_10333360;
     CTkObject_dtor();
     return;
     return;

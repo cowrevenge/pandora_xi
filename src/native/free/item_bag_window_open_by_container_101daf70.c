@@ -191,7 +191,7 @@ L_101daff5:;
     edx = t27;
     *out_ecx = (uint32_t)ecx;
     *out_edx = (uint32_t)edx;
-    (XI_AT(-12) system_message_decode_and_put(0u, 0x2eu, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, (struct o_10001e70_v187 *)in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-12) system_message_decode_and_put(0u, 0x2eu, in_df, in_ebp, in_ebx, in_edi, in_esi, in_edi, (struct o_10001520_v178 *)in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t28 = (*out_ecx);
     t29 = (*out_edx);
     t30 = g_10663468;

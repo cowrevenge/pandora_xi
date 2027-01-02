@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031b616 */
 #define XI_TYPED
 #include "free_heap_init_1031b616_1031b616.h"
+#include "free_heap_select_1031b4ce_1031b4ce.h"
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
 #include "free_sbh_heap_init_1031b7ed_1031b7ed.h"
 
-/* not converted yet: free_heap_select_1031b4ce */
-#ifdef XI_JUDGE32
-#include "free_heap_select_1031b4ce_1031b4ce.h"
-#ifdef XI_STACK
-#define free_heap_select_1031b4ce(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(free_heap_select_1031b4ce)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define free_heap_select_1031b4ce(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(free_heap_select_1031b4ce)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t free_heap_select_1031b4ce(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_heap_select_1031b4ce(sp, ...) (free_heap_select_1031b4ce)(__VA_ARGS__)
-#endif
 uint32_t free_heap_init_1031b616(uint32_t pnx_entry, void *self, uint32_t arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -31,7 +20,7 @@ uint32_t free_heap_init_1031b616(uint32_t pnx_entry, void *self, uint32_t arg1, 
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uintptr_t t1;
+    struct o_10004f10_18 *t1;
     uintptr_t t10;
     uint32_t t11;
     uintptr_t t2;
@@ -105,10 +94,10 @@ uint32_t free_heap_init_1031b616(uint32_t pnx_entry, void *self, uint32_t arg1, 
     *out_eax = arg1 == 0u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_103290bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(arg1 == 0u), (uintptr_t)0x1000u, (uintptr_t)0u);
+    t1 = (struct o_10004f10_18 *)XI_CALL_AT(0, (uintptr_t)g_103290bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(arg1 == 0u), (uintptr_t)0x1000u, (uintptr_t)0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    eax = t1;
+    eax = (uintptr_t)t1;
     ecx = t2;
     edx = t3;
 E_1031b62d:;
@@ -118,10 +107,10 @@ E_1031b62d:;
         goto L_1031b66c;
     }
 E_1031b636:;
-    *out_eax = eax;
+    *out_eax = (uintptr_t)((struct o_10004f10_18 *)eax);
     {
-        pnx_callee_eax = (*out_eax);
-        t4 = free_heap_select_1031b4ce(-4, 0x0u, ecx, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx);
+        pnx_callee_eax = (uintptr_t)((struct o_10004f10_18 *)(*out_eax));
+        t4 = (XI_AT(-4) free_heap_select_1031b4ce(0u, (void *)ecx, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx));
     }
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
@@ -172,8 +161,6 @@ L_1031b66f:;
 E_1031b66f:;
     return 1u;
 }
-
-#undef free_heap_select_1031b4ce
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define free_heap_init_1031b616(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a8) free_heap_init_1031b616(((a0) == 0x1031b62du ? 1u : (a0) == 0x1031b636u ? 2u : (a0) == 0x1031b63bu ? 3u : (a0) == 0x1031b645u ? 4u : (a0) == 0x1031b64fu ? 5u : (a0) == 0x1031b652u ? 6u : (a0) == 0x1031b657u ? 7u : (a0) == 0x1031b65cu ? 8u : (a0) == 0x1031b660u ? 9u : (a0) == 0x1031b66cu ? 10u : (a0) == 0x1031b66fu ? 11u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

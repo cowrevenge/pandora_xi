@@ -49,15 +49,15 @@ uintptr_t YkWndGuildBuyCtrl_OnCalc(struct o_101ecb10_0 *self, uint32_t in_edx, u
         goto L_101ecb7b;
     }
     edx = (uint8_t)arg_0x8;
-    if (((struct o_100ae3f0_v552 *)ecx)->f_8 != 0)
+    if (((struct o_100b9d90_v220 *)ecx)->f_8 != 0)
     {
-        eax = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+        eax = ((struct o_100b9d90_v220 *)ecx)->f_8;
         esi = (uintptr_t)((struct o_101ecb10_v10 *)esi)->a_48[(int32_t)((uint32_t)edx)].f_0;
         edx = ((uint32_t)edx) * 0x15u;
     }
     else
     {
-        eax = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+        eax = ((struct o_100b9d90_v220 *)ecx)->f_8;
         esi = (uintptr_t)((struct o_101ecb10_v10 *)esi)->a_48[(int32_t)((uint32_t)edx)].f_0;
         edx = ((uint32_t)edx) * 0x15u;
         {
@@ -75,7 +75,7 @@ uintptr_t YkWndGuildBuyCtrl_OnCalc(struct o_101ecb10_0 *self, uint32_t in_edx, u
     }
     t3 = ((uint32_t)eax & 0xffff0000u) | (*((uint16_t *)esi));
     *out_edx = edx;
-    t4 = CTkItemInfo_CTkItemInfo_open_or_reset((struct o_1013e260_0 *)((struct o_10142830_v70 *)ecx), 0u, t3, 0u, 0u, t3, (*out_edx), &pnx_callee_eax);
+    t4 = CTkItemInfo_CTkItemInfo_open_or_reset((struct o_1013e260_0 *)ecx, 0u, t3, 0u, 0u, t3, (*out_edx), &pnx_callee_eax);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -86,7 +86,7 @@ L_101ecb7f:;
     arg_0x8 = 0u;
     arg_0x4 = 0u;
     *out_edx = edx;
-    return CTkItemInfo_CTkItemInfo_show_for_item((uintptr_t)((struct o_10142830_v70 *)ecx), (struct o_1013e2f0_1 *)((struct o_100c2d00_1 *)arg_0x4), arg_0x8, eax, edx, &reg_ecx, out_edx);
+    return CTkItemInfo_CTkItemInfo_show_for_item(ecx, (struct o_1013e2f0_1 *)((struct o_10005a40_v6162 *)arg_0x4), arg_0x8, eax, edx, &reg_ecx, out_edx);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

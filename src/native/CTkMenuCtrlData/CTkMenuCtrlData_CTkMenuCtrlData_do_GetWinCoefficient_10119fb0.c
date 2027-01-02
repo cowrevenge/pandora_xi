@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient_10119fb0.h"
 #include "CTkMenuMng_CTkMenuMng_GetWinCoefficient_101601d0.h"
-
-/* not converted yet: YmMenuShape_ExtraDraw */
-#ifdef XI_JUDGE32
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
-#ifdef XI_STACK
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#else
-#define YmMenuShape_ExtraDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
-#endif
-#else
-extern uintptr_t YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YmMenuShape_ExtraDraw(sp, ...) (YmMenuShape_ExtraDraw)(__VA_ARGS__)
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -26,41 +15,41 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_38 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-4)))
-#define a_10 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (16)))
-#define a_14 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (20)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_10 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (16)))
+#define arg_at_14 (*(struct o_10002760_0 *)(uintptr_t)(xi_my + (20)))
 #else
-    struct o_10010020_4 l_38;
-    struct o_10010020_4 l_34;
-    uintptr_t l_30;
-    uintptr_t l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6146 l_30;
+    struct o_10005a40_v6146 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
-    uintptr_t l_20;
+    struct o_10005a40_v6146 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10010020_4 l_18;
-    uintptr_t l_14;
-    struct o_10010020_4 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
     uint32_t l_8;
-    struct o_10014390_v713 l_4;
-    struct o_10001e70_v187 a_10;
-    struct o_10001e70_v187 a_14;
-    a_10.f_0_4 = (uint32_t)arg_0x10;
-    a_14.f_0_4 = (uint32_t)arg_0x14;
+    struct o_10005a40_v6653 l_4;
+    struct o_10001520_v178 arg_at_10;
+    struct o_10002760_0 arg_at_14;
+    arg_at_10.f_0_4 = (uint32_t)arg_0x10;
+    arg_at_14.f_0 = (uint32_t)arg_0x14;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -147,10 +136,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             goto E_1011a025;
         case 4:
             eax = (*out_eax);
@@ -160,10 +149,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -176,10 +165,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             goto E_1011a078;
         case 6:
@@ -190,10 +179,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             goto E_1011a08d;
         case 7:
@@ -204,10 +193,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -220,10 +209,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -263,10 +252,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             goto E_1011a113;
         case 13:
             eax = (*out_eax);
@@ -276,10 +265,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             goto E_1011a11c;
         case 14:
@@ -290,10 +279,10 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_30 = l_30;
-            loc_2c = l_2c;
+            loc_30 = l_30.f_0;
+            loc_2c = l_2c.f_0;
             loc_28 = l_28.f_0;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_4_f = l_4.f_0;
             x0 = xi_st(pnx_st, pnx_top, 0);
             (*pnx_top) = ((*pnx_top) + 1u) & 7u;
@@ -318,24 +307,24 @@ uintptr_t CTkMenuCtrlData_CTkMenuCtrlData_do_GetWinCoefficient(uint32_t pnx_entr
         edx = t3;
         loc_8 = t1;
     E_10119fe1:;
-        l_c = (uintptr_t)(&a_14);
-        l_10.f_0 = (uintptr_t)(&a_10);
-        CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&a_14), (uintptr_t)(&a_10), pnx_st, pnx_top, pnx_fcw, out_edx);
+        l_c.f_0 = (uintptr_t)(&arg_at_14);
+        l_10.f_0 = (uintptr_t)(&arg_at_10);
+        CTkMenuMng_CTkMenuMng_GetWinCoefficient((struct o_101601d0_0 *)(&g_10621838), (uintptr_t)(&arg_at_14), (uintptr_t)(&arg_at_10), pnx_st, pnx_top, pnx_fcw, out_edx);
         loc_8 = l_8;
     }
 E_10119ff5:;
-    l_c = in_ebx;
+    l_c.f_0 = in_ebx;
     l_10.f_0 = in_ebp;
-    l_14 = in_esi;
+    l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
     l_1c.f_0 = 0u;
-    l_20 = 0u;
+    l_20.f_0 = 0u;
     l_24.f_0 = 0u;
     l_28.f_0 = 0x80805020u;
     t5 = arg_0x14;
-    l_2c = t5;
+    l_2c.f_0 = t5;
     t6 = arg_0x10;
-    l_30 = t6;
+    l_30.f_0 = t6;
     t7 = (uint32_t)((int16_t)((uint16_t)arg_0xc));
     l_34.f_0 = t7;
     t8 = (uint32_t)((int16_t)((uint16_t)arg_0x8));
@@ -345,7 +334,7 @@ E_10119ff5:;
     *out_edx = t5;
     {
         pnx_callee_eax = (*out_eax);
-        t10 = YmMenuShape_ExtraDraw(-60, 0x0u, t9, t5, 0x80805020u, 0u, 0u, t8, t7, t6, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)t6), xi_as_f32((uint32_t)t5), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t10 = (XI_AT(-60) YmMenuShape_ExtraDraw(0u, t9, t5, 0x80805020u, 0u, 0u, t8, t7, t6, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)t6), xi_as_f32((uint32_t)t5), 0u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -422,13 +411,13 @@ E_1011a053:;
             {
                 eax = ((uint32_t)eax << 0x18u) | 0x805020u;
             E_1011a104:;
-                l_20 = 0u;
+                l_20.f_0 = 0u;
                 l_24.f_0 = 1u;
                 l_28.f_0 = eax;
                 t31 = arg_0xc;
-                l_2c = t31;
+                l_2c.f_0 = t31;
                 t32 = arg_0x8;
-                l_30 = t32;
+                l_30.f_0 = t32;
                 loc_20 = 0u;
                 loc_28 = eax;
                 eax = t31;
@@ -439,13 +428,13 @@ E_1011a053:;
             {
                 eax = ((uint32_t)eax << 0x18u) | 0x805020u;
             E_1011a0f3:;
-                l_20 = 0x44u;
+                l_20.f_0 = 0x44u;
                 l_24.f_0 = 1u;
                 l_28.f_0 = eax;
                 t29 = arg_0xc;
-                l_2c = t29;
+                l_2c.f_0 = t29;
                 t30 = arg_0x8;
-                l_30 = t30;
+                l_30.f_0 = t30;
                 edx = t30;
                 loc_20 = 0x44u;
                 loc_28 = eax;
@@ -459,7 +448,7 @@ E_1011a053:;
             *out_edx = edx;
             {
                 pnx_callee_eax = (*out_eax);
-                t33 = YmMenuShape_ExtraDraw(-60, 0x0u, ebx, loc_2c, loc_28, loc_20, 0u, edi, esi, loc_30, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)loc_30), xi_as_f32((uint32_t)loc_2c), 1u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                t33 = (XI_AT(-60) YmMenuShape_ExtraDraw(0u, ebx, loc_2c, loc_28, loc_20, 0u, edi, esi, loc_30, (*out_ebp), (*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_fswx, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), xi_as_f32((uint32_t)loc_30), xi_as_f32((uint32_t)loc_2c), 1u, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             }
             t34 = (*out_ecx);
             t35 = (*out_edx);
@@ -482,17 +471,16 @@ E_1011a11c:;
     eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d36, (double)g_10329990, (*pnx_top), 1u, (uint32_t)in_fswx));
     x0 = d36;
 E_1011a136:;
-    *out_ebx = l_c;
-    *out_esi = l_14;
+    *out_ebx = l_c.f_0;
+    *out_esi = l_14.f_0;
     *out_edi = l_18.f_0;
     *out_ebp = l_10.f_0;
     return eax;
 }
 
-#undef YmMenuShape_ExtraDraw
 #undef free_ftol_10311c6c
-#undef a_10
-#undef a_14
+#undef arg_at_10
+#undef arg_at_14
 #undef l_10
 #undef l_14
 #undef l_18

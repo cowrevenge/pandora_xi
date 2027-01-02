@@ -4,7 +4,7 @@
 
 uintptr_t YkFurniture_DeletedAllChildren(struct o_101cea70_0 *param_1, uintptr_t in_eax)
 {
-    param_1->f_6c = 0u;
+    param_1->a_0[0].f_6c = 0u;
     return in_eax;
 }
 

@@ -34,7 +34,7 @@ L_10202c47:;
     *out_eax = (uintptr_t)eax;
     get_font_by_index(8u, &pnx_callee_eax);
     t3 = ((struct o_100013c0_v172 **)pnx_callee_eax);
-    t4 = (*t3)->f_18;
+    t4 = *(uint32_t *)((unsigned char *)(*t3) + 24);
     t5 = (uintptr_t)(*t3);
     t6 = self->f_8;
     self->f_34 = t4;

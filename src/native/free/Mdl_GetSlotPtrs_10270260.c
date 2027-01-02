@@ -1,20 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10270260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10270260 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "Mdl_GetSlotPtrs_10270260.h"
 
-void Mdl_GetSlotPtrs(uint32_t param_1, uint32_t param_2, uint32_t *param_3)
+void Mdl_GetSlotPtrs(uintptr_t param_1, struct o_10004ed0_0 *param_2, struct o_10005a40_v6732 *param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 != (uint32_t)0x0) {
-        xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099aed0u)) + 0xa8 + param_1 * 0xac))));
-      }
-      if ((uint32_t)(uintptr_t)(param_3) != (uint32_t)0x0) {
-        *(uint32_t *)((char *)(param_3) + 0u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aed0u)) + 4 + param_1 * 0xac);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t t1;
+    uintptr_t t2;
+    if (param_2 != 0)
+    {
+        t1 = *(uintptr_t *)((unsigned char *)g_1099aed0 + XI_BY(0xa8, 0xcc) + ((int32_t)((uint32_t)param_1)) * XI_BY(172, 212));
+        param_2->f_0 = t1;
+    }
+    if (param_3 != 0)
+    {
+        t2 = (uintptr_t)(((unsigned char *)g_1099aed0 + 4 + ((int32_t)((uint32_t)param_1)) * XI_BY(172, 212)));
+        param_3->f_0 = t2;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mdl_GetSlotPtrs(a0, a1, a2) Mdl_GetSlotPtrs((uintptr_t)(uintptr_t)(a0), (struct o_10004ed0_0 *)(uintptr_t)(a1), (struct o_10005a40_v6732 *)(uintptr_t)(a2))

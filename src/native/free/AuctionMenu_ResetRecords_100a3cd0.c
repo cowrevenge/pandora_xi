@@ -1,23 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3cd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3cd0 */
+#define XI_TYPED
 #include "AuctionMenu_ResetRecords_100a3cd0.h"
 
-void AuctionMenu_ResetRecords()
+void AuctionMenu_ResetRecords(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    puVar1 = 0x10485bb6u;
-      do {
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (-1), (uint8_t)(0));
-        xi_st16(XI_PTR(unsigned char *, puVar1) + (0), (uint16_t)(0));
-        puVar1 = puVar1 + 0xa0;
-      } while ((int)puVar1 < 0x104860b6);
-      XI_GLOBAL(uint32_t, 0x10487f0cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x10487f14u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    eax = (uintptr_t)(((struct o_10485bb6 *)&g_10485a78.p_13e));
+L_100a3cd7:;
+    ((struct o_100a3cd0_v0 *)eax)[-1].f_13e = (uint8_t)0u;
+    ((struct o_100a3cd0_v0 *)eax)->f_0_2 = (uint16_t)0u;
+    if ((uintptr_t)((((struct o_100a3cd0_v0 *)eax) + (1))) < (uintptr_t)(&g_104860b6))
+    {
+        eax = (uintptr_t)((((struct o_100a3cd0_v0 *)eax) + (1)));
+        goto L_100a3cd7;
+    }
+    g_10487f0c = 0u;
+    g_10487f14 = 0u;
+    return;
 }

@@ -30,8 +30,8 @@ uintptr_t ActorColorDriveTask_dtor(struct o_1005f990_0 *self, uintptr_t arg1, ui
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t *t9;
-    t1 = self->f_86;
-    self->f_0 = (struct o_100013c0_v172 *)c_1032ba7c;
+    t1 = self->f_86_1;
+    self->f_0 = (struct o_10035940_v52 *)c_1032ba7c;
     self->f_34 = (uintptr_t)c_1032ba60;
     if (((uint8_t)t1) != 1u)
     {
@@ -52,13 +52,13 @@ uintptr_t ActorColorDriveTask_dtor(struct o_1005f990_0 *self, uintptr_t arg1, ui
         {
             eax = t2;
             edx = t3;
-            if (self->f_84 == 0u)
+            if (self->f_84_1 == 0u)
             {
                 t9 = ((uintptr_t *)(XI_AT(-12) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->f_34), (*out_edx), out_edx)));
                 t10 = self->f_80;
                 *out_edx = *t9;
                 t11 = *t9;
-                t12 = XI_CALL_AT(-8, (uintptr_t)((struct o_100441a0_v15 *)t11)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)t10);
+                t12 = XI_CALL_AT(-8, (uintptr_t)((struct o_1001ad00_v432 *)t11)->f_30, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 1u, (uintptr_t)t10);
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;

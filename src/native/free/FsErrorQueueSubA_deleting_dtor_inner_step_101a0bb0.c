@@ -6,8 +6,8 @@ void FsErrorQueueSubA_deleting_dtor_inner_step(struct o_101a0bb0_0 *self, uint32
 {
     XI_ENTER
     uintptr_t eax;
-    struct o_100108b0_v278 *ecx;
-    struct o_100108b0_v278 *t1;
+    struct o_100108b0_v517 *ecx;
+    struct o_100108b0_v517 *t1;
     struct o_100013c0_t3 *t2;
     uintptr_t t3;
     t1 = self->f_4;

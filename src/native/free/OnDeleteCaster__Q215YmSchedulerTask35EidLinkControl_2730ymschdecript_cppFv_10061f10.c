@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061f10 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "OnDeleteCaster__Q215YmSchedulerTask35EidLinkControl_2730ymschdecript_cppFv_10061f10.h"
 
@@ -9,7 +10,7 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask35EidLinkControl_2730ymschdecript_cp
     uintptr_t in_eax = in0_eax;
     uintptr_t eax;
     uint32_t edx;
-    struct o_100013c0_v172 *t1;
+    uintptr_t t1;
     uintptr_t t2;
     uint32_t t3;
     if (self == 0x34u)
@@ -19,10 +20,10 @@ uint32_t OnDeleteCaster__Q215YmSchedulerTask35EidLinkControl_2730ymschdecript_cp
     }
     else
     {
-        *out_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
+        *out_eax = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
         reg_edx = in_edx;
-        t1 = ((struct o_100013c0_v172 **)self)[-13];
-        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t1 = ((struct o_n21896 *)((unsigned char *)((struct o_100196e0_v1 *)self) - XI_BY(52, 104)))->f_0;
+        t2 = XI_CALL((uintptr_t)(*(uintptr_t *)((unsigned char *)t1 + XI_BY(0x18, 0x30))), 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = reg_edx;
         eax = t2;
         edx = t3;

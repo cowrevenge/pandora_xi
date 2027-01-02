@@ -21,25 +21,25 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10002780_0 *)(uintptr_t)(xi_my + (-4)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_1028a110_v5 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    struct o_10002780_0 l_4;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_1028a110_v5 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -48,7 +48,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -80,8 +80,8 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
             l_8.f_0 = (uintptr_t)((uintptr_t *)eax);
             *out_ecx = (uintptr_t)self;
             *out_edx = in_edx;
-            ((XI_AT(-12) free_close_wrapper_1027d9a0(((uintptr_t *)eax), (*out_eax), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), (struct o_100013c0_t3 *)((struct o_10001e70_v187 *)(*out_esi)), &pnx_callee_eax, out_ecx, &pnx_callee_esi)), pnx_callee_eax);
-            t1 = (uint32_t)(*out_ecx);
+            ((XI_AT(-12) free_close_wrapper_1027d9a0(((uintptr_t *)eax), (*out_eax), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), (struct o_100013c0_t3 *)((struct o_10001520_v178 *)(*out_esi)), &pnx_callee_eax, out_ecx, &pnx_callee_esi)), pnx_callee_eax);
+            t1 = (*out_ecx);
             t2 = (*out_edx);
             ecx = t1;
             edx = t2;
@@ -94,7 +94,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
     g_1099d210 = arg1;
     *out_eax = arg3;
     *out_edx = edx;
-    t3 = ((XI_AT(-24) free_open_10315ebf(arg2, arg3, 0u, reg_ebx, (*out_edi), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+    t3 = ((XI_AT(-24) free_open_10315ebf(arg2, arg3, 0u, reg_ebx, (*out_edi), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t4 = (uint32_t)(*out_edx);
     *arg1 = t3;
     l_18.f_0 = (uintptr_t)(&l_4);
@@ -104,7 +104,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
         l_14.f_0 = arg2;
         l_10.f_0 = arg3;
         l_c.f_0 = in_edi;
-        t5 = (XI_AT(-32) sqmoUtilCheckSqoHeader((void *)(&l_4), t3, (uintptr_t)(&l_4), 0u, 0u, 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (uint32_t)(*out_edx), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t5 = (XI_AT(-32) sqmoUtilCheckSqoHeader((void *)(&l_4), t3, (uintptr_t)(&l_4), 0u, 0u, 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edi), (uint32_t)(*out_edx), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -139,7 +139,7 @@ uintptr_t sqmoUtilOpenFile(void *self, uintptr_t *arg1, uintptr_t arg2, uintptr_
         {
             l_20.f_0 = (uintptr_t)(&g_103b46a8);
             l_1c.f_0 = arg2;
-            ((XI_AT(-40) free_close_wrapper_1027d9a0(arg1, (*out_eax), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), (uintptr_t)((struct o_10001e70_v187 *)(*out_esi)), (struct o_100013c0_t3 *)((struct o_10001e70_v187 *)(*out_esi)), &pnx_callee_eax, out_ecx, &pnx_callee_esi)), pnx_callee_eax);
+            ((XI_AT(-40) free_close_wrapper_1027d9a0(arg1, (*out_eax), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), (uintptr_t)((struct o_10001520_v178 *)(*out_esi)), (struct o_100013c0_t3 *)((struct o_10001520_v178 *)(*out_esi)), &pnx_callee_eax, out_ecx, &pnx_callee_esi)), pnx_callee_eax);
         }
     }
     *out_esi = l_8.f_0;

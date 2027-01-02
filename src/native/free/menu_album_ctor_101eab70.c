@@ -26,7 +26,7 @@ void menu_album_ctor(struct o_101eab70_0 *param_1, uintptr_t *out_eax, uintptr_t
     struct x_YkDiary *t5;
     uintptr_t t6;
     *out_edx = in_edx;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     t1 = (uint32_t)(*out_ecx);
     t2 = (uint32_t)(*out_edx);
     ecx = t1;

@@ -33,7 +33,7 @@ L_10263712:;
         *out_eax = (uintptr_t)(*arg1);
         *out_edx = t1;
         t2 = *arg1;
-        t3 = XI_CALL_AT(-16, (uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(*arg4), (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)t1);
+        t3 = XI_CALL_AT(-16, (uintptr_t)(*(uint32_t *)((unsigned char *)t2 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)(*arg4), (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)t1);
         t4 = (uint32_t)(*out_edx);
         if (t3 != 0)
         {

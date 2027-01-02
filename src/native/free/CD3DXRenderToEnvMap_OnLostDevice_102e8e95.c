@@ -10,8 +10,8 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t edx;
-    struct o_100030c0_v5 ***esi;
-    struct o_102e8e95_v8 *t1;
+    uintptr_t esi;
+    struct o_10009120_t3 *t1;
     uintptr_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -22,11 +22,11 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t2;
-    struct o_102e8e95_v8 **t3;
-    struct o_102e8e95_v8 *t4;
+    struct o_10009120_t3 **t3;
+    struct o_10009120_t3 *t4;
     uintptr_t t5;
     uintptr_t t6;
-    struct o_102e8e95_v8 *t7;
+    struct o_10009120_t3 *t7;
     uintptr_t t8;
     uintptr_t t9;
     if (arg1->f_8 == 0)
@@ -43,9 +43,9 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
         else
         {
             ecx = arg1->f_470;
-            *out_edx = (uintptr_t)(*((struct o_102e8e95_v8 **)eax));
-            t1 = *((struct o_102e8e95_v8 **)eax);
-            XI_CALL_AT(0, (uintptr_t)t1->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)((struct o_102e8e95_v8 **)eax), (uintptr_t)ecx);
+            *out_edx = (uintptr_t)(*((struct o_10009120_t3 **)eax));
+            t1 = *((struct o_10009120_t3 **)eax);
+            XI_CALL_AT(0, (uintptr_t)t1->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)((struct o_10009120_t3 **)eax), (uintptr_t)ecx);
             t2 = (*out_edx);
             arg1->f_470 = 0u;
             edx = t2;
@@ -113,7 +113,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     {
         eax = (uintptr_t)arg1->f_34;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_n18861 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n18861 **)eax)), (uintptr_t)((struct o_n18861 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1003abb0_v152 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1003abb0_v152 **)eax)), (uintptr_t)((struct o_1003abb0_v152 **)eax));
         t13 = (*out_edx);
         arg1->f_34 = 0;
         edx = t13;
@@ -122,7 +122,7 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     {
         eax = (uintptr_t)arg1->f_30;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1000c7c0_v37 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000c7c0_v37 **)eax)), (uintptr_t)((struct o_1000c7c0_v37 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1003abb0_v152 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1003abb0_v152 **)eax)), (uintptr_t)((struct o_1003abb0_v152 **)eax));
         t14 = (*out_edx);
         arg1->f_30 = 0;
         edx = t14;
@@ -130,60 +130,60 @@ uint32_t CD3DXRenderToEnvMap_OnLostDevice(struct o_102e8e95_0 *arg1, uint32_t in
     ebp = 2u;
     edi = (uintptr_t)(&arg1->a_40[0]);
 L_102e8f5a:;
-    if (((struct o_100030c0_v5 ***)edi)[-2] != 0)
+    if (((struct o_102e8e95_v93 *)edi)[-2].f_0 != 0)
     {
-        eax = (uintptr_t)((struct o_100030c0_v5 ***)edi)[-2];
+        eax = (uintptr_t)((struct o_102e8e95_v93 *)edi)[-2].f_0;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1000ca00_v140 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000ca00_v140 **)eax)), (uintptr_t)((struct o_1000ca00_v140 **)eax));
         t15 = (*out_edx);
-        ((struct o_100030c0_v5 ***)edi)[-2] = 0;
+        ((struct o_102e8e95_v93 *)edi)[-2].f_0 = 0;
         edx = t15;
     }
-    if ((*((struct o_100030c0_v5 ***)edi)) != 0)
+    if (((struct o_102e8e95_v93 *)edi)->f_0 != 0)
     {
-        eax = (uintptr_t)(*((struct o_100030c0_v5 ***)edi));
+        eax = (uintptr_t)((struct o_102e8e95_v93 *)edi)->f_0;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1000ca00_v140 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000ca00_v140 **)eax)), (uintptr_t)((struct o_1000ca00_v140 **)eax));
         t16 = (*out_edx);
-        *((struct o_100030c0_v5 ***)edi) = 0;
+        ((struct o_102e8e95_v93 *)edi)->f_0 = 0;
         edx = t16;
     }
     if (ebp != 1u)
     {
         ebp = ebp - 1u;
-        edi = (uintptr_t)(((struct o_100030c0_v5 ***)edi) + (1));
+        edi = (uintptr_t)((((struct o_102e8e95_v93 *)edi) + (1)));
         goto L_102e8f5a;
     }
     ebp = 5u;
-    esi = (struct o_100030c0_v5 ***)(&arg1->f_54);
+    esi = (uintptr_t)(&arg1->f_54);
 L_102e8f84:;
     edi = 2u;
 L_102e8f87:;
-    if (esi[-1] != 0)
+    if (((struct o_102e8e95_v93 *)esi)[-1].f_0 != 0)
     {
-        eax = (uintptr_t)esi[-1];
+        eax = (uintptr_t)((struct o_102e8e95_v93 *)esi)[-1].f_0;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1000ca00_v140 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000ca00_v140 **)eax)), (uintptr_t)((struct o_1000ca00_v140 **)eax));
         t17 = (*out_edx);
-        esi[-1] = 0;
+        ((struct o_102e8e95_v93 *)esi)[-1].f_0 = 0;
         edx = t17;
     }
-    if ((*esi) != 0)
+    if (((struct o_102e8e95_v93 *)esi)->f_0 != 0)
     {
-        eax = (uintptr_t)(*esi);
+        eax = (uintptr_t)((struct o_102e8e95_v93 *)esi)->f_0;
         *out_edx = edx;
-        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_1000ca00_v140 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_1000ca00_v140 **)eax)), (uintptr_t)((struct o_1000ca00_v140 **)eax));
         t18 = (*out_edx);
-        *esi = 0;
+        ((struct o_102e8e95_v93 *)esi)->f_0 = 0;
         edx = t18;
     }
     if (((uint32_t)edi) != 1u)
     {
-        esi = esi + (26);
+        esi = (uintptr_t)((((struct o_102e8e95_v93 *)esi) + (26)));
         edi = ((uint32_t)edi) - 1u;
         goto L_102e8f87;
     }
-    esi = esi + (26);
+    esi = (uintptr_t)((((struct o_102e8e95_v93 *)esi) + (26)));
     if (ebp != 1u)
     {
         ebp = ebp - 1u;

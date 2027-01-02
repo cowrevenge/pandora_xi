@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CAppClassFactory_global_state_small_10010100.h"
 
-uintptr_t CAppClassFactory_global_state_small(struct o_10010100_0 *self, uint32_t eax, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
+uintptr_t CAppClassFactory_global_state_small(struct o_1000fdc0_v40 *self, uint32_t eax, uintptr_t esi, uintptr_t saved_esi, uintptr_t *out_esi)
 {
     XI_ENTER
     self->f_0 = 0u;
@@ -13,4 +13,4 @@ uintptr_t CAppClassFactory_global_state_small(struct o_10010100_0 *self, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CAppClassFactory_global_state_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) CAppClassFactory_global_state_small((struct o_10010100_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
+#define CAppClassFactory_global_state_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) CAppClassFactory_global_state_small((struct o_1000fdc0_v40 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))))

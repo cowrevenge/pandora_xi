@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CBasePin_ConnectedTo_10262ca0.h"
 
-uint32_t CBasePin_ConnectedTo(struct o_10262ca0_0 *arg1, struct o_10010020_4 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t CBasePin_ConnectedTo(struct o_10262ca0_0 *arg1, struct o_10005a40_v6732 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
-    struct o_1000be50_v51 **eax;
-    struct o_1000be50_v51 **t1;
+    struct o_1000d400_0 **eax;
+    struct o_1000d400_0 **t1;
     uintptr_t t2;
     uint32_t t3;
     if (arg2 != 0)
@@ -33,4 +33,4 @@ L_10262cc8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_ConnectedTo(a0, a1, a2, a3, a4) (XI_SP(a3) CBasePin_ConnectedTo((struct o_10262ca0_0 *)(uintptr_t)(a0), (struct o_10010020_4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define CBasePin_ConnectedTo(a0, a1, a2, a3, a4) (XI_SP(a3) CBasePin_ConnectedTo((struct o_10262ca0_0 *)(uintptr_t)(a0), (struct o_10005a40_v6732 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

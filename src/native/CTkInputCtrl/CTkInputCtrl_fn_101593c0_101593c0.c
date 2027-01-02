@@ -10,21 +10,21 @@ void CTkInputCtrl_fn_101593c0(struct o_10096c90_v1268 *param_1, uintptr_t *out_e
     uintptr_t in_eax = in0_eax;
     uintptr_t eax;
     uintptr_t ecx;
-    struct o_1009e700_v151 *t1;
+    struct o_10056ce0_v68 *t1;
     uintptr_t t2;
     uintptr_t t3;
-    t1 = ((struct o_1009e700_v151 *)menu_fulllog_fn_101cc4f0());
+    t1 = ((struct o_10056ce0_v68 *)menu_fulllog_fn_101cc4f0());
     eax = (uintptr_t)t1;
-    if (((struct o_1009e700_v151 *)eax) == 0)
+    if (((struct o_10056ce0_v68 *)eax) == 0)
     {
         goto L_101593dc;
     }
-    if (((struct o_1009e700_v151 *)eax)->f_78 != param_1->f_4)
+    if (((struct o_10056ce0_v68 *)eax)->f_78 != param_1->f_4)
     {
-        eax = ((struct o_1009e700_v151 *)eax)->f_78;
+        eax = ((struct o_10056ce0_v68 *)eax)->f_78;
         goto L_101593dc;
     }
-    eax = ((struct o_1009e700_v151 *)eax)->f_78;
+    eax = ((struct o_10056ce0_v68 *)eax)->f_78;
     {
         *out_eax = (uint32_t)eax & 0xffffff00u;
         return;

@@ -45,7 +45,7 @@ void gcEquipClearInspectTable(uintptr_t *out_eax, uintptr_t *out_ebp)
         ecx = 9u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }

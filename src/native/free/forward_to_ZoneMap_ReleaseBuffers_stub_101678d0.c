@@ -3,7 +3,7 @@
 #include "forward_to_ZoneMap_ReleaseBuffers_stub_101678d0.h"
 #include "ZoneMap_ReleaseBuffers_10167950.h"
 
-uint32_t forward_to_ZoneMap_ReleaseBuffers_stub(struct o_10002780_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t forward_to_ZoneMap_ReleaseBuffers_stub(struct o_10010d20_v859 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -14,4 +14,4 @@ uint32_t forward_to_ZoneMap_ReleaseBuffers_stub(struct o_10002780_0 *param_1, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define forward_to_ZoneMap_ReleaseBuffers_stub(a0, a1, a2, a3, a4) forward_to_ZoneMap_ReleaseBuffers_stub((struct o_10002780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define forward_to_ZoneMap_ReleaseBuffers_stub(a0, a1, a2, a3, a4) forward_to_ZoneMap_ReleaseBuffers_stub((struct o_10010d20_v859 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

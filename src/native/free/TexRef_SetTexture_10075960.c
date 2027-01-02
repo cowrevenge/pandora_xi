@@ -23,12 +23,12 @@ void TexRef_SetTexture(struct o_10025860_0 **self, uint32_t arg1)
         ecx = ((struct o_10025860_0 *)eax)->f_40;
         eax = ecx;
     }
-    t1 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
-    XI_CALL_AT(0, (uintptr_t)((struct o_1003e9a0_v67 *)(*((uintptr_t *)t1)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)((uint32_t)eax));
+    t1 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(0, (uintptr_t)((struct o_1003d9a0_v172 *)(*((uintptr_t *)t1)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)((uint32_t)eax));
     return;
 L_10075992:;
-    t2 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
-    XI_CALL_AT(0, (uintptr_t)((struct o_1003e9a0_v67 *)(*((uintptr_t *)t2)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)0u);
+    t2 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
+    XI_CALL_AT(0, (uintptr_t)((struct o_1003d9a0_v172 *)(*((uintptr_t *)t2)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)0u);
     return;
 }
 

@@ -5,7 +5,7 @@
 void png_set_swap_alpha(struct o_102be322_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    param_1->f_72 = (uint8_t)(param_1->f_72 | 2);
+    param_1->f_72_1 = (uint8_t)(param_1->f_72_1 | 2);
     return;
 }
 

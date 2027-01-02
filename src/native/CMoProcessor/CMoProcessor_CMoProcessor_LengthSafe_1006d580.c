@@ -9,9 +9,9 @@ uint32_t CMoProcessor_CMoProcessor_LengthSafe(uintptr_t arg1, uint32_t in_fswx, 
     double d3;
     uint32_t eax;
     double x0;
-    d1 = (double)((struct o_1001e6d0_1 *)arg1)->f_4;
-    d2 = (double)((struct o_1001e6d0_1 *)arg1)->f_8;
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_1001e6d0_1 *)arg1)->f_0) * ((double)((struct o_1001e6d0_1 *)arg1)->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2));
+    d1 = (double)((struct o_10003890_v392 *)arg1)->f_4;
+    d2 = (double)((struct o_10003890_v392 *)arg1)->f_8;
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10003890_v392 *)arg1)->f_0) * ((double)((struct o_10003890_v392 *)arg1)->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2));
     if (d3 != g_1032a108)
     {
         eax = ((uint32_t)arg1 & 0xffff0000u) | ((uint16_t)xi_fsw(d3, g_1032a108, (*pnx_top), 1u, in_fswx));

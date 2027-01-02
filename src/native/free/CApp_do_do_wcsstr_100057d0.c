@@ -1,30 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100057d0 */
 #define XI_TYPED
 #include "CApp_do_do_wcsstr_100057d0.h"
-
-/* not converted yet: DirectInput_do_wcsstr */
-#ifdef XI_JUDGE32
 #include "DirectInput_do_wcsstr_10008ab0.h"
-#ifdef XI_STACK
-#define DirectInput_do_wcsstr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(DirectInput_do_wcsstr)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define DirectInput_do_wcsstr(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(DirectInput_do_wcsstr)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t DirectInput_do_wcsstr(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define DirectInput_do_wcsstr(sp, ...) (DirectInput_do_wcsstr)(__VA_ARGS__)
-#endif
+
 uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_10;
-    struct o_100013c0_t3 l_c;
+    uint32_t l_c;
     struct o_100013c0_t3 l_8;
     uint32_t l_4;
 #endif
@@ -35,7 +24,7 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
     uintptr_t pnx_callee_esi = 0u;
     uint32_t af;
     uint32_t cf;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uintptr_t edi;
@@ -68,16 +57,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100057ed;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -89,16 +78,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005809;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -111,16 +100,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005819;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -132,16 +121,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005831;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -153,16 +142,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005837;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -175,13 +164,13 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005858;
         case 7:
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
@@ -195,14 +184,14 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             *out_ebp = l_8.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005864;
         case 8:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -213,16 +202,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005876;
         case 9:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             edi = machine_edi;
@@ -233,16 +222,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005886;
         case 10:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -254,16 +243,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005893;
         case 11:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -275,16 +264,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_10005899;
         case 12:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -297,16 +286,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100058ae;
         case 13:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -319,16 +308,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100058ba;
         case 14:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -341,16 +330,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100058bf;
         case 15:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -363,16 +352,16 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100058ce;
         case 16:
-            eax = (uint32_t)(*out_eax);
+            eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
             ecx = (uintptr_t)((struct o_100057d0_20 *)(*out_ecx));
             edx = (*out_edx);
             ebx = machine_ebx;
@@ -385,13 +374,13 @@ uint32_t CApp_do_do_wcsstr(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, ui
             sf = in_sf;
             of = in_of;
             in_edi = l_10.f_0;
-            in_esi = l_c.f_0;
+            in_esi = l_c;
             in_ebp = l_8.f_0;
             in_ebx = l_4;
             *out_ebp = l_8.f_0;
             *out_ebx = l_4;
             *out_edi = l_10.f_0;
-            *out_esi = l_c.f_0;
+            *out_esi = l_c;
             goto E_100058e4;
         default:
             break;
@@ -440,10 +429,10 @@ E_100057ed:;
     eax = ((struct o_10018850_v153 *)g_10455c20)->f_c9a;
     ecx = g_10455c20;
 E_10005809:;
-    *out_eax = eax;
+    *out_eax = (uintptr_t)((struct o_10008ab0_v450 **)eax);
     {
-        pnx_callee_eax = (uint32_t)(*out_eax);
-        t1 = ((uint32_t)DirectInput_do_wcsstr(-24, 0x0u, in_df, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), arg1 + 0x14u, (uint32_t)(*out_esi), (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), arg1 + 0x14u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        pnx_callee_eax = (uintptr_t)((struct o_10008ab0_v450 **)(*out_eax));
+        t1 = (XI_AT(-24) DirectInput_do_wcsstr(0u, in_df, (*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), arg1 + 0x14u, (uint32_t)(*out_esi), (struct o_10001520_v178 *)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), arg1 + 0x14u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t2 = (*out_edx);
     if (t1 == 0u)
@@ -496,8 +485,8 @@ E_10005864:;
     E_10005876:;
         *out_eax = arg1 + 0x14u;
         {
-            pnx_callee_eax = (uint32_t)(*out_eax);
-            t7 = ((uint32_t)DirectInput_do_wcsstr(-24, 0x0u, in_df, (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), edx, (uint32_t)(*out_esi), (uint32_t)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), arg1 + 0x14u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            pnx_callee_eax = (*out_eax);
+            t7 = (XI_AT(-24) DirectInput_do_wcsstr(0u, in_df, (*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), edx, (uint32_t)(*out_esi), (struct o_10001520_v178 *)(*out_ebp), (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (uint32_t)(*out_esi), arg1 + 0x14u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         if (t7 == 0u)
         {
@@ -585,7 +574,6 @@ E_100058e4:;
     return 0u;
 }
 
-#undef DirectInput_do_wcsstr
 #undef l_10
 #undef l_4
 #undef l_8

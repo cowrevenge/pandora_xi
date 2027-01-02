@@ -34,7 +34,7 @@ uintptr_t RecvAucCommon_inner_step_a_shared_step_inner_step(uintptr_t param_1, u
         }
         eax = (uintptr_t)((((struct o_100dfef0_v6 *)eax) + (1)));
     L_100dff15:;
-        ((struct o_1000c050_v5 *)param_1)->f_10 = esi;
+        ((struct o_100083d0_v160 *)param_1)->f_10 = esi;
     }
     return eax;
 }

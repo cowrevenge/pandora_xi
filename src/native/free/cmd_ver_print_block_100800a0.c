@@ -24,11 +24,11 @@ uint32_t cmd_ver_print_block(struct o_10077ad0_0 *arg1, uint32_t arg2, uint32_t 
     struct o_100013c0_t3 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
+    uintptr_t reg_ebp = 0u;
     uintptr_t reg_edi = in_edi;
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
     struct o_100024f0_v65 *t1;
@@ -41,7 +41,7 @@ uint32_t cmd_ver_print_block(struct o_10077ad0_0 *arg1, uint32_t arg2, uint32_t 
     uintptr_t t3;
     struct o_100800a0_v6 *t4;
     uintptr_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
@@ -55,9 +55,9 @@ uint32_t cmd_ver_print_block(struct o_10077ad0_0 *arg1, uint32_t arg2, uint32_t 
             t2 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t1->f_64044, 1u);
             t3 = (*out_edx);
             *out_edx = t3;
-            t4 = g_1057815c->f_64044;
+            t4 = ((struct o_10127c00_v518 *)g_1057815c)->f_64044;
             t5 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t4, 1u);
-            t6 = (uint32_t)(*out_ecx);
+            t6 = (*out_ecx);
             t7 = (*out_edx);
             if (((int16_t)arg1->f_14) < 0)
             {
@@ -112,7 +112,7 @@ uint32_t cmd_ver_print_block(struct o_10077ad0_0 *arg1, uint32_t arg2, uint32_t 
             t12 = g_10578158;
             t13 = FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)t12->f_64044, 0u);
             t14 = (*out_edx);
-            FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)g_1057815c->f_64044, 0u);
+            FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)((struct o_10127c00_v518 *)g_1057815c)->f_64044, 0u);
         }
     }
     *out_ebx = in_ebx;

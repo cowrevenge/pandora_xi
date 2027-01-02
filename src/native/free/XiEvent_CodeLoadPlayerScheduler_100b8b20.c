@@ -20,9 +20,9 @@ void XiEvent_CodeLoadPlayerScheduler(struct o_100afcf0_0 *self, uintptr_t in_edx
     if (g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))] != 0)
     {
         eax = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
-        if (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u)
+        if (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u)
         {
-            t1 = ((struct o_10077cf0_v12 *)eax)->f_a0;
+            t1 = ((struct o_10077950_v12 *)eax)->f_a0;
             *out_eax = t1;
             *out_edx = in_edx;
             {

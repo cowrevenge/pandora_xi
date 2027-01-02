@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_do_std_noop_indirect_a_shared_step_a_10255440.h"
 
-struct o_10001e70_v187 *game_do_std_noop_indirect_a_shared_step_a(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3)
+struct o_10001520_v178 *game_do_std_noop_indirect_a_shared_step_a(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -27,7 +27,7 @@ struct o_10001e70_v187 *game_do_std_noop_indirect_a_shared_step_a(uintptr_t para
         }
         eax = (uintptr_t)(((uint32_t *)eax) + (1));
     }
-    return ((struct o_10001e70_v187 *)eax);
+    return ((struct o_10001520_v178 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

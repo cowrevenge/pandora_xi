@@ -18,7 +18,7 @@ uintptr_t VCalibrate2_fn_1017acd0(struct o_1017acd0_0 *arg1, uintptr_t arg2, uin
     ecx = 7u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }

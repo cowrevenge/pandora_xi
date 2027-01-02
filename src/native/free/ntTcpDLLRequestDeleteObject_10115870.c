@@ -10,7 +10,7 @@ void ntTcpDLLRequestDeleteObject(struct o_10115870_0 *param_1, uintptr_t *out_ea
     uint32_t in_esi = 0u;
     {
         pnx_callee_eax = (*out_eax);
-        (FontGlyphCache_MarkState3((uintptr_t)(&param_1->p_3f12c), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        (FontGlyphCache_MarkState3((uintptr_t)(&param_1->f_3f12c), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     param_1->f_4f1a8 = 0xau;
     reg_esi = in_esi;

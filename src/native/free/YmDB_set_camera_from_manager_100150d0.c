@@ -28,6 +28,6 @@ void YmDB_set_camera_from_manager(uint32_t in_df, uint32_t in_edi, uint32_t in_e
     { pnx_callee_eax = reg_eax; t1 = (YmDB_SetCamera_PA4_f((XI_GLOBAL(uint32_t, 0x104568fcu)), xi_ld32(pnx_sp0 + (-72)), xi_ld32(pnx_sp0 + (-68)), xi_ld32(pnx_sp0 + (-64)), xi_ld32(pnx_sp0 + (-60)), xi_ld32(pnx_sp0 + (-56)), xi_ld32(pnx_sp0 + (-52)), xi_ld32(pnx_sp0 + (-48)), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), xi_ld32(pnx_sp0 + (-24)), xi_ld32(pnx_sp0 + (-20)), xi_ld32(pnx_sp0 + (-16)), xi_ld32(pnx_sp0 + (-12)), reg_esi, (pnx_sp0_src - 0x4cu), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
     t2 = (*out_edx);
     *out_edx = t2;
-    reg_eax = MathVector_Nop();
+    MathVector_Nop();
     return;
 }

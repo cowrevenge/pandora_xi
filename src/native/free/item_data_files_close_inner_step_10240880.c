@@ -11,7 +11,7 @@ void item_data_files_close_inner_step(uintptr_t in_eax, uintptr_t *out_ecx, uint
     iVar1 = (config_get_value(172u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     if (iVar1 != 0)
     {
-        g_10669054 = 1;
+        *((uintptr_t *)&g_10668c78.a_0[0].p_3dc) = 1;
     }
     return;
 }

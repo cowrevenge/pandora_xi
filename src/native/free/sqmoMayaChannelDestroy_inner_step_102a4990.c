@@ -17,7 +17,7 @@ void sqmoMayaChannelDestroy_inner_step(uintptr_t arg_0x4, uint32_t in_ecx, uint3
         pnx_callee_eax = t1;
         reg_ecx = in_ecx;
         reg_edx = in_edx;
-        reg_eax = ((XI_AT(0) game_in_file_sqStructArray_d((struct o_1006d9c0_v114 *)arg_0x4, &pnx_callee_eax, &reg_ecx, &reg_edx)), pnx_callee_eax);
+        reg_eax = ((XI_AT(0) game_in_file_sqStructArray_d((struct o_10005a40_v6049 *)arg_0x4, &pnx_callee_eax, &reg_ecx, &reg_edx)), pnx_callee_eax);
     }
     return;
 }

@@ -1,31 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f0f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f0f0 */
+#define XI_TYPED
 #include "CTkLoot_destroy_notice_menu_1013f0f0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-uint32_t CTkLoot_destroy_notice_menu(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CTkLoot_destroy_notice_menu(struct o_1013f090_1 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t t1;
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1 + 0x164u)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    if (param_1->f_164 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x164u));
+        eax = param_1->f_164;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x164u));
-        if (xi_ld32(XI_PTR(unsigned char *, eax + 8u)) == 0u)
+        eax = param_1->f_164;
+        if (((struct o_10124bc0_v368 *)eax)->a_0[0].f_8_4 == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
+            eax = ((struct o_10124bc0_v368 *)eax)->a_0[0].f_8_4;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax + 8u));
-            t1 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), eax, 1u, eax, (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_edx);
+            eax = ((struct o_10124bc0_v368 *)eax)->a_0[0].f_8_4;
+            t1 = (XI_AT(-12) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)eax, 1u, eax, (*out_edx), &pnx_callee_eax, out_edx));
             eax = t1;
         }
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkLoot_destroy_notice_menu(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkLoot_destroy_notice_menu((struct o_1013f090_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

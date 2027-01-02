@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItem_fn_101f1160_101f1160.h"
 
-struct o_10065f00_1 *YkWndItem_fn_101f1160(struct o_101f1160_0 *self, uintptr_t arg1, uintptr_t in_eax)
+struct o_1002c800_v1 *YkWndItem_fn_101f1160(struct o_101f1160_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
     uint32_t eax;
     struct o_101f1120_v7 *ecx;
@@ -28,7 +28,7 @@ struct o_10065f00_1 *YkWndItem_fn_101f1160(struct o_101f1160_0 *self, uintptr_t 
     {
         goto L_101f1199;
     }
-    return (struct o_10065f00_1 *)ecx->a_48[(int32_t)((uint32_t)arg1)].f_0;
+    return (struct o_1002c800_v1 *)ecx->a_48[(int32_t)((uint32_t)arg1)].f_0;
 L_101f1199:;
     return 0;
 }

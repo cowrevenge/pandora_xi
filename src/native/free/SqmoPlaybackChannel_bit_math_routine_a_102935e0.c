@@ -29,7 +29,7 @@ uint32_t SqmoPlaybackChannel_bit_math_routine_a(uint32_t arg2, uintptr_t arg_0x4
         eax = -eax;
     }
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)((struct o_102935e0_v18 *)edi)->f_10)));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)((struct o_102935b0_v13 *)edi)->f_10)));
     return eax;
     return eax;
 }

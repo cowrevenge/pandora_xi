@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x05F_music_100999f0.h"
 
-uint32_t recv_0x05F_music(struct o_10010ce0_0 *arg3, uint32_t in_eax)
+uint32_t recv_0x05F_music(struct o_100669d0_v1445 *arg3, uint32_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
@@ -23,4 +23,4 @@ uint32_t recv_0x05F_music(struct o_10010ce0_0 *arg3, uint32_t in_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x05F_music(a0, a1) recv_0x05F_music((struct o_10010ce0_0 *)(uintptr_t)(a0), (a1))
+#define recv_0x05F_music(a0, a1) recv_0x05F_music((struct o_100669d0_v1445 *)(uintptr_t)(a0), (a1))

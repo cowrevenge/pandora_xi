@@ -13,7 +13,7 @@ uintptr_t game_call_helper_indirect_h_shared_step_shared_step_b(struct o_1021501
     else
     {
         t1 = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-        ((struct o_100088f0_v38 *)t1)->f_4c = (uint8_t)0u;
+        ((struct o_100016c0_v725 *)t1)->f_4c = (uint8_t)0u;
         eax = t1;
     }
     return eax;

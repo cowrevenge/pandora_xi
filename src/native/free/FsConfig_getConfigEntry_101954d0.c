@@ -1,27 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101954d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101954d0 */
+#define XI_TYPED
 #include "FsConfig_getConfigEntry_101954d0.h"
 
-/* One FsConfig entry spans 11 dwords (44 bytes) inside the config block. */
-#define FSCONFIG_ENTRY_DWORDS 11u
-
-uint32_t FsConfig_getConfigEntry(uint32_t base, uint32_t index, uint32_t *out_edx)
+uintptr_t FsConfig_getConfigEntry_101954d0(struct o_101954d0_0 *self, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if (base == 0u)
+    uintptr_t ecx;
+    if (self->a_0[1].f_0 == 0)
     {
-        return 0u;
+        goto L_101954e7;
     }
-
-    /* The u32 "base" slot really carries a pointer to the config block. */
-    const uint32_t *const config = (const uint32_t *)(uintptr_t)base;
-
-    /* Sub-index handed back to the caller: five dwords per index step. */
-    const uint32_t edx = index + index * 4u;
-    *out_edx = edx;
-
-    /* Entry position: index + edx * 2 == 11 dwords per index step.
-       Pointer arithmetic scales by sizeof(uint32_t), no raw byte offsets. */
-    const uint32_t *const entry = config + (index + edx * 2u);
-
-    return (uint32_t)(uintptr_t)entry;
+    ecx = self->a_0[1].f_0;
+    *out_edx = (uint32_t)arg_0x4 * 5u;
+    return ((uint32_t)arg_0x4 * 0x2cu) + (uint32_t)ecx;
+L_101954e7:;
+    return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsConfig_getConfigEntry_101954d0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsConfig_getConfigEntry_101954d0((struct o_101954d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

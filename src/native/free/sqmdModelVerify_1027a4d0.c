@@ -22,8 +22,8 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
@@ -33,8 +33,8 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_28;
-    uintptr_t l_24;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6146 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
@@ -170,7 +170,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -191,7 +191,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -212,7 +212,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -233,7 +233,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -254,7 +254,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -275,7 +275,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -296,7 +296,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -317,7 +317,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -339,7 +339,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -361,7 +361,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -383,7 +383,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -405,7 +405,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -427,7 +427,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -449,7 +449,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -471,7 +471,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -493,7 +493,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -515,7 +515,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -537,7 +537,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -559,7 +559,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -581,7 +581,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -603,7 +603,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -625,7 +625,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -647,7 +647,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -669,7 +669,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -691,7 +691,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -713,7 +713,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -734,7 +734,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -755,7 +755,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebx = machine_ebx;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -777,7 +777,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_esi = l_20.f_0;
             in_ebx = l_1c.f_0;
             in_edi = l_18.f_0;
@@ -799,7 +799,7 @@ uint32_t sqmdModelVerify(uint32_t pnx_entry, struct o_1027a4d0_1 *arg1, uintptr_
             ebp = machine_ebp;
             in_esi = (uintptr_t)machine_esi;
             edi = machine_edi;
-            loc_24 = l_24;
+            loc_24 = l_24.f_0;
             in_edi = l_18.f_0;
             in_ebp = l_14.f_0;
             loc_10 = l_10;
@@ -950,7 +950,7 @@ E_1027a51c:;
                             pnx_callee_eax = (*out_eax);
                             t22 = (sqmdModel_GetShaderName((uintptr_t)arg1, ebx, (*out_esi), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
                         }
-                        if (((struct o_10002780_0 *)edi)->f_0 == 0xf0001u)
+                        if (*((uintptr_t *)edi) == 0xf0001u)
                         {
                             eax = (uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_5c != 0u));
                             ecx = (uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_60 != 0u));
@@ -961,7 +961,7 @@ E_1027a51c:;
                         }
                         eax = (uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_5c != 0u));
                         ecx = (uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_60 != 0u));
-                        edx = (uint32_t)((struct o_10002780_0 *)edi)->f_0 - 0xf0001u;
+                        edx = (uint32_t)(*((uintptr_t *)edi)) - 0xf0001u;
                         ebx = (uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_58 != 0u));
                         ebp = t22;
                         loc_c = ((uint32_t)((uint8_t)(-(((struct o_1027a4d0_v359 *)esi)->f_60 != 0u)))) << 0x10u;
@@ -1014,7 +1014,7 @@ E_1027a51c:;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     {
-                        l_24 = eax;
+                        l_24.f_0 = eax;
                         sq_debug_printf(-44, (uintptr_t)(&g_103b3fdc), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b3fdc));
                     }
                     t13 = (*out_ecx);
@@ -1035,7 +1035,7 @@ E_1027a51c:;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 {
-                    l_24 = loc_24;
+                    l_24.f_0 = loc_24;
                     sq_debug_printf(-44, (uintptr_t)(&g_103b4008), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b4008));
                 }
                 t8 = (*out_ecx);

@@ -2,7 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t KzFQuat_fn_10032a70(void);
-#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KzFQuat_fn_10032a70() ((uint32_t)(uintptr_t)KzFQuat_fn_10032a70())
-#endif
+void KzFQuat_fn_10032a70(void);

@@ -35,7 +35,7 @@ void inflate_codes_new(uint32_t pnx_entry, void *self, uintptr_t arg4, struct o_
 E_102c8d8b:;
     t1 = arg5->f_28;
     *out_eax = (uintptr_t)arg5;
-    t2 = (struct o_102c71e6_v1829 *)((struct o_102c71e6_v1829 *)(XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu)));
+    t2 = (struct o_102c71e6_v1829 *)XI_CALL_AT(-4, (uintptr_t)arg5->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0x1cu);
     t3 = (*out_ecx);
     if (t2 != 0)
     {
@@ -45,8 +45,8 @@ E_102c8d8b:;
         ((struct o_102c8d8b_v11 *)eax)->f_0 = 0u;
         ((struct o_102c8d8b_v11 *)eax)->f_10_1 = (uint8_t)((uint8_t)arg1);
         ((struct o_102c8d8b_v11 *)eax)->f_11_1 = (uint8_t)((uint8_t)arg2);
-        ((struct o_102c8d8b_v11 *)eax)->f_14 = arg3;
-        ((struct o_102c8d8b_v11 *)eax)->f_18 = arg4;
+        ((struct o_102c8d8b_v11 *)eax)->a_10_4[1].f_0 = arg3;
+        ((struct o_102c8d8b_v11 *)eax)->a_10_4[2].f_0 = arg4;
     }
 E_102c8dbd:;
     *out_ebp = in_ebp;

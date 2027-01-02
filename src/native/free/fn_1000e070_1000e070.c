@@ -27,7 +27,7 @@ L_1000e089:;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (uint8_t *)((uint8_t *)(XI_CALL_AT(-12, (uintptr_t)esi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax)));
+    t1 = (uint8_t *)XI_CALL_AT(-12, (uintptr_t)esi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if ((*t1) != 0u)

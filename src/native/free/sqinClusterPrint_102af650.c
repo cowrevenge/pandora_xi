@@ -21,25 +21,25 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-268)))
+#define l_10c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-268)))
 #define l_108 (*(uintptr_t *)(uintptr_t)(xi_my + (-264)))
-#define l_50 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-80)))
+#define l_50 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-80)))
 #define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10c;
+    struct o_10005a40_v6732 l_10c;
     uintptr_t l_108;
-    struct o_10010020_4 l_50;
+    struct o_10005a40_v6732 l_50;
     uintptr_t l_4c;
-    uintptr_t l_1c;
-    struct o_10010020_4 l_18;
-    uintptr_t l_14;
+    struct o_10005a40_v6146 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6146 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -101,7 +101,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
     l_8.f_0 = in_ebp;
     l_c.f_0 = in_esi;
     l_10.f_0 = in_edi;
-    l_14 = arg3;
+    l_14.f_0 = arg3;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     {
@@ -112,7 +112,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
     t2 = (*out_ecx);
     t3 = (*out_edx);
     l_18.f_0 = (uintptr_t)arg1;
-    l_1c = (uintptr_t)(&g_103bf624);
+    l_1c.f_0 = (uintptr_t)(&g_103bf624);
     *out_ecx = t2;
     *out_edx = t3;
     {
@@ -134,7 +134,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
     {
         ecx = t5;
         edx = t6;
-        l_14 = (uint32_t)((uint32_t)arg3 + 1u);
+        l_14.f_0 = (uint32_t)((uint32_t)arg3 + 1u);
         *out_eax = (uint32_t)arg3 + 1u;
         *out_edx = edx;
         {
@@ -148,7 +148,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         ecx = 0xfu;
         while ((uint32_t)ecx)
         {
-            ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+            ((struct o_10004ed0_0 *)edi)->f_0 = *((uintptr_t *)esi);
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -173,9 +173,9 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         {
             ecx = (uintptr_t)t10;
             edx = t11;
-            l_14 = (uint32_t)((uint32_t)arg3 + 2u);
+            l_14.f_0 = (uint32_t)((uint32_t)arg3 + 2u);
             l_18.f_0 = arg2;
-            l_1c = (uintptr_t)(&arg1->f_1c);
+            l_1c.f_0 = (uintptr_t)(&arg1->f_1c);
             *out_eax = (uintptr_t)(&arg1->f_1c);
             *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
@@ -186,7 +186,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
             ecx = t13;
             edx = t14;
         }
-        l_14 = (uint32_t)((uint32_t)arg3 + 1u);
+        l_14.f_0 = (uint32_t)((uint32_t)arg3 + 1u);
         *out_eax = eax;
         *out_edx = edx;
         {
@@ -197,7 +197,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         t16 = (*out_edx);
         t17 = arg1->f_58;
         l_18.f_0 = t17;
-        l_1c = (uintptr_t)(&g_103bf604);
+        l_1c.f_0 = (uintptr_t)(&g_103bf604);
         *out_ebx = arg2;
         *out_ecx = t17;
         *out_edx = t16;
@@ -217,10 +217,10 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         {
             eax = t18;
             ecx = (uintptr_t)t19;
-            l_14 = (uint32_t)((uint32_t)arg3 + 2u);
+            l_14.f_0 = (uint32_t)((uint32_t)arg3 + 2u);
             l_18.f_0 = arg2;
             t21 = arg1->f_58;
-            l_1c = t21;
+            l_1c.f_0 = t21;
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = t21;
@@ -231,7 +231,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
                 l_8.f_0 = l_8.f_0;
                 l_4.f_0 = l_4.f_0;
                 pnx_callee_eax = (*out_eax);
-                t22 = ((XI_AT(-32) M4fPrint(0u, (void *)(*out_ecx), (struct o_10028170_0 *)t21, (uint32_t)arg3 + 2u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+                t22 = ((XI_AT(-32) M4fPrint(0u, (void *)(*out_ecx), (struct o_10027e90_1 *)t21, (uint32_t)arg3 + 2u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
             }
             t23 = ((void *)(*out_ecx));
             t24 = (uint32_t)(*out_edx);
@@ -239,7 +239,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
             ecx = (uintptr_t)t23;
             edx = t24;
         }
-        l_14 = (uint32_t)((uint32_t)arg3 + 1u);
+        l_14.f_0 = (uint32_t)((uint32_t)arg3 + 1u);
         *out_eax = eax;
         *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
@@ -251,7 +251,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         t26 = (*out_ecx);
         t27 = (*out_edx);
         l_18.f_0 = (uintptr_t)(&arg1->p_5c);
-        l_1c = (uintptr_t)(&g_103bf5f4);
+        l_1c.f_0 = (uintptr_t)(&g_103bf5f4);
         *out_ebx = arg2;
         *out_ecx = t26;
         *out_edx = t27;
@@ -271,9 +271,9 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         {
             ecx = t29;
             edx = t30;
-            l_14 = (uint32_t)((uint32_t)arg3 + 2u);
+            l_14.f_0 = (uint32_t)((uint32_t)arg3 + 2u);
             l_18.f_0 = arg2;
-            l_1c = (uintptr_t)(&arg1->p_5c);
+            l_1c.f_0 = (uintptr_t)(&arg1->p_5c);
             *out_eax = (uint32_t)arg3 + 2u;
             *out_ecx = ecx;
             *out_edx = edx;
@@ -284,7 +284,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
                 l_8.f_0 = l_8.f_0;
                 l_4.f_0 = l_4.f_0;
                 pnx_callee_eax = (uint32_t)(*out_eax);
-                t31 = ((XI_AT(-32) M4fPrint(0u, (void *)(*out_ecx), (struct o_10028170_0 *)(&arg1->p_5c), (uint32_t)arg3 + 2u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+                t31 = ((XI_AT(-32) M4fPrint(0u, (void *)(*out_ecx), (struct o_10027e90_1 *)(&arg1->p_5c), (uint32_t)arg3 + 2u, (*out_edi), (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
             }
             t32 = (*out_ecx);
             t33 = (uint32_t)(*out_edx);
@@ -292,7 +292,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
             ecx = t32;
             edx = t33;
         }
-        l_14 = (uint32_t)((uint32_t)arg3 + 1u);
+        l_14.f_0 = (uint32_t)((uint32_t)arg3 + 1u);
         *out_eax = eax;
         *out_edx = edx;
         {
@@ -306,7 +306,7 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         ecx = 0x3eu;
         while ((uint32_t)ecx)
         {
-            ((struct o_10004ed0_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+            ((struct o_10004ed0_0 *)edi)->f_0 = *((uintptr_t *)esi);
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -331,10 +331,10 @@ uintptr_t sqinClusterPrint(void *self, struct o_102af650_1 *arg1, uintptr_t arg2
         else
         {
             eax = t36;
-            l_14 = (uint32_t)((uint32_t)arg3 + 2u);
+            l_14.f_0 = (uint32_t)((uint32_t)arg3 + 2u);
             l_18.f_0 = arg2;
             t38 = arg1->f_9c;
-            l_1c = t38;
+            l_1c.f_0 = t38;
             *out_eax = eax;
             *out_edx = t38;
             t39 = (XI_AT(-32) sqObjectPrint(((void *)(*out_ecx)), t38, arg2, (uint32_t)arg3 + 2u, (*out_edx), out_ecx, out_edx));

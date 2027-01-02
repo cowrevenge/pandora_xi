@@ -1,19 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10004d80 */
 #define XI_TYPED
 #include "evb_make_numbered_filename_10004d80.h"
-
-/* not converted yet: evb_build_record_dir_path */
-#ifdef XI_JUDGE32
 #include "evb_build_record_dir_path_10004dd0.h"
-#ifdef XI_STACK
-#define evb_build_record_dir_path(sp, a0, a2) (evb_build_record_dir_path)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2))
-#else
-#define evb_build_record_dir_path(sp, a0, a2) (evb_build_record_dir_path)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2))
-#endif
-#else
-extern void evb_build_record_dir_path(uintptr_t, uintptr_t);
-#define evb_build_record_dir_path(sp, ...) (evb_build_record_dir_path)(__VA_ARGS__)
-#endif
+
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
@@ -46,7 +35,7 @@ void evb_make_numbered_filename(uint32_t param_1, uint32_t in_ebp, uint32_t in_e
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -60,13 +49,13 @@ void evb_make_numbered_filename(uint32_t param_1, uint32_t in_ebp, uint32_t in_e
         pnx_callee_eax = (uint32_t)(*out_eax);
         t3 = ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), t1, (uintptr_t)(&g_1034f8d4), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, t1, (uintptr_t)(&g_1034f8d4)));
     }
-    t4 = (uint32_t)(*out_ecx);
+    t4 = (*out_ecx);
     t5 = (uint32_t)(*out_edx);
     eax = t3;
     ecx = t4;
     edx = t5;
     esi = t1;
-    evb_build_record_dir_path(-24, esi, ecx);
+    (XI_AT(-24) evb_build_record_dir_path(esi, ecx));
     t6 = (uint32_t)(*out_edx);
     edx = t6;
     t7 = g_10455b08 + 1u;
@@ -88,7 +77,6 @@ void evb_make_numbered_filename(uint32_t param_1, uint32_t in_ebp, uint32_t in_e
     }
 }
 
-#undef evb_build_record_dir_path
 #undef fn_10312031
 #undef l_8
 

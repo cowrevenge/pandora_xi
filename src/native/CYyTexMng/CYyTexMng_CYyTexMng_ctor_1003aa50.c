@@ -8,7 +8,7 @@ uintptr_t CYyTexMng_CYyTexMng_ctor(struct o_1003aa50_0 *param_1)
     param_1->f_4_2 = (uint16_t)0u;
     param_1->f_8 = 0;
     param_1->f_c = 0u;
-    param_1->f_10 = (uint8_t)0u;
+    param_1->f_10_1 = (uint8_t)0u;
     return (uintptr_t)param_1;
 }
 

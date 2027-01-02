@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "ElemGenerate_11YmGeneraterFP6YmElem_set_member_helper_b_10052a20.h"
 
-void ElemGenerate_11YmGeneraterFP6YmElem_set_member_helper_b(struct o_10052a20_0 *param_1, uint32_t param_2)
+uint32_t ElemGenerate_11YmGeneraterFP6YmElem_set_member_helper_b(struct o_10052a20_0 *param_1, uint32_t param_2)
 {
     param_1->f_120 = param_2;
-    return;
+    return param_2;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

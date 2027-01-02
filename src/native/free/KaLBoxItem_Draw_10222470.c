@@ -9,7 +9,7 @@ void KaLBoxItem_Draw(uintptr_t *param_1, uintptr_t param_2, uintptr_t param_3, u
     uintptr_t pnx_callee_eax = 0u;
     {
         pnx_callee_eax = (*out_eax);
-        ((XI_AT(-24) mojishadow(param_2, param_3, *param_1, 0u, param_4, &pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        ((XI_AT(-24) mojishadow(param_2, param_3, *param_1, 0u, param_4, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     }
     return;
 }

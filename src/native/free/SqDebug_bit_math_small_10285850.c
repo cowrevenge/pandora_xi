@@ -22,11 +22,11 @@ uintptr_t SqDebug_bit_math_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t i
         default:
             break;
     }
-    if (((struct o_100013c0_v172 *)arg_0x4)->f_18 == 0u)
+    if ((*(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)arg_0x4) + 24)) == 0u)
     {
         goto L_10285861;
     }
-    eax = ((struct o_100013c0_v172 *)arg_0x4)->f_18;
+    eax = *(uint32_t *)((unsigned char *)((struct o_100013c0_v172 *)arg_0x4) + 24);
     ecx = (uintptr_t)((struct o_100013c0_v172 *)arg_0x4);
 E_1028585b:;
     arg_0x4 = ecx;

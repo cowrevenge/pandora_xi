@@ -104,8 +104,8 @@ uintptr_t YkWndShopMain_OnDrawCalc(uint32_t pnx_entry, struct o_10210b70_1 *self
         eax = t1;
         edx = t2;
     E_10210b83:;
-        d3 = (double)((float)xi_fr(pnx_fcw, ((double)(*(float *)&((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_4)) - ((double)self->f_14)));
-        d4 = xi_fr(pnx_fcw, ((double)((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_c) - ((double)self->f_1c));
+        d3 = (double)((float)xi_fr(pnx_fcw, ((double)(*(float *)&((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_4)) - ((double)self->f_14)));
+        d4 = xi_fr(pnx_fcw, ((double)((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_c) - ((double)self->f_1c));
         d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 * d4) + xi_fr(pnx_fcw, d3 * d3));
         if ((xi_fsw(d5, (double)g_103344b4, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
         {
@@ -135,7 +135,7 @@ E_10210bcb:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t6 = self->f_0;
-    t7 = XI_CALL_AT(-24, (uintptr_t)t6->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)6u, (uintptr_t)0u);
+    t7 = XI_CALL_AT(-24, (uintptr_t)(*(uint32_t *)((unsigned char *)t6 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)6u, (uintptr_t)0u);
     t8 = (uint32_t)(*out_edx);
     eax = t7;
     edx = t8;

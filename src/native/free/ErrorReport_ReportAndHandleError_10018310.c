@@ -2,21 +2,10 @@
 #define XI_TYPED
 #include "ErrorReport_ReportAndHandleError_10018310.h"
 #include "ErrorReport_DispatchErrorCode_100180d0.h"
+#include "ErrorReport_RegisterCallback_10018180.h"
 #include "FDtXiReportXiError_10114f10.h"
 
-/* not converted yet: ErrorReport_RegisterCallback */
-#ifdef XI_JUDGE32
-#include "ErrorReport_RegisterCallback_10018180.h"
-#ifdef XI_STACK
-#define ErrorReport_RegisterCallback(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14) (ErrorReport_RegisterCallback)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-#define ErrorReport_RegisterCallback(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14) (ErrorReport_RegisterCallback)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#endif
-#else
-extern void ErrorReport_RegisterCallback(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define ErrorReport_RegisterCallback(sp, ...) (ErrorReport_RegisterCallback)(__VA_ARGS__)
-#endif
-void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, struct o_10004eb0_0 *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, struct x_XiDateTime *arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t in_fs_base)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -24,13 +13,17 @@ void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, struct
 #else
     struct o_100013c0_t3 l_4;
 #endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax = (*out_eax);
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t eax;
     uintptr_t ecx;
-    uintptr_t edx = in_edx;
+    uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -90,7 +83,6 @@ void ErrorReport_ReportAndHandleError(uint32_t pnx_entry, uintptr_t arg1, struct
         default:
             break;
     }
-E_10018310:;
     if (g_10350e38.f_0_1 == 0u)
     {
         edx = in_edx;
@@ -99,7 +91,7 @@ E_10018310:;
 E_1001831a:;
     *out_eax = arg3;
     *out_edx = in_edx;
-    t1 = ((XI_AT(-20) FDtXiReportXiError(0u, (uintptr_t)arg2, arg1, arg2, arg3, in_df, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, (struct o_100141c0_0 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    t1 = ((XI_AT(-20) FDtXiReportXiError(0u, (uintptr_t)arg2, arg1, arg2, arg3, in_df, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), (uint32_t)(*out_esi), reg_ebp, (struct o_100141c0_0 *)reg_ebx, reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, in_fs_base)), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -112,7 +104,7 @@ E_1001832e:;
     }
 E_10018336:;
     *out_edx = edx;
-    (ErrorReport_RegisterCallback(-12, (uintptr_t)((void *)(*out_ecx)), 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx), 0u);
+    (XI_AT(-12) ErrorReport_RegisterCallback(0u, 0u, in_df, eax, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_esi), 0u, 0u, 0u, 0u, out_ecx, out_edx));
     t4 = (*out_edx);
     edx = t4;
 E_1001833b:;
@@ -122,7 +114,7 @@ E_1001833b:;
 L_10018340:;
 E_10018340:;
     *out_edx = edx;
-    ((XI_AT(-12) ErrorReport_DispatchErrorCode(((void *)(*out_ecx)), 0u, 0u, edx, out_eax, out_edx)), 0u);
+    ((XI_AT(-12) ErrorReport_DispatchErrorCode(((void *)(*out_ecx)), 0u, reg_ebp, (*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     t5 = (*out_edx);
     edx = t5;
 E_10018345:;
@@ -133,8 +125,7 @@ E_10018348:;
     return;
 }
 
-#undef ErrorReport_RegisterCallback
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ErrorReport_ReportAndHandleError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) ErrorReport_ReportAndHandleError(((a0) == 0x1001831au ? 1u : (a0) == 0x1001832eu ? 2u : (a0) == 0x10018336u ? 3u : (a0) == 0x1001833bu ? 4u : (a0) == 0x10018340u ? 5u : (a0) == 0x10018345u ? 6u : (a0) == 0x10018348u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (struct o_10004eb0_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))
+#define ErrorReport_ReportAndHandleError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) ErrorReport_ReportAndHandleError(((a0) == 0x1001831au ? 1u : (a0) == 0x1001832eu ? 2u : (a0) == 0x10018336u ? 3u : (a0) == 0x1001833bu ? 4u : (a0) == 0x10018340u ? 5u : (a0) == 0x10018345u ? 6u : (a0) == 0x10018348u ? 7u : 0u), (uintptr_t)(uintptr_t)(a1), (struct x_XiDateTime *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15)))

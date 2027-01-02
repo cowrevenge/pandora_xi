@@ -104,7 +104,7 @@ E_10084451:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    return g_1047d614;
+    return *(&g_1047d600.f_14);
     return eax;
 }
 

@@ -3,21 +3,21 @@
 #include "YmGenerater_YmGenerater_has_command_type_thirty_10049450.h"
 #include "CMoGeneratorClone_FindCmdByType_100492f0.h"
 
-uintptr_t YmGenerater_YmGenerater_has_command_type_thirty(struct o_100493c0_0 *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t YmGenerater_YmGenerater_has_command_type_thirty(void *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    struct o_100277c0_0 *t3;
+    struct o_10020ba0_v534 *t3;
     uint32_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_100277c0_0 *t7;
+    struct o_10020ba0_v534 *t7;
     uint32_t t8;
-    *out_edx = in_edx;
     edx = in_edx;
-    t1 = (uintptr_t)CMoGeneratorClone_FindCmdByType((unsigned char *)self, 0x30u, (uint32_t)edx, (uint32_t *)(uintptr_t)out_edx);
+    *out_edx = in_edx;
+    t1 = (uintptr_t)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)self, 0x30u, edx, out_edx);
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -29,7 +29,7 @@ uintptr_t YmGenerater_YmGenerater_has_command_type_thirty(struct o_100493c0_0 *s
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = ((struct o_100277c0_0 *)(uintptr_t)CMoGeneratorClone_FindCmdByType((unsigned char *)self, 0x30u, (uint32_t)edx, (uint32_t *)(uintptr_t)out_edx));
+    t3 = ((struct o_10020ba0_v534 *)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)self, 0x30u, edx, out_edx));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     xi_fpush(pnx_st, pnx_top, (double)t3->f_4);
@@ -37,7 +37,7 @@ uintptr_t YmGenerater_YmGenerater_has_command_type_thirty(struct o_100493c0_0 *s
 L_1004946c:;
     *out_eax = eax;
     *out_edx = edx;
-    t5 = (uintptr_t)CMoGeneratorClone_FindCmdByType((unsigned char *)self, 0x72u, (uint32_t)edx, (uint32_t *)(uintptr_t)out_edx);
+    t5 = (uintptr_t)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)self, 0x72u, edx, out_edx);
     t6 = (uint32_t)(*out_edx);
     if (t5 == 0)
     {
@@ -49,7 +49,7 @@ L_1004946c:;
     edx = t6;
     *out_eax = eax;
     *out_edx = edx;
-    t7 = ((struct o_100277c0_0 *)(uintptr_t)CMoGeneratorClone_FindCmdByType((unsigned char *)self, 0x72u, (uint32_t)edx, (uint32_t *)(uintptr_t)out_edx));
+    t7 = ((struct o_10020ba0_v534 *)CMoGeneratorClone_FindCmdByType((struct o_100492f0_0 *)self, 0x72u, edx, out_edx));
     t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
     xi_fpush(pnx_st, pnx_top, (double)t7->f_4);
@@ -62,4 +62,4 @@ L_10049485:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_YmGenerater_has_command_type_thirty(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YmGenerater_YmGenerater_has_command_type_thirty((struct o_100493c0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YmGenerater_YmGenerater_has_command_type_thirty(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YmGenerater_YmGenerater_has_command_type_thirty((void *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

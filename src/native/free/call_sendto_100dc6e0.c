@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "call_sendto_100dc6e0.h"
 
-uint32_t call_sendto(uint32_t pnx_entry, struct o_10002780_0 *arg1, uintptr_t *out_eax)
+uint32_t call_sendto(uint32_t pnx_entry, uintptr_t *arg1, uintptr_t *out_eax)
 {
     uintptr_t eax;
     uint32_t t1;
@@ -17,11 +17,11 @@ uint32_t call_sendto(uint32_t pnx_entry, struct o_10002780_0 *arg1, uintptr_t *o
     }
     *out_eax = g_104adde0.f_0;
     t1 = (uint32_t)g_104adde0.f_0;
-    t2 = XI_CALL((uintptr_t)g_10329448, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1->f_0, (uintptr_t)(((struct o_104adde4 *)&g_104adde0.p_4)), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)(((struct o_104ae334 *)&g_104adde0.p_554)), (uintptr_t)0x10u);
+    t2 = XI_CALL((uintptr_t)g_10329448, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)(*arg1), (uintptr_t)(((struct o_104adde4 *)&g_104adde0.p_4)), (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)(((struct o_104ae334 *)&g_104adde0.p_554)), (uintptr_t)0x10u);
     eax = t2;
 E_100dc701:;
     return ((uint32_t)eax & 0xffffff00u) | (((int32_t)eax) > 0);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_sendto(a0, a1, a2) call_sendto(((a0) == 0x100dc701u ? 1u : 0u), (struct o_10002780_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define call_sendto(a0, a1, a2) call_sendto(((a0) == 0x100dc701u ? 1u : 0u), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

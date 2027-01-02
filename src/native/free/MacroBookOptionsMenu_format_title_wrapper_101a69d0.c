@@ -1,36 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a69d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a69d0 */
+#define XI_TYPED
 #include "MacroBookOptionsMenu_format_title_wrapper_101a69d0.h"
 #include "menu_mcrselop_fn_101a6510_101a6510.h"
 
-uint32_t MacroBookOptionsMenu_format_title_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t MacroBookOptionsMenu_format_title_wrapper(struct o_101a69d0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t reg_eax = in_eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t reg_eax = in_eax;
     uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t edx;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x6cu));
-    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x6cu), (uint8_t)((uint8_t)(t1 + 1u)));
-    if ((uint8_t)(t1 + 1u) < 2u)
+    uintptr_t t2;
+    t1 = param_1->a_0[0].f_6c_1;
+    param_1->a_0[0].f_6c_1 = (uint8_t)((uint8_t)(t1 + 1u));
+    if (((uint8_t)(t1 + 1u)) < 2u)
     {
-        edx = (in_edx & 0xffffff00u) | (uint8_t)(t1 + 1u);
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)(t1 + 1u));
     }
     else
     {
-        edx = (in_edx & 0xffffff00u) | (uint8_t)(t1 + 1u);
-        xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x6cu), (uint8_t)(0u));
+        edx = ((uint32_t)in_edx & 0xffffff00u) | ((uint8_t)(t1 + 1u));
+        param_1->a_0[0].f_6c_1 = (uint8_t)0u;
     }
-    t2 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 0x68u));
-    (menu_mcrselop_fn_101a6510(XI_CAST(struct menu_mcrselop *, (uint32_t)(uintptr_t)(param_1)), t2, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, (pnx_sp0_src - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+    t2 = param_1->a_0[0].f_68_4;
+    ((XI_AT(-8) menu_mcrselop_fn_101a6510((struct o_101a6510_0 *)param_1, t2, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
     return reg_eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MacroBookOptionsMenu_format_title_wrapper(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) MacroBookOptionsMenu_format_title_wrapper((struct o_101a69d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

@@ -4,7 +4,7 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-uint32_t XiControlActor_ActorMoveControl(struct o_100aadf0_0 *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t XiControlActor_ActorMoveControl(struct o_100aadf0_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d10;
     double d11;
@@ -15,23 +15,23 @@ uint32_t XiControlActor_ActorMoveControl(struct o_100aadf0_0 *self, uintptr_t ar
     double d6;
     uint32_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     double loc_4_f;
     uintptr_t t1;
     uint32_t t12;
     uintptr_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     double x0;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     d5 = (double)((float)xi_fr(pnx_fcw, ((double)self->f_118) - d4));
     d6 = xi_fr(pnx_fcw, ((double)self->f_118) - d4);
@@ -61,9 +61,9 @@ L_100aae3c:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t7 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)(&self->p_120)), 0u));
+    t7 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_10003890_v392 *)arg1, (struct o_10003890_v392 *)(&self->a_11c[1])), 0u));
     t8 = (*out_ecx);
-    t9 = (uint32_t)(*out_edx);
+    t9 = (*out_edx);
     d10 = (double)((float)xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c)));
     d11 = xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c));
     if ((xi_fsw(d11, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) == 0u)
@@ -102,9 +102,9 @@ L_100aae69:;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        t12 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)(&self->p_120)), 0u));
+        t12 = (uint32_t)((uint32_t)(vec3_add_inplace((struct o_10003890_v392 *)arg1, (struct o_10003890_v392 *)(&self->a_11c[1])), 0u));
         t13 = (*out_ecx);
-        t14 = (uint32_t)(*out_edx);
+        t14 = (*out_edx);
         d15 = (double)((float)xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c)));
         d16 = xi_fr(pnx_fcw, loc_4_f - ((double)g_1032961c));
         if ((xi_fsw(d16, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u) == 0u)
@@ -118,10 +118,10 @@ L_100aae69:;
         eax = xi_fsw(d16, (double)g_103295d8, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x4100u;
         loc_4_f = d15;
     }
-    self->f_101 = (uint8_t)0u;
+    self->f_101_1 = (uint8_t)0u;
 L_100aaecf:;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_ActorMoveControl(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) XiControlActor_ActorMoveControl((struct o_100aadf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))
+#define XiControlActor_ActorMoveControl(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) XiControlActor_ActorMoveControl((struct o_100aadf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

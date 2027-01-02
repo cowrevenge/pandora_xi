@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10108b00 */
 #define XI_TYPED
 #include "NetCellFont_do_GetNextBlock_10108b00.h"
-
-/* not converted yet: NetCellFont_GetNextBlock */
-#ifdef XI_JUDGE32
 #include "NetCellFont_GetNextBlock_10108870.h"
-#define NetCellFont_GetNextBlock(a0, a1, a2) (NetCellFont_GetNextBlock)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void NetCellFont_GetNextBlock(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 /* not converted yet: debug_hex_dump_with_address */
 #ifdef XI_JUDGE32
 #include "debug_hex_dump_with_address_10108b50.h"
@@ -21,13 +15,13 @@ extern void NetCellFont_GetNextBlock(uintptr_t, uintptr_t, uintptr_t *);
 extern void debug_hex_dump_with_address(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
 #define debug_hex_dump_with_address(sp, ...) (debug_hex_dump_with_address)(__VA_ARGS__)
 #endif
-void NetCellFont_do_GetNextBlock(uintptr_t self, uintptr_t arg1, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void NetCellFont_do_GetNextBlock(uintptr_t self, uintptr_t arg1, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -35,16 +29,16 @@ void NetCellFont_do_GetNextBlock(uintptr_t self, uintptr_t arg1, uint32_t in_ebx
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_ebp = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
-    uint32_t ebx;
+    uintptr_t ebx;
     uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    struct o_1001d800_v71 *t1;
+    uintptr_t edx;
+    struct o_10108150_1 *t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     if ((self + 0x14u) == 0)
     {
         edx = in_edx;
@@ -57,26 +51,26 @@ void NetCellFont_do_GetNextBlock(uintptr_t self, uintptr_t arg1, uint32_t in_ebx
     ebx = 0u;
     edi = 0x14u;
 L_10108b13:;
-    if (((struct o_10108990_v136 *)eax)->f_0 != 0)
+    if (((struct o_10108b00_v1 *)eax)->f_0 != 0)
     {
-        edx = (uint32_t)((struct o_10108990_v136 *)eax)->f_0;
-        edi = edi + (((uint32_t)ecx & 0xffff0000u) | ((struct o_10108990_v136 *)eax)->f_6);
+        edx = ((struct o_10108b00_v1 *)eax)->f_0;
+        edi = edi + (((uint32_t)ecx & 0xffff0000u) | ((struct o_10108b00_v1 *)eax)->f_6);
     }
     else
     {
-        edx = (uint32_t)((struct o_10108990_v136 *)eax)->f_0;
-        edi = edi + (((uint32_t)ecx & 0xffff0000u) | ((struct o_10108990_v136 *)eax)->f_6);
-        ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10108990_v136 *)eax)->f_6;
-        if (((uint16_t)ebx) < ((uint16_t)((uint32_t)ecx)))
+        edx = ((struct o_10108b00_v1 *)eax)->f_0;
+        edi = edi + (((uint32_t)ecx & 0xffff0000u) | ((struct o_10108b00_v1 *)eax)->f_6);
+        ecx = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10108b00_v1 *)eax)->f_6;
+        if (((uint16_t)ebx) < ((uint16_t)ecx))
         {
-            ebx = (uint32_t)ecx;
+            ebx = ecx;
         }
     }
-    *out_eax = (uintptr_t)((struct o_10108990_v136 *)eax);
+    *out_eax = (uintptr_t)((struct o_10108b00_v1 *)eax);
     *out_edx = edx;
-    t1 = (NetCellFont_GetNextBlock(self, (uintptr_t)((struct o_10108990_v136 *)eax), &pnx_callee_eax), ((struct o_1001d800_v71 *)pnx_callee_eax));
+    t1 = (NetCellFont_GetNextBlock((struct o_10108870_0 *)self, (uintptr_t)((struct o_10108b00_v1 *)eax), &pnx_callee_eax), ((struct o_10108150_1 *)pnx_callee_eax));
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (t1 != 0)
     {
         eax = (uintptr_t)t1;
@@ -90,16 +84,15 @@ L_10108b32:;
         *out_ebx = ebx;
         {
             l_10.f_0 = arg1;
-            (debug_hex_dump_with_address(-20, 0x0u, self, 0u, 0u, 0u, arg1, reg_ebp, (uint32_t)(*out_ebx), reg_edi, reg_esi, 0u, 0u, 0u, 0u, reg_ebp, (uint32_t)(*out_ebx), reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            (debug_hex_dump_with_address(-20, 0x0u, self, 0u, 0u, 0u, arg1, reg_ebp, (*out_ebx), reg_edi, reg_esi, 0u, 0u, 0u, 0u, reg_ebp, (*out_ebx), reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         }
     }
     *out_ebx = in_ebx;
     return;
 }
 
-#undef NetCellFont_GetNextBlock
 #undef debug_hex_dump_with_address
 #undef l_10
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_do_GetNextBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) NetCellFont_do_GetNextBlock((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define NetCellFont_do_GetNextBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) NetCellFont_do_GetNextBlock((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

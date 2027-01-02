@@ -17,12 +17,25 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-uintptr_t menu_fulllog_OnInitialUpdatePrimitive(struct o_101389c0_0 *self, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t menu_fulllog_OnInitialUpdatePrimitive(struct o_101389c0_0 *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#else
+    struct o_10005a40_v6732 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_100013c0_t3 l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -71,11 +84,11 @@ uintptr_t menu_fulllog_OnInitialUpdatePrimitive(struct o_101389c0_0 *self, uint3
     uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (self->f_54_1 == 0u)
+    if (self->a_0[0].f_54_1 == 0u)
     {
         goto L_101389ef;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_54_1;
+    eax = (in_eax & 0xffffff00u) | self->a_0[0].f_54_1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = menu_fulllog_fn_101cc4f0();
@@ -93,23 +106,29 @@ uintptr_t menu_fulllog_OnInitialUpdatePrimitive(struct o_101389c0_0 *self, uint3
     loc_c = (uint32_t)eax + 0x7cu;
 L_101389ff:;
     *out_edx = edx;
-    t4 = fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), loc_c, in_edi, in_esi);
+    {
+        l_c.f_0 = loc_c;
+        l_8.f_0 = in_edi;
+        l_4.f_0 = in_esi;
+        pnx_callee_eax = (uint32_t)(*out_eax);
+        t4 = fn_10312031(-24, 0x0u, (*out_ecx), (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0), reg_ebp, (*out_edx), reg_esi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->f_458), (uintptr_t)(&g_1034f7e0));
+    }
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
 L_10138a07:;
-    if (self->f_54_1 == 0u)
+    if (self->a_0[0].f_54_1 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_54_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_54_1;
         edi = 1u;
         goto L_10138a33;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_54_1;
+    eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_54_1;
     edi = 1u;
 L_10138a13:;
     *out_eax = eax;
     *out_edx = edx;
-    t6 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, edi, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t6 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, edi, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t7 = (*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < 10)
     {
@@ -122,7 +141,7 @@ L_10138a13:;
     edx = t7;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 0xbu, 9u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t8 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 0xbu, 9u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t9 = (*out_edx);
     *out_edx = t9;
     return t8;
@@ -130,15 +149,15 @@ L_101389e6:;
     self->f_458 = (uint8_t)0u;
     goto L_10138a07;
 L_101389ef:;
-    ecx = (uintptr_t)(&self->a_0_148[0].a_1c[4]);
+    ecx = (uintptr_t)(&self->a_0[0].f_2c_4);
     edx = (uintptr_t)(&self->f_458);
-    loc_c = (uintptr_t)(&self->a_0_148[0].a_1c[4]);
+    loc_c = (uintptr_t)(&self->a_0[0].f_2c_4);
     goto L_101389ff;
 L_10138a33:;
     *out_eax = eax;
     *out_edx = edx;
-    t10 = self->a_0_148[0].f_8;
-    t11 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t10, 0xbu, edi, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t10 = self->a_0[0].f_8_4;
+    t11 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t10, 0xbu, edi, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (((int32_t)((uint32_t)edi + 1u)) < 10)
@@ -151,34 +170,34 @@ L_10138a33:;
     eax = t11;
     ecx = t12;
     edx = t13;
-    if (self->f_55_1 != 0u)
+    if (self->a_0[0].f_55_1 != 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_55_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_55_1;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_55_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_55_1;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t14 = self->a_0_148[0].f_8;
-        t15 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t14, 5u, 9u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t14 = self->a_0[0].f_8_4;
+        t15 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t14, 5u, 9u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = t15;
         ecx = t16;
         edx = t17;
     }
-    if (self->f_2c_1 == 0u)
+    if (self->a_0[0].f_2c_1 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_2c_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_2c_1;
         goto L_10138b0b;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | self->f_2c_1;
-    if (self->f_14_1 == 0xdcu)
+    eax = ((uint32_t)eax & 0xffffff00u) | self->a_0[0].f_2c_1;
+    if (self->a_0[0].f_14_1 == 0xdcu)
     {
         goto L_10138a71;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | self->f_14_1;
+    eax = (((uint32_t)eax) & 0xffffff00u) | self->a_0[0].f_14_1;
     if (((uint8_t)((uint32_t)eax)) != 0xdeu)
     {
         goto L_10138b0b;
@@ -201,8 +220,8 @@ L_10138a71:;
         edx = t20;
         *out_eax = eax;
         *out_edx = edx;
-        t21 = self->a_0_148[0].f_8;
-        t22 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t21, 5u, 6u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t21 = self->a_0[0].f_8_4;
+        t22 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t21, 5u, 6u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t23 = (*out_ecx);
         t24 = (*out_edx);
         *out_ecx = t23;
@@ -238,8 +257,8 @@ L_10138a71:;
     L_10138ab5:;
         *out_eax = eax;
         *out_edx = edx;
-        t28 = self->a_0_148[0].f_8;
-        t29 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t28, 5u, 7u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t28 = self->a_0[0].f_8_4;
+        t29 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)t28, 5u, 7u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t30 = (*out_ecx);
         t31 = (*out_edx);
         eax = t29;
@@ -247,7 +266,7 @@ L_10138a71:;
         edx = t31;
     }
 L_10138ac1:;
-    if ((self->f_15_1 & 0x20u) == 0u)
+    if ((self->a_0[0].f_15_1 & 0x20u) == 0u)
     {
         goto L_10138af0;
     }
@@ -284,23 +303,23 @@ L_10138ac1:;
 L_10138af0:;
     *out_eax = eax;
     *out_edx = edx;
-    t34 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 8u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t34 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 8u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t35 = (*out_edx);
     *out_edx = t35;
-    t36 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 6u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t36 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 6u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t37 = (*out_edx);
     *out_edx = t37;
     return t36;
 L_10138b0b:;
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t38 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 6u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t38 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 6u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t39 = (*out_edx);
     *out_edx = t39;
-    t40 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 8u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t40 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 8u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t41 = (*out_edx);
     *out_edx = t41;
-    t42 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0_148[0].f_8, 5u, 7u, edi, edx, in_esi, out_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t42 = (XI_AT(-20) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 7u, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t43 = (*out_edx);
     eax = t42;
     edx = t43;
@@ -310,6 +329,9 @@ L_10138b2f:;
 }
 
 #undef fn_10312031
+#undef l_4
+#undef l_8
+#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_fulllog_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) menu_fulllog_OnInitialUpdatePrimitive((struct o_101389c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))
+#define menu_fulllog_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a6) menu_fulllog_OnInitialUpdatePrimitive((struct o_101389c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

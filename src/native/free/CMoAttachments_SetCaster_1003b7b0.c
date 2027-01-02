@@ -7,7 +7,7 @@
 #include "XiActor_fn_10085500_10085500.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t CMoAttachments_SetCaster(uintptr_t self, struct o_1003b7b0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -29,7 +29,7 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     *out_edx = in_edx;
     t1 = (XI_AT(-16) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)self, (*out_edx), out_edx));
     t2 = (*out_edx);
@@ -65,9 +65,9 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
         *out_eax = g_10351d1c;
         *out_edx = edx;
         t8 = g_10351d1c;
-        t9 = (uint32_t)ActorHandle_SetFields((struct o_10081530_0 *)(&self->a_10[1]), g_10351d18, t8);
+        t9 = ActorHandle_SetFields((struct o_10067a30_1 *)(self + 0x14u), g_10351d18, t8);
         t10 = (*out_edx);
-        self->f_c = (uintptr_t)arg1;
+        ((struct o_1003b7b0_0 *)self)->f_c = (uintptr_t)arg1;
         if (arg1 == 0)
         {
             eax = t9;
@@ -76,18 +76,18 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
         else
         {
             edx = t10;
-            if (arg1->f_70 == 0)
+            if (arg1->f_70 == 0u)
             {
-                eax = (uintptr_t)arg1->f_70;
+                eax = arg1->f_70;
             }
             else
             {
-                eax = (uintptr_t)arg1->f_70;
-                *out_eax = eax;
+                eax = arg1->f_70;
+                *out_eax = (uint32_t)eax;
                 *out_edx = edx;
                 {
-                    pnx_callee_eax = (*out_eax);
-                    t11 = (XiActor_fn_10085500((struct o_10085500_0 *)arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+                    pnx_callee_eax = (uint32_t)(*out_eax);
+                    t11 = (XiActor_fn_10085500((struct o_10081fb0_0 *)arg1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
                 }
                 t12 = (*out_edx);
                 if (((uint8_t)t11) != 0u)
@@ -98,10 +98,10 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
                 else
                 {
                     eax = t11;
-                    t13 = self->f_c;
+                    t13 = ((struct o_1003b7b0_0 *)self)->f_c;
                     *out_eax = (uint32_t)eax;
                     *out_edx = t13;
-                    t14 = XiActorHandle_SetActor((struct o_100814f0_0 *)(&self->a_10[1]), (struct o_10014390_v868 *)t13, (*out_edx), out_edx);
+                    t14 = XiActorHandle_SetActor((struct o_100814f0_0 *)(self + 0x14u), (struct o_100814f0_1 *)t13, (*out_edx), out_edx);
                     t15 = (*out_edx);
                     eax = t14;
                     edx = t15;
@@ -109,7 +109,7 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
             }
             *out_eax = eax;
             *out_edx = edx;
-            t16 = XiActor_LinkCasterAttachments((struct o_10053a00_2 *)arg1, (struct o_10085d50_1 *)self);
+            t16 = XiActor_LinkCasterAttachments((struct o_10085d50_0 *)arg1, (struct o_10085d50_1 *)self);
             t17 = (*out_edx);
             eax = t16;
             edx = t17;
@@ -120,4 +120,4 @@ uintptr_t CMoAttachments_SetCaster(struct o_1003b7b0_0 *self, struct o_1003b7b0_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoAttachments_SetCaster(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoAttachments_SetCaster((struct o_1003b7b0_0 *)(uintptr_t)(a0), (struct o_1003b7b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))
+#define CMoAttachments_SetCaster(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CMoAttachments_SetCaster((uintptr_t)(uintptr_t)(a0), (struct o_1003b7b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

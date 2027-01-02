@@ -15,7 +15,7 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_a(struct o_101c4840
     uintptr_t reg_edx = in_edx;
     uint32_t reg_esi = 0u;
     uintptr_t eax;
-    struct o_101bedd0_0 *t1;
+    struct o_101bf7f0_1 *t1;
     if (arg5 != 0)
     {
         eax = arg5;
@@ -28,7 +28,7 @@ uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest_a(struct o_101c4840
     arg5 = eax;
     {
         reg_edx = in_edx;
-        return (XI_AT(0) XiFileImpl_XiFileImpl_request_user_file_write(t1, arg3, arg4, arg5, arg0, arg1, arg2, 0u, 0u, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &reg_edx, &pnx_callee_esi));
+        return (XI_AT(0) XiFileImpl_XiFileImpl_request_user_file_write((struct o_101bedd0_0 *)t1, arg3, arg4, arg5, arg0, arg1, arg2, 0u, 0u, 0u, eax, reg_ebp, reg_ebx, reg_edi, reg_esi, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &reg_edx, &pnx_callee_esi));
     }
 }
 

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f8020 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkWndMapMain_CheckMarker_101f8020.h"
 
@@ -17,7 +18,7 @@ void YkWndMapMain_CheckMarker(struct o_101f8020_0 *self, uintptr_t in_ebp, uintp
     ecx = (uintptr_t)(&self->p_6d6);
     edx = in_edx;
     ebp = in_ebp;
-    esi = (uintptr_t)(&self->a_17a[0]);
+    esi = (uintptr_t)(((unsigned char *)self + XI_BY(0x17a, 0x2aa)));
     loc_4 = 0u;
 L_101f8041:;
     eax = (uintptr_t)((struct o_101f8020_v2 *)esi);

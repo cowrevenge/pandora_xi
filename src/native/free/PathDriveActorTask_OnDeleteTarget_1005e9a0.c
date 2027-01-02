@@ -22,7 +22,7 @@ uint32_t PathDriveActorTask_OnDeleteTarget(uintptr_t eax, uint32_t edx, uintptr_
         reg_eax = (uintptr_t)((struct o_100013c0_v172 **)self)[-13];
         *out_edx = edx;
         t1 = ((struct o_100013c0_v172 **)self)[-13];
-        t2 = XI_CALL((uintptr_t)t1->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t2 = XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)(self - 0x34u), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         v_eax = t2;
         v_edx = t3;

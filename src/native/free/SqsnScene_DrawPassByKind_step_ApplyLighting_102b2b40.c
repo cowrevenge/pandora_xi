@@ -2,43 +2,15 @@
 #define XI_TYPED
 #include "SqsnScene_DrawPassByKind_step_ApplyLighting_102b2b40.h"
 #include "SqgxLighting_ApplyLighting_102a34f0.h"
+#include "Sqgx_ResetPendingList_1029c1a0.h"
 #include "sqDrawableDraw_10285870.h"
 #include "sqgxBlendAdd_102826e0.h"
 #include "sqgxBlendOff_10283240.h"
-#include "sqgxPassAdd_10283f90.h"
-
-/* not converted yet: sqgxContext_SelectShaderMode */
-#ifdef XI_JUDGE32
 #include "sqgxContext_SelectShaderMode_10284b40.h"
-#ifdef XI_STACK
-#define sqgxContext_SelectShaderMode(sp, a0, a2, a3, a4, a5) (sqgxContext_SelectShaderMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define sqgxContext_SelectShaderMode(sp, a0, a2, a3, a4, a5) (sqgxContext_SelectShaderMode)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void sqgxContext_SelectShaderMode(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqgxContext_SelectShaderMode(sp, ...) (sqgxContext_SelectShaderMode)(__VA_ARGS__)
-#endif
-/* not converted yet: Sqgx_ResetPendingList */
-#ifdef XI_JUDGE32
-#include "Sqgx_ResetPendingList_1029c1a0.h"
-#define Sqgx_ResetPendingList(a0) (Sqgx_ResetPendingList)((uint32_t *)(uintptr_t)(a0))
-#else
-extern void Sqgx_ResetPendingList(uintptr_t *);
-#endif
-/* not converted yet: sqsdAmbientMapAllocate */
-#ifdef XI_JUDGE32
+#include "sqgxPassAdd_10283f90.h"
 #include "sqsdAmbientMapAllocate_1029c1d0.h"
-#ifdef XI_STACK
-#define sqsdAmbientMapAllocate(sp, a0, a1, a2, a4, a5, a6) (sqsdAmbientMapAllocate)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define sqsdAmbientMapAllocate(sp, a0, a1, a2, a4, a5, a6) (sqsdAmbientMapAllocate)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void sqsdAmbientMapAllocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqsdAmbientMapAllocate(sp, ...) (sqsdAmbientMapAllocate)(__VA_ARGS__)
-#endif
-void SqsnScene_DrawPassByKind_step_ApplyLighting(uint32_t pnx_entry, void *self, struct o_102b2b40_2 *arg1, struct o_10004ed0_0 *arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct x_menu_lnowin *machine_ebp, uintptr_t machine_ebx, uintptr_t *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void SqsnScene_DrawPassByKind_step_ApplyLighting(uint32_t pnx_entry, void *self, struct o_102b2b40_2 *arg1, struct o_10288e80_v346 **arg2, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_10003640_1 *machine_ebp, uintptr_t machine_ebx, uintptr_t *machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -75,7 +47,7 @@ void SqsnScene_DrawPassByKind_step_ApplyLighting(uint32_t pnx_entry, void *self,
     uintptr_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    uintptr_t t22;
+    struct o_10288e80_v346 *t22;
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
@@ -84,7 +56,7 @@ void SqsnScene_DrawPassByKind_step_ApplyLighting(uint32_t pnx_entry, void *self,
     uintptr_t t28;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
+    struct o_10288e80_v346 *t5;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
@@ -309,14 +281,14 @@ E_102b2b50:;
     edx = t3;
 E_102b2b5a:;
     *out_eax = eax;
-    t4 = (sqgxContext_SelectShaderMode(-24, 2u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t4 = ((XI_AT(-24) sqgxContext_SelectShaderMode(2u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     eax = t4;
 E_102b2b63:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)arg2;
-    *out_edx = arg2->f_0;
-    t5 = arg2->f_0;
-    t6 = (sqDrawableDraw((struct o_10285870_0 *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    *out_edx = (uintptr_t)(*arg2);
+    t5 = *arg2;
+    t6 = (sqDrawableDraw((void *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx, (uintptr_t)t5), pnx_callee_eax);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;
@@ -352,7 +324,7 @@ E_102b2b79:;
         t12 = *((uintptr_t *)esi);
         {
             pnx_callee_eax = (*out_eax);
-            (sqsdAmbientMapAllocate(-32, t12, (uintptr_t)((struct x_menu_lnowin *)ebp), t11, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+            ((XI_AT(-32) sqsdAmbientMapAllocate((struct o_10284b40_t32 *)t12, (struct o_1000d950_0 *)((struct o_10003640_1 *)ebp), t11, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t13 = (*out_ecx);
         t14 = (*out_edx);
@@ -393,15 +365,15 @@ E_102b2bb4:;
     edx = t20;
 E_102b2bbe:;
     *out_ecx = ecx;
-    (sqgxContext_SelectShaderMode(-28, 0x8000000u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-28) sqgxContext_SelectShaderMode(0x8000000u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t21 = (*out_ecx);
     ecx = t21;
 E_102b2bca:;
-    *out_eax = arg2->f_0;
+    *out_eax = (uintptr_t)(*arg2);
     *out_ecx = ecx;
     *out_edx = (uintptr_t)arg2;
-    t22 = arg2->f_0;
-    t23 = (sqDrawableDraw((struct o_10285870_0 *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    t22 = *arg2;
+    t23 = (sqDrawableDraw((void *)(*out_ecx), (*out_eax), (*out_ecx), &pnx_callee_eax, out_ecx, (uintptr_t)t22), pnx_callee_eax);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -434,13 +406,10 @@ E_102b2be9:;
     return;
 }
 
-#undef sqgxContext_SelectShaderMode
-#undef Sqgx_ResetPendingList
-#undef sqsdAmbientMapAllocate
 #undef l_10
 #undef l_4
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqsnScene_DrawPassByKind_step_ApplyLighting(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) SqsnScene_DrawPassByKind_step_ApplyLighting(((a0) == 0x102b2b50u ? 1u : (a0) == 0x102b2b5au ? 2u : (a0) == 0x102b2b63u ? 3u : (a0) == 0x102b2b71u ? 4u : (a0) == 0x102b2b79u ? 5u : (a0) == 0x102b2b82u ? 6u : (a0) == 0x102b2b8du ? 7u : (a0) == 0x102b2b9au ? 8u : (a0) == 0x102b2babu ? 9u : (a0) == 0x102b2badu ? 10u : (a0) == 0x102b2bb4u ? 11u : (a0) == 0x102b2bbeu ? 12u : (a0) == 0x102b2bcau ? 13u : (a0) == 0x102b2bd8u ? 14u : (a0) == 0x102b2bdfu ? 15u : (a0) == 0x102b2be9u ? 16u : 0u), (void *)(uintptr_t)(a1), (struct o_102b2b40_2 *)(uintptr_t)(a2), (struct o_10004ed0_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct x_menu_lnowin *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define SqsnScene_DrawPassByKind_step_ApplyLighting(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) SqsnScene_DrawPassByKind_step_ApplyLighting(((a0) == 0x102b2b50u ? 1u : (a0) == 0x102b2b5au ? 2u : (a0) == 0x102b2b63u ? 3u : (a0) == 0x102b2b71u ? 4u : (a0) == 0x102b2b79u ? 5u : (a0) == 0x102b2b82u ? 6u : (a0) == 0x102b2b8du ? 7u : (a0) == 0x102b2b9au ? 8u : (a0) == 0x102b2babu ? 9u : (a0) == 0x102b2badu ? 10u : (a0) == 0x102b2bb4u ? 11u : (a0) == 0x102b2bbeu ? 12u : (a0) == 0x102b2bcau ? 13u : (a0) == 0x102b2bd8u ? 14u : (a0) == 0x102b2bdfu ? 15u : (a0) == 0x102b2be9u ? 16u : 0u), (void *)(uintptr_t)(a1), (struct o_102b2b40_2 *)(uintptr_t)(a2), (struct o_10288e80_v346 **)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (struct o_10003640_1 *)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

@@ -7,7 +7,7 @@ void NetCellFont_AllocRecord(uintptr_t param_1, uintptr_t param_2, uintptr_t par
     uintptr_t eax;
     uint32_t ecx;
     uint32_t t1;
-    eax = (uintptr_t)(&g_104df774->a_4[0]);
+    eax = g_104df774 + 4u;
     ecx = 0u;
 L_100f130c:;
     t1 = ((struct o_100f1300_v0 *)eax)->f_0_1;

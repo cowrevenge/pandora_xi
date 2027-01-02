@@ -3,7 +3,7 @@
 #include "KzQue_CheckStatus_1001b5d0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-uint32_t KzQue_CheckStatus(struct o_1001b5d0_0 *self, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+struct o_100141c0_0 *KzQue_CheckStatus(struct o_1001b5d0_0 *self, uintptr_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -19,7 +19,7 @@ uint32_t KzQue_CheckStatus(struct o_1001b5d0_0 *self, uintptr_t in_eax, uint32_t
     double loc_4_f;
     double x0;
     double x1;
-    CTkInputCtrl_fn_10014cf0(in_eax, pnx_fcw, pnx_st, pnx_top, pnx_fcw);
+    CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     d1 = xi_fpop(pnx_st, pnx_top);
     if (self->f_8 == 1u)
     {
@@ -63,7 +63,7 @@ uint32_t KzQue_CheckStatus(struct o_1001b5d0_0 *self, uintptr_t in_eax, uint32_t
     {
         *(uint32_t *)&self->f_10 = 0x3f800000u;
     }
-    return 0u;
+    return 0;
 L_1001b648:;
     if (!(x1 <= ((double)g_103295d8)))
     {
@@ -90,7 +90,7 @@ L_1001b6b8:;
         goto L_1001b6d5;
     }
     *(uint32_t *)&self->f_10 = 0x3f800000u;
-    return 1u;
+    return (struct o_100141c0_0 *)(intptr_t)1u;
 L_1001b65b:;
     d6 = xi_fr(pnx_fcw, ((double)self->f_c) - loc_4_f);
     self->f_c = (float)((float)d6);
@@ -100,7 +100,7 @@ L_1001b65b:;
         goto L_1001b6b8;
     }
     self->f_8 = (uint8_t)2u;
-    return 0u;
+    return 0;
 L_1001b67b:;
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_4_f * ((double)self->f_18)) + ((double)self->f_10));
     self->f_10 = (float)((float)d7);
@@ -124,9 +124,9 @@ L_1001b6d5:;
     {
         *(uint32_t *)&self->f_10 = 0u;
     }
-    return 1u;
-    return eax;
+    return (struct o_100141c0_0 *)(intptr_t)1u;
+    return (struct o_100141c0_0 *)XI_NARROW(eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzQue_CheckStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8) KzQue_CheckStatus((struct o_1001b5d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define KzQue_CheckStatus(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)KzQue_CheckStatus((struct o_1001b5d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

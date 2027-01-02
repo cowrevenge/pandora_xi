@@ -11,7 +11,7 @@ uint32_t sqgxMatrixShape(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx
     uint32_t t2;
     t1 = g_1099d200 + 0x1c8u;
     reg_eax = param_1;
-    t2 = M4fTranspose((struct o_100279b0_0 *)t1, (struct o_100279b0_0 *)param_1);
+    t2 = M4fTranspose((struct o_10003890_v407 *)t1, (struct o_10003890_v407 *)param_1);
     eax = t2;
     g_109a2730.a_0[0].f_0_4 = 1u;
     return eax;

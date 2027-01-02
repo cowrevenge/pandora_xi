@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "XiAtelMess_FieldSep_100bdad0.h"
 
-uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, struct o_10064440_0 *arg2, struct o_100013c0_t3 *arg3, uintptr_t in_eax, struct o_10004f10_18 *in_ecx, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uintptr_t machine_edx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1, struct o_10067de0_1 *arg2, struct o_100013c0_t3 *arg3, uintptr_t in_eax, struct o_10004f10_18 *in_ecx, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_sf, uintptr_t machine_edx, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uintptr_t l_10;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -22,8 +22,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdae7;
         case 2:
@@ -32,8 +32,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdaf0;
         case 3:
@@ -42,8 +42,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdafb;
         case 4:
@@ -52,8 +52,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb02;
         case 5:
@@ -62,8 +62,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb06;
         case 6:
@@ -72,8 +72,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb0b;
         case 7:
@@ -82,8 +82,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb0f;
         case 8:
@@ -92,8 +92,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb14;
         case 9:
@@ -102,8 +102,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb15;
         case 10:
@@ -112,8 +112,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb1c;
         case 11:
@@ -122,8 +122,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb22;
         case 12:
@@ -133,8 +133,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb29;
         case 13:
@@ -144,8 +144,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb2e;
         case 14:
@@ -155,8 +155,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb32;
         case 15:
@@ -166,8 +166,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb36;
         case 16:
@@ -177,8 +177,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb3d;
         case 17:
@@ -188,8 +188,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb47;
         case 18:
@@ -199,8 +199,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb4e;
         case 19:
@@ -210,8 +210,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb52;
         case 20:
@@ -221,8 +221,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb54;
         case 21:
@@ -232,8 +232,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb59;
         case 22:
@@ -243,8 +243,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb5a;
         case 23:
@@ -254,8 +254,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb61;
         case 24:
@@ -265,8 +265,8 @@ uint32_t XiAtelMess_FieldSep(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg1,
             esi = in_esi;
             sf = in_sf;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
-            *out_edi = l_10;
+            *out_ebx = l_4.f_0;
+            *out_edi = l_10.f_0;
             *out_esi = l_c.f_0;
             goto E_100bdb62;
         default:
@@ -370,13 +370,13 @@ E_100bdb2e:;
     }
     sf = ((int8_t)edx) < 0;
 E_100bdb32:;
-    ((struct o_100bdad0_v158 *)eax)->f_0_1 = (uint8_t)((uint8_t)edx);
+    ((struct o_100bdad0_v158 *)eax)->a_0[0].f_0 = (uint8_t)((uint8_t)edx);
     if (sf)
     {
     E_100bdb36:;
         t1 = ((struct o_10004f10_v370 *)ecx)[1].f_0;
-        ((struct o_100bdad0_v162 *)eax)->f_1_1 = (uint8_t)((uint8_t)t1);
-        eax = (uintptr_t)(((unsigned char *)&((struct o_100bdad0_v162 *)eax)->f_0_4 + 1));
+        ((struct o_100bdad0_v162 *)eax)->a_0[0].f_1 = (uint8_t)((uint8_t)t1);
+        eax = (uintptr_t)(&((struct o_100bdad0_v162 *)eax)->a_0[0].f_1);
         ecx = (uintptr_t)((((struct o_10004f10_v370 *)ecx) + (1)));
         edx = ((uint32_t)edx & 0xffffff00u) | t1;
     }
@@ -432,4 +432,4 @@ E_100bdb62:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_FieldSep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) XiAtelMess_FieldSep(((a0) == 0x100bdae7u ? 1u : (a0) == 0x100bdaf0u ? 2u : (a0) == 0x100bdafbu ? 3u : (a0) == 0x100bdb02u ? 4u : (a0) == 0x100bdb06u ? 5u : (a0) == 0x100bdb0bu ? 6u : (a0) == 0x100bdb0fu ? 7u : (a0) == 0x100bdb14u ? 8u : (a0) == 0x100bdb15u ? 9u : (a0) == 0x100bdb1cu ? 10u : (a0) == 0x100bdb22u ? 11u : (a0) == 0x100bdb29u ? 12u : (a0) == 0x100bdb2eu ? 13u : (a0) == 0x100bdb32u ? 14u : (a0) == 0x100bdb36u ? 15u : (a0) == 0x100bdb3du ? 16u : (a0) == 0x100bdb47u ? 17u : (a0) == 0x100bdb4eu ? 18u : (a0) == 0x100bdb52u ? 19u : (a0) == 0x100bdb54u ? 20u : (a0) == 0x100bdb59u ? 21u : (a0) == 0x100bdb5au ? 22u : (a0) == 0x100bdb61u ? 23u : (a0) == 0x100bdb62u ? 24u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10064440_0 *)(uintptr_t)(a3), (struct o_100013c0_t3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10004f10_18 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))
+#define XiAtelMess_FieldSep(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) XiAtelMess_FieldSep(((a0) == 0x100bdae7u ? 1u : (a0) == 0x100bdaf0u ? 2u : (a0) == 0x100bdafbu ? 3u : (a0) == 0x100bdb02u ? 4u : (a0) == 0x100bdb06u ? 5u : (a0) == 0x100bdb0bu ? 6u : (a0) == 0x100bdb0fu ? 7u : (a0) == 0x100bdb14u ? 8u : (a0) == 0x100bdb15u ? 9u : (a0) == 0x100bdb1cu ? 10u : (a0) == 0x100bdb22u ? 11u : (a0) == 0x100bdb29u ? 12u : (a0) == 0x100bdb2eu ? 13u : (a0) == 0x100bdb32u ? 14u : (a0) == 0x100bdb36u ? 15u : (a0) == 0x100bdb3du ? 16u : (a0) == 0x100bdb47u ? 17u : (a0) == 0x100bdb4eu ? 18u : (a0) == 0x100bdb52u ? 19u : (a0) == 0x100bdb54u ? 20u : (a0) == 0x100bdb59u ? 21u : (a0) == 0x100bdb5au ? 22u : (a0) == 0x100bdb61u ? 23u : (a0) == 0x100bdb62u ? 24u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10067de0_1 *)(uintptr_t)(a3), (struct o_100013c0_t3 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (struct o_10004f10_18 *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))

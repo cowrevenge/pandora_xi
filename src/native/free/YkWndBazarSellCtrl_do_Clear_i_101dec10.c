@@ -8,9 +8,9 @@
 uintptr_t YkWndBazarSellCtrl_do_Clear_i(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_1005e2a0_0 *eax;
+    struct o_1003ebf0_v275 *eax;
     uintptr_t edx;
-    struct o_1005e2a0_0 *t1;
+    struct o_1003ebf0_v275 *t1;
     uintptr_t t2;
     uint32_t t3;
     struct o_101dcf00_v26 *t4;
@@ -22,7 +22,7 @@ uintptr_t YkWndBazarSellCtrl_do_Clear_i(uint32_t arg1, uint32_t arg2, uint32_t i
         *out_edx = in_edx;
         {
             pnx_callee_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
-            t1 = (YkWndBazarMessage_Clear_i((struct o_101de750_0 *)g_1066348c, &pnx_callee_eax), ((struct o_1005e2a0_0 *)pnx_callee_eax));
+            t1 = (YkWndBazarMessage_Clear_i((struct o_101de750_0 *)g_1066348c, &pnx_callee_eax), ((struct o_1003ebf0_v275 *)pnx_callee_eax));
         }
         t2 = (*out_edx);
         if (t1 != 0)

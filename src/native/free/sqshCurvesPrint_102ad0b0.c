@@ -21,22 +21,22 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -108,13 +108,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0be;
         case 2:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -125,13 +125,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0cd;
         case 3:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -141,13 +141,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0dd;
         case 4:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -157,13 +157,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0e6;
         case 5:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -173,13 +173,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0f3;
         case 6:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -189,13 +189,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad0f9;
         case 7:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -205,13 +205,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad109;
         case 8:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -221,13 +221,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad10e;
         case 9:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -237,13 +237,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad11a;
         case 10:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -253,13 +253,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad120;
         case 11:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -269,13 +269,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad12e;
         case 12:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -285,13 +285,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad138;
         case 13:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -301,13 +301,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad142;
         case 14:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -317,13 +317,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad147;
         case 15:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -333,13 +333,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad14d;
         case 16:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -349,13 +349,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad157;
         case 17:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -365,13 +365,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad15a;
         case 18:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -382,13 +382,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad163;
         case 19:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -398,13 +398,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad16e;
         case 20:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -414,13 +414,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad178;
         case 21:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -429,13 +429,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             ebx = machine_ebx;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad184;
         case 22:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -446,13 +446,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad18b;
         case 23:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -463,13 +463,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad195;
         case 24:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -480,13 +480,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1a7;
         case 25:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -497,13 +497,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1b5;
         case 26:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -514,13 +514,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1c3;
         case 27:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -531,13 +531,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1cf;
         case 28:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -548,13 +548,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1d9;
         case 29:
             eax = (uintptr_t)((struct o_102aa440_13 *)(*out_eax));
@@ -565,13 +565,13 @@ uintptr_t sqshCurvesPrint(uint32_t pnx_entry, void *self, struct o_102ad0b0_2 *a
             edi = machine_edi;
             loc_14 = l_14.f_0;
             in_edi = l_10.f_0;
-            in_esi = l_c;
+            in_esi = l_c.f_0;
             in_ebp = l_8.f_0;
-            in_ebx = l_4;
+            in_ebx = l_4.f_0;
             *out_ebp = l_8.f_0;
-            *out_ebx = l_4;
+            *out_ebx = l_4.f_0;
             *out_edi = l_10.f_0;
-            *out_esi = l_c;
+            *out_esi = l_c.f_0;
             goto E_102ad1e4;
         default:
             break;

@@ -47,12 +47,12 @@ uintptr_t YkWndShopCtrl_OnCalc(struct o_1020f640_0 *self, uint32_t in_edi, uint3
             eax = (uintptr_t)esi->a_48[(int32_t)((uint32_t)edx)].f_0;
         }
     }
-    if (((struct o_100ae3f0_v552 *)ecx)->f_8 == 0)
+    if (((struct o_100b9d90_v220 *)ecx)->f_8 == 0)
     {
-        edx = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+        edx = ((struct o_100b9d90_v220 *)ecx)->f_8;
         goto L_1020f693;
     }
-    edx = ((struct o_100ae3f0_v552 *)ecx)->f_8;
+    edx = ((struct o_100b9d90_v220 *)ecx)->f_8;
     arg_0x8 = 0u;
     arg_0x4 = eax;
     *out_edx = edx;
@@ -64,7 +64,7 @@ L_1020f693:;
         t2 = ((uint32_t)eax & 0xffff0000u) | ((struct o_10135190_8 *)eax)->f_0;
         *out_edi = edi;
         *out_edx = t1;
-        t3 = ((XI_AT(-36) CTkItemInfo_OpenInfo((struct o_1013e410_0 *)ecx, 0u, 0u, 0u, 0u, 1u, t2, t1, reg_ebx, (*out_edi), reg_esi, 0u, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+        t3 = ((XI_AT(-36) CTkItemInfo_OpenInfo((struct o_1013e3b0_0 *)ecx, 0u, 0u, 0u, 0u, 1u, t2, t1, reg_ebx, (*out_edi), reg_esi, 0u, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

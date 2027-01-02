@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "atrac3_enc_gain_points_count_102d1c50.h"
 
-uint32_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, struct o_10001e70_v187 *in_esi, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_esi)
+uintptr_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_edi, struct o_10001520_v178 *in_esi, uintptr_t *out_ebp, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
     uintptr_t esi;
     uint32_t t1;
@@ -115,20 +115,20 @@ uint32_t atrac3_enc_gain_points_count(uint32_t pnx_entry, struct o_102d1c50_1 *a
     eax = 1u;
 L_102d1c59:;
 E_102d1c59:;
-    if (arg1->a_0[(int32_t)eax] != 0u)
+    if (arg1->a_0[(int32_t)((uint32_t)eax)] != 0u)
     {
         goto L_102d1c65;
     }
 E_102d1c5f:;
-    if (((int32_t)(eax + 1u)) < 4)
+    if (((int32_t)((uint32_t)eax + 1u)) < 4)
     {
-        eax = eax + 1u;
+        eax = (uint32_t)eax + 1u;
         goto L_102d1c59;
     }
-    eax = eax + 1u;
+    eax = (uint32_t)eax + 1u;
 L_102d1c65:;
 E_102d1c65:;
-    if (((int32_t)(eax + arg1->a_0[4])) < ((int32_t)g_10344dcc[(int32_t)arg2]))
+    if (((int32_t)((uint32_t)eax + arg1->a_0[4])) < ((int32_t)g_10344dcc[(int32_t)((uint32_t)arg2)]))
     {
         goto L_102d1c7f;
     }
@@ -137,37 +137,37 @@ E_102d1c79:;
 L_102d1c7f:;
 E_102d1c7f:;
     ecx = 0u;
-    esi = (uintptr_t)(&arg1->a_0[(int32_t)eax]);
-    edi = 4u - eax;
+    esi = (uintptr_t)(&arg1->a_0[(int32_t)((uint32_t)eax)]);
+    edi = 4u - (uint32_t)eax;
 L_102d1c8c:;
 E_102d1c8c:;
-    arg1->a_0[(int32_t)ecx] = *((uint32_t *)esi);
-    if (((int32_t)(ecx + 1u)) < ((int32_t)edi))
+    arg1->a_0[(int32_t)((uint32_t)ecx)] = *((uint32_t *)esi);
+    if (((int32_t)((uint32_t)ecx + 1u)) < ((int32_t)edi))
     {
-        ecx = ecx + 1u;
+        ecx = (uint32_t)ecx + 1u;
         esi = (uintptr_t)(((uint32_t *)esi) + (1));
         goto L_102d1c8c;
     }
-    ecx = ecx + 1u;
+    ecx = (uint32_t)ecx + 1u;
 E_102d1c99:;
     if (ecx == 1u)
     {
         goto L_102d1cae;
     }
-    ecx = ecx - 1u;
+    ecx = (uint32_t)ecx - 1u;
 E_102d1c9d:;
     if (ecx == 1u)
     {
         goto L_102d1cb5;
     }
-    ecx = ecx - 1u;
+    ecx = (uint32_t)ecx - 1u;
 E_102d1ca0:;
     if (ecx == 1u)
     {
         goto L_102d1cbc;
     }
 E_102d1ca3:;
-    t1 = eax + arg1->a_0[4];
+    t1 = (uint32_t)eax + arg1->a_0[4];
     arg1->a_0[4] = t1;
     return eax;
 L_102d1cae:;
@@ -180,9 +180,9 @@ L_102d1cbc:;
 E_102d1cbc:;
     t2 = arg1->a_0[4];
     arg1->a_0[3] = 0u;
-    arg1->a_0[4] = (uint32_t)(eax + t2);
+    arg1->a_0[4] = (uint32_t)((uint32_t)eax + t2);
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_enc_gain_points_count(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) atrac3_enc_gain_points_count(((a0) == 0x102d1c59u ? 1u : (a0) == 0x102d1c5fu ? 2u : (a0) == 0x102d1c65u ? 3u : (a0) == 0x102d1c79u ? 4u : (a0) == 0x102d1c7fu ? 5u : (a0) == 0x102d1c8cu ? 6u : (a0) == 0x102d1c99u ? 7u : (a0) == 0x102d1c9du ? 8u : (a0) == 0x102d1ca0u ? 9u : (a0) == 0x102d1ca3u ? 10u : (a0) == 0x102d1caeu ? 11u : (a0) == 0x102d1cb5u ? 12u : (a0) == 0x102d1cbcu ? 13u : 0u), (struct o_102d1c50_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_10001e70_v187 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define atrac3_enc_gain_points_count(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)atrac3_enc_gain_points_count(((a0) == 0x102d1c59u ? 1u : (a0) == 0x102d1c5fu ? 2u : (a0) == 0x102d1c65u ? 3u : (a0) == 0x102d1c79u ? 4u : (a0) == 0x102d1c7fu ? 5u : (a0) == 0x102d1c8cu ? 6u : (a0) == 0x102d1c99u ? 7u : (a0) == 0x102d1c9du ? 8u : (a0) == 0x102d1ca0u ? 9u : (a0) == 0x102d1ca3u ? 10u : (a0) == 0x102d1caeu ? 11u : (a0) == 0x102d1cb5u ? 12u : (a0) == 0x102d1cbcu ? 13u : 0u), (struct o_102d1c50_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (struct o_10001520_v178 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

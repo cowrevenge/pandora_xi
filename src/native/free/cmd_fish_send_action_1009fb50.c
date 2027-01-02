@@ -25,7 +25,7 @@ uintptr_t cmd_fish_send_action(uint32_t pnx_entry, uint32_t in_eax, uintptr_t in
     uint32_t t12;
     uint32_t t13;
     uintptr_t t14;
-    struct o_100037d0_3 *t15;
+    struct o_10005a40_v7900 *t15;
     uint32_t t16;
     uintptr_t t17;
     uintptr_t t2;
@@ -186,11 +186,11 @@ E_1009fbb4:;
     }
 E_1009fbcc:;
     *out_eax = eax;
-    t15 = ((struct o_100037d0_3 *)gcZoneCharID(out_edx));
+    t15 = ((struct o_10005a40_v7900 *)gcZoneCharID(out_edx));
     t16 = t15->f_4;
     {
         pnx_callee_eax = (*out_eax);
-        t17 = ((XI_AT(-28) send_0x01A_action_wrapper(t15->f_0, t16, 0xeu, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
+        t17 = (send_0x01A_action_wrapper(t15->f_0, t16, 0xeu, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
     *out_esi = in_esi;
     return t17;

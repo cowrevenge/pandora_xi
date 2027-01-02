@@ -4,7 +4,7 @@
 
 void pol_viewer_api_slot_11d4(void *self, uintptr_t in_edx)
 {
-    XI_CALL((uintptr_t)g_10456a2c->f_11d4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
+    XI_CALL((uintptr_t)g_10456a2c.f_0->f_11d4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c.f_0, (uintptr_t)self, (uintptr_t)in_edx);
     return;
     return;
 }

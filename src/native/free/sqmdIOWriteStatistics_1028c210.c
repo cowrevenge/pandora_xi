@@ -19,32 +19,32 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_18 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    uintptr_t l_18;
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_18;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -116,11 +116,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -140,11 +140,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -164,11 +164,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -188,11 +188,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -212,11 +212,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -236,11 +236,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -260,11 +260,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -284,11 +284,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -307,11 +307,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -330,11 +330,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -353,11 +353,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -376,11 +376,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -399,11 +399,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -422,11 +422,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -445,11 +445,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -468,11 +468,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -491,11 +491,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -514,11 +514,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -537,11 +537,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -560,11 +560,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -583,11 +583,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -606,11 +606,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -629,11 +629,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -652,11 +652,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -675,11 +675,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -698,11 +698,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -721,11 +721,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -744,11 +744,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -767,11 +767,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -790,11 +790,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -813,11 +813,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -836,11 +836,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -859,11 +859,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -882,11 +882,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -905,11 +905,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -928,11 +928,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -951,11 +951,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -974,11 +974,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -997,11 +997,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -1020,11 +1020,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -1043,11 +1043,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -1066,11 +1066,11 @@ void sqmdIOWriteStatistics(uint32_t pnx_entry, uintptr_t arg2, uintptr_t in_ebp,
             in_ebp = l_24.f_0;
             in_ebx = l_20.f_0;
             loc_1c = l_1c.f_0;
-            loc_18 = l_18;
-            loc_14 = l_14;
-            loc_10 = l_10;
-            loc_c = l_c;
-            loc_8 = l_8;
+            loc_18 = l_18.f_0;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
+            loc_c = l_c.f_0;
+            loc_8 = l_8.f_0;
             loc_4 = l_4.f_0;
             *out_ebp = l_24.f_0;
             *out_ebx = l_20.f_0;
@@ -1138,20 +1138,20 @@ E_1028c25b:;
         eax = (uintptr_t)t9;
         ecx = (uintptr_t)t9->f_34;
     E_1028c26c:;
-        t11 = loc_1c + (uint32_t)((struct o_1028c210_v304 *)ecx)->f_14;
+        t11 = loc_1c + ((struct o_1028c210_v304 *)ecx)->f_14;
         edx = t11;
         loc_1c = t11;
     }
 E_1028c279:;
-    if (((struct o_10002780_0 *)eax)->f_0 == 0xa0002u)
+    if (*((uintptr_t *)eax) == 0xa0002u)
     {
-        ecx = (uint32_t)((struct o_10002780_0 *)eax)->f_0 - 0xa0002u;
+        ecx = (uint32_t)(*((uintptr_t *)eax)) - 0xa0002u;
     E_1028c28d:;
         arg_0x4 = (uint32_t)arg_0x4 + 1u;
     }
     else
     {
-        ecx = (uint32_t)((struct o_10002780_0 *)eax)->f_0 - 0xa0002u;
+        ecx = (uint32_t)(*((uintptr_t *)eax)) - 0xa0002u;
     E_1028c283:;
         if (ecx != 7u)
         {

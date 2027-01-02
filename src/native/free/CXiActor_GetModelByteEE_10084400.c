@@ -12,7 +12,7 @@ uintptr_t CXiActor_GetModelByteEE(struct o_10084400_0 *self)
     eax = self->f_70;
     return (uint32_t)((int8_t)eax->f_ee);
 L_1008440f:;
-    return g_1047d610;
+    return *(&g_1047d600.a_4[3]);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

@@ -10,7 +10,7 @@ uintptr_t FaqWndTextBox_logic_small_a(struct o_10217400_0 *self, struct o_102174
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = (FaqWndTextBox_logic_small((struct x_menu_lnowin *)self, (struct x_menu_lnowin *)arg1, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t1 = (FaqWndTextBox_logic_small((struct o_10003640_1 *)self, (struct o_10003640_1 *)arg1, &pnx_callee_eax, out_edx), pnx_callee_eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     self->f_e = (uint8_t)arg1->f_e;

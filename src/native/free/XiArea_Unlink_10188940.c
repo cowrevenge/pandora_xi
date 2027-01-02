@@ -4,7 +4,7 @@
 #include "ZoneMap_FindPrevious_10188970.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-void XiArea_Unlink(struct o_10188940_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiArea_Unlink(struct o_1001b140_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_esi = 0u;
@@ -15,7 +15,7 @@ void XiArea_Unlink(struct o_10188940_0 *param_1, uintptr_t *out_eax, uintptr_t *
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_100720b0_v34 *t3;
+    struct o_1002c7e0_v5 *t3;
     uintptr_t t4;
     if (g_1065cb04 == 0)
     {
@@ -36,12 +36,12 @@ void XiArea_Unlink(struct o_10188940_0 *param_1, uintptr_t *out_eax, uintptr_t *
         if (eax != (uintptr_t)param_1)
         {
             *out_eax = eax;
-            t3 = ((struct o_100720b0_v34 *)ZoneMap_FindPrevious((void *)param_1, out_edx));
+            t3 = ((struct o_1002c7e0_v5 *)ZoneMap_FindPrevious((void *)param_1, out_edx));
             eax = (uintptr_t)t3;
-            if (((struct o_100720b0_v34 *)eax) != 0)
+            if (((struct o_1002c7e0_v5 *)eax) != 0)
             {
-                t4 = param_1->a_0[1];
-                ((struct o_100720b0_v34 *)eax)->f_4 = t4;
+                t4 = param_1->f_4;
+                ((struct o_1002c7e0_v5 *)eax)->f_4 = t4;
             }
         }
     }
@@ -53,4 +53,4 @@ void XiArea_Unlink(struct o_10188940_0 *param_1, uintptr_t *out_eax, uintptr_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiArea_Unlink(a0, a1, a2, a3) XiArea_Unlink((struct o_10188940_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define XiArea_Unlink(a0, a1, a2, a3) XiArea_Unlink((struct o_1001b140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

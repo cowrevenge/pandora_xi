@@ -19,7 +19,7 @@ void menu_keytops3_fn_10130360(struct o_10130360_0 *param_1, uintptr_t *out_eax,
         ecx = 8u;
         while (ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = eax;
+            *((uintptr_t *)edi) = eax;
             edi = (uint32_t)edi + (0u ? (-4) : 4u);
             ecx--;
         }

@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006c050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006c050 */
+#define XI_TYPED
 #include "Rand_copy_block_small_1006c050.h"
 
-void Rand_copy_block_small(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void Rand_copy_block_small(struct o_10065bd0_v150 **param_1, struct o_10001520_v178 *param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_edx = param_3;
-*out_eax = param_1;
-*out_ecx = (*out_edx);
-*out_ebx = (*out_ecx);
-*out_eax = (uint32_t)(param_1);
-*out_edx = (uint32_t)(param_3);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uint32_t puVar2;
-    puVar2 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
-      for (uVar1 = param_3 >> 2; uVar1 != 0; uVar1 = uVar1 - 1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-        param_2 = param_2 + 4u * (uint32_t)(1);
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      for (uVar1 = param_3 & 3; uVar1 != 0; uVar1 = uVar1 - 1) {
-        xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_2) + (0))));
-        param_2 = (uint32_t)((int)param_2 + 1);
-        puVar2 = (uint32_t)((int)puVar2 + 1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) + param_3));
-      return;
-/* COW_LIFTED END */
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    struct o_10065bd0_v150 *t1;
+    struct o_10001520_v178 *t2;
+    t1 = *param_1;
+    esi = (uintptr_t)param_2;
+    edi = (uintptr_t)t1;
+    ecx = param_3 >> 2u;
+    while (ecx)
+    {
+        ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
+    ecx = param_3 & 3u;
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    t2 = (struct o_10001520_v178 *)(((unsigned char *)(*param_1) + ((int32_t)param_3)));
+    *param_1 = (struct o_10065bd0_v150 *)t2;
+    *out_edx = param_3;
+    {
+        *out_eax = (uintptr_t)param_1;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Rand_copy_block_small(a0, a1, a2, a3, a4, a5, a6) Rand_copy_block_small((struct o_10065bd0_v150 **)(uintptr_t)(a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

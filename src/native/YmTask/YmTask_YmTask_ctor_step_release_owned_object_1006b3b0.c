@@ -3,22 +3,11 @@
 #include "YmTask_YmTask_ctor_step_release_owned_object_1006b3b0.h"
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "YmElem_release_owned_object_1006c270.h"
+#include "YmTask_ctor_step_release_owned_object_inner_step_10075490.h"
 #include "YmTask_ctor_step_release_owned_object_inner_step_a_1006b0e0.h"
 #include "YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0_10044490.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: YmTask_ctor_step_release_owned_object_inner_step */
-#ifdef XI_JUDGE32
-#include "YmTask_ctor_step_release_owned_object_inner_step_10075490.h"
-#ifdef XI_STACK
-#define YmTask_ctor_step_release_owned_object_inner_step(sp, a0, a2, a3) (YmTask_ctor_step_release_owned_object_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-#define YmTask_ctor_step_release_owned_object_inner_step(sp, a0, a2, a3) (YmTask_ctor_step_release_owned_object_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#endif
-#else
-extern void YmTask_ctor_step_release_owned_object_inner_step(uintptr_t, uintptr_t *, uintptr_t *);
-#define YmTask_ctor_step_release_owned_object_inner_step(sp, ...) (YmTask_ctor_step_release_owned_object_inner_step)(__VA_ARGS__)
-#endif
 void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -56,32 +45,32 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
     uintptr_t t7;
     uint32_t t8;
     struct o_100013c0_v172 *t9;
-    if (g_1047c008 == 0)
+    if (g_1047c008 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        esi = (uintptr_t)g_1047c008;
+        esi = g_1047c008;
         *out_eax = in_eax;
-        t1 = (YmElem_release_owned_object(((struct o_1006b3b0_v3 *)esi), (*out_eax), (uintptr_t)((struct o_1006b3b0_v3 *)esi), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+        t1 = (YmElem_release_owned_object((struct o_1006c270_0 *)esi, (*out_eax), esi, &pnx_callee_eax, out_ecx), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (uint32_t)(*out_edx);
         *out_edx = t3;
-        t4 = (XI_AT(-16) operator_delete((uintptr_t)((struct o_1006b3b0_v3 *)esi), &pnx_callee_eax, out_ecx));
+        t4 = (XI_AT(-16) operator_delete(esi, &pnx_callee_eax, out_ecx));
         t5 = (uint32_t)(*out_edx);
-        g_1047c008 = 0;
+        g_1047c008 = 0u;
         eax = t4;
         edx = t5;
     }
     if (g_1047bc94 != 0)
     {
         ecx = (uintptr_t)g_1047bc94;
-        *out_eax = (uintptr_t)((struct o_100480d0_v2 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_100555d0_v17 *)ecx)->f_0;
         *out_edx = (uint32_t)edx;
-        t6 = ((struct o_100480d0_v2 *)ecx)->f_0;
-        t7 = XI_CALL_AT(-8, (uintptr_t)t6->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100480d0_v2 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t6 = ((struct o_100555d0_v17 *)ecx)->f_0;
+        t7 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t6 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100555d0_v17 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t8 = (uint32_t)(*out_edx);
         g_1047bc94 = 0;
         eax = t7;
@@ -93,7 +82,7 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
         *out_eax = eax;
         *out_edx = (uintptr_t)(*((struct o_100013c0_v172 **)ecx));
         t9 = *((struct o_100013c0_v172 **)ecx);
-        t10 = XI_CALL_AT(-8, (uintptr_t)t9->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v172 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t10 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t9 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100013c0_v172 **)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t11 = (*out_edx);
         g_1047c000 = 0;
         eax = t10;
@@ -105,7 +94,7 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
         *out_eax = (uintptr_t)((struct o_1006b3b0_v31 *)ecx)->f_0;
         *out_edx = edx;
         t12 = ((struct o_1006b3b0_v31 *)ecx)->f_0;
-        t13 = XI_CALL_AT(-8, (uintptr_t)t12->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1006b3b0_v31 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t13 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t12 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1006b3b0_v31 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t14 = (*out_edx);
         g_1047c004 = 0;
         eax = t13;
@@ -119,9 +108,9 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
     {
         ecx = (uintptr_t)g_1047bff4;
         *out_eax = eax;
-        *out_edx = (uintptr_t)((struct o_1006b2b0_v137 *)ecx)->f_0;
-        t15 = ((struct o_1006b2b0_v137 *)ecx)->f_0;
-        t16 = XI_CALL_AT(-8, (uintptr_t)t15->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1006b2b0_v137 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_1006b3b0_v40 *)ecx)->f_0;
+        t15 = ((struct o_1006b3b0_v40 *)ecx)->f_0;
+        t16 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t15 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1006b3b0_v40 *)ecx), (uintptr_t)0u, 1u, (uintptr_t)1u);
         t17 = (uint32_t)(*out_ecx);
         t18 = (*out_edx);
         g_1047bff4 = 0;
@@ -159,10 +148,10 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
     else
     {
         ecx = g_1047bfa8;
-        *out_eax = (uintptr_t)((struct o_10040220_v657 *)ecx)->f_0;
+        *out_eax = (uintptr_t)((struct o_1003d220_v238 *)ecx)->f_0;
         *out_edx = edx;
-        t26 = ((struct o_10040220_v657 *)ecx)->f_0;
-        t27 = XI_CALL_AT(-8, (uintptr_t)t26->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
+        t26 = ((struct o_1003d220_v238 *)ecx)->f_0;
+        t27 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t26 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)1u);
         t28 = (uint32_t)(*out_ecx);
         t29 = (*out_edx);
         g_1047bfa8 = 0u;
@@ -173,12 +162,10 @@ void YmTask_YmTask_ctor_step_release_owned_object(uintptr_t in_eax, uint32_t in_
     *out_edx = edx;
     {
         *out_ecx = ecx;
-        YmTask_ctor_step_release_owned_object_inner_step(0, edx, out_ecx, out_edx);
+        (XI_AT(0) YmTask_ctor_step_release_owned_object_inner_step(edx, out_ecx, out_edx));
     }
     return;
 }
-
-#undef YmTask_ctor_step_release_owned_object_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YmTask_YmTask_ctor_step_release_owned_object(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmTask_YmTask_ctor_step_release_owned_object((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -3,47 +3,41 @@
 #include "YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_101c6ce0.h"
 #include "TextInputFiles_FileMngSubmitPathKind1_101c4790.h"
 #include "YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step_101c6cc0.h"
-
-/* not converted yet: YkWndMapMain_fn_101c8c50 */
-#ifdef XI_JUDGE32
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
-#define YkWndMapMain_fn_101c8c50(a0, a1, a2, a3) (YkWndMapMain_fn_101c8c50)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void YkWndMapMain_fn_101c8c50(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 uint32_t YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1(uint32_t pnx_entry, struct o_101c6ce0_1 *self, uintptr_t arg1, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_101c6ce0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_28;
-    struct o_10010020_4 l_24;
+    struct o_10005a40_v6732 l_28;
+    struct o_10005a40_v6732 l_24;
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
-    uintptr_t l_8;
+    struct o_10005a40_v6146 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
@@ -149,11 +143,8 @@ uint32_t YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1(uint32_t pnx_entry, st
     *out_eax = (uintptr_t)(&l_c);
     *out_edx = t1;
     {
-        l_1c.f_0 = 0u;
-        l_18.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-44) TextInputFiles_FileMngSubmitPathKind1((*out_eax), arg1, (uintptr_t)(&l_c), 0xcu, out_ecx, out_edx));
-        t2 = 0u;
+        t2 = (XI_AT(-44) TextInputFiles_FileMngSubmitPathKind1((*out_eax), arg1, (uintptr_t)(&l_c), 0xcu, out_ecx, out_edx, 0u, 0u));
     }
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
@@ -177,9 +168,9 @@ E_101c6d22:;
     return 5u;
 L_101c6d2f:;
 E_101c6d2f:;
-    if ((uint32_t)l_8 < 0x64u)
+    if ((uint32_t)l_8.f_0 < 0x64u)
     {
-        eax = l_8;
+        eax = l_8.f_0;
         goto L_101c6d45;
     }
 E_101c6d38:;
@@ -197,16 +188,13 @@ E_101c6d4c:;
     l_18.f_0 = 0u;
     l_1c.f_0 = 0xcu;
     l_20.f_0 = (uint32_t)((uint32_t)eax * 8u);
-    l_24.f_0 = (uintptr_t)(&self->f_8);
+    l_24.f_0 = (uintptr_t)(&self->a_8[0]);
     l_28.f_0 = arg1;
     *out_eax = eax;
-    *out_edx = (uintptr_t)(&self->f_8);
+    *out_edx = (uintptr_t)(&self->a_8[0]);
     {
-        l_1c.f_0 = 0xcu;
-        l_18.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-44) TextInputFiles_FileMngSubmitPathKind1((*out_eax), arg1, (uintptr_t)(&self->f_8), (uint32_t)eax * 8u, out_ecx, out_edx));
-        t4 = 0u;
+        t4 = (XI_AT(-44) TextInputFiles_FileMngSubmitPathKind1((*out_eax), arg1, (uintptr_t)(&self->a_8[0]), (uint32_t)eax * 8u, out_ecx, out_edx, 0xcu, 0u));
     }
     t5 = (*out_edx);
     if (((int32_t)t4) >= 0)
@@ -225,11 +213,11 @@ L_101c6d80:;
 E_101c6d80:;
     t6 = (uint32_t)self->f_4 << 3u;
     l_18.f_0 = t6;
-    l_1c.f_0 = (uintptr_t)(&self->f_8);
+    l_1c.f_0 = (uintptr_t)(&self->a_8[0]);
     *out_edx = edx;
     {
         pnx_callee_eax = t6;
-        t7 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&self->f_8), t6, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+        t7 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&self->a_8[0]), t6, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
     }
     t8 = (*out_edx);
     if (l_4.f_0 == t7)
@@ -250,7 +238,6 @@ E_101c6daf:;
     return 0u;
 }
 
-#undef YkWndMapMain_fn_101c8c50
 #undef l_10
 #undef l_14
 #undef l_18

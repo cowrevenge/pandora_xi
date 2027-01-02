@@ -5,7 +5,7 @@
 #include "KzResfList_ctor_1001b710.h"
 #include "Mem_AllocDefault_1002c890.h"
 
-void CXiSkeletonActor_AddListEntry(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_edx)
+void CXiSkeletonActor_AddListEntry(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t reg_ecx = param_1;
@@ -53,11 +53,11 @@ L_100d442f:;
     }
 L_100d4436:;
     esi->f_10 = param_3;
-    esi->f_14 = (struct o_n17806 **)param_4;
-    esi->f_1c = (struct o_1001a8c0_v2 *)param_2;
+    esi->f_14 = param_4;
+    esi->f_1c = (struct o_1001b7d0_v2 *)param_2;
     esi->f_c = param_5;
     *out_edx = param_2;
-    KzNode_GetTail_wrapper((struct o_1002c7e0_0 *)esi, (uint32_t)param_1 + 0x7e4u, out_edx);
+    KzNode_GetTail_wrapper((struct o_10019240_0 *)esi, (uint32_t)param_1 + 0x7e4u, out_edx);
     t5 = (*out_edx);
     edx = t5;
     reg_esi = in_esi;
@@ -70,4 +70,4 @@ L_100d4436:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_AddListEntry(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CXiSkeletonActor_AddListEntry((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CXiSkeletonActor_AddListEntry(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CXiSkeletonActor_AddListEntry((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -7,13 +7,13 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -28,7 +28,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -58,7 +58,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 2:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -70,7 +70,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 3:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -82,7 +82,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -94,7 +94,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -106,7 +106,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -118,7 +118,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -130,7 +130,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = machine_edi;
@@ -142,7 +142,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             self = machine_esi;
             in_edi = l_c.f_0;
@@ -155,7 +155,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -168,7 +168,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 11:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -180,7 +180,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 12:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_edi = machine_edi;
             in_esi = l_8.f_0;
@@ -191,7 +191,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_ebx = machine_ebx;
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -199,7 +199,7 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
         case 14:
             eax = (*out_eax);
             ecx = (*out_ecx);
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_ebx = machine_ebx;
             in_esi = machine_esi;
             in_edi = machine_edi;
@@ -215,11 +215,11 @@ uintptr_t CYyIcon_Draw(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintpt
     {
         ebx = ((uint32_t)in_ebx & 0xffffff00u) | ((uint8_t)arg_0x10);
     E_1002699c:;
-        t1 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t1)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
+        t1 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t1)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t1)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)1u);
     E_100269b1:;
-        t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-        XI_CALL_AT(-8, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t2)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0xabu, (uintptr_t)1u);
+        t2 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+        XI_CALL_AT(-8, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t2)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t2)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)0xabu, (uintptr_t)1u);
     }
 E_100269ca:;
     if (((struct o_10026990_1 *)self)->f_8 == 0)
@@ -230,18 +230,18 @@ E_100269ca:;
     {
         eax = ((struct o_10026990_1 *)self)->f_8;
     E_100269d5:;
-        if (((struct o_10026990_v89 *)eax)->f_40 != 0)
+        if (((struct o_10026990_v89 *)eax)->f_40 != 0u)
         {
             goto L_100269e7;
         }
     E_100269dc:;
-        if (((struct o_10026990_v90 *)eax)->f_44 == 0)
+        if (((struct o_10026990_v90 *)eax)->f_44 == 0u)
         {
             goto L_10026aa8;
         }
     L_100269e7:;
     E_100269e7:;
-        if (((struct o_10026990_v89 *)eax)->f_40 != 0)
+        if (((struct o_10026990_v89 *)eax)->f_40 != 0u)
         {
             ecx = ((struct o_10026990_v89 *)eax)->f_40;
         }
@@ -251,16 +251,16 @@ E_100269ca:;
             ecx = ((struct o_10026990_v90 *)eax)->f_44;
         }
     E_100269f1:;
-        t3 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
-        XI_CALL_AT(-12, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t3)))->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)ecx);
+        t3 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
+        XI_CALL_AT(-12, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t3)->f_0)->f_f4, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)t3, (uintptr_t)0u, (uintptr_t)ecx);
     E_10026a07:;
         t4 = arg_0xc;
         ((struct o_10026990_1 *)self)->f_1c = t4;
         ((struct o_10026990_1 *)self)->f_38 = t4;
         ((struct o_10026990_1 *)self)->f_54 = t4;
         ((struct o_10026990_1 *)self)->f_70 = t4;
-        t5 = ((struct o_n17813 *)((struct o_10026990_1 *)self)->f_8)->f_24;
-        t6 = ((struct o_n17813 *)((struct o_10026990_1 *)self)->f_8)->f_26;
+        t5 = ((struct o_n21845 *)((struct o_10026990_1 *)self)->f_8)->f_24;
+        t6 = ((struct o_n21845 *)((struct o_10026990_1 *)self)->f_8)->f_26;
         arg_0x10 = t5;
         t7 = (uint32_t)arg_0x10;
         arg_0x10 = t6;
@@ -280,11 +280,11 @@ E_100269ca:;
         d13 = xi_fr(pnx_fcw, ((double)((int32_t)t10)) + ((double)xi_as_f32((uint32_t)arg_0x10)));
         ((struct o_10026990_1 *)self)->f_48 = (float)((float)d13);
         ((struct o_10026990_1 *)self)->f_64 = (float)((float)d13);
-        t14 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        t14 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
         *out_eax = t14;
         *out_edx = g_1045666c;
         t15 = g_1045666c;
-        t16 = XI_CALL_AT(-12, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t14)))->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t14)), (uintptr_t)0u, 2u, (uintptr_t)t14, (uintptr_t)0x144u);
+        t16 = XI_CALL_AT(-12, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t14)->f_0)->f_130, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t14)->f_0, (uintptr_t)0u, 2u, (uintptr_t)t14, (uintptr_t)0x144u);
         t17 = (*out_edx);
         eax = t16;
         edx = t17;
@@ -300,9 +300,9 @@ E_10026aa8:;
     if (((uint8_t)ebx) != 0u)
     {
     E_10026aae:;
-        t19 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        t19 = ((struct o_10002040_t3 *)g_1045666c)->f_c;
         *out_eax = t19;
-        t20 = XI_CALL_AT(0, (uintptr_t)((struct o_100108b0_v485 *)(*((uintptr_t *)t19)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t19)), (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)0x1bu, (uintptr_t)0u);
+        t20 = XI_CALL_AT(0, (uintptr_t)((struct o_10003b60_v170 *)((struct o_10003890_t3 *)t19)->f_0)->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10003890_t3 *)t19)->f_0, (uintptr_t)0u, 3u, (uintptr_t)t19, (uintptr_t)0x1bu, (uintptr_t)0u);
         eax = t20;
     }
 E_10026ac4:;

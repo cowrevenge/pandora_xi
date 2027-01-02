@@ -5,23 +5,12 @@
 #include "CTkMenuMng_fn_10161670_10161670.h"
 #include "CTkPersonaMain_menu_bluehelp_101ec220.h"
 #include "JobPointCategoryMenuSubA_OnCreate_shared_step_1014b630.h"
+#include "menu_fp_info_OnCreate_step_SetItem_1014b950.h"
 #include "player_can_use_item_gate_10097d50.h"
 #include "player_in_mog_house_or_nomad_101cc070.h"
 #include "send_0x0C2_100e5110.h"
 
-/* not converted yet: menu_fp_info_OnCreate_step_SetItem */
-#ifdef XI_JUDGE32
-#include "menu_fp_info_OnCreate_step_SetItem_1014b950.h"
-#ifdef XI_STACK
-#define menu_fp_info_OnCreate_step_SetItem(sp, a0, a1, a2, a3, a5, a6, a7, a8) (menu_fp_info_OnCreate_step_SetItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#else
-#define menu_fp_info_OnCreate_step_SetItem(sp, a0, a1, a2, a3, a5, a6, a7, a8) (menu_fp_info_OnCreate_step_SetItem)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
-#endif
-#else
-extern void menu_fp_info_OnCreate_step_SetItem(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define menu_fp_info_OnCreate_step_SetItem(sp, ...) (menu_fp_info_OnCreate_step_SetItem)(__VA_ARGS__)
-#endif
-void menu_fp_info_OnCreate(struct o_1014b750_0 *param_1, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void menu_fp_info_OnCreate(struct o_1014b750_0 *param_1, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -38,10 +27,10 @@ void menu_fp_info_OnCreate(struct o_1014b750_0 *param_1, uintptr_t in_ebx, uint3
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    uintptr_t t10;
+    uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uintptr_t t13;
+    uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -95,16 +84,16 @@ void menu_fp_info_OnCreate(struct o_1014b750_0 *param_1, uintptr_t in_ebx, uint3
         *out_edx = edx;
         t8 = g_10578448;
         t9 = ((XI_AT(-8) CTkMenuMng_fn_10161670((struct o_10161670_0 *)t8, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-        t10 = (*out_ecx);
+        t10 = (uint32_t)(*out_ecx);
         t11 = (*out_edx);
         eax = t9;
         ecx = t10;
         edx = t11;
         *out_eax = eax;
-        *out_ecx = ecx;
+        *out_ecx = (uint32_t)ecx;
         *out_edx = edx;
         t12 = player_in_mog_house_or_nomad(0u, (*out_edx), out_edx);
-        t13 = (*out_ecx);
+        t13 = (uint32_t)(*out_ecx);
         t14 = (*out_edx);
         eax = t12;
         ecx = t13;
@@ -127,7 +116,7 @@ void menu_fp_info_OnCreate(struct o_1014b750_0 *param_1, uintptr_t in_ebx, uint3
     L_1014b7af:;
         param_1->f_56 = (uint8_t)0u;
         *out_eax = eax;
-        t17 = (menu_fp_info_OnCreate_step_SetItem(-8, (uintptr_t)param_1, reg_edi, edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t17 = ((XI_AT(-8) menu_fp_info_OnCreate_step_SetItem((struct o_1014b950_0 *)param_1, reg_edi, edx, reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t18 = (*out_edx);
         eax = t17;
         edx = t18;
@@ -153,7 +142,5 @@ L_1014b7ab:;
     return;
 }
 
-#undef menu_fp_info_OnCreate_step_SetItem
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_fp_info_OnCreate(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) menu_fp_info_OnCreate((struct o_1014b750_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define menu_fp_info_OnCreate(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) menu_fp_info_OnCreate((struct o_1014b750_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -23,13 +23,13 @@ void CTkDelivery_PhaseConfirmation(struct o_1012f410_0 *self, uintptr_t *out_eax
         goto L_1012f4e0;
     }
     self->f_1c0 = 0x12cu;
-    self->f_1b4 = (uint16_t)4u;
+    self->a_0[2].f_8c_2 = (uint16_t)4u;
     return;
 L_1012f4e0:;
-    self->f_1b4 = (uint16_t)0x1au;
+    self->a_0[2].f_8c_2 = (uint16_t)0x1au;
     return;
 L_1012f4eb:;
-    self->f_1b4 = (uint16_t)5u;
+    self->a_0[2].f_8c_2 = (uint16_t)5u;
     return;
 }
 

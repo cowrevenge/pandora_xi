@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "KaMenuAbilitySelSubA_do_OnKeyDown_shared_step_10225c50.h"
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_10225650.h"
-
-/* not converted yet: KaMenuAbilitySelSubA_do_chat_parse_command_line */
-#ifdef XI_JUDGE32
 #include "KaMenuAbilitySelSubA_do_chat_parse_command_line_10225b90.h"
-#ifdef XI_STACK
-#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(KaMenuAbilitySelSubA_do_chat_parse_command_line)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(KaMenuAbilitySelSubA_do_chat_parse_command_line)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t KaMenuAbilitySelSubA_do_chat_parse_command_line(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KaMenuAbilitySelSubA_do_chat_parse_command_line(sp, ...) (KaMenuAbilitySelSubA_do_chat_parse_command_line)(__VA_ARGS__)
-#endif
+
 uint32_t KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uintptr_t in_cf, uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -59,7 +48,7 @@ uint32_t KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uintptr_t in_cf, uintptr_
         *out_edx = edx;
         {
             *out_ecx = (uint32_t)ecx;
-            t4 = ((uint32_t)KaMenuAbilitySelSubA_do_chat_parse_command_line(-8, 0x0u, eax, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t4 = (uint32_t)(XI_AT(-8) KaMenuAbilitySelSubA_do_chat_parse_command_line(0u, eax, 0u, in_cf, in_df, reg_eax, reg_ebp, reg_edi, reg_esi, in_of, in_pf, in_sf, in_zf, reg_edi, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t5 = (uint32_t)(*out_edx);
         edx = t5;
@@ -69,8 +58,6 @@ uint32_t KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uintptr_t in_cf, uintptr_
     *out_edx = edx;
     return eax;
 }
-
-#undef KaMenuAbilitySelSubA_do_chat_parse_command_line
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) KaMenuAbilitySelSubA_do_OnKeyDown_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

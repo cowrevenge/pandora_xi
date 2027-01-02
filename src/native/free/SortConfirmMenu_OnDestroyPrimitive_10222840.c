@@ -1,50 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222840.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10222840 */
+#define XI_TYPED
 #include "SortConfirmMenu_OnDestroyPrimitive_10222840.h"
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-uint32_t SortConfirmMenu_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t SortConfirmMenu_OnDestroyPrimitive(struct o_10222840_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-
-    if ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0u)
+    uintptr_t t3;
+    if (g_1057847c == 0)
     {
         edx = in_edx;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
-        if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u)) == 0u)
+        ecx = g_1057847c;
+        if (self->a_0[0].f_20_4 == 0)
         {
             edx = in_edx;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
+            eax = self->a_0[0].f_20_4;
             *out_edx = in_edx;
-            TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, (*out_eax), (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+            (XI_AT(-16) TargetMenu_SetText((struct o_10150cd0_0 *)ecx, 0u, 2u, (*out_eax), (*out_edx), reg_esi, out_edx));
             t1 = (*out_edx);
             edx = t1;
         }
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu)) == 0u)
+    if (self->a_0[0].f_1c_4 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
+        eax = self->a_0[0].f_1c_4;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1cu));
+        eax = self->a_0[0].f_1c_4;
         *out_eax = eax;
         *out_edx = edx;
-        { reg_ecx = (XI_GLOBAL(uint32_t, 0x105781f8u)); t2 = CTkHelp_SetHelpString((*out_eax), (pnx_sp0_src - 0xcu), 0u, 1u, &reg_ecx, out_edx); }
+        {
+            reg_ecx = g_105781f8;
+            t2 = (uint32_t)(XI_AT(-12) CTkHelp_SetHelpString((*out_eax), 0u, 1u, &reg_ecx, out_edx));
+        }
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -52,3 +55,6 @@ uint32_t SortConfirmMenu_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SortConfirmMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) SortConfirmMenu_OnDestroyPrimitive((struct o_10222840_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

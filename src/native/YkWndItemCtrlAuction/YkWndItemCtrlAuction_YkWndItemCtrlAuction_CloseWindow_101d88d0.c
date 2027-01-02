@@ -1,60 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d88d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d88d0 */
+#define XI_TYPED
 #include "YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow_101d88d0.h"
 #include "CTkItemInfo_fn_1013bf40_1013bf40.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
 
-uint32_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow(struct YkWndItemCtrlAuction *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow(struct o_101d88d0_0 *self, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = in_ebp;
-    uint32_t reg_ebx = in_ebx;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
-    uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = in_ebp;
+    uintptr_t reg_ebx = in_ebx;
+    uintptr_t reg_ecx = (uintptr_t)self;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578204u)) + 8u));
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
     *out_edx = in_edx;
-    t2 = (XI_GLOBAL(uint32_t, 0x10578204u));
-    t3 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t1, 1u, t1, (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_edx);
+    t2 = g_10578204;
+    t3 = (XI_AT(-20) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t1, 1u, t1, (*out_edx), &pnx_callee_eax, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkItemInfo_fn_1013bf40(t2, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    t5 = (CTkItemInfo_fn_1013bf40((struct o_1013bf40_0 *)t2, &pnx_callee_eax, &reg_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037eea0u, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t7 = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1037eea0), reg_esi, out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037ee8cu, reg_esi, (pnx_sp0_src - 0x10u), out_edx);
+    t9 = (XI_AT(-16) CTkMenuMng_destroy_menu_by_name((struct o_1015e910_0 *)(&g_10621838), (uintptr_t)(&g_1037ee8c), reg_esi, out_edx));
     t10 = (*out_edx);
-    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x89au)) < 0)
+    if (((int16_t)self->f_89a) < 0)
     {
-        eax = (t9 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x89au));
+        eax = ((uint32_t)t9 & 0xffff0000u) | self->f_89a;
         edx = t10;
     }
     else
     {
-        eax = (t9 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x89au));
+        eax = ((uint32_t)t9 & 0xffff0000u) | self->f_89a;
         edx = t10;
         *out_edx = edx;
-        { pnx_callee_eax = eax; t11 = (YkWndAuctionItem_Open(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))), (uint32_t)(int16_t)eax, 1u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, reg_esi, (pnx_sp0_src - 0xcu), &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax); }
+        {
+            pnx_callee_eax = eax;
+            t11 = ((XI_AT(-12) YkWndAuctionItem_Open(0u, (struct o_101d8140_1 *)g_10663428, (uint32_t)((int16_t)eax), 1u, in_df, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, (struct o_101d8140_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        }
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -62,3 +65,6 @@ uint32_t YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow(struct YkWndItemC
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a7) YkWndItemCtrlAuction_YkWndItemCtrlAuction_CloseWindow((struct o_101d88d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))))

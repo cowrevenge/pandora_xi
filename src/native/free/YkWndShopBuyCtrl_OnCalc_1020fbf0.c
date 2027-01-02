@@ -10,25 +10,25 @@ uintptr_t YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, struct o_1020fbf0_1 *self,
     XI_ENTER
 #ifdef XI_STACK
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (8)))
 #else
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
-    uintptr_t l_4;
-    struct o_10004eb0_0 a_8;
-    a_8.f_0 = arg_0x8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
+    struct o_10005a40_v6146 l_4;
+    struct x_XiDateTime arg_at_8;
+    arg_at_8.tick_count = arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebx = 0u;
@@ -54,24 +54,24 @@ uintptr_t YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, struct o_1020fbf0_1 *self,
             self = ((struct o_1020fbf0_1 *)(*out_ecx));
             in_edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1020fbfa;
         case 2:
             eax = (*out_eax);
             self = ((struct o_1020fbf0_1 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1020fc01;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((struct o_1020fbf0_1 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_1020fc13;
         case 4:
             eax = (*out_eax);
@@ -114,12 +114,12 @@ uintptr_t YkWndShopBuyCtrl_OnCalc(uint32_t pnx_entry, struct o_1020fbf0_1 *self,
             ecx = (uintptr_t)((struct o_1020fbf0_1 *)(*out_ecx));
             edx = (*out_edx);
             esi = (uintptr_t)machine_esi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_1020fc70;
         default:
             break;
     }
-    l_4 = in_esi;
+    l_4.f_0 = in_esi;
     if (g_10578204 == 0)
     {
         eax = g_10578204;
@@ -148,47 +148,47 @@ E_1020fc01:;
 E_1020fc13:;
     t1 = ((struct o_1020f960_v439 *)esi)->a_48[(int32_t)((uint32_t)edx)].f_0;
     l_8.f_0 = t1;
-    l_c.f_0 = (uintptr_t)(&a_8);
+    l_c.f_0 = (uintptr_t)(&arg_at_8);
     *out_eax = ((uint32_t)edx * 8u) - (uint32_t)edx;
-    *out_edx = (uintptr_t)(&a_8);
-    t2 = gcShopItemList((struct o_10004ed0_0 *)(&a_8), t1, (*out_eax));
+    *out_edx = (uintptr_t)(&arg_at_8);
+    t2 = gcShopItemList((struct o_10004ed0_0 *)(&arg_at_8), t1, (*out_eax));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_1020fc2e:;
     if (((uint8_t)eax) == 0u)
     {
-        loc_4 = l_4;
+        loc_4 = l_4.f_0;
         goto L_1020fc70;
     }
 E_1020fc35:;
-    if (((struct o_100ae3f0_v552 *)g_10578204)->f_8 == 0)
+    if (((struct o_100b9d90_v220 *)g_10578204)->f_8 == 0)
     {
         eax = arg_0x8 + 0xcu;
         ecx = g_10578204;
-        edx = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+        edx = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
         goto L_1020fc55;
     }
     eax = arg_0x8 + 0xcu;
     ecx = g_10578204;
-    edx = ((struct o_100ae3f0_v552 *)g_10578204)->f_8;
+    edx = ((struct o_100b9d90_v220 *)g_10578204)->f_8;
 E_1020fc49:;
     l_8.f_0 = 0u;
-    l_c.f_0 = (uintptr_t)((struct o_100c2d00_1 *)eax);
+    l_c.f_0 = (uintptr_t)((struct o_10005a40_v6162 *)eax);
     *out_edx = edx;
-    t4 = CTkItemInfo_CTkItemInfo_show_for_item((uintptr_t)((struct o_10142830_v70 *)ecx), (struct o_1013e2f0_1 *)((struct o_100c2d00_1 *)eax), 0u, (uintptr_t)((struct o_100c2d00_1 *)eax), (*out_edx), out_ecx, out_edx);
+    t4 = CTkItemInfo_CTkItemInfo_show_for_item(ecx, (struct o_1013e2f0_1 *)((struct o_10005a40_v6162 *)eax), 0u, (uintptr_t)((struct o_10005a40_v6162 *)eax), (*out_edx), out_ecx, out_edx);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
 E_1020fc51:;
-    *out_esi = l_4;
+    *out_esi = l_4.f_0;
     *out_edx = edx;
     return eax;
 L_1020fc55:;
 E_1020fc55:;
     if (eax == 0)
     {
-        loc_4 = l_4;
+        loc_4 = l_4.f_0;
     }
     else
     {
@@ -203,11 +203,11 @@ E_1020fc55:;
         l_1c.f_0 = t7;
         l_20.f_0 = 1u;
         *out_edx = t6;
-        t8 = ((XI_AT(-36) CTkItemInfo_OpenInfo((struct o_1013e410_0 *)((struct o_1020fbf0_v82 *)ecx), 0u, 0u, 0u, 0u, 1u, t7, t6, reg_ebx, reg_edi, (*out_esi), 0u, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+        t8 = ((XI_AT(-36) CTkItemInfo_OpenInfo((struct o_1013e3b0_0 *)((struct o_1020fbf0_v82 *)ecx), 0u, 0u, 0u, 0u, 1u, t7, t6, reg_ebx, reg_edi, (*out_esi), 0u, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
-        loc_4 = l_4;
+        loc_4 = l_4.f_0;
     }
 L_1020fc70:;
 E_1020fc70:;
@@ -216,7 +216,7 @@ E_1020fc70:;
     return eax;
 }
 
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18

@@ -1,59 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10034330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10034330 */
+#define XI_TYPED
 #include "skeleton_pose_bind_10034330.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-uint32_t skeleton_pose_bind(unsigned char *self, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t skeleton_pose_bind(struct o_10034330_0 *self, uintptr_t in_ebx, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t t1;
+    struct o_10034330_v6 *t2;
+    uintptr_t t3;
+    struct o_10034330_v9 *t4;
     uint32_t t5;
-    uint32_t t6;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u)) != 0u) goto L_1003433e;
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
-    return eax & 0xffffff00u;
-L_1003433e: ;
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u)) != 0u) goto L_10034349;
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 8u));
-    return eax & 0xffffff00u;
-L_10034349: ;
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u)) != 0u) goto L_10034354;
-    eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-    return eax & 0xffffff00u;
-L_10034354: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 4u));
+    uintptr_t t6;
+    if (self->f_4 != 0)
+    {
+        goto L_1003433e;
+    }
+    eax = self->f_4;
+    return (uint32_t)eax & 0xffffff00u;
+L_1003433e:;
+    if (self->f_8 != 0)
+    {
+        goto L_10034349;
+    }
+    eax = self->f_8;
+    return (uint32_t)eax & 0xffffff00u;
+L_10034349:;
+    if (self->f_14 != 0)
+    {
+        goto L_10034354;
+    }
+    eax = self->f_14;
+    return (uint32_t)eax & 0xffffff00u;
+L_10034354:;
+    t1 = self->f_4;
     *out_eax = t1;
-    { pnx_callee_eax = (*out_eax); t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), pnx_callee_eax); }
-    XI_GLOBAL(uint32_t, 0x1045ec24u) = (uint32_t)(t2);
-    t3 = xi_ld16(XI_PTR(unsigned char *, t2 + 0x32u));
-    XI_GLOBAL(uint32_t, 0x10462430u) = (uint32_t)(t3);
-    t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0xcu));
-    XI_GLOBAL(uint32_t, 0x1045ec20u) = (uint32_t)(t4);
-    if ((int32_t)t3 > 0)
+    {
+        pnx_callee_eax = (*out_eax);
+        t2 = (YmResourceFile_fn_10072fb0((struct o_100013c0_t3 *)t1, &pnx_callee_eax), ((struct o_10034330_v6 *)pnx_callee_eax));
+    }
+    g_1045ec24 = (struct o_n21869 *)t2;
+    t3 = t2->f_32;
+    g_10462430 = t3;
+    t4 = self->f_c;
+    g_1045ec20 = (uintptr_t)t4;
+    if (((int32_t)t3) > 0)
     {
         edi = t3;
         ecx = 0u;
         ebx = in_ebx;
-L_1003438c: ;
-        t5 = xi_ld8(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u))));
-        xi_st8(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u))), (uint8_t)(t5 & 0x80u));
-        xi_st32(XI_PTR(unsigned char *, 0x1045ec24u + ecx * 4u + 4u), (uint32_t)(1u));
-        if ((int32_t)(ecx + 1u) < (int32_t)edi)
+    L_1003438c:;
+        t5 = ((uint8_t *)ecx)[(int32_t)((uint32_t)self->f_14)];
+        ((uint8_t *)ecx)[(int32_t)((uint32_t)self->f_14)] = (uint8_t)(t5 & 0x80u);
+        g_1045ec28[(int32_t)((uint32_t)ecx)] = 1u;
+        if (((int32_t)(ecx + 1u)) < ((int32_t)edi))
         {
             ecx = ecx + 1u;
-            ebx = (ebx & 0xffffff00u) | (t5 & 0x80u);
+            ebx = ((uint32_t)ebx & 0xffffff00u) | (t5 & 0x80u);
             goto L_1003438c;
         }
     }
-    t6 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x14u));
-    XI_GLOBAL(uint32_t, 0x1045f028u) = (uint32_t)(t6);
+    t6 = self->f_14;
+    g_1045f028 = t6;
     return 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define skeleton_pose_bind(a0, a1, a2, a3) skeleton_pose_bind((struct o_10034330_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

@@ -2,58 +2,30 @@
 #define XI_TYPED
 #include "cmd_emote_with_both_option_1007fcc0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
+#include "SeekIdByString_1007a1c0.h"
+#include "StringPageDestroyAll_10152f20.h"
 #include "cmdf_COM_EMOTE_ACTION_common_1007ff30.h"
 #include "enQueSet_100ddd20.h"
-
-/* not converted yet: SeekIdByString */
-#ifdef XI_JUDGE32
-#include "SeekIdByString_1007a1c0.h"
-#ifdef XI_STACK
-#define SeekIdByString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, ...) ((uintptr_t)(uint32_t)(SeekIdByString)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (a22), (a23), (a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31)))
-#else
-#define SeekIdByString(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, ...) ((uintptr_t)(uint32_t)(SeekIdByString)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a22), (a23), (a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31)))
-#endif
-#else
-extern uintptr_t SeekIdByString(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define SeekIdByString(sp, ...) (SeekIdByString)(__VA_ARGS__)
-#endif
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
-/* not converted yet: StringPageDestroyAll */
-#ifdef XI_JUDGE32
-#include "StringPageDestroyAll_10152f20.h"
-#ifdef XI_STACK
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define StringPageDestroyAll(sp, a0, a1, a2, a4, a5, a6, a7, a8) ((uintptr_t)(uint32_t)(StringPageDestroyAll)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t StringPageDestroyAll(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define StringPageDestroyAll(sp, ...) (StringPageDestroyAll)(__VA_ARGS__)
-#endif
-uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg3, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg3, uint32_t in_af, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
 #define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_28;
+    struct o_10005a40_v6146 l_28;
     struct o_100013c0_t3 l_24;
-    uintptr_t l_20;
-    uintptr_t l_1c;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6146 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     uint32_t l_10;
@@ -67,7 +39,7 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st[8] = {0.0};
     uint32_t pnx_callee_top = 0u;
-    uintptr_t af;
+    uint32_t af;
     uint32_t cf;
     uintptr_t eax;
     uintptr_t ebp;
@@ -132,18 +104,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd01;
         case 2:
@@ -159,18 +131,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd12;
         case 3:
@@ -186,18 +158,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd23;
         case 4:
@@ -213,18 +185,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd27;
         case 5:
@@ -239,18 +211,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd37;
         case 6:
@@ -265,18 +237,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd52;
         case 7:
@@ -292,18 +264,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd5a;
         case 8:
@@ -319,18 +291,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd5e;
         case 9:
@@ -346,18 +318,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd6f;
         case 10:
@@ -373,18 +345,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd79;
         case 11:
@@ -400,18 +372,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd7e;
         case 12:
@@ -427,18 +399,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd84;
         case 13:
@@ -453,18 +425,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd8d;
         case 14:
@@ -479,18 +451,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd98;
         case 15:
@@ -506,18 +478,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fd9f;
         case 16:
@@ -533,18 +505,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdaa;
         case 17:
@@ -561,18 +533,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdaf;
         case 18:
@@ -588,18 +560,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdbb;
         case 19:
@@ -616,18 +588,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdc0;
         case 20:
@@ -643,18 +615,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdcc;
         case 21:
@@ -671,18 +643,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdd1;
         case 22:
@@ -698,18 +670,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fddd;
         case 23:
@@ -726,18 +698,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fde2;
         case 24:
@@ -753,18 +725,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdee;
         case 25:
@@ -781,18 +753,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdf3;
         case 26:
@@ -808,18 +780,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fdff;
         case 27:
@@ -836,18 +808,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe04;
         case 28:
@@ -864,18 +836,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe08;
         case 29:
@@ -892,18 +864,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe0f;
         case 30:
@@ -920,18 +892,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe16;
         case 31:
@@ -948,18 +920,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe27;
         case 32:
@@ -976,18 +948,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe35;
         case 33:
@@ -1004,18 +976,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe43;
         case 34:
@@ -1032,18 +1004,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe4c;
         case 35:
@@ -1060,18 +1032,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe51;
         case 36:
@@ -1088,18 +1060,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe55;
         case 37:
@@ -1115,18 +1087,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe68;
         case 38:
@@ -1142,18 +1114,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe6d;
         case 39:
@@ -1169,18 +1141,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe71;
         case 40:
@@ -1196,18 +1168,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe76;
         case 41:
@@ -1223,18 +1195,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fe8f;
         case 42:
@@ -1250,18 +1222,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fea8;
         case 43:
@@ -1278,18 +1250,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007feae;
         case 44:
@@ -1306,18 +1278,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007febc;
         case 45:
@@ -1334,18 +1306,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fec7;
         case 46:
@@ -1361,18 +1333,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fed3;
         case 47:
@@ -1389,18 +1361,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fed8;
         case 48:
@@ -1417,18 +1389,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fedf;
         case 49:
@@ -1445,18 +1417,18 @@ uint32_t cmd_emote_with_both_option(uint32_t pnx_entry, void *self, uint32_t arg
             zf = in_zf;
             sf = in_sf;
             of = in_of;
-            in_edi = l_28;
+            in_edi = l_28.f_0;
             in_esi = l_24.f_0;
-            in_ebp = l_20;
-            in_ebx = l_1c;
+            in_ebp = l_20.f_0;
+            in_ebx = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10;
             loc_8 = l_8;
             loc_4 = l_4;
-            *out_ebp = l_20;
-            *out_ebx = l_1c;
-            *out_edi = l_28;
+            *out_ebp = l_20.f_0;
+            *out_ebx = l_1c.f_0;
+            *out_edi = l_28.f_0;
             *out_esi = l_24.f_0;
             goto E_1007fef5;
         default:
@@ -1551,7 +1523,7 @@ E_1007fd27:;
 E_1007fd37:;
     {
         pnx_callee_eax = loc_18;
-        t5 = SeekIdByString(-60, 0x0u, (uintptr_t)((void *)ecx), 0u, loc_18, 1u, 0u, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, loc_18, 1u, 0u, 0u);
+        t5 = (XI_AT(-60) SeekIdByString(0u, ((void *)ecx), 0u, loc_18, 1u, 0u, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), 0u, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -1582,7 +1554,7 @@ L_1007fedf:;
 E_1007fedf:;
     *out_eax = eax;
     *out_edx = edx;
-    t30 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, (*out_ebp), (uintptr_t)((void *)(*out_ecx)), (*out_edi), (*out_edx), (*out_edx), 0x5du, &pnx_callee_eax, out_ecx, out_edx, 0x5du, 0u, 0u));
+    t30 = (uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0u, 0u, (*out_ebp), (uintptr_t)((void *)(*out_ecx)), (*out_edi), (*out_edx), (*out_edx), 0x5du, &pnx_callee_eax, out_ecx, out_edx);
     t31 = (*out_edx);
     if (t30 == 0u)
     {
@@ -1618,7 +1590,7 @@ E_1007fd5a:;
 E_1007fd5e:;
     {
         pnx_callee_eax = eax;
-        t8 = SeekIdByString(-60, 0x0u, (uintptr_t)((void *)ecx), 0u, ebp, 1u, 0u, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, ebp, 1u, 0u, 0u);
+        t8 = (XI_AT(-60) SeekIdByString(0u, ((void *)ecx), 0u, ebp, 1u, 0u, in_af, in_cf, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, in_of, in_pf, in_sf, in_zf, (*out_edi), (*out_esi), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -1752,11 +1724,11 @@ E_1007fe35:;
     return -arg3;
 L_1007fe43:;
 E_1007fe43:;
-    if (((int8_t)((struct o_1005e2b0_0 *)ebp)->f_4) < 6)
+    if (((int8_t)((struct o_10005a40_v6148 *)ebp)->f_4) < 6)
     {
         goto L_1007fe35;
     }
-    eax = (uint32_t)((int8_t)((struct o_1005e2b0_0 *)ebp)->f_4);
+    eax = (uint32_t)((int8_t)((struct o_10005a40_v6148 *)ebp)->f_4);
 E_1007fe4c:;
     if (((int32_t)eax) > 30)
     {
@@ -1786,7 +1758,7 @@ E_1007fe76:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t18 = StringPageDestroyAll(-56, (uintptr_t)((void *)(*out_ecx)), esi, (*out_edx), 2u, esi, &pnx_callee_eax, out_ecx, out_edx);
+    t18 = StringPageDestroyAll(((void *)(*out_ecx)), esi, (*out_edx), 2u, esi, &pnx_callee_eax, out_ecx, out_edx);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     *out_ebx = ((uint32_t)in_ebx & 0xffffff00u) | ((uint8_t)(((uint8_t)arg3) + 0x5eu));
@@ -1807,7 +1779,7 @@ E_1007fe8f:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t24 = StringPageDestroyAll(-56, (uintptr_t)((void *)(*out_ecx)), esi, (*out_edx), 0x12u, esi, &pnx_callee_eax, out_ecx, out_edx);
+    t24 = StringPageDestroyAll(((void *)(*out_ecx)), esi, (*out_edx), 0x12u, esi, &pnx_callee_eax, out_ecx, out_edx);
     t25 = (*out_ecx);
     t26 = (*out_edx);
     *out_ebx = ((uint32_t)in_ebx & 0xffffff00u) | ((uint8_t)(((uint8_t)arg3) + 0x5eu));
@@ -1859,9 +1831,6 @@ E_1007fed3:;
     return 0u;
 }
 
-#undef SeekIdByString
-#undef gcZoneSendQueSearch
-#undef StringPageDestroyAll
 #undef l_10
 #undef l_14
 #undef l_18
@@ -1873,4 +1842,4 @@ E_1007fed3:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmd_emote_with_both_option(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) cmd_emote_with_both_option(((a0) == 0x1007fd01u ? 1u : (a0) == 0x1007fd12u ? 2u : (a0) == 0x1007fd23u ? 3u : (a0) == 0x1007fd27u ? 4u : (a0) == 0x1007fd37u ? 5u : (a0) == 0x1007fd52u ? 6u : (a0) == 0x1007fd5au ? 7u : (a0) == 0x1007fd5eu ? 8u : (a0) == 0x1007fd6fu ? 9u : (a0) == 0x1007fd79u ? 10u : (a0) == 0x1007fd7eu ? 11u : (a0) == 0x1007fd84u ? 12u : (a0) == 0x1007fd8du ? 13u : (a0) == 0x1007fd98u ? 14u : (a0) == 0x1007fd9fu ? 15u : (a0) == 0x1007fdaau ? 16u : (a0) == 0x1007fdafu ? 17u : (a0) == 0x1007fdbbu ? 18u : (a0) == 0x1007fdc0u ? 19u : (a0) == 0x1007fdccu ? 20u : (a0) == 0x1007fdd1u ? 21u : (a0) == 0x1007fdddu ? 22u : (a0) == 0x1007fde2u ? 23u : (a0) == 0x1007fdeeu ? 24u : (a0) == 0x1007fdf3u ? 25u : (a0) == 0x1007fdffu ? 26u : (a0) == 0x1007fe04u ? 27u : (a0) == 0x1007fe08u ? 28u : (a0) == 0x1007fe0fu ? 29u : (a0) == 0x1007fe16u ? 30u : (a0) == 0x1007fe27u ? 31u : (a0) == 0x1007fe35u ? 32u : (a0) == 0x1007fe43u ? 33u : (a0) == 0x1007fe4cu ? 34u : (a0) == 0x1007fe51u ? 35u : (a0) == 0x1007fe55u ? 36u : (a0) == 0x1007fe68u ? 37u : (a0) == 0x1007fe6du ? 38u : (a0) == 0x1007fe71u ? 39u : (a0) == 0x1007fe76u ? 40u : (a0) == 0x1007fe8fu ? 41u : (a0) == 0x1007fea8u ? 42u : (a0) == 0x1007feaeu ? 43u : (a0) == 0x1007febcu ? 44u : (a0) == 0x1007fec7u ? 45u : (a0) == 0x1007fed3u ? 46u : (a0) == 0x1007fed8u ? 47u : (a0) == 0x1007fedfu ? 48u : (a0) == 0x1007fef5u ? 49u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))
+#define cmd_emote_with_both_option(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27) (XI_SP(a20) cmd_emote_with_both_option(((a0) == 0x1007fd01u ? 1u : (a0) == 0x1007fd12u ? 2u : (a0) == 0x1007fd23u ? 3u : (a0) == 0x1007fd27u ? 4u : (a0) == 0x1007fd37u ? 5u : (a0) == 0x1007fd52u ? 6u : (a0) == 0x1007fd5au ? 7u : (a0) == 0x1007fd5eu ? 8u : (a0) == 0x1007fd6fu ? 9u : (a0) == 0x1007fd79u ? 10u : (a0) == 0x1007fd7eu ? 11u : (a0) == 0x1007fd84u ? 12u : (a0) == 0x1007fd8du ? 13u : (a0) == 0x1007fd98u ? 14u : (a0) == 0x1007fd9fu ? 15u : (a0) == 0x1007fdaau ? 16u : (a0) == 0x1007fdafu ? 17u : (a0) == 0x1007fdbbu ? 18u : (a0) == 0x1007fdc0u ? 19u : (a0) == 0x1007fdccu ? 20u : (a0) == 0x1007fdd1u ? 21u : (a0) == 0x1007fdddu ? 22u : (a0) == 0x1007fde2u ? 23u : (a0) == 0x1007fdeeu ? 24u : (a0) == 0x1007fdf3u ? 25u : (a0) == 0x1007fdffu ? 26u : (a0) == 0x1007fe04u ? 27u : (a0) == 0x1007fe08u ? 28u : (a0) == 0x1007fe0fu ? 29u : (a0) == 0x1007fe16u ? 30u : (a0) == 0x1007fe27u ? 31u : (a0) == 0x1007fe35u ? 32u : (a0) == 0x1007fe43u ? 33u : (a0) == 0x1007fe4cu ? 34u : (a0) == 0x1007fe51u ? 35u : (a0) == 0x1007fe55u ? 36u : (a0) == 0x1007fe68u ? 37u : (a0) == 0x1007fe6du ? 38u : (a0) == 0x1007fe71u ? 39u : (a0) == 0x1007fe76u ? 40u : (a0) == 0x1007fe8fu ? 41u : (a0) == 0x1007fea8u ? 42u : (a0) == 0x1007feaeu ? 43u : (a0) == 0x1007febcu ? 44u : (a0) == 0x1007fec7u ? 45u : (a0) == 0x1007fed3u ? 46u : (a0) == 0x1007fed8u ? 47u : (a0) == 0x1007fedfu ? 48u : (a0) == 0x1007fef5u ? 49u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (a10), (uintptr_t)(uintptr_t)(a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (uintptr_t)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24), (uintptr_t *)(uintptr_t)(a25), (uintptr_t *)(uintptr_t)(a26), (uintptr_t *)(uintptr_t)(a27)))

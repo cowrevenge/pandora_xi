@@ -10,13 +10,13 @@ uint32_t FDtSelectionNode_fn_10112e20(uint32_t pnx_entry, struct o_10112cb0_1 *s
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -28,7 +28,7 @@ uint32_t FDtSelectionNode_fn_10112e20(uint32_t pnx_entry, struct o_10112cb0_1 *s
     uintptr_t edx;
     uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uintptr_t t11;
     uint32_t t12;
     uintptr_t t13;
@@ -418,7 +418,7 @@ E_10112e97:;
         l_14.f_0 = t3;
         l_10.f_0 = 0u;
         *out_ecx = g_10662dcc;
-        (XI_AT(-36) XiFileManager_readUserFile((*out_eax), t4, (uintptr_t)(&g_104e0f08), esi, out_ecx, out_edx));
+        (XI_AT(-36) XiFileManager_readUserFile((*out_eax), t4, (uintptr_t)(&g_104e0f08), (uint32_t)esi, out_ecx, out_edx));
         t5 = 0u;
     }
     t6 = (uint32_t)(*out_edx);
@@ -462,17 +462,14 @@ E_10112ee5:;
     return 3u;
 L_10112ef0:;
 E_10112ef0:;
-    t10 = (uint32_t)self->f_8fc;
+    t10 = self->f_8fc;
     t11 = self->f_8f4;
     *out_ebx = (uint16_t)arg2;
     *out_eax = t10;
     *out_edx = edx;
     {
-        l_14.f_0 = esi;
-        l_10.f_0 = t10;
         *out_ecx = g_10662dcc;
-        (XI_AT(-32) XiFileManager_readFile((*out_eax), t11, (uintptr_t)(&g_104e0f08), out_ecx, out_edx));
-        t12 = 0u;
+        t12 = (uint32_t)(XI_AT(-32) XiFileManager_readFile((*out_eax), t11, (uintptr_t)(&g_104e0f08), out_ecx, out_edx, esi, t10));
     }
     t13 = (*out_edx);
     if (((int32_t)t12) >= 0)
@@ -551,14 +548,14 @@ E_10112f5b:;
 L_10112f63:;
 E_10112f63:;
     t19 = (uint32_t)self->f_8fc;
-    self->f_804 = esi;
-    self->f_8fc = (uint32_t)((uint32_t)esi + t19);
+    self->f_804 = (uint32_t)esi;
+    self->f_8fc = (uint32_t)(((uint32_t)esi) + t19);
     esi = (uintptr_t)(&g_104e0f08);
     edi = (uintptr_t)(&self->a_0[1]);
     ecx = ((uint16_t)arg2) >> 2u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10004ed0_0 *)esi)->f_0;
+        *((uintptr_t *)edi) = ((struct o_10004ed0_0 *)esi)->f_0;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
@@ -566,7 +563,7 @@ E_10112f63:;
     ecx = arg2 & 3u;
     while (ecx)
     {
-        ((struct o_10038720_v130 *)edi)->f_0_1 = (uint8_t)((struct o_100179e0_v36 *)esi)->f_0_1;
+        ((struct o_100384b0_v27 *)edi)->f_0_1 = (uint8_t)((struct o_100091b0_v1021 *)esi)->f_0_1;
         esi = (uint32_t)esi + (in_df ? (-1) : 1u);
         edi = (uint32_t)edi + (in_df ? (-1) : 1u);
         ecx--;

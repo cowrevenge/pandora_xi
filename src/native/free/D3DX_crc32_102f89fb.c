@@ -24,7 +24,7 @@ uint32_t D3DX_crc32(uint32_t arg0, uintptr_t arg1, uint32_t arg2, uint32_t arg_0
     *out_edx = arg1;
     return 0u;
 L_102f8a09:;
-    t1 = arg2;
+    t1 = arg1;
     if ((uint32_t)t1 < 8u)
     {
         edx = arg1;
@@ -32,34 +32,34 @@ L_102f8a09:;
     }
     else
     {
-        eax = (uint32_t)arg2 >> 3u;
+        eax = (uint32_t)arg1 >> 3u;
         edx = arg1;
         esi = ~arg0;
     L_102f8a26:;
-        t2 = arg2;
-        t3 = ((struct o_102f89fb_v10 *)edx)->f_0;
+        t2 = arg1;
+        t3 = ((struct o_102c6fe0_v10 *)edx)->f_0;
         arg2 = (uint32_t)t2 - 8u;
-        t4 = (uint8_t)((((struct o_102f89fb_v10 *)edx)->f_2 ^ g_10348e10[(uint8_t)((((struct o_102f89fb_v10 *)edx)->f_1 ^ g_10348e10[(uint8_t)(t3 ^ esi)]) ^ (esi >> 8u))]) ^ ((g_10348e10[(uint8_t)(t3 ^ esi)] ^ (esi >> 8u)) >> 8u));
-        t5 = g_10348e10[(int32_t)t4] ^ ((g_10348e10[(uint8_t)((((struct o_102f89fb_v10 *)edx)->f_1 ^ g_10348e10[(uint8_t)(t3 ^ esi)]) ^ (esi >> 8u))] ^ ((g_10348e10[(uint8_t)(t3 ^ esi)] ^ (esi >> 8u)) >> 8u)) >> 8u);
-        t6 = g_10348e10[(uint8_t)((((struct o_102f89fb_v10 *)edx)->f_4 ^ g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_3 ^ t5)]) ^ (t5 >> 8u))] ^ ((g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_3 ^ t5)] ^ (t5 >> 8u)) >> 8u);
-        t7 = g_10348e10[(uint8_t)((((struct o_102f89fb_v10 *)edx)->f_6 ^ g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_5 ^ t6)]) ^ (t6 >> 8u))] ^ ((g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_5 ^ t6)] ^ (t6 >> 8u)) >> 8u);
+        t4 = (uint8_t)((((struct o_102c6fe0_v10 *)edx)->f_2 ^ g_10348e10[(uint8_t)((((struct o_102c6fe0_v10 *)edx)->f_1 ^ g_10348e10[(uint8_t)(t3 ^ esi)]) ^ (esi >> 8u))]) ^ ((g_10348e10[(uint8_t)(t3 ^ esi)] ^ (esi >> 8u)) >> 8u));
+        t5 = g_10348e10[(int32_t)t4] ^ ((g_10348e10[(uint8_t)((((struct o_102c6fe0_v10 *)edx)->f_1 ^ g_10348e10[(uint8_t)(t3 ^ esi)]) ^ (esi >> 8u))] ^ ((g_10348e10[(uint8_t)(t3 ^ esi)] ^ (esi >> 8u)) >> 8u)) >> 8u);
+        t6 = g_10348e10[(uint8_t)((((struct o_102c6fe0_v10 *)edx)->f_4 ^ g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_3 ^ t5)]) ^ (t5 >> 8u))] ^ ((g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_3 ^ t5)] ^ (t5 >> 8u)) >> 8u);
+        t7 = g_10348e10[(uint8_t)((((struct o_102c6fe0_v10 *)edx)->f_6 ^ g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_5 ^ t6)]) ^ (t6 >> 8u))] ^ ((g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_5 ^ t6)] ^ (t6 >> 8u)) >> 8u);
         if (eax != 1u)
         {
             eax = eax - 1u;
-            esi = (t7 >> 8u) ^ g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_7 ^ t7)];
-            edx = (uintptr_t)((((struct o_102f89fb_v10 *)edx) + (1)));
+            esi = (t7 >> 8u) ^ g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_7 ^ t7)];
+            edx = (uintptr_t)((((struct o_102c6fe0_v10 *)edx) + (1)));
             goto L_102f8a26;
         }
-        esi = (t7 >> 8u) ^ g_10348e10[(uint8_t)(((struct o_102f89fb_v10 *)edx)->f_7 ^ t7)];
-        edx = (uintptr_t)((((struct o_102f89fb_v10 *)edx) + (1)));
+        esi = (t7 >> 8u) ^ g_10348e10[(uint8_t)(((struct o_102c6fe0_v10 *)edx)->f_7 ^ t7)];
+        edx = (uintptr_t)((((struct o_102c6fe0_v10 *)edx) + (1)));
     }
-    t8 = arg2;
+    t8 = arg1;
     if (t8 == 0)
     {
         goto L_102f8afd;
     }
 L_102f8ae3:;
-    t9 = arg2;
+    t9 = arg1;
     t10 = g_10348e10[(uint8_t)((*((uint8_t *)edx)) ^ esi)];
     arg2 = (uint32_t)(t9 - 1u);
     if (t9 != 1u)

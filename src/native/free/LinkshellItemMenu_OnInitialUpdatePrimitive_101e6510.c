@@ -1,32 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e6510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e6510 */
+#define XI_TYPED
 #include "LinkshellItemMenu_OnInitialUpdatePrimitive_101e6510.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "menu_link4_fn_101e5f90_101e5f90.h"
 
-uint32_t LinkshellItemMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t LinkshellItemMenu_OnInitialUpdatePrimitive(struct o_101e6510_0 *self, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_1003ebf0_v275 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((menu_link4_fn_101e5f90(0u, (struct menu_link4 *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebx, in_esi, in_esi, (pnx_sp0_src - 0x8u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+    t1 = ((XI_AT(-8) menu_link4_fn_101e5f90(0u, (struct o_101e5f90_1 *)self, in_ebx, in_esi, (struct o_101e5f90_1 *)in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     t2 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x10663520u)) == 0u)
+    if (g_10663520 == 0)
     {
         eax = t1;
         edx = t2;
@@ -34,28 +32,26 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     else
     {
         eax = t1;
-        ecx = (XI_GLOBAL(uint32_t, 0x10663520u));
+        ecx = g_10663520;
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (YkWndClinkItem_fn_101e34d0(ecx, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t3 = (YkWndClinkItem_fn_101e34d0((struct o_101e34d0_0 *)ecx, out_eax, out_edx), ((struct o_1003ebf0_v275 *)(*out_eax)));
         t4 = (*out_edx);
-        if (t3 == 0u)
+        if (t3 == 0)
         {
-            eax = t3;
+            eax = (uintptr_t)t3;
             edx = t4;
         }
         else
         {
-            eax = t3;
+            eax = (uintptr_t)t3;
             edx = t4;
-            if (xi_ld8(XI_PTR(unsigned char *, eax) + (2)) == 4u)
+            if (((struct o_1003ebf0_v275 *)eax)->f_2 == 4u)
             {
-                *out_eax = eax;
+                *out_eax = (uintptr_t)((struct o_1003ebf0_v275 *)eax);
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x4u;
-                t5 = CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 3u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t5 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 5u, 3u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -65,3 +61,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LinkshellItemMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) LinkshellItemMenu_OnInitialUpdatePrimitive((struct o_101e6510_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

@@ -1,35 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013aba0 */
 #define XI_TYPED
 #include "menu_itemyinf_fn_1013aba0_1013aba0.h"
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_CTkMenuMng_IsHideMode_10160700.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "menu_iteminfo_fn_1013bfc0_1013bfc0.h"
-
-/* not converted yet: CTkInputCtrl_fn_10123a70 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#ifdef XI_STACK
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#else
-#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
-#endif
-#else
-extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
-#endif
-/* not converted yet: menu_itemyinf_fn_1013ad50 */
-#ifdef XI_JUDGE32
 #include "menu_itemyinf_fn_1013ad50_1013ad50.h"
-#ifdef XI_STACK
-#define menu_itemyinf_fn_1013ad50(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(menu_itemyinf_fn_1013ad50)((struct menu_itemyinf *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#else
-#define menu_itemyinf_fn_1013ad50(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(menu_itemyinf_fn_1013ad50)((struct menu_itemyinf *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
-#endif
-#else
-extern uintptr_t menu_itemyinf_fn_1013ad50(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define menu_itemyinf_fn_1013ad50(sp, ...) (menu_itemyinf_fn_1013ad50)(__VA_ARGS__)
-#endif
-void menu_itemyinf_fn_1013aba0(struct o_1013aba0_0 *param_1, uint32_t param_2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+void menu_itemyinf_fn_1013aba0(struct o_1013aba0_0 *param_1, uintptr_t param_2, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -66,14 +44,14 @@ void menu_itemyinf_fn_1013aba0(struct o_1013aba0_0 *param_1, uint32_t param_2, u
     *out_edx = param_2;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = ((XI_AT(-8) menu_iteminfo_fn_1013bfc0(0u, (struct o_1013bfc0_1 *)param_1, reg_ebp, reg_ebx, reg_edi, (uint32_t)(*out_edx), (*out_esi), reg_ebp, reg_ebx, (struct o_1013bfc0_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t1 = ((XI_AT(-8) menu_iteminfo_fn_1013bfc0(0u, (struct o_1013bfc0_1 *)param_1, reg_ebp, reg_ebx, reg_edi, (*out_edx), (*out_esi), reg_ebp, reg_ebx, (struct o_1013bfc0_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = ((uint32_t)menu_itemyinf_fn_1013ad50(-8, (uintptr_t)param_1, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_ebp, out_edx, &pnx_callee_esi));
+    t3 = (XI_AT(-8) menu_itemyinf_fn_1013ad50((uintptr_t)param_1, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_ebp, out_edx, &pnx_callee_esi));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -96,7 +74,7 @@ void menu_itemyinf_fn_1013aba0(struct o_1013aba0_0 *param_1, uint32_t param_2, u
     *out_edx = edx;
     {
         l_14.f_0 = 0x3eu;
-        t9 = CTkInputCtrl_fn_10123a70(-24, 4u, eax, reg_ebx, (*out_edx), 0x76u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t9 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(4u, eax, reg_ebx, (*out_edx), 0x76u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -110,7 +88,7 @@ void menu_itemyinf_fn_1013aba0(struct o_1013aba0_0 *param_1, uint32_t param_2, u
     *out_edx = edx;
     {
         l_14.f_0 = 0x3eu;
-        t12 = CTkInputCtrl_fn_10123a70(-24, 4u, eax, reg_ebx, (*out_edx), 0x89u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+        t12 = (XI_AT(-24) CTkInputCtrl_fn_10123a70(4u, eax, reg_ebx, (*out_edx), 0x89u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx));
     }
     t13 = (*out_edx);
     eax = t12;
@@ -144,9 +122,7 @@ L_1013abfb:;
     return;
 }
 
-#undef CTkInputCtrl_fn_10123a70
-#undef menu_itemyinf_fn_1013ad50
 #undef l_14
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_itemyinf_fn_1013aba0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) menu_itemyinf_fn_1013aba0((struct o_1013aba0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
+#define menu_itemyinf_fn_1013aba0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) menu_itemyinf_fn_1013aba0((struct o_1013aba0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

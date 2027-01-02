@@ -4,9 +4,9 @@
 
 uint32_t quest_window_update_buttons_touch_globals_helper(void)
 {
-    uint32_t eax = g_104807ec.f_0_4;
-    eax >>= 1;
-    eax = (eax & 0xFFFFFF00u) | (eax & 1u);
-    return eax;
-    return eax;
+    uintptr_t eax = g_104807ec.f_0_4;
+    eax = (uint32_t)eax >> (1);
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)eax & 1u);
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }

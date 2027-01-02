@@ -4,7 +4,7 @@
 
 void sqPlayOnlineMessageCreateHeader(void *self, uintptr_t in_edx)
 {
-    XI_CALL((uintptr_t)g_10456a2c->f_438, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
+    XI_CALL((uintptr_t)g_10456a2c.f_0->f_438, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c.f_0, (uintptr_t)self, (uintptr_t)in_edx);
     return;
     return;
 }

@@ -1,64 +1,81 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018fdf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018fdf0 */
+#define XI_TYPED
 #include "FsHistory_do_GetCharLength_1018fdf0.h"
 #include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
 
-uint32_t FsHistory_do_GetCharLength(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t FsHistory_do_GetCharLength(uintptr_t self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax)
 {
-    uint32_t reg_edx = in_edx;
+    uintptr_t reg_edx = in_edx;
     uint32_t eax;
     uint32_t ebp;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t loc_4;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-
-    if ((int32_t)arg3 <= 0)
+    if (((int32_t)arg3) <= 0)
     {
         ebp = 0u;
         loc_4 = 0u;
         goto L_1018fe65;
     }
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = self;
     edx = in_edx;
     ebp = 0u;
     edi = 0u;
     loc_4 = 0u;
-L_1018fe09: ;
-    t1 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1 + edi));
+L_1018fe09:;
+    t1 = ((uint32_t)ecx & 0xffffff00u) | (*(uint8_t *)(arg1 + edi));
     *out_eax = arg1;
-    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, reg_edx, (pnx_sp0_src - 0x20u), &reg_edx);
-    if (t2 == 0u) goto L_1018fe61;
-    eax = t2;
-    esi = arg1 + edi;
-    if ((int32_t)(eax + edi) >= (int32_t)arg3)
+    t2 = FsPhraseConstructor_fn_1018fa80(t1, 0u, reg_edx, &reg_edx);
+    if (t2 == 0u)
     {
-        edx = eax + edi;
-        xi_st8(XI_PTR(unsigned char *, arg2 + edi), (uint8_t)(0u));
+        goto L_1018fe61;
+    }
+    eax = t2;
+    esi = (uint32_t)arg1 + (uint32_t)edi;
+    if (((int32_t)(eax + (uint32_t)edi)) >= ((int32_t)arg3))
+    {
+        edx = eax + (uint32_t)edi;
+        *(uint8_t *)(arg2 + edi) = (uint8_t)0u;
         ecx = arg3;
     }
     else
     {
-        edx = eax + edi;
-        edi = arg2 + edi;
+        edx = eax + (uint32_t)edi;
+        edi = (uint32_t)arg2 + (uint32_t)edi;
         ecx = eax >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while ((uint32_t)ecx)
+        {
+            ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
         ecx = eax & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+        while (ecx)
+        {
+            *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+            esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+            ecx--;
+        }
         ebp = eax + loc_4;
         loc_4 = eax + loc_4;
     }
-    if ((int32_t)edx < (int32_t)arg3)
+    if (((int32_t)((uint32_t)edx)) < ((int32_t)arg3))
     {
-        edi = edx;
+        edi = (uint32_t)edx;
         goto L_1018fe09;
     }
     return ebp;
-L_1018fe61: ;
-    xi_st8(XI_PTR(unsigned char *, arg2 + edi), (uint8_t)(0u));
-L_1018fe65: ;
+L_1018fe61:;
+    *(uint8_t *)(arg2 + edi) = (uint8_t)0u;
+L_1018fe65:;
     return ebp;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsHistory_do_GetCharLength(a0, a1, a2, a3, a4, a5, a6, a7) FsHistory_do_GetCharLength((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7))

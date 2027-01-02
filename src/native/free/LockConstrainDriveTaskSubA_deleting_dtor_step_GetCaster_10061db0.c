@@ -13,7 +13,7 @@ void LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(struct o_10061db0_0
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t *t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;

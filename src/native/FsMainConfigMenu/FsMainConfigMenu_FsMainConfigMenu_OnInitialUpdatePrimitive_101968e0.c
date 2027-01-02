@@ -19,7 +19,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_10
     uintptr_t t4;
     uintptr_t t5;
     *out_edx = in_edx;
-    (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 0xbu, 0xdu, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 0xbu, 0xdu, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t1 = (*out_edx);
     if (g_10456a7c != 0)
     {
@@ -30,9 +30,9 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_10
     {
         eax = g_10456a7c;
         edx = t1;
-        if (self->a_0[0].f_8 != 0)
+        if (self->a_0[0].f_8_4 != 0)
         {
-            ecx = self->a_0[0].f_8;
+            ecx = self->a_0[0].f_8_4;
             *out_edx = edx;
             t2 = (XI_AT(-12) CTkMenuCtrlData_GetButtonStatus((struct o_101181d0_0 *)ecx, 0xdu, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t3 = (*out_edx);
@@ -47,7 +47,7 @@ uintptr_t FsMainConfigMenu_FsMainConfigMenu_OnInitialUpdatePrimitive(struct o_10
                 edx = t3;
                 *out_eax = eax;
                 *out_edx = edx;
-                t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8, 5u, 0xdu, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t4 = (XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[0].f_8_4, 5u, 0xdu, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;

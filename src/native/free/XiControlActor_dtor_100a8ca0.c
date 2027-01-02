@@ -17,9 +17,9 @@ void XiControlActor_dtor(struct o_100a8ca0_0 *self)
     uintptr_t edx;
     uint32_t t1;
     uintptr_t t2;
-    self->f_0 = (struct o_n18026 *)c_1032dfc8;
+    self->f_0 = (struct o_100a57f0_v369 *)c_1032dfc8;
     reg_edx = in_edx;
-    t1 = ActorHandle_Destructor((struct o_10002780_0 *)(&self->a_388[5].a_0[4]));
+    t1 = (uint32_t)ActorHandle_Destructor((struct o_10004ed0_0 *)(&self->a_13c[70].f_4_4));
     t2 = reg_edx;
     eax = t1;
     edx = t2;

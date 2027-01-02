@@ -1,35 +1,26 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101da2e0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "YkWndAuctionMain_fn_101da2e0_101da2e0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_FileMngSubmitPathKind1_101c4790.h"
 #include "XiFileManager_getUserFileSize_101c4b60.h"
+#include "YkWndMapMain_fn_101c8c50_101c8c50.h"
 #include "auction_send_sort_request_100dfa40.h"
 #include "auction_sort_init_slots_101d7310.h"
 #include "auction_sort_read_inner_step_101d7640.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: YkWndMapMain_fn_101c8c50 */
-#ifdef XI_JUDGE32
-#include "YkWndMapMain_fn_101c8c50_101c8c50.h"
-#define YkWndMapMain_fn_101c8c50(a0, a1, a2, a3) (YkWndMapMain_fn_101c8c50)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void YkWndMapMain_fn_101c8c50(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
 void YkWndAuctionMain_fn_101da2e0(uint32_t pnx_entry, void *self, uint32_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, struct o_101d7640_0 *machine_ebp, struct o_101da2e0_9 *machine_ebx, uint32_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -410,11 +401,8 @@ E_101d7870:;
     *out_edx = (uint32_t)edx;
     t11 = g_10662dcc;
     {
-        l_10.f_0 = (uintptr_t)(&g_1037ee1c);
-        l_c.f_0 = 0u;
         *out_ecx = t11;
-        (XI_AT(-20) XiFileManager_getUserFileSize((*out_eax), out_ecx, out_edx));
-        t12 = 0u;
+        t12 = (XI_AT(-20) XiFileManager_getUserFileSize((*out_eax), out_ecx, out_edx, (uintptr_t)(&g_1037ee1c), 0u));
     }
     t13 = (*out_ecx);
     t14 = (*out_edx);
@@ -435,11 +423,8 @@ E_101d7890:;
     *out_edx = edx;
     t15 = g_10662dcc;
     {
-        l_10.f_0 = 0u;
-        l_c.f_0 = 0u;
         *out_ecx = t15;
-        (XI_AT(-32) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&g_1037ee1c), ebp, eax, out_ecx, out_edx));
-        t16 = 0u;
+        t16 = (XI_AT(-32) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&g_1037ee1c), ebp, eax, out_ecx, out_edx, 0u, 0u));
     }
     t17 = (*out_ecx);
     t18 = (*out_edx);
@@ -503,11 +488,8 @@ E_101d78ae:;
     *out_edx = t20;
     t21 = g_10662dcc;
     {
-        l_14.f_0 = 0u;
-        l_10.f_0 = 0u;
         *out_ecx = t21;
-        (XI_AT(-36) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&g_1037ee1c), (uintptr_t)t19, esi, out_ecx, out_edx));
-        t22 = 0u;
+        t22 = (XI_AT(-36) TextInputFiles_FileMngSubmitPathKind1((*out_eax), (uintptr_t)(&g_1037ee1c), (uintptr_t)t19, esi, out_ecx, out_edx, 0u, 0u));
     }
     t23 = (*out_ecx);
     t24 = (*out_edx);
@@ -529,11 +511,11 @@ E_101d78ae:;
         t26 = ((struct o_101da2e0_v279 *)ebx)->f_8;
         ((struct o_101da2e0_v280 *)ebp)->f_4 = t26;
         esi = (uintptr_t)(&((struct o_101da2e0_v279 *)ebx)->f_10);
-        edi = (uintptr_t)(&((struct o_101da2e0_v280 *)ebp)->f_8);
+        edi = (uintptr_t)(((unsigned char *)((struct o_101da2e0_v280 *)ebp) + XI_BY(0x8, 0xc)));
         ecx = 0x150u;
         while ((uint32_t)ecx)
         {
-            ((struct o_10002780_0 *)edi)->f_0 = ((struct o_10002780_0 *)esi)->f_0;
+            *((uintptr_t *)edi) = *((uintptr_t *)esi);
             esi = (uint32_t)esi + (in_df ? (-4) : 4u);
             edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
@@ -554,8 +536,8 @@ L_101d7930:;
 E_101d7930:;
     *out_edx = edx;
     {
-        pnx_callee_eax = (uintptr_t)(&((struct o_101da2e0_v304 *)ebp)->f_530);
-        t32 = (YkWndMapMain_fn_101c8c50((uintptr_t)(&((struct o_101da2e0_v304 *)ebp)->f_530), 0x42u, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
+        pnx_callee_eax = (uintptr_t)(((unsigned char *)((struct o_101da2e0_v304 *)ebp) + XI_BY(0x530, 0x93c)));
+        t32 = (YkWndMapMain_fn_101c8c50((uintptr_t)(((unsigned char *)((struct o_101da2e0_v304 *)ebp) + XI_BY(0x530, 0x93c))), 0x42u, &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
     }
     t33 = (*out_edx);
     if (((struct o_101da2e0_v304 *)ebp)->f_4 == t32)
@@ -597,9 +579,6 @@ E_101da362:;
     return;
 }
 
-#undef YkWndMapMain_fn_101c8c50
-#undef l_10
-#undef l_14
 #undef l_4
 #undef l_8
 #undef l_c

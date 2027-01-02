@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ZoneMap_float_math_large_routine_1016c160.h"
 
-uint32_t ZoneMap_float_math_large_routine(struct o_1001e6d0_1 *arg1, struct o_1016c160_1 *arg2, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t ZoneMap_float_math_large_routine(struct o_10003890_v392 *arg1, struct o_1016c160_1 *arg2, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -125,4 +125,4 @@ L_1016c37b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ZoneMap_float_math_large_routine(a0, a1, a2, a3, a4, a5, a6, a7) ZoneMap_float_math_large_routine((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1016c160_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define ZoneMap_float_math_large_routine(a0, a1, a2, a3, a4, a5, a6, a7) ZoneMap_float_math_large_routine((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_1016c160_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))

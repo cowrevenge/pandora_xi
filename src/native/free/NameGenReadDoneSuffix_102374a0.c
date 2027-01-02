@@ -7,7 +7,7 @@ uint32_t NameGenReadDoneSuffix(uint32_t arg0, uint32_t arg1)
     (void)arg0;
     if (((int32_t)arg1) > 0)
     {
-        g_10668fdc = 1u;
+        *((uintptr_t *)&g_10668c78.a_0[0].p_364) = 1u;
     }
     return arg1;
     return 0u;

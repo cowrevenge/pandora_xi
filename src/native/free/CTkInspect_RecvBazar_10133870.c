@@ -31,7 +31,7 @@ uint32_t CTkInspect_RecvBazar(struct o_10133870_0 *arg3, uint32_t in_edx, uintpt
     }
     eax = g_10480af0.a_0[(int32_t)((uint32_t)t1)];
     edx = t2;
-    t3 = ((struct o_10077cf0_v12 *)eax)->f_128;
+    t3 = ((struct o_10077950_v12 *)eax)->f_128;
     g_105781c0.f_0_1 = (uint8_t)1u;
     if (((uint32_t)t3 >> 9u) & 1u)
     {
@@ -46,13 +46,13 @@ L_1013389b:;
     if ((arg3->f_7f & 2u) != 0u)
     {
         *out_edx = edx;
-        t4 = (YkWndBazarMessage_SetMessage((struct o_101ddae0_0 *)g_10663484, (struct o_10001e70_v187 *)(&arg3->p_4), 1u, eax, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        t4 = (YkWndBazarMessage_SetMessage((struct o_101ddae0_0 *)g_10663484, (struct o_10049570_r *)(&arg3->p_4), 1u, eax, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
         t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
     }
     *out_edx = edx;
-    t6 = (YkWndBazarMessage_SetMessage((struct o_101ddae0_0 *)g_10663484, (struct o_10001e70_v187 *)(&arg3->p_4), 0u, eax, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t6 = (YkWndBazarMessage_SetMessage((struct o_101ddae0_0 *)g_10663484, (struct o_10049570_r *)(&arg3->p_4), 0u, eax, (uint32_t)(*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
     t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return ((uint32_t)t6 & 0xffffff00u) | 1u;

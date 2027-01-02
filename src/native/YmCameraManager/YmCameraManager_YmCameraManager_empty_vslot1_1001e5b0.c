@@ -52,12 +52,12 @@ L_1001e5c0:;
         ecx = g_10456d6c;
         edx = t4;
     }
-    if (((struct o_1001e5b0_v25 **)ecx) != 0)
+    if (((struct o_1001e470_v27 *)ecx) != 0)
     {
         *out_eax = eax;
-        *out_edx = (uintptr_t)(*((struct o_1001e5b0_v25 **)ecx));
-        t5 = *((struct o_1001e5b0_v25 **)ecx);
-        t6 = XI_CALL_AT(0, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1001e5b0_v25 **)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_1001e470_v27 *)ecx)->f_0;
+        t5 = ((struct o_1001e470_v27 *)ecx)->f_0;
+        t6 = XI_CALL_AT(0, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1001e470_v27 *)ecx), (uintptr_t)1u);
         t7 = (*out_edx);
         g_10456d6c = 0u;
         eax = t6;

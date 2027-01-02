@@ -22,7 +22,7 @@ uintptr_t CBaseRenderer_GetSampleTimes(uint32_t pnx_entry, struct o_1025ee00_1 *
     struct o_10028cd0_v255 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100611e0_v23 *t4;
+    struct o_10057fb0_v25993 *t4;
     uintptr_t t5;
     uint32_t t6;
     switch (pnx_entry)

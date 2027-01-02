@@ -4,7 +4,7 @@
 #include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "Lobby_noop_indirect_10044850.h"
 
-void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_t in_esi, struct o_10027de0_9 *machine_esi, uintptr_t *out_esi)
+void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -25,7 +25,7 @@ void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_
     uintptr_t reg_edx = 0u;
     uintptr_t esi;
     uint32_t loc_10;
-    uintptr_t loc_14;
+    uint32_t loc_14;
     uint32_t loc_8;
     uint32_t loc_c;
     uint32_t t1;
@@ -40,7 +40,7 @@ void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_
     switch (pnx_entry)
     {
         case 1:
-            esi = (uintptr_t)machine_esi;
+            esi = machine_esi;
             in_esi = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
@@ -49,7 +49,7 @@ void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_
             *out_esi = l_18.f_0;
             goto E_10055c31;
         case 2:
-            esi = (uintptr_t)machine_esi;
+            esi = machine_esi;
             in_esi = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
@@ -78,19 +78,19 @@ void ease_do_shared_step(uint32_t pnx_entry, struct o_1000f790_1 *self, uintptr_
     loc_c = t2;
     loc_8 = t3;
 E_10055c31:;
-    ((struct o_10055bf0_v10 *)esi)->f_3c = 0x3f800000u;
-    ((struct o_10055bf0_v10 *)esi)->f_28 = (uint32_t)loc_14;
-    ((struct o_10055bf0_v10 *)esi)->f_30 = loc_10;
-    ((struct o_10055bf0_v10 *)esi)->f_14 = (uint32_t)loc_14;
-    ((struct o_10055bf0_v10 *)esi)->f_0 = loc_14;
-    ((struct o_10055bf0_v10 *)esi)->f_34 = loc_c;
-    ((struct o_10055bf0_v10 *)esi)->f_38 = loc_8;
+    ((struct o_10055bf0_v12 *)esi)->f_3c = 0x3f800000u;
+    ((struct o_10055bf0_v12 *)esi)->f_28 = loc_14;
+    ((struct o_10055bf0_v12 *)esi)->f_30 = loc_10;
+    ((struct o_10055bf0_v12 *)esi)->f_14 = loc_14;
+    ((struct o_10055bf0_v12 *)esi)->f_0 = loc_14;
+    ((struct o_10055bf0_v12 *)esi)->f_34 = loc_c;
+    ((struct o_10055bf0_v12 *)esi)->f_38 = loc_8;
     Lobby_noop_indirect();
 E_10055c68:;
     t8 = (uint32_t)((struct o_10027de0_v40 *)g_1047cf7c)->f_a90 - 1u;
     t9 = g_1047cf7c;
     ((struct o_10027de0_v40 *)t9)->f_a90 = t8;
-    ((struct o_10027de0_v40 *)t9)->a_a10[(int32_t)((uint32_t)t8)].f_0 = (uintptr_t)((struct o_10027de0_9 *)esi);
+    ((struct o_10027de0_v40 *)t9)->a_a10[(int32_t)((uint32_t)t8)].f_0 = esi;
     *out_esi = in_esi;
     return;
 }
@@ -102,4 +102,4 @@ E_10055c68:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ease_do_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a4) ease_do_shared_step(((a0) == 0x10055c31u ? 1u : (a0) == 0x10055c68u ? 2u : 0u), (struct o_1000f790_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10027de0_9 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))
+#define ease_do_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a4) ease_do_shared_step(((a0) == 0x10055c31u ? 1u : (a0) == 0x10055c68u ? 2u : 0u), (struct o_1000f790_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -6,7 +6,7 @@ uint32_t YkMyroom_YkMyroom_send_job_change_request(uint32_t in_df, uint32_t in_e
 {
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10001e70_v187 l_18;
+    struct o_10001520_v178 l_18;
     uint8_t l_14;
     uint8_t l_13;
     uint8_t l_4;

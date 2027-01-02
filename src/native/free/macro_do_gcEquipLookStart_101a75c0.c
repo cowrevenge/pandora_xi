@@ -1,17 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a75c0 */
 #define XI_TYPED
 #include "macro_do_gcEquipLookStart_101a75c0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "gcEquipLookNext_100e52c0.h"
 #include "gcEquipLookStart_100e5290.h"
 #include "macro_set_default_name_shared_step_101a74f0.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
@@ -52,20 +46,20 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
         ebp = 0u;
         esi = (uintptr_t)t4;
     L_101a75e2:;
-        if (((struct o_101303e0_v17 *)esi) == 0)
+        if (((struct o_101303e0_v16 *)esi) == 0)
         {
             goto L_101a7647;
         }
-        t6 = arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0;
-        arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0 = (uint8_t)((t6 & 0xfdu) | 1u);
-        t7 = ((struct o_101303e0_v17 *)esi)->f_0;
-        t8 = arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_0;
-        t9 = ((struct o_101303e0_v17 *)esi)->f_5;
+        t6 = arg1->a_10[(int32_t)(((struct o_101303e0_v16 *)esi)->f_0)].f_0;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v16 *)esi)->f_0)].f_0 = (uint8_t)((t6 & 0xfdu) | 1u);
+        t7 = ((struct o_101303e0_v16 *)esi)->f_0;
+        t8 = arg1->a_10[(int32_t)(((struct o_101303e0_v16 *)esi)->f_0)].f_0;
+        t9 = ((struct o_101303e0_v16 *)esi)->f_5;
         arg1->a_10[(int32_t)t7].f_0 = (uint8_t)((uint8_t)((t8 & 3u) ^ (t9 << 2u)));
-        t10 = ((struct o_101303e0_v17 *)esi)->f_4;
-        arg1->a_10[(int32_t)(((struct o_101303e0_v17 *)esi)->f_0)].f_1 = (uint8_t)((uint8_t)t10);
-        t11 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101303e0_v17 *)esi)->f_4;
-        t12 = ((struct o_101303e0_v17 *)esi)->f_5;
+        t10 = ((struct o_101303e0_v16 *)esi)->f_4;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v16 *)esi)->f_0)].f_1 = (uint8_t)((uint8_t)t10);
+        t11 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101303e0_v16 *)esi)->f_4;
+        t12 = ((struct o_101303e0_v16 *)esi)->f_5;
         *out_eax = t12;
         *out_ecx = ((uint32_t)((uintptr_t)(&arg1->a_10[(int32_t)t7]) & 0xffffff00u)) | t10;
         *out_edx = t11;
@@ -82,7 +76,7 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
         {
             eax = (uintptr_t)t13;
             edx = t15;
-            t16 = ((struct o_101303e0_v17 *)esi)->f_0;
+            t16 = ((struct o_101303e0_v16 *)esi)->f_0;
             t17 = *((uint16_t *)eax);
             arg1->a_10[(int32_t)t16].f_2 = (uint16_t)((uint16_t)t17);
             ecx = t16;
@@ -103,8 +97,6 @@ void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t 
 L_101a7647:;
     return;
 }
-
-#undef CTkInspect_fn_100eb490
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define macro_do_gcEquipLookStart(a0, a1, a2, a3, a4, a5, a6) macro_do_gcEquipLookStart((void *)(uintptr_t)(a0), (struct o_101a75c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

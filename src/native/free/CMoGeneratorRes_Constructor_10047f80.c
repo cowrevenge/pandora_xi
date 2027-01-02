@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10047f80 */
 #define XI_TYPED
 #include "CMoGeneratorRes_Constructor_10047f80.h"
+#include "CMoAttachments_Construct_1003b540.h"
 #include "CMoResource_ConstructBase_10071d80.h"
 
-/* not converted yet: CMoAttachments_Construct */
-#ifdef XI_JUDGE32
-#include "CMoAttachments_Construct_1003b540.h"
-#define CMoAttachments_Construct(a0, a1, a2, a3, a4, a5) (CMoAttachments_Construct)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-extern void CMoAttachments_Construct(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
 void CMoGeneratorRes_Constructor(struct o_10047f80_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -43,13 +37,13 @@ void CMoGeneratorRes_Constructor(struct o_10047f80_0 *param_1, uintptr_t *out_ea
     t3 = (*out_edx);
     edx = t3;
     param_1->f_30 = (uintptr_t)c_1032b140;
-    param_1->f_0 = (struct o_100721f0_v22 *)c_1032b114;
-    edi = (uintptr_t)(&param_1->a_34[7].a_0[0].f_4);
+    param_1->f_0 = (uintptr_t)c_1032b114;
+    edi = (uintptr_t)(&param_1->a_34[15]);
     eax = 0u;
     ecx = 0x14u;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
@@ -62,8 +56,6 @@ void CMoGeneratorRes_Constructor(struct o_10047f80_0 *param_1, uintptr_t *out_ea
         return;
     }
 }
-
-#undef CMoAttachments_Construct
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CMoGeneratorRes_Constructor(a0, a1, a2, a3, a4) CMoGeneratorRes_Constructor((struct o_10047f80_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CYyVbMng_fn_1003b4e0_1003b4e0.h"
 
-void CYyVbMng_fn_1003b4e0(uint32_t pnx_entry, struct o_1003b4e0_1 *self, struct o_1003b4e0_2 *in_eax, struct o_1003b4e0_1 *in_ecx, struct o_1003b4e0_4 *in_edx, struct o_1003b4e0_4 *in_esi, uintptr_t *out_esi)
+void CYyVbMng_fn_1003b4e0(uint32_t pnx_entry, struct o_10019240_0 *self, struct o_1003b4e0_2 *in_eax, struct o_10019240_0 *in_ecx, struct o_1003b4e0_4 *in_edx, struct o_1003b4e0_4 *in_esi, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
@@ -91,12 +91,12 @@ E_1003b4ff:;
     }
     eax = self->f_8;
 E_1003b506:;
-    ((struct o_1003b4e0_1 *)esi)->f_8 = eax;
+    ((struct o_10019240_0 *)esi)->f_8 = eax;
     self->f_8 = edx;
     return;
 L_1003b50e:;
 E_1003b50e:;
-    ((struct o_1003b4e0_1 *)edx)->f_8 = eax;
+    ((struct o_10019240_0 *)edx)->f_8 = eax;
     self->f_8 = 0u;
 L_1003b518:;
 E_1003b518:;
@@ -104,4 +104,4 @@ E_1003b518:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyVbMng_fn_1003b4e0(a0, a1, a2, a3, a4, a5, a6, a7) CYyVbMng_fn_1003b4e0(((a0) == 0x1003b4f0u ? 1u : (a0) == 0x1003b4f4u ? 2u : (a0) == 0x1003b4fdu ? 3u : (a0) == 0x1003b4ffu ? 4u : (a0) == 0x1003b506u ? 5u : (a0) == 0x1003b50eu ? 6u : (a0) == 0x1003b518u ? 7u : 0u), (struct o_1003b4e0_1 *)(uintptr_t)(a1), (struct o_1003b4e0_2 *)(uintptr_t)(a2), (struct o_1003b4e0_1 *)(uintptr_t)(a3), (struct o_1003b4e0_4 *)(uintptr_t)(a4), (struct o_1003b4e0_4 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7))
+#define CYyVbMng_fn_1003b4e0(a0, a1, a2, a3, a4, a5, a6, a7) CYyVbMng_fn_1003b4e0(((a0) == 0x1003b4f0u ? 1u : (a0) == 0x1003b4f4u ? 2u : (a0) == 0x1003b4fdu ? 3u : (a0) == 0x1003b4ffu ? 4u : (a0) == 0x1003b506u ? 5u : (a0) == 0x1003b50eu ? 6u : (a0) == 0x1003b518u ? 7u : 0u), (struct o_10019240_0 *)(uintptr_t)(a1), (struct o_1003b4e0_2 *)(uintptr_t)(a2), (struct o_10019240_0 *)(uintptr_t)(a3), (struct o_1003b4e0_4 *)(uintptr_t)(a4), (struct o_1003b4e0_4 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7))

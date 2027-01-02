@@ -23,10 +23,10 @@ void main_inner_step_a(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr
             break;
     }
 E_10016f40:;
-    if (g_10456a34 != 0u)
+    if (g_10456a34 != 0)
     {
     E_10016f49:;
-        if (g_10456a40 != 0u)
+        if (g_10456a40 != 0)
         {
             eax = g_10456a40;
         E_10016f52:;

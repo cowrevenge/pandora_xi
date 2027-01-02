@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "NetCellFont_IsNotControlChar_1011d290.h"
 
-uint32_t NetCellFont_IsNotControlChar(uint32_t arg1, uint32_t in_eax)
+uint32_t NetCellFont_IsNotControlChar(uintptr_t arg1, uintptr_t in_eax)
 {
-    struct o_10064440_0 l_20;
+    struct o_10067de0_1 l_20;
     uint8_t l_1e;
     uint8_t l_1d;
     uint8_t l_1c;
@@ -65,13 +65,25 @@ uint32_t NetCellFont_IsNotControlChar(uint32_t arg1, uint32_t in_eax)
     l_5 = (uint8_t)0x1fu;
     l_4 = (uint8_t)0x7fu;
     l_3 = (uint8_t)0u;
-    eax = (in_eax & 0xffffff00u) | 1u;
-    if (((uint8_t)arg1) == (uint8_t)1u || ((uint8_t)arg1) == (uint8_t)2u || ((uint8_t)arg1) == (uint8_t)3u || ((uint8_t)arg1) == (uint8_t)4u || ((uint8_t)arg1) == (uint8_t)5u || ((uint8_t)arg1) == (uint8_t)6u || ((uint8_t)arg1) == (uint8_t)7u || ((uint8_t)arg1) == (uint8_t)0xau || ((uint8_t)arg1) == (uint8_t)0xbu || ((uint8_t)arg1) == (uint8_t)0xcu || ((uint8_t)arg1) == (uint8_t)0xdu || ((uint8_t)arg1) == (uint8_t)0xeu || ((uint8_t)arg1) == (uint8_t)0xfu || ((uint8_t)arg1) == (uint8_t)0x10u || ((uint8_t)arg1) == (uint8_t)0x11u || ((uint8_t)arg1) == (uint8_t)0x12u || ((uint8_t)arg1) == (uint8_t)0x13u || ((uint8_t)arg1) == (uint8_t)0x14u || ((uint8_t)arg1) == (uint8_t)0x15u || ((uint8_t)arg1) == (uint8_t)0x16u || ((uint8_t)arg1) == (uint8_t)0x17u || ((uint8_t)arg1) == (uint8_t)0x18u || ((uint8_t)arg1) == (uint8_t)0x19u || ((uint8_t)arg1) == (uint8_t)0x1au || ((uint8_t)arg1) == (uint8_t)0x1cu || ((uint8_t)arg1) == (uint8_t)0x1du || ((uint8_t)arg1) == (uint8_t)0x1eu || ((uint8_t)arg1) == (uint8_t)0x1fu || ((uint8_t)arg1) == (uint8_t)0x7fu)
+    eax = ((uint32_t)in_eax & 0xffffff00u) | 1u;
+    ecx = (uintptr_t)(&l_20);
+L_1011d333:;
+    if (((uint8_t)eax) == ((uint8_t)arg1))
     {
-        return eax & 0xffffff00u;
+        goto L_1011d345;
     }
+    if (((struct o_10004f10_v370 *)ecx)[1].f_0 != 0u)
+    {
+        eax = (eax & 0xffffff00u) | ((struct o_10004f10_v370 *)ecx)[1].f_0;
+        ecx = (uintptr_t)((((struct o_10004f10_v370 *)ecx) + (1)));
+        goto L_1011d333;
+    }
+    eax = (eax & 0xffffff00u) | ((struct o_10004f10_v370 *)ecx)[1].f_0;
     return (eax & 0xffffff00u) | 1u;
+L_1011d345:;
+    return eax & 0xffffff00u;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_IsNotControlChar(a0, a1, a2) NetCellFont_IsNotControlChar((a0), (a1))
+#define NetCellFont_IsNotControlChar(a0, a1, a2) NetCellFont_IsNotControlChar((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

@@ -1,6 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10286620 */
 #define XI_TYPED
 #include "sqmdDMBUpdaterEncode_10286620.h"
+#include "sqmdDMBUpdaterEncode_inner_step_10286780.h"
+#include "sqmdDMBUpdaterEncode_inner_step_a_10286750.h"
 #include "sqmdDMBUpdaterEncode_inner_step_b_10286720.h"
 
 /* not converted yet: sq_debug_printf */
@@ -15,39 +17,25 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqmdDMBUpdaterEncode_inner_step_a */
-#ifdef XI_JUDGE32
-#include "sqmdDMBUpdaterEncode_inner_step_a_10286750.h"
-#define sqmdDMBUpdaterEncode_inner_step_a(a0, a1, a2, a3) (sqmdDMBUpdaterEncode_inner_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void sqmdDMBUpdaterEncode_inner_step_a(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-/* not converted yet: sqmdDMBUpdaterEncode_inner_step */
-#ifdef XI_JUDGE32
-#include "sqmdDMBUpdaterEncode_inner_step_10286780.h"
-#define sqmdDMBUpdaterEncode_inner_step(a0, a1) ((uintptr_t)(uint32_t)(sqmdDMBUpdaterEncode_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
-#else
-extern uintptr_t sqmdDMBUpdaterEncode_inner_step(uintptr_t, uintptr_t);
-#endif
-uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_2 *arg1, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_2 *arg1, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
-    uint32_t ebp;
+    uintptr_t ebp;
     uintptr_t ebx;
     uintptr_t ecx;
     uintptr_t edx;
@@ -382,13 +370,13 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
                     *out_edx = t12;
                     {
                         pnx_callee_eax = (*out_eax);
-                        t13 = (sqmdDMBUpdaterEncode_inner_step_a((uintptr_t)arg1, t12, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+                        t13 = (sqmdDMBUpdaterEncode_inner_step_a((struct o_10286750_0 *)arg1, t12, &pnx_callee_eax, out_ecx), pnx_callee_eax);
                     }
                     t14 = (*out_ecx);
                     t15 = (uint32_t)(*out_edx);
                     *out_ecx = t14;
                     *out_edx = t15;
-                    t16 = sqmdDMBUpdaterEncode_inner_step((uintptr_t)arg1, ebp);
+                    t16 = sqmdDMBUpdaterEncode_inner_step((struct o_10286780_0 *)arg1, ebp);
                     t17 = (*out_ecx);
                     t18 = (uint32_t)(*out_edx);
                     if (t13 == 0xefbeddbau)
@@ -410,7 +398,7 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
                 E_102866d5:;
                     t19 = (((uint32_t)esi | 0xffffbc00u) << 0x10u) | (uint32_t)eax;
                     arg1->f_40[(int32_t)((uint32_t)ebx)] = t19;
-                    ebp = ebp + 1u;
+                    ebp = (uint32_t)ebp + 1u;
                 }
                 else
                 {
@@ -418,7 +406,7 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
                     if (eax == 0x1c0003u)
                     {
                     E_1028667d:;
-                        t4 = ((struct o_1006d9c0_v114 *)esi)->f_24;
+                        t4 = ((struct o_10005a40_v6049 *)esi)->f_24;
                         *out_eax = eax;
                         *out_ecx = ecx;
                         *out_edx = t4;
@@ -460,7 +448,7 @@ uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, void *self, struct o_10286620_
                     else
                     {
                     E_10286660:;
-                        t1 = (uint32_t)((int16_t)((struct o_1007b710_v97 *)esi)->f_2);
+                        t1 = (uint32_t)((int16_t)((struct o_10023bd0_v525 *)esi)->f_2);
                         *out_ebx = ebx;
                         *out_ecx = t1;
                         *out_edx = edx;
@@ -505,14 +493,12 @@ E_102866e9:;
     t21 = (*out_edx);
     ecx = t20;
     edx = t21;
-    ebp = ebp + 1u;
+    ebp = (uint32_t)ebp + 1u;
     goto L_10286703;
     return 0u;
 }
 
 #undef sq_debug_printf
-#undef sqmdDMBUpdaterEncode_inner_step_a
-#undef sqmdDMBUpdaterEncode_inner_step
 #undef l_10
 #undef l_18
 #undef l_4
@@ -520,4 +506,4 @@ E_102866e9:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdDMBUpdaterEncode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) sqmdDMBUpdaterEncode(((a0) == 0x10286636u ? 1u : (a0) == 0x10286637u ? 2u : (a0) == 0x10286645u ? 3u : (a0) == 0x10286652u ? 4u : (a0) == 0x10286659u ? 5u : (a0) == 0x10286660u ? 6u : (a0) == 0x1028667du ? 7u : (a0) == 0x10286691u ? 8u : (a0) == 0x102866a0u ? 9u : (a0) == 0x102866b0u ? 10u : (a0) == 0x102866ceu ? 11u : (a0) == 0x102866d5u ? 12u : (a0) == 0x102866e9u ? 13u : (a0) == 0x102866f9u ? 14u : (a0) == 0x10286703u ? 15u : (a0) == 0x1028670fu ? 16u : (a0) == 0x10286710u ? 17u : 0u), (void *)(uintptr_t)(a1), (struct o_10286620_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))
+#define sqmdDMBUpdaterEncode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18) (XI_SP(a11) sqmdDMBUpdaterEncode(((a0) == 0x10286636u ? 1u : (a0) == 0x10286637u ? 2u : (a0) == 0x10286645u ? 3u : (a0) == 0x10286652u ? 4u : (a0) == 0x10286659u ? 5u : (a0) == 0x10286660u ? 6u : (a0) == 0x1028667du ? 7u : (a0) == 0x10286691u ? 8u : (a0) == 0x102866a0u ? 9u : (a0) == 0x102866b0u ? 10u : (a0) == 0x102866ceu ? 11u : (a0) == 0x102866d5u ? 12u : (a0) == 0x102866e9u ? 13u : (a0) == 0x102866f9u ? 14u : (a0) == 0x10286703u ? 15u : (a0) == 0x1028670fu ? 16u : (a0) == 0x10286710u ? 17u : 0u), (void *)(uintptr_t)(a1), (struct o_10286620_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18)))

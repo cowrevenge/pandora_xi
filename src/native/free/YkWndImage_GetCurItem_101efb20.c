@@ -28,12 +28,12 @@ struct o_101e8570_t3 *YkWndImage_GetCurItem(struct o_101efb20_0 *self, double *p
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (((int16_t)self->f_7a) <= 0)
+    if (((int16_t)self->a_0_148[0].f_7a_2) <= 0)
     {
         loc_4 = (uintptr_t)self;
         goto L_101efbee;
     }
-    eax = (uint32_t)((int16_t)self->f_7a);
+    eax = (uint32_t)((int16_t)self->a_0_148[0].f_7a_2);
     ebx = (uintptr_t)self->f_94;
     ebp = 0u;
     loc_4 = (uintptr_t)self;
@@ -54,16 +54,16 @@ L_101efb3b:;
         goto L_101efbde;
     }
 L_101efb5b:;
-    t2 = (uint32_t)((int16_t)self->f_1c);
-    t3 = (uint32_t)((int16_t)self->f_6c);
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t2)) * xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58))) + ((double)self->f_24)) + ((double)g_10329a08)) + ((double)((int32_t)t3)));
-    d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->f_58));
+    t2 = (uint32_t)((int16_t)self->a_0_148[0].f_1c_2);
+    t3 = (uint32_t)((int16_t)self->a_0_148[0].f_6c_2);
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t2)) * xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->a_0_148[0].f_58_4))) + ((double)self->f_24_4)) + ((double)g_10329a08)) + ((double)((int32_t)t3)));
+    d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)self->a_0_148[0].f_58_4));
     xi_fpush(pnx_st, pnx_top, d4);
     t6 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
-    t7 = (uint32_t)((int16_t)self->f_1e);
-    t8 = (uint32_t)((int16_t)self->f_6e);
+    t7 = (uint32_t)((int16_t)self->a_0_148[0].f_1e_2);
+    t8 = (uint32_t)((int16_t)self->a_0_148[0].f_6e_2);
     t9 = ((struct o_101efb20_v1 *)ebx)->f_6;
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t7)) * d5) + ((double)self->f_28)) + ((double)g_10329a08)) + ((double)((int32_t)t8)));
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t7)) * d5) + ((double)self->f_28_4)) + ((double)g_10329a08)) + ((double)((int32_t)t8)));
     xi_fpush(pnx_st, pnx_top, d10);
     t11 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     if (((int32_t)(((uint32_t)((int16_t)t9)) - ((uint32_t)((int16_t)t6)))) >= 0)
@@ -92,9 +92,9 @@ L_101efb5b:;
         goto L_101efbf6;
     }
 L_101efbde:;
-    if (((int32_t)(ebp + 1u)) < ((int16_t)self->f_7a))
+    if (((int32_t)(ebp + 1u)) < ((int16_t)self->a_0_148[0].f_7a_2))
     {
-        eax = (uint32_t)((int16_t)self->f_7a);
+        eax = (uint32_t)((int16_t)self->a_0_148[0].f_7a_2);
         ebx = (uintptr_t)((((struct o_101efb20_v1 *)ebx) + (1)));
         ebp = ebp + 1u;
         goto L_101efb3b;

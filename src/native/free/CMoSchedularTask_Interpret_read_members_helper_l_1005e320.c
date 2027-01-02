@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_read_members_helper_l_1005e320.h"
 
-uint32_t CMoSchedularTask_Interpret_read_members_helper_l(struct o_1005e320_0 *self)
+uintptr_t CMoSchedularTask_Interpret_read_members_helper_l(struct o_10057fb0_v28383 *self)
 {
     struct o_1005e320_v0 *ptr = self->f_c;
     return (uint32_t)((uint32_t)((uint32_t)((int32_t)((int16_t)ptr->f_1e))));
@@ -10,4 +10,4 @@ uint32_t CMoSchedularTask_Interpret_read_members_helper_l(struct o_1005e320_0 *s
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_read_members_helper_l(a0) CMoSchedularTask_Interpret_read_members_helper_l((struct o_1005e320_0 *)(uintptr_t)(a0))
+#define CMoSchedularTask_Interpret_read_members_helper_l(a0) ((uint32_t)(uintptr_t)CMoSchedularTask_Interpret_read_members_helper_l((struct o_10057fb0_v28383 *)(uintptr_t)(a0)))

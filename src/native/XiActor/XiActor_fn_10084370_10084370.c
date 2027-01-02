@@ -5,12 +5,12 @@
 
 uintptr_t XiActor_fn_10084370(struct o_10084370_0 *self, uintptr_t eax_in, uintptr_t eax, uintptr_t ecx, uintptr_t arg_0x4)
 {
-    struct o_10084350_v0 *target_self = self->f_70;
+    struct o_10084370_v0 *target_self = self->f_70;
     if (target_self == 0)
     {
         return (uint32_t)eax_in & 0xFFFFFF00u;
     }
-    return CalcMove_fn_100956a0((struct o_10095680_0 *)target_self, arg_0x4);
+    return CalcMove_fn_100956a0((struct o_10084350_v0 *)target_self, arg_0x4);
     return 0u;
 }
 

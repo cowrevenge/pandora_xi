@@ -32,24 +32,22 @@ void CMoDistModelElem_forward_indirect_forward_helper_shared_step(uint32_t pnx_e
         default:
             break;
     }
-E_1006adc0:;
     if (self->f_0 == 0xffffffffu)
     {
         goto L_1006aded;
     }
     ecx = self->f_0;
 E_1006adca:;
-    t1 = ((struct o_10040220_v657 *)g_1047bfa8)->f_ebc;
+    t1 = ((struct o_1003d220_v238 *)g_1047bfa8)->f_ebc;
     *out_eax = t1;
     *out_edx = *((uintptr_t *)t1);
     t2 = *((uintptr_t *)t1);
-    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003e9a0_v67 *)t2)->f_e0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t1, (uintptr_t)ecx);
+    t3 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003d9a0_v172 *)t2)->f_e0, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)ecx);
     t4 = (*out_edx);
     self->f_0 = 0xffffffffu;
     *out_esi = in_esi;
     *out_edx = t4;
     CMoDistModelElem_forward_indirect_forward_helper_shared_step_inner_step((struct o_1006ae10_0 *)self);
-    return;
     return;
 L_1006aded:;
 E_1006aded:;

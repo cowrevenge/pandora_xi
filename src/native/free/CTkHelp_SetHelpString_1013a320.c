@@ -1,22 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013a320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013a320 */
+#define XI_TYPED
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "KaHelpMes_SetHelpMes_10221030.h"
 
-uint32_t CTkHelp_SetHelpString(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkHelp_SetHelpString(uintptr_t in_eax, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t in0_ecx = (*out_ecx);
-    uint32_t self = in0_ecx;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    return KaHelpMes_SetHelpMes(XI_CAST(unsigned char *, self + 0x20u), arg_0x4, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, (pnx_sp0_src - 0x0u), arg_0x8, (arg_0x8 >> 16), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    uintptr_t reg_esi = 0u;
+    struct o_1013a320_4 *in0_ecx = ((struct o_1013a320_4 *)(*out_ecx));
+    struct o_1013a320_4 *self = in0_ecx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    return (XI_AT(0) KaHelpMes_SetHelpMes((struct o_10221030_0 *)(&self->a_20[0]), arg_0x4, 0u, reg_ebp, reg_ebx, reg_edi, in_edx, reg_esi, arg_0x8, (uint32_t)arg_0x8 >> 16, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkHelp_SetHelpString(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a1) CTkHelp_SetHelpString((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

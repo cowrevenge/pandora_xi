@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10068360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10068360 */
+#define XI_TYPED
 #include "script_do_script_stack_push_value_inner_step_10068360.h"
 
-uint32_t script_do_script_stack_push_value_inner_step(uint32_t *param_1, uint32_t param_2)
+uintptr_t script_do_script_stack_push_value_inner_step(struct o_1005e3a0_0 *param_1, uintptr_t param_2)
 {
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(param_2));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1) + 4u), (uint32_t)(3u));
-    return (uint32_t)(uintptr_t)(param_1);
+    param_1->f_0 = param_2;
+    param_1->f_4 = 3u;
+    return (uintptr_t)param_1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_do_script_stack_push_value_inner_step(a0, a1) ((uint32_t)(uintptr_t)script_do_script_stack_push_value_inner_step((struct o_1005e3a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

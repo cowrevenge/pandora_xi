@@ -23,7 +23,7 @@ uintptr_t aix_dat_filename(struct o_10223bb0_0 *self, uint32_t in_edx, uintptr_t
     *out_edx = in_edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (KaComDataBuf_Init((struct o_10001e70_v187 *)self, (struct o_10001e70_v187 *)(&self->p_160), 0xb00u, reg_esi, &pnx_callee_eax), pnx_callee_eax);
+        t1 = (KaComDataBuf_Init((struct o_10001520_v178 *)self, (struct o_10001520_v178 *)(&self->p_160), 0xb00u, reg_esi, &pnx_callee_eax), pnx_callee_eax);
     }
     t2 = (uint32_t)(*out_edx);
     self->f_1760 = 0u;

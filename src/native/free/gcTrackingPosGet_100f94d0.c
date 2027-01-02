@@ -9,7 +9,7 @@ void gcTrackingPosGet(uintptr_t *out_eax)
     {
         iVar1 = 0;
     }
-    *out_eax = (uintptr_t)((struct x_KzFQuat *)iVar1);
+    *out_eax = (uintptr_t)((struct o_10003710_v59 *)iVar1);
     return;
 }
 

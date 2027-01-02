@@ -25,8 +25,8 @@ void YkWndTrack_Show(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintp
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = g_10663894;
     *out_ecx = (uintptr_t)(&g_10621838);
-    CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (uintptr_t)((struct o_101f8950_v35 *)g_10663894)->f_8, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)((struct o_101f8950_v35 *)g_10663894)->f_8);
-    (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), (uintptr_t)((struct o_101f8950_v35 *)g_10663894)->f_8, 0, (*out_edx), out_edx), 0u);
+    CTkMenuMng_CTkMenuMng_OpenDrawMenu(-8, 0x0u, (*out_ecx), (*out_ecx), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, ((struct o_101f8950_v35 *)g_10663894)->f_8, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, ((struct o_101f8950_v35 *)g_10663894)->f_8);
+    (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), ((struct o_101f8950_v35 *)g_10663894)->f_8, 0, (*out_edx), out_edx), 0u);
     return;
 }
 

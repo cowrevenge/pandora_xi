@@ -13,18 +13,18 @@ void TargetMenu_Init(struct o_1015af80_0 *param_1, uintptr_t in_esi, uintptr_t *
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     *out_edx = in_edx;
-    t1 = NetCellFont_ClearWords((struct o_10023290_v50 *)param_1);
+    t1 = NetCellFont_ClearWords((struct o_100224d0_v747 *)param_1);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
     param_1->f_14cc = 0;
     (XI_AT(-8) TargetMenu_ResetState((struct o_1015afa0_0 *)param_1, 0u, out_edx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     edx = t3;
     *out_esi = in_esi;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     {
         *out_eax = (uintptr_t)param_1;
         return;

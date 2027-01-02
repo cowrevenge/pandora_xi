@@ -7,7 +7,7 @@ uintptr_t CTkInputCtrl_fn_10014cf0(uintptr_t in_eax, uintptr_t in_fswx, double *
     double d1;
     uint32_t eax;
     uintptr_t ecx;
-    d1 = (double)((struct o_10014cf0_v5 *)g_104568fc)->f_28;
+    d1 = (double)((struct o_10001520_v99 *)g_104568fc)->f_28;
     if (!(d1 < ((double)g_1032961c)))
     {
         eax = ((uint32_t)in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)g_1032961c, (*pnx_top), 0u, (uint32_t)in_fswx));
@@ -18,7 +18,7 @@ uintptr_t CTkInputCtrl_fn_10014cf0(uintptr_t in_eax, uintptr_t in_fswx, double *
     xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return eax;
 L_10014d0d:;
-    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014cf0_v5 *)ecx)->f_28);
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10001520_v99 *)ecx)->f_28);
     return eax;
     return eax;
 }

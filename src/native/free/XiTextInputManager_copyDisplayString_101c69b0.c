@@ -4,7 +4,7 @@
 
 uintptr_t XiTextInputManager_copyDisplayString(struct o_101c69b0_0 *self, uint32_t in_edx)
 {
-    return XI_CALL((uintptr_t)self->f_c->f_0->f_10, 0x17u, (uintptr_t)self->f_c->f_0, (uintptr_t)self->f_c, (uintptr_t)in_edx, 0u);
+    return (uintptr_t)XI_CALL((uintptr_t)(*self->f_c)->f_10, 0x17u, (uintptr_t)(*self->f_c), (uintptr_t)self->f_c, (uintptr_t)in_edx, 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

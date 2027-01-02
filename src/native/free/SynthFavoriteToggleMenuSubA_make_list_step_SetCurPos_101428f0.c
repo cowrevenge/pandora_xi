@@ -4,7 +4,7 @@
 #include "CTkItemData_GetItemDataMenber_wrapper_shared_step_10141e70.h"
 #include "YkWndList_SetCurPos_101f7080.h"
 
-uint32_t SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -43,7 +43,7 @@ uint32_t SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, u
         goto L_10142924;
     }
     esi = ((struct o_10142410_v76 *)ecx)->f_38;
-    edi = (in_edi & 0xffff0000u) | ((struct o_10142410_v76 *)ecx)->f_20;
+    edi = ((uint32_t)in_edi & 0xffff0000u) | ((struct o_10142410_v76 *)ecx)->f_20;
     if (((int16_t)edi) <= 0)
     {
         edx = 0u;
@@ -73,4 +73,4 @@ L_10142930:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(a0, a1, a2, a3) (XI_SP(a2) SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(a0, a1, a2, a3) (XI_SP(a2) SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

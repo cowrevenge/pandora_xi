@@ -20,7 +20,7 @@ void YmTask_dtor_forward_helper_inner_step_inner_step_d(uintptr_t in_edx, uintpt
     uintptr_t t2;
     uint32_t t3;
     uintptr_t t4;
-    struct o_10114e30_v25 *t5;
+    struct o_100e2860_t3 *t5;
     uint32_t t6;
     uintptr_t t7;
     uint32_t t8;

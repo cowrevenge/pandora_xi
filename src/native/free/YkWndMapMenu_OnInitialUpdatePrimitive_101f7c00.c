@@ -13,9 +13,9 @@ void YkWndMapMenu_OnInitialUpdatePrimitive(struct o_1012e6d0_v172 *param_1, uint
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint8_t bVar1;
-    if (param_1->a_0[0].f_8 != 0)
+    if (param_1->a_0[0].f_8_4 != 0)
     {
-        if (((g_10485824.f_0_4 & 1) == 0) || (((struct o_1007d2c0_v32 *)g_10663888)->f_10c != '\0'))
+        if (((g_10485824.f_0_4 & 1) == 0) || (((struct o_1007d2c0_v32 *)g_10663888)->a_0[1].f_78_1 != '\0'))
         {
             bVar1 = 1;
         }

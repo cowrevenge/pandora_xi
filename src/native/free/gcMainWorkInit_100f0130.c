@@ -4,17 +4,11 @@
 #include "FDtXiInit_10114b60.h"
 #include "POLSTAT_Init_100f7790.h"
 #include "PolSysInit_100f10a0.h"
+#include "fn_10312090_10312090.h"
 #include "gcFriendInit_100e6220.h"
 #include "gcMainDivisionInit_100f05c0.h"
 #include "gcPolMessageInit_100f76b0.h"
 
-/* not converted yet: fn_10312090 */
-#ifdef XI_JUDGE32
-#include "fn_10312090_10312090.h"
-#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t gcMainWorkInit(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, uint32_t arg7, uintptr_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -303,7 +297,7 @@ E_100f015c:;
     ecx = 0x5448u;
     while ((uint32_t)ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        ((struct o_100d7ed0_v9 *)edi)->f_0 = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -314,18 +308,18 @@ E_100f015c:;
 E_100f0176:;
     t2 = g_104df770 + 0x14u;
     *out_ecx = t2;
-    fn_10312090(t2, arg5, 0x50u, arg5, (*out_edx), out_edx);
+    fn_10312090((struct o_10001520_v178 *)t2, arg5, 0x50u, arg5, (*out_edx), out_edx);
     t3 = (*out_ecx);
     ecx = t3;
 E_100f018c:;
     t4 = g_104df770 + 0xb8u;
-    t5 = fn_10312090(t4, arg4, 0x10u, t4, (*out_edx), out_edx);
+    t5 = fn_10312090((struct o_10001520_v178 *)t4, arg4, 0x10u, t4, (*out_edx), out_edx);
     eax = t5;
 E_100f01a3:;
     t6 = g_104df770 + 0xc8u;
     *out_ecx = arg6;
     *out_edx = t6;
-    t7 = fn_10312090(t6, arg6, 0x50u, eax, (*out_edx), out_edx);
+    t7 = fn_10312090((struct o_10001520_v178 *)t6, arg6, 0x50u, eax, (*out_edx), out_edx);
     t8 = (*out_ecx);
     t9 = (uint32_t)(*out_edx);
     eax = t7;
@@ -445,7 +439,6 @@ E_100f0294:;
     return (uint32_t)eax & 0xffffff00u;
 }
 
-#undef fn_10312090
 #undef l_4
 #undef l_8
 

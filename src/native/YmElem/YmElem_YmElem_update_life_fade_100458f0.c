@@ -18,7 +18,7 @@ uintptr_t YmElem_YmElem_update_life_fade(struct o_100458f0_0 *self, uintptr_t in
     }
     eax = xi_fsw(d1, (double)g_10329a18, (*pnx_top), 0u, (uint32_t)in_fswx) & 0x100u;
     d2 = (double)((float)((double)self->f_12c));
-    ((XI_AT(-8) CMoOtTask_OnMove_shared_step((struct o_100555b0_0 *)self, cow_f2bits(d2), cow_f2bits(d2), &pnx_callee_eax)), (uint32_t)pnx_callee_eax);
+    ((XI_AT(-8) CMoOtTask_OnMove_shared_step((struct o_100555b0_0 *)self, cow_f2bits(d2), cow_f2bits(d2), &pnx_callee_eax)), pnx_callee_eax);
     return reg_eax;
 L_10045915:;
     *(uint32_t *)&self->f_138 = 0x3f800000u;

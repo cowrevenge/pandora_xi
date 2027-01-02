@@ -10,23 +10,23 @@ void gcStepRecvReply_inner_step_a(struct o_10106c80_1 *param_1, uintptr_t param_
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (param_3->f_0_2 >= 0x14u)
+    if (param_3->f_0 >= 0x14u)
     {
         goto L_10106d25;
     }
-    eax = ((uint32_t)in_eax & 0xffff0000u) | param_3->f_0_2;
+    eax = ((uint32_t)in_eax & 0xffff0000u) | param_3->f_0;
     param_3->a_4[(uint16_t)((uint32_t)eax)].f_0 = (uint16_t)param_1->f_0;
     t1 = param_1->f_2;
-    param_3->a_4[param_3->f_0_2].f_4 = t1;
+    param_3->a_4[param_3->f_0].f_4 = t1;
     t2 = param_1->f_6;
-    param_3->a_4[param_3->f_0_2].f_8 = t2;
+    param_3->a_4[param_3->f_0].f_8 = t2;
     if ((uintptr_t)(&param_1->p_a) > param_2)
     {
         eax = (uintptr_t)(&param_1->p_a);
         goto L_10106d27;
     }
-    t3 = param_3->f_0_2;
-    param_3->f_0_2 = (uint16_t)((uint16_t)(t3 + 1u));
+    t3 = param_3->f_0;
+    param_3->f_0 = (uint16_t)((uint16_t)(t3 + 1u));
     {
         *out_eax = (uintptr_t)(&param_1->p_a);
         return;

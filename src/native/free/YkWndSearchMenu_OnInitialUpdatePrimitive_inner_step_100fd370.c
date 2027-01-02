@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step_100fd370.h"
 
-void YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(struct o_100fd370_0 *param_1, uintptr_t *out_eax)
+void YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     uintptr_t eax;
     if (param_1 != 0)
     {
-        eax = (uintptr_t)param_1;
+        eax = param_1;
         goto L_100fd381;
     }
     if (g_104dfd98 == 0)
@@ -43,4 +43,4 @@ L_100fd39c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(a0, a1) YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step((struct o_100fd370_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step(a0, a1) YkWndSearchMenu_OnInitialUpdatePrimitive_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

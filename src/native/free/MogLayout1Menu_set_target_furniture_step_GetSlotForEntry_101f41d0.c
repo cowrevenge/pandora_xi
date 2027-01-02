@@ -1,31 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f41d0 */
 #define XI_TYPED
 #include "MogLayout1Menu_set_target_furniture_step_GetSlotForEntry_101f41d0.h"
+#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "FaqHelp_GetSlotForEntry_1021cb80.h"
 
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
-#include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
-void MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(uint32_t pnx_entry, struct o_100e76c0_0 *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uintptr_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(uint32_t pnx_entry, struct o_100e76c0_0 *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100e76c0_0 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_14;
+    struct o_10005a40_v6146 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -43,7 +32,7 @@ void MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(uint32_t pnx_entry
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_10001e70_v187 *t3;
+    struct o_10001520_v178 *t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -355,7 +344,7 @@ E_101f41ed:;
             t3 = g_10621808;
             {
                 pnx_callee_eax = (*out_eax);
-                t4 = CTkItemData_LoadItemDataNow_NOICON(-28, 0x0u, (uintptr_t)t3, *((uint16_t *)esi), (*out_edi), (*out_edx), (*out_esi), (*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+                t4 = (XI_AT(-28) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t3, *((uint16_t *)esi), (*out_edi), (*out_edx), (*out_esi), (void *)(*out_edi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             }
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -414,7 +403,6 @@ E_101f4266:;
     return;
 }
 
-#undef CTkItemData_LoadItemDataNow_NOICON
 #undef l_10
 #undef l_14
 #undef l_4
@@ -422,4 +410,4 @@ E_101f4266:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(((a0) == 0x101f41e7u ? 1u : (a0) == 0x101f41edu ? 2u : (a0) == 0x101f41fcu ? 3u : (a0) == 0x101f41fdu ? 4u : (a0) == 0x101f420bu ? 5u : (a0) == 0x101f4220u ? 6u : (a0) == 0x101f4239u ? 7u : (a0) == 0x101f423eu ? 8u : (a0) == 0x101f4244u ? 9u : (a0) == 0x101f424du ? 10u : (a0) == 0x101f4253u ? 11u : (a0) == 0x101f425au ? 12u : (a0) == 0x101f4260u ? 13u : (a0) == 0x101f4265u ? 14u : (a0) == 0x101f4266u ? 15u : 0u), (struct o_100e76c0_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a12) MogLayout1Menu_set_target_furniture_step_GetSlotForEntry(((a0) == 0x101f41e7u ? 1u : (a0) == 0x101f41edu ? 2u : (a0) == 0x101f41fcu ? 3u : (a0) == 0x101f41fdu ? 4u : (a0) == 0x101f420bu ? 5u : (a0) == 0x101f4220u ? 6u : (a0) == 0x101f4239u ? 7u : (a0) == 0x101f423eu ? 8u : (a0) == 0x101f4244u ? 9u : (a0) == 0x101f424du ? 10u : (a0) == 0x101f4253u ? 11u : (a0) == 0x101f425au ? 12u : (a0) == 0x101f4260u ? 13u : (a0) == 0x101f4265u ? 14u : (a0) == 0x101f4266u ? 15u : 0u), (struct o_100e76c0_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

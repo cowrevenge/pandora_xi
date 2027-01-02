@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029cf10 */
 #define XI_TYPED
 #include "R3MA_MIME_ParseHeaders_1029cf10.h"
+#include "R3MA_in_file_sqmdScript_1029d050.h"
 #include "R3MA_in_file_sqmdScript_a_1029cfe0.h"
 #include "sqParserIsDelimiter_102afbc0.h"
 
@@ -16,37 +17,25 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: R3MA_in_file_sqmdScript */
-#ifdef XI_JUDGE32
-#include "R3MA_in_file_sqmdScript_1029d050.h"
-#ifdef XI_STACK
-#define R3MA_in_file_sqmdScript(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(R3MA_in_file_sqmdScript)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define R3MA_in_file_sqmdScript(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(R3MA_in_file_sqmdScript)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t R3MA_in_file_sqmdScript(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define R3MA_in_file_sqmdScript(sp, ...) (R3MA_in_file_sqmdScript)(__VA_ARGS__)
-#endif
 uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_100384b0_1 **)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     uintptr_t l_8;
-    struct o_100da750_v752 *l_4;
+    struct o_100384b0_1 *l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebp = 0u;
@@ -74,7 +63,7 @@ uint32_t R3MA_MIME_ParseHeaders(void *self, uint32_t in_edx, uintptr_t *out_eax,
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    struct o_100da750_v752 *t26;
+    struct o_100384b0_1 *t26;
     uintptr_t t27;
     uint32_t t28;
     uintptr_t t29;
@@ -163,7 +152,7 @@ L_1029cf8d:;
     l_c.f_0 = t17;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
-    t18 = (XI_AT(-16) R3MA_in_file_sqmdScript_a(((void *)(*out_ecx)), (struct o_100da750_v752 *)t17, (*out_eax), t17, &pnx_callee_eax, out_ecx, out_edx));
+    t18 = (XI_AT(-16) R3MA_in_file_sqmdScript_a(((void *)(*out_ecx)), (struct o_100384b0_1 *)t17, (*out_eax), t17, &pnx_callee_eax, out_ecx, out_edx));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     if (t18 == 0)
@@ -204,14 +193,13 @@ L_1029cfca:;
     l_10.f_0 = t27;
     *out_eax = eax;
     *out_edx = t27;
-    t28 = ((uint32_t)R3MA_in_file_sqmdScript(-20, (uintptr_t)t26, t27, (uintptr_t)t26, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
+    t28 = (XI_AT(-20) R3MA_in_file_sqmdScript((void *)t26, t27, (uintptr_t)t26, (*out_eax), reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_ecx, out_edx));
     t29 = (*out_edx);
     *out_edx = t29;
     return t28;
 }
 
 #undef sq_debug_printf
-#undef R3MA_in_file_sqmdScript
 #undef l_10
 #undef l_14
 #undef l_18

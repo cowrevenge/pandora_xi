@@ -8,7 +8,7 @@
 #include "NT_wraps_ntGameInit_do_ntTimeNowGet_100d9990.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t NT_do_get_instance(struct o_10028cd0_v170 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t NT_do_get_instance(struct o_10005a40_v6916 *self, uint32_t in_ebx, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -176,4 +176,4 @@ L_100d9a2d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_do_get_instance(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) NT_do_get_instance((struct o_10028cd0_v170 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define NT_do_get_instance(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) NT_do_get_instance((struct o_10005a40_v6916 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

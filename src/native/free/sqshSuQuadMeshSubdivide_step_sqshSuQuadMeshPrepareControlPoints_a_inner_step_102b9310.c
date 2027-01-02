@@ -3,14 +3,14 @@
 #include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step_102b9310.h"
 #include "sqgxVertexShaderSelect_compute_indirect_10284ef0.h"
 
-void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step(struct o_102b9310_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step(struct o_102b9310_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = in_eax;
+    uintptr_t reg_eax = in_eax;
     uint32_t reg_esi = 0u;
     uint32_t in_esi = 0u;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -29,7 +29,7 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     t1 = param_1->f_20;
     param_1->f_8 = t1;
@@ -46,10 +46,10 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
     reg_eax = t4;
     *out_ecx = t5;
     {
-        pnx_callee_eax = reg_eax;
+        pnx_callee_eax = (uint32_t)reg_eax;
         t7 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
-    t8 = (uint32_t)(*out_ecx);
+    t8 = (*out_ecx);
     eax = t7;
     ecx = t8;
     if ((eax & 0x20000u) != 0u)
@@ -77,7 +77,7 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
     }
     reg_eax = eax;
     {
-        pnx_callee_eax = reg_eax;
+        pnx_callee_eax = (uint32_t)reg_eax;
         t15 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     }
     eax = t15;
@@ -97,4 +97,4 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step(a0, a1, a2, a3) sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step((struct o_102b9310_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step(a0, a1, a2, a3) sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_step((struct o_102b9310_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

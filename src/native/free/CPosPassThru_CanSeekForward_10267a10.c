@@ -1,34 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267a10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10267a10 */
+#define XI_TYPED
 #include "CPosPassThru_CanSeekForward_10267a10.h"
 #include "CPosPassThru_GetPeer_10267290.h"
 
-uint32_t CPosPassThru_CanSeekForward(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CPosPassThru_CanSeekForward(struct o_10267a10_0 *arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_edi = in_edi;
-    uint32_t reg_esi = in_esi;
-    uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct o_n22630 **)(uintptr_t)(xi_my + (4)))
+#else
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_100013c0_t3 l_8;
+    struct o_10005a40_v6732 l_4;
+    struct o_n22630 *arg_at_4;
+    arg_at_4 = (struct o_n22630 *)arg1;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_edi = in_edi;
+    uintptr_t reg_esi = in_esi;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+    uintptr_t t3;
+    struct o_10267a10_v25 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    l_4.f_0 = (uintptr_t)(&arg_at_4);
+    *out_eax = (uintptr_t)(&arg_at_4);
     *out_edx = in_edx;
-    { pnx_callee_eax = (*out_eax); t1 = CPosPassThru_GetPeer(0u, XI_CAST(unsigned char *, arg1 - 4u), reg_edi, reg_esi, reg_edi, reg_esi, (pnx_sp0_src - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi); }
-    t2 = (*out_ecx);
+    {
+        pnx_callee_eax = (*out_eax);
+        t1 = (XI_AT(-8) CPosPassThru_GetPeer(0u, (struct o_10267290_1 *)(((struct o_n22640 *)((unsigned char *)arg1 - 4))), reg_edi, reg_esi, (struct x_XiDateTime *)reg_edi, reg_esi, &arg_at_4, &pnx_callee_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    }
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
         edx = t3;
@@ -36,18 +52,18 @@ uint32_t CPosPassThru_CanSeekForward(uint32_t arg1, uint32_t arg2, uint32_t in_e
     else
     {
         ecx = t2;
-        xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
+        l_4.f_0 = in_esi;
+        l_8.f_0 = in_edi;
+        l_c.f_0 = arg2;
+        l_10.f_0 = (uintptr_t)arg1;
         *out_eax = arg2;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1));
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg1));
-        t5 = pnx_gcall_at((pnx_sp0_src - 0x8u), xi_ld32(XI_PTR(unsigned char *, t4 + 0x40u)), 0x12u, 0u, ecx, 0u, 2u, arg1, arg2);
+        *out_edx = (uintptr_t)arg1->f_0;
+        t4 = arg1->f_0;
+        t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_40, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
         t6 = (*out_edx);
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
+        l_c.f_0 = (uintptr_t)arg1;
         *out_edx = t6;
-        pnx_gcall_at((pnx_sp0_src - 0x8u), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1)) + 8u)), 0x12u, 0u, xi_ld32(XI_PTR(unsigned char *, arg1)), 0u, 1u, arg1);
+        XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)arg1->f_0, (uintptr_t)0u, 1u, (uintptr_t)arg1);
         t7 = (*out_edx);
         eax = t5;
         edx = t7;
@@ -55,3 +71,12 @@ uint32_t CPosPassThru_CanSeekForward(uint32_t arg1, uint32_t arg2, uint32_t in_e
     *out_edx = edx;
     return eax;
 }
+
+#undef arg_at_4
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CPosPassThru_CanSeekForward(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a5) CPosPassThru_CanSeekForward((struct o_10267a10_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

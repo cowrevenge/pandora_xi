@@ -10,8 +10,8 @@ void XiEvent_CodeSetOwnRenderFlags0(struct o_100b5a40_0 *param_1)
     if (g_10480af0.a_0[param_1->f_2_2] != 0)
     {
         eax = g_10480af0.a_0[param_1->f_2_2];
-        t1 = (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 ^ (((((uint32_t)param_1->f_20->a_1[param_1->f_256]) << 0x15u) ^ (uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4) & 0x200000u);
-        ((struct o_10077cf0_v12 *)eax)->f_120_4 = t1;
+        t1 = (uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 ^ (((((uint32_t)param_1->f_20->a_1[param_1->f_256]) << 0x15u) ^ (uint32_t)((struct o_10077950_v12 *)eax)->f_120_4) & 0x200000u);
+        ((struct o_10077950_v12 *)eax)->f_120_4 = t1;
     }
     t2 = param_1->f_256;
     param_1->f_256 = (uint16_t)((uint16_t)(t2 + 2u));

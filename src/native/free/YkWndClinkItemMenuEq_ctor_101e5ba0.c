@@ -7,7 +7,7 @@ void YkWndClinkItemMenuEq_ctor(struct o_101e5ba0_0 *param_1, uintptr_t *out_eax,
 {
     uint32_t reg_esi = 0u;
     uint32_t in_esi = 0u;
-    NetCellFont_ClearWords((struct o_10023290_v50 *)(&param_1->p_4));
+    NetCellFont_ClearWords((struct o_100224d0_v747 *)(&param_1->p_4));
     param_1->f_c = (uint8_t)1u;
     param_1->f_14 = (uint16_t)1u;
     param_1->f_16 = (uint16_t)1u;

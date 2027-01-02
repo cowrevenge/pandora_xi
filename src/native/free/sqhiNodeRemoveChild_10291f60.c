@@ -18,17 +18,17 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -48,7 +48,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
     {
         case 1:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -59,7 +59,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f76;
         case 2:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -70,7 +70,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f7a;
         case 3:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -81,7 +81,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f84;
         case 4:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -92,7 +92,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f8c;
         case 5:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -103,7 +103,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f8f;
         case 6:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -114,7 +114,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f96;
         case 7:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -125,7 +125,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291f9a;
         case 8:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -136,7 +136,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291fae;
         case 9:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
@@ -147,7 +147,7 @@ uintptr_t sqhiNodeRemoveChild(uint32_t pnx_entry, void *self, struct o_10291f60_
             goto E_10291fba;
         case 10:
             eax = (uintptr_t)((struct o_10291f60_9 *)(*out_eax));
-            ecx = (uintptr_t)((struct o_10291f60_11 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10057fb0_v26245 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;

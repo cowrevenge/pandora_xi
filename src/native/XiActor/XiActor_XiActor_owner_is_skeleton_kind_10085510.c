@@ -28,7 +28,7 @@ L_1008551d:;
     *out_eax = (uintptr_t)((struct o_10085510_v2 *)esi)->f_0;
     *out_edx = edx;
     t1 = ((struct o_10085510_v2 *)esi)->f_0;
-    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10085510_v2 *)esi));
+    t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10085510_v2 *)esi));
     t3 = (*out_edx);
     if (t2 == 0)
     {
@@ -39,7 +39,7 @@ L_1008551d:;
     *out_eax = eax;
     *out_edx = (uintptr_t)((struct o_10085510_v2 *)esi)->f_0;
     t4 = ((struct o_10085510_v2 *)esi)->f_0;
-    t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10085510_v2 *)esi), (uintptr_t)(&g_1032b108));
+    t5 = XI_CALL_AT(-8, (uintptr_t)(*(uint32_t *)((unsigned char *)t4 + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10085510_v2 *)esi), (uintptr_t)(&g_1032b108));
     t6 = (*out_edx);
     t7 = CYyObject_IsKindOf((uintptr_t *)t5, (uintptr_t)(&g_1032b108), t6, out_eax, out_edx);
     t8 = (*out_edx);
@@ -64,7 +64,7 @@ L_10085553:;
     return 0u;
 L_1008555a:;
     *out_edx = edx;
-    return (uintptr_t)(((struct o_n17986 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
+    return (uintptr_t)(((struct o_n23084 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
     return eax;
 }
 

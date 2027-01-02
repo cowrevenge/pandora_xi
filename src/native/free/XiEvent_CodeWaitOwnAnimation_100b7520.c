@@ -11,7 +11,7 @@ void XiEvent_CodeWaitOwnAnimation(struct o_100b7520_0 *param_1)
         goto L_100b7543;
     }
     eax = g_10480af0.a_0[param_1->f_2_2];
-    if (((struct o_10077cf0_v12 *)eax)->f_1bc == 0u)
+    if (((struct o_10077950_v12 *)eax)->f_1bc == 0u)
     {
         goto L_100b7543;
     }

@@ -49,10 +49,10 @@ uintptr_t YkWindows_OnMapClick(struct o_101faff0_0 *arg2, uintptr_t in_ebp, uint
     }
     eax = g_10663888;
     ebx = (in_ebx & 0xffffff00u) | arg2->f_0;
-    t1 = ((struct o_1007d2c0_v32 *)eax)->f_110;
-    t2 = ((struct o_1007d2c0_v32 *)eax)->f_112;
-    ((struct o_1007d2c0_v32 *)eax)->f_110 = (uint16_t)0xffffu;
-    ((struct o_1007d2c0_v32 *)g_10663888)->f_112 = (uint16_t)0xffffu;
+    t1 = ((struct o_1007d2c0_v32 *)eax)->a_0[1].f_7c_2;
+    t2 = ((struct o_1007d2c0_v32 *)eax)->a_0[1].f_7e_2;
+    ((struct o_1007d2c0_v32 *)eax)->a_0[1].f_7c_2 = (uint16_t)0xffffu;
+    ((struct o_1007d2c0_v32 *)g_10663888)->a_0[1].f_7e_2 = (uint16_t)0xffffu;
     if (((struct o_10001240_v326 *)g_10456a28)->f_0 != 0x60u)
     {
         eax = g_10456a28;
@@ -78,7 +78,7 @@ L_101fb052:;
     }
     else
     {
-        t7 = ((struct o_101faff0_v32 *)g_1057823c)->f_8;
+        t7 = ((struct o_1004e8d0_v14020 *)g_1057823c)->f_8;
         *out_ebx = ebx;
         *out_edx = g_1057823c;
         t8 = g_1057823c;

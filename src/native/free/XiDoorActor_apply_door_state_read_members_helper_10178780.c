@@ -4,7 +4,7 @@
 
 uintptr_t XiDoorActor_apply_door_state_read_members_helper(struct o_10178780_0 *self, uintptr_t eax, uintptr_t ecx)
 {
-    uintptr_t val = self->f_44;
+    uintptr_t val = self->a_14[3].f_0_4;
     return ((uint32_t)val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
     return 0u;
 }

@@ -24,7 +24,7 @@ uint32_t Mdl_global_state_small_k(struct o_100013c0_t3 *arg1, uint32_t in_eax, u
     eax = 0u;
     ecx = g_1099aedc;
 L_1026f8b1:;
-    if ((((struct o_1026f550_v0 *)ecx)->f_0 & 0x20u) != 0u)
+    if ((((struct o_1026f550_v0 *)ecx)->f_0_1 & 0x20u) != 0u)
     {
         goto L_1026f8c3;
     }

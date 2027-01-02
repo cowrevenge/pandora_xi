@@ -1,20 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10110c30 */
 #define XI_TYPED
 #include "FDtSubSlot_writeSection_10110c30.h"
+#include "NetCellFont_RefStringCtor_10109140.h"
 #include "NetCellFont_Release_101090a0.h"
 
-/* not converted yet: NetCellFont_RefStringCtor */
-#ifdef XI_JUDGE32
-#include "NetCellFont_RefStringCtor_10109140.h"
-#ifdef XI_STACK
-#define NetCellFont_RefStringCtor(sp, a0, a1, a3, a4, a5, a6) (NetCellFont_RefStringCtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define NetCellFont_RefStringCtor(sp, a0, a1, a3, a4, a5, a6) (NetCellFont_RefStringCtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void NetCellFont_RefStringCtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define NetCellFont_RefStringCtor(sp, ...) (NetCellFont_RefStringCtor)(__VA_ARGS__)
-#endif
 /* not converted yet: FDtObject_writeArgs_DtObjectCFR13FDtFileWrit_10112a30 */
 #ifdef XI_JUDGE32
 #include "FDtObject_writeArgs_DtObjectCFR13FDtFileWrit_10112a30_10112a30.h"
@@ -31,31 +20,31 @@ uint32_t FDtSubSlot_writeSection(struct o_10110c30_0 *self, void *arg1, uint32_t
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_34 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_n18160 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_n22141 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_34;
-    struct o_10010020_4 l_30;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6732 l_30;
     struct o_100013c0_t3 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
-    struct o_n18160 l_8;
+    struct o_n22141 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -65,7 +54,7 @@ uint32_t FDtSubSlot_writeSection(struct o_10110c30_0 *self, void *arg1, uint32_t
     uintptr_t reg_esi = in_esi;
     uintptr_t eax;
     uintptr_t t1;
-    struct o_10110970_v61 *t2;
+    struct o_10109f10_1 *t2;
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -82,7 +71,7 @@ uint32_t FDtSubSlot_writeSection(struct o_10110c30_0 *self, void *arg1, uint32_t
     l_10.f_0 = eax;
     {
         pnx_callee_esi = reg_esi;
-        (NetCellFont_RefStringCtor(-20, (uintptr_t)(&l_8), eax, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        ((XI_AT(-20) NetCellFont_RefStringCtor((struct o_10109120_0 *)(&l_8), eax, &pnx_callee_eax, &reg_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     l_10.f_0 = 0u;
     l_14.f_0 = (uintptr_t)(&self->a_c[0]);
@@ -102,7 +91,7 @@ uint32_t FDtSubSlot_writeSection(struct o_10110c30_0 *self, void *arg1, uint32_t
         l_34.f_0 = (uintptr_t)self;
         l_14.f_0 = (uintptr_t)(&self->a_c[0]);
         l_10.f_0 = 0u;
-        pnx_callee_eax = (uintptr_t)((struct o_10110970_v61 *)(*out_eax));
+        pnx_callee_eax = (uintptr_t)((struct o_10109f10_1 *)(*out_eax));
         reg_ecx = (uintptr_t)arg1;
         t3 = ((uint32_t)FDtObject_writeArgs_DtObjectCFR13FDtFileWrit_10112a30(-56, 0x0u, reg_edi, (*out_edx), reg_esi, reg_edi, reg_esi, (uintptr_t)arg1, 3u, (uintptr_t)(&g_1036bf9c), 0u, (uintptr_t)t2, t1, (uintptr_t)(&l_8), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, (uintptr_t)arg1, 3u, (uintptr_t)(&g_1036bf9c), 0u, (uintptr_t)t2, t1, (uintptr_t)(&l_8)));
     }
@@ -114,7 +103,6 @@ uint32_t FDtSubSlot_writeSection(struct o_10110c30_0 *self, void *arg1, uint32_t
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
 }
 
-#undef NetCellFont_RefStringCtor
 #undef FDtObject_writeArgs_DtObjectCFR13FDtFileWrit_10112a30
 #undef l_10
 #undef l_14

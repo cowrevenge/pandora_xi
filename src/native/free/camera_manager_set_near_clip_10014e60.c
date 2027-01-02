@@ -8,7 +8,7 @@ uintptr_t camera_manager_set_near_clip(float arg_0x4)
     uintptr_t t1;
     t1 = g_104568fc;
     d2 = (double)arg_0x4;
-    ((struct o_10014cf0_v5 *)t1)->f_2fc = (float)((float)d2);
+    ((struct o_10001520_v99 *)t1)->f_2fc = (float)((float)d2);
     return t1;
     return 0u;
 }

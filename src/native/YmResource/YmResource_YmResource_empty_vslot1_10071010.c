@@ -10,7 +10,7 @@ uintptr_t YmResource_YmResource_empty_vslot1(struct o_10071010_0 *self, uint32_t
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10071010_v18 *t4;
+    struct o_10037730_v6 *t4;
     uintptr_t t5;
     uintptr_t t6;
     if ((*arg1) == 1u)
@@ -51,7 +51,7 @@ L_10071026:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t5 = XI_CALL_AT(-4, (uintptr_t)t4->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

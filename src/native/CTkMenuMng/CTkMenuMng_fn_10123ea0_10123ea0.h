@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkMenuMng_fn_10123ea0(void);
+uint32_t CTkMenuMng_fn_10123ea0(void);

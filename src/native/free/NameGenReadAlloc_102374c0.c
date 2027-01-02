@@ -7,11 +7,11 @@ void NameGenReadAlloc(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax)
     *out_eax = param_1;
     if ((param_1 == 0) && (param_2 != 0))
     {
-        g_10668fe0 = 0;
+        *((uint32_t *)&g_10668c78.a_0[0].p_368) = 0;
         *out_eax = 0x0;
         return;
     }
-    *out_eax = (uintptr_t)(g_10668ee8);
+    *out_eax = (uintptr_t)(((uint8_t *)&g_10668c78.a_0[0].p_270));
     return;
 }
 

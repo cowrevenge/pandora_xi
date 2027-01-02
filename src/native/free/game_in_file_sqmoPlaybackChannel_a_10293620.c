@@ -2,20 +2,9 @@
 #define XI_TYPED
 #include "game_in_file_sqmoPlaybackChannel_a_10293620.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-
-/* not converted yet: sqMemFree */
-#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-#ifdef XI_STACK
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
-#endif
-void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg5, uint32_t arg6, struct o_10293620_4 *arg1, struct o_10001e70_v187 *arg3, uintptr_t in_df, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10293620_4 *arg1, struct o_10001520_v178 *arg3, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_edx, float arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -23,12 +12,12 @@ void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi = in_edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uint32_t t3;
     uint32_t t4;
-    struct o_10001e70_v187 *t5;
+    struct o_10001520_v178 *t5;
     t1 = arg1->f_4;
     d2 = (double)arg_0x8;
     arg1->f_0 = (float)((float)d2);
@@ -42,13 +31,13 @@ void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg
         eax = t1;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        ((uint32_t)sqMemFree(-20, eax, (uintptr_t)(&g_103bb254), 0xedu, in_df, &pnx_callee_eax, out_ecx, out_edx));
+        (XI_AT(-20) sqMemFree(eax, (uintptr_t)(&g_103bb254), 0xedu, in_df, &pnx_callee_eax, out_ecx, out_edx));
         t3 = (uint32_t)(*out_ecx);
         t4 = (uint32_t)(*out_edx);
         ecx = t3;
         edx = t4;
     }
-    t5 = ((XI_AT(-36) SqMem_AllocZeroed(arg4, 1u, (uintptr_t)(&g_103bb254), 0xefu, 0u, 0u, edi, esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10001e70_v187 *)pnx_callee_eax));
+    t5 = ((XI_AT(-36) SqMem_AllocZeroed(arg4, 1u, (uintptr_t)(&g_103bb254), 0xefu, 0u, 0u, edi, esi, &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10001520_v178 *)pnx_callee_eax));
     arg1->f_4 = (uintptr_t)t5;
     esi = (uintptr_t)arg3;
     edi = (uintptr_t)t5;
@@ -71,7 +60,7 @@ void game_in_file_sqmoPlaybackChannel_a(void *self, uintptr_t arg4, uint32_t arg
     arg1->f_8 = arg4;
     arg1->f_c = arg5;
     arg1->f_10 = arg6;
-    if (arg5 == 0u)
+    if (arg5 == 0)
     {
         goto L_102936c9;
     }
@@ -108,7 +97,5 @@ L_102936ce:;
     return;
 }
 
-#undef sqMemFree
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) game_in_file_sqmoPlaybackChannel_a((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (struct o_10293620_4 *)(uintptr_t)(a4), (struct o_10001e70_v187 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define game_in_file_sqmoPlaybackChannel_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) game_in_file_sqmoPlaybackChannel_a((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10293620_4 *)(uintptr_t)(a4), (struct o_10001520_v178 *)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

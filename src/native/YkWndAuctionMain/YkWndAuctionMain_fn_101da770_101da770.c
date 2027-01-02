@@ -3,26 +3,15 @@
 #include "YkWndAuctionMain_fn_101da770_101da770.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "YkWndAuctionItem_Open_101d8140.h"
-
-/* not converted yet: YkWndAuctionMain_fn_101da6a0 */
-#ifdef XI_JUDGE32
 #include "YkWndAuctionMain_fn_101da6a0_101da6a0.h"
-#ifdef XI_STACK
-#define YkWndAuctionMain_fn_101da6a0(sp, a0, a1, a3, a4, a5) (YkWndAuctionMain_fn_101da6a0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define YkWndAuctionMain_fn_101da6a0(sp, a0, a1, a3, a4, a5) (YkWndAuctionMain_fn_101da6a0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void YkWndAuctionMain_fn_101da6a0(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndAuctionMain_fn_101da6a0(sp, ...) (YkWndAuctionMain_fn_101da6a0)(__VA_ARGS__)
-#endif
+
 uintptr_t YkWndAuctionMain_fn_101da770(uint32_t pnx_entry, uint32_t arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -201,7 +190,7 @@ L_101da814:;
 E_101da814:;
     *out_eax = ((uint32_t)((int16_t)arg1)) - 1u;
     *out_edx = in_edx;
-    t2 = (YkWndAuctionMain_fn_101da6a0(-8, loc_4, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx), ((struct o_101d8140_12 *)pnx_callee_eax));
+    t2 = ((XI_AT(-8) YkWndAuctionMain_fn_101da6a0(loc_4, (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx)), ((struct o_101d8140_12 *)pnx_callee_eax));
     t3 = (*out_edx);
     *out_edx = t3;
     {
@@ -226,7 +215,6 @@ E_101da812:;
     return 0u;
 }
 
-#undef YkWndAuctionMain_fn_101da6a0
 #undef l_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */

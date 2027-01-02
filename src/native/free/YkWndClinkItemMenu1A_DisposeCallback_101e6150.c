@@ -5,13 +5,13 @@
 #include "YkWndClinkItem_fn_101e34d0_101e34d0.h"
 #include "gcItemDumpSet_100eb6c0.h"
 
-uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
-    struct o_1003e640_0 *t1;
-    uint32_t t2;
+    struct o_1005e290_0 *t1;
+    uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
@@ -28,8 +28,8 @@ uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uin
     {
         *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         *out_edx = in_edx;
-        t1 = (YkWndClinkItem_fn_101e34d0((struct o_101e34d0_0 *)g_10663520, out_eax, out_edx), ((struct o_1003e640_0 *)(*out_eax)));
-        t2 = (uint32_t)(*out_edx);
+        t1 = (YkWndClinkItem_fn_101e34d0((struct o_101e34d0_0 *)g_10663520, out_eax, out_edx), ((struct o_1005e290_0 *)(*out_eax)));
+        t2 = (*out_edx);
         if (t1 == 0)
         {
             eax = (uintptr_t)t1;
@@ -38,8 +38,8 @@ uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uin
         else
         {
             eax = (uintptr_t)t1;
-            t3 = ((struct o_1003e640_0 *)eax)->f_1;
-            *out_eax = (uintptr_t)((struct o_1003e640_0 *)eax);
+            t3 = ((struct o_1005e290_0 *)eax)->f_1;
+            *out_eax = (uintptr_t)((struct o_1005e290_0 *)eax);
             *out_ecx = (uint8_t)arg1;
             *out_edx = t3;
             t4 = gcItemDumpSet(((void *)(*out_ecx)), t3, (uint8_t)arg1, 1u, edx, out_eax, out_ecx, out_edx);
@@ -61,7 +61,7 @@ uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uin
                     eax = g_10663520;
                 }
             }
-            t7 = ((struct o_1006baf0_1 *)eax)->f_8;
+            t7 = ((struct o_1010f910_v143 *)eax)->f_8;
             *out_eax = t7;
             t8 = CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)(&g_10621838), t7, 0u, edx, out_edx);
             t9 = (*out_edx);
@@ -74,4 +74,4 @@ uintptr_t YkWndClinkItemMenu1A_DisposeCallback(uint32_t arg1, uint32_t arg2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItemMenu1A_DisposeCallback(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YkWndClinkItemMenu1A_DisposeCallback((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define YkWndClinkItemMenu1A_DisposeCallback(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YkWndClinkItemMenu1A_DisposeCallback((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

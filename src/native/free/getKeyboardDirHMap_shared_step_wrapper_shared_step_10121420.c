@@ -6,46 +6,46 @@ void getKeyboardDirHMap_shared_step_wrapper_shared_step(uint32_t param_1, uintpt
 {
     uintptr_t puVar1;
     uintptr_t iVar2;
-    uint32_t uVar3;
+    uintptr_t uVar3;
     iVar2 = *((uintptr_t *)&g_104e1958.a_0[0].p_3ec);
     switch (param_1)
     {
         case 0:
-            uVar3 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238;
+            uVar3 = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238;
             break;
         case 1:
-            uVar3 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
+            uVar3 = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228;
             break;
         case 2:
-            uVar3 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x1000;
-            if (uVar3 == 0)
+            uVar3 = (uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_238 & 0x1000;
+            if (((uint32_t)uVar3) == 0)
             {
                 uVar3 = 0;
             }
             else
             {
-                uVar3 = ((((uint32_t)(uVar3 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu);
+                uVar3 = ((((uint32_t)(((uint32_t)uVar3) >> 8)) & 0xffffffu) << 8) | (1 & 0xffu);
             }
             puVar1 = (*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)) + 0x228;
-            ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
-            ((struct o_10120d70_v1 *)iVar2)->f_228 = (uint32_t)(((struct o_100037d0_3 *)puVar1)->f_0 & 0x1000);
-            *out_eax = uVar3;
+            ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
+            ((struct o_10005a40_v6450 *)iVar2)->f_228 = (uint32_t)((uint32_t)((struct o_10120d70_v2 *)puVar1)->f_0 & 0x1000);
+            *out_eax = (uint32_t)uVar3;
             return;
         case 3:
-            uVar3 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228 & 0x1000;
+            uVar3 = (uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_228 & 0x1000;
             if (uVar3 == 0)
             {
-                ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
-                ((struct o_10120d70_v1 *)iVar2)->f_228 = 0;
+                ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
+                ((struct o_10005a40_v6450 *)iVar2)->f_228 = 0;
                 *out_eax = 0;
                 return;
             }
-            ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
-            ((struct o_10120d70_v1 *)iVar2)->f_228 = uVar3;
-            *out_eax = (uint32_t)(((((uint32_t)(uVar3 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu));
+            ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_22c = 0;
+            ((struct o_10005a40_v6450 *)iVar2)->f_228 = uVar3;
+            *out_eax = (uint32_t)(((((uint32_t)((uint32_t)uVar3 >> 8)) & 0xffffffu) << 8) | (1 & 0xffu));
             return;
         case 4:
-            if ((((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220 & 0x1000) == 0)
+            if (((uint32_t)((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_220 & 0x1000) == 0)
             {
                 *out_eax = 0;
                 return;
@@ -53,13 +53,13 @@ void getKeyboardDirHMap_shared_step_wrapper_shared_step(uint32_t param_1, uintpt
             *out_eax = 1;
             return;
         case 5:
-            uVar3 = ((struct o_10120d70_v1 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_230;
+            uVar3 = ((struct o_10005a40_v6450 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3ec)))->f_230;
             break;
         default:
             *out_eax = (uint32_t)(param_1 & 0xffffff00);
             return;
     }
-    if ((uVar3 & 0x1000) == 0)
+    if (((uint32_t)uVar3 & 0x1000) == 0)
     {
         *out_eax = 0;
         return;

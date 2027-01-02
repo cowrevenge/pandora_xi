@@ -7,26 +7,26 @@ uint32_t vec3_float_math_small_n(uintptr_t arg1, uintptr_t arg2, double *pnx_st,
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
-    uintptr_t l_c;
-    float l_8;
-    float l_4;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6653 l_8;
+    struct o_10005a40_v6653 l_4;
 #endif
     double d1;
     double d2;
-    l_c = arg2;
-    l_10 = arg1;
-    l_14 = (uintptr_t)(&l_8);
-    (vec3_float_math_small((struct o_10026f50_0 *)(&l_8), (struct o_10026f50_0 *)arg1, (struct o_10026f50_0 *)arg2), 0u);
-    d1 = (double)l_4;
-    d2 = (double)l_8;
+    l_c.f_0 = arg2;
+    l_10.f_0 = arg1;
+    l_14.f_0 = (uintptr_t)(&l_8);
+    (vec3_float_math_small((struct o_10021280_v129 *)(&l_8), (struct o_10021280_v129 *)arg1, (struct o_10021280_v129 *)arg2), 0u);
+    d1 = (double)l_4.f_0;
+    d2 = (double)l_8.f_0;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d2 * d2)))));
     return 0u;
     return 0u;

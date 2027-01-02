@@ -14,7 +14,7 @@
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
-void FsMPaletteOneMenu_SetHelp(uintptr_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FsMPaletteOneMenu_SetHelp(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
@@ -24,19 +24,19 @@ void FsMPaletteOneMenu_SetHelp(uintptr_t arg1, uint32_t arg2, uint32_t arg3, uin
     uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    t1 = xi_divs(arg2, 0xau);
-    t2 = xi_mods(arg2, 0xau);
+    t1 = xi_divs((uint32_t)arg2, 0xau);
+    t2 = xi_mods((uint32_t)arg2, 0xau);
     *out_eax = t1;
     *out_ecx = 0xau;
     *out_edx = arg3;
     t3 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xau, (uintptr_t)0x27u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    ((uint32_t)fn_10312031(-12, 0x0u, (*out_ecx), arg1, t3, in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, t3));
+    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), arg1, t3, in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, t3));
     return;
 }
 
 #undef fn_10312031
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMPaletteOneMenu_SetHelp(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) FsMPaletteOneMenu_SetHelp((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define FsMPaletteOneMenu_SetHelp(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) FsMPaletteOneMenu_SetHelp((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

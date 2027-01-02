@@ -15,7 +15,7 @@ L_10086fe6:;
         goto L_10086ff6;
     }
     ecx = g_10480af0.a_0[(int32_t)eax];
-    t1 = ((struct o_10077cf0_v12 *)ecx)->f_78;
+    t1 = ((struct o_10077950_v12 *)ecx)->f_78;
     if (t1 == param_1)
     {
         goto L_10087001;

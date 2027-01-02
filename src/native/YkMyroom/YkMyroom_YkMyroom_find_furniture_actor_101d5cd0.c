@@ -9,20 +9,20 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_20 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_20;
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6146 l_20;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
-    struct o_10014390_v713 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6653 l_10;
     uint32_t l_c;
     float l_8;
     float l_4;
@@ -75,7 +75,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -92,7 +92,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -109,7 +109,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -238,7 +238,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -254,7 +254,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -270,7 +270,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -286,7 +286,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -302,7 +302,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -318,7 +318,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
             ebp = machine_ebp;
             esi = machine_esi;
             edi = machine_edi;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_1c = l_1c.f_0;
             loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
@@ -334,7 +334,7 @@ uint32_t YkMyroom_YkMyroom_find_furniture_actor(uint32_t pnx_entry, struct o_101
     l_1c.f_0 = in_esi;
     t1 = *(uint32_t *)&((struct o_101d5cd0_12 *)arg_0x4)->f_8;
     *(uint32_t *)&l_4 = (uint32_t)t1;
-    l_20 = in_edi;
+    l_20.f_0 = in_edi;
     *(uint32_t *)&l_10.f_0 = 0x4e6e6b28u;
     t2 = *(uint32_t *)&((struct o_101d5cd0_12 *)arg_0x4)->f_0;
     *(uint32_t *)&l_8 = (uint32_t)t2;
@@ -377,7 +377,7 @@ E_101d5d04:;
             loc_18 = l_18.f_0;
             loc_1c = l_1c.f_0;
             loc_4 = *(uint32_t *)&l_4;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_8 = *(uint32_t *)&l_8;
             loc_c = l_c;
         }
@@ -402,7 +402,7 @@ E_101d5d04:;
                 loc_18 = l_18.f_0;
                 loc_1c = l_1c.f_0;
                 loc_4 = *(uint32_t *)&l_4;
-                loc_20 = l_20;
+                loc_20 = l_20.f_0;
                 loc_8 = *(uint32_t *)&l_8;
                 loc_c = l_c;
                 goto L_101d5d77;
@@ -433,7 +433,7 @@ E_101d5d04:;
             loc_18 = l_18.f_0;
             loc_1c = l_1c.f_0;
             loc_4 = *(uint32_t *)&l_4;
-            loc_20 = l_20;
+            loc_20 = l_20.f_0;
             loc_8 = *(uint32_t *)&l_8;
             loc_c = l_c;
         }
@@ -475,28 +475,28 @@ E_101d5d99:;
     *out_esi = loc_1c;
     *out_edi = loc_20;
     *out_ebp = loc_18;
-    return ((uint32_t)eax & 0xffff0000u) | ((struct o_1008e130_0 *)eax)->f_74;
+    return ((uint32_t)eax & 0xffff0000u) | ((struct o_1008e130_0 *)eax)->f_74_2;
 L_101d5d2f:;
 E_101d5d2f:;
     *out_eax = eax;
     *out_edx = *((uintptr_t *)esi);
     t10 = *((uintptr_t *)esi);
-    t11 = XI_CALL_AT(-32, (uintptr_t)((struct o_10014390_v530 *)t10)->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
+    t11 = XI_CALL_AT(-32, (uintptr_t)(*(uint32_t *)((unsigned char *)t10 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)esi), (uintptr_t)0u, 0u);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
 E_101d5d39:;
     t13 = *((struct o_10014390_v530 **)esi);
-    d14 = xi_fr(pnx_fcw, ((double)((struct o_10014390_v713 *)eax)->f_0) - ((double)l_8));
+    d14 = xi_fr(pnx_fcw, ((double)((struct o_10005a40_v6653 *)eax)->f_0) - ((double)l_8));
     arg_0x4 = xi_as_u32((float)((float)d14));
     *out_eax = (uintptr_t)t13;
     *out_edx = edx;
-    t15 = XI_CALL_AT(-32, (uintptr_t)t13->f_1bc, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
+    t15 = XI_CALL_AT(-32, (uintptr_t)(*(uint32_t *)((unsigned char *)t13 + 444)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10014390_v530 **)esi), (uintptr_t)0u, 0u);
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
 E_101d5d4d:;
-    d17 = xi_fr(pnx_fcw, ((double)((struct o_1000be50_v31 *)eax)->f_8) - ((double)l_4));
+    d17 = xi_fr(pnx_fcw, ((double)((struct o_10036c70_v370 *)eax)->f_8) - ((double)l_4));
     d18 = (double)xi_as_f32((uint32_t)arg_0x4);
     d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d17 * d17) + xi_fr(pnx_fcw, d18 * d18));
     d20 = (double)l_10.f_0;
@@ -509,7 +509,7 @@ E_101d5d4d:;
         loc_18 = l_18.f_0;
         loc_1c = l_1c.f_0;
         loc_4 = *(uint32_t *)&l_4;
-        loc_20 = l_20;
+        loc_20 = l_20.f_0;
         loc_8 = *(uint32_t *)&l_8;
         loc_c = l_c;
     }
@@ -524,7 +524,7 @@ E_101d5d4d:;
         loc_18 = l_18.f_0;
         loc_1c = l_1c.f_0;
         loc_4 = *(uint32_t *)&l_4;
-        loc_20 = l_20;
+        loc_20 = l_20.f_0;
         loc_8 = *(uint32_t *)&l_8;
         loc_c = l_c;
     }

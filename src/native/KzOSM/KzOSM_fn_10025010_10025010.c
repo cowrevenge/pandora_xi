@@ -13,9 +13,9 @@ void KzOSM_fn_10025010(struct o_10025010_0 *param_1, uintptr_t *out_eax, uintptr
         *out_ecx = (uintptr_t)param_1;
         (KzOSM_fn_10029c90(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     }
-    param_1->f_0 = (uintptr_t)c_1032a430;
+    param_1->f_0 = (struct o_1000d080_v0 *)c_1032a430;
     param_1->f_40 = 0u;
-    param_1->f_3c = (uint8_t)1u;
+    param_1->f_3c_1 = (uint8_t)1u;
     *out_esi = in_esi;
     {
         *out_eax = (uintptr_t)param_1;

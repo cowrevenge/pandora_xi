@@ -13,8 +13,8 @@ uintptr_t YmCameraManager_GetDirection(struct o_10021d50_0 *self, double *pnx_st
     uint32_t t3;
     uintptr_t t4;
     uintptr_t t5;
-    *out_ecx = (uintptr_t)(&self->p_f8);
-    VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)(&self->p_f8), (struct o_10026eb0_1 *)(&self->p_44), &pnx_callee_eax, out_edx);
+    *out_ecx = (uintptr_t)(&self->a_f8[0]);
+    VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)(&self->a_f8[0]), (struct o_10026eb0_1 *)(&self->p_44), &pnx_callee_eax, out_edx);
     t1 = (*out_ecx);
     *out_edx = (uintptr_t)(&self->p_50);
     VCalibrate2_fn_10026eb0((struct o_10026eb0_0 *)(&self->p_104), (struct o_10026eb0_1 *)(&self->p_50), &pnx_callee_eax, out_edx);

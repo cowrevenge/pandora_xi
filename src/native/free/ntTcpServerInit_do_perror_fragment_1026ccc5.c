@@ -1,25 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026ccc5 */
 #define XI_TYPED
 #include "ntTcpServerInit_do_perror_fragment_1026ccc5.h"
+#include "fn_10316dd0_10316dd0.h"
 #include "perror_fragment_10316dab.h"
 
-/* not converted yet: fn_10316dd0 */
-#ifdef XI_JUDGE32
-#include "fn_10316dd0_10316dd0.h"
-#define fn_10316dd0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(fn_10316dd0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t fn_10316dd0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
 uint32_t ntTcpServerInit_do_perror_fragment(struct o_1026ccc5_0 *arg1, uint32_t arg2, uint32_t in_ebp)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -66,7 +60,6 @@ uint32_t ntTcpServerInit_do_perror_fragment(struct o_1026ccc5_0 *arg1, uint32_t 
     return eax;
 }
 
-#undef fn_10316dd0
 #undef l_10
 #undef l_4
 #undef l_8

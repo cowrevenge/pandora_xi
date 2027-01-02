@@ -26,24 +26,24 @@ uintptr_t TargetMenuSubF_get_second_form_by_index(struct o_10156250_0 *self, uin
     uintptr_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct o_10004f10_18 *t12;
+    struct o_100e3070_v95 **t12;
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
     uintptr_t t20;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     uintptr_t t9;
-    if (arg2 < self->f_34)
+    if (arg2 < (uint32_t)self->f_34)
     {
         eax = in_eax;
         edx = in_edx;
@@ -61,7 +61,7 @@ uintptr_t TargetMenuSubF_get_second_form_by_index(struct o_10156250_0 *self, uin
     *out_eax = t4;
     *out_edx = t3;
     t6 = XI_CALL_AT(0, (uintptr_t)c_101557c0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 10u, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)in_edi);
-    t7 = (uint32_t)(*out_edx);
+    t7 = (*out_edx);
     *out_edx = t7;
     return t6;
 L_10156299:;

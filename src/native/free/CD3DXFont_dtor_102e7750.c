@@ -17,10 +17,10 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_102e7750_v24 *t1;
+    uintptr_t t1;
     uint32_t t2;
     uintptr_t t3;
-    struct o_102e7750_v24 *t4;
+    struct o_102e7750_v38 *t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -29,7 +29,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
     {
         case 1:
             in_eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             in_edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -37,7 +37,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
             goto E_102e7760;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -45,7 +45,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
             goto E_102e776d;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -53,7 +53,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
             goto E_102e7774;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
@@ -61,7 +61,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
             goto E_102e777b;
         case 5:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_4.f_0;
@@ -69,7 +69,7 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
             goto E_102e7782;
         case 6:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_102e7750_8 *)(*out_ecx));
+            ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
             esi = (uintptr_t)machine_esi;
             in_esi = l_4.f_0;
@@ -78,20 +78,20 @@ void CD3DXFont_dtor(uint32_t pnx_entry, struct o_102e7750_1 *self, uintptr_t in_
         default:
             break;
     }
-    t1 = self->f_48;
-    self->f_0 = (struct o_100030c0_v5 *)c_10346468;
+    t1 = (uintptr_t)self->f_48;
+    self->f_0 = (uintptr_t)c_10346468;
     if (t1 == 0)
     {
-        ecx = (uintptr_t)t1;
+        ecx = t1;
         edx = in_edx;
     }
     else
     {
-        ecx = (uintptr_t)t1;
+        ecx = t1;
     E_102e7760:;
         *out_eax = in_eax;
         *out_edx = in_edx;
-        t2 = (XI_AT(-8) CD3DXText_OnDeleteFont(0u, (struct o_102f4b1d_1 *)((struct o_102e7750_8 *)ecx), (*out_eax), (uint32_t)(*out_esi), (uint32_t)(*out_esi), out_ecx, out_edx, &pnx_callee_esi));
+        t2 = (XI_AT(-8) CD3DXText_OnDeleteFont(0u, (struct o_102f4b1d_1 *)((struct o_101774e0_16 *)ecx), (*out_eax), (uint32_t)(*out_esi), (uint32_t)(*out_esi), out_ecx, out_edx, &pnx_callee_esi));
         t3 = (*out_edx);
         t4 = self->f_48;
         {
@@ -119,7 +119,7 @@ E_102e776d:;
 E_102e777b:;
     if (self->f_4c != 0)
     {
-        esi = (uintptr_t)self->f_4c;
+        esi = self->f_4c;
     E_102e7782:;
         XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v5 **)esi))->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100030c0_v5 **)esi));
     }

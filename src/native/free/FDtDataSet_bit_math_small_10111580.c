@@ -10,15 +10,15 @@ uint32_t FDtDataSet_bit_math_small(struct o_10111580_0 *self, uint32_t arg1, uin
     eax = (uintptr_t)self->f_34;
     edx = 0u;
 L_1011158a:;
-    if (((struct o_1010d350_v1 *)eax)->f_4 == 0u)
+    if (((struct o_1010d5e0_v57 *)eax)->f_4 == 0u)
     {
         goto L_101115a7;
     }
-    if (((struct o_1010d350_v1 *)eax)->f_8 == 0)
+    if (((struct o_1010d5e0_v57 *)eax)->f_8 == 0)
     {
         goto L_101115a7;
     }
-    ecx = ((struct o_1010d350_v1 *)eax)->f_8;
+    ecx = ((struct o_1010d5e0_v57 *)eax)->f_8;
     if (edx == arg1)
     {
         goto L_101115a1;
@@ -28,7 +28,7 @@ L_1011158a:;
     goto L_1011158a;
 L_101115a1:;
     *out_edx = edx;
-    return ((struct o_1010d350_v1 *)eax)->f_0;
+    return ((struct o_1010d5e0_v57 *)eax)->f_0;
 L_101115a7:;
     *out_edx = edx;
     return 0u;

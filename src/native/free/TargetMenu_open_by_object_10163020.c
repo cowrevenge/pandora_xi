@@ -24,7 +24,7 @@ uintptr_t TargetMenu_open_by_object(uintptr_t in_ebx, uint32_t in_edi, uintptr_t
     *out_eax = *((uintptr_t *)arg_0x4);
     *out_edx = in_edx;
     t1 = *((uintptr_t *)arg_0x4);
-    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10055780_v108 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)arg_0x4), (uintptr_t)0u, 0u);
+    t2 = XI_CALL_AT(0, (uintptr_t)((struct o_1002dc10_v2434 *)t1)->f_54, 0x12u, (uintptr_t)0u, (uintptr_t)((uintptr_t *)arg_0x4), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     *out_edx = t3;
     {

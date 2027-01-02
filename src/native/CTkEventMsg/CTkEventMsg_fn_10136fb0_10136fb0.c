@@ -1,43 +1,49 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10136fb0 */
 #define XI_TYPED
 #include "CTkEventMsg_fn_10136fb0_10136fb0.h"
+#include "CTkEventMsg_OnInitialUpdatePrimitive_10136450.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 
-/* not converted yet: CTkEventMsg_OnInitialUpdatePrimitive */
-#ifdef XI_JUDGE32
-#include "CTkEventMsg_OnInitialUpdatePrimitive_10136450.h"
-#ifdef XI_STACK
-#define CTkEventMsg_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (CTkEventMsg_OnInitialUpdatePrimitive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define CTkEventMsg_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9) (CTkEventMsg_OnInitialUpdatePrimitive)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void CTkEventMsg_OnInitialUpdatePrimitive(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkEventMsg_OnInitialUpdatePrimitive(sp, ...) (CTkEventMsg_OnInitialUpdatePrimitive)(__VA_ARGS__)
-#endif
-uintptr_t CTkEventMsg_fn_10136fb0(struct o_10136fb0_0 *self, uint32_t final_edx, struct o_101177d0_v1058 *result, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CTkEventMsg_fn_10136fb0(uintptr_t self, uint32_t final_edx, uint32_t result, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    *out_eax = (CTkEventMsg_OnInitialUpdatePrimitive(-8, (uintptr_t)self, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
-    uintptr_t this2 = (uintptr_t)self->f_8;
-    *out_eax = (XI_AT(-8) CTkMenuCtrlData_GetDrawCtrlFrame((struct o_101181d0_0 *)this2, 0u, this2, 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
-    result = (struct o_101177d0_v1058 *)(uintptr_t)*out_eax;
-    if (result != 0)
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = self;
+    uintptr_t reg_edi = 0u;
+    uint32_t in0_edx = (uint32_t)(*out_edx);
+    uint32_t in_edx = in0_edx;
+    uint32_t in0_esi = (uint32_t)(*out_esi);
+    uint32_t in_esi = in0_esi;
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t t1;
+    uintptr_t t2;
+    struct o_101177d0_v1058 *t3;
+    uintptr_t t4;
+    *out_edx = in_edx;
+    t1 = ((XI_AT(-8) CTkEventMsg_OnInitialUpdatePrimitive((struct o_10136450_0 *)self, reg_ebp, reg_ebx, (uint32_t)reg_edi, (uint32_t)(*out_esi), &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx)), (uint32_t)pnx_callee_eax);
+    t2 = (*out_edx);
+    eax = t1;
+    edx = t2;
+    *out_eax = (uint32_t)eax;
+    t3 = ((struct o_101177d0_v1058 *)(XI_AT(-8) CTkMenuCtrlData_GetDrawCtrlFrame((struct o_101181d0_0 *)((struct o_10136fb0_0 *)self)->f_8, (*out_eax), (uintptr_t)((struct o_10136fb0_0 *)self)->f_8, reg_ebp, reg_ebx, reg_edi, (*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi)));
+    t4 = (*out_edx);
+    eax = (uintptr_t)t3;
+    edx = t4;
+    if (((struct o_101177d0_v1058 *)eax) != 0)
     {
-        result->f_44 = (uint8_t)((uint8_t)1u);
+        ((struct o_101177d0_v1058 *)eax)->f_44 = (uint8_t)1u;
     }
-    *out_esi = saved_esi;
-    *out_edx = final_edx;
-    return (uintptr_t)result;
-    return 0u;
+    *out_esi = in_esi;
+    *out_edx = edx;
+    return (uintptr_t)((struct o_101177d0_v1058 *)eax);
 }
 
-#undef CTkEventMsg_OnInitialUpdatePrimitive
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEventMsg_fn_10136fb0(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkEventMsg_fn_10136fb0((struct o_10136fb0_0 *)(uintptr_t)(a0), (a1), (struct o_101177d0_v1058 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define CTkEventMsg_fn_10136fb0(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkEventMsg_fn_10136fb0((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

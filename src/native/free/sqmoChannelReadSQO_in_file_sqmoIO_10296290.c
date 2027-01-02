@@ -3,6 +3,10 @@
 #include "sqmoChannelReadSQO_in_file_sqmoIO_10296290.h"
 #include "build_Hostname_102a5260.h"
 #include "fn_10311f70_10311f70.h"
+#include "mdlview_printf_to_output_10291220.h"
+#include "sqmoFrameChannelSave_10294890.h"
+#include "sqmoKeyChannelSave_10295da0.h"
+#include "sqmoPlaybackChannelSave_10293a20.h"
 #include "sqmoStreamArrayChannelSave_102a4860.h"
 
 /* not converted yet: sq_debug_printf */
@@ -16,54 +20,6 @@
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
-#endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmoPlaybackChannelSave */
-#ifdef XI_JUDGE32
-#include "sqmoPlaybackChannelSave_10293a20.h"
-#ifdef XI_STACK
-#define sqmoPlaybackChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17) (sqmoPlaybackChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#else
-#define sqmoPlaybackChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17) (sqmoPlaybackChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#endif
-#else
-extern void sqmoPlaybackChannelSave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmoPlaybackChannelSave(sp, ...) (sqmoPlaybackChannelSave)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmoFrameChannelSave */
-#ifdef XI_JUDGE32
-#include "sqmoFrameChannelSave_10294890.h"
-#ifdef XI_STACK
-#define sqmoFrameChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, ...) (sqmoFrameChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define sqmoFrameChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, ...) (sqmoFrameChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void sqmoFrameChannelSave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sqmoFrameChannelSave(sp, ...) (sqmoFrameChannelSave)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmoKeyChannelSave */
-#ifdef XI_JUDGE32
-#include "sqmoKeyChannelSave_10295da0.h"
-#ifdef XI_STACK
-#define sqmoKeyChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, ...) (sqmoKeyChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-#define sqmoKeyChannelSave(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, ...) (sqmoKeyChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#endif
-#else
-extern void sqmoKeyChannelSave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define sqmoKeyChannelSave(sp, ...) (sqmoKeyChannelSave)(__VA_ARGS__)
 #endif
 /* not converted yet: sqSQOWriteHeader */
 #ifdef XI_JUDGE32
@@ -81,17 +37,17 @@ uintptr_t sqmoChannelReadSQO_in_file_sqmoIO(uint32_t pnx_entry, void *self, stru
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
@@ -299,7 +255,7 @@ uintptr_t sqmoChannelReadSQO_in_file_sqmoIO(uint32_t pnx_entry, void *self, stru
             break;
     }
     *out_edx = in_edx;
-    t1 = mdlview_printf_to_output(-24, 0x0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1034f7fc), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi);
+    t1 = (XI_AT(-24) mdlview_printf_to_output(0u, (uintptr_t)self, arg2, (uintptr_t)(&g_1034f7fc), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0)
@@ -427,7 +383,7 @@ E_10296324:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t42 = (sqmoFrameChannelSave(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)arg1, esi), pnx_callee_eax);
+    t42 = ((XI_AT(-24) sqmoFrameChannelSave(((void *)(*out_ecx)), (struct o_10294890_1 *)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t43 = (*out_ecx);
     t44 = (*out_edx);
     *out_edi = (uintptr_t)arg1;
@@ -447,7 +403,7 @@ E_1029633b:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t37 = (sqmoKeyChannelSave(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, (uintptr_t)arg1, esi), pnx_callee_eax);
+    t37 = ((XI_AT(-24) sqmoKeyChannelSave(((void *)(*out_ecx)), (struct o_10295da0_1 *)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx)), pnx_callee_eax);
     t38 = (*out_ecx);
     t39 = (*out_edx);
     *out_edi = (uintptr_t)arg1;
@@ -467,7 +423,7 @@ E_10296352:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t32 = (sqmoPlaybackChannelSave(-24, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t32 = ((XI_AT(-24) sqmoPlaybackChannelSave(((void *)(*out_ecx)), (struct o_10293a20_1 *)arg1, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (uint32_t)(*out_edi), (*out_edx), (uint32_t)(*out_esi), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     *out_edi = (uintptr_t)arg1;
@@ -561,10 +517,6 @@ E_10296397:;
 }
 
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
-#undef sqmoPlaybackChannelSave
-#undef sqmoFrameChannelSave
-#undef sqmoKeyChannelSave
 #undef sqSQOWriteHeader
 #undef l_10
 #undef l_14

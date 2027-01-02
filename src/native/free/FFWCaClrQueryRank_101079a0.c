@@ -11,15 +11,15 @@ uintptr_t FFWCaClrQueryRank(uintptr_t arg1, uint32_t arg2, uint32_t arg3)
     }
     eax = ((struct o_101079a0_0 *)arg1)->f_0;
     ((struct o_101079a0_0 *)arg1)->f_0 = (uint32_t)((uint32_t)eax | 0x10000u);
-    ((struct o_101079a0_0 *)arg1)->f_4c = (uint8_t)((uint8_t)arg2);
+    ((struct o_101079a0_0 *)arg1)->a_4[72] = (uint8_t)((uint8_t)arg2);
     if (((uint8_t)arg3) <= ((uint8_t)arg2))
     {
         goto L_101079d1;
     }
-    ((struct o_101079a0_0 *)arg1)->f_4d = (uint8_t)((uint8_t)arg3);
+    ((struct o_101079a0_0 *)arg1)->a_4[73] = (uint8_t)((uint8_t)arg3);
     return 1u;
 L_101079d1:;
-    ((struct o_101079a0_0 *)arg1)->f_4d = (uint8_t)((uint8_t)arg2);
+    ((struct o_101079a0_0 *)arg1)->a_4[73] = (uint8_t)((uint8_t)arg2);
     return 1u;
 L_101079e2:;
     return 0u;

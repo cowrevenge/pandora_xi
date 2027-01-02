@@ -2,18 +2,10 @@
 #define XI_TYPED
 #include "free_CallMemberFunction1_103162da_103162da.h"
 
-void free_CallMemberFunction1_103162da(uint32_t arg1, uint32_t in_edx, uint32_t arg_0x0, uint32_t arg_0x8)
+void free_CallMemberFunction1_103162da_103162da(uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_ENTER
-    uint32_t t1;
-    uint32_t t2;
-    t1 = arg_0x8;
-    t2 = arg_0x0;
-    arg_0x8 = t2;
-    XI_CALL_AT(8, (uintptr_t)t1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg1, (uintptr_t)in_edx);
-    return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_CallMemberFunction1_103162da(a0, a1, a2, a3, a4) (XI_SP(a2) free_CallMemberFunction1_103162da((a0), (a1), (a3), (a4)))
+#define free_CallMemberFunction1_103162da_103162da(a0, a1, a2, a3, a4, a5, a6) free_CallMemberFunction1_103162da_103162da((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -1,66 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d2f00 */
 #define XI_TYPED
 #include "YkMyroom_YkMyroom_dtor_101d2f00.h"
+#include "CTkHelp_SetHelpString_1013a320.h"
 #include "CTkInputCtrl_SetTargetMyroomCallBack_101594d0.h"
+#include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
+#include "TargetMenu_SetText_10150ce0.h"
+#include "YkMyroom_FreeFurniture_101d3dc0.h"
 #include "YkMyroom_YkMyroom_FreeMyroomFile_101d31b0.h"
 #include "YkMyroom_YkMyroom_ReleaseObject38_101d30b0.h"
 #include "operator_delete_10311bf0.h"
 
-/* not converted yet: CTkHelp_SetHelpString */
-#ifdef XI_JUDGE32
-#include "CTkHelp_SetHelpString_1013a320.h"
-#ifdef XI_STACK
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define CTkHelp_SetHelpString(sp, a0, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define CTkHelp_SetHelpString(sp, ...) (CTkHelp_SetHelpString)(__VA_ARGS__)
-#endif
-/* not converted yet: TargetMenu_SetText */
-#ifdef XI_JUDGE32
-#include "TargetMenu_SetText_10150ce0.h"
-#ifdef XI_STACK
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
-#endif
-/* not converted yet: CTkMenuMng_DeleteDrawMenu */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_DeleteDrawMenu_1015e8a0.h"
-#ifdef XI_STACK
-#define CTkMenuMng_DeleteDrawMenu(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, ...) (CTkMenuMng_DeleteDrawMenu)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define CTkMenuMng_DeleteDrawMenu(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, ...) (CTkMenuMng_DeleteDrawMenu)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void CTkMenuMng_DeleteDrawMenu(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#define CTkMenuMng_DeleteDrawMenu(sp, ...) (CTkMenuMng_DeleteDrawMenu)(__VA_ARGS__)
-#endif
-/* not converted yet: YkMyroom_FreeFurniture */
-#ifdef XI_JUDGE32
-#include "YkMyroom_FreeFurniture_101d3dc0.h"
-#ifdef XI_STACK
-#define YkMyroom_FreeFurniture(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkMyroom_FreeFurniture)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define YkMyroom_FreeFurniture(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(YkMyroom_FreeFurniture)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t YkMyroom_FreeFurniture(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define YkMyroom_FreeFurniture(sp, ...) (YkMyroom_FreeFurniture)(__VA_ARGS__)
-#endif
 void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_edi = 0u;
     uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -99,7 +55,7 @@ void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr
     uintptr_t t9;
     self->f_0 = (uintptr_t)c_103384a4;
     *out_edx = in_edx;
-    t1 = YkMyroom_FreeFurniture(-8, (uintptr_t)self, in_eax, (*out_edx), out_ecx, out_edx);
+    t1 = (XI_AT(-8) YkMyroom_FreeFurniture((struct o_101d3880_0 *)self, in_eax, (*out_edx), out_ecx, out_edx));
     t2 = (*out_edx);
     {
         *out_edx = t2;
@@ -125,7 +81,7 @@ void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr
         t8 = ((struct o_101d2f00_v20 *)eax)->f_8;
         *out_eax = (uintptr_t)t8;
         *out_edx = edx;
-        t9 = (CTkMenuMng_DeleteDrawMenu(-12, (uintptr_t)(&g_10621838), (*out_eax), reg_edi, (*out_edx), reg_esi, (uintptr_t)t8, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t8), pnx_callee_eax);
+        t9 = ((XI_AT(-12) CTkMenuMng_DeleteDrawMenu((struct o_1015e8a0_0 *)(&g_10621838), (*out_eax), reg_edi, (*out_edx), (uint32_t)reg_esi, (uintptr_t)t8, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t10 = (*out_edx);
         if (g_106631dc == 0)
         {
@@ -152,7 +108,7 @@ void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr
         t14 = ((struct o_101d2f00_v45 *)eax)->f_8;
         *out_eax = (uintptr_t)t14;
         *out_edx = edx;
-        t15 = (CTkMenuMng_DeleteDrawMenu(-12, (uintptr_t)(&g_10621838), (*out_eax), reg_edi, (*out_edx), reg_esi, (uintptr_t)t14, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t14), pnx_callee_eax);
+        t15 = ((XI_AT(-12) CTkMenuMng_DeleteDrawMenu((struct o_1015e8a0_0 *)(&g_10621838), (*out_eax), reg_edi, (*out_edx), (uint32_t)reg_esi, (uintptr_t)t14, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t16 = (*out_edx);
         if (g_106631e0 == 0)
         {
@@ -179,7 +135,7 @@ void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr
         t20 = ((struct o_101d2f00_v45 *)eax)->f_8;
         *out_eax = (uintptr_t)t20;
         *out_edx = edx;
-        t21 = (CTkMenuMng_DeleteDrawMenu(-12, (uintptr_t)(&g_10621838), (*out_eax), reg_edi, (*out_edx), reg_esi, (uintptr_t)t20, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)t20), pnx_callee_eax);
+        t21 = ((XI_AT(-12) CTkMenuMng_DeleteDrawMenu((struct o_1015e8a0_0 *)(&g_10621838), (*out_eax), reg_edi, (*out_edx), (uint32_t)reg_esi, (uintptr_t)t20, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         t22 = (*out_edx);
         if (g_106631e4 == 0)
         {
@@ -208,19 +164,14 @@ void YkMyroom_YkMyroom_dtor(struct o_101d2f00_0 *self, uintptr_t in_eax, uintptr
     t29 = ((XI_AT(-8) YkMyroom_YkMyroom_FreeMyroomFile((struct o_101d31b0_0 *)self, reg_edi, (*out_edx), (uint32_t)reg_esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t30 = (*out_edx);
     *out_edx = t30;
-    t31 = ((uint32_t)TargetMenu_SetText(-16, g_1057847c, 0u, 0u, (*out_eax), (*out_edx), reg_esi, out_edx));
+    t31 = (uint32_t)(XI_AT(-16) TargetMenu_SetText((struct o_10150cd0_0 *)g_1057847c, 0u, 0u, (*out_eax), (*out_edx), reg_esi, out_edx));
     t32 = (*out_edx);
     {
         *out_ecx = g_105781f8;
-        ((uint32_t)CTkHelp_SetHelpString(-16, (*out_eax), 0u, 0u, out_ecx, out_edx));
+        (XI_AT(-16) CTkHelp_SetHelpString((*out_eax), 0u, 0u, out_ecx, out_edx));
     }
     return;
 }
-
-#undef CTkHelp_SetHelpString
-#undef TargetMenu_SetText
-#undef CTkMenuMng_DeleteDrawMenu
-#undef YkMyroom_FreeFurniture
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkMyroom_YkMyroom_dtor(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkMyroom_YkMyroom_dtor((struct o_101d2f00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

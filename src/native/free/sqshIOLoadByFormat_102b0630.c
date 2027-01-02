@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b0630 */
 #define XI_TYPED
 #include "sqshIOLoadByFormat_102b0630.h"
+#include "sqmdIO_path_has_extension_1028a1f0.h"
 
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
@@ -14,18 +15,6 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqmdIO_path_has_extension */
-#ifdef XI_JUDGE32
-#include "sqmdIO_path_has_extension_1028a1f0.h"
-#ifdef XI_STACK
-#define sqmdIO_path_has_extension(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(sqmdIO_path_has_extension)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define sqmdIO_path_has_extension(sp, a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(sqmdIO_path_has_extension)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define sqmdIO_path_has_extension(sp, ...) (sqmdIO_path_has_extension)(__VA_ARGS__)
-#endif
 /* not converted yet: sqshIOLoad */
 #ifdef XI_JUDGE32
 #include "sqshIOLoad_102b06f0.h"
@@ -38,16 +27,16 @@ extern uintptr_t sqmdIO_path_has_extension(uintptr_t, uintptr_t, uintptr_t, uint
 extern uintptr_t sqshIOLoad(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqshIOLoad(sp, ...) (sqshIOLoad)(__VA_ARGS__)
 #endif
-void sqshIOLoadByFormat(struct o_100da750_v752 *param_1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sqshIOLoadByFormat(struct o_1026ea20_2 *param_1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -75,7 +64,7 @@ void sqshIOLoadByFormat(struct o_100da750_v752 *param_1, uintptr_t in_cf, uintpt
     uintptr_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = ((uint32_t)sqmdIO_path_has_extension(-20, (uintptr_t)param_1, (uintptr_t)(&g_103b9930), in_df, reg_ebx, &pnx_callee_ebx));
+    t1 = (XI_AT(-20) sqmdIO_path_has_extension(param_1, (uintptr_t)(&g_103b9930), in_df, reg_ebx, &pnx_callee_ebx));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = t1;
@@ -87,7 +76,7 @@ void sqshIOLoadByFormat(struct o_100da750_v752 *param_1, uintptr_t in_cf, uintpt
     }
     *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t4 = ((uint32_t)sqmdIO_path_has_extension(-20, (uintptr_t)param_1, (uintptr_t)(&g_103b992c), in_df, reg_ebx, &pnx_callee_ebx));
+    t4 = (XI_AT(-20) sqmdIO_path_has_extension(param_1, (uintptr_t)(&g_103b992c), in_df, reg_ebx, &pnx_callee_ebx));
     t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     eax = t4;
@@ -136,11 +125,10 @@ L_102b067f:;
 }
 
 #undef sq_debug_printf
-#undef sqmdIO_path_has_extension
 #undef sqshIOLoad
 #undef l_10
 #undef l_14
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshIOLoadByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) sqshIOLoadByFormat((struct o_100da750_v752 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define sqshIOLoadByFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) sqshIOLoadByFormat((struct o_1026ea20_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

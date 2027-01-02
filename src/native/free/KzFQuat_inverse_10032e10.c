@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzFQuat_inverse_10032e10.h"
 
-uint32_t KzFQuat_inverse(struct o_1001e6d0_1 *param_1)
+uint32_t KzFQuat_inverse(struct o_10032e10_0 *param_1)
 {
     uint32_t in_eax = 0u;
     double d1;
@@ -18,4 +18,4 @@ uint32_t KzFQuat_inverse(struct o_1001e6d0_1 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzFQuat_inverse(a0) KzFQuat_inverse((struct o_1001e6d0_1 *)(uintptr_t)(a0))
+#define KzFQuat_inverse(a0) KzFQuat_inverse((struct o_10032e10_0 *)(uintptr_t)(a0))

@@ -3,7 +3,7 @@
 #include "moix_dat_filename_10226c80.h"
 #include "FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v_101b9f20.h"
 
-uintptr_t moix_dat_filename(struct o_10040220_v766 *self)
+uintptr_t moix_dat_filename(uint16_t *self)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -18,7 +18,7 @@ uintptr_t moix_dat_filename(struct o_10040220_v766 *self)
     struct o_1018d640_v6 *ecx;
     eax = 0u;
 L_10226c85:;
-    self->a_0[(int32_t)eax] = (uint16_t)((uint16_t)eax);
+    self[(int32_t)eax] = (uint16_t)((uint16_t)eax);
     if (((int32_t)(eax + 1u)) < 64)
     {
         eax = eax + 1u;
@@ -39,4 +39,4 @@ L_10226c85:;
 #undef l_20
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define moix_dat_filename(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) moix_dat_filename((struct o_10040220_v766 *)(uintptr_t)(a0))))
+#define moix_dat_filename(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) moix_dat_filename((uint16_t *)(uintptr_t)(a0))))

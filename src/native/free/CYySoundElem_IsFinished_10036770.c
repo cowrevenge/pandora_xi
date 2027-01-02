@@ -12,7 +12,7 @@ uint32_t CYySoundElem_IsFinished(uint32_t pnx_entry, struct o_10036770_1 *self, 
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
@@ -109,14 +109,14 @@ uint32_t CYySoundElem_IsFinished(uint32_t pnx_entry, struct o_10036770_1 *self, 
         edx = in_edx;
         goto L_1003679c;
     }
-    eax = (uintptr_t)self->f_fc;
+    eax = self->f_fc;
 E_1003677d:;
-    if (((struct o_10004ed0_0 *)eax)->f_0 == 0)
+    if (((struct o_100013c0_t3 *)eax)->f_0 == 0u)
     {
         edx = in_edx;
         goto L_1003679c;
     }
-    ecx = ((struct o_10004ed0_0 *)eax)->f_0;
+    ecx = ((struct o_100013c0_t3 *)eax)->f_0;
 E_10036783:;
     if (eax == 0)
     {
@@ -131,7 +131,7 @@ E_10036783:;
 E_1003678d:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = YmGenerater_IsNever((struct o_100539e0_0 *)eax, (*out_edx), out_edx);
+    t1 = YmGenerater_IsNever((struct o_10044ae0_v155 *)eax, (*out_edx), out_edx);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -153,12 +153,12 @@ E_1003679c:;
     }
     eax = self->f_104;
 E_100367a6:;
-    if ((*((uintptr_t *)eax)) == 0)
+    if (((struct o_10005a40_v6146 *)eax)->f_0 == 0)
     {
-        eax = *((uintptr_t *)eax);
+        eax = ((struct o_10005a40_v6146 *)eax)->f_0;
         goto L_100367ba;
     }
-    eax = *((uintptr_t *)eax);
+    eax = ((struct o_10005a40_v6146 *)eax)->f_0;
 E_100367ac:;
     if ((((struct o_10036770_v61 *)eax)->f_3c >> 0x1fu) == 0u)
     {

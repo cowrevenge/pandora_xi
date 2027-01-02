@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmSoundElem_init_globals_inner_step(struct o_10028cd0_v170 *self, uint32_t arg1, uint32_t arg2);
+uint32_t YmSoundElem_init_globals_inner_step(struct o_10005a40_v6916 *self, uint32_t arg1, uint32_t arg2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmSoundElem_init_globals_inner_step(a0, a1, a2, a3) YmSoundElem_init_globals_inner_step((struct o_10028cd0_v170 *)(uintptr_t)(a0), (a1), (a2))
+#define YmSoundElem_init_globals_inner_step(a0, a1, a2, a3) YmSoundElem_init_globals_inner_step((struct o_10005a40_v6916 *)(uintptr_t)(a0), (a1), (a2))
 #endif

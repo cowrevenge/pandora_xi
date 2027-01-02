@@ -4,45 +4,45 @@
 #include "FsKeyboard_isCtrlDown_10124130.h"
 #include "Input_IsCursorActive_10008830.h"
 
-uint32_t getKeyboard_step_IsCursorActive(struct x_menu_conf1 *self, uint32_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t getKeyboard_step_IsCursorActive(struct o_100384b0_1 *self, uint32_t arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct x_menu_conf1 *ecx;
+    struct o_100384b0_1 *ecx;
     uintptr_t edx;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uint32_t t1;
     uintptr_t t10;
     uintptr_t t11;
-    struct x_menu_conf1 *t12;
+    struct o_100384b0_1 *t12;
     uintptr_t t13;
     uintptr_t t14;
-    struct x_menu_conf1 *t15;
+    struct o_100384b0_1 *t15;
     uintptr_t t16;
     uintptr_t t17;
-    struct x_menu_conf1 *t18;
+    struct o_100384b0_1 *t18;
     uintptr_t t19;
     uintptr_t t2;
     uint32_t t20;
     uintptr_t t21;
-    struct x_menu_conf1 *t22;
+    struct o_100384b0_1 *t22;
     uintptr_t t23;
     uintptr_t t24;
-    struct x_menu_conf1 *t25;
+    struct o_100384b0_1 *t25;
     uintptr_t t26;
     uint32_t t27;
     uint32_t t28;
     uintptr_t t29;
-    struct x_menu_conf1 *t3;
+    struct o_100384b0_1 *t3;
     uint32_t t30;
     uint32_t t31;
     uintptr_t t32;
     uint32_t t33;
     uintptr_t t4;
     uintptr_t t5;
-    struct x_menu_conf1 *t6;
+    struct o_100384b0_1 *t6;
     uintptr_t t7;
     uintptr_t t8;
-    struct x_menu_conf1 *t9;
+    struct o_100384b0_1 *t9;
     if ((arg1 - 1u) > 5u)
     {
         goto L_1012426d;
@@ -100,8 +100,8 @@ L_101241be:;
     return 0u;
 L_101241c7:;
     *out_edx = in_edx;
-    t24 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0xcbu, &pnx_callee_eax), pnx_callee_eax);
-    t25 = ((struct x_menu_conf1 *)(*out_ecx));
+    t24 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)self, 0xcbu, &pnx_callee_eax), pnx_callee_eax);
+    t25 = ((struct o_100384b0_1 *)(*out_ecx));
     t26 = (*out_edx);
     if (((uint8_t)t24) != 0u)
     {
@@ -111,7 +111,7 @@ L_101241c7:;
     edx = t26;
     loc_4 = 0xcdu;
 L_101241de:;
-    t27 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t27 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     if (((uint8_t)t27) == 0u)
     {
         goto L_1012426d;
@@ -120,8 +120,8 @@ L_101241de:;
     return 0u;
 L_101241f4:;
     *out_edx = in_edx;
-    t21 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0xc8u, &pnx_callee_eax), pnx_callee_eax);
-    t22 = ((struct x_menu_conf1 *)(*out_ecx));
+    t21 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)self, 0xc8u, &pnx_callee_eax), pnx_callee_eax);
+    t22 = ((struct o_100384b0_1 *)(*out_ecx));
     t23 = (*out_edx);
     if (((uint8_t)t21) != 0u)
     {
@@ -133,8 +133,8 @@ L_101241f4:;
     goto L_101241de;
 L_10124209:;
     *out_edx = in_edx;
-    t11 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0x49u, &pnx_callee_eax), pnx_callee_eax);
-    t12 = ((struct x_menu_conf1 *)(*out_ecx));
+    t11 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)self, 0x49u, &pnx_callee_eax), pnx_callee_eax);
+    t12 = ((struct o_100384b0_1 *)(*out_ecx));
     t13 = (*out_edx);
     if (((uint8_t)t11) != 0u)
     {
@@ -143,8 +143,8 @@ L_10124209:;
     ecx = t12;
     edx = t13;
     *out_edx = edx;
-    t14 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0xc9u, &pnx_callee_eax), pnx_callee_eax);
-    t15 = ((struct x_menu_conf1 *)(*out_ecx));
+    t14 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, 0xc9u, &pnx_callee_eax), pnx_callee_eax);
+    t15 = ((struct o_100384b0_1 *)(*out_ecx));
     t16 = (*out_edx);
     if (((uint8_t)t14) != 0u)
     {
@@ -153,8 +153,8 @@ L_10124209:;
     ecx = t15;
     edx = t16;
     *out_edx = edx;
-    t17 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x51u, &pnx_callee_eax), pnx_callee_eax);
-    t18 = ((struct x_menu_conf1 *)(*out_ecx));
+    t17 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, 0x51u, &pnx_callee_eax), pnx_callee_eax);
+    t18 = ((struct o_100384b0_1 *)(*out_ecx));
     t19 = (*out_edx);
     if (((uint8_t)t17) != 0u)
     {
@@ -164,7 +164,7 @@ L_10124209:;
     edx = t19;
     loc_4 = 0xd1u;
 L_1012425b:;
-    t20 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t20 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, loc_4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     if (((uint8_t)t20) == 0u)
     {
         goto L_1012426d;
@@ -174,8 +174,8 @@ L_10124264:;
     return 0u;
 L_10124234:;
     *out_edx = in_edx;
-    t2 = (FsKeyboard_isCtrlDown((uint8_t *)self, 0x36u, &pnx_callee_eax), pnx_callee_eax);
-    t3 = ((struct x_menu_conf1 *)(*out_ecx));
+    t2 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)self, 0x36u, &pnx_callee_eax), pnx_callee_eax);
+    t3 = ((struct o_100384b0_1 *)(*out_ecx));
     t4 = (*out_edx);
     if (((uint8_t)t2) != 0u)
     {
@@ -186,8 +186,8 @@ L_10124234:;
     ecx = t3;
     edx = t4;
     *out_edx = edx;
-    t5 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x2au, &pnx_callee_eax), pnx_callee_eax);
-    t6 = ((struct x_menu_conf1 *)(*out_ecx));
+    t5 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, 0x2au, &pnx_callee_eax), pnx_callee_eax);
+    t6 = ((struct o_100384b0_1 *)(*out_ecx));
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)
     {
@@ -197,8 +197,8 @@ L_10124234:;
     edx = t7;
 L_1012424a:;
     *out_edx = edx;
-    t8 = (FsKeyboard_isCtrlDown((uint8_t *)ecx, 0x4du, &pnx_callee_eax), pnx_callee_eax);
-    t9 = ((struct x_menu_conf1 *)(*out_ecx));
+    t8 = (FsKeyboard_isCtrlDown((struct o_10123f40_0 *)ecx, 0x4du, &pnx_callee_eax), pnx_callee_eax);
+    t9 = ((struct o_100384b0_1 *)(*out_ecx));
     t10 = (*out_edx);
     if (((uint8_t)t8) != 0u)
     {
@@ -215,4 +215,4 @@ L_1012426d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define getKeyboard_step_IsCursorActive(a0, a1, a2, a3, a4, a5, a6, a7, a8) getKeyboard_step_IsCursorActive((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define getKeyboard_step_IsCursorActive(a0, a1, a2, a3, a4, a5, a6, a7, a8) getKeyboard_step_IsCursorActive((struct o_100384b0_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10022340 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "CXiSkeletonActor_GetElem_shared_step_10022340.h"
 #include "CXiSkeletonActor_GetElem_shared_step_inner_step_10022320.h"
@@ -27,7 +28,7 @@ void CXiSkeletonActor_GetElem_shared_step(uintptr_t param_1, uintptr_t param_2, 
         return;
     }
 L_10022356:;
-    t4 = ((struct o_10022340_0 *)ecx)->a_1c[(int32_t)eax];
+    t4 = *(uint8_t *)((unsigned char *)ecx + XI_BY(0x1c, 0x38) + ((int32_t)eax) * XI_BY(1, 5));
     param_2 = ((uint32_t)param_2 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)((uint8_t)t4))) << 0);
     if (((uint8_t)t4) != 0xffu)
     {

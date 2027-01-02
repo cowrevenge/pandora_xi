@@ -13,7 +13,7 @@ uint32_t fn_10313f9d(uintptr_t arg, uintptr_t ecx, uintptr_t *out_ecx, uintptr_t
     uintptr_t reg_esi = 0u;
     uint32_t eax;
     uint32_t t1;
-    t1 = (XI_AT(-8) fn_10313f6c((struct o_10313f6c_0 *)arg, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_ecx, &reg_edx));
+    t1 = (uint32_t)(XI_AT(-8) fn_10313f6c((struct o_10313f6c_0 *)arg, reg_edi, in_edx, reg_esi, &pnx_callee_eax, out_ecx, &reg_edx));
     eax = t1;
     return eax;
 }

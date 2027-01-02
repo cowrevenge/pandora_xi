@@ -16,26 +16,26 @@ void CYyBlendQue_CYyBlendQue_ctor_alt(struct o_100196e0_0 *self, uintptr_t in_ed
     uintptr_t eax;
     uint32_t edi;
     uintptr_t edx;
-    struct o_10004ed0_0 **esi;
+    uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    self->f_0 = (uintptr_t)c_1032a160;
+    self->f_0 = (struct o_1000d080_v0 *)c_1032a160;
     edx = in_edx;
-    esi = &self->a_60[0];
+    esi = (uintptr_t)(&self->f_60);
     edi = 4u;
 L_100196f3:;
-    if ((*esi) == 0)
+    if (((struct o_100196e0_v1 *)esi)->f_0_4 == 0)
     {
-        eax = (uintptr_t)(*esi);
+        eax = ((struct o_100196e0_v1 *)esi)->f_0_4;
     }
     else
     {
-        eax = (uintptr_t)(*esi);
-        *out_eax = (uintptr_t)((struct o_10004ed0_0 *)eax);
+        eax = ((struct o_100196e0_v1 *)esi)->f_0_4;
+        *out_eax = eax;
         *out_edx = edx;
         {
             pnx_callee_eax = (*out_eax);
-            t1 = (XI_AT(-16) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)((struct o_10004ed0_0 *)eax)->f_0, reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t1 = (XI_AT(-16) CMoResource_ReleaseChain(0u, (struct o_10071ec0_1 *)(*(uintptr_t *)((unsigned char *)eax)), reg_edi, (*out_edx), reg_esi, (struct o_10071ec0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         }
         t2 = (*out_edx);
         eax = t1;
@@ -43,12 +43,12 @@ L_100196f3:;
     }
     if (edi != 1u)
     {
-        esi = esi + (1);
+        esi = (uintptr_t)(&((struct o_100196e0_v1 *)esi)->f_4);
         edi = edi - 1u;
         goto L_100196f3;
     }
     *out_edx = edx;
-    KzQue_dtor((struct o_10004ed0_0 *)self);
+    KzQue_dtor((struct o_1000d3d0_0 *)self);
     return;
 }
 

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmTask_fn_100748f0_100748f0.h"
 
-uintptr_t YmTask_fn_100748f0(struct o_10014390_v655 *self, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t YmTask_fn_100748f0(struct o_10010d20_v747 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     self->f_c = 0u;
@@ -23,4 +23,4 @@ uintptr_t YmTask_fn_100748f0(struct o_10014390_v655 *self, uintptr_t in_edx, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_fn_100748f0(a0, a1, a2) ((uint32_t)(uintptr_t)YmTask_fn_100748f0((struct o_10014390_v655 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define YmTask_fn_100748f0(a0, a1, a2) ((uint32_t)(uintptr_t)YmTask_fn_100748f0((struct o_10010d20_v747 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

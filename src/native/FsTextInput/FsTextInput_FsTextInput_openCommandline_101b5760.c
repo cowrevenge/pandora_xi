@@ -13,9 +13,9 @@ uint32_t FsTextInput_FsTextInput_openCommandline(uint32_t pnx_entry, struct o_10
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
+    uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
     struct o_101b5760_v17 *t1;
     struct o_101b5760_v17 *t10;
@@ -25,7 +25,7 @@ uint32_t FsTextInput_FsTextInput_openCommandline(uint32_t pnx_entry, struct o_10
     uintptr_t t14;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     struct o_101b5760_v17 *t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -34,41 +34,41 @@ uint32_t FsTextInput_FsTextInput_openCommandline(uint32_t pnx_entry, struct o_10
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101b576c;
         case 2:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101b5775;
         case 3:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101b5787;
         case 4:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101b57b3;
         case 5:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             self = machine_esi;
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
             goto E_101b57b8;
         case 6:
-            eax = (uint32_t)(*out_eax);
+            eax = (*out_eax);
             edx = (uint32_t)(*out_edx);
             in_esi = l_4.f_0;
             *out_esi = l_4.f_0;
@@ -94,7 +94,7 @@ E_101b576c:;
 L_101b5775:;
 E_101b5775:;
     t4 = self->f_f108;
-    self->f_ef22_1 = (uint8_t)0u;
+    self->f_ef22 = (uint8_t)0u;
     if (t4 != 3u)
     {
         eax = t4;

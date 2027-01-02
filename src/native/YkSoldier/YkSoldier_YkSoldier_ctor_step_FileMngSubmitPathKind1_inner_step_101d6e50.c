@@ -5,10 +5,10 @@
 void YkSoldier_YkSoldier_ctor_step_FileMngSubmitPathKind1_inner_step(struct o_101d6e50_0 *self)
 {
     self->f_4 = 0u;
-    uintptr_t addr = (uintptr_t)(&self->p_c);
+    uintptr_t addr = (uintptr_t)(&self->a_8[1]);
     for (uint32_t count = 0x64u; count != 0u; --count)
     {
-        ((struct o_100013c0_t3 *)addr)->f_0 = 0xFFFFFFFFu;
+        *((uintptr_t *)addr) = 0xFFFFFFFFu;
         addr = (uint32_t)addr + (8u);
     }
 }

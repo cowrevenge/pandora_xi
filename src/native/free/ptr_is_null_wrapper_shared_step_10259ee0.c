@@ -4,18 +4,18 @@
 
 uintptr_t ptr_is_null_wrapper_shared_step(struct o_10259120_0 *param_1, struct o_100141c0_0 *param_2)
 {
-    struct o_1001b0f0_v31 *eax;
+    struct o_1001af60_v5 *eax;
     if (param_1->f_8 == 0)
     {
         goto L_10259ef4;
     }
     eax = param_1->f_8;
     eax->f_4 = (uintptr_t)param_2;
-    param_1->f_8 = (struct o_1001b0f0_v31 *)param_2;
+    param_1->f_8 = (struct o_1001af60_v5 *)param_2;
     return (uintptr_t)eax;
 L_10259ef4:;
     param_1->f_4 = (uintptr_t)param_2;
-    param_1->f_8 = (struct o_1001b0f0_v31 *)param_2;
+    param_1->f_8 = (struct o_1001af60_v5 *)param_2;
     return (uintptr_t)param_2;
 }
 

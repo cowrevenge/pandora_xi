@@ -1,26 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101304d0 */
 #define XI_TYPED
 #include "CTkMenuMng_preload_item_data_101304d0.h"
-
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
 #include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
-#ifdef XI_JUDGE32
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#ifdef XI_STACK
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
-#endif
+
 uintptr_t CTkMenuMng_preload_item_data(uintptr_t self, uint32_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -47,7 +30,7 @@ uintptr_t CTkMenuMng_preload_item_data(uintptr_t self, uint32_t in_edi, uintptr_
     uintptr_t t5;
     uintptr_t t6;
     uint32_t t7;
-    struct o_10001e70_v187 *t8;
+    struct o_10001520_v178 *t8;
     struct o_101304d0_v36 *t9;
     ecx = self;
     ebp = 0x10u;
@@ -79,7 +62,7 @@ L_101304dc:;
             t8 = g_10621808;
             {
                 pnx_callee_eax = reg_eax;
-                t9 = ((struct o_101304d0_v36 *)CTkItemData_LoadItemDataNow_NOICON(-24, 0x0u, (uintptr_t)t8, (uint16_t)t7, reg_edi, (*out_edx), reg_esi, reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+                t9 = ((struct o_101304d0_v36 *)(XI_AT(-24) CTkItemData_LoadItemDataNow_NOICON(0u, (void *)t8, (uint16_t)t7, reg_edi, (*out_edx), reg_esi, (void *)reg_edi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
             }
             t10 = (*out_ecx);
             if (t9 == 0)
@@ -109,9 +92,6 @@ L_101304dc:;
     }
     return reg_eax;
 }
-
-#undef CTkInspect_fn_100eb490
-#undef CTkItemData_LoadItemDataNow_NOICON
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuMng_preload_item_data(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkMenuMng_preload_item_data((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

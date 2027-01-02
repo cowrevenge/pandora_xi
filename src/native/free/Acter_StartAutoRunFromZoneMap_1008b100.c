@@ -7,17 +7,13 @@ void Acter_StartAutoRunFromZoneMap(uint32_t pnx_entry, struct o_1008b100_1 *self
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_c;
-    struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t eax;
     uintptr_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
@@ -76,11 +72,8 @@ void Acter_StartAutoRunFromZoneMap(uint32_t pnx_entry, struct o_1008b100_1 *self
                 *out_eax = t1;
                 *out_edx = in_edx;
                 {
-                    l_c.f_0 = (uintptr_t)(&self->p_4);
-                    l_8.f_0 = t1;
                     *out_ecx = g_10631f24;
-                    (XI_AT(-16) ZoneRectHitCk_thunk((struct x_menu_lnowin *)(*out_eax), out_ecx, out_edx));
-                    t2 = 0u;
+                    t2 = (XI_AT(-16) ZoneRectHitCk_thunk((*out_eax), out_ecx, out_edx, (struct o_10003640_1 *)(&self->p_4), (struct o_100394d0_v48 *)t1));
                 }
                 t3 = (*out_edx);
                 g_10485f98 = t2;
@@ -105,8 +98,6 @@ E_1008b16d:;
 }
 
 #undef l_4
-#undef l_8
-#undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Acter_StartAutoRunFromZoneMap(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) Acter_StartAutoRunFromZoneMap(((a0) == 0x1008b10eu ? 1u : (a0) == 0x1008b117u ? 2u : (a0) == 0x1008b120u ? 3u : (a0) == 0x1008b143u ? 4u : (a0) == 0x1008b16du ? 5u : 0u), (struct o_1008b100_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_1008b100_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

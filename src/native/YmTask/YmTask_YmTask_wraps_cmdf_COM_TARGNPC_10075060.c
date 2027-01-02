@@ -1,27 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10075060.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10075060 */
+#define XI_TYPED
 #include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_10075060.h"
 #include "cmdf_COM_TARGNPC_100751b0.h"
 
-uint32_t YmTask_YmTask_wraps_cmdf_COM_TARGNPC(struct YmTask *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src)
+uintptr_t YmTask_YmTask_wraps_cmdf_COM_TARGNPC(struct o_10075060_0 *self, struct o_10074f80_2 *arg1, uintptr_t in_eax)
 {
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (cmdf_COM_TARGNPC(0u, XI_PTRP(unsigned char *, self), arg1, in_eax, (uint32_t)(uintptr_t)(self), (pnx_sp0_src - 0x10u), &pnx_callee_edx, &pnx_callee_esi), 0u);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    t1 = (self->field_0xd54);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t1));
-    if ((self->field_0xd54) == (self->field_0xd4c))
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
+    (cmdf_COM_TARGNPC(0u, (struct o_100751b0_1 *)self, (uintptr_t)arg1, in_eax, (struct o_100751b0_1 *)self, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    arg1->f_c = 0;
+    t1 = self->f_d54;
+    arg1->f_8 = (struct x_YkWndMyroomBankCtrlMove *)t1;
+    if (self->f_d54 == self->f_d4c)
     {
-        self->field_0xd5c = (uint32_t)(arg1);
-;
+        self->f_d5c = (uintptr_t)arg1;
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0x10075000u));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (32), (uint8_t)(1u));
-    return arg1;
+    arg1->f_4 = (uintptr_t)c_10075000;
+    arg1->f_20_1 = (uint8_t)1u;
+    return (uintptr_t)arg1;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_YmTask_wraps_cmdf_COM_TARGNPC(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YmTask_YmTask_wraps_cmdf_COM_TARGNPC((struct o_10075060_0 *)(uintptr_t)(a0), (struct o_10074f80_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

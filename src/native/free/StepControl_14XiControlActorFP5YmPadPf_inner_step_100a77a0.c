@@ -9,15 +9,15 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t StepControl_14XiControlActorFP5YmPadPf_inner_step(uintptr_t arg1, struct o_10014390_v713 *arg2, struct o_10014390_v713 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t StepControl_14XiControlActorFP5YmPadPf_inner_step(uintptr_t arg1, struct o_10005a40_v6653 *arg2, struct o_10005a40_v6653 *arg3, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_8;
+    struct o_10005a40_v6146 l_4;
 #endif
     double d3;
     double d4;
@@ -33,18 +33,18 @@ uint32_t StepControl_14XiControlActorFP5YmPadPf_inner_step(uintptr_t arg1, struc
     double x1;
     if ((*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)) == 0)
     {
-        eax = l_4;
-        ecx = l_8;
-        edx = l_4;
-        esi = l_8;
+        eax = l_4.f_0;
+        ecx = l_8.f_0;
+        edx = l_4.f_0;
+        esi = l_8.f_0;
     }
     else
     {
         eax = *((uintptr_t *)&g_104e1958.a_0[0].p_3f4);
-        ecx = ((struct o_100088f0_v38 *)eax)->f_4;
-        edx = ((struct o_100088f0_v38 *)eax)->f_3c;
-        esi = ((struct o_100088f0_v38 *)eax)->f_38;
-        eax = ((struct o_100088f0_v38 *)eax)->f_8;
+        ecx = ((struct o_100016c0_v725 *)eax)->f_4;
+        edx = ((struct o_100016c0_v725 *)eax)->f_3c;
+        esi = ((struct o_100016c0_v725 *)eax)->f_38;
+        eax = ((struct o_100016c0_v725 *)eax)->f_8;
     }
     t1 = (uint32_t)((int16_t)((uint32_t)((struct o_106218b8 *)&g_10621838.a_7c[1])->f_0_4 - (uint32_t)((struct o_106218b4 *)&g_10621838.a_7c[0])->f_0_4));
     t2 = (uint32_t)((int16_t)((*((uint16_t *)((unsigned char *)&g_10621838.a_7c[1] + 2))) - (*((uint16_t *)((unsigned char *)&g_10621838.a_7c[0] + 2)))));
@@ -89,7 +89,7 @@ L_100a786c:;
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)(t5 & 0xfu))) * ((double)g_1032a9f0)) * ((double)g_1032df90)) - ((double)g_1032df98));
     arg2->f_0 = (float)((float)xi_fr(pnx_fcw, cos(d6)));
     arg3->f_0 = (float)((float)xi_fr(pnx_fcw, sin(d6)));
-    ((struct o_10014390_v713 *)arg1)->f_0 = (float)((float)d6);
+    ((struct o_10005a40_v6653 *)arg1)->f_0 = (float)((float)d6);
     return ((uint32_t)arg1 & 0xffffff00u) | 1u;
 }
 
@@ -98,4 +98,4 @@ L_100a786c:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StepControl_14XiControlActorFP5YmPadPf_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) StepControl_14XiControlActorFP5YmPadPf_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10014390_v713 *)(uintptr_t)(a1), (struct o_10014390_v713 *)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define StepControl_14XiControlActorFP5YmPadPf_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a4) StepControl_14XiControlActorFP5YmPadPf_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10005a40_v6653 *)(uintptr_t)(a1), (struct o_10005a40_v6653 *)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

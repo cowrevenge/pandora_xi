@@ -10,11 +10,11 @@ uint32_t AfterimageTask_OnMove(struct o_1005ffd0_0 *self, uint32_t in_fswx, doub
     double d7;
     uint32_t eax;
     uintptr_t t2;
-    struct o_100013c0_v172 *t4;
+    struct o_10037730_v6 *t4;
     uintptr_t t5;
     uintptr_t t6;
     double x0;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_34) - ((double)((struct o_1003d220_v238 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     d3 = (double)g_103295d8;
     self->f_34 = (float)((float)d1);
@@ -29,7 +29,7 @@ uint32_t AfterimageTask_OnMove(struct o_1005ffd0_0 *self, uint32_t in_fswx, doub
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t5 = XI_CALL_AT(0, (uintptr_t)t4->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t6 = (*out_edx);
     *out_edx = t6;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;

@@ -1,51 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a95c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a95c0 */
+#define XI_TYPED
 #include "SqVtx_in_file_sqVtx_102a95c0.h"
 #include "sqMemFree_10276110.h"
 #include "sqVtx_in_file_sqVtx_102a9a10.h"
 
-void SqVtx_in_file_sqVtx(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void SqVtx_in_file_sqVtx(struct o_10299b50_v211 **param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t in0_ecx = (*out_ecx);
-    uint32_t self = in0_ecx;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
-    uint32_t in_edi = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    ecx = self;
-    edx = in_edx;
-    esi = 0u;
-L_102a95c8: ;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)));
-    *out_ecx = ecx;
-    *out_edx = edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)));
-    sqVtx_in_file_sqVtx(t1, esi, (*out_eax), (pnx_sp0_src - 0x14u), out_ecx, out_edx); t2 = 0u;
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
-    eax = t2;
-    ecx = t3;
-    edx = t4;
-    if ((int32_t)(esi + 1u) < 12)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = 0u;
+    uintptr_t iVar1;
+    iVar1 = 0;
+    do
     {
-        esi = esi + 1u;
-        goto L_102a95c8;
+        *out_eax = (uint32_t)((uint32_t)((XI_AT(-20) sqVtx_in_file_sqVtx((struct o_102a9a10_0 *)(*param_1), iVar1, (*out_eax), &pnx_callee_ecx, out_edx)), 0u));
+        iVar1 = (uint32_t)iVar1 + 1;
     }
-    sqMemFree(xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1))), 0x103be750u, 0x72u, 0u, (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_ecx, out_edx);
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_1)), (uint32_t)(0u));
-    *out_esi = in_esi;
-    reg_edi = in_edi;
+    while ((uint32_t)iVar1 < 0xc);
+    *out_eax = (XI_AT(-24) sqMemFree((uintptr_t)(*param_1), (uintptr_t)(&g_103be750), 0x72, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *param_1 = 0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVtx_in_file_sqVtx(a0, a1, a2, a3, a4, a5) (XI_SP(a1) SqVtx_in_file_sqVtx((struct o_10299b50_v211 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

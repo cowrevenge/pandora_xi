@@ -4,7 +4,7 @@
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 
-void AfterimageTask_SetCaster(struct o_10062830_0 *self, struct o_1003b7b0_1 *arg1, uintptr_t in_edx, uintptr_t *out_edx)
+void AfterimageTask_SetCaster(struct o_10057be0_2 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -38,7 +38,7 @@ void AfterimageTask_SetCaster(struct o_10062830_0 *self, struct o_1003b7b0_1 *ar
         edx = t5;
     }
     *out_edx = edx;
-    (XI_AT(-12) CMoAttachments_SetCaster((struct o_1003b7b0_0 *)(&self->a_34[0]), arg1, (*out_edx), &pnx_callee_eax, out_edx));
+    (XI_AT(-12) CMoAttachments_SetCaster((uintptr_t)(&self->a_34[0]), (struct o_1003b7b0_1 *)arg1, (*out_edx), &pnx_callee_eax, out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = (XI_AT(-8) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx));
@@ -53,7 +53,7 @@ void AfterimageTask_SetCaster(struct o_10062830_0 *self, struct o_1003b7b0_1 *ar
         t9 = ((uintptr_t *)(XI_AT(-8) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx)));
         *out_edx = *t9;
         t10 = *t9;
-        XI_CALL_AT(-4, (uintptr_t)((struct o_10062830_v29 *)t10)->f_168, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 0u);
+        XI_CALL_AT(-4, (uintptr_t)((struct o_10057d60_v64 *)t10)->f_168, 0x12u, (uintptr_t)0u, (uintptr_t)t9, (uintptr_t)0u, 0u);
         t11 = (*out_edx);
         edx = t11;
     }
@@ -62,4 +62,4 @@ void AfterimageTask_SetCaster(struct o_10062830_0 *self, struct o_1003b7b0_1 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AfterimageTask_SetCaster(a0, a1, a2, a3, a4) (XI_SP(a3) AfterimageTask_SetCaster((struct o_10062830_0 *)(uintptr_t)(a0), (struct o_1003b7b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define AfterimageTask_SetCaster(a0, a1, a2, a3, a4) (XI_SP(a3) AfterimageTask_SetCaster((struct o_10057be0_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

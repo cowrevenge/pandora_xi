@@ -1,69 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0180 */
+#define XI_TYPED
 #include "recv_0x048_link_concierge_100a0180.h"
 #include "linkshell_message_table_clear_10093b50.h"
 
-uint32_t recv_0x048_link_concierge(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x048_link_concierge(void *self, uintptr_t arg3, uint32_t in_df, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_4;
+    uint32_t eax;
+    uintptr_t ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t loc_4;
     uint32_t t1;
-    uint32_t t2;
-    eax = arg3 + 0x10u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    uintptr_t t2;
+    eax = (uint32_t)arg3 + 0x10u;
+    ecx = (uintptr_t)self;
     edx = 0u;
-    ebx = arg3 + 8u;
-    ebp = arg3 + 0x70u;
-    loc_4 = arg3 + 0x10u;
-L_100a0198: ;
-    if (xi_ld8(XI_PTR(unsigned char *, arg3 + edx + 4u)) != 0xfeu)
+    ebx = (uint32_t)arg3 + 8u;
+    ebp = (uint32_t)arg3 + 0x70u;
+    loc_4 = (uint32_t)arg3 + 0x10u;
+L_100a0198:;
+    if ((*(uint8_t *)(arg3 + edx + 4)) != 0xfeu)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + edx + 4u));
-        if ((int8_t)eax >= 0)
+        eax = (eax & 0xffffff00u) | (*(uint8_t *)(arg3 + edx + 4));
+        if (((int8_t)eax) >= 0)
         {
-            if ((int8_t)eax < 16)
+            if (((int8_t)eax) < 16)
             {
-                xi_st16(XI_PTR(unsigned char *, 0x10488b08u + (uint32_t)(int8_t)eax * 0x20u), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, ebx) + (0))));
-                esi = loc_4;
-                edi = 0x10488b0cu + (uint32_t)(int8_t)eax * 0x20u;
+                g_10488b08.a_0[(int32_t)((uint32_t)((int8_t)eax))].f_0 = (uint16_t)(*((uint16_t *)ebx));
+                esi = (uintptr_t)((struct o_10001520_v178 *)loc_4);
+                edi = (uintptr_t)(&((struct o_10488b0c *)&g_10488b08.a_0[0].p_4)->a_0[(int32_t)((uint32_t)((int8_t)eax))]);
                 ecx = 6u;
-                while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-                xi_st32(XI_PTR(unsigned char *, 0x10488b24u + (uint32_t)(int8_t)eax * 0x20u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (0))));
-                eax = (uint32_t)(int8_t)eax << 5u;
+                while ((uint32_t)ecx)
+                {
+                    ((struct o_100013c0_t3 *)edi)->f_0 = ((struct o_100013c0_t3 *)esi)->f_0;
+                    esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+                    edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+                    ecx--;
+                }
+                ((struct o_10488b24 *)&g_10488b08.a_0[0].p_1c)->a_0[(int32_t)((uint32_t)((int8_t)eax))].f_0 = *((uint32_t *)ebp);
+                eax = ((uint32_t)((int8_t)eax)) << 5u;
             }
         }
     }
     else
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3 + edx + 4u));
+        eax = (eax & 0xffffff00u) | (*(uint8_t *)(arg3 + edx + 4));
         *out_eax = eax;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (linkshell_message_table_clear(), 0u);
+        t1 = linkshell_message_table_clear();
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    if ((int32_t)(edx + 1u) < 4)
+    if (((int32_t)((uint32_t)edx + 1u)) < 4)
     {
-        ecx = loc_4 + 0x18u;
-        edx = edx + 1u;
-        ebx = ebx + 2u;
-        ebp = ebp + 4u;
-        loc_4 = loc_4 + 0x18u;
+        ecx = (uintptr_t)(&((struct o_10001520_v178 *)loc_4)->a_4[5]);
+        edx = (uint32_t)edx + 1u;
+        ebx = (uintptr_t)(((uint16_t *)ebx) + (1));
+        ebp = (uintptr_t)(((uint32_t *)ebp) + (1));
+        loc_4 = (uintptr_t)(&((struct o_10001520_v178 *)loc_4)->a_4[5]);
         goto L_100a0198;
     }
-    edx = edx + 1u;
-    loc_4 = loc_4 + 0x18u;
-    *out_edx = edx;
+    edx = (uint32_t)edx + 1u;
+    loc_4 = (uintptr_t)(&((struct o_10001520_v178 *)loc_4)->a_4[5]);
+    *out_edx = (uint32_t)edx;
     return (eax & 0xffffff00u) | 1u;
-    return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x048_link_concierge(a0, a1, a2, a3, a4, a5) recv_0x048_link_concierge((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

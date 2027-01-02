@@ -3,32 +3,10 @@
 #include "XiDancerActor_CXiDancerActor_ApplyStateBlock_100ab9a0.h"
 #include "Acter_CopySixDwordsTo7C_10093430.h"
 #include "CopyPair_CopyReturnZ_100abc70.h"
-
-/* not converted yet: XiDancerActor_CXiDancerActor_SetPosition */
-#ifdef XI_JUDGE32
-#include "XiDancerActor_CXiDancerActor_SetPosition_100ab830.h"
-#ifdef XI_STACK
-#define XiDancerActor_CXiDancerActor_SetPosition(sp, a0, a1, a3, a4, a5, a6) (XiDancerActor_CXiDancerActor_SetPosition)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-#define XiDancerActor_CXiDancerActor_SetPosition(sp, a0, a1, a3, a4, a5, a6) (XiDancerActor_CXiDancerActor_SetPosition)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#endif
-#else
-extern void XiDancerActor_CXiDancerActor_SetPosition(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiDancerActor_CXiDancerActor_SetPosition(sp, ...) (XiDancerActor_CXiDancerActor_SetPosition)(__VA_ARGS__)
-#endif
-/* not converted yet: XiDancerActor_CXiDancerActor_SetAnglesWrapped */
-#ifdef XI_JUDGE32
 #include "XiDancerActor_CXiDancerActor_SetAnglesWrapped_100ab880.h"
-#ifdef XI_STACK
-#define XiDancerActor_CXiDancerActor_SetAnglesWrapped(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) (XiDancerActor_CXiDancerActor_SetAnglesWrapped)((struct XiDancerActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#else
-#define XiDancerActor_CXiDancerActor_SetAnglesWrapped(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) (XiDancerActor_CXiDancerActor_SetAnglesWrapped)((struct XiDancerActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
-#endif
-#else
-extern void XiDancerActor_CXiDancerActor_SetAnglesWrapped(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define XiDancerActor_CXiDancerActor_SetAnglesWrapped(sp, ...) (XiDancerActor_CXiDancerActor_SetAnglesWrapped)(__VA_ARGS__)
-#endif
-void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, struct o_100ab9a0_1 *arg1, struct o_100ab0f0_2 *arg2, struct o_100ab0f0_2 *arg3, uintptr_t in_edx, uintptr_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+#include "XiDancerActor_CXiDancerActor_SetPosition_100ab830.h"
+
+void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, struct o_100ab9a0_1 *arg1, struct o_10054f80_0 *arg2, struct o_10054f80_0 *arg3, uintptr_t in_edx, uintptr_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -67,31 +45,31 @@ void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, str
     uintptr_t t9;
     t1 = arg_0x10;
     *out_edx = in_edx;
-    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)arg1, t1);
+    Acter_CopySixDwordsTo7C((struct o_10093430_0 *)arg1, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_eax = (uintptr_t)(&arg1->a_4[0]);
     *out_edx = t3;
     {
         pnx_callee_eax = (*out_eax);
-        t4 = (CopyPair_CopyReturnZ((uintptr_t)(&arg1->a_4[0]), (struct o_100ab880_1 *)arg2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+        t4 = (CopyPair_CopyReturnZ((uintptr_t)(&arg1->a_4[0]), (struct o_10052800_0 *)arg2, &pnx_callee_eax, out_ecx), pnx_callee_eax);
     }
     t5 = (*out_edx);
     *out_edx = t5;
     {
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = reg_esi;
-        t6 = (XiDancerActor_CXiDancerActor_SetPosition(-44, (uintptr_t)self, (uintptr_t)arg2, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t6 = ((XI_AT(-44) XiDancerActor_CXiDancerActor_SetPosition((struct o_100ab830_0 *)self, (struct o_100ab830_1 *)arg2, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t7 = (*out_edx);
     *out_edx = t7;
     {
         pnx_callee_eax = (*out_eax);
-        t8 = (CopyPair_CopyReturnZ((uintptr_t)(&arg1->a_14[0]), (struct o_100ab880_1 *)arg3, &pnx_callee_eax, out_ecx), pnx_callee_eax);
+        t8 = (CopyPair_CopyReturnZ((uintptr_t)(&arg1->a_14[0]), (struct o_10052800_0 *)arg3, &pnx_callee_eax, out_ecx), pnx_callee_eax);
     }
     t9 = (*out_edx);
     *out_edx = t9;
-    (XiDancerActor_CXiDancerActor_SetAnglesWrapped(-44, (uintptr_t)self, (uintptr_t)arg3, (*out_eax), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-44) XiDancerActor_CXiDancerActor_SetAnglesWrapped((struct o_100ab880_0 *)self, (struct o_10052800_0 *)arg3, (*out_eax), 0u, pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t10 = (*out_edx);
     arg1->f_ee = (uint8_t)0u;
     t11 = arg1->f_120;
@@ -218,7 +196,7 @@ void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, str
         arg1->f_10c = (uint16_t)((uint16_t)edx);
         arg1->f_f5 = (uint8_t)(arg1->f_f5 | 1u);
     }
-    arg1->f_250 = (uint8_t)((struct o_1009b550_v2313 *)edi)->f_22;
+    arg1->f_250 = (uint8_t)((struct o_1004e8d0_v14237 *)edi)->f_22;
     arg1->f_252 = (uint16_t)((uint16_t)loc_14);
     arg1->f_25c = (uint16_t)((uint16_t)ebp);
     arg1->f_254 = (uint16_t)(loc_14 >> 0x10u);
@@ -233,8 +211,5 @@ void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct o_100ab9a0_0 *self, str
     return;
 }
 
-#undef XiDancerActor_CXiDancerActor_SetPosition
-#undef XiDancerActor_CXiDancerActor_SetAnglesWrapped
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDancerActor_CXiDancerActor_ApplyStateBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) XiDancerActor_CXiDancerActor_ApplyStateBlock((struct o_100ab9a0_0 *)(uintptr_t)(a0), (struct o_100ab9a0_1 *)(uintptr_t)(a1), (struct o_100ab0f0_2 *)(uintptr_t)(a2), (struct o_100ab0f0_2 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
+#define XiDancerActor_CXiDancerActor_ApplyStateBlock(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) XiDancerActor_CXiDancerActor_ApplyStateBlock((struct o_100ab9a0_0 *)(uintptr_t)(a0), (struct o_100ab9a0_1 *)(uintptr_t)(a1), (struct o_10054f80_0 *)(uintptr_t)(a2), (struct o_10054f80_0 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

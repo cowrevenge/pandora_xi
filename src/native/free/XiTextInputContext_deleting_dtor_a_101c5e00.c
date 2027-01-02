@@ -22,7 +22,7 @@ void XiTextInputContext_deleting_dtor_a(struct o_101c5e00_0 *self, uint32_t in_e
     uintptr_t pnx_callee_esi = 0u;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uintptr_t t5;
     t1 = self->f_694;
@@ -33,7 +33,7 @@ void XiTextInputContext_deleting_dtor_a(struct o_101c5e00_0 *self, uint32_t in_e
         t2 = (uint32_t)self->f_398 + 1u;
         *out_eax = t2;
         *out_edx = in_edx;
-        t3 = ((uint32_t)XiTextInputManager_copyString(-16, (uintptr_t)self->f_6a0, (uintptr_t)(&self->p_12), t2, 0u, 0u, out_edx, (uintptr_t)(&self->p_12), t2));
+        t3 = XiTextInputManager_copyString(-16, (uintptr_t)self->f_6a0, (uintptr_t)(&self->p_12), t2, 0u, 0u, out_edx, (uintptr_t)(&self->p_12), t2);
         t4 = (uint32_t)(*out_edx);
         t5 = (uintptr_t)self->f_6a0;
         self->f_39c = t3;

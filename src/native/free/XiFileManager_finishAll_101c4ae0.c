@@ -3,7 +3,7 @@
 #include "XiFileManager_finishAll_101c4ae0.h"
 #include "XiFileImpl_finishAll_101c1b10.h"
 
-void XiFileManager_finishAll(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiFileManager_finishAll(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
@@ -13,4 +13,4 @@ void XiFileManager_finishAll(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_finishAll(a0, a1, a2, a3) (XI_SP(a1) XiFileManager_finishAll((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiFileManager_finishAll(a0, a1, a2, a3) (XI_SP(a1) XiFileManager_finishAll((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

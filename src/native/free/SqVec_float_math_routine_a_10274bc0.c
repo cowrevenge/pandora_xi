@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-uint32_t SqVec_float_math_routine_a(void *self, struct o_100e0800_v40 *arg1, struct o_1001e6d0_1 *arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SqVec_float_math_routine_a(void *self, struct o_100e0800_v40 *arg1, struct o_10003890_v392 *arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     double d11;
@@ -83,10 +83,10 @@ uint32_t SqVec_float_math_routine_a(void *self, struct o_100e0800_v40 *arg1, str
     t13 = (uint32_t)(*out_edx);
     arg1->f_4 = (uint16_t)((uint16_t)t12);
     *out_edx = t13;
-    return t12;
+    return eax;
 }
 
 #undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqVec_float_math_routine_a((void *)(uintptr_t)(a0), (struct o_100e0800_v40 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define SqVec_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqVec_float_math_routine_a((void *)(uintptr_t)(a0), (struct o_100e0800_v40 *)(uintptr_t)(a1), (struct o_10003890_v392 *)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

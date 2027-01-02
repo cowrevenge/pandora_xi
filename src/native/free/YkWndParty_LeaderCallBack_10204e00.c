@@ -1,17 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204e00 */
 #define XI_TYPED
 #include "YkWndParty_LeaderCallBack_10204e00.h"
+#include "gcGroupChangeSet2_10203190.h"
 #include "operator_delete_10311bf0.h"
 #include "send_0x077_group_change2_100e9420.h"
 
-/* not converted yet: gcGroupChangeSet2 */
-#ifdef XI_JUDGE32
-#include "gcGroupChangeSet2_10203190.h"
-#define gcGroupChangeSet2(a0, a1, a2) (gcGroupChangeSet2)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void gcGroupChangeSet2(uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t eax;
@@ -41,7 +35,7 @@ uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, 
             ecx = g_106643a8;
             *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
             *out_edx = in_edx;
-            t1 = (gcGroupChangeSet2(out_eax, out_ecx, out_edx), (*out_eax));
+            t1 = ((XI_AT(-64) gcGroupChangeSet2(out_eax, out_ecx, out_edx)), (*out_eax));
             t2 = ((void *)(*out_ecx));
             t3 = (*out_edx);
             if (t1 == 0)
@@ -83,7 +77,5 @@ uintptr_t YkWndParty_LeaderCallBack(void *self, uint32_t arg2, uint32_t in_eax, 
     return eax;
 }
 
-#undef gcGroupChangeSet2
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndParty_LeaderCallBack(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndParty_LeaderCallBack((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))
+#define YkWndParty_LeaderCallBack(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) YkWndParty_LeaderCallBack((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

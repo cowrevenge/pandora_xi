@@ -1,76 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029d3e0 */
 #define XI_TYPED
 #include "sqmdParseTextureTag_1029d3e0.h"
+#include "SqmdModel_AppendPairFlagged_1027a240.h"
+#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
+#include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
+#include "sqmdModel_ptr_list_append_102799e0.h"
 #include "sqmdModel_ptr_list_find_10279a80.h"
 #include "sqmdParseFloat_102afce0.h"
 #include "sqmdParseInt_102afcb0.h"
 #include "sqmdParseShapeTag_do_mdlview_printf_to_output_1028a280.h"
 #include "sqmdParseShapeTag_return_constant_helper_102afdf0.h"
+#include "sqmdParseTextureTag_in_file_sqmdModel_10279470.h"
 #include "sqmdParseTextureTag_step_sqimImageNew_10298dc0.h"
+#include "sqrdTextureFind_10298cb0.h"
 #include "sqrdTextureNew_10298b50.h"
 
-/* not converted yet: sqmdParseTextureTag_in_file_sqmdModel */
-#ifdef XI_JUDGE32
-#include "sqmdParseTextureTag_in_file_sqmdModel_10279470.h"
-#ifdef XI_STACK
-#define sqmdParseTextureTag_in_file_sqmdModel(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (sqmdParseTextureTag_in_file_sqmdModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9))
-#else
-#define sqmdParseTextureTag_in_file_sqmdModel(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9) (sqmdParseTextureTag_in_file_sqmdModel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void sqmdParseTextureTag_in_file_sqmdModel(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#define sqmdParseTextureTag_in_file_sqmdModel(sp, ...) (sqmdParseTextureTag_in_file_sqmdModel)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_in_file_sqmdModel_c */
-#ifdef XI_JUDGE32
-#include "SqmdModel_in_file_sqmdModel_c_10279910.h"
-#ifdef XI_STACK
-#define SqmdModel_in_file_sqmdModel_c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define SqmdModel_in_file_sqmdModel_c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t SqmdModel_in_file_sqmdModel_c(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqmdModel_in_file_sqmdModel_c(sp, ...) (SqmdModel_in_file_sqmdModel_c)(__VA_ARGS__)
-#endif
-/* not converted yet: sqmdModel_ptr_list_append */
-#ifdef XI_JUDGE32
-#include "sqmdModel_ptr_list_append_102799e0.h"
-#ifdef XI_STACK
-#define sqmdModel_ptr_list_append(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (sqmdModel_ptr_list_append)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define sqmdModel_ptr_list_append(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) (sqmdModel_ptr_list_append)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void sqmdModel_ptr_list_append(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqmdModel_ptr_list_append(sp, ...) (sqmdModel_ptr_list_append)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_AppendPairFlagged */
-#ifdef XI_JUDGE32
-#include "SqmdModel_AppendPairFlagged_1027a240.h"
-#ifdef XI_STACK
-#define SqmdModel_AppendPairFlagged(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(SqmdModel_AppendPairFlagged)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define SqmdModel_AppendPairFlagged(sp, a0, a1, a2) ((uintptr_t)(uint32_t)(SqmdModel_AppendPairFlagged)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t SqmdModel_AppendPairFlagged(uintptr_t, uintptr_t, uintptr_t);
-#define SqmdModel_AppendPairFlagged(sp, ...) (SqmdModel_AppendPairFlagged)(__VA_ARGS__)
-#endif
-/* not converted yet: SqmdModel_in_file_sqmdModel_d */
-#ifdef XI_JUDGE32
-#include "SqmdModel_in_file_sqmdModel_d_1027a310.h"
-#ifdef XI_STACK
-#define SqmdModel_in_file_sqmdModel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define SqmdModel_in_file_sqmdModel_d(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18) ((uintptr_t)(uint32_t)(SqmdModel_in_file_sqmdModel_d)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t SqmdModel_in_file_sqmdModel_d(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define SqmdModel_in_file_sqmdModel_d(sp, ...) (SqmdModel_in_file_sqmdModel_d)(__VA_ARGS__)
-#endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
@@ -83,49 +29,37 @@ extern uintptr_t SqmdModel_in_file_sqmdModel_d(uintptr_t, uintptr_t, uintptr_t, 
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: sqrdTextureFind */
-#ifdef XI_JUDGE32
-#include "sqrdTextureFind_10298cb0.h"
-#ifdef XI_STACK
-#define sqrdTextureFind(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(sqrdTextureFind)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#else
-#define sqrdTextureFind(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18) ((uintptr_t)(uint32_t)(sqrdTextureFind)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
-#endif
-#else
-extern uintptr_t sqrdTextureFind(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqrdTextureFind(sp, ...) (sqrdTextureFind)(__VA_ARGS__)
-#endif
-uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2 *arg1, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, struct o_1028e370_v20 *machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2 *arg1, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_234 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-564)))
-#define l_230 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-560)))
-#define l_22c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-556)))
-#define l_228 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-552)))
-#define l_224 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-548)))
-#define l_220 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-544)))
+#define l_234 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-564)))
+#define l_230 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-560)))
+#define l_22c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-556)))
+#define l_228 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-552)))
+#define l_224 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-548)))
+#define l_220 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-544)))
 #define l_21c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-540)))
 #define l_218 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-536)))
-#define l_214 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-532)))
-#define l_210 (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-528)))
-#define l_20c (*(struct o_100da750_v752 **)(uintptr_t)(xi_my + (-524)))
-#define l_208 (*(struct o_10002780_0 *)(uintptr_t)(xi_my + (-520)))
+#define l_214 (*(uintptr_t *)(uintptr_t)(xi_my + (-532)))
+#define l_210 (*(struct o_100384b0_1 **)(uintptr_t)(xi_my + (-528)))
+#define l_20c (*(struct o_1026ea20_2 **)(uintptr_t)(xi_my + (-524)))
+#define l_208 (*(struct o_n22724 *)(uintptr_t)(xi_my + (-520)))
 #define l_204 (*(void **)(uintptr_t)(xi_my + (-516)))
 #define l_200 (*(struct o_10298cb0_15 *)(uintptr_t)(xi_my + (-512)))
 #else
-    struct o_10010020_4 l_234;
-    struct o_10010020_4 l_230;
-    struct o_10010020_4 l_22c;
-    struct o_10010020_4 l_228;
-    struct o_10010020_4 l_224;
-    struct o_10010020_4 l_220;
+    struct o_10005a40_v6732 l_234;
+    struct o_10005a40_v6732 l_230;
+    struct o_10005a40_v6732 l_22c;
+    struct o_10005a40_v6732 l_228;
+    struct o_10005a40_v6732 l_224;
+    struct o_10005a40_v6146 l_220;
     struct o_100013c0_t3 l_21c;
     struct o_100013c0_t3 l_218;
-    struct o_100da750_v752 *l_214;
-    struct o_100da750_v752 *l_210;
-    struct o_100da750_v752 *l_20c;
-    struct o_10002780_0 l_208;
+    uintptr_t l_214;
+    struct o_100384b0_1 *l_210;
+    struct o_1026ea20_2 *l_20c;
+    struct o_n22724 l_208;
     void *l_204;
     struct o_10298cb0_15 l_200;
 #endif
@@ -167,9 +101,9 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    struct o_100da750_v752 *t26;
+    struct o_100384b0_1 *t26;
     uint32_t t27;
-    struct o_100da750_v752 *t28;
+    struct o_1026ea20_2 *t28;
     uint32_t t29;
     uint32_t t3;
     uintptr_t t30;
@@ -187,9 +121,9 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
     uintptr_t t41;
     uintptr_t t42;
     uintptr_t t43;
-    struct o_100da750_v752 *t44;
+    struct o_1026ea20_2 *t44;
     uintptr_t t45;
-    uintptr_t t46;
+    uint32_t t46;
     uintptr_t t47;
     uintptr_t t48;
     struct o_10298560_v14 *t49;
@@ -210,7 +144,7 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
     uintptr_t t62;
     uintptr_t t63;
     uintptr_t t64;
-    struct o_100da750_v752 *t65;
+    struct o_100384b0_1 *t65;
     uint32_t t66;
     uintptr_t t67;
     uint32_t t68;
@@ -232,19 +166,19 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
     uintptr_t t82;
     uintptr_t t83;
     uintptr_t t84;
-    struct o_10298dc0_v67 *t85;
+    uintptr_t t85;
     void *t86;
     uint32_t t87;
     uintptr_t t88;
     void *t89;
-    struct o_100da750_v752 *t9;
+    struct o_1026ea20_2 *t9;
     uintptr_t t90;
     void *t91;
     uintptr_t t92;
-    struct o_100da750_v752 *t93;
+    struct o_1026ea20_2 *t93;
     void *t94;
     uint32_t t95;
-    void *t96;
+    uintptr_t t96;
     uint32_t t97;
     void *t98;
     uint32_t t99;
@@ -254,7 +188,7 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             in_edi = l_21c.f_0;
             in_esi = l_218.f_0;
             *out_edi = l_21c.f_0;
@@ -264,7 +198,7 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             in_edi = l_21c.f_0;
             in_esi = l_218.f_0;
             *out_edi = l_21c.f_0;
@@ -274,145 +208,145 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d44d;
         case 4:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d483;
         case 5:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d494;
         case 6:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d4c5;
         case 7:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d4df;
         case 8:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d4f0;
         case 9:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d521;
         case 10:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d55c;
         case 11:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d565;
         case 12:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d572;
         case 13:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d588;
         case 14:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d5b9;
         case 15:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d5ea;
         case 16:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d604;
         case 17:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d615;
         case 18:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d646;
         case 19:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d657;
         case 20:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d688;
         case 21:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d691;
         case 22:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d6a2;
         case 23:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d6b6;
         case 24:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d6d2;
         case 25:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d6e2;
         case 26:
             eax = (*out_eax);
             ecx = (*out_ecx);
             edx = (uint32_t)(*out_edx);
-            edi = (uintptr_t)machine_edi;
+            edi = machine_edi;
             goto E_1029d6fe;
         default:
             break;
@@ -420,7 +354,7 @@ uint32_t sqmdParseTextureTag(uint32_t pnx_entry, void *self, struct o_1029d3e0_2
     l_218.f_0 = in_esi;
     l_21c.f_0 = in_edi;
     l_220.f_0 = (uintptr_t)(&l_20c);
-    l_214 = 0;
+    l_214 = 0u;
     *out_eax = (uintptr_t)(&l_20c);
     t1 = (XI_AT(-548) sqParserIsDelimiter((struct o_10004ed0_0 *)(&l_20c), (*out_eax), &pnx_callee_eax, out_ecx));
     t2 = (*out_ecx);
@@ -471,13 +405,13 @@ E_1029d432:;
     {
         l_21c.f_0 = in_edi;
         l_218.f_0 = in_esi;
-        l_214 = 0;
+        l_214 = 0u;
         l_210 = l_210;
         l_20c = l_20c;
         l_208.f_0 = l_208.f_0;
         pnx_callee_eax = (*out_eax);
         pnx_callee_esi = (*out_esi);
-        t10 = ((XI_AT(-556) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, t9, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t10 = ((XI_AT(-556) sqmdModel_ptr_list_find((struct o_10279a80_0 *)arg1, (struct o_100384b0_1 *)t9, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t11 = (*out_ecx);
     t12 = (uint32_t)(*out_edx);
@@ -568,9 +502,9 @@ E_1029d4c5:;
         l_214 = l_214;
         l_210 = l_210;
         l_20c = l_20c;
-        t27 = (uint32_t)(XI_AT(-552) sqScript_TokenEquals((uintptr_t)t26, (struct o_1010c590_v74 *)(&g_103905fc), (*out_eax), reg_ebx, edx, (uintptr_t)t26, out_ecx, out_edx));
+        t27 = (uint32_t)(XI_AT(-552) sqScript_TokenEquals((uintptr_t)t26, (struct o_10108b50_v680 *)(&g_103905fc), (*out_eax), reg_ebx, edx, (uintptr_t)t26, out_ecx, out_edx));
     }
-    t28 = ((struct o_100da750_v752 *)(*out_ecx));
+    t28 = ((struct o_1026ea20_2 *)(*out_ecx));
     t29 = (uint32_t)(*out_edx);
     if (t27 != 0u)
     {
@@ -636,21 +570,21 @@ E_1029d521:;
     l_224.f_0 = 0u;
     l_228.f_0 = 0u;
     *out_edx = t40;
-    SqmdModel_in_file_sqmdModel_d(-556, (uintptr_t)t39, 0u, 0u, 0u, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    (XI_AT(-556) SqmdModel_in_file_sqmdModel_d(t39, 0, 0, 0u, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t41 = (*out_ecx);
     t42 = (*out_edx);
-    t43 = (uintptr_t)l_214;
+    t43 = l_214;
     l_220.f_0 = t43;
     *out_eax = t43;
     *out_edx = t42;
     {
         pnx_callee_eax = (*out_eax);
-        t44 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_100da750_v752 *)pnx_callee_eax));
+        t44 = (sqmdParseShapeTag_return_constant_helper(&pnx_callee_eax), ((struct o_1026ea20_2 *)pnx_callee_eax));
     }
     t45 = (*out_edx);
     l_224.f_0 = (uintptr_t)t44;
     l_228.f_0 = (uintptr_t)(&l_200);
-    t46 = SqmdModel_in_file_sqmdModel_d(-556, (uintptr_t)(&l_200), (uintptr_t)(&l_200), (uintptr_t)t44, l_220.f_0, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx);
+    t46 = (XI_AT(-556) SqmdModel_in_file_sqmdModel_d((void *)(&l_200), (struct o_1027a310_1 *)(&l_200), t44, l_220.f_0, 0u, 0u, in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, out_ecx, out_edx));
     t47 = (*out_ecx);
     l_22c.f_0 = (uintptr_t)(&l_200);
     *out_edi = t38;
@@ -683,35 +617,35 @@ E_1029d565:;
     ((struct o_10298dc0_v67 *)edi)->f_20 = t51;
 L_1029d6b6:;
 E_1029d6b6:;
-    t92 = (uintptr_t)arg1->f_24;
+    t92 = arg1->f_24;
     l_220.f_0 = t92;
     l_224.f_0 = 0u;
     t93 = l_20c;
     l_228.f_0 = (uintptr_t)t93;
     l_22c.f_0 = (uintptr_t)arg1;
     *out_edx = t92;
-    (sqmdModel_ptr_list_append(-560, (uintptr_t)((void *)ecx), t92, (uintptr_t)arg1, (uintptr_t)t93, 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-560) sqmdModel_ptr_list_append(((void *)ecx), t92, (struct o_102799e0_2 *)arg1, (uintptr_t)t93, 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edx), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
     t94 = ((void *)(*out_ecx));
     t95 = (uint32_t)(*out_edx);
     if (l_214 == 0)
     {
-        eax = (uintptr_t)l_214;
+        eax = l_214;
         ecx = (uintptr_t)t94;
         edx = t95;
     }
     else
     {
-        eax = (uintptr_t)l_214;
+        eax = l_214;
         edx = t95;
     E_1029d6d2:;
         t96 = arg1->f_24;
-        l_220.f_0 = (uintptr_t)t96;
+        l_220.f_0 = t96;
         l_224.f_0 = 0u;
-        l_228.f_0 = (uintptr_t)((struct o_100da750_v752 *)eax);
+        l_228.f_0 = (uintptr_t)((struct o_100384b0_1 *)eax);
         l_22c.f_0 = (uintptr_t)arg1;
-        *out_eax = (uintptr_t)((struct o_100da750_v752 *)eax);
+        *out_eax = (uintptr_t)((struct o_100384b0_1 *)eax);
         *out_edx = (uint32_t)edx;
-        t97 = ((uint32_t)SqmdModel_in_file_sqmdModel_c(-560, (uintptr_t)t96, (uintptr_t)t96, (uintptr_t)arg1, (uintptr_t)((struct o_100da750_v752 *)eax), 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edx), (*out_esi), out_ecx, out_edx));
+        t97 = (XI_AT(-560) SqmdModel_in_file_sqmdModel_c((void *)t96, t96, (struct o_10279910_2 *)arg1, (uintptr_t)((struct o_100384b0_1 *)eax), 0u, (*out_eax), reg_ebp, reg_ebx, (*out_edx), (*out_esi), out_ecx, out_edx));
         t98 = ((void *)(*out_ecx));
         t99 = (uint32_t)(*out_edx);
         eax = t97;
@@ -727,7 +661,7 @@ E_1029d6e2:;
         l_21c.f_0 = l_21c.f_0;
         l_218.f_0 = l_218.f_0;
         l_214 = l_214;
-        sqmdParseTextureTag_in_file_sqmdModel(-552, (uintptr_t)((void *)ecx), (uintptr_t)arg1, edi, (*out_eax), reg_ebp, (*out_edi), (uint32_t)(*out_edx), (*out_esi), out_edx);
+        (XI_AT(-552) sqmdParseTextureTag_in_file_sqmdModel(((void *)ecx), (struct o_10279470_1 *)arg1, edi, (*out_eax), reg_ebp, (*out_edi), (uint32_t)(*out_edx), (*out_esi), out_edx));
         t100 = 0u;
     }
     t101 = ((void *)(*out_ecx));
@@ -737,7 +671,7 @@ E_1029d6e2:;
     *out_edx = t102;
     {
         l_224.f_0 = (uintptr_t)arg1;
-        t103 = SqmdModel_AppendPairFlagged(-560, (uintptr_t)t101, (uintptr_t)arg1, edi);
+        t103 = (XI_AT(-560) SqmdModel_AppendPairFlagged(t101, (struct o_1027a240_1 *)arg1, edi));
     }
     t104 = (uint32_t)(*out_edx);
     *out_esi = l_218.f_0;
@@ -752,7 +686,7 @@ E_1029d572:;
     *out_edx = edx;
     {
         pnx_callee_eax = (uintptr_t)((struct o_10298cb0_15 *)(*out_eax));
-        t52 = ((uint32_t)sqrdTextureFind(-552, 0x0u, (uintptr_t)((struct o_10298560_v14 *)ecx), (uintptr_t)((struct o_1028e370_v20 *)edi), (uintptr_t)(&l_200), in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
+        t52 = (XI_AT(-552) sqrdTextureFind(0u, ((struct o_10298560_v14 *)ecx), (struct o_10298cb0_2 *)((struct o_1028e370_v20 *)edi), (struct o_1026ea20_2 *)(&l_200), in_df, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, (uint32_t)in_zf, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi));
     }
     t53 = ((void *)(*out_ecx));
     t54 = (*out_edx);
@@ -775,7 +709,7 @@ E_1029d588:;
         t55 = sq_debug_printf(-556, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t56 = (*out_edx);
-    t57 = (uintptr_t)l_214;
+    t57 = l_214;
     l_22c.f_0 = t57;
     l_230.f_0 = (uintptr_t)(&g_103bcae8);
     *out_edx = t56;
@@ -800,7 +734,7 @@ E_1029d5b9:;
         t60 = sq_debug_printf(-556, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     }
     t61 = (*out_ecx);
-    t62 = (uintptr_t)l_214;
+    t62 = l_214;
     l_22c.f_0 = t62;
     l_230.f_0 = (uintptr_t)(&g_103bcae8);
     *out_edx = t62;
@@ -825,7 +759,7 @@ E_1029d5ea:;
         l_214 = l_214;
         l_210 = l_210;
         l_20c = l_20c;
-        t66 = (uint32_t)(XI_AT(-552) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_1010c590_v74 *)(&g_103bcae0), (*out_eax), reg_ebx, edx, (uintptr_t)t65, out_ecx, out_edx));
+        t66 = (uint32_t)(XI_AT(-552) sqScript_TokenEquals((uintptr_t)((void *)ecx), (struct o_10108b50_v680 *)(&g_103bcae0), (*out_eax), reg_ebx, edx, (uintptr_t)t65, out_ecx, out_edx));
     }
     t67 = (*out_ecx);
     t68 = (uint32_t)(*out_edx);
@@ -946,13 +880,13 @@ E_1029d688:;
         *out_ecx = (uintptr_t)((void *)ecx);
         {
             pnx_callee_eax = (*out_eax);
-            t85 = ((XI_AT(-544) sqrdTextureNew(reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), ((struct o_10298dc0_v67 *)pnx_callee_eax));
+            t85 = ((XI_AT(-544) sqrdTextureNew(reg_ebp, reg_ebx, (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         }
         t86 = ((void *)(*out_ecx));
-        t87 = (t85->f_20 & 0xffffff00u) | ((uint8_t)(t85->f_20 | 0xau));
-        t85->f_20 = t87;
+        t87 = (((struct o_10298dc0_v67 *)t85)->f_20 & 0xffffff00u) | ((uint8_t)(((struct o_10298dc0_v67 *)t85)->f_20 | 0xau));
+        ((struct o_10298dc0_v67 *)t85)->f_20 = t87;
         ecx = (uintptr_t)t86;
-        edi = (uintptr_t)t85;
+        edi = t85;
     }
     goto L_1029d6b6;
 L_1029d6fe:;
@@ -982,13 +916,7 @@ E_1029d6fe:;
     return (uint32_t)t108 & 0xffffff00u;
 }
 
-#undef sqmdParseTextureTag_in_file_sqmdModel
-#undef SqmdModel_in_file_sqmdModel_c
-#undef sqmdModel_ptr_list_append
-#undef SqmdModel_AppendPairFlagged
-#undef SqmdModel_in_file_sqmdModel_d
 #undef sq_debug_printf
-#undef sqrdTextureFind
 #undef l_200
 #undef l_204
 #undef l_208
@@ -1005,4 +933,4 @@ E_1029d6fe:;
 #undef l_234
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdParseTextureTag(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) sqmdParseTextureTag(((a0) == 0x1029d401u ? 1u : (a0) == 0x1029d432u ? 2u : (a0) == 0x1029d44du ? 3u : (a0) == 0x1029d483u ? 4u : (a0) == 0x1029d494u ? 5u : (a0) == 0x1029d4c5u ? 6u : (a0) == 0x1029d4dfu ? 7u : (a0) == 0x1029d4f0u ? 8u : (a0) == 0x1029d521u ? 9u : (a0) == 0x1029d55cu ? 10u : (a0) == 0x1029d565u ? 11u : (a0) == 0x1029d572u ? 12u : (a0) == 0x1029d588u ? 13u : (a0) == 0x1029d5b9u ? 14u : (a0) == 0x1029d5eau ? 15u : (a0) == 0x1029d604u ? 16u : (a0) == 0x1029d615u ? 17u : (a0) == 0x1029d646u ? 18u : (a0) == 0x1029d657u ? 19u : (a0) == 0x1029d688u ? 20u : (a0) == 0x1029d691u ? 21u : (a0) == 0x1029d6a2u ? 22u : (a0) == 0x1029d6b6u ? 23u : (a0) == 0x1029d6d2u ? 24u : (a0) == 0x1029d6e2u ? 25u : (a0) == 0x1029d6feu ? 26u : 0u), (void *)(uintptr_t)(a1), (struct o_1029d3e0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (struct o_1028e370_v20 *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))
+#define sqmdParseTextureTag(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a14) sqmdParseTextureTag(((a0) == 0x1029d401u ? 1u : (a0) == 0x1029d432u ? 2u : (a0) == 0x1029d44du ? 3u : (a0) == 0x1029d483u ? 4u : (a0) == 0x1029d494u ? 5u : (a0) == 0x1029d4c5u ? 6u : (a0) == 0x1029d4dfu ? 7u : (a0) == 0x1029d4f0u ? 8u : (a0) == 0x1029d521u ? 9u : (a0) == 0x1029d55cu ? 10u : (a0) == 0x1029d565u ? 11u : (a0) == 0x1029d572u ? 12u : (a0) == 0x1029d588u ? 13u : (a0) == 0x1029d5b9u ? 14u : (a0) == 0x1029d5eau ? 15u : (a0) == 0x1029d604u ? 16u : (a0) == 0x1029d615u ? 17u : (a0) == 0x1029d646u ? 18u : (a0) == 0x1029d657u ? 19u : (a0) == 0x1029d688u ? 20u : (a0) == 0x1029d691u ? 21u : (a0) == 0x1029d6a2u ? 22u : (a0) == 0x1029d6b6u ? 23u : (a0) == 0x1029d6d2u ? 24u : (a0) == 0x1029d6e2u ? 25u : (a0) == 0x1029d6feu ? 26u : 0u), (void *)(uintptr_t)(a1), (struct o_1029d3e0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (a10), (a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

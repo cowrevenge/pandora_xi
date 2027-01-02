@@ -18,18 +18,18 @@ uintptr_t format_job_code(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_edi
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_24 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
+#define l_24 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct x_YmMcb *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_24;
-    struct o_10010020_4 l_20;
+    struct o_10005a40_v6732 l_24;
+    struct o_10005a40_v6732 l_20;
     uint32_t l_1c;
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct x_YmMcb l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -45,7 +45,7 @@ uintptr_t format_job_code(uint32_t pnx_entry, uintptr_t in_ebp, uintptr_t in_edi
     uintptr_t loc_18;
     uint32_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
@@ -111,7 +111,7 @@ E_1024d9fc:;
             pnx_callee_eax = (uint32_t)reg_eax;
             t2 = fn_10312031(-40, 0x0u, (*out_ecx), (uintptr_t)(&l_10), (uintptr_t)(&g_103896cc), reg_ebp, (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_10), (uintptr_t)(&g_103896cc));
         }
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
         loc_14 = l_14.f_0;

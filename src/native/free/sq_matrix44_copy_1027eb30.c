@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "sq_matrix44_copy_1027eb30.h"
 
-uint32_t sq_matrix44_copy(uintptr_t dst, uintptr_t src, uintptr_t in_df)
+uintptr_t sq_matrix44_copy(uintptr_t dst, uintptr_t src, uintptr_t in_df)
 {
-    uint32_t in_eax = 0u;
+    uintptr_t in_eax = 0u;
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
@@ -22,4 +22,4 @@ uint32_t sq_matrix44_copy(uintptr_t dst, uintptr_t src, uintptr_t in_df)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sq_matrix44_copy(a0, a1, a2) sq_matrix44_copy((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define sq_matrix44_copy(a0, a1, a2) ((uint32_t)(uintptr_t)sq_matrix44_copy((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

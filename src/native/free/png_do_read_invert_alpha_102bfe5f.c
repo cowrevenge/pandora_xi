@@ -1,11 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bfe5f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bfe5f */
+#define XI_TYPED
 #include "png_do_read_invert_alpha_102bfe5f.h"
 
-void png_do_read_invert_alpha(unsigned char *self, uint32_t arg1, uint32_t arg2)
+void png_do_read_invert_alpha(uintptr_t self, uintptr_t arg1, uintptr_t arg2)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
@@ -15,29 +15,28 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (8)) != 6u)
+    if (((struct o_102bfd6d_1 *)arg1)->f_8 != 6u)
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (8)));
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        if ((uint8_t)ecx == 4u)
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_102bfd6d_1 *)arg1)->f_8));
+        edx = ((struct o_102bfd6d_1 *)arg1)->f_0;
+        if (((uint8_t)((uint32_t)ecx)) == 4u)
         {
-            if (xi_ld8(XI_PTR(unsigned char *, arg1) + (9)) != 8u)
+            if (((struct o_102bfd6d_1 *)arg1)->f_9 != 8u)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+                eax = ((struct o_102bfd6d_1 *)arg1)->f_4;
                 if (edx != 0u)
                 {
-                    eax = arg2 + eax;
+                    eax = (uint32_t)arg2 + ((uint32_t)eax);
                     esi = edx;
-L_102bfeee: ;
-                    t6 = xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
-                    xi_st8(XI_PTR(unsigned char *, eax) + (-1), (uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t6)));
-                    t7 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-                    xi_st8(XI_PTR(unsigned char *, eax) + (-2), (uint8_t)((uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t6 | 0xffu) - t7)));
+                L_102bfeee:;
+                    t6 = ((uint8_t *)eax)[-1];
+                    ((uint8_t *)eax)[-1] = (uint8_t)((uint8_t)(((uint8_t)(edx | 0xffu)) - t6));
+                    t7 = ((uint8_t *)eax)[-2];
+                    ((uint8_t *)eax)[-2] = (uint8_t)((uint8_t)(((uint8_t)((((uint8_t)(edx | 0xffu)) - t6) | 0xffu)) - t7));
                     if (esi != 1u)
                     {
-                        eax = eax - 4u;
-                        edx = (edx & 0xffffff00u) | (uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t6 | 0xffu) - t7);
+                        eax = (uintptr_t)(((uint8_t *)eax) + (-4));
+                        edx = (edx & 0xffffff00u) | ((uint8_t)(((uint8_t)((((uint8_t)(edx | 0xffu)) - t6) | 0xffu)) - t7));
                         esi = esi - 1u;
                         goto L_102bfeee;
                     }
@@ -45,21 +44,21 @@ L_102bfeee: ;
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+                eax = ((struct o_102bfd6d_1 *)arg1)->f_4;
                 if (edx != 0u)
                 {
-                    ecx = arg2 + eax;
-                    eax = arg2 + eax;
+                    ecx = (uint32_t)arg2 + ((uint32_t)eax);
+                    eax = (uint32_t)arg2 + ((uint32_t)eax);
                     esi = edx;
-L_102bfed1: ;
-                    t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
-                    xi_st8(XI_PTR(unsigned char *, ecx) + (-1), (uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t4)));
-                    t5 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-                    xi_st8(XI_PTR(unsigned char *, ecx) + (-2), (uint8_t)((uint8_t)t5));
+                L_102bfed1:;
+                    t4 = ((uint8_t *)eax)[-1];
+                    ((uint8_t *)ecx)[-1] = (uint8_t)((uint8_t)(((uint8_t)(edx | 0xffu)) - t4));
+                    t5 = ((uint8_t *)eax)[-2];
+                    ((uint8_t *)ecx)[-2] = (uint8_t)((uint8_t)t5);
                     if (esi != 1u)
                     {
-                        eax = eax - 2u;
-                        ecx = ecx - 2u;
+                        eax = (uintptr_t)(((uint8_t *)eax) + (-2));
+                        ecx = (uintptr_t)(((uint8_t *)ecx) + (-2));
                         edx = (edx & 0xffffff00u) | t5;
                         esi = esi - 1u;
                         goto L_102bfed1;
@@ -70,24 +69,24 @@ L_102bfed1: ;
     }
     else
     {
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (8)));
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        if (xi_ld8(XI_PTR(unsigned char *, arg1) + (9)) != 8u)
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_102bfd6d_1 *)arg1)->f_8));
+        edx = ((struct o_102bfd6d_1 *)arg1)->f_0;
+        if (((struct o_102bfd6d_1 *)arg1)->f_9 != 8u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+            eax = ((struct o_102bfd6d_1 *)arg1)->f_4;
             if (edx != 0u)
             {
-                eax = arg2 + eax;
+                eax = (uint32_t)arg2 + ((uint32_t)eax);
                 esi = edx;
-L_102bfe9d: ;
-                t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
-                xi_st8(XI_PTR(unsigned char *, eax) + (-1), (uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t2)));
-                t3 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-                xi_st8(XI_PTR(unsigned char *, eax) + (-2), (uint8_t)((uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t2 | 0xffu) - t3)));
+            L_102bfe9d:;
+                t2 = ((uint8_t *)eax)[-1];
+                ((uint8_t *)eax)[-1] = (uint8_t)((uint8_t)(((uint8_t)(edx | 0xffu)) - t2));
+                t3 = ((uint8_t *)eax)[-2];
+                ((uint8_t *)eax)[-2] = (uint8_t)((uint8_t)(((uint8_t)((((uint8_t)(edx | 0xffu)) - t2) | 0xffu)) - t3));
                 if (esi != 1u)
                 {
-                    eax = eax - 8u;
-                    edx = (edx & 0xffffff00u) | (uint8_t)((uint8_t)((uint8_t)(edx | 0xffu) - t2 | 0xffu) - t3);
+                    eax = (uintptr_t)(((uint8_t *)eax) + (-8));
+                    edx = (edx & 0xffffff00u) | ((uint8_t)(((uint8_t)((((uint8_t)(edx | 0xffu)) - t2) | 0xffu)) - t3));
                     esi = esi - 1u;
                     goto L_102bfe9d;
                 }
@@ -95,21 +94,27 @@ L_102bfe9d: ;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-            if (edx == 0u) goto L_102bff06;
-            eax = arg2 + eax;
-L_102bfe84: ;
-            t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
-            xi_st8(XI_PTR(unsigned char *, eax) + (-1), (uint8_t)((uint8_t)((uint8_t)(ecx | 0xffu) - t1)));
+            eax = ((struct o_102bfd6d_1 *)arg1)->f_4;
+            if (edx == 0u)
+            {
+                goto L_102bff06;
+            }
+            eax = (uint32_t)arg2 + ((uint32_t)eax);
+        L_102bfe84:;
+            t1 = ((uint8_t *)eax)[-1];
+            ((uint8_t *)eax)[-1] = (uint8_t)((uint8_t)(((uint8_t)(((uint32_t)ecx) | 0xffu)) - t1));
             if (edx != 1u)
             {
-                eax = eax - 4u;
-                ecx = (ecx & 0xffffff00u) | (uint8_t)((uint8_t)(ecx | 0xffu) - t1);
+                eax = (uintptr_t)(((uint8_t *)eax) + (-4));
+                ecx = (((uint32_t)ecx) & 0xffffff00u) | ((uint8_t)(((uint8_t)(((uint32_t)ecx) | 0xffu)) - t1));
                 edx = edx - 1u;
                 goto L_102bfe84;
             }
         }
     }
-L_102bff06: ;
+L_102bff06:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_do_read_invert_alpha(a0, a1, a2) png_do_read_invert_alpha((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

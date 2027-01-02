@@ -6,7 +6,7 @@
 void std_string_Tidy_and_free(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    ((XI_AT(-8) std_string_Tidy((uintptr_t)((struct o_102546a0_16 *)(*out_ecx)), 1u, in_eax, (*out_edx))), 0u);
+    ((XI_AT(-8) std_string_Tidy((uintptr_t)((struct o_102553d0_1 *)(*out_ecx)), 1u, in_eax, (*out_edx))), 0u);
     return;
 }
 

@@ -3,7 +3,7 @@
 #include "ZoneMap_FindPrevious_10188970.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-struct o_10065f00_1 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
+struct o_1002c800_v1 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -20,21 +20,21 @@ struct o_10065f00_1 *ZoneMap_FindPrevious(void *self, uintptr_t *out_edx)
     eax = t1;
     edx = t2;
 L_1018897e:;
-    if ((uintptr_t)((struct o_1000be50_v51 *)eax) == (uintptr_t)self)
+    if ((uintptr_t)((struct o_1000d400_0 *)eax) == (uintptr_t)self)
     {
         goto L_1018898f;
     }
-    if (((struct o_1000be50_v51 *)eax)->f_4 != 0u)
+    if (((struct o_1000d400_0 *)eax)->f_4 != 0u)
     {
-        edx = (uintptr_t)((struct o_1000be50_v51 *)eax);
-        eax = ((struct o_1000be50_v51 *)eax)->f_4;
+        edx = (uintptr_t)((struct o_1000d400_0 *)eax);
+        eax = ((struct o_1000d400_0 *)eax)->f_4;
         goto L_1018897e;
     }
 L_1018898b:;
     return 0;
 L_1018898f:;
-    return ((struct o_10065f00_1 *)edx);
-    return ((struct o_10065f00_1 *)eax);
+    return ((struct o_1002c800_v1 *)edx);
+    return ((struct o_1002c800_v1 *)eax);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

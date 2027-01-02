@@ -18,7 +18,7 @@ uint32_t Mdl_global_state_small_b(uint32_t arg1, uintptr_t *out_edx)
         eax = 0u;
         ecx = g_1099aedc;
     L_1026f567:;
-        if ((((struct o_1026f550_v0 *)ecx)->f_0 & 0x40u) != 0u)
+        if ((((struct o_1026f550_v0 *)ecx)->f_0_1 & 0x40u) != 0u)
         {
             if (((struct o_1026f550_v0 *)ecx)->f_94 == arg1)
             {

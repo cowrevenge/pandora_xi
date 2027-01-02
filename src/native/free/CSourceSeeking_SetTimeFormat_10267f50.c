@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourceSeeking_SetTimeFormat_10267f50.h"
 
-void CSourceSeeking_SetTimeFormat(uint32_t param_1, struct o_10001e70_v187 *param_2, uintptr_t *out_eax)
+void CSourceSeeking_SetTimeFormat(uint32_t param_1, struct o_10001520_v178 *param_2, uintptr_t *out_eax)
 {
     uint32_t af;
     uint32_t cf;
@@ -59,4 +59,4 @@ L_10267f62:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_SetTimeFormat(a0, a1, a2) CSourceSeeking_SetTimeFormat((a0), (struct o_10001e70_v187 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CSourceSeeking_SetTimeFormat(a0, a1, a2) CSourceSeeking_SetTimeFormat((a0), (struct o_10001520_v178 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

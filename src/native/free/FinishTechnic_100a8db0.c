@@ -29,9 +29,9 @@ uintptr_t FinishTechnic(uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintpt
     eax = arg2;
 L_100a8dc2:;
     *out_eax = eax;
-    *out_edx = ((struct o_100a8db0_v6 *)edi)->f_0;
-    t1 = ((struct o_100a8db0_v6 *)edi)->f_0;
-    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_100013c0_v172 *)t1)->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_100a8db0_v6 *)edi), (uintptr_t)0u, 0u);
+    *out_edx = ((struct o_1005f6c0_v27 *)edi)->f_0;
+    t1 = ((struct o_1005f6c0_v27 *)edi)->f_0;
+    t2 = XI_CALL_AT(-12, (uintptr_t)(*(uint32_t *)((unsigned char *)t1 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1005f6c0_v27 *)edi), (uintptr_t)0u, 0u);
     t3 = (*out_edx);
     if (t2 == 0)
     {
@@ -60,9 +60,9 @@ L_100a8dc2:;
         goto L_100a8e01;
     }
 L_100a8def:;
-    if (((struct o_100a8db0_v6 *)edi)->f_2c != 0)
+    if (((struct o_1005f6c0_v27 *)edi)->f_2c != 0)
     {
-        edi = (uintptr_t)((struct o_100a8db0_v6 *)edi)->f_2c;
+        edi = (uintptr_t)((struct o_1005f6c0_v27 *)edi)->f_2c;
         goto L_100a8dc2;
     }
 L_100a8df6:;

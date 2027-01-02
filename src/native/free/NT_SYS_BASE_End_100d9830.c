@@ -1,61 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9830.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d9830 */
+#define XI_TYPED
 #include "NT_SYS_BASE_End_100d9830.h"
 
 void NT_SYS_BASE_End(uint32_t in_df)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-
-    edi = 0x1048beb8u;
+    uintptr_t edi;
+    edi = (uintptr_t)(&g_1048beb8);
     eax = 0u;
     ecx = 0xd76u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    XI_GLOBAL(uint8_t, 0x1048bebcu) = (uint8_t)(0u);
-;
-    XI_GLOBAL(uint8_t, 0x1048bf0cu) = (uint8_t)(0u);
-;
-    XI_GLOBAL(uint16_t, 0x1048bf5cu) = (uint16_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf60u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf70u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf74u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf78u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf7cu) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf80u) = (uint32_t)(0x1048bebcu);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf84u) = (uint32_t)(0x1048bf70u);
-;
-    XI_GLOBAL(uint16_t, 0x1048bf88u) = (uint16_t)(0u);
-;
-    XI_GLOBAL(uint16_t, 0x1048bf8au) = (uint16_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1048bf8cu) = (uint32_t)(0x1048bf78u);
-;
-    eax = 0x1048c05cu;
-L_100d98a5: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (-124), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-24), (uint32_t)(eax - 0x7cu));
-    xi_st8(XI_PTR(unsigned char *, eax) + (-204), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (-44), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-40), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-20), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-16), (uint32_t)(eax - 0x28u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-12), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-8), (uint32_t)(eax - 0xccu));
-    xi_st32(XI_PTR(unsigned char *, eax) + (-4), (uint32_t)(eax - 0x18u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (-44))));
-    xi_st16(XI_PTR(unsigned char *, eax) + (2), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(eax - 0x10u));
-    if ((int32_t)(eax + 0xd4u) < (int32_t)0x1048f55cu)
+    while (ecx)
     {
-        eax = eax + 0xd4u;
+        ((struct o_100013c0_t3 *)edi)->f_0 = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    g_1048bebc = (uint8_t)0u;
+    g_1048bf0c = (uint8_t)0u;
+    g_1048bf5c = (uint16_t)0u;
+    g_1048bf60 = 0u;
+    g_1048bf70 = 0u;
+    g_1048bf74 = 0u;
+    g_1048bf78 = 0u;
+    g_1048bf7c = 0u;
+    g_1048bf80 = (uintptr_t)(&g_1048bebc);
+    g_1048bf84 = (uintptr_t)(&g_1048bf70);
+    g_1048bf88 = (uint16_t)0u;
+    g_1048bf8a = (uint16_t)0u;
+    g_1048bf8c = (uintptr_t)(&g_1048bf78);
+    eax = (uintptr_t)(&g_1048c05c);
+L_100d98a5:;
+    ((struct o_100d9830_v6 *)eax)[-1].f_58 = (uint8_t)0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_bc = (uintptr_t)(&(((struct o_100d9830_v6 *)eax) + (-1))->f_58);
+    ((struct o_100d9830_v6 *)eax)[-1].f_8 = (uint8_t)0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_a8 = (uint16_t)0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_ac = 0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_c0 = 0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_c4 = (uintptr_t)(&(((struct o_100d9830_v6 *)eax) + (-1))->f_ac);
+    ((struct o_100d9830_v6 *)eax)[-1].f_c8 = 0u;
+    ((struct o_100d9830_v6 *)eax)[-1].f_cc = (uintptr_t)(&(((struct o_100d9830_v6 *)eax) + (-1))->f_8);
+    ((struct o_100d9830_v6 *)eax)[-1].f_d0 = (uintptr_t)(&(((struct o_100d9830_v6 *)eax) + (-1))->f_bc);
+    ((struct o_100d9830_v6 *)eax)->f_0_2 = (uint16_t)((struct o_100d9830_v6 *)eax)[-1].f_a8;
+    ((struct o_100d9830_v6 *)eax)->f_2_2 = (uint16_t)0u;
+    ((struct o_100d9830_v6 *)eax)->f_4 = (uintptr_t)(&(((struct o_100d9830_v6 *)eax) + (-1))->f_c4);
+    if ((uintptr_t)((((struct o_100d9830_v6 *)eax) + (1))) < (uintptr_t)(&g_1048f55c))
+    {
+        eax = (uintptr_t)((((struct o_100d9830_v6 *)eax) + (1)));
         goto L_100d98a5;
     }
     return;

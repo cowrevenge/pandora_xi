@@ -2,44 +2,33 @@
 #define XI_TYPED
 #include "CTkDrawMessageWindow_AddLine_10162560.h"
 #include "CTkMsgWinData_CTkMsgWinData_GetPrevString_101292e0.h"
+#include "CTkSpoolMsgBase_EnableDraw_10136560.h"
 #include "CTkSpoolMsg_EnableChatDraw_101371e0.h"
 
-/* not converted yet: CTkSpoolMsgBase_EnableDraw */
-#ifdef XI_JUDGE32
-#include "CTkSpoolMsgBase_EnableDraw_10136560.h"
-#ifdef XI_STACK
-#define CTkSpoolMsgBase_EnableDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (CTkSpoolMsgBase_EnableDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#else
-#define CTkSpoolMsgBase_EnableDraw(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) (CTkSpoolMsgBase_EnableDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
-#endif
-#else
-extern void CTkSpoolMsgBase_EnableDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkSpoolMsgBase_EnableDraw(sp, ...) (CTkSpoolMsgBase_EnableDraw)(__VA_ARGS__)
-#endif
 uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *self, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebp, uintptr_t machine_ebx, uintptr_t machine_edi, struct o_10162560_1 *machine_esi, uintptr_t arg_0x4, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10002780_0 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10004ed0_0 *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    uintptr_t l_18;
-    struct o_10010020_4 l_14;
-    struct o_10010020_4 l_10;
-    uintptr_t l_c;
-    struct o_10002780_0 l_8;
-    uintptr_t l_4;
-    struct o_10004eb0_0 a_4;
-    a_4.f_0 = (uint32_t)arg_0x4;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6146 l_10;
+    struct o_10005a40_v6146 l_c;
+    struct o_10004ed0_0 l_8;
+    struct o_10005a40_v6146 l_4;
+    struct x_XiDateTime arg_at_4;
+    arg_at_4.tick_count = (uint32_t)arg_0x4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -56,7 +45,7 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
     uintptr_t loc_18;
     uintptr_t loc_4;
     uintptr_t loc_c;
-    uintptr_t t1;
+    uint32_t t1;
     uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
@@ -90,11 +79,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_10162571;
         case 2:
@@ -105,11 +94,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1016257c;
         case 3:
@@ -120,11 +109,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_10162581;
         case 4:
@@ -135,11 +124,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_10162586;
         case 5:
@@ -150,11 +139,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1016259d;
         case 6:
@@ -165,11 +154,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101625a0;
         case 7:
@@ -180,11 +169,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101625ac;
         case 8:
@@ -195,11 +184,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            in_edi = l_18;
+            in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
             *out_ebp = l_10.f_0;
-            *out_edi = l_18;
+            *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_101625b3;
         case 9:
@@ -210,10 +199,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_101625cc;
         case 10:
             eax = in_eax;
@@ -223,10 +212,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_101625d4;
         case 11:
             eax = in_eax;
@@ -254,10 +243,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_101625fb;
         case 14:
             eax = in_eax;
@@ -267,10 +256,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_101625ff;
         case 15:
             eax = in_eax;
@@ -280,10 +269,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_10162606;
         case 16:
             eax = in_eax;
@@ -293,10 +282,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_1016260c;
         case 17:
             eax = in_eax;
@@ -306,10 +295,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_10162617;
         case 18:
             eax = in_eax;
@@ -319,10 +308,10 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             goto E_1016261f;
         case 19:
             eax = in_eax;
@@ -331,11 +320,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebx = machine_ebx;
             ebp = machine_ebp;
             self = machine_esi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
-            loc_4 = l_4;
+            loc_c = l_c.f_0;
+            loc_4 = l_4.f_0;
             goto E_1016264b;
         case 20:
             eax = in_eax;
@@ -345,7 +334,7 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_1016264d;
         case 21:
             eax = in_eax;
@@ -355,11 +344,11 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
-            loc_4 = l_4;
+            loc_c = l_c.f_0;
+            loc_4 = l_4.f_0;
             goto E_10162651;
         case 22:
             eax = in_eax;
@@ -432,7 +421,7 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_101626b8;
         case 30:
             eax = in_eax;
@@ -442,7 +431,7 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebp = machine_ebp;
             self = machine_esi;
             edi = machine_edi;
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
             goto E_101626c6;
         case 31:
             eax = in_eax;
@@ -451,19 +440,19 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             ebx = machine_ebx;
             ebp = machine_ebp;
             edi = machine_edi;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             loc_14 = l_14.f_0;
             loc_10 = l_10.f_0;
-            loc_c = l_c;
-            loc_4 = l_4;
+            loc_c = l_c.f_0;
+            loc_4 = l_4.f_0;
             goto E_101626d6;
         default:
             break;
     }
-    l_c = in_ebx;
+    l_c.f_0 = in_ebx;
     l_10.f_0 = in_ebp;
     l_14.f_0 = in_esi;
-    l_18 = in_edi;
+    l_18.f_0 = in_edi;
     if (((uint8_t)arg_0x4) == 0u)
     {
         edx = in_edx;
@@ -485,7 +474,7 @@ uintptr_t CTkDrawMessageWindow_AddLine(uint32_t pnx_entry, struct o_10162560_1 *
             self->f_34 = ecx;
         }
     E_10162586:;
-        t1 = (uint32_t)self->f_3c + 0x14u;
+        t1 = self->f_3c + 0x14u;
         t2 = self->f_34;
         self->f_3c = t1;
         if (((int32_t)t2) > ((int32_t)(((uint32_t)((int16_t)self->f_4e)) * (uint32_t)ecx)))
@@ -540,13 +529,13 @@ E_101625cc:;
         goto L_101625fb;
     }
 E_101625d4:;
-    l_1c.f_0 = (uintptr_t)(&a_4);
+    l_1c.f_0 = (uintptr_t)(&arg_at_4);
     l_20.f_0 = (uintptr_t)(&l_8);
-    *out_edx = (uintptr_t)(&a_4);
+    *out_edx = (uintptr_t)(&arg_at_4);
     t9 = self->f_18;
     {
         pnx_callee_eax = (uintptr_t)(&l_8);
-        t10 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)t9, (struct o_101284f0_v13 *)(&l_8), (struct o_10004ed0_0 *)(&a_4), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+        t10 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)t9, (struct o_100af180_3 *)(&l_8), (struct o_10004ed0_0 *)(&arg_at_4), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
     }
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -555,10 +544,10 @@ E_101625d4:;
         eax = arg_0x4;
         ecx = t11;
         edx = t12;
-        loc_c = l_c;
+        loc_c = l_c.f_0;
         loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
         goto L_101625fb;
     }
     eax = arg_0x4;
@@ -567,27 +556,27 @@ E_101625d4:;
 E_101625ee:;
     if (eax == 0)
     {
-        loc_c = l_c;
+        loc_c = l_c.f_0;
         loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
         goto L_1016261f;
     }
 E_101625f2:;
     if (((int32_t)((uint32_t)edi + 1u)) < ((int16_t)self->f_4e))
     {
         edi = (uint32_t)edi + 1u;
-        loc_c = l_c;
+        loc_c = l_c.f_0;
         loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
         goto L_101625cc;
     }
     ecx = (uint32_t)((int16_t)self->f_4e);
-    loc_c = l_c;
+    loc_c = l_c.f_0;
     loc_10 = l_10.f_0;
     loc_14 = l_14.f_0;
-    loc_18 = l_18;
+    loc_18 = l_18.f_0;
 L_101625fb:;
 E_101625fb:;
     if (eax != 0)
@@ -611,14 +600,14 @@ E_101625fb:;
                     t13 = self->f_20;
                     {
                         pnx_callee_eax = reg_eax;
-                        (CTkSpoolMsgBase_EnableDraw(-28, 0x0u, (uintptr_t)t13, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+                        ((XI_AT(-28) CTkSpoolMsgBase_EnableDraw(0u, (struct o_10136560_1 *)t13, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), (struct o_10136560_1 *)(*out_esi), &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
                     }
                     t14 = (*out_ecx);
                     ecx = t14;
-                    loc_c = l_c;
+                    loc_c = l_c.f_0;
                     loc_10 = l_10.f_0;
                     loc_14 = l_14.f_0;
-                    loc_18 = l_18;
+                    loc_18 = l_18.f_0;
                 }
             }
         }
@@ -627,8 +616,8 @@ L_1016261f:;
 E_1016261f:;
     t15 = ((uint32_t)ecx & 0xffff0000u) | ((struct o_10162560_v240 *)self->f_18)->f_14;
     l_8.f_0 = t15;
-    t16 = ((uint32_t)in_ebx & 0xffff0000u) | ((uint16_t)(((uint16_t)((uint32_t)((int8_t)self->f_31))) - ((struct o_n18292 *)self->f_1c)->f_5c));
-    l_4 = t16;
+    t16 = ((uint32_t)in_ebx & 0xffff0000u) | ((uint16_t)(((uint16_t)((uint32_t)((int8_t)self->f_31))) - ((struct o_n22257 *)self->f_1c)->f_5c));
+    l_4.f_0 = t16;
     if (((int32_t)(((uint32_t)((int16_t)self->f_4e)) + 7u)) <= 0)
     {
         edx = self->f_1c;
@@ -642,23 +631,23 @@ E_1016261f:;
         edi = 0u;
     L_10162651:;
     E_10162651:;
-        l_1c.f_0 = (uintptr_t)(&a_4);
+        l_1c.f_0 = (uintptr_t)(&arg_at_4);
         l_20.f_0 = (uintptr_t)(&l_8);
         *out_edx = (uintptr_t)(&l_8);
         t17 = self->f_18;
         {
             pnx_callee_eax = eax;
-            t18 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)t17, (struct o_101284f0_v13 *)(&l_8), (struct o_10004ed0_0 *)(&a_4), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
+            t18 = (CTkMsgWinData_CTkMsgWinData_GetPrevString((struct o_101292e0_0 *)t17, (struct o_100af180_3 *)(&l_8), (struct o_10004ed0_0 *)(&arg_at_4), &pnx_callee_eax, out_edx), (uint32_t)pnx_callee_eax);
         }
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (t18 == 0u)
         {
             edx = t20;
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_10 = l_10.f_0;
             loc_14 = l_14.f_0;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             goto L_101626d6;
         }
         ecx = t19;
@@ -666,17 +655,17 @@ E_1016261f:;
     E_10162667:;
         if (arg_0x4 == 0)
         {
-            loc_c = l_c;
+            loc_c = l_c.f_0;
             loc_10 = l_10.f_0;
             loc_14 = l_14.f_0;
-            loc_18 = l_18;
+            loc_18 = l_18.f_0;
             goto L_101626d6;
         }
         eax = arg_0x4;
     E_1016266f:;
         if (((int32_t)edi) < ((int16_t)ebx))
         {
-            loc_4 = l_4;
+            loc_4 = l_4.f_0;
         }
         else
         {
@@ -684,21 +673,21 @@ E_1016261f:;
         E_10162676:;
             if (((int8_t)self->f_30) <= 0)
             {
-                loc_4 = l_4;
+                loc_4 = l_4.f_0;
             }
             else
             {
             E_1016267d:;
                 if (((struct o_10162560_v272 *)eax)->f_12 != 2u)
                 {
-                    loc_4 = l_4;
+                    loc_4 = l_4.f_0;
                 }
                 else
                 {
                 E_10162683:;
-                    if (((int8_t)self->f_31) < ((int32_t)(((uint32_t)((int16_t)self->f_4e)) - ((uint32_t)((int16_t)((struct o_n18292 *)self->f_1c)->f_4e)))))
+                    if (((int8_t)self->f_31) < ((int32_t)(((uint32_t)((int16_t)self->f_4e)) - ((uint32_t)((int16_t)((struct o_n22257 *)self->f_1c)->f_4e)))))
                     {
-                        loc_4 = l_4;
+                        loc_4 = l_4.f_0;
                     }
                     else
                     {
@@ -713,14 +702,14 @@ E_1016261f:;
                         if (((int32_t)ebp) <= ((int32_t)(((uint32_t)((int16_t)self->f_4e)) - 4u)))
                         {
                             ecx = t22;
-                            loc_4 = l_4;
+                            loc_4 = l_4.f_0;
                         }
                         else
                         {
                             ecx = t22;
                         E_101626b4:;
-                            t23 = (uint32_t)l_4 - 1u;
-                            l_4 = t23;
+                            t23 = (uint32_t)l_4.f_0 - 1u;
+                            l_4.f_0 = t23;
                             loc_4 = t23;
                         }
                     E_101626b8:;
@@ -739,10 +728,10 @@ E_1016261f:;
             goto L_1016264d;
         }
         edx = ((uint32_t)((int16_t)self->f_4e)) + 7u;
-        loc_c = l_c;
+        loc_c = l_c.f_0;
         loc_10 = l_10.f_0;
         loc_14 = l_14.f_0;
-        loc_18 = l_18;
+        loc_18 = l_18.f_0;
     }
 L_101626d6:;
 E_101626d6:;
@@ -755,16 +744,15 @@ E_101626d6:;
 L_1016264d:;
 E_1016264d:;
     ebx = loc_4;
-    loc_c = l_c;
+    loc_c = l_c.f_0;
     loc_10 = l_10.f_0;
     loc_14 = l_14.f_0;
-    loc_18 = l_18;
+    loc_18 = l_18.f_0;
     goto L_10162651;
     return 0u;
 }
 
-#undef CTkSpoolMsgBase_EnableDraw
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

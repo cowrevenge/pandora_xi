@@ -14,10 +14,10 @@ void gcPMsgDbg_ScanMessageCB_inner_step_step_script_error_undefined_label_shared
     uintptr_t esi;
     struct o_1006baa0_v8 *t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     struct o_1006baa0_v8 *t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     if (self->f_0 == 0)
     {
         goto L_1006badd;
@@ -36,7 +36,7 @@ L_1006baa8:;
             t1 = ((struct o_1006baa0_v8 *)(XI_AT(-12) Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, out_ecx, out_edx)));
         }
         t2 = (uint32_t)(*out_ecx);
-        t3 = (uint32_t)(*out_edx);
+        t3 = (*out_edx);
         if (t1 == 0)
         {
             ecx = t2;
@@ -48,10 +48,10 @@ L_1006baa8:;
             eax = (uintptr_t)t1;
             edx = t3;
             *out_eax = (uintptr_t)((struct o_1006baa0_v8 *)eax);
-            *out_edx = (uint32_t)edx;
+            *out_edx = edx;
             t4 = ((struct o_1006baa0_v8 *)script_error_undefined_label_shared_step((struct o_1006ba20_0 *)((struct o_1006baa0_v8 *)eax)));
             t5 = (uint32_t)(*out_ecx);
-            t6 = (uint32_t)(*out_edx);
+            t6 = (*out_edx);
             eax = (uintptr_t)t4;
             ecx = t5;
             edx = t6;

@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "CTkEventMsg_fn_10136f00_10136f00.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
-
-/* not converted yet: menu_fep_fn_1011ba40 */
-#ifdef XI_JUDGE32
 #include "menu_fep_fn_1011ba40_1011ba40.h"
-#ifdef XI_STACK
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t menu_fep_fn_1011ba40(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define menu_fep_fn_1011ba40(sp, ...) (menu_fep_fn_1011ba40)(__VA_ARGS__)
-#endif
+
 /* not converted yet: CTkSpoolMsg_StoreMsg */
 #ifdef XI_JUDGE32
 #include "CTkSpoolMsg_StoreMsg_10136fd0.h"
@@ -27,11 +16,11 @@ extern uintptr_t menu_fep_fn_1011ba40(uintptr_t, uintptr_t, uintptr_t, uintptr_t
 extern void CTkSpoolMsg_StoreMsg(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define CTkSpoolMsg_StoreMsg(sp, ...) (CTkSpoolMsg_StoreMsg)(__VA_ARGS__)
 #endif
-uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, struct o_100b3ff0_v102 *arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t arg_0x38, uint32_t arg_0x3c, uint32_t arg_0x40, uintptr_t *out_edx)
+uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, struct o_10126bc0_v17 *arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x28, uint32_t arg_0x2c, uint32_t arg_0x30, uint32_t arg_0x34, uint32_t arg_0x38, uint32_t arg_0x3c, uint32_t arg_0x40, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_48 (*(struct o_100b3ff0_v102 **)(uintptr_t)(xi_my + (-72)))
+#define l_48 (*(struct o_10126bc0_v17 **)(uintptr_t)(xi_my + (-72)))
 #define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
 #define l_40 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-64)))
 #define l_3c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-60)))
@@ -44,14 +33,14 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_8 (*(struct o_10001e70_v187 *)(uintptr_t)(xi_my + (8)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_8 (*(struct o_10001520_v178 *)(uintptr_t)(xi_my + (8)))
 #else
-    struct o_100b3ff0_v102 *l_48;
+    struct o_10126bc0_v17 *l_48;
     uint32_t l_44;
     struct o_100013c0_t3 l_40;
     struct o_100013c0_t3 l_3c;
@@ -64,13 +53,13 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
     struct o_100013c0_t3 l_20;
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10001e70_v187 a_8;
-    a_8.f_0_4 = arg_0x8;
+    struct o_10005a40_v6732 l_4;
+    struct o_10001520_v178 arg_at_8;
+    arg_at_8.f_0_4 = arg_0x8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -91,12 +80,12 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
     uint32_t t1;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_100b3ff0_v102 *t4;
+    struct o_10126bc0_v17 *t4;
     uint32_t t5;
     uint32_t t6;
     l_4.f_0 = esi;
     l_8.f_0 = edi;
-    t1 = ((uint32_t)menu_fep_fn_1011ba40(-12, (uintptr_t)g_105781d8, edx, reg_esi, out_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(XI_AT(-12) menu_fep_fn_1011ba40((struct o_1011ba40_0 *)g_105781d8, edx, reg_esi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     eax = t1;
     v_edx = t2;
@@ -115,7 +104,7 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
     }
     t4 = arg_0x4;
     l_48 = t4;
-    v_esi = (uintptr_t)(&a_8);
+    v_esi = (uintptr_t)(&arg_at_8);
     v_edi = (uintptr_t)(&l_44);
     ecx = 0xfu;
     while (ecx)
@@ -153,9 +142,8 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
     return eax;
 }
 
-#undef menu_fep_fn_1011ba40
 #undef CTkSpoolMsg_StoreMsg
-#undef a_8
+#undef arg_at_8
 #undef l_10
 #undef l_14
 #undef l_18
@@ -176,4 +164,4 @@ uint32_t CTkEventMsg_fn_10136f00(uint32_t edi, uintptr_t edx, uintptr_t esi, uin
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEventMsg_fn_10136f00(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a7) CTkEventMsg_fn_10136f00((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_100b3ff0_v102 *)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (a19), (a20), (a21), (a22), (a23), (uintptr_t *)(uintptr_t)(a24)))
+#define CTkEventMsg_fn_10136f00(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) (XI_SP(a7) CTkEventMsg_fn_10136f00((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (struct o_10126bc0_v17 *)(uintptr_t)(a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (a17), (a18), (a19), (a20), (a21), (a22), (a23), (uintptr_t *)(uintptr_t)(a24)))

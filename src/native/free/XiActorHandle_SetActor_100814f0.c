@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActorHandle_SetActor_100814f0.h"
 
-uintptr_t XiActorHandle_SetActor(struct o_100814f0_0 *self, struct o_10014390_v868 *arg1, uintptr_t in_edx, uintptr_t *out_edx)
+uintptr_t XiActorHandle_SetActor(struct o_100814f0_0 *self, struct o_100814f0_1 *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
     struct o_100814f0_v5 *eax;
     uintptr_t edx;
@@ -20,9 +20,9 @@ uintptr_t XiActorHandle_SetActor(struct o_100814f0_0 *self, struct o_10014390_v8
         goto L_1008151c;
     }
     eax = arg1->f_70;
-    if (!(((uint32_t)eax->f_120 >> 9u) & 1u))
+    if (!((eax->f_120 >> 9u) & 1u))
     {
-        edx = (uint32_t)eax->f_120 >> 9u;
+        edx = eax->f_120 >> 9u;
         goto L_1008151c;
     }
     t1 = eax->f_74;
@@ -40,4 +40,4 @@ L_1008151c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActorHandle_SetActor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActorHandle_SetActor((struct o_100814f0_0 *)(uintptr_t)(a0), (struct o_10014390_v868 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define XiActorHandle_SetActor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiActorHandle_SetActor((struct o_100814f0_0 *)(uintptr_t)(a0), (struct o_100814f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

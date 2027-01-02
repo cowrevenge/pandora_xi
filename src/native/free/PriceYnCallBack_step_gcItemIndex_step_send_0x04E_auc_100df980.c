@@ -41,13 +41,13 @@ uint32_t PriceYnCallBack_step_gcItemIndex_step_send_0x04E_auc(uint32_t arg4, uin
         goto L_100dfa18;
     }
     eax = g_104dfd98;
-    ((struct o_10014220_v6 *)eax)->f_2cc78 = 0u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc7c = 0u;
+    ((struct o_10014220_v6 *)eax)->f_2cc78_4 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc7c_4 = 0u;
     t1 = g_104dfd98;
-    ((struct o_10014220_v6 *)t1)->f_2cc80 = 0u;
+    ((struct o_10014220_v6 *)t1)->f_2cc80_4 = 0u;
     t2 = g_104dfd98;
-    ((struct o_10014220_v6 *)t2)->f_2cc84 = 0u;
-    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc88 = 0u;
+    ((struct o_10014220_v6 *)t2)->f_2cc84_4 = 0u;
+    ((struct o_10014220_v6 *)g_104dfd98)->f_2cc88_4 = 0u;
     *out_edx = t2;
     t3 = g_104dfd98;
     t4 = send_0x04E_auc(4u, 0u, &pnx_callee_ecx);

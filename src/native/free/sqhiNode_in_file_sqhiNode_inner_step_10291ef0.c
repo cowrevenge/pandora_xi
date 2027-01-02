@@ -20,7 +20,7 @@ void sqhiNode_in_file_sqhiNode_inner_step(uintptr_t in_edx, uintptr_t arg_0x4, u
     eax = (uint32_t)arg_0x8;
     arg_0x8 = eax + 0x24u;
     arg_0x4 = (uint32_t)ecx + 0x24u;
-    reg_eax = sq_matrix44_copy(arg_0x4, arg_0x8, 0u);
+    reg_eax = (uint32_t)sq_matrix44_copy(arg_0x4, arg_0x8, 0u);
     return;
 L_10291f13:;
     return;

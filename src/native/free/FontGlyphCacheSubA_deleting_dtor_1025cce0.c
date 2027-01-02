@@ -9,7 +9,7 @@ void FontGlyphCacheSubA_deleting_dtor(struct o_1025cce0_0 *param_1, uint32_t par
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) FontGlyphCacheSubA_deleting_dtor_inner_step((struct o_1025cd00_0 *)param_1, (uint32_t)(*out_edx), out_eax, out_edx)), (*out_eax));
+    *out_eax = ((XI_AT(-8) FontGlyphCacheSubA_deleting_dtor_inner_step(param_1, (uint32_t)(*out_edx), out_eax, out_edx)), (*out_eax));
     if ((param_2 & 1) != 0)
     {
         *out_eax = (XI_AT(-12) operator_delete(in_esi, out_eax, &pnx_callee_ecx));

@@ -4,21 +4,10 @@
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMsgWinData_CTkMsgWinData_AddMsg_10129de0.h"
 #include "ChatLog_AddMessage7Code37B_10129e30.h"
+#include "YkWndCombine_Recv_inner_step_101e1b40.h"
 #include "menu_tskill2_fn_101e0700_101e0700.h"
 #include "menu_tskill2_fn_101e15f0_101e15f0.h"
 
-/* not converted yet: YkWndCombine_Recv_inner_step */
-#ifdef XI_JUDGE32
-#include "YkWndCombine_Recv_inner_step_101e1b40.h"
-#ifdef XI_STACK
-#define YkWndCombine_Recv_inner_step(sp, a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(YkWndCombine_Recv_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp))))
-#else
-#define YkWndCombine_Recv_inner_step(sp, a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(YkWndCombine_Recv_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
-#endif
-#else
-extern uintptr_t YkWndCombine_Recv_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#define YkWndCombine_Recv_inner_step(sp, ...) (YkWndCombine_Recv_inner_step)(__VA_ARGS__)
-#endif
 uint32_t YkWndCombine_Recv(uintptr_t arg1, uintptr_t in_df, uint32_t in_ebx, uintptr_t in_edx, uint32_t in_zf, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -116,12 +105,12 @@ L_101e096f:;
     ecx = 0xdu;
     while (ecx)
     {
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
     *out_edx = t16;
     {
         pnx_callee_eax = reg_eax;
@@ -129,7 +118,7 @@ L_101e096f:;
     }
     t18 = (*out_edx);
     *out_ebx = arg1;
-    t19 = ((uint32_t)YkWndCombine_Recv_inner_step(-20, (uintptr_t)g_106634b8, arg1, in_df, reg_edi, reg_esi));
+    t19 = (XI_AT(-20) YkWndCombine_Recv_inner_step(g_106634b8, (struct o_101e1b40_1 *)arg1, in_df, reg_edi, reg_esi));
     t20 = (*out_edx);
     *out_edx = t20;
     t21 = menu_tskill2_fn_101e0700((struct o_101e0700_0 *)g_106634ac);
@@ -139,7 +128,7 @@ L_101e096f:;
     return ((uint32_t)t21 & 0xffffff00u) | 1u;
 L_101e09b3:;
     *out_edx = edx;
-    (XI_AT(-20) CTkMsgWinData_CTkMsgWinData_AddMsg((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0xau, 0xau >> 8, 0xau >> 16, &pnx_callee_eax, out_edx));
+    (XI_AT(-20) CTkMsgWinData_CTkMsgWinData_AddMsg((uintptr_t)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0xau, 0xau >> 8, 0xau >> 16, &pnx_callee_eax, out_edx));
     t7 = (*out_edx);
     t8 = g_106634b4;
     esi = arg1;
@@ -147,12 +136,12 @@ L_101e09b3:;
     ecx = 0xdu;
     while (ecx)
     {
-        ((struct o_10015cb0_v964 *)edi)->f_0_4 = ((struct o_10015cb0_v964 *)esi)->f_0_4;
+        ((struct o_10008020_v122 *)edi)->f_0_4 = ((struct o_10008020_v122 *)esi)->f_0_4;
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_10015cb0_v964 *)edi)->f_0_2 = (uint16_t)((struct o_10015cb0_v964 *)esi)->f_0_2;
+    ((struct o_10008020_v122 *)edi)->f_0_2 = (uint16_t)((struct o_10008020_v122 *)esi)->f_0_2;
     *out_edx = t7;
     t9 = g_106634b4;
     {
@@ -161,7 +150,7 @@ L_101e09b3:;
     }
     t11 = (*out_edx);
     *out_ebx = arg1;
-    t12 = ((uint32_t)YkWndCombine_Recv_inner_step(-20, (uintptr_t)g_106634b8, arg1, in_df, reg_edi, reg_esi));
+    t12 = (XI_AT(-20) YkWndCombine_Recv_inner_step(g_106634b8, (struct o_101e1b40_1 *)arg1, in_df, reg_edi, reg_esi));
     t13 = (*out_edx);
     *out_edx = t13;
     t14 = menu_tskill2_fn_101e0700((struct o_101e0700_0 *)g_106634ac);
@@ -173,7 +162,7 @@ L_101e0a03:;
     loc_10 = 0xcu;
 L_101e0a37:;
     *out_edx = edx;
-    t23 = (XI_AT(-20) CTkMsgWinData_CTkMsgWinData_AddMsg((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, loc_10, (uint32_t)loc_10 >> 8, (uint32_t)loc_10 >> 16, &pnx_callee_eax, out_edx));
+    t23 = (XI_AT(-20) CTkMsgWinData_CTkMsgWinData_AddMsg((uintptr_t)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, loc_10, (uint32_t)loc_10 >> 8, (uint32_t)loc_10 >> 16, &pnx_callee_eax, out_edx));
     t24 = (*out_edx);
     *out_edx = t24;
     t25 = menu_tskill2_fn_101e0700((struct o_101e0700_0 *)g_106634ac);
@@ -196,7 +185,7 @@ L_101e0a13:;
 L_101e0a17:;
     *out_ebx = arg1;
     *out_edx = edx;
-    t3 = (XI_AT(-20) ChatLog_AddMessage7Code37B((struct o_100a31d0_v56 *)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0x64u, 0x64u >> 8, 0x64u >> 16, &pnx_callee_eax, out_edx));
+    t3 = (XI_AT(-20) ChatLog_AddMessage7Code37B((uintptr_t)g_10578158, 0u, 0u, in_df, reg_ebp, (*out_ebx), reg_edi, (*out_edx), reg_esi, 0u, 0u, 0u, in_zf, 0x64u, 0x64u >> 8, 0x64u >> 16, &pnx_callee_eax, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
     t5 = menu_tskill2_fn_101e0700((struct o_101e0700_0 *)g_106634ac);
@@ -209,8 +198,6 @@ L_101e0a35:;
     goto L_101e0a37;
     return 0u;
 }
-
-#undef YkWndCombine_Recv_inner_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndCombine_Recv(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) YkWndCombine_Recv((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

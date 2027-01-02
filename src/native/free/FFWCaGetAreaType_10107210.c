@@ -1,30 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10107210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10107210 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "FFWCaGetAreaType_10107210.h"
 
-void FFWCaGetAreaType(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax)
+void FFWCaGetAreaType(uint32_t param_1, uint32_t param_2, uint32_t param_3, struct o_10107210_3 *param_4, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    int iVar2;
-    piVar1 = (uint32_t)(param_4 + (param_1 & param_2 & 0xffff) * 0xc);
-      iVar2 = xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
-      if ((iVar2 != 0) && (iVar2 != 0)) {
-        if (param_3 == 0) {
-          if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (8)) == 0) {
-            *out_eax = (uint32_t)(iVar2); return;
-          }
-          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (8))); return;
-        }
-        if (param_3 == 1) {
-          *out_eax = (uint32_t)(iVar2); return;
-        }
-        if (param_3 == 2) {
-          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (4))); return;
-        }
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    uintptr_t eax;
+    uintptr_t ecx;
+    if ((*(struct x_menu_conf1 **)((unsigned char *)param_4 + ((uint16_t)(param_1 & param_2)) * XI_BY(12, 20))) == 0)
+    {
+        goto L_10107250;
+    }
+    eax = (uintptr_t)(*(struct x_menu_conf1 **)((unsigned char *)param_4 + ((uint16_t)(param_1 & param_2)) * XI_BY(12, 20)));
+    if (eax == 0)
+    {
+        goto L_10107250;
+    }
+    if (param_3 == 0u)
+    {
+        goto L_10107246;
+    }
+    if (param_3 == 1u)
+    {
+        goto L_10107252;
+    }
+    if (param_3 != 2u)
+    {
+        goto L_10107250;
+    }
+    {
+        *out_eax = *(uint32_t *)((unsigned char *)param_4 + XI_BY(0x4, 0x8) + ((uint16_t)(param_1 & param_2)) * XI_BY(12, 20));
+        return;
+    }
+L_10107246:;
+    if ((*(struct x_menu_conf1 **)((unsigned char *)param_4 + XI_BY(0x8, 0xc) + ((uint16_t)(param_1 & param_2)) * XI_BY(12, 20))) == 0)
+    {
+        goto L_10107252;
+    }
+    ecx = (uintptr_t)(*(struct x_menu_conf1 **)((unsigned char *)param_4 + XI_BY(0x8, 0xc) + ((uint16_t)(param_1 & param_2)) * XI_BY(12, 20)));
+    {
+        *out_eax = ecx;
+        return;
+    }
+L_10107250:;
+    eax = 0u;
+L_10107252:;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaGetAreaType(a0, a1, a2, a3, a4) FFWCaGetAreaType((a0), (a1), (a2), (struct o_10107210_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

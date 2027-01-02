@@ -1,38 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e6eb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e6eb0 */
+#define XI_TYPED
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
 
-void YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a(struct YkWndConquestMain *self, uint32_t arg1)
+void YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a(struct o_101e6d30_0 *self, uint32_t arg1)
 {
-    uint32_t eax;
+    uint8_t *eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-
-    if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x166u)) < (int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x168u)))
+    uint16_t *edx;
+    uintptr_t esi;
+    if (((int16_t)self->f_166) < ((int16_t)self->f_168))
     {
-        edi = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x166u));
+        edi = (uint32_t)((int16_t)self->f_166);
         esi = edi << 5u;
-L_101e6ece: ;
-        if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x15cu)) + 0x1cu)) + 4u)) != 0xffffu)
+    L_101e6ece:;
+        if ((*(struct o_1004e8d0_v10344 **)(esi + self->f_15c + 28))->f_4 != 0xffffu)
         {
-            eax = esi + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x15cu));
-            edx = xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x15cu)) + 0x1cu));
-            if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, edx)) != arg1)
+            eax = (uint8_t *)XI_NARROW((uint32_t)esi + (uint32_t)self->f_15c);
+            edx = *(uint16_t **)(esi + self->f_15c + 28);
+            if (((uint32_t)((int16_t)(*edx))) != arg1)
             {
-                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax)) & 0xfeu));
+                *eax = (uint8_t)((*eax) & 0xfeu);
             }
             else
             {
-                xi_st8(XI_PTR(unsigned char *, eax), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax)) | 1u));
+                *eax = (uint8_t)((*eax) | 1u);
             }
         }
-        if ((int32_t)(edi + 1u) < (int16_t)xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x168u)))
+        if (((int32_t)(edi + 1u)) < ((int16_t)self->f_168))
         {
-            esi = esi + 0x20u;
+            esi = (uint32_t)esi + 0x20u;
             edi = edi + 1u;
             goto L_101e6ece;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a(a0, a1) YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((struct o_101e6d30_0 *)(uintptr_t)(a0), (a1))

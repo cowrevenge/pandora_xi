@@ -4,7 +4,7 @@
 #include "CTkMenuMng_fn_101617a0_101617a0.h"
 #include "CTkMenuResource_get_entry_101c8020.h"
 
-void JobPointCategoryMenuSubA_do_get_entry_thunk_a(struct o_1014c020_0 *param_1, struct o_100e3070_v95 **in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void JobPointCategoryMenuSubA_do_get_entry_thunk_a(struct o_100fcc50_v187 *param_1, struct o_1014a460_v6 *in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -28,7 +28,7 @@ void JobPointCategoryMenuSubA_do_get_entry_thunk_a(struct o_1014c020_0 *param_1,
     {
         pnx_callee_eax = (*out_eax);
         *out_edx = in_edx;
-        t1 = ((XI_AT(-16) CTkMenuResource_get_entry((struct o_101c8020_0 *)g_10578448, (uintptr_t)param_1, reg_ebp, reg_ebx, (uintptr_t)((struct o_100e3070_v95 **)reg_edi), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+        t1 = ((XI_AT(-16) CTkMenuResource_get_entry((struct o_101c8020_0 *)g_10578448, (uintptr_t)param_1, reg_ebp, reg_ebx, (uintptr_t)((struct o_1014a460_v6 *)reg_edi), reg_esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t2 = (*out_edx);
     eax = t1;
@@ -75,4 +75,4 @@ L_1014c055:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define JobPointCategoryMenuSubA_do_get_entry_thunk_a(a0, a1, a2, a3, a4, a5) (XI_SP(a2) JobPointCategoryMenuSubA_do_get_entry_thunk_a((struct o_1014c020_0 *)(uintptr_t)(a0), (struct o_100e3070_v95 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define JobPointCategoryMenuSubA_do_get_entry_thunk_a(a0, a1, a2, a3, a4, a5) (XI_SP(a2) JobPointCategoryMenuSubA_do_get_entry_thunk_a((struct o_100fcc50_v187 *)(uintptr_t)(a0), (struct o_1014a460_v6 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

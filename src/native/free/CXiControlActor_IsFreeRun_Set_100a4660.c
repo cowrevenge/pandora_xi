@@ -4,7 +4,7 @@
 
 void CXiControlActor_IsFreeRun_Set(struct o_100a4660_0 *param_1, uint32_t param_2)
 {
-    param_1->f_f9_1 = (uint8_t)param_2;
+    param_1->f_f9 = (uint8_t)param_2;
     return;
 }
 

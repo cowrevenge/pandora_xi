@@ -4,18 +4,18 @@
 
 uintptr_t main_inner_step(void)
 {
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t eax;
     uintptr_t t1;
-    if (g_10456a44 == 0u)
+    if (g_10456a44 == 0)
     {
         eax = g_10456a44;
     }
     else
     {
         eax = g_10456a44;
-        reg_eax = (uint32_t)eax;
-        t1 = XI_CALL((uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)eax));
+        reg_eax = eax;
+        t1 = XI_CALL((uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
         eax = t1;
     }
     return eax;

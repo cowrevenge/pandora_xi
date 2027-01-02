@@ -25,7 +25,7 @@ uintptr_t Gfx_DestroyD3DHolder(uintptr_t in_edx, uintptr_t *out_edx, uintptr_t i
         *out_edx = in_edx;
         t1 = Gfx_DestroyD3DHolder_noop_helper(reg_eax);
         t2 = (*out_edx);
-        eax = t1;
+        eax = reg_eax;
         edx = t2;
         if (g_103d3cbc != 0)
         {

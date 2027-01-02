@@ -374,13 +374,13 @@ E_10173a32:;
         }
     L_10173a50:;
     E_10173a50:;
-        if (((struct o_10063b80_v85 *)eax)->f_4 == 0)
+        if (((struct o_1004e8d0_v14007 *)eax)->f_4 == 0)
         {
-            ecx = ((struct o_10063b80_v85 *)eax)->f_4;
+            ecx = ((struct o_1004e8d0_v14007 *)eax)->f_4;
         }
         else
         {
-            ecx = ((struct o_10063b80_v85 *)eax)->f_4;
+            ecx = ((struct o_1004e8d0_v14007 *)eax)->f_4;
         E_10173a57:;
             edi = (uint32_t)edi + 1u;
         }
@@ -442,7 +442,7 @@ E_10173a64:;
         if (((struct o_10173a20_v165 *)eax)->f_28 != 0u)
         {
         E_10173ab2:;
-            esi = (uintptr_t)((struct o_10001e70_v187 *)eax);
+            esi = (uintptr_t)((struct o_10001520_v178 *)eax);
             edi = (uintptr_t)((struct o_10173a20_v167 *)ebp);
             ecx = 0x10u;
             while ((uint32_t)ecx)

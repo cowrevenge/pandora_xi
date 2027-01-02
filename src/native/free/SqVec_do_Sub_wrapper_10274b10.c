@@ -3,7 +3,7 @@
 #include "SqVec_do_Sub_wrapper_10274b10.h"
 #include "SqVec_Sub_wrapper_10274b80.h"
 
-uint32_t SqVec_do_Sub_wrapper(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t SqVec_do_Sub_wrapper(struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     XI_ENTER
     double d1;
@@ -77,4 +77,4 @@ L_10274b79:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_do_Sub_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) SqVec_do_Sub_wrapper((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))
+#define SqVec_do_Sub_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) SqVec_do_Sub_wrapper((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (a2), (a3), (a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

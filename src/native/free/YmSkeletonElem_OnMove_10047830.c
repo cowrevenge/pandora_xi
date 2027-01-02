@@ -177,7 +177,7 @@ uint32_t YmSkeletonElem_OnMove(unsigned char *self, uint32_t in_ebx, uint32_t in
         }
     }
     *out_eax = eax;
-    t17 = CMoElem_PrepareDraw(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, edx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    t17 = CMoElem_PrepareDraw(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), (*out_ebx), (*out_edi), edx, (*out_esi), in_fswx, edx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (pnx_sp0_src - 0xcu));
     t18 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = esi;

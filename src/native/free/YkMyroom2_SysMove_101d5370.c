@@ -1,22 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5370 */
 #define XI_TYPED
 #include "YkMyroom2_SysMove_101d5370.h"
+#include "XiActorHandle_GetActor_10081550.h"
 #include "YkMyroom_fn_100a0080_100a0080.h"
 #include "YmScheduler_IsLoadedSchedulerMoving_10062ed0.h"
 #include "gcMyroomJobChangeSet_100f0f30.h"
 
-/* not converted yet: XiActorHandle_GetActor */
-#ifdef XI_JUDGE32
-#include "XiActorHandle_GetActor_10081550.h"
-#ifdef XI_STACK
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define XiActorHandle_GetActor(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define XiActorHandle_GetActor(sp, ...) (XiActorHandle_GetActor)(__VA_ARGS__)
-#endif
 void YkMyroom2_SysMove(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -67,8 +56,8 @@ void YkMyroom2_SysMove(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintp
     edx = t3;
     *out_edx = edx;
     t4 = g_10480af0.a_0[(uint16_t)((uint32_t)eax)];
-    t5 = ((struct o_10077cf0_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0;
-    t6 = XiActorHandle_GetActor(-12, (uintptr_t)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx);
+    t5 = ((struct o_10077950_v12 *)g_10480af0.a_0[(uint16_t)((uint32_t)eax)])->f_a0;
+    t6 = (XI_AT(-12) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t5 == 0)
@@ -87,7 +76,7 @@ void YkMyroom2_SysMove(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintp
         goto L_101d53d9;
     }
     *out_edx = edx;
-    t9 = (XI_AT(-28) YmScheduler_IsLoadedSchedulerMoving((struct o_10004eb0_0 *)ecx, eax, 0x6e69616du, (struct o_10056ef0_1 *)edi, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0x13aeu, &pnx_callee_eax, out_edx));
+    t9 = (XI_AT(-28) YmScheduler_IsLoadedSchedulerMoving((struct x_XiDateTime *)ecx, eax, 0x6e69616du, (struct o_10057010_2 *)edi, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, 0x13aeu, &pnx_callee_eax, out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (((uint8_t)t9) != 0u)
@@ -115,8 +104,6 @@ L_101d53ef:;
 L_101d5402:;
     return;
 }
-
-#undef XiActorHandle_GetActor
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkMyroom2_SysMove(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkMyroom2_SysMove((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

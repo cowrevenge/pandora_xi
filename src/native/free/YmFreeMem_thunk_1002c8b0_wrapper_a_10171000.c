@@ -7,7 +7,7 @@ void YmFreeMem_thunk_1002c8b0_wrapper_a(struct o_10171000_0 *param_1, uint32_t p
 {
     XI_ENTER
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (YmFreeMemSubO_vector_deleting_dtor_reset_member_helper((struct o_10171020_0 *)param_1), 0u);
+    *out_eax = (YmFreeMemSubO_vector_deleting_dtor_reset_member_helper(param_1), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = XI_CALL_AT(0, (uintptr_t)c_1002c8b0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 1u, (uintptr_t)in_esi);

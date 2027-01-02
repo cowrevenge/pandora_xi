@@ -32,9 +32,9 @@ uintptr_t sqgxVertexShaderRelease(uint32_t pnx_entry, uint32_t in_eax, uint32_t 
     {
         eax = ((struct o_1024d2e0_v104 *)g_1099d200)->f_a18;
     E_10284f1f:;
-        *out_edx = *((uintptr_t *)(*(&g_10669158.f_2c4)));
-        t1 = *((uintptr_t *)(*(&g_10669158.f_2c4)));
-        XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)t1)->f_138, 0x12u, (uintptr_t)0u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)0u, 2u, (uintptr_t)(*(&g_10669158.f_2c4)), (uintptr_t)eax);
+        *out_edx = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
+        t1 = *((uintptr_t *)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)));
+        XI_CALL_AT(0, (uintptr_t)((struct o_102501e0_v26 *)t1)->f_138, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)0u, 2u, (uintptr_t)(*((uintptr_t *)&g_10668c78.a_0[0].p_7a4)), (uintptr_t)eax);
         t2 = (*out_edx);
         t3 = g_1099d200;
         ((struct o_1024d2e0_v104 *)t3)->f_a18 = 0u;

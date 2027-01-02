@@ -1,79 +1,78 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10147030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10147030 */
+#define XI_TYPED
 #include "CTkPersona_OnDrawCalc_10147030.h"
 #include "KaHelpMes_SetLoadMes_10221270.h"
 #include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 
-uint32_t CTkPersona_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CTkPersona_OnDrawCalc(struct o_10147030_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
-
-    if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu)) != 0u)
+    if (self->a_0[0].f_1e_1 != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu));
+        eax = (in_eax & 0xffffff00u) | self->a_0[0].f_1e_1;
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu));
-        t1 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x21u));
-        xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x21u), (uint8_t)((uint8_t)(t1 - 1u)));
-        if ((int8_t)(t1 - 1u) >= 0)
+        eax = (in_eax & 0xffffff00u) | self->a_0[0].f_1e_1;
+        t1 = self->a_0[0].f_21_1;
+        self->a_0[0].f_21_1 = (uint8_t)((uint8_t)(t1 - 1u));
+        if (((int8_t)(t1 - 1u)) >= 0)
         {
-            eax = (eax & 0xffffff00u) | (uint8_t)(t1 - 1u);
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(t1 - 1u));
             edx = in_edx;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | (uint8_t)(t1 - 1u);
-            *out_eax = eax;
-            *out_ecx = (uint32_t)(uintptr_t)(self);
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)(t1 - 1u));
+            *out_eax = (uint32_t)eax;
+            *out_ecx = (uintptr_t)self;
             *out_edx = in_edx;
-            t2 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, (*out_ecx)), 0x10147010u, 0u, (*out_edx), (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx);
+            t2 = gcZoneSendQue_SetIfNotQueued((void *)((struct o_10147030_0 *)(*out_ecx)), (uintptr_t)c_10147010, 0u, (*out_edx), &pnx_callee_eax, out_ecx, out_edx);
             t3 = (*out_ecx);
             t4 = (*out_edx);
-            if ((uint8_t)t2 == 0u)
+            if (((uint8_t)t2) == 0u)
             {
                 eax = t2;
                 ecx = t3;
                 edx = t4;
-                t7 = xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u));
-                xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x20u), (uint8_t)((uint8_t)(t7 + 1u)));
-                if ((int8_t)t7 <= 10)
+                t7 = self->a_0[0].f_20_1;
+                self->a_0[0].f_20_1 = (uint8_t)((uint8_t)(t7 + 1u));
+                if (((int8_t)t7) <= 10)
                 {
-                    eax = (eax & 0xffffff00u) | t7;
-                    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x21u), (uint8_t)(0x14u));
+                    eax = ((uint32_t)eax & 0xffffff00u) | t7;
+                    self->a_0[0].f_21_1 = (uint8_t)0x14u;
                 }
                 else
                 {
-                    eax = (eax & 0xffffff00u) | t7;
-                    xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu), (uint8_t)(1u));
+                    eax = ((uint32_t)eax & 0xffffff00u) | t7;
+                    self->a_0[0].f_1e_1 = (uint8_t)1u;
                 }
             }
             else
             {
                 edx = t4;
-                xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1eu), (uint8_t)(1u));
-                if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
+                self->a_0[0].f_1e_1 = (uint8_t)1u;
+                if (g_105781f8 == 0)
                 {
-                    eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+                    eax = g_105781f8;
                 }
                 else
                 {
-                    eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
+                    eax = g_105781f8;
                     *out_eax = eax;
                     *out_edx = edx;
-                    t5 = KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x40u, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
+                    t5 = (uint32_t)KaHelpMes_SetLoadMes((struct o_10221270_0 *)(eax + 0x20u), 0x40u, &pnx_callee_eax, out_edx);
                     t6 = (*out_edx);
                     eax = t5;
                     edx = t6;
@@ -81,10 +80,13 @@ uint32_t CTkPersona_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in
             }
         }
     }
-    if ((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u)
+    if (g_10485824.f_0_1 & 1u)
     {
-        xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x1fu), (uint8_t)(1u));
+        self->a_0[0].f_1f_1 = (uint8_t)1u;
     }
     *out_edx = edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersona_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CTkPersona_OnDrawCalc((struct o_10147030_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

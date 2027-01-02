@@ -10,7 +10,7 @@ void FsErrorQueue_addError(struct o_101a1300_0 *self, uint32_t arg1, uint32_t in
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
-    Event_Wait((struct o_1001b0f0_v31 *)self->f_90, 0xffffffffu, &pnx_callee_eax, out_edx);
+    Event_Wait((struct o_1001af60_v5 *)self->f_90, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
     if (((int32_t)(self->a_4[32] + 1u)) >= 32)
     {
@@ -28,7 +28,7 @@ void FsErrorQueue_addError(struct o_101a1300_0 *self, uint32_t arg1, uint32_t in
         self->a_4[32] = (uint32_t)(self->a_4[32] + 1u);
         edx = arg1;
     }
-    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)self->f_90, 0u);
+    TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)self->f_90, 0u);
     return;
 }
 

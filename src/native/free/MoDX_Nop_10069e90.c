@@ -2,8 +2,7 @@
 #define XI_TYPED
 #include "MoDX_Nop_10069e90.h"
 
-uint32_t MoDX_Nop(void)
+void MoDX_Nop(void)
 {
-    uint32_t in_eax = 0u;
-    return in_eax;
+    return;
 }

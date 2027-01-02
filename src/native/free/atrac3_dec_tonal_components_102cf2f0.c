@@ -4,19 +4,8 @@
 #include "atrac3_dec_get_bit_102cf4a0.h"
 #include "atrac3_dec_get_bits_102cf2c0.h"
 #include "atrac3_dec_peek_bits_102cf280.h"
-
-/* not converted yet: atrac3_dec_read_mantissas */
-#ifdef XI_JUDGE32
 #include "atrac3_dec_read_mantissas_102cf4d0.h"
-#ifdef XI_STACK
-#define atrac3_dec_read_mantissas(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12) (atrac3_dec_read_mantissas)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12))
-#else
-#define atrac3_dec_read_mantissas(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11, a12) (atrac3_dec_read_mantissas)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (a8), (a9), (a10), (a11), (uint32_t *)(uintptr_t)(a12))
-#endif
-#else
-extern void atrac3_dec_read_mantissas(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *);
-#define atrac3_dec_read_mantissas(sp, ...) (atrac3_dec_read_mantissas)(__VA_ARGS__)
-#endif
+
 uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -48,7 +37,7 @@ uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_e
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uint32_t loc_10;
     uint32_t loc_18;
@@ -64,33 +53,33 @@ uint32_t atrac3_dec_tonal_components(uint32_t arg5, uint32_t arg3, uint32_t in_e
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
+    uintptr_t t16;
     uintptr_t t17;
     uint32_t t18;
     uint32_t t19;
     uint32_t t2;
     uint32_t t20;
     uint32_t t21;
-    uint32_t t22;
+    uintptr_t t22;
     uint32_t t23;
     uint32_t t24;
-    uint32_t t25;
+    uintptr_t t25;
     uint32_t t26;
     uint32_t t27;
-    uint32_t t28;
+    struct o_10023290_v4 *t28;
     uint32_t t29;
     uint32_t t3;
     uint32_t t30;
-    uint32_t t31;
+    uintptr_t t31;
     uint32_t t32;
     uint32_t t4;
     uint32_t t5;
-    struct o_10001e70_v187 *t6;
-    uint32_t t7;
-    uint32_t t8;
+    struct o_10001520_v178 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
     uint32_t zf;
     t1 = ((struct o_102cf2f0_8 *)arg_0x4);
@@ -142,17 +131,17 @@ L_102cf340:;
     t6 = ((struct o_102cf2f0_v40 *)esi)->f_3c;
     arg_0x4 = 0u;
     *out_edx = edx;
-    t7 = (atrac3_dec_peek_bits((struct o_102ca960_2 *)t6, t5, 9u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
-    t8 = (uint32_t)(*out_edx);
+    t7 = (atrac3_dec_peek_bits((struct o_102ca960_2 *)t6, t5, 9u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t8 = (*out_edx);
     t9 = (arg3 + t5) + 4u;
     ((struct o_102cf2f0_v40 *)esi)->f_40 = t9;
-    t10 = ((uint32_t)(((int32_t)(t7 - (ebx & t7))) >> ((((3u - arg3) & 0x1fu) < 0x20u) ? ((3u - arg3) & 0x1fu) : 0x1fu))) + 1u;
+    t10 = ((uint32_t)(((int32_t)((uint32_t)t7 - (ebx & (uint32_t)t7))) >> ((((3u - arg3) & 0x1fu) < 0x20u) ? ((3u - arg3) & 0x1fu) : 0x1fu))) + 1u;
     *out_eax = t10;
     *out_ecx = t9;
     *out_edx = t8;
     t11 = atrac3_dec_get_bits((struct o_102cf2c0_0 *)((struct o_102cf2f0_v40 *)esi), 3u, (*out_eax), reg_edi, out_ecx, out_edx);
     t12 = (uint32_t)(*out_ecx);
-    t13 = (uint32_t)(*out_edx);
+    t13 = (*out_edx);
     if (((int32_t)(t11 - 1u)) <= 0)
     {
         goto L_102cf484;
@@ -160,8 +149,8 @@ L_102cf340:;
     ecx = t12;
     edx = t13;
     ebp = t11 - 1u;
-    loc_18 = ebx & t7;
-    ebx = ebx & t7;
+    loc_18 = ebx & (uint32_t)t7;
+    ebx = ebx & (uint32_t)t7;
     loc_c = t10;
     if (((int32_t)loc_10) <= 1)
     {
@@ -173,7 +162,7 @@ L_102cf340:;
         *out_edx = edx;
         t14 = atrac3_dec_get_bit((struct o_102cf4a0_0 *)((struct o_102cf2f0_v40 *)esi));
         t15 = (uint32_t)(*out_ecx);
-        t16 = (uint32_t)(*out_edx);
+        t16 = (*out_edx);
         eax = t14;
         ecx = t15;
         edx = t16;
@@ -209,7 +198,7 @@ L_102cf3c7:;
     *out_edx = edx;
     t20 = atrac3_dec_get_bits((struct o_102cf2c0_0 *)((struct o_102cf2f0_v40 *)esi), 3u, (*out_eax), reg_edi, out_ecx, out_edx);
     t21 = (uint32_t)(*out_ecx);
-    t22 = (uint32_t)(*out_edx);
+    t22 = (*out_edx);
     if (((int32_t)(t20 - 1u)) < 0)
     {
         eax = t20 - 1u;
@@ -227,7 +216,7 @@ L_102cf3d9:;
     *out_edx = edx;
     t23 = atrac3_dec_get_bits((struct o_102cf2c0_0 *)((struct o_102cf2f0_v40 *)esi), 6u, (*out_eax), reg_edi, out_ecx, out_edx);
     t24 = (uint32_t)(*out_ecx);
-    t25 = (uint32_t)(*out_edx);
+    t25 = (*out_edx);
     t26 = atrac3_dec_get_bits((struct o_102cf2c0_0 *)((struct o_102cf2f0_v40 *)esi), 6u, (*out_eax), reg_edi, out_ecx, out_edx);
     if (((int32_t)((loc_c + t26) + ((uint32_t)arg_0x4))) <= 1024)
     {
@@ -251,9 +240,9 @@ L_102cf3d9:;
     }
     loc_20 = loc_20 + 1u;
     t27 = arg5 + (ecx * 4u);
-    t28 = arg5 + (((uint32_t)eax) * 4u);
+    t28 = (struct o_10023290_v4 *)XI_NARROW(arg5 + (((uint32_t)eax) * 4u));
     t29 = g_103cc308[(int32_t)edi];
-    *out_edx = t28;
+    *out_edx = (uintptr_t)t28;
     {
         l_30.f_0 = in_edi;
         l_2c.f_0 = in_esi;
@@ -262,10 +251,10 @@ L_102cf3d9:;
         l_20.f_0 = loc_20;
         l_1c.f_0 = loc_1c;
         l_18.f_0 = loc_18;
-        (atrac3_dec_read_mantissas(-76, t28, t27, (uintptr_t)((struct o_102cf2f0_v40 *)esi), reg_edi, reg_esi, loc_8, ebp, xi_as_f32(t29), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        (atrac3_dec_read_mantissas(t28, t27, (struct o_102cf4d0_2 *)((struct o_102cf2f0_v40 *)esi), reg_edi, reg_esi, loc_8, ebp, xi_as_f32(t29), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax), pnx_callee_eax);
     }
     t30 = (uint32_t)(*out_ecx);
-    t31 = (uint32_t)(*out_edx);
+    t31 = (*out_edx);
     if (((int32_t)(loc_1c - 1u)) >= 0)
     {
         eax = loc_1c - 1u;
@@ -299,7 +288,6 @@ L_102cf484:;
     return 0u;
 }
 
-#undef atrac3_dec_read_mantissas
 #undef l_18
 #undef l_1c
 #undef l_20

@@ -1,60 +1,49 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b04e0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b04e0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeRandMod_100b04e0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
 #include "fn_103149e0_103149e0.h"
 
-void XiEvent_CodeRandMod(struct o_100afcf0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiEvent_CodeRandMod(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    XI_ENTER
-    uintptr_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t reg_eax = 0u;
-    uintptr_t reg_esi = 0u;
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edx;
-    uintptr_t esi;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
+    uint32_t reg_esi = 0u;
+    uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uintptr_t t6;
+    uint32_t t6;
+
     *out_edx = in_edx;
-    {
-        pnx_callee_eax = reg_eax;
-        *out_ecx = (uintptr_t)self;
-        t1 = ((XI_AT(-16) XiEvent_getwork(3u, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-    }
+    { pnx_callee_eax = reg_eax; *out_ecx = (uint32_t)(uintptr_t)(self); t1 = (XiEvent_getwork(3u, reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (((uint32_t)t1 + 1u) == 0u)
+    if (t1 + 1u == 0u)
     {
         eax = t1;
         edx = t3;
-        esi = (uint32_t)t1 + 1u;
+        esi = t1 + 1u;
     }
     else
     {
         ecx = t2;
         edx = t3;
-        esi = (uint32_t)t1 + 1u;
-        t4 = (uint32_t)(XI_AT(-12) fn_103149e0((void *)ecx, edx, out_edx));
-        t5 = xi_divs(t4, (uint32_t)esi);
-        t6 = xi_mods(t4, (uint32_t)esi);
+        esi = t1 + 1u;
+        t4 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_sp0_src - 0xcu), out_edx);
+        t5 = xi_divs(t4, esi);
+        t6 = xi_mods(t4, esi);
         eax = t5;
         edx = t6;
         esi = t6;
     }
-    {
-        pnx_callee_eax = reg_eax;
-        *out_ecx = (uintptr_t)self;
-        ((XI_AT(-20) XiEvent_setwork(1u, esi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-    }
-    self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 5u));
+    { pnx_callee_eax = reg_eax; *out_ecx = (uint32_t)(uintptr_t)(self); (XiEvent_setwork(1u, esi, reg_esi, (pnx_sp0_src - 0x14u), &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax); }
+    xi_st16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x256u)) + 5u)));
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeRandMod(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_CodeRandMod((struct o_100afcf0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

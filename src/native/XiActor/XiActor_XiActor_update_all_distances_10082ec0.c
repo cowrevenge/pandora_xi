@@ -9,7 +9,7 @@ uintptr_t XiActor_XiActor_update_all_distances(uint32_t in_eax, uint32_t in_edx,
     uintptr_t eax;
     uint32_t edx;
     uintptr_t esi;
-    uintptr_t t2;
+    struct o_10082ec0_v18 *t2;
     uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -37,18 +37,18 @@ uintptr_t XiActor_XiActor_update_all_distances(uint32_t in_eax, uint32_t in_edx,
             }
             else
             {
-                *out_eax = ((struct o_10082ec0_v4 *)esi)->f_0;
+                *out_eax = (uintptr_t)((struct o_10082ec0_v4 *)esi)->f_0;
                 *out_edx = edx;
                 t2 = ((struct o_10082ec0_v4 *)esi)->f_0;
-                t3 = XI_CALL_AT(0, (uintptr_t)((struct o_100817f0_v154 *)t2)->f_2fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10082ec0_v4 *)esi));
+                t3 = XI_CALL_AT(0, (uintptr_t)t2->f_2fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10082ec0_v4 *)esi));
                 t4 = (uint32_t)(*out_edx);
                 eax = t3;
                 edx = t4;
             }
         }
-        if (((struct o_10082ec0_v4 *)esi)->f_54 != 0)
+        if (((struct o_10082ec0_v4 *)esi)->f_54 != 0u)
         {
-            esi = (uintptr_t)((struct o_10082ec0_v4 *)esi)->f_54;
+            esi = ((struct o_10082ec0_v4 *)esi)->f_54;
             goto L_10082ece;
         }
     }

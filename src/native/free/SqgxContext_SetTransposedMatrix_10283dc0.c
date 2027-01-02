@@ -6,8 +6,8 @@
 void SqgxContext_SetTransposedMatrix(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t t1;
-    t1 = (uintptr_t)(&((struct o_n18738 *)&((struct o_1024d2e0_v104 *)g_1099d200)->a_32c_512[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_790)])->a_0[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_78c)]);
-    M4fTranspose((struct o_100279b0_0 *)t1, (struct o_100279b0_0 *)param_1);
+    t1 = (uintptr_t)(&((struct o_n22677 *)&((struct o_1024d2e0_v104 *)g_1099d200)->a_32c[(int32_t)(((struct o_1024d2e0_v104 *)g_1099d200)->f_790)])->a_0[(int32_t)((uint32_t)((struct o_1024d2e0_v104 *)g_1099d200)->f_78c)]);
+    M4fTranspose((struct o_10003890_v407 *)t1, (struct o_10003890_v407 *)param_1);
     g_109a2730.a_0[0].f_0_4 = 1u;
     return;
 }

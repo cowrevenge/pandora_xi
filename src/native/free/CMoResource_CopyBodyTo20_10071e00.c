@@ -6,7 +6,7 @@ void CMoResource_CopyBodyTo20(uint32_t param_1, uintptr_t param_2)
 {
     uint32_t iVar1;
     uintptr_t puVar2;
-    iVar1 = ((((struct o_10028cd0_v170 *)param_2)->f_4 >> 7) & 0x7ffff) << 2;
+    iVar1 = ((((struct o_10005a40_v6916 *)param_2)->f_4 >> 7) & 0x7ffff) << 2;
     puVar2 = (uint32_t)(param_1 + 0x20);
     for (; iVar1 != 0; iVar1 = iVar1 + (-1))
     {

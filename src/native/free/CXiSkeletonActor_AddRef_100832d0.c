@@ -4,7 +4,7 @@
 
 void CXiSkeletonActor_AddRef(struct o_100832d0_0 *param_1)
 {
-    param_1->f_80 = (uint32_t)((uint32_t)((uint32_t)param_1->f_80 + 1));
+    param_1->f_80 = (uint32_t)((uint32_t)(param_1->f_80 + 1));
     return;
 }
 

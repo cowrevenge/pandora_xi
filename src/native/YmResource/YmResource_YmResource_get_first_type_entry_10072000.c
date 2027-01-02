@@ -24,7 +24,7 @@ void YmResource_YmResource_get_first_type_entry(uintptr_t *out_eax)
         }
         else
         {
-            iVar2 = (uintptr_t)(*((struct o_10071fd0_v2 *)iVar2)->f_2c);
+            iVar2 = ((struct o_10071fd0_v2 *)iVar2)->f_2c->f_0;
         }
     }
     *out_eax = iVar1;

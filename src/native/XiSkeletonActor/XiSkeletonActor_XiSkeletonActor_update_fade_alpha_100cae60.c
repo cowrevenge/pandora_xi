@@ -6,14 +6,14 @@
 #include "XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state_100cf180.h"
 #include "XiSkeletonActor_XiSkeletonActor_store_members_a_100cf1d0.h"
 
-void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struct o_1003b740_v9 *self, uint32_t in_esi, uintptr_t in_fswx, uint32_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struct o_10056ce0_3 *self, uintptr_t in_esi, uintptr_t in_fswx, uintptr_t machine_esi, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -159,7 +159,7 @@ void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struc
     {
         eax = self->f_70;
     E_100cae6c:;
-        edx = ((struct o_100cae60_v51 *)eax)->f_170;
+        edx = ((struct o_100a45a0_0 *)eax)->f_170;
     }
 E_100cae72:;
     if (((uint32_t)edx - 6u) > 0x38u)
@@ -340,7 +340,7 @@ E_100caf0f:;
     }
     eax = (uint32_t)eax - 1u;
 E_100caf12:;
-    (XI_AT(-12) XiSkeletonActor_XiSkeletonActor_forward(((struct o_1008c480_6 *)esi), (*out_eax), (*out_edx), (uintptr_t)((struct o_1008c480_6 *)esi)));
+    (XI_AT(-12) XiSkeletonActor_XiSkeletonActor_forward(((void *)esi), (*out_eax), (*out_edx), (uintptr_t)((void *)esi)));
     *out_esi = in_esi;
     return;
 L_100cae92:;
@@ -366,8 +366,8 @@ E_100caeae:;
 L_100caf1e:;
 E_100caf1e:;
     {
-        l_8.f_0 = (uintptr_t)((struct o_1008c480_6 *)esi);
-        (XI_AT(-12) XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state((struct o_100cf180_0 *)((struct o_1008c480_6 *)esi), eax, (*out_edx), &pnx_callee_eax, out_edx));
+        l_8.f_0 = (uintptr_t)((struct o_100cae60_v89 *)esi);
+        (XI_AT(-12) XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state((struct o_100cf180_0 *)((struct o_100cae60_v89 *)esi), eax, (*out_edx), &pnx_callee_eax, out_edx));
     }
 L_100caf26:;
 E_100caf26:;
@@ -379,4 +379,4 @@ E_100caf26:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_XiSkeletonActor_update_fade_alpha(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a5) XiSkeletonActor_XiSkeletonActor_update_fade_alpha(((a0) == 0x100cae6cu ? 1u : (a0) == 0x100cae72u ? 2u : (a0) == 0x100cae7fu ? 3u : (a0) == 0x100cae8eu ? 4u : (a0) == 0x100cae92u ? 5u : (a0) == 0x100cae99u ? 6u : (a0) == 0x100caea0u ? 7u : (a0) == 0x100caea7u ? 8u : (a0) == 0x100caeaeu ? 9u : (a0) == 0x100caeb3u ? 10u : (a0) == 0x100caecbu ? 11u : (a0) == 0x100caee0u ? 12u : (a0) == 0x100caf06u ? 13u : (a0) == 0x100caf0fu ? 14u : (a0) == 0x100caf12u ? 15u : (a0) == 0x100caf1eu ? 16u : (a0) == 0x100caf26u ? 17u : 0u), (struct o_1003b740_v9 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))
+#define XiSkeletonActor_XiSkeletonActor_update_fade_alpha(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a5) XiSkeletonActor_XiSkeletonActor_update_fade_alpha(((a0) == 0x100cae6cu ? 1u : (a0) == 0x100cae72u ? 2u : (a0) == 0x100cae7fu ? 3u : (a0) == 0x100cae8eu ? 4u : (a0) == 0x100cae92u ? 5u : (a0) == 0x100cae99u ? 6u : (a0) == 0x100caea0u ? 7u : (a0) == 0x100caea7u ? 8u : (a0) == 0x100caeaeu ? 9u : (a0) == 0x100caeb3u ? 10u : (a0) == 0x100caecbu ? 11u : (a0) == 0x100caee0u ? 12u : (a0) == 0x100caf06u ? 13u : (a0) == 0x100caf0fu ? 14u : (a0) == 0x100caf12u ? 15u : (a0) == 0x100caf1eu ? 16u : (a0) == 0x100caf26u ? 17u : 0u), (struct o_10056ce0_3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

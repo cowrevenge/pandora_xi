@@ -3,7 +3,7 @@
 #include "CMediaType_dtor_1026a140.h"
 #include "FreeMediaType_1026a710.h"
 
-uintptr_t CMediaType_dtor(struct o_10262a10_4 *param_1, uint32_t in_eax, uintptr_t *out_edx)
+uintptr_t CMediaType_dtor(struct o_10262a10_4 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t in0_edx = (*out_edx);
@@ -16,4 +16,4 @@ uintptr_t CMediaType_dtor(struct o_10262a10_4 *param_1, uint32_t in_eax, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_dtor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CMediaType_dtor((struct o_10262a10_4 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))))
+#define CMediaType_dtor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CMediaType_dtor((struct o_10262a10_4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

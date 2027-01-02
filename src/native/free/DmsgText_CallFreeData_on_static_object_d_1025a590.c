@@ -9,7 +9,7 @@ uintptr_t DmsgText_CallFreeData_on_static_object_d(uint32_t ecx, uintptr_t in_ea
     uintptr_t reg_edx = in_edx;
     {
         reg_edx = in_edx;
-        return (XI_AT(-64) fs_free_owned_pointer((struct o_1007a1c0_v542 *)(&g_10669454), in_eax, &reg_edx));
+        return (XI_AT(-64) fs_free_owned_pointer((struct o_10010d20_v859 *)(((struct o_10669454 *)&g_10668c78.a_0[0].p_7dc)), in_eax, &reg_edx));
     }
 }
 

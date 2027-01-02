@@ -7,9 +7,9 @@ uintptr_t StringPageDestroy(void *self, uintptr_t arg2, uintptr_t in_eax, struct
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     struct o_101530c0_4 *edx;
-    if (((int16_t)arg_0x4->f_a) >= 2)
+    if (((int16_t)arg_0x4->f_a_2) >= 2)
     {
         edx = arg_0x4;
         goto L_101530d4;
@@ -29,7 +29,7 @@ L_101530d4:;
     }
     eax = edx->f_24;
     *out_edx = (uintptr_t)edx;
-    return (uintptr_t)(&((struct o_n18274 *)&edx->a_38[(int32_t)eax])->a_0_1[(int32_t)(edx->a_38[(int32_t)((uint32_t)arg2)].f_0_4)]);
+    return (uintptr_t)(&((struct o_n22247 *)&edx->a_38[(int32_t)((uint32_t)eax)])->a_0_1[(int32_t)(edx->a_38[(int32_t)((uint32_t)arg2)].f_0_4)]);
 L_101530f5:;
     *out_edx = (uintptr_t)edx;
     return 0u;

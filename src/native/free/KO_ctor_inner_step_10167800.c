@@ -13,7 +13,7 @@ void KO_ctor_inner_step(struct o_10167800_0 *param_1, uintptr_t *out_eax, uintpt
     ecx = 0x1bu;
     while (ecx)
     {
-        ((struct o_10002780_0 *)edi)->f_0 = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (0u ? (-4) : 4u);
         ecx--;
     }
@@ -27,24 +27,24 @@ void KO_ctor_inner_step(struct o_10167800_0 *param_1, uintptr_t *out_eax, uintpt
     param_1->f_34150 = 0u;
     param_1->f_34158 = 0u;
     param_1->f_34154 = 0u;
-    param_1->f_3415c_1 = (uint8_t)0u;
-    param_1->f_3415d_1 = (uint8_t)0u;
-    param_1->f_3415e_1 = (uint8_t)0u;
-    param_1->f_3415f_1 = (uint8_t)0u;
+    param_1->f_3415c = (uint8_t)0u;
+    param_1->f_3415d = (uint8_t)0u;
+    param_1->f_3415e = (uint8_t)0u;
+    param_1->f_3415f = (uint8_t)0u;
     eax = (uintptr_t)(&g_10621994);
 L_10167871:;
-    ((struct o_100283c0_v9 *)eax)->f_0 = 0x80800808u;
-    if ((uintptr_t)((((struct o_100283c0_v9 *)eax) + (1))) < (uintptr_t)(&g_10621a14))
+    ((struct o_10167800_v21 *)eax)->f_0 = 0x80800808u;
+    if ((uintptr_t)((((struct o_10167800_v21 *)eax) + (1))) < (uintptr_t)(&g_10621a14))
     {
-        eax = (uintptr_t)((((struct o_100283c0_v9 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10167800_v21 *)eax) + (1)));
         goto L_10167871;
     }
     g_106219f4 = 0x80088008u;
     g_10621a04 = 0x80088008u;
-    param_1->f_34138_1 = (uint8_t)0u;
-    param_1->f_34139_1 = (uint8_t)0u;
-    param_1->f_3413a_1 = (uint8_t)0u;
-    param_1->f_3413b_1 = (uint8_t)0u;
+    param_1->f_34138 = (uint8_t)0u;
+    param_1->f_34139 = (uint8_t)0u;
+    param_1->f_3413a = (uint8_t)0u;
+    param_1->f_3413b = (uint8_t)0u;
     {
         *out_eax = (uintptr_t)param_1;
         return;

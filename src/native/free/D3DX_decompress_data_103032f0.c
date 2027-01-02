@@ -11,9 +11,9 @@ uintptr_t D3DX_decompress_data(uint32_t pnx_entry, uint32_t *arg2, uint32_t in_e
 #define l_2c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-44)))
 #define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(struct o_10001520_v178 **)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10001e70_v187 **)(uintptr_t)(xi_my + (-24)))
+#define l_18 (*(struct o_10001520_v178 **)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
@@ -25,9 +25,9 @@ uintptr_t D3DX_decompress_data(uint32_t pnx_entry, uint32_t *arg2, uint32_t in_e
     struct o_100013c0_t3 l_2c;
     uint32_t l_28;
     struct o_100013c0_t3 l_24;
-    struct o_10001e70_v187 *l_20;
+    struct o_10001520_v178 *l_20;
     struct o_100013c0_t3 l_1c;
-    struct o_10001e70_v187 *l_18;
+    struct o_10001520_v178 *l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
     struct o_100013c0_t3 l_c;
@@ -67,7 +67,7 @@ uintptr_t D3DX_decompress_data(uint32_t pnx_entry, uint32_t *arg2, uint32_t in_e
     uintptr_t t4;
     uintptr_t t5;
     uint32_t t6;
-    struct o_10001e70_v187 *t7;
+    struct o_10001520_v178 *t7;
     uint32_t t8;
     uintptr_t t9;
     uint32_t zf;
@@ -577,11 +577,11 @@ E_1030333d:;
         if (((struct o_103032f0_v175 *)edi)->f_30 != 0u)
         {
         E_10303365:;
-            t5 = ((struct o_100dc0a0_v6 *)edi)->f_c;
-            t6 = ((struct o_103032f0_v177 *)esi)->f_88 * (uint32_t)((struct o_100dc0a0_v6 *)edi)->f_c;
+            t5 = ((struct o_102efd54_1 *)edi)->f_c;
+            t6 = ((struct o_103032f0_v177 *)esi)->f_88 * (uint32_t)((struct o_102efd54_1 *)edi)->f_c;
             *out_eax = (uintptr_t)((struct o_100013c0_t3 *)loc_18);
             *out_edx = t6;
-            t7 = (struct o_10001e70_v187 *)((struct o_10001e70_v187 *)(XI_CALL_AT(-52, (uintptr_t)((struct o_103032f0_v177 *)esi)->f_4->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_103032f0_v177 *)esi)->f_4, (uintptr_t)0u, 5u, (uintptr_t)((struct o_103032f0_v177 *)esi), (uintptr_t)((struct o_100013c0_t3 *)loc_18)->f_0, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)0u)));
+            t7 = (struct o_10001520_v178 *)XI_CALL_AT(-52, (uintptr_t)((struct o_103032f0_v177 *)esi)->f_4->f_20, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_103032f0_v177 *)esi)->f_4, (uintptr_t)0u, 5u, (uintptr_t)((struct o_103032f0_v177 *)esi), (uintptr_t)((struct o_100013c0_t3 *)loc_18)->f_0, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)0u);
             t8 = (uint32_t)(*out_edx);
             if (((struct o_103032f0_v177 *)esi)->f_88 >= ebx)
             {
@@ -608,7 +608,7 @@ E_1030333d:;
                 edx = t8;
                 loc_20 = (uintptr_t)t7;
             E_1030338f:;
-                t9 = ((struct o_100dc0a0_v6 *)edi)->f_c;
+                t9 = ((struct o_102efd54_1 *)edi)->f_c;
                 arg_0x4 = t9;
             }
         E_103033ab:;

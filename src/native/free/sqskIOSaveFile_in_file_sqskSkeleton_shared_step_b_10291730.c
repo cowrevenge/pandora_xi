@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b_10291730.h"
 
-void sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(struct o_10291730_0 *param_1, struct o_1000d950_0 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
+void sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(struct o_1004e8d0_v9712 *param_1, struct o_1000d950_0 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = (uintptr_t)param_2;
@@ -13,4 +13,4 @@ void sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(struct o_10291730_0 *para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(a0, a1, a2, a3) sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b((struct o_10291730_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b(a0, a1, a2, a3) sqskIOSaveFile_in_file_sqskSkeleton_shared_step_b((struct o_1004e8d0_v9712 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

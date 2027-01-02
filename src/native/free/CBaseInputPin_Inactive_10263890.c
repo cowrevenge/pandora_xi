@@ -22,7 +22,7 @@ L_102638a5:;
     self->f_a1 = (uint8_t)0u;
     *out_eax = (uintptr_t)eax;
     *out_edx = 0u;
-    t2 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+    t2 = XI_CALL_AT(0, (uintptr_t)(*(uint32_t *)((unsigned char *)(*eax) + 24)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;

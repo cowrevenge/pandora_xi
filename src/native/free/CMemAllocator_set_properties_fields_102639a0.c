@@ -13,7 +13,7 @@ uintptr_t CMemAllocator_set_properties_fields(struct o_102639a0_0 *param_1, uint
     param_1->f_3c = 0;
     param_1->f_40 = 0u;
     param_1->f_44 = 0u;
-    param_1->f_0 = (struct o_1000be50_v51 *)c_103407a0;
+    param_1->f_0 = (struct o_1000d400_0 *)c_103407a0;
     return (uintptr_t)param_1;
 }
 

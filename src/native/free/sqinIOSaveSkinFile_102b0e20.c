@@ -2,6 +2,8 @@
 #define XI_TYPED
 #include "sqinIOSaveSkinFile_102b0e20.h"
 #include "fn_10311f70_10311f70.h"
+#include "mdlview_printf_to_output_10291220.h"
+#include "sqinIOSaveSkinBinary_102b0f30.h"
 #include "sqinIOWriteSkinObject_102b1250.h"
 
 /* not converted yet: sq_debug_printf */
@@ -16,18 +18,6 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-/* not converted yet: mdlview_printf_to_output */
-#ifdef XI_JUDGE32
-#include "mdlview_printf_to_output_10291220.h"
-#ifdef XI_STACK
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#else
-#define mdlview_printf_to_output(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16) ((uintptr_t)(uint32_t)(mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
-#endif
-#else
-extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define mdlview_printf_to_output(sp, ...) (mdlview_printf_to_output)(__VA_ARGS__)
-#endif
 /* not converted yet: sqSQOWriteHeader */
 #ifdef XI_JUDGE32
 #include "sqSQOWriteHeader_1029cd60.h"
@@ -40,35 +30,23 @@ extern uintptr_t mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintpt
 extern uintptr_t sqSQOWriteHeader(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sqSQOWriteHeader(sp, ...) (sqSQOWriteHeader)(__VA_ARGS__)
 #endif
-/* not converted yet: sqinIOSaveSkinBinary */
-#ifdef XI_JUDGE32
-#include "sqinIOSaveSkinBinary_102b0f30.h"
-#ifdef XI_STACK
-#define sqinIOSaveSkinBinary(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28) (sqinIOSaveSkinBinary)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28))
-#else
-#define sqinIOSaveSkinBinary(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28) (sqinIOSaveSkinBinary)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a20), (uint32_t)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28))
-#endif
-#else
-extern void sqinIOSaveSkinBinary(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define sqinIOSaveSkinBinary(sp, ...) (sqinIOSaveSkinBinary)(__VA_ARGS__)
-#endif
 uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, struct x_menu_conf1 *arg2, uintptr_t in_af, uintptr_t in_cf, uintptr_t in_df, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uint32_t machine_ebx, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_20 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_20 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_20;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
 #endif
@@ -128,9 +106,9 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             edx = (*out_edx);
             in_ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e38;
         case 2:
@@ -139,9 +117,9 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             edx = (*out_edx);
             in_ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e41;
         case 3:
@@ -150,9 +128,9 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             edx = (*out_edx);
             in_ebx = machine_ebx;
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e55;
         case 4:
@@ -160,11 +138,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e60;
         case 5:
@@ -172,11 +150,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e67;
         case 6:
@@ -184,11 +162,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e74;
         case 7:
@@ -196,11 +174,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e7b;
         case 8:
@@ -208,11 +186,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e8f;
         case 9:
@@ -220,11 +198,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0e9a;
         case 10:
@@ -232,11 +210,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ea0;
         case 11:
@@ -244,11 +222,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ea7;
         case 12:
@@ -256,11 +234,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0eaf;
         case 13:
@@ -268,11 +246,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0eba;
         case 14:
@@ -280,11 +258,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ebf;
         case 15:
@@ -292,11 +270,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ec8;
         case 16:
@@ -304,11 +282,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ecf;
         case 17:
@@ -316,11 +294,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ed4;
         case 18:
@@ -328,11 +306,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0edd;
         case 19:
@@ -340,11 +318,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ee4;
         case 20:
@@ -352,11 +330,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0ef8;
         case 21:
@@ -364,11 +342,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0f05;
         case 22:
@@ -376,11 +354,11 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            in_edi = l_c;
+            in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
             *out_ebx = l_4.f_0;
-            *out_edi = l_c;
+            *out_edi = l_c.f_0;
             *out_esi = l_8.f_0;
             goto E_102b0f0e;
         default:
@@ -388,7 +366,7 @@ uintptr_t sqinIOSaveSkinFile(uint32_t pnx_entry, void *self, uintptr_t arg1, str
     }
     g_109aebdc = arg2;
     *out_edx = in_edx;
-    t1 = mdlview_printf_to_output(-24, 0x0u, (uintptr_t)self, (uintptr_t)arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi);
+    t1 = (XI_AT(-24) mdlview_printf_to_output(0u, (uintptr_t)self, (uintptr_t)arg2, (uintptr_t)(&g_10361d24), in_af, in_cf, in_df, (struct x_menu_conf1 *)(*out_eax), (*out_edi), in_of, in_pf, in_sf, in_zf, (*out_edi), out_ecx, &pnx_callee_edi));
     t2 = ((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -432,10 +410,10 @@ E_102b0e60:;
 L_102b0e67:;
 E_102b0e67:;
     *out_edx = edx;
-    t9 = *((uintptr_t *)arg1);
+    t9 = ((struct o_10005a40_v6146 *)arg1)->f_0;
     {
         l_10.f_0 = (uint32_t)t9;
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         l_4.f_0 = in_ebx;
         t10 = sqSQOWriteHeader(-24, 0x0u, (uintptr_t)((void *)ecx), in_df, t9, reg_ebp, (*out_ebx), (*out_edi), (*out_edx), (*out_esi), (*out_esi), esi, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi, esi);
@@ -471,7 +449,7 @@ E_102b0e8f:;
     *out_edx = edx;
     {
         l_1c.f_0 = (uintptr_t)arg2;
-        t16 = sq_debug_printf(-36, (uintptr_t)(&g_103bf948), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf948));
+        t16 = sq_debug_printf(-36, (uintptr_t)(((struct o_103bf948 *)&g_103bf904.a_38[1])), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(((struct o_103bf948 *)&g_103bf904.a_38[1])));
     }
     t17 = (*out_ecx);
     t18 = (*out_edx);
@@ -482,7 +460,7 @@ E_102b0e9a:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
     {
-        l_20.f_0 = (uintptr_t)(&g_103bf948);
+        l_20.f_0 = (uintptr_t)(((struct o_103bf948 *)&g_103bf904.a_38[1]));
         l_1c.f_0 = (uintptr_t)arg2;
         t19 = (uint32_t)(XI_AT(-40) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     }
@@ -497,7 +475,7 @@ E_102b0ea0:;
     return eax;
 L_102b0ea7:;
 E_102b0ea7:;
-    if (*((uintptr_t *)arg1) != 0x150001u)
+    if (((struct o_10005a40_v6146 *)arg1)->f_0 != 0x150001u)
     {
         goto L_102b0ee4;
     }
@@ -512,7 +490,7 @@ E_102b0eba:;
     *out_eax = eax;
     *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-    t21 = (sqinIOSaveSkinBinary(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), in_af, in_cf, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, in_zf, reg_ebp, (uint32_t)(*out_ebx), (*out_edi), (*out_esi), 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    t21 = ((XI_AT(-24) sqinIOSaveSkinBinary(0u, ((void *)(*out_ecx)), (uint32_t)in_af, in_cf, in_df, (*out_eax), reg_ebp, (uint32_t)(*out_ebx), (*out_edi), (*out_edx), (*out_esi), in_of, in_pf, in_sf, (uint32_t)in_zf, (struct o_10001520_v178 *)reg_ebp, (uint32_t)(*out_ebx), (struct o_102b0f30_17 *)(*out_edi), (*out_esi), 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;
@@ -522,7 +500,7 @@ E_102b0ebf:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         t24 = (uint32_t)(XI_AT(-20) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     }
@@ -551,7 +529,7 @@ E_102b0ed4:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         t29 = (uint32_t)(XI_AT(-20) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     }
@@ -579,12 +557,12 @@ E_102b0ee4:;
 E_102b0ef8:;
     *out_ebx = arg1;
     *out_eax = eax;
-    *out_ecx = *((uintptr_t *)arg1);
+    *out_ecx = ((struct o_10005a40_v6146 *)arg1)->f_0;
     *out_edx = edx;
-    t33 = *((uintptr_t *)arg1);
+    t33 = ((struct o_10005a40_v6146 *)arg1)->f_0;
     {
         l_1c.f_0 = t33;
-        t34 = sq_debug_printf(-36, (uintptr_t)(&g_103bf930), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf930));
+        t34 = sq_debug_printf(-36, (uintptr_t)(((struct o_103bf930 *)&g_103bf904.p_2c)), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(((struct o_103bf930 *)&g_103bf904.p_2c)));
     }
     t35 = (*out_ecx);
     t36 = (*out_edx);
@@ -595,7 +573,7 @@ E_102b0f05:;
     *out_edi = (uintptr_t)arg2;
     *out_eax = eax;
     {
-        l_c = in_edi;
+        l_c.f_0 = in_edi;
         l_8.f_0 = in_esi;
         t37 = (uint32_t)(XI_AT(-20) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)esi, (*out_edi), edx, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx));
     }
@@ -611,9 +589,7 @@ E_102b0f0e:;
 }
 
 #undef sq_debug_printf
-#undef mdlview_printf_to_output
 #undef sqSQOWriteHeader
-#undef sqinIOSaveSkinBinary
 #undef l_10
 #undef l_14
 #undef l_1c

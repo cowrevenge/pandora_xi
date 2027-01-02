@@ -7,12 +7,12 @@ void sqgxPixelSize(float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_t
     double d1;
     double d2;
     double d3;
-    d1 = xi_fr(pnx_fcw, ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_2dc) * ((double)((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[8]));
-    ((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[8] = (float)((float)d1);
+    d1 = xi_fr(pnx_fcw, ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_2dc) * ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_74c_4));
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_74c_4 = (float)((float)d1);
     d2 = xi_fr(pnx_fcw, ((double)arg_0x4) / ((double)arg_0x8));
     ((struct o_1024d2e0_v104 *)g_1099d200)->f_2dc = (float)((float)d2);
-    d3 = xi_fr(pnx_fcw, ((double)((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[8]) / ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_2dc));
-    ((struct o_1024d2e0_v104 *)g_1099d200)->a_72c[8] = (float)((float)d3);
+    d3 = xi_fr(pnx_fcw, ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_74c_4) / ((double)((struct o_1024d2e0_v104 *)g_1099d200)->f_2dc));
+    ((struct o_1024d2e0_v104 *)g_1099d200)->f_74c_4 = (float)((float)d3);
     return;
 }
 

@@ -58,7 +58,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
     {
         case 1:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -72,7 +72,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5b7a;
         case 2:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -86,7 +86,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5bb2;
         case 3:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -100,7 +100,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5bb4;
         case 4:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             in_edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -141,7 +141,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5bd6;
         case 7:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -155,7 +155,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5bf5;
         case 8:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -169,7 +169,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c3d;
         case 9:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -184,7 +184,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c46;
         case 10:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -199,7 +199,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c71;
         case 11:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -214,7 +214,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c73;
         case 12:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -229,7 +229,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c84;
         case 13:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -244,7 +244,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c86;
         case 14:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -259,7 +259,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5c96;
         case 15:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -274,7 +274,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5ca5;
         case 16:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -289,7 +289,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5ca9;
         case 17:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -304,7 +304,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             goto E_102f5cc2;
         case 18:
             eax = (uint32_t)(*out_eax);
-            ecx = (uintptr_t)((struct o_100f6980_18 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_100cd040_v494 *)(*out_ecx));
             edx = (uint32_t)(*out_edx);
             ebx = machine_ebx;
             in_esi = (uintptr_t)machine_esi;
@@ -416,7 +416,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
                 edx = ebx;
             }
         E_102f5c86:;
-            ((struct o_10055780_v86 *)ecx)->f_48 = edx;
+            ((struct o_1002dc10_v2383 *)ecx)->f_48 = edx;
             if (((int32_t)(edi + ((struct o_102f5b66_v183 *)in_esi)->f_13c)) > 10)
             {
             E_102f5c96:;
@@ -480,7 +480,7 @@ uint32_t D3DX_per_scan_setup(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_ed
             edx = ebx;
         }
     E_102f5bb4:;
-        ((struct o_10055780_v86 *)ecx)->f_48 = edx;
+        ((struct o_1002dc10_v2383 *)ecx)->f_48 = edx;
         ((struct o_102f5b66_v228 *)in_esi)->f_140 = 0u;
         ((struct o_102f5b66_v228 *)in_esi)->f_13c = 1u;
     }

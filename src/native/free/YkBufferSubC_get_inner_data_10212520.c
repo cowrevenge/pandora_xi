@@ -4,8 +4,8 @@
 
 void YkBufferSubC_get_inner_data(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    struct o_1000be50_v51 *iVar1;
-    iVar1 = (struct o_1000be50_v51 *)((struct o_1000be50_v51 *)(XI_CALL((uintptr_t)((struct o_1000be50_v51 *)(*out_eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u)));
+    struct o_1000d400_0 *iVar1;
+    iVar1 = (struct o_1000d400_0 *)XI_CALL((uintptr_t)((struct o_1000d400_0 *)(*out_eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     if (iVar1 == 0)
     {
         *out_eax = 0;

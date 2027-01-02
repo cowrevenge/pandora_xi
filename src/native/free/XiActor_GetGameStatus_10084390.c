@@ -6,10 +6,10 @@ void XiActor_GetGameStatus(struct o_10084390_0 *param_1, uintptr_t *out_eax)
 {
     if (param_1->f_70 == 0)
     {
-        *out_eax = g_1047d60c;
+        *out_eax = *(uint32_t *)&(*((float *)&g_1047d600.a_4[2]));
         return;
     }
-    *out_eax = param_1->f_70->f_170;
+    *out_eax = *(uint32_t *)&param_1->f_70->f_170;
     return;
 }
 

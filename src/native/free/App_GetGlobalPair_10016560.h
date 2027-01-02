@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t App_GetGlobalPair(struct o_100013c0_t3 *dst1, struct o_100013c0_t3 *dst2);
+uint32_t App_GetGlobalPair(struct o_10004ed0_0 *dst1, struct o_100013c0_t3 *dst2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define App_GetGlobalPair(a0, a1) App_GetGlobalPair((struct o_100013c0_t3 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))
+#define App_GetGlobalPair(a0, a1) App_GetGlobalPair((struct o_10004ed0_0 *)(uintptr_t)(a0), (struct o_100013c0_t3 *)(uintptr_t)(a1))
 #endif

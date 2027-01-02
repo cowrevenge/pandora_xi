@@ -5,23 +5,23 @@
 void CD3DXDwStack_Pop(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uint32_t uVar1;
-    uint32_t iVar2;
+    uintptr_t iVar2;
     if (((struct o_102f52a1_0 *)param_1)->f_4 == 0)
     {
         if (param_2 != 0)
         {
-            ((struct o_10002780_0 *)param_2)->f_0 = 0;
+            *((uintptr_t *)param_2) = 0;
         }
         uVar1 = 0x80004005;
         ((struct o_102f52a1_0 *)param_1)->f_c = -0x7fffbffb;
     }
     else
     {
-        iVar2 = ((struct o_102f52a1_0 *)param_1)->f_4 + (-1);
+        iVar2 = (uint32_t)((struct o_102f52a1_0 *)param_1)->f_4 + (-1);
         ((struct o_102f52a1_0 *)param_1)->f_4 = iVar2;
         if (param_2 != 0)
         {
-            ((struct o_10002780_0 *)param_2)->f_0 = ((struct o_102f52a1_0 *)param_1)->f_0[(int32_t)iVar2];
+            *((uintptr_t *)param_2) = ((struct o_102f52a1_0 *)param_1)->f_0[(int32_t)((uint32_t)iVar2)];
         }
         uVar1 = 0;
     }

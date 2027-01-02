@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiAtelBuff_CheckReadMotion_shared_step(struct o_10095680_0 *self, uintptr_t arg1);
+uintptr_t XiAtelBuff_CheckReadMotion_shared_step(struct o_10084350_v0 *self, uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiAtelBuff_CheckReadMotion_shared_step(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_CheckReadMotion_shared_step((struct o_10095680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define XiAtelBuff_CheckReadMotion_shared_step(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_CheckReadMotion_shared_step((struct o_10084350_v0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
 #endif

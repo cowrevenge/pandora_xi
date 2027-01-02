@@ -11,7 +11,7 @@ uint32_t CD3DXLockSurface_dtor(struct o_102e1021_0 *self, uintptr_t in_eax, uint
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t result;
-    result = (XI_AT(-4) CD3DXLockSurface_Unlock(0u, (struct o_102e0f9c_1 *)self, (struct o_n18885 **)in_eax, in_ebx, in_edi, in_esi, in_ebx, (struct o_102e0f9c_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    result = (XI_AT(-4) CD3DXLockSurface_Unlock(0u, (struct o_102e0f9c_1 *)self, (struct o_102d320f_v732 **)in_eax, in_ebx, in_edi, in_esi, in_ebx, (struct o_102e0f9c_1 *)in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     *out_edx = (*out_edx);
     return result;
     return 0u;

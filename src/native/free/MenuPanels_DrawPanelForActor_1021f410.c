@@ -9,9 +9,9 @@ void MenuPanels_DrawPanelForActor(uintptr_t param_1, uintptr_t in_ebp, uintptr_t
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -86,7 +86,7 @@ void MenuPanels_DrawPanelForActor(uintptr_t param_1, uintptr_t in_ebp, uintptr_t
                 {
                     l_c.f_0 = (uintptr_t)esi;
                     pnx_callee_eax = (*out_eax);
-                    t5 = ((XI_AT(-16) MenuPanels_DrawEntryRows(0u, (struct o_1021f950_1 *)param_1, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, reg_ebp, (*out_edi), (struct o_1021f950_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
+                    t5 = ((XI_AT(-16) MenuPanels_DrawEntryRows(0u, (struct o_1021f950_1 *)param_1, reg_ebp, reg_ebx, (*out_edi), (*out_edx), reg_esi, reg_ebp, (uintptr_t *)(*out_edi), (struct o_1021f950_1 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), pnx_callee_eax);
                 }
                 t6 = (*out_edx);
                 eax = t5;

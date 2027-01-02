@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d_102936e0.h"
 
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uint32_t iVar2;
     uint32_t uVar3;
     _Bool bVar4;
-    uVar1 = (param_2 + (-1)) * param_1;
+    uVar1 = ((uint32_t)param_2 + (-1)) * (uint32_t)param_1;
     uVar3 = uVar1 & 0x80000007;
     bVar4 = uVar3 == 0;
     if (((int)uVar3) < 0)
@@ -32,4 +32,4 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d(uint32_t par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d(a0, a1, a2) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d((a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d(a0, a1, a2) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

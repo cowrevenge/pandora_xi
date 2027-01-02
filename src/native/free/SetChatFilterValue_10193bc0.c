@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SetChatFilterValue_10193bc0.h"
 
-uintptr_t SetChatFilterValue(uint32_t pnx_entry, struct o_1007ec90_6 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, struct o_1007ec90_6 *machine_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t SetChatFilterValue(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -28,7 +28,7 @@ uintptr_t SetChatFilterValue(uint32_t pnx_entry, struct o_1007ec90_6 *self, uint
         case 1:
             ecx = (*out_ecx);
             edx = (*out_edx);
-            esi = (uintptr_t)machine_esi;
+            esi = machine_esi;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -39,7 +39,7 @@ uintptr_t SetChatFilterValue(uint32_t pnx_entry, struct o_1007ec90_6 *self, uint
         case 2:
             ecx = (*out_ecx);
             edx = (*out_edx);
-            esi = (uintptr_t)machine_esi;
+            esi = machine_esi;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -55,18 +55,18 @@ uintptr_t SetChatFilterValue(uint32_t pnx_entry, struct o_1007ec90_6 *self, uint
     esi = (uintptr_t)self;
 L_10193bcd:;
 E_10193bcd:;
-    t1 = ((struct o_10193bc0_v7 *)esi)->f_c;
+    t1 = ((struct o_1010c990_v323 *)esi)->f_c;
     reg_eax = t1;
     *out_edx = edx;
-    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_10193bc0_v7 *)esi)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)t1);
+    t2 = XI_CALL_AT(-12, (uintptr_t)((struct o_1010c990_v323 *)esi)->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)t1);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;
-    if (((struct o_10193bc0_v7 *)esi)->f_4 != 0)
+    if (((struct o_1010c990_v323 *)esi)->f_4 != 0u)
     {
-        esi = (uintptr_t)((struct o_10193bc0_v7 *)esi)->f_4;
+        esi = ((struct o_1010c990_v323 *)esi)->f_4;
         goto L_10193bcd;
     }
 E_10193be0:;
@@ -81,4 +81,4 @@ E_10193be0:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SetChatFilterValue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) SetChatFilterValue(((a0) == 0x10193bcdu ? 1u : (a0) == 0x10193be0u ? 2u : 0u), (struct o_1007ec90_6 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1007ec90_6 *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))
+#define SetChatFilterValue(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) ((uint32_t)(uintptr_t)(XI_SP(a9) SetChatFilterValue(((a0) == 0x10193bcdu ? 1u : (a0) == 0x10193be0u ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))))

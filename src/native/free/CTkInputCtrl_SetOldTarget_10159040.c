@@ -1,45 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159040 */
+#define XI_TYPED
 #include "CTkInputCtrl_SetOldTarget_10159040.h"
 #include "CKaTarget_ClearTarget_10159740.h"
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CTkInputCtrl_FreeNotice_10157660.h"
 #include "CTkInputCtrl_SetTarget_P10CTkXiActorc_10157b40.h"
 
-uint32_t CTkInputCtrl_SetOldTarget(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CTkInputCtrl_SetOldTarget(struct o_10159040_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_ecx = (uint32_t)(uintptr_t)(self);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t edx;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t loc_8;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-
-    if (xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x52u)) != 1u)
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    if (self->f_52 != 1u)
     {
         eax = in_eax;
     }
     else
     {
         *out_edx = in_edx;
-        t1 = CKaTarget_GetTargetActor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x28u), (*out_edx), out_edx);
+        t1 = CKaTarget_GetTargetActor((struct o_1013fe70_v145 *)(&self->p_28), (*out_edx), out_edx);
         t2 = (*out_edx);
-        if (t1 == 0u)
+        if (t1 == 0)
         {
             eax = t1;
             edx = t2;
@@ -48,32 +48,35 @@ uint32_t CTkInputCtrl_SetOldTarget(unsigned char *self, uint32_t in_eax, uint32_
         {
             eax = t1;
             edx = t2;
-            t3 = CTkInputCtrl_SetTarget_P10CTkXiActorc(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), eax, 0u, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, (pnx_sp0_src - 0x18u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            t3 = (uint32_t)(XI_AT(-24) CTkInputCtrl_SetTarget_P10CTkXiActorc((struct o_10157b40_0 *)self, eax, 0u, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             t4 = (*out_edx);
             *out_edx = t4;
-            t5 = CKaTarget_ClearTarget(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x28u));
+            t5 = CKaTarget_ClearTarget((struct o_10159740_0 *)(&self->p_28));
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
         }
-        if ((xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu)) & 0xcu) == 0u)
+        if ((self->f_5c_1 & 0xcu) == 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu));
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_5c_1;
             loc_8 = 0u;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu));
+            eax = ((uint32_t)eax & 0xffffff00u) | self->f_5c_1;
             loc_8 = 1u;
         }
-        CTkInputCtrl_FreeNotice(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self)), loc_8, (*out_edx), (pnx_sp0_src - 0xcu), &reg_ecx, out_edx);
-        t7 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu));
-        xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x52u), (uint8_t)(0u));
-        t8 = (t7 & 0xffffff00u) | (t7 & 0xf3u);
-        xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x5cu), (uint32_t)(t8));
+        (XI_AT(-12) CTkInputCtrl_FreeNotice((struct o_10157660_0 *)self, loc_8, (*out_edx), &reg_ecx, out_edx));
+        t7 = self->f_5c_4;
+        self->f_52 = (uint8_t)0u;
+        t8 = ((uint32_t)t7 & 0xffffff00u) | ((uint32_t)t7 & 0xf3u);
+        self->f_5c_4 = t8;
         eax = t8;
     }
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x60u), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x64u), (uint32_t)(0u));
+    self->f_60 = 0xffffffffu;
+    self->f_64 = 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInputCtrl_SetOldTarget(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkInputCtrl_SetOldTarget((struct o_10159040_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

@@ -6,7 +6,7 @@ uint32_t NameGenReadDone(uint32_t value, uint32_t edx, uintptr_t *out_edx)
 {
     if (((int32_t)value) > 0)
     {
-        g_10668fe0 = 1u;
+        *((uint32_t *)&g_10668c78.a_0[0].p_368) = 1u;
     }
     *out_edx = (uint32_t)(*out_edx);
     return value;

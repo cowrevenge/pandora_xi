@@ -12,7 +12,7 @@ void CYyModelDtStreamed_ScalarDeletingDtor_inner_step(struct o_100250c0_0 *self,
     uintptr_t t2;
     uintptr_t t3;
     t1 = self->f_40;
-    self->f_0 = (uintptr_t)c_1032a430;
+    self->f_0 = (struct o_1000d080_v0 *)c_1032a430;
     *out_eax = t1;
     *out_edx = in_edx;
     t2 = YmFreeMem_prefixed(((void *)(*out_ecx)), t1, t1);

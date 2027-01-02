@@ -22,7 +22,7 @@ uint32_t KaBuffData_do_c_str(struct o_10258820_0 *self, uint32_t eax, uintptr_t 
     reg_edx = edx;
     {
         pnx_callee_eax = (uint32_t)(*out_eax);
-        t1 = (XiString_c_str((struct o_1018d470_0 *)(&self->a_4[0]), &pnx_callee_eax), pnx_callee_eax);
+        t1 = (XiString_c_str((struct o_1018d470_0 *)(&self->a_0[1]), &pnx_callee_eax), pnx_callee_eax);
     }
     t2 = reg_edx;
     v_eax = t1;

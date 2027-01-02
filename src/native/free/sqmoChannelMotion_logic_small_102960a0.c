@@ -1,15 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102960a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102960a0 */
+#define XI_TYPED
 #include "sqmoChannelMotion_logic_small_102960a0.h"
 #include "SqgxVertexShaderRelease_forward_indirect_10284fb0.h"
 
-uint32_t sqmoChannelMotion_logic_small(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uintptr_t sqmoChannelMotion_logic_small(uint32_t in_edx, uintptr_t arg_0x4)
 {
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4 + 0x28u));
-    t2 = arg_0x4;
-    arg_0x4 = t1;
-    return SqgxVertexShaderRelease_forward_indirect(XI_CAST(unsigned char *, t1), in_edx, (pnx_sp0_src - 0x0u), arg_0x4);
+    XI_ENTER
+    struct o_102960a0_v2 *t1;
+    uintptr_t t2;
+    t1 = ((struct o_102960a0_2 *)arg_0x4)->f_28;
+    t2 = (uintptr_t)((struct o_102960a0_2 *)arg_0x4);
+    arg_0x4 = (uintptr_t)t1;
+    return (uintptr_t)(XI_AT(0) SqgxVertexShaderRelease_forward_indirect((void *)t1, in_edx, (uintptr_t)((struct o_102960a0_v2 *)arg_0x4)));
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoChannelMotion_logic_small(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) sqmoChannelMotion_logic_small((a0), (uintptr_t)(uintptr_t)(a2))))

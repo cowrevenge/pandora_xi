@@ -22,10 +22,10 @@ uintptr_t menu_levmeri2_OnCreate(struct o_1014a2a0_0 *self, uintptr_t in_edx, ui
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
-    uintptr_t t10;
+    uint32_t t10;
     uintptr_t t11;
     uintptr_t t12;
-    uintptr_t t13;
+    uint32_t t13;
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
@@ -78,12 +78,12 @@ uintptr_t menu_levmeri2_OnCreate(struct o_1014a2a0_0 *self, uintptr_t in_edx, ui
         t7 = (*out_edx);
         t8 = g_10578428;
         t9 = ((XI_AT(-12) menu_levmeri2_OnCreate_step_Init((struct o_101611a0_0 *)t8, reg_ebp, reg_ebx, reg_edi, t7, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
-        t10 = (*out_ecx);
+        t10 = (uint32_t)(*out_ecx);
         t11 = (*out_edx);
         *out_ecx = t10;
         *out_edx = t11;
         t12 = player_in_mog_house_or_nomad(0u, (*out_edx), out_edx);
-        t13 = (*out_ecx);
+        t13 = (uint32_t)(*out_ecx);
         t14 = (*out_edx);
         if (((uint8_t)t12) == 0u)
         {

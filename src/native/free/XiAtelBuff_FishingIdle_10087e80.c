@@ -21,7 +21,7 @@ uintptr_t XiAtelBuff_FishingIdle(struct o_10087e80_0 *self, uintptr_t in_eax, ui
     uintptr_t reg_eax = in_eax;
     uint32_t reg_ebp = 0u;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
+    uintptr_t reg_edi = 0u;
     uint32_t reg_esi = 0u;
     double d4;
     uintptr_t eax;
@@ -37,7 +37,7 @@ uintptr_t XiAtelBuff_FishingIdle(struct o_10087e80_0 *self, uintptr_t in_eax, ui
     {
         goto L_10087ef0;
     }
-    if (self->f_14e != 0u)
+    if (self->f_14e_2 != 0u)
     {
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
@@ -49,8 +49,8 @@ uintptr_t XiAtelBuff_FishingIdle(struct o_10087e80_0 *self, uintptr_t in_eax, ui
         xi_fpush(pnx_st, pnx_top, d4);
         t5 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
         t6 = (*out_edx);
-        self->f_150 = (uint16_t)((uint16_t)(self->f_150 - ((uint16_t)t5)));
-        if (((int16_t)self->f_150) < 0)
+        self->f_150_2 = (uint16_t)((uint16_t)(self->f_150_2 - ((uint16_t)t5)));
+        if (((int16_t)self->f_150_2) < 0)
         {
             edx = t6;
             if ((((uint32_t)self->f_120 >> 8u) & 2u) != 0u)
@@ -62,8 +62,8 @@ uintptr_t XiAtelBuff_FishingIdle(struct o_10087e80_0 *self, uintptr_t in_eax, ui
                     eax = t7;
                     edx = t8;
                     ((XI_AT(-8) XiSkeletonActor_fn_100ce0e0((uintptr_t)self->f_a0, reg_ebp, reg_ebx, reg_edi, (*out_edx), reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi)), pnx_callee_eax);
-                    self->f_14e = (uint16_t)((uint16_t)(self->f_14e - 1u));
-                    self->f_150 = (uint16_t)0x8eu;
+                    self->f_14e_2 = (uint16_t)((uint16_t)(self->f_14e_2 - 1u));
+                    self->f_150_2 = (uint16_t)0x8eu;
                 }
             }
         }
@@ -74,7 +74,7 @@ L_10087ef0:;
         pnx_callee_eax = in_eax;
         *out_edx = in_edx;
         pnx_callee_esi = reg_esi;
-        reg_eax = ((XI_AT(0) XiAtelBuff_StopMouth((struct o_10087e40_0 *)self, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
+        reg_eax = (XiAtelBuff_StopMouth((struct o_10087e40_0 *)self, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     }
     return reg_eax;
 }

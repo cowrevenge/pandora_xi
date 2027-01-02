@@ -1,21 +1,10 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009dee0 */
 #define XI_TYPED
 #include "recv_0x038_schedulor_1009dee0.h"
+#include "CMoSchedularTask_Interpret_shared_step_100adee0.h"
 #include "config_get_value_10193850.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-/* not converted yet: CMoSchedularTask_Interpret_shared_step */
-#ifdef XI_JUDGE32
-#include "CMoSchedularTask_Interpret_shared_step_100adee0.h"
-#ifdef XI_STACK
-#define CMoSchedularTask_Interpret_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (CMoSchedularTask_Interpret_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#else
-#define CMoSchedularTask_Interpret_shared_step(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (CMoSchedularTask_Interpret_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
-#endif
-#else
-extern void CMoSchedularTask_Interpret_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CMoSchedularTask_Interpret_shared_step(sp, ...) (CMoSchedularTask_Interpret_shared_step)(__VA_ARGS__)
-#endif
 uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, uintptr_t in_eax, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -24,13 +13,13 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-12)))
 #else
     struct o_100013c0_t3 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
     struct o_100013c0_t3 l_10;
-    uintptr_t l_c;
+    struct o_10005a40_v6146 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -47,7 +36,7 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
     uintptr_t t13;
     uintptr_t t14;
     uintptr_t t15;
-    uintptr_t t16;
+    uint32_t t16;
     uintptr_t t17;
     uint32_t t18;
     struct o_1008b060_v22 *t19;
@@ -73,9 +62,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009defe;
@@ -89,9 +78,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df06;
@@ -105,9 +94,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df19;
@@ -121,9 +110,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df21;
@@ -137,9 +126,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df2c;
@@ -153,9 +142,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df36;
@@ -169,9 +158,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df41;
@@ -185,9 +174,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df4b;
@@ -201,9 +190,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df66;
@@ -217,9 +206,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df70;
@@ -233,9 +222,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df75;
@@ -249,9 +238,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df7f;
@@ -265,9 +254,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df8f;
@@ -281,9 +270,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009df99;
@@ -297,9 +286,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfa9;
@@ -313,9 +302,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfb3;
@@ -329,9 +318,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfc6;
@@ -345,9 +334,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfd0;
@@ -361,9 +350,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfda;
@@ -377,9 +366,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfdf;
@@ -393,9 +382,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dfe9;
@@ -409,9 +398,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dff3;
@@ -425,9 +414,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009dffd;
@@ -441,9 +430,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e007;
@@ -457,9 +446,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e015;
@@ -473,9 +462,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e01f;
@@ -489,9 +478,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e02d;
@@ -505,9 +494,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e037;
@@ -521,9 +510,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e04d;
@@ -537,9 +526,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e066;
@@ -553,9 +542,9 @@ uintptr_t recv_0x038_schedulor(uint32_t pnx_entry, struct o_1009dee0_1 *arg3, ui
             in_edi = l_18.f_0;
             in_esi = l_14.f_0;
             in_ebp = l_10.f_0;
-            in_ebx = l_c;
+            in_ebx = l_c.f_0;
             *out_ebp = l_10.f_0;
-            *out_ebx = l_c;
+            *out_ebx = l_c.f_0;
             *out_edi = l_18.f_0;
             *out_esi = l_14.f_0;
             goto E_1009e06e;
@@ -675,7 +664,7 @@ E_1009df75:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009df7f:;
 E_1009df7f:;
-    t11 = ((struct o_10087480_v148 *)ecx)->f_120;
+    t11 = ((struct o_10084a80_v2 *)ecx)->f_120;
     if ((t11 >> 9u) & 1u)
     {
         edi = t11;
@@ -691,7 +680,7 @@ E_1009df8f:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009df99:;
 E_1009df99:;
-    t12 = ((struct o_10087480_v148 *)eax)->f_120;
+    t12 = ((struct o_10084a80_v2 *)eax)->f_120;
     if ((t12 >> 9u) & 1u)
     {
         esi = t12;
@@ -792,12 +781,12 @@ L_1009e037:;
 E_1009e037:;
     if (arg3->f_c != 0x31766f68u)
     {
-        esi = ((struct o_1005e540_0 *)ecx)->f_a0;
-        edi = ((struct o_1005e540_0 *)eax)->f_a0;
+        esi = ((struct o_1004e8d0_v14810 *)ecx)->f_a0;
+        edi = ((struct o_1004e8d0_v14810 *)eax)->f_a0;
         goto L_1009e06e;
     }
-    esi = ((struct o_1005e540_0 *)ecx)->f_a0;
-    edi = ((struct o_1005e540_0 *)eax)->f_a0;
+    esi = ((struct o_1004e8d0_v14810 *)ecx)->f_a0;
+    edi = ((struct o_1004e8d0_v14810 *)eax)->f_a0;
     eax = arg3->f_c;
 E_1009e04d:;
     *out_ecx = ecx;
@@ -813,7 +802,7 @@ E_1009e04d:;
         l_1c.f_0 = 0x92u;
         l_18.f_0 = in_edi;
         pnx_callee_eax = t13;
-        t16 = (CMoSchedularTask_Interpret_shared_step(-44, esi, (uintptr_t)((struct o_1009dee0_v343 *)edi), t13, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        t16 = ((XI_AT(-44) CMoSchedularTask_Interpret_shared_step(esi, ((struct o_10057fb0_v26951 *)edi), t13, (*out_ebp), (*out_ebx), (*out_edi), (*out_esi), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), (uint32_t)pnx_callee_eax);
     }
     t17 = (*out_edx);
     if (((uint8_t)t16) != 0u)
@@ -846,7 +835,6 @@ E_1009e06e:;
     return ((uint32_t)t20 & 0xffffff00u) | 1u;
 }
 
-#undef CMoSchedularTask_Interpret_shared_step
 #undef l_10
 #undef l_14
 #undef l_18

@@ -9,8 +9,8 @@ void Gfx_SetAspectIndex(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx
     uint32_t pnx_callee_top = 0u;
     void *in0_ecx = ((void *)(*out_ecx));
     void *self = in0_ecx;
-    uint32_t in0_edx = (uint32_t)(*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uint32_t t1;
     t1 = param_1;
     g_10456be8 = t1;

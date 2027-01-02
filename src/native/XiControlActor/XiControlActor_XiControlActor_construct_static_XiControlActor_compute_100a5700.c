@@ -7,7 +7,7 @@ uintptr_t XiControlActor_XiControlActor_construct_static_XiControlActor_compute(
 {
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
-    return XiControlActor_XiControlActor_compute((struct o_100a5730_0 *)(&g_10487f1c));
+    return XiControlActor_XiControlActor_compute((struct o_10019660_0 *)(&g_10487f1c));
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

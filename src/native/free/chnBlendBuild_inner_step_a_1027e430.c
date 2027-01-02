@@ -8,7 +8,7 @@ uint32_t chnBlendBuild_inner_step_a(struct o_1027e430_0 *arg1)
     uint32_t eax;
     uintptr_t ecx;
     eax = 0u;
-    ecx = (uintptr_t)(&arg1->p_14);
+    ecx = (uintptr_t)(&arg1->a_14[0]);
 L_1027e439:;
     if ((*((uint32_t *)ecx)) == 0u)
     {

@@ -22,12 +22,12 @@ uintptr_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in
         goto L_10205419;
     }
     eax = t1;
-    if (((struct o_100213e0_2 *)eax)->f_4 == 0)
+    if (((struct o_10005a40_v7208 *)eax)->f_4 == 0)
     {
-        eax = ((struct o_100213e0_2 *)eax)->f_4;
+        eax = ((struct o_10005a40_v7208 *)eax)->f_4;
         goto L_10205419;
     }
-    eax = ((struct o_100213e0_2 *)eax)->f_4;
+    eax = ((struct o_10005a40_v7208 *)eax)->f_4;
     if (((uint32_t)eax & 0xff000000u) == 0x1000000u)
     {
         eax = (uint32_t)eax & 0xff000000u;

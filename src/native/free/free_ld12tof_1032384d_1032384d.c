@@ -13,7 +13,7 @@ void free_ld12tof_1032384d(uintptr_t arg1, uintptr_t arg2)
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    (XI_AT(-16) free_ld12cvt_103236cb((struct o_1000da80_t3 *)arg2, (struct o_103236cb_1 *)(&g_103d3790), (uintptr_t)(&g_103d3790), 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    (XI_AT(-16) free_ld12cvt_103236cb((struct o_100033c0_v18 *)arg2, (struct o_103236cb_1 *)(&g_103d3790), (uintptr_t)(&g_103d3790), 0u, 0u, 0u, 0u, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return;
 }
 

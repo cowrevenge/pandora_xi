@@ -6,6 +6,7 @@
 uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -22,7 +23,10 @@ uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint3
     {
         *out_eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
         *out_edx = in_edx;
-        t1 = (FsKeyboard_just((uint8_t *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 0x4eu, out_eax), (uint32_t)(*out_eax));
+        {
+            pnx_callee_eax = (uint32_t)(*out_eax);
+            t1 = (FsKeyboard_just((struct o_10123f40_0 *)(((struct o_104e1c40 *)&g_104e1958.a_0[0].p_2e8)), 0x4eu, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        }
         t2 = (uint32_t)(*out_edx);
         if (((uint8_t)t1) == 0u)
         {
@@ -35,7 +39,7 @@ uintptr_t CIwNameMenu_OnDrawCalc(struct o_101a62e0_0 *self, uint32_t arg1, uint3
             *out_eax = (uintptr_t)self->f_0;
             *out_edx = edx;
             t3 = self->f_0;
-            t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)0xcu, (uintptr_t)0u);
+            t4 = XI_CALL_AT(-4, (uintptr_t)(*(uint32_t *)((unsigned char *)t3 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)0xcu, (uintptr_t)0u);
             t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;

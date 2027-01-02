@@ -21,7 +21,7 @@ void Mdl_FindNthFlag40(uintptr_t arg1, struct o_10004ed0_0 *arg2)
     eax = 0u;
     esi = 0u;
 L_1026fede:;
-    if ((((struct o_1026fe80_v0 *)ecx)->f_0 & 0x40u) == 0u)
+    if ((((struct o_1026fe80_v0 *)ecx)->f_0_1 & 0x40u) == 0u)
     {
         goto L_1026fee8;
     }

@@ -2,57 +2,35 @@
 #define XI_TYPED
 #include "YkMyroom_SetCamera_101d4080.h"
 #include "Camera_SetPosition_1001e760.h"
+#include "Camera_SetTargetIfMoved_1001e780.h"
 #include "YkMyroom_fn_101d6030_101d6030.h"
+#include "YmCameraManager_CloseUp_1001ecb0.h"
 #include "YmCameraManager_YmCameraManager_get_target_distance_1001ee30.h"
 
-/* not converted yet: Camera_SetTargetIfMoved */
-#ifdef XI_JUDGE32
-#include "Camera_SetTargetIfMoved_1001e780.h"
-#ifdef XI_STACK
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define Camera_SetTargetIfMoved(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t Camera_SetTargetIfMoved(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define Camera_SetTargetIfMoved(sp, ...) (Camera_SetTargetIfMoved)(__VA_ARGS__)
-#endif
-/* not converted yet: YmCameraManager_CloseUp */
-#ifdef XI_JUDGE32
-#include "YmCameraManager_CloseUp_1001ecb0.h"
-#ifdef XI_STACK
-#define YmCameraManager_CloseUp(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(YmCameraManager_CloseUp)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-#define YmCameraManager_CloseUp(sp, a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(YmCameraManager_CloseUp)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#endif
-#else
-extern uintptr_t YmCameraManager_CloseUp(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
-#define YmCameraManager_CloseUp(sp, ...) (YmCameraManager_CloseUp)(__VA_ARGS__)
-#endif
-uintptr_t YkMyroom_SetCamera(struct o_10022380_0 *self, uintptr_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t YkMyroom_SetCamera(struct o_101d4080_0 *self, uintptr_t arg1, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_3c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-60)))
-#define l_38 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-56)))
-#define l_34 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-52)))
-#define l_30 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-40)))
-#define l_20 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10014390_v713 *)(uintptr_t)(xi_my + (-24)))
+#define l_3c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-40)))
+#define l_20 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6653 *)(uintptr_t)(xi_my + (-24)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_10010020_4 l_3c;
-    struct o_100013c0_t3 l_38;
-    struct o_100013c0_t3 l_34;
-    struct o_10014390_v713 l_30;
-    struct o_10014390_v713 l_2c;
-    struct o_10014390_v713 l_28;
-    struct o_10014390_v713 l_20;
-    struct o_10014390_v713 l_1c;
-    struct o_10014390_v713 l_18;
+    struct o_10005a40_v6732 l_3c;
+    struct o_10005a40_v6732 l_38;
+    struct o_10005a40_v6732 l_34;
+    struct o_10005a40_v6653 l_30;
+    struct o_10005a40_v6653 l_2c;
+    struct o_10005a40_v6653 l_28;
+    struct o_10005a40_v6653 l_20;
+    struct o_10005a40_v6653 l_1c;
+    struct o_10005a40_v6653 l_18;
     struct o_100013c0_t3 l_8;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -108,7 +86,7 @@ uintptr_t YkMyroom_SetCamera(struct o_10022380_0 *self, uintptr_t arg1, uint32_t
     uintptr_t t39;
     uintptr_t t4;
     uintptr_t t40;
-    struct o_10063b80_v85 *t42;
+    struct o_1004e8d0_v14007 *t42;
     uintptr_t t43;
     uintptr_t t44;
     uintptr_t t45;
@@ -118,28 +96,28 @@ uintptr_t YkMyroom_SetCamera(struct o_10022380_0 *self, uintptr_t arg1, uint32_t
     l_38.f_0 = in_edi;
     if (arg1 == 0)
     {
-        esi = (uintptr_t)((struct o_10014cf0_v5 *)g_104568fc)->f_50;
+        esi = (uintptr_t)((struct o_10001520_v99 *)g_104568fc)->f_50;
         goto L_101d40bf;
     }
-    esi = (uintptr_t)((struct o_10014cf0_v5 *)g_104568fc)->f_50;
-    t1 = *(uint32_t *)&((struct o_10023290_11 *)arg1)->f_34;
+    esi = (uintptr_t)((struct o_10001520_v99 *)g_104568fc)->f_50;
+    t1 = *(uint32_t *)&((struct o_101d4080_1 *)arg1)->f_34;
     *(uint32_t *)&l_30.f_0 = t1;
-    t2 = *(uint32_t *)&((struct o_10023290_11 *)arg1)->f_3c;
+    t2 = *(uint32_t *)&((struct o_101d4080_1 *)arg1)->f_3c;
     *(uint32_t *)&l_28.f_0 = t2;
-    if (self->f_24 != 0u)
+    if (self->f_24_1 != 0u)
     {
-        eax = ((uint32_t)arg1 & 0xffffff00u) | self->f_24;
+        eax = ((uint32_t)arg1 & 0xffffff00u) | self->f_24_1;
         edx = t2;
         loc_30 = t1;
         loc_28 = t2;
-        x0 = (double)((struct o_10023290_11 *)arg1)->f_38;
+        x0 = (double)((struct o_101d4080_1 *)arg1)->f_38;
         goto L_101d40b3;
     }
-    eax = ((uint32_t)arg1 & 0xffffff00u) | self->f_24;
+    eax = ((uint32_t)arg1 & 0xffffff00u) | self->f_24_1;
     edx = t2;
     loc_30 = t1;
     loc_28 = t2;
-    x0 = (double)((struct o_10023290_11 *)arg1)->f_38;
+    x0 = (double)((struct o_101d4080_1 *)arg1)->f_38;
 L_101d40cf:;
     *(uint32_t *)&l_2c.f_0 = 0xbe99999au;
 L_101d40d7:;
@@ -194,9 +172,9 @@ L_101d40d7:;
         t9 = *(uint32_t *)&((struct o_101d4080_v34 *)ecx)->f_8;
         *(uint32_t *)&l_28.f_0 = t9;
     }
-    if (((uint32_t)((int8_t)self->f_24)) == 1u)
+    if (((uint32_t)((int8_t)self->f_24_1)) == 1u)
     {
-        eax = ((uint32_t)((int8_t)self->f_24)) - 1u;
+        eax = ((uint32_t)((int8_t)self->f_24_1)) - 1u;
         *(uint32_t *)&l_1c.f_0 = 0xc0900000u;
         d15 = (double)((float)xi_fr(pnx_fcw, ((double)l_30.f_0) * ((double)g_1032d698)));
         l_20.f_0 = (float)((float)d15);
@@ -216,7 +194,7 @@ L_101d40d7:;
     }
     else
     {
-        eax = ((uint32_t)((int8_t)self->f_24)) - 1u;
+        eax = ((uint32_t)((int8_t)self->f_24_1)) - 1u;
         if (((uint32_t)eax) == 1u)
         {
             eax = ((uint32_t)eax) - 1u;
@@ -285,7 +263,7 @@ L_101d40d7:;
     d35 = (double)((float)xi_fr(pnx_fcw, d29 + ((double)((struct o_101d4080_v55 *)esi)->f_4c)));
     l_18.f_0 = (float)((float)d35);
     *out_edx = (uintptr_t)(&l_30);
-    Camera_SetTargetIfMoved(-64, (uintptr_t)((struct o_101d4080_v55 *)esi), (uintptr_t)(&l_30), (*out_edi), (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &reg_ecx, out_edx);
+    (XI_AT(-64) Camera_SetTargetIfMoved((struct o_1001e780_0 *)((struct o_101d4080_v55 *)esi), (uintptr_t)(&l_30), (*out_edi), (*out_esi), in_fswx, pnx_st, pnx_top, pnx_fcw, &pnx_callee_eax, &reg_ecx, out_edx));
     t36 = (*out_edx);
     l_3c.f_0 = (uintptr_t)(&l_20);
     *out_eax = (uintptr_t)(&l_20);
@@ -299,24 +277,24 @@ L_101d40d7:;
     t39 = YmCameraManager_YmCameraManager_get_target_distance((struct o_1001e7d0_0 *)((struct o_101d4080_v55 *)esi), (*out_eax), pnx_st, pnx_top, pnx_fcw);
     t40 = (*out_edx);
     d41 = xi_fpop(pnx_st, pnx_top);
-    if (self->f_24 != 0u)
+    if (self->f_24_1 != 0u)
     {
-        eax = ((uint32_t)t39 & 0xffffff00u) | self->f_24;
+        eax = ((uint32_t)t39 & 0xffffff00u) | self->f_24_1;
     }
     else
     {
-        eax = ((uint32_t)t39 & 0xffffff00u) | self->f_24;
+        eax = ((uint32_t)t39 & 0xffffff00u) | self->f_24_1;
         edx = t40;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
         {
             pnx_callee_eax = (uint32_t)(*out_eax);
-            t42 = (YkMyroom_fn_101d6030(&pnx_callee_eax, &reg_ecx, out_edx), ((struct o_10063b80_v85 *)pnx_callee_eax));
+            t42 = (YkMyroom_fn_101d6030(&pnx_callee_eax, &reg_ecx, out_edx), ((struct o_1004e8d0_v14007 *)pnx_callee_eax));
         }
         t43 = (*out_edx);
         t44 = t42->f_4;
         l_3c.f_0 = t44;
-        t45 = YmCameraManager_CloseUp(-64, (uintptr_t)((struct o_101d4080_v55 *)esi), reg_ebx, (*out_edi), (*out_edx), (*out_esi), xi_as_f32((uint32_t)t44), pnx_st, pnx_top, pnx_fcw, &reg_ecx, out_edx);
+        t45 = (XI_AT(-64) YmCameraManager_CloseUp((struct o_1001ecb0_0 *)((struct o_101d4080_v55 *)esi), reg_ebx, (*out_edi), (*out_edx), (*out_esi), xi_as_f32((uint32_t)t44), pnx_st, pnx_top, pnx_fcw, &reg_ecx, out_edx));
         eax = t45;
     }
     *out_esi = l_34.f_0;
@@ -337,8 +315,6 @@ L_101d40bf:;
     return 0u;
 }
 
-#undef Camera_SetTargetIfMoved
-#undef YmCameraManager_CloseUp
 #undef l_18
 #undef l_1c
 #undef l_20
@@ -351,4 +327,4 @@ L_101d40bf:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_SetCamera(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a6) YkMyroom_SetCamera((struct o_10022380_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))
+#define YkMyroom_SetCamera(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) ((uint32_t)(uintptr_t)(XI_SP(a6) YkMyroom_SetCamera((struct o_101d4080_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))))

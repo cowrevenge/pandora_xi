@@ -6,7 +6,7 @@
 void FsFileThreadSync_threadSemaSignal(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t iVar1;
-    iVar1 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001b0f0_v31 *)((struct o_100141c0_0 *)(*out_ecx)), (*out_eax));
+    iVar1 = TextInputFiles_ReleaseSemaphoreAt4((struct o_1001af60_v5 *)((struct o_100141c0_0 *)(*out_ecx)), (*out_eax));
     *out_eax = (uint32_t)((((uint32_t)((-1) < iVar1)) * 2) + (-1));
     return;
 }

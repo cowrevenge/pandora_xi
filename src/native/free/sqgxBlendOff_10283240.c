@@ -8,8 +8,8 @@ uintptr_t sqgxBlendOff(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
-    reg_eax = *(&g_10669158.f_2c4);
-    t1 = *(&g_10669158.f_2c4);
+    reg_eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
+    t1 = *((uintptr_t *)&g_10668c78.a_0[0].p_7a4);
     t2 = XI_CALL((uintptr_t)((struct o_102501e0_v26 *)(*((uintptr_t *)t1)))->f_c8, 0x12u, (uintptr_t)0u, (uintptr_t)(*((uintptr_t *)t1)), (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)0x1bu, (uintptr_t)0u);
     eax = t2;
     return eax;

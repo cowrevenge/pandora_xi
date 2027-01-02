@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaSetQueryRace_inner_step_10107d90.h"
 
-uint32_t FFWCaSetQueryRace_inner_step(uint32_t arg1, uint32_t in_eax)
+uintptr_t FFWCaSetQueryRace_inner_step(uint32_t arg1, uint32_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
@@ -47,3 +47,6 @@ L_10107db7:;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaSetQueryRace_inner_step(a0, a1) ((uint32_t)(uintptr_t)FFWCaSetQueryRace_inner_step((a0), (a1)))

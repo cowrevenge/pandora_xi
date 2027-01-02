@@ -13,10 +13,10 @@ void D3DXMatrixOrthoOffCenterRH(uintptr_t arg_0x4, float arg_0x8, float arg_0xc,
     double d7;
     double d8;
     double d9;
-    struct o_10028170_0 *t3;
+    struct o_10027e90_1 *t3;
     d1 = (double)((float)xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, ((double)arg_0x14) - ((double)arg_0x10))));
     d2 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, ((double)arg_0xc) - ((double)arg_0x8)));
-    t3 = ((struct o_10028170_0 *)arg_0x4);
+    t3 = ((struct o_10027e90_1 *)arg_0x4);
     d4 = xi_fr(pnx_fcw, d2 * ((double)g_10329990));
     d5 = (double)g_10329990;
     d6 = (double)g_1032961c;
@@ -38,7 +38,7 @@ void D3DXMatrixOrthoOffCenterRH(uintptr_t arg_0x4, float arg_0x8, float arg_0xc,
     t3->f_30 = (float)((float)(-d8));
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x10) + ((double)arg_0x14)) * d1);
     t3->f_34 = (float)((float)(-d9));
-    d10 = xi_fr(pnx_fcw, ((double)(float)d7) * ((double)arg_0x18));
+    d10 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)arg_0x18));
     t3->f_38 = (float)((float)d10);
     t3->f_3c = (float)((float)1.0);
     return;

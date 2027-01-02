@@ -1,39 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028fd0 */
 #define XI_TYPED
 #include "Mem_AllocFromArea_10028fd0.h"
+#include "MemBlock_AllocFromBack_10028930.h"
+#include "MemBlock_AllocFromFront_10028850.h"
 #include "XiErrDispose_100182e0.h"
 
-/* not converted yet: MemBlock_AllocFromFront */
-#ifdef XI_JUDGE32
-#include "MemBlock_AllocFromFront_10028850.h"
-#ifdef XI_STACK
-#define MemBlock_AllocFromFront(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(MemBlock_AllocFromFront)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#else
-#define MemBlock_AllocFromFront(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(MemBlock_AllocFromFront)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
-#endif
-#else
-extern uintptr_t MemBlock_AllocFromFront(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MemBlock_AllocFromFront(sp, ...) (MemBlock_AllocFromFront)(__VA_ARGS__)
-#endif
-/* not converted yet: MemBlock_AllocFromBack */
-#ifdef XI_JUDGE32
-#include "MemBlock_AllocFromBack_10028930.h"
-#ifdef XI_STACK
-#define MemBlock_AllocFromBack(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(MemBlock_AllocFromBack)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define MemBlock_AllocFromBack(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(MemBlock_AllocFromBack)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t MemBlock_AllocFromBack(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MemBlock_AllocFromBack(sp, ...) (MemBlock_AllocFromBack)(__VA_ARGS__)
-#endif
 uintptr_t Mem_AllocFromArea(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_c;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -48,38 +26,38 @@ uintptr_t Mem_AllocFromArea(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_
     uintptr_t edx;
     uintptr_t t1;
     struct o_10028fd0_t32 *t10;
-    uint32_t t11;
+    uintptr_t t11;
     uintptr_t t12;
     uintptr_t t13;
     struct o_10028fd0_t32 *t14;
     uintptr_t t15;
     uintptr_t t16;
-    struct o_10028e70_v0 *t17;
+    uintptr_t t17;
     struct o_10028fd0_t32 *t18;
     uintptr_t t19;
     uint32_t t2;
     uintptr_t t20;
     uintptr_t t21;
-    struct o_10028fd0_t32 *t22;
+    struct o_10028fd0_v49 *t22;
     uintptr_t t23;
     uintptr_t t24;
-    struct o_10028740_v7 *t25;
+    struct o_10028e50_v0 *t25;
     uintptr_t t26;
     struct o_10028fd0_t32 *t27;
-    uint32_t t28;
+    uintptr_t t28;
     uintptr_t t29;
     uintptr_t t3;
-    struct o_10028740_v7 *t30;
+    struct o_10028e90_v0 *t30;
     uintptr_t t31;
     struct o_10028fd0_t32 *t32;
-    uint32_t t33;
+    uintptr_t t33;
     uintptr_t t34;
     uintptr_t t35;
-    struct o_10028740_v7 *t4;
+    uintptr_t t4;
     struct o_10028fd0_t32 *t5;
-    uint32_t t6;
+    uintptr_t t6;
     uintptr_t t7;
-    struct o_10028740_v7 *t8;
+    struct o_10028e50_v0 *t8;
     uintptr_t t9;
     t1 = (uint32_t)arg1 + (uint32_t)g_104570dc;
     g_104570dc = t1;
@@ -110,16 +88,16 @@ uintptr_t Mem_AllocFromArea(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_
     return 0;
 L_10028ff6:;
     *out_eax = arg2;
-    *out_ecx = (uintptr_t)g_104570b8;
-    *out_edx = g_104570b4;
-    t25 = g_104570b8;
-    t26 = g_104570b4;
+    *out_ecx = (uintptr_t)(*(&g_10456fac.f_10c));
+    *out_edx = *(&g_10456fac.f_108);
+    t25 = *(&g_10456fac.f_10c);
+    t26 = *(&g_10456fac.f_108);
     {
         l_c.f_0 = t26;
         pnx_callee_eax = (*out_eax);
-        t27 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)t25, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t27 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)t25, reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
-    t28 = (uint32_t)(*out_ecx);
+    t28 = (*out_ecx);
     t29 = (*out_edx);
     if (t27 == 0)
     {
@@ -132,16 +110,16 @@ L_10028ff6:;
     edx = t29;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a67c;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_10029022:;
-    *out_eax = (uintptr_t)g_104570b8;
-    *out_ecx = g_104570b4;
+    *out_eax = (uintptr_t)(*(&g_10456fac.f_10c));
+    *out_ecx = *(&g_10456fac.f_108);
     *out_edx = edx;
-    t20 = (uintptr_t)g_104570b8;
-    t21 = g_104570b4;
+    t20 = (uintptr_t)(*(&g_10456fac.f_10c));
+    t21 = *(&g_10456fac.f_108);
     {
-        pnx_callee_eax = (uintptr_t)((struct o_10028740_v7 *)(*out_eax));
-        t22 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromFront(-20, 0x0u, 0x20u, t21, t20, reg_ebx, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        pnx_callee_eax = (uintptr_t)((struct o_10028e50_v0 *)(*out_eax));
+        t22 = ((struct o_10028fd0_v49 *)(XI_AT(-20) MemBlock_AllocFromFront(0u, 0x20u, (struct o_10028850_2 *)t21, t20, reg_ebx, reg_edi, reg_esi, reg_edi, (struct o_10028850_2 *)reg_esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t23 = (*out_ecx);
     t24 = (*out_edx);
@@ -154,18 +132,18 @@ L_10029022:;
     }
     eax = (uintptr_t)t22;
     edx = t24;
-    ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a664;
+    ((struct o_10028fd0_v49 *)eax)->f_0 = (uintptr_t)c_1032a664;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_v49 *)eax)->a_4[7]);
 L_1002904d:;
-    *out_eax = g_104570bc;
-    *out_edx = (uintptr_t)g_104570c0;
-    t16 = g_104570bc;
-    t17 = g_104570c0;
+    *out_eax = *(&g_10456fac.f_110);
+    *out_edx = *(&g_10456fac.f_114);
+    t16 = *(&g_10456fac.f_110);
+    t17 = *(&g_10456fac.f_114);
     {
         l_c.f_0 = t16;
         pnx_callee_eax = (*out_eax);
-        t18 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)t17, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t18 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)t17, reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t19 = (*out_edx);
     if (t18 == 0)
@@ -177,15 +155,15 @@ L_1002904d:;
     edx = t19;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a64c;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_10029078:;
     *out_eax = arg2;
-    *out_edx = g_104570bc;
-    t13 = g_104570bc;
+    *out_edx = *(&g_10456fac.f_110);
+    t13 = *(&g_10456fac.f_110);
     {
         l_c.f_0 = t13;
         pnx_callee_eax = (*out_eax);
-        t14 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)g_104570c0, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t14 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)(*(&g_10456fac.f_114)), reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
     t15 = (*out_edx);
     if (t14 == 0)
@@ -197,19 +175,19 @@ L_10029078:;
     edx = t15;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a634;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_100290a4:;
     *out_eax = (uintptr_t)g_104570d0;
-    *out_ecx = g_104570cc;
+    *out_ecx = *(&g_10456fac.a_11c[1]);
     *out_edx = edx;
     t8 = g_104570d0;
-    t9 = g_104570cc;
+    t9 = *(&g_10456fac.a_11c[1]);
     {
         l_c.f_0 = t9;
-        pnx_callee_eax = (*out_eax);
-        t10 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)t8, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        pnx_callee_eax = (uintptr_t)((struct o_10028e50_v0 *)(*out_eax));
+        t10 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)t8, reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
-    t11 = (uint32_t)(*out_ecx);
+    t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0)
     {
@@ -222,19 +200,19 @@ L_100290a4:;
     edx = t12;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a61c;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_100290cb:;
     *out_eax = g_104570d4;
     *out_ecx = (uintptr_t)self;
-    *out_edx = (uintptr_t)g_104570d8;
+    *out_edx = g_104570d8;
     t3 = g_104570d4;
     t4 = g_104570d8;
     {
         l_c.f_0 = t3;
         pnx_callee_eax = (*out_eax);
-        t5 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)t4, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t5 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)t4, reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
-    t6 = (uint32_t)(*out_ecx);
+    t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0)
     {
@@ -247,19 +225,19 @@ L_100290cb:;
     edx = t7;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a604;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_100290f2:;
     *out_eax = arg2;
-    *out_ecx = (uintptr_t)g_104570c8;
-    *out_edx = g_104570c4;
-    t30 = g_104570c8;
-    t31 = g_104570c4;
+    *out_ecx = (uintptr_t)(*((struct o_10028e90_v0 **)&g_10456fac.a_11c[0]));
+    *out_edx = *(&g_10456fac.f_118);
+    t30 = *((struct o_10028e90_v0 **)&g_10456fac.a_11c[0]);
+    t31 = *(&g_10456fac.f_118);
     {
         l_c.f_0 = t31;
         pnx_callee_eax = (*out_eax);
-        t32 = ((struct o_10028fd0_t32 *)MemBlock_AllocFromBack(-20, 0x0u, 0x20u, (uintptr_t)t30, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        t32 = ((struct o_10028fd0_t32 *)(XI_AT(-20) MemBlock_AllocFromBack(0u, 0x20u, (struct o_10028930_2 *)t30, reg_edi, reg_esi, reg_edi, (struct o_10028930_6 *)reg_esi, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)));
     }
-    t33 = (uint32_t)(*out_ecx);
+    t33 = (*out_ecx);
     t34 = (*out_edx);
     if (t32 == 0)
     {
@@ -272,7 +250,7 @@ L_100290f2:;
     edx = t34;
     ((struct o_10028fd0_t32 *)eax)->f_0 = (uintptr_t)c_1032a5ec;
     *out_edx = edx;
-    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->p_20);
+    return (uintptr_t)(&((struct o_10028fd0_t32 *)eax)->a_4[7]);
 L_1002911a:;
     *out_edx = edx;
     ((XI_AT(-8) XiErrDispose(0x7d2u, reg_ebp, reg_ebx, reg_edi, reg_esi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
@@ -283,8 +261,6 @@ L_10029127:;
     return 0u;
 }
 
-#undef MemBlock_AllocFromFront
-#undef MemBlock_AllocFromBack
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */

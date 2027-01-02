@@ -9,8 +9,8 @@ uintptr_t zone_collision_get_bounds(struct o_10168f40_0 *self, struct o_10168f40
     double d3;
     double d5;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t4;
+    uintptr_t t11;
+    uintptr_t t4;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;

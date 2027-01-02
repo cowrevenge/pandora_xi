@@ -18,7 +18,7 @@ uintptr_t CD3DXRenderToSurface_dtor(struct o_102e884f_0 *self, uintptr_t in_eax,
     {
         eax = (uintptr_t)self->f_8;
         edx = t1;
-        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n18860 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n18860 **)eax)), (uintptr_t)((struct o_n18860 **)eax));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_n22811 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_n22811 **)eax)), (uintptr_t)((struct o_n22811 **)eax));
         self->f_8 = 0;
     }
     return eax;

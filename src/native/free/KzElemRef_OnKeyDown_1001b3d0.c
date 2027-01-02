@@ -10,7 +10,7 @@ void KzElemRef_OnKeyDown(struct o_1001b3d0_0 *param_1, uint32_t param_2, uintptr
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = ((XI_AT(-8) KzQue_ctor_thunk((struct o_1001b3f0_0 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
+    *out_eax = ((XI_AT(-8) KzQue_ctor_thunk((struct o_1001af60_v11 *)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx)), 0u);
     if ((param_2 & 1) != 0)
     {
         *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqinCluster_in_file_sqinCluster_shared_step_10274950.h"
 
-void sqinCluster_in_file_sqinCluster_shared_step(struct o_10274950_0 *arg1, struct o_10274950_0 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sqinCluster_in_file_sqinCluster_shared_step(struct o_10003890_v392 *arg1, struct o_10003890_v392 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void sqinCluster_in_file_sqinCluster_shared_step(struct o_10274950_0 *arg1, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinCluster_in_file_sqinCluster_shared_step(a0, a1, a2, a3, a4, a5, a6) sqinCluster_in_file_sqinCluster_shared_step((struct o_10274950_0 *)(uintptr_t)(a0), (struct o_10274950_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define sqinCluster_in_file_sqinCluster_shared_step(a0, a1, a2, a3, a4, a5, a6) sqinCluster_in_file_sqinCluster_shared_step((struct o_10003890_v392 *)(uintptr_t)(a0), (struct o_10003890_v392 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

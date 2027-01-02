@@ -1,42 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010c860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010c860 */
+#define XI_TYPED
 #include "FDtFileParser_dtor_1010c860.h"
 #include "NetCellFont_Release_101090a0.h"
 
-void FDtFileParser_dtor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FDtFileParser_dtor(struct o_1010c860_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_edi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
-    uint32_t in0_esi = (*out_esi);
-    uint32_t in_esi = in0_esi;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
+    uintptr_t in0_esi = (*out_esi);
+    uintptr_t in_esi = in0_esi;
     uint32_t in_edi = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-
-    xi_st32(XI_PTR(unsigned char *, param_1), (uint32_t)(0x10332e6cu));
+    uintptr_t edx;
+    void *esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    param_1->f_0 = (uintptr_t)c_10332e6c;
     *out_edx = in_edx;
-    t1 = NetCellFont_Release(XI_CAST(unsigned char *, param_1 + 0x8e0u), (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
+    t1 = (XI_AT(-12) NetCellFont_Release((struct o_101090a0_0 *)(&param_1->a_8e0[0]), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
-    esi = param_1 + 0x8dcu;
+    esi = (void *)(&param_1->p_8dc);
     edi = 0x10u;
-L_1010c880: ;
+L_1010c880:;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = NetCellFont_Release(XI_CAST(unsigned char *, esi - 8u), (*out_edx), (pnx_sp0_src - 0xcu), &pnx_callee_eax, out_ecx, out_edx);
+    t3 = (XI_AT(-12) NetCellFont_Release((struct o_101090a0_0 *)(((void *)((unsigned char *)esi - XI_BY(8, 16)))), (*out_edx), &pnx_callee_eax, out_ecx, out_edx));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
-    esi = esi - 8u;
+    esi = ((void *)((unsigned char *)esi - XI_BY(8, 16)));
     if (edi != 1u)
     {
         edi = edi - 1u;
@@ -46,3 +46,6 @@ L_1010c880: ;
     reg_edi = in_edi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtFileParser_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a1) FDtFileParser_dtor((struct o_1010c860_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

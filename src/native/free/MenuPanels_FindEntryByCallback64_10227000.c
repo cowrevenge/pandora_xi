@@ -5,18 +5,18 @@
 #include "MenuPanels_do_GetCell_10226320.h"
 #include "menu_abisortw_fn_10226180_10226180.h"
 
-uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struct o_1007a4c0_2 *arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struct o_10078350_v11 *arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_14;
-    uintptr_t l_10;
+    struct o_10005a40_v6146 l_14;
+    struct o_10005a40_v6146 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
     struct o_100013c0_t3 l_4;
@@ -73,8 +73,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -87,8 +87,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -101,8 +101,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -115,8 +115,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -129,8 +129,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -143,8 +143,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -157,8 +157,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -171,8 +171,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -185,8 +185,8 @@ uintptr_t MenuPanels_FindEntryByCallback64(uint32_t pnx_entry, void *self, struc
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             esi = machine_esi;
-            loc_14 = l_14;
-            loc_10 = l_10;
+            loc_14 = l_14.f_0;
+            loc_10 = l_10.f_0;
             in_edi = l_c.f_0;
             in_esi = l_8.f_0;
             in_ebx = l_4.f_0;
@@ -215,7 +215,7 @@ E_10227013:;
 L_10227015:;
 E_10227015:;
     {
-        l_10 = esi;
+        l_10.f_0 = esi;
         pnx_callee_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -238,8 +238,8 @@ E_1022701b:;
     edx = t6;
 E_10227022:;
     {
-        l_14 = esi;
-        l_10 = eax;
+        l_14.f_0 = esi;
+        l_10.f_0 = eax;
         pnx_callee_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
@@ -301,4 +301,4 @@ E_1022704b:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindEntryByCallback64(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) MenuPanels_FindEntryByCallback64(((a0) == 0x1022700eu ? 1u : (a0) == 0x10227013u ? 2u : (a0) == 0x10227015u ? 3u : (a0) == 0x1022701bu ? 4u : (a0) == 0x10227022u ? 5u : (a0) == 0x10227029u ? 6u : (a0) == 0x10227030u ? 7u : (a0) == 0x10227038u ? 8u : (a0) == 0x1022703fu ? 9u : (a0) == 0x10227045u ? 10u : (a0) == 0x1022704bu ? 11u : 0u), (void *)(uintptr_t)(a1), (struct o_1007a4c0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define MenuPanels_FindEntryByCallback64(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a9) MenuPanels_FindEntryByCallback64(((a0) == 0x1022700eu ? 1u : (a0) == 0x10227013u ? 2u : (a0) == 0x10227015u ? 3u : (a0) == 0x1022701bu ? 4u : (a0) == 0x10227022u ? 5u : (a0) == 0x10227029u ? 6u : (a0) == 0x10227030u ? 7u : (a0) == 0x10227038u ? 8u : (a0) == 0x1022703fu ? 9u : (a0) == 0x10227045u ? 10u : (a0) == 0x1022704bu ? 11u : 0u), (void *)(uintptr_t)(a1), (struct o_10078350_v11 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

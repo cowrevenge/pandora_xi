@@ -4,7 +4,7 @@
 
 uintptr_t MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step_a(uint32_t pnx_entry, uintptr_t arg1, struct o_102309d0_2 *arg2, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t machine_eax, uintptr_t *out_esi)
 {
-    struct o_100013c0_t3 l_4;
+    struct o_10005a40_v6146 l_4;
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t of;
@@ -150,7 +150,7 @@ E_10230a19:;
     }
     eax = arg2->f_1560;
 E_10230a23:;
-    if (((struct o_100013c0_t3 *)eax)->f_0 != 0u)
+    if (((struct o_10004ed0_0 *)eax)->f_0 != 0)
     {
         goto L_10230a2c;
     }

@@ -4,7 +4,7 @@
 
 uintptr_t EventStartWait_get_global_helper(void)
 {
-    return (uint32_t)((int8_t)g_10487fc8);
+    return (uint32_t)((int8_t)((struct o_10487fc8 *)&g_10487f58.a_4[27])->f_0_1);
     return 0u;
 }
 

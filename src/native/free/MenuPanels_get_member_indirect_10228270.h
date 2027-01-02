@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MenuPanels_get_member_indirect(struct o_10076ff0_v1865 *param_1, uintptr_t *out_eax);
+void MenuPanels_get_member_indirect(struct o_1004e8d0_v14844 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MenuPanels_get_member_indirect(a0, a1) MenuPanels_get_member_indirect((struct o_10076ff0_v1865 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define MenuPanels_get_member_indirect(a0, a1) MenuPanels_get_member_indirect((struct o_1004e8d0_v14844 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

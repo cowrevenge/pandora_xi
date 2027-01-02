@@ -3,60 +3,38 @@
 #include "menu_holdtime_OnDrawCalc_1012cae0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
-#include "CTkMenuMng_fn_101602f0_101602f0.h"
-
-/* not converted yet: CTkMenuCtrlData_RePosition */
-#ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_RePosition_10119110.h"
-#ifdef XI_STACK
-#define CTkMenuCtrlData_RePosition(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_RePosition)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#else
-#define CTkMenuCtrlData_RePosition(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_RePosition)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
-#endif
-#else
-extern uintptr_t CTkMenuCtrlData_RePosition(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuCtrlData_RePosition(sp, ...) (CTkMenuCtrlData_RePosition)(__VA_ARGS__)
-#endif
-/* not converted yet: menu_fep_fn_1011ba40 */
-#ifdef XI_JUDGE32
+#include "CTkMenuMng_fn_101602f0_101602f0.h"
 #include "menu_fep_fn_1011ba40_1011ba40.h"
-#ifdef XI_STACK
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#else
-#define menu_fep_fn_1011ba40(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(menu_fep_fn_1011ba40)((struct menu_fep *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
-#endif
-#else
-extern uintptr_t menu_fep_fn_1011ba40(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#define menu_fep_fn_1011ba40(sp, ...) (menu_fep_fn_1011ba40)(__VA_ARGS__)
-#endif
-uintptr_t menu_holdtime_OnDrawCalc(struct o_1012cae0_0 *self, uint32_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uintptr_t menu_holdtime_OnDrawCalc(struct o_1012cae0_0 *self, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_30 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-48)))
-#define l_2c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-44)))
-#define l_28 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-40)))
+#define l_30 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-40)))
 #define l_24 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-36)))
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uint16_t *)(uintptr_t)(xi_my + (-28)))
 #define l_1a (*(uint16_t *)(uintptr_t)(xi_my + (-26)))
 #define l_18 (*(uint16_t *)(uintptr_t)(xi_my + (-24)))
 #define l_16 (*(uint16_t *)(uintptr_t)(xi_my + (-22)))
-#define l_14 (*(struct o_n19040 *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(struct o_n23160 *)(uintptr_t)(xi_my + (-20)))
 #define l_c (*(uint16_t *)(uintptr_t)(xi_my + (-12)))
 #define l_a (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-10)))
 #define l_6 (*(struct o_102e5039_v51 *)(uintptr_t)(xi_my + (-6)))
 #else
-    struct o_10010020_4 l_30;
-    struct o_10010020_4 l_2c;
-    struct o_10010020_4 l_28;
+    struct o_10005a40_v6732 l_30;
+    struct o_10005a40_v6732 l_2c;
+    struct o_10005a40_v6732 l_28;
     struct o_100013c0_t3 l_24;
     struct o_100013c0_t3 l_20;
     uint16_t l_1c;
     uint16_t l_1a;
     uint16_t l_18;
     uint16_t l_16;
-    struct o_n19040 l_14;
+    struct o_n23160 l_14;
     uint16_t l_c;
     struct o_102e5039_v51 l_a;
     struct o_102e5039_v51 l_6;
@@ -100,7 +78,7 @@ uintptr_t menu_holdtime_OnDrawCalc(struct o_1012cae0_0 *self, uint32_t in_ebp, u
     l_24.f_0 = in_esi;
     *out_edx = in_edx;
     t1 = g_10664520;
-    t2 = menu_fep_fn_1011ba40(-40, t1, (*out_edx), (*out_esi), out_edx, &pnx_callee_esi);
+    t2 = (XI_AT(-40) menu_fep_fn_1011ba40((struct o_1011ba40_0 *)t1, (*out_edx), (*out_esi), out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) == 0u)
@@ -167,7 +145,7 @@ uintptr_t menu_holdtime_OnDrawCalc(struct o_1012cae0_0 *self, uint32_t in_ebp, u
         l_2c.f_0 = t9;
         *out_edx = t7;
         t10 = (uintptr_t)self->f_8;
-        t11 = CTkMenuCtrlData_RePosition(-48, 0x0u, t10, t9, t8, t8, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), reg_edi, (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t11 = (XI_AT(-48) CTkMenuCtrlData_RePosition(0u, (struct o_10119110_1 *)t10, t9, t8, t8, reg_ebp, (*out_ebx), reg_edi, (*out_edx), (*out_esi), reg_edi, (struct o_10119110_1 *)(*out_esi), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -244,8 +222,6 @@ L_1012cc17:;
     return eax;
 }
 
-#undef CTkMenuCtrlData_RePosition
-#undef menu_fep_fn_1011ba40
 #undef l_14
 #undef l_16
 #undef l_18
@@ -261,4 +237,4 @@ L_1012cc17:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_holdtime_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a7) menu_holdtime_OnDrawCalc((struct o_1012cae0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))
+#define menu_holdtime_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ((uint32_t)(uintptr_t)(XI_SP(a7) menu_holdtime_OnDrawCalc((struct o_1012cae0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))))

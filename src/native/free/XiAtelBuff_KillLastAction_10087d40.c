@@ -25,7 +25,7 @@ uintptr_t XiAtelBuff_KillLastAction(struct o_10087d40_0 *self, uintptr_t in_eax,
             if (((uint32_t)self->f_120 & 0x200u) != 0u)
             {
                 *out_eax = eax;
-                t1 = XI_CALL_AT(-4, (uintptr_t)self->f_a0->f_0->f_29c, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_a0, (uintptr_t)0u, 2u, (uintptr_t)edx, (uintptr_t)eax);
+                t1 = XI_CALL_AT(-4, (uintptr_t)self->f_a0->f_0->a_0[5].f_44, 0x12u, (uintptr_t)0u, (uintptr_t)self->f_a0, (uintptr_t)0u, 2u, (uintptr_t)edx, (uintptr_t)eax);
                 eax = t1;
             }
         }

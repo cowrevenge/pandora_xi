@@ -5,7 +5,7 @@
 void D3DX_png_set_bgr(struct o_102eff55_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
-    param_1->f_60 = (uint32_t)(param_1->f_60 | 1);
+    param_1->f_60 = (uint32_t)((uint32_t)param_1->f_60 | 1);
     return;
 }
 

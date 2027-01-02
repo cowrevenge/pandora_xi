@@ -1,34 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10267e20 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CSourceSeeking_ctor_10267e20.h"
 #include "CUnknown_ctor_102659d0.h"
 
-uint32_t CSourceSeeking_ctor(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t CSourceSeeking_ctor(struct o_10267e20_0 *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CUnknown_ctor((uint32_t)(uintptr_t)(self + 4u), arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
-    xi_st32(self + (16), (uint32_t)(0u));
-    xi_st32(self + (20), (uint32_t)(0u));
-    xi_st32(self + (24), (uint32_t)(0u));
-    xi_st32(self + (28), (uint32_t)(0u));
-    xi_st32(self + (32), (uint32_t)(0u));
-    xi_st32(self + (36), (uint32_t)(0u));
-    xi_st32(self + (52), (uint32_t)(arg4));
-    xi_st32(self + (32), (uint32_t)(0xffffffffu));
-    xi_st32(self + (36), (uint32_t)(0x3fffffffu));
-    t1 = xi_ld32(self + (32));
-    xi_st32(self + (16), (uint32_t)(t1));
-    t2 = xi_ld32(self + (36));
-    xi_st32(self + (20), (uint32_t)(t2));
-    xi_st32(self + (40), (uint32_t)(0u));
-    xi_st32(self + (44), (uint32_t)(0x3ff00000u));
-    xi_st32(self + (48), (uint32_t)(0x37u));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    (CUnknown_ctor((struct o_102659d0_0 *)(&self->a_4[0]), arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
+    self->a_4[0].f_c = 0u;
+    self->a_4[0].f_10 = 0u;
+    self->a_4[0].f_14 = 0u;
+    *(uintptr_t *)((unsigned char *)self + XI_BY(0x1c, 0x34)) = 0u;
+    self->a_4[0].f_1c = 0u;
+    self->f_24 = 0u;
+    self->f_34 = arg4;
+    self->a_4[0].f_1c = 0xffffffffu;
+    self->f_24 = 0x3fffffffu;
+    t1 = self->a_4[0].f_1c;
+    self->a_4[0].f_c = t1;
+    t2 = self->f_24;
+    self->a_4[0].f_10 = t2;
+    self->f_28 = 0u;
+    self->f_2c = 0x3ff00000u;
+    self->f_30 = 0x37u;
     *out_edx = t2;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CSourceSeeking_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CSourceSeeking_ctor((struct o_10267e20_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

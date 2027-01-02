@@ -39,7 +39,7 @@ void KaBuffData_do_Assign_cstr(struct o_102588c0_0 *self, uintptr_t arg1, uintpt
         ecx = t1;
         edx = t2;
         *out_edx = edx;
-        t3 = text_is_vowel(((void *)(*out_ecx)), (struct o_102589b0_1 *)arg2, (*out_edx), out_ecx, out_edx);
+        t3 = (uint32_t)text_is_vowel(((void *)(*out_ecx)), (struct o_102589b0_1 *)arg2, (*out_edx), out_ecx, out_edx);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

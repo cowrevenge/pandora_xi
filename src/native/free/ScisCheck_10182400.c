@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ScisCheck_10182400.h"
 
-uint32_t ScisCheck(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t ScisCheck(struct o_10003890_v392 *arg1, uintptr_t in_eax, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -79,4 +79,4 @@ uint32_t ScisCheck(struct o_1001e6d0_1 *arg1, uintptr_t in_eax, uint32_t in_fswx
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ScisCheck(a0, a1, a2, a3, a4, a5, a6, a7) ScisCheck((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7))
+#define ScisCheck(a0, a1, a2, a3, a4, a5, a6, a7) ScisCheck((struct o_10003890_v392 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7))

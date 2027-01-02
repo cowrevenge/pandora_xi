@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXVec2TransformNormal_102d993d.h"
 
-uintptr_t c_D3DXVec2TransformNormal(struct o_1000da80_t3 *arg1, struct o_10026f50_0 *arg2, struct o_102d993d_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t c_D3DXVec2TransformNormal(struct o_100033c0_v18 *arg1, struct o_10021280_v129 *arg2, struct o_102d993d_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -18,4 +18,4 @@ uintptr_t c_D3DXVec2TransformNormal(struct o_1000da80_t3 *arg1, struct o_10026f5
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec2TransformNormal(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)c_D3DXVec2TransformNormal((struct o_1000da80_t3 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (struct o_102d993d_2 *)(uintptr_t)(a2), (a3), (a4), (a5)))
+#define c_D3DXVec2TransformNormal(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)c_D3DXVec2TransformNormal((struct o_100033c0_v18 *)(uintptr_t)(a0), (struct o_10021280_v129 *)(uintptr_t)(a1), (struct o_102d993d_2 *)(uintptr_t)(a2), (a3), (a4), (a5)))

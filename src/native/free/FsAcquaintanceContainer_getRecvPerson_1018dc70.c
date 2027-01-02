@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018dc70 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "FsAcquaintanceContainer_getRecvPerson_1018dc70.h"
 
@@ -15,7 +16,7 @@ void FsAcquaintanceContainer_getRecvPerson(struct o_1018dc70_0 *param_1, uintptr
     }
     if (((int)uVar2) < ((int)cVar1))
     {
-        *out_eax = (uintptr_t)(&param_1->a_0[(int32_t)((uVar2 * 0x10) + 0x11e)]);
+        *out_eax = (uintptr_t)(((unsigned char *)param_1 + ((int32_t)((uVar2 * 0x10) + 0x11e)) * XI_BY(1, 5)));
         return;
     }
     *out_eax = 0;

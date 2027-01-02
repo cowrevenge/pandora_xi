@@ -2,19 +2,8 @@
 #define XI_TYPED
 #include "free_DllMainCRTStartup_1031676f_1031676f.h"
 #include "DllMain_1000f5a0.h"
-
-/* not converted yet: free_CRT_INIT_10316696 */
-#ifdef XI_JUDGE32
 #include "free_CRT_INIT_10316696_10316696.h"
-#ifdef XI_STACK
-#define free_CRT_INIT_10316696(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(free_CRT_INIT_10316696)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-#define free_CRT_INIT_10316696(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13) ((uintptr_t)(uint32_t)(free_CRT_INIT_10316696)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
-#endif
-#else
-extern uintptr_t free_CRT_INIT_10316696(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define free_CRT_INIT_10316696(sp, ...) (free_CRT_INIT_10316696)(__VA_ARGS__)
-#endif
+
 uintptr_t free_DllMainCRTStartup_1031676f(uint32_t pnx_entry, void *self, uint32_t arg1, uint32_t arg3, uintptr_t in_df, uintptr_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t in_fs_base, uint32_t in_zf, uintptr_t machine_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
@@ -498,7 +487,7 @@ E_10316795:;
 E_1031679e:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t2 = (struct o_1000f5a0_v174 **)((struct o_1000f5a0_v174 **)(XI_CALL_AT(-16, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)esi, (uintptr_t)arg3)));
+    t2 = (struct o_1000f5a0_v174 **)XI_CALL_AT(-16, (uintptr_t)eax, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)esi, (uintptr_t)arg3);
     t3 = ((void *)(*out_ecx));
     t4 = (*out_edx);
     eax = (uintptr_t)t2;
@@ -516,7 +505,7 @@ E_103167a7:;
         l_1c.f_0 = arg1;
         l_14.f_0 = arg3;
         pnx_callee_eax = (*out_eax);
-        t5 = free_CRT_INIT_10316696(-32, 0x0u, ecx, esi, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx);
+        t5 = (XI_AT(-32) free_CRT_INIT_10316696(0u, (void *)ecx, esi, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
     }
     t6 = ((void *)(*out_ecx));
     t7 = (*out_edx);
@@ -556,7 +545,7 @@ E_103167cb:;
         l_1c.f_0 = arg1;
         l_14.f_0 = arg3;
         pnx_callee_eax = (*out_eax);
-        t11 = free_CRT_INIT_10316696(-32, 0x0u, ecx, eax, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx);
+        t11 = (XI_AT(-32) free_CRT_INIT_10316696(0u, (void *)ecx, eax, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
     }
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -581,7 +570,7 @@ E_103167dc:;
         l_1c.f_0 = arg1;
         l_14.f_0 = arg3;
         pnx_callee_eax = (*out_eax);
-        t14 = free_CRT_INIT_10316696(-32, 0x0u, ecx, esi, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx);
+        t14 = (XI_AT(-32) free_CRT_INIT_10316696(0u, (void *)ecx, esi, in_df, (*out_ebp), (*out_ebx), (*out_edi), edx, (*out_esi), in_fs_base, &pnx_callee_eax, out_ecx, out_edx));
     }
     t15 = (uint32_t)(*out_ecx);
     t16 = (uint32_t)(*out_edx);
@@ -621,7 +610,6 @@ E_10316802:;
     return 0u;
 }
 
-#undef free_CRT_INIT_10316696
 #undef l_10
 #undef l_14
 #undef l_1c

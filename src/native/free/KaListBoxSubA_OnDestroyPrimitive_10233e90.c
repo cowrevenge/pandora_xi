@@ -8,9 +8,9 @@ uintptr_t KaListBoxSubA_OnDestroyPrimitive(uint32_t pnx_entry, struct o_10233e90
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -34,15 +34,15 @@ uintptr_t KaListBoxSubA_OnDestroyPrimitive(uint32_t pnx_entry, struct o_10233e90
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10233e9f;
         case 2:
             eax = (*out_eax);
             edx = (*out_edx);
             self = machine_esi;
-            in_esi = l_4;
-            *out_esi = l_4;
+            in_esi = l_4.f_0;
+            *out_esi = l_4.f_0;
             goto E_10233eb2;
         case 3:
             eax = (*out_eax);
@@ -57,16 +57,16 @@ uintptr_t KaListBoxSubA_OnDestroyPrimitive(uint32_t pnx_entry, struct o_10233e90
         default:
             break;
     }
-    t1 = ((XI_AT(-8) menu_abisortw_fn_10221f20((struct o_10221f20_0 *)self, in_edx, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-8) menu_abisortw_fn_10221f20((struct o_101f4a00_v16 *)self, in_edx, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
-    if (self->f_64_1 == 0u)
+    if (self->f_64 == 0u)
     {
-        eax = (t1 & 0xffffff00u) | self->f_64_1;
+        eax = (t1 & 0xffffff00u) | self->f_64;
         edx = t2;
     }
     else
     {
-        eax = (t1 & 0xffffff00u) | self->f_64_1;
+        eax = (t1 & 0xffffff00u) | self->f_64;
         edx = t2;
     E_10233e9f:;
         *out_eax = eax;
@@ -80,13 +80,13 @@ uintptr_t KaListBoxSubA_OnDestroyPrimitive(uint32_t pnx_entry, struct o_10233e90
         edx = t4;
     }
 E_10233eb2:;
-    if (self->f_65_1 == 0u)
+    if (self->f_65 == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_65_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_65;
     }
     else
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | self->f_65_1;
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_65;
     E_10233eba:;
         *out_eax = eax;
         *out_edx = edx;

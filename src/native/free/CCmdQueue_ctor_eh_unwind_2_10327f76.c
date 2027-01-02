@@ -1,13 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327f76.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327f76 */
+#define XI_TYPED
 #include "CCmdQueue_ctor_eh_unwind_2_10327f76.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-uint32_t CCmdQueue_ctor_eh_unwind_2(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t CCmdQueue_ctor_eh_unwind_2(uint32_t in_eax, struct o_n22928 **in_ebp, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t in_fs_base)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-return (CGenericList_dtor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) + 0x38u), in_edx, 0u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), *out_eax);
-    return 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ecx = 0u;
+    uintptr_t reg_edx = in_edx;
+    uint32_t reg_esi = 0u;
+    return ((XI_AT(0) CGenericList_dtor((struct o_10269ac0_0 *)(&in_ebp[-4]->f_38), in_edx, reg_esi, (struct o_10005a40_v6732 *)in_fs_base, &pnx_callee_eax, &reg_ecx, &reg_edx)), (uint32_t)pnx_callee_eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CCmdQueue_ctor_eh_unwind_2(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CCmdQueue_ctor_eh_unwind_2((a0), (struct o_n22928 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5)))

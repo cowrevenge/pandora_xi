@@ -7,14 +7,13 @@ void pol_viewer_api_slot_298_wrapper(uint32_t param_1, uint32_t in_ecx, uintptr_
 {
     uint32_t in0_edx = (uint32_t)(*out_edx);
     uint32_t in_edx = in0_edx;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     *out_eax = param_1;
     *out_edx = in_edx;
-    pol_viewer_api_slot_298(((void *)(*out_ecx)), (uint32_t)(*out_edx));
-    t1 = 0u;
+    t1 = pol_viewer_api_slot_298(((void *)(*out_ecx)), (uint32_t)(*out_edx));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

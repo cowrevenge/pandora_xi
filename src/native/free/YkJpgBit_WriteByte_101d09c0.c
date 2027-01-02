@@ -1,23 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d09c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d09c0 */
+#define XI_TYPED
 #include "YkJpgBit_WriteByte_101d09c0.h"
 
-uint32_t YkJpgBit_WriteByte(uint32_t param_1, uint32_t param_2)
+uintptr_t YkJpgBit_WriteByte(struct o_101d09c0_0 *param_1, uint32_t param_2)
 {
-    uint32_t eax;
-    uint32_t t1;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu)) >= (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1 + 0x10u)))
+    uintptr_t eax;
+    uintptr_t t1;
+    if (((int32_t)param_1->f_c) >= ((int32_t)param_1->f_10))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu));
+        eax = param_1->f_c;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu));
-        xi_st8(XI_PTR(unsigned char *, eax + xi_ld32(XI_PTR(unsigned char *, param_1 + 8u))), (uint8_t)((uint8_t)param_2));
-        t1 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0xcu)) + 1u;
-        xi_st32(XI_PTR(unsigned char *, param_1 + 0xcu), (uint32_t)(t1));
+        eax = param_1->f_c;
+        *(uint8_t *)(eax + param_1->f_8) = (uint8_t)((uint8_t)param_2);
+        t1 = (uint32_t)param_1->f_c + 1u;
+        param_1->f_c = t1;
         eax = t1;
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkJpgBit_WriteByte(a0, a1) ((uint32_t)(uintptr_t)YkJpgBit_WriteByte((struct o_101d09c0_0 *)(uintptr_t)(a0), (a1)))

@@ -7,33 +7,17 @@
 #include "YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a_10205440.h"
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.h"
 #include "YkWndParty_MasterCallBack_10205420.h"
-
-/* not converted yet: YkWndParty_OnDrawCalc */
-#ifdef XI_JUDGE32
 #include "YkWndParty_OnDrawCalc_102056c0.h"
-#ifdef XI_STACK
-#define YkWndParty_OnDrawCalc(sp, a0, a1, a2, a3, a5, a6, a7) (YkWndParty_OnDrawCalc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#else
-#define YkWndParty_OnDrawCalc(sp, a0, a1, a2, a3, a5, a6, a7) (YkWndParty_OnDrawCalc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
-#endif
-#else
-extern void YkWndParty_OnDrawCalc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndParty_OnDrawCalc(sp, ...) (YkWndParty_OnDrawCalc)(__VA_ARGS__)
-#endif
+
 uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-#ifdef XI_STACK
-#define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#else
-    struct o_100013c0_t3 l_8;
-#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
-    uintptr_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
+    uint32_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t loc_8;
@@ -46,7 +30,7 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
     uintptr_t t14;
     uintptr_t t15;
     uintptr_t t16;
-    uint32_t t17;
+    uintptr_t t17;
     uintptr_t t18;
     uintptr_t t19;
     uintptr_t t2;
@@ -56,7 +40,7 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
     uintptr_t t23;
     uintptr_t t24;
     uintptr_t t25;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
@@ -79,10 +63,8 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
         t8 = (*out_edx);
         *out_edx = t8;
         {
-            l_8.f_0 = 6u;
             pnx_callee_esi = reg_esi;
-            (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uintptr_t)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi));
-            t9 = 0u;
+            t9 = (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((struct o_1000f790_v123 *)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi, 6u));
         }
         t10 = (*out_edx);
         eax = t9;
@@ -95,10 +77,8 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
         {
-            l_8.f_0 = 7u;
             pnx_callee_esi = reg_esi;
-            (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uintptr_t)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi));
-            t3 = 0u;
+            t3 = (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((struct o_1000f790_v123 *)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi, 7u));
         }
         t4 = (*out_edx);
         *out_edx = t4;
@@ -121,18 +101,14 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
         {
-            l_8.f_0 = 4u;
             pnx_callee_esi = reg_esi;
-            (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uintptr_t)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi));
-            t17 = 0u;
+            t17 = (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((struct o_1000f790_v123 *)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi, 4u));
         }
         t18 = (*out_edx);
         *out_edx = t18;
         {
-            l_8.f_0 = 5u;
             pnx_callee_esi = reg_esi;
-            (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((uintptr_t)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi));
-            t19 = 0u;
+            t19 = (XI_AT(-12) YkWndPartyLeader1_YkWndPartyLeader1_do_GetButtonStatus_a((struct o_1000f790_v123 *)self, (*out_eax), reg_edi, &reg_ecx, out_edx, &pnx_callee_esi, 5u));
         }
         t20 = (*out_edx);
         eax = t19;
@@ -156,7 +132,7 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
     *out_edx = edx;
     {
         pnx_callee_eax = (*out_eax);
-        t21 = (YkWndParty_MasterCallBack(&pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+        t21 = ((XI_AT(-64) YkWndParty_MasterCallBack(&pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     }
     t22 = (*out_edx);
     if (((uint8_t)t21) == 0u)
@@ -178,14 +154,11 @@ uintptr_t YkWndPartyLeader1_fn_102061e0(struct o_102054a0_0 *self, uint32_t arg1
     t23 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t23;
-    t24 = (YkWndParty_OnDrawCalc(-12, (uintptr_t)self, arg1, (*out_eax), (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
+    t24 = ((XI_AT(-12) YkWndParty_OnDrawCalc((struct o_102056c0_0 *)self, arg1, (uint32_t)(*out_eax), (*out_edx), &pnx_callee_eax, &reg_ecx, out_edx)), pnx_callee_eax);
     t25 = (*out_edx);
     *out_edx = t25;
     return t24;
 }
-
-#undef YkWndParty_OnDrawCalc
-#undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndPartyLeader1_fn_102061e0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) YkWndPartyLeader1_fn_102061e0((struct o_102054a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

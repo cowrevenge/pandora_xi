@@ -19,11 +19,10 @@ L_101bc8c0:;
     *out_eax = t1;
     *out_edx = (uintptr_t)(*self);
     t2 = *self;
-    t3 = XI_CALL_AT(0, (uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)arg2);
+    t3 = XI_CALL_AT(-4, (uintptr_t)t2->f_8, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)arg2);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
-    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

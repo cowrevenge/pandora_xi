@@ -13,10 +13,10 @@ uintptr_t ntGameMoonPerGet(uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, 
 {
     XI_ENTER
 #ifdef XI_STACK
-#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#define arg_at_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
 #else
-    uintptr_t a_4;
-    a_4 = arg_0x4;
+    uintptr_t arg_at_4;
+    arg_at_4 = arg_0x4;
 #endif
     double d5;
     uint32_t eax;
@@ -33,7 +33,7 @@ uintptr_t ntGameMoonPerGet(uint32_t in_fswx, uintptr_t arg_0x4, double *pnx_st, 
     t3 = xi_divu((cow_qhi(q1) + (((uint32_t)t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     t4 = xi_modu((cow_qhi(q1) + (((uint32_t)t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     arg_0x4 = (uint32_t)(t4 - 4u);
-    a_4 = arg_0x4;
+    arg_at_4 = arg_0x4;
     d5 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_10331ce8));
     if (!(d5 < ((double)g_103295d8)))
     {
@@ -75,7 +75,7 @@ L_10103c01:;
 }
 
 #undef free_ftol_10311c6c
-#undef a_4
+#undef arg_at_4
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define ntGameMoonPerGet(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a1) ntGameMoonPerGet((a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

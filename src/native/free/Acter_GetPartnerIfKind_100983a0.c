@@ -39,7 +39,7 @@ L_100983af:;
         return;
     }
 L_100983c0:;
-    if (((uint32_t)((struct o_10077cf0_v12 *)eax)->f_120_4 >> 9u) & 1u)
+    if (((uint32_t)((struct o_10077950_v12 *)eax)->f_120_4 >> 9u) & 1u)
     {
         goto L_100983d1;
     }
@@ -49,7 +49,7 @@ L_100983c0:;
         return;
     }
 L_100983d1:;
-    t1 = ((struct o_10077cf0_v12 *)eax)->f_a0;
+    t1 = ((struct o_10077950_v12 *)eax)->f_a0;
     *out_eax = eax;
     t2 = CYyObject_IsKindOf((uintptr_t *)t1, (uintptr_t)(&g_10330ebc), in_edx, &pnx_callee_eax, out_edx);
     eax = t2;

@@ -1,24 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101afc40 */
 #define XI_TYPED
 #include "FsSkb__openConfig_101afc40.h"
+#include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
 #include "CTkMenuMng_CreateDrawMenu_1015e350.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 #include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
 #include "FsTextInput_FsTextInput_closeCommandline_101b5800.h"
 #include "TargetMenu_MenuForwardItem8_1015dbb0.h"
 
-/* not converted yet: CTkMenuMng_CTkMenuMng_IsPropertyWindow */
-#ifdef XI_JUDGE32
-#include "CTkMenuMng_CTkMenuMng_IsPropertyWindow_1015ecc0.h"
-#ifdef XI_STACK
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#else
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(CTkMenuMng_CTkMenuMng_IsPropertyWindow)((struct CTkMenuMng *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
-#endif
-#else
-extern uintptr_t CTkMenuMng_CTkMenuMng_IsPropertyWindow(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CTkMenuMng_CTkMenuMng_IsPropertyWindow(sp, ...) (CTkMenuMng_CTkMenuMng_IsPropertyWindow)(__VA_ARGS__)
-#endif
 uint32_t FsSkb__openConfig(struct o_101afc40_0 *self, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
@@ -62,7 +51,7 @@ uint32_t FsSkb__openConfig(struct o_101afc40_0 *self, uintptr_t in_ebx, uint32_t
     eax = ((uint32_t)eax & 0xffffff00u) | self->f_1c->f_f0ec;
     *out_eax = (uint32_t)eax;
     *out_edx = in_edx;
-    t1 = CTkMenuMng_CTkMenuMng_IsPropertyWindow(-12, (uintptr_t)(&g_10621838), 0x20000u, (*out_edx), reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi);
+    t1 = (XI_AT(-12) CTkMenuMng_CTkMenuMng_IsPropertyWindow((void *)(&g_10621838), 0x20000u, (*out_edx), reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi));
     t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
@@ -127,8 +116,6 @@ L_101afca3:;
 L_101afcd4:;
     return (uint32_t)eax & 0xffffff00u;
 }
-
-#undef CTkMenuMng_CTkMenuMng_IsPropertyWindow
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsSkb__openConfig(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FsSkb__openConfig((struct o_101afc40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

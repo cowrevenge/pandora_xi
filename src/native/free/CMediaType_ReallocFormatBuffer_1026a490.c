@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaType_ReallocFormatBuffer_1026a490.h"
 
-uintptr_t CMediaType_ReallocFormatBuffer(uint32_t pnx_entry, struct o_1026a490_1 *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10001e70_v187 *machine_ebp, struct o_1026a490_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uintptr_t CMediaType_ReallocFormatBuffer(uint32_t pnx_entry, struct o_1026a490_1 *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10001520_v178 *machine_ebp, struct o_1026a490_1 *machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
@@ -20,9 +20,9 @@ uintptr_t CMediaType_ReallocFormatBuffer(uint32_t pnx_entry, struct o_1026a490_1
     uintptr_t edi;
     uint32_t edx;
     uintptr_t esi;
-    struct o_10001e70_v187 *t1;
+    struct o_10001520_v178 *t1;
     uint32_t t2;
-    struct o_10001e70_v187 *t3;
+    struct o_10001520_v178 *t3;
     uintptr_t t4;
     uint32_t t5;
     switch (pnx_entry)
@@ -188,7 +188,7 @@ L_1026a4a9:;
 E_1026a4a9:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = (struct o_10001e70_v187 *)((struct o_10001e70_v187 *)(XI_CALL_AT(-12, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1)));
+    t1 = (struct o_10001520_v178 *)XI_CALL_AT(-12, (uintptr_t)g_103294ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     if (t1 != 0)
     {
@@ -232,7 +232,7 @@ E_1026a4ce:;
     E_1026a4d8:;
         t3 = self->f_44;
         esi = (uintptr_t)t3;
-        edi = (uintptr_t)((struct o_10001e70_v187 *)ebp);
+        edi = (uintptr_t)((struct o_10001520_v178 *)ebp);
         ecx = eax >> 2u;
         while ((uint32_t)ecx)
         {
@@ -257,13 +257,13 @@ E_1026a4ce:;
     }
 E_1026a4fb:;
     self->f_40 = arg1;
-    self->f_44 = ((struct o_10001e70_v187 *)ebp);
+    self->f_44 = ((struct o_10001520_v178 *)ebp);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
     *out_edx = edx;
-    return (uintptr_t)((struct o_10001e70_v187 *)ebp);
+    return (uintptr_t)((struct o_10001520_v178 *)ebp);
     return eax;
 }
 
@@ -272,4 +272,4 @@ E_1026a4fb:;
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_ReallocFormatBuffer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CMediaType_ReallocFormatBuffer(((a0) == 0x1026a4a0u ? 1u : (a0) == 0x1026a4a9u ? 2u : (a0) == 0x1026a4b9u ? 3u : (a0) == 0x1026a4bdu ? 4u : (a0) == 0x1026a4c6u ? 5u : (a0) == 0x1026a4ceu ? 6u : (a0) == 0x1026a4d2u ? 7u : (a0) == 0x1026a4d6u ? 8u : (a0) == 0x1026a4d8u ? 9u : (a0) == 0x1026a4fbu ? 10u : 0u), (struct o_1026a490_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10001e70_v187 *)(uintptr_t)(a9), (struct o_1026a490_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))
+#define CMediaType_ReallocFormatBuffer(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uint32_t)(uintptr_t)(XI_SP(a13) CMediaType_ReallocFormatBuffer(((a0) == 0x1026a4a0u ? 1u : (a0) == 0x1026a4a9u ? 2u : (a0) == 0x1026a4b9u ? 3u : (a0) == 0x1026a4bdu ? 4u : (a0) == 0x1026a4c6u ? 5u : (a0) == 0x1026a4ceu ? 6u : (a0) == 0x1026a4d2u ? 7u : (a0) == 0x1026a4d6u ? 8u : (a0) == 0x1026a4d8u ? 9u : (a0) == 0x1026a4fbu ? 10u : 0u), (struct o_1026a490_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (struct o_10001520_v178 *)(uintptr_t)(a9), (struct o_1026a490_1 *)(uintptr_t)(a10), (a11), (a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19), (uintptr_t *)(uintptr_t)(a20))))

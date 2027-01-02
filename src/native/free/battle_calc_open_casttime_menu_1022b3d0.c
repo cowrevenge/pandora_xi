@@ -1,46 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022b3d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022b3d0 */
+#define XI_TYPED
 #include "battle_calc_open_casttime_menu_1022b3d0.h"
 #include "Acter_NoneOfIdsInTable_shared_step_1021e670.h"
 #include "CastBarMenu_open_1012c1d0.h"
 
-uint32_t battle_calc_open_casttime_menu(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uintptr_t battle_calc_open_casttime_menu(void *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t *out_eax)
 {
-    uint32_t reg_ebx = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t eax;
-    uint32_t esi;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t reg_ebx = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_esi = 0u;
+    uintptr_t eax;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-
-    if ((XI_GLOBAL(uint32_t, 0x10667a74u)) == 0u)
+    uintptr_t t3;
+    if (g_10667a74 == 0)
     {
         eax = in_eax;
     }
     else
     {
-        esi = (XI_GLOBAL(uint32_t, 0x10667a74u));
-        if ((XI_GLOBAL(uint32_t, 0x1057817cu)) == 0u)
+        esi = g_10667a74;
+        if (g_1057817c == 0)
         {
-            eax = (XI_GLOBAL(uint32_t, 0x1057817cu));
+            eax = g_1057817c;
         }
         else
         {
             t1 = Acter_NoneOfIdsInTable_shared_step(0x30u);
-            if ((uint8_t)t1 != 0u)
+            if (((uint8_t)t1) != 0u)
             {
                 eax = t1;
             }
             else
             {
-                t2 = xi_ld8(XI_PTR(unsigned char *, esi + (uint16_t)arg1 * 0x64u + 0xcu));
+                t2 = *(uint8_t *)((unsigned char *)esi + 12 + ((uint16_t)arg1) * 100);
                 *out_eax = t2;
-                t3 = CastBarMenu_open(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057817cu))), 0u, reg_ebx, reg_edi, reg_esi, 0u, (pnx_sp0_src - 0x10u), t2 * 0x14u);
+                t3 = (XI_AT(-16) CastBarMenu_open((struct o_1012c1d0_0 *)g_1057817c, 0u, reg_ebx, reg_edi, reg_esi, 0u, t2 * 0x14u));
                 eax = t3;
             }
         }
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define battle_calc_open_casttime_menu(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) battle_calc_open_casttime_menu((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

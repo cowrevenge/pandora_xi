@@ -17,9 +17,9 @@ uintptr_t menu_cmbhwin_fn_101ebef0(struct o_101ebef0_0 *param_1, uint32_t in_eax
     reg_eax = (uintptr_t)param_1;
     *out_edx = (uintptr_t)param_1->f_58->f_0;
     t2 = param_1->f_58->f_0;
-    t3 = XI_CALL((uintptr_t)t2->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)param_1->f_58, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)t1);
+    t3 = XI_CALL((uintptr_t)(*(uint32_t *)((unsigned char *)t2 + 24)), 0x12u, (uintptr_t)0u, (uintptr_t)param_1->f_58, (uintptr_t)0u, 2u, (uintptr_t)param_1, (uintptr_t)t1);
     t4 = (*out_edx);
-    eax = reg_eax;
+    eax = t3;
     edx = t4;
     reg_esi = in_esi;
     *out_edx = edx;

@@ -35,7 +35,7 @@ L_1022a7ed:;
     eax = (uintptr_t)(*((struct o_10024a70_8 **)eax));
     return 0xffffffffu;
 L_1022a7f9:;
-    t1 = (KaListBox_get_entry_get_member_helper((struct o_10057e10_v161 *)((struct o_10024a70_8 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t1 = (KaListBox_get_entry_get_member_helper((struct o_1004e8d0_v10344 *)((struct o_10024a70_8 *)eax), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     return (uint32_t)((int16_t)t1);
     return eax;
 }

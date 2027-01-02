@@ -3,21 +3,21 @@
 #include "SoundVolume_SendStopToLobby_10036b90.h"
 #include "SqsSeStop_10246020.h"
 
-uint32_t SoundVolume_SendStopToLobby(struct o_10036230_v29 *self, struct o_10035fb0_v13 *arg1)
+uintptr_t SoundVolume_SendStopToLobby(struct o_10036b90_0 *self, struct o_10035fb0_v13 *arg1)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t reg_eax = 0u;
+    uintptr_t reg_eax = 0u;
     uintptr_t reg_ebx = 0u;
     uintptr_t reg_ecx = (uintptr_t)self;
     uint32_t reg_edi = 0u;
     uintptr_t reg_edx = 0u;
     uint32_t reg_esi = 0u;
-    uintptr_t eax;
+    uint32_t eax;
     uintptr_t ecx;
     uint32_t t1;
     uintptr_t t2;
-    t1 = g_104638f5.f_0;
-    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    t1 = g_104638f5;
+    *((uint8_t *)((unsigned char *)&g_10463908.f_0_4 + 1)) = (uint8_t)1u;
     if (((uint8_t)t1) != 0u)
     {
         if (g_1046393c != 0)
@@ -46,4 +46,4 @@ L_10036bd3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SoundVolume_SendStopToLobby(a0, a1, a2) SoundVolume_SendStopToLobby((struct o_10036230_v29 *)(uintptr_t)(a0), (struct o_10035fb0_v13 *)(uintptr_t)(a1))
+#define SoundVolume_SendStopToLobby(a0, a1, a2) ((uint32_t)(uintptr_t)SoundVolume_SendStopToLobby((struct o_10036b90_0 *)(uintptr_t)(a0), (struct o_10035fb0_v13 *)(uintptr_t)(a1)))

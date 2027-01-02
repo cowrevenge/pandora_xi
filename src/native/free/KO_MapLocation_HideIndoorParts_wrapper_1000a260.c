@@ -1,30 +1,19 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000a260 */
 #define XI_TYPED
 #include "KO_MapLocation_HideIndoorParts_wrapper_1000a260.h"
-
-/* not converted yet: KO_MapLocation_HideIndoorParts */
-#ifdef XI_JUDGE32
 #include "KO_MapLocation_HideIndoorParts_1000a2b0.h"
-#ifdef XI_STACK
-#define KO_MapLocation_HideIndoorParts(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(KO_MapLocation_HideIndoorParts)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#else
-#define KO_MapLocation_HideIndoorParts(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(KO_MapLocation_HideIndoorParts)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
-#endif
-#else
-extern uintptr_t KO_MapLocation_HideIndoorParts(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define KO_MapLocation_HideIndoorParts(sp, ...) (KO_MapLocation_HideIndoorParts)(__VA_ARGS__)
-#endif
-uintptr_t KO_MapLocation_HideIndoorParts_wrapper(struct o_1000a1d0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
+
+uintptr_t KO_MapLocation_HideIndoorParts_wrapper(struct o_1000a200_0 *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
 #else
-    struct o_100013c0_t3 l_14;
-    struct o_100013c0_t3 l_10;
+    struct o_10005a40_v6732 l_14;
+    struct o_10005a40_v6732 l_10;
     struct o_100013c0_t3 l_c;
     struct o_100013c0_t3 l_8;
 #endif
@@ -45,18 +34,17 @@ uintptr_t KO_MapLocation_HideIndoorParts_wrapper(struct o_1000a1d0_0 *self, uint
         l_10.f_0 = arg2;
         l_c.f_0 = 0u;
         l_8.f_0 = 0u;
-        t2 = KO_MapLocation_HideIndoorParts(-24, 0x0u, (uintptr_t)self, arg1, reg_edi, reg_esi, reg_edi, reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+        t2 = (XI_AT(-24) KO_MapLocation_HideIndoorParts(0u, (struct o_1000a2b0_1 *)self, arg1, reg_edi, reg_esi, reg_edi, (struct o_1000a2b0_1 *)reg_esi, &pnx_callee_eax, &reg_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
 }
 
-#undef KO_MapLocation_HideIndoorParts
 #undef l_10
 #undef l_14
 #undef l_8
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KO_MapLocation_HideIndoorParts_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) KO_MapLocation_HideIndoorParts_wrapper((struct o_1000a1d0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))))
+#define KO_MapLocation_HideIndoorParts_wrapper(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) KO_MapLocation_HideIndoorParts_wrapper((struct o_1000a200_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))))

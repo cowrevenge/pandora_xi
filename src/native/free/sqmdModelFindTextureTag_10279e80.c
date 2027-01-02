@@ -20,12 +20,12 @@ void sqmdModelFindTextureTag(struct o_10279e80_0 *param_1, uintptr_t param_2, ui
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -116,7 +116,7 @@ L_10279eaa:;
     }
 L_10279ed2:;
     *out_eax = eax;
-    t4 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)param_1, 0u, esi, (*out_eax), (*out_edx), (struct o_10001e70_v187 *)(*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t4 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)param_1, 0u, esi, (*out_eax), (*out_edx), (struct o_10001520_v178 *)(*out_esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     eax = t4;
     reg_ebx = in_ebx;
     *out_esi = in_esi;

@@ -9,7 +9,7 @@ void CXiSkeletonActorRes_dtor(uintptr_t param_1, uint32_t param_2, uintptr_t in_
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (XI_AT(-8) XiSkeletonActor_fn_100d7050((struct o_100d7050_0 *)param_1, (uint32_t)(*out_edx), out_edx));
+    *out_eax = (XI_AT(-8) XiSkeletonActor_fn_100d7050((struct o_100d4330_v103 *)param_1, (uint32_t)(*out_edx), out_edx));
     if ((param_2 & 1) != 0)
     {
         *out_eax = Mem_FreeBlockMergeNeighbours((*out_edx), in_esi, &pnx_callee_edx);

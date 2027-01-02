@@ -1,20 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021ccb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021ccb0 */
+#define XI_TYPED
 #include "KmItem_KmItem_read_members_for_YkWndItem_MakeList_1021ccb0.h"
 
-uint32_t KmItem_KmItem_read_members_for_YkWndItem_MakeList(struct KmItem *self)
+uintptr_t KmItem_KmItem_read_members_for_YkWndItem_MakeList(struct o_1021c160_0 *self)
 {
-    uint32_t a = 0u;
-const uint32_t global = (XI_GLOBAL(uint32_t, 0x104DFD98u));
-
-    if (global == 0u)
+    uintptr_t eax;
+    if (g_104dfd98 != 0)
     {
-        return 1u;
+        eax = g_104dfd98;
+        goto L_1021ccbc;
     }
-
-    a = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->field_0x14)));
-    const uint32_t b = xi_ld32(XI_PTR(unsigned char *, global) + (104648));
-
-    return (global & 0xFFFFFF00u) | (a != b ? 1u : 0u);
-    return 0u;
+    eax = g_104dfd98;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_1021ccbc:;
+    return ((uint32_t)eax & 0xffffff00u) | (self->f_14 != ((struct o_10014220_v6 *)eax)->f_198c8);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KmItem_KmItem_read_members_for_YkWndItem_MakeList(a0) ((uint32_t)(uintptr_t)KmItem_KmItem_read_members_for_YkWndItem_MakeList((struct o_1021c160_0 *)(uintptr_t)(a0)))

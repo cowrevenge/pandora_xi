@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "DmsgText_GetPrefixByFlags_1025a750.h"
 
-void DmsgText_GetPrefixByFlags(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax)
+void DmsgText_GetPrefixByFlags(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax)
 {
-    uint32_t puVar1;
+    uintptr_t puVar1;
     if (param_1 != 0)
     {
         *out_eax = g_1038a2f0;
@@ -25,4 +25,4 @@ void DmsgText_GetPrefixByFlags(uint32_t param_1, uint32_t param_2, uint32_t para
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_GetPrefixByFlags(a0, a1, a2, a3) DmsgText_GetPrefixByFlags((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define DmsgText_GetPrefixByFlags(a0, a1, a2, a3) DmsgText_GetPrefixByFlags((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

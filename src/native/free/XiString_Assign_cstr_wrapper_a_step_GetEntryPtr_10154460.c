@@ -1,15 +1,9 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154460 */
 #define XI_TYPED
 #include "XiString_Assign_cstr_wrapper_a_step_GetEntryPtr_10154460.h"
-
-/* not converted yet: DmsgText_GetEntryPtr */
-#ifdef XI_JUDGE32
 #include "DmsgText_GetEntryPtr_10257510.h"
-#define DmsgText_GetEntryPtr(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(DmsgText_GetEntryPtr)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t DmsgText_GetEntryPtr(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uintptr_t XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(struct o_10082460_1 *arg1, uintptr_t in_edx)
+
+uintptr_t XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(struct o_100186c0_v21 *arg1, uintptr_t in_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uint32_t cf;
@@ -69,23 +63,21 @@ L_10154484:;
     }
     goto L_10154486;
 L_1015448d:;
-    t5 = ((uint32_t)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg1, 2u, eax, &pnx_callee_edx));
+    t5 = (uint32_t)DmsgText_GetEntryPtr(0u, (struct o_10257510_1 *)arg1, 2u, eax, &pnx_callee_edx);
     return t5;
 L_1015449f:;
-    t4 = ((uint32_t)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg1, 6u, eax, &pnx_callee_edx));
+    t4 = (uint32_t)DmsgText_GetEntryPtr(0u, (struct o_10257510_1 *)arg1, 6u, eax, &pnx_callee_edx);
     return t4;
 L_101544b1:;
-    t3 = DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg1, 8u, eax, &pnx_callee_edx);
+    t3 = DmsgText_GetEntryPtr(0u, (struct o_10257510_1 *)arg1, 8u, eax, &pnx_callee_edx);
     return t3;
 L_101544c3:;
-    t2 = ((uint32_t)DmsgText_GetEntryPtr(0x0u, (uintptr_t)arg1, 0xau, eax, &pnx_callee_edx));
+    t2 = (uint32_t)DmsgText_GetEntryPtr(0u, (struct o_10257510_1 *)arg1, 0xau, eax, &pnx_callee_edx);
     return t2;
 L_101544d5:;
     return (uintptr_t)(&g_103d3c84);
     return eax;
 }
 
-#undef DmsgText_GetEntryPtr
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(a0, a1, a2) ((uint32_t)(uintptr_t)XiString_Assign_cstr_wrapper_a_step_GetEntryPtr((struct o_10082460_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(a0, a1, a2) ((uint32_t)(uintptr_t)XiString_Assign_cstr_wrapper_a_step_GetEntryPtr((struct o_100186c0_v21 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

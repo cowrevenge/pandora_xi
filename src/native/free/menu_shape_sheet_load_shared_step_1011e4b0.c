@@ -1,23 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011e4b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011e4b0 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "menu_shape_sheet_load_shared_step_1011e4b0.h"
 
-uint32_t menu_shape_sheet_load_shared_step(uint32_t param_1, uint32_t *param_2, uint32_t param_3)
+uintptr_t menu_shape_sheet_load_shared_step(uintptr_t param_1, struct o_1011e4b0_1 *param_2, uint32_t param_3)
 {
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)));
-    esi = t1;
+    uintptr_t edi;
+    uintptr_t esi;
+    struct o_1011e4b0_v0 *t1;
+    struct o_1011e4b0_v0 *t2;
+    t1 = param_2->f_0;
+    esi = (uintptr_t)t1;
     edi = param_1;
     ecx = param_3 >> 2u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-4 : 4u); edi += (0u ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = ((struct o_1011e4b0_v5 *)esi)->f_0;
+        esi = (uint32_t)esi + (0u ? (-4) : 4u);
+        edi = (uint32_t)edi + (0u ? (-4) : 4u);
+        ecx--;
+    }
     ecx = param_3 & 3u;
-    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi)))); esi += (0u ? (uint32_t)-1 : 1u); edi += (0u ? (uint32_t)-1 : 1u); ecx--; }
-    t2 = param_3 + xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)));
-    xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(param_2)), (uint32_t)(t2));
-    return (uint32_t)(uintptr_t)(param_2);
+    while (ecx)
+    {
+        ((struct o_100384b0_v27 *)edi)->f_0_1 = (uint8_t)((struct o_1011e4b0_v12 *)esi)->f_0_1;
+        esi = (uint32_t)esi + (0u ? (-1) : 1u);
+        edi = (uint32_t)edi + (0u ? (-1) : 1u);
+        ecx--;
+    }
+    t2 = (struct o_1011e4b0_v0 *)(((unsigned char *)(param_2->f_0) + ((int32_t)param_3) * XI_BY(1, 5)));
+    param_2->f_0 = t2;
+    return (uintptr_t)param_2;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_shape_sheet_load_shared_step(a0, a1, a2) ((uint32_t)(uintptr_t)menu_shape_sheet_load_shared_step((uintptr_t)(uintptr_t)(a0), (struct o_1011e4b0_1 *)(uintptr_t)(a1), (a2)))

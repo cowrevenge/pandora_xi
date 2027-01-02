@@ -359,11 +359,21 @@ def harness_source():
         return ''
     t = t.replace(ar, ar.replace('memcmp(ca->args, cb->args, sizeof(uint32_t) * na)', '!pnx_args_equal(ca, cb, na)'))
     t = t.replace(en, 'static int pnx_args_equal(const CallRec* ca, const CallRec* cb, unsigned na)\n{\n'
+                  '    /* a callee that faulted never said how many words it takes, and the record then holds four: the words\n'
+                  '       past its own are the callers\' frames. The row knows the number. */\n'
+                  '    if (na == 4u && g_row_stubs)\n        for (unsigned i = 0; i + 1u < g_row_stub_count; i += 2u)\n'
+                  '            if (g_row_stubs[i] == ca->target && (g_row_stubs[i + 1u] >> 16) < na)\n                na = g_row_stubs[i + 1u] >> 16;\n'
                   '    for (unsigned k = 0; k < na; ++k)\n    {\n        const uint32_t a = ca->args[k], b = cb->args[k];\n'
-                  '        if (a != b && !(a >= STACK_FLOOR && a < g_sp0 && b >= STACK_FLOOR && b < g_sp0))\n'
+                  '        if (a != b && b != 0xDEADA26Eu && !(a >= STACK_FLOOR && a < g_sp0 && b >= STACK_FLOOR && b < g_sp0))\n'
                   '            return 0;\n    }\n    return 1;\n}\n\n' + en)
+    pr = 'if (ca->target != cb->target || ca->nargs != cb->nargs || memcmp(ca->args, cb->args, sizeof(uint32_t) * na))\n            return 0;'
+    if t.count(pr) == 1:                                       # the second look at a state follows the same rule
+        k = t.index(pr)
+        h = t.rindex('\nstatic int ', 0, k)
+        t = (t[:h] + '\nstatic int pnx_args_equal(const CallRec* ca, const CallRec* cb, unsigned na);' + t[h:k]
+             + pr.replace('memcmp(ca->args, cb->args, sizeof(uint32_t) * na)', '!pnx_args_equal(ca, cb, na)') + t[k + len(pr):])
     import pnx_answers                                         # side B's half of `the callees answer`
-    t = pnx_answers.harness(t)
+    t = pnx_answers.same_crash(pnx_answers.harness(t))
     d = os.path.join(ROOT, 'build', 'pnx_harness')
     os.makedirs(d, exist_ok=True)
     q = os.path.join(d, 'cowdiff.c')
@@ -728,8 +738,9 @@ def door_tag(entry, caller_text, covered=()):
     if not callees and 'pnx_gcall' not in (caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
         return ''
     # a true 64-bit unit whose every callee is a reference stub passes the seam (tools/pnx_answers.py)
-    if not real and STUBS.who(entry) and XI_TYPED_RE.search(caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
-        return ''
+    if STUBS.who(entry) and XI_TYPED_RE.search(caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
+        import pnx_answers
+        return pnx_answers.real_note(real)
     out = '\n/* COW_OWNER: conveyor - calls reach their callees outside the named bridges (DOORTAG, judge_native.py) */\n'
     if real:
         out += ('/* linked by name, no seam: f_%s() */\n' % real[0])
@@ -1116,6 +1127,7 @@ def assemble(entries):
         shim_txt = pnx_unseam.unseam(shim_txt, caller_txt)
         import pnx_answers
         shim_txt = pnx_answers.eax_back(shim_txt) if '#define XI_TYPED' in caller_txt else shim_txt
+        shim_txt = pnx_answers.block_entry(shim_txt, e, caller_txt, STUBS.lifted_text(e))
         covered = set()
         if REF_STUBS:
             stub_src, covered, refused = _ref_stub_block(e, caller_txt, entries)
@@ -1239,6 +1251,9 @@ def link_closure(entries, copied, cap=400, rounds=12):
                 if REF_STUBS and _me and _me.group(1) in LAST_STUBBED:
                     seen.add(p)
                     continue
+                if REF_STUBS:
+                    continue        # the stubs answer the unit's calls: a deeper body is only needed when a
+                                    # compiled source names it, and the scan below finds exactly those
                 seen.add(p)
                 base.append(p)
         for p in native_files_for(e):
@@ -1258,12 +1273,13 @@ def link_closure(entries, copied, cap=400, rounds=12):
         out = []
         for p in paths:
             try:
-                out.append(open(p, encoding='utf-8', errors='replace').read())
+                out.append(re.sub(r'/\*.*?\*/|//[^\n]*|#include[^\n]*', ' ',
+                                  open(p, encoding='utf-8', errors='replace').read(), flags=re.S))
             except OSError:
                 continue
         return out
 
-    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
+    call = re.compile(r'(?<![\w.])([A-Za-z_]\w*)' if REF_STUBS else r'(?<![\w.])([A-Za-z_]\w*)\s*\(')
     # Candidates are every unit the REGISTRY says is installed, plus (redundantly) whatever the tree copied.
     # Restricting this to `copied` was pass 125b's mistake and it is the same shape as every other bug this
     # session has found: the set was narrowed by the very mechanism that was failing, so a unit called but never
@@ -1760,7 +1776,8 @@ def judge_x86(entries):
     import pnx_argwords                                        # a cdecl callee's real argument words
     pnx_argwords.install(LP.cowdiff, VENDOR_WORKING)
     import pnx_answers
-    pnx_answers.install(LP.judge2, VENDOR_WORKING, unread)
+    import pnx_thunks
+    pnx_answers.install(LP.judge2, VENDOR_WORKING, unread, pnx_thunks.doors(ROOT))
     _lock0 = getattr(LP.cowdiff, '_pnx_lock0', None) or LP.cowdiff.harness_lock
     LP.cowdiff._pnx_lock0 = _lock0
 

@@ -5,20 +5,9 @@
 #include "MenuPanels_ConstructAllocEntries_102271b0.h"
 #include "MenuPanels_ConstructBuffersAt8_10228200.h"
 #include "MenuPanels_LoadNamedEntries_102271d0.h"
-
-/* not converted yet: MenuPanels_wraps_ctor_c */
-#ifdef XI_JUDGE32
 #include "MenuPanels_wraps_ctor_c_102278b0.h"
-#ifdef XI_STACK
-#define MenuPanels_wraps_ctor_c(sp, a0, a2, a3, a4, a5) (MenuPanels_wraps_ctor_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#else
-#define MenuPanels_wraps_ctor_c(sp, a0, a2, a3, a4, a5) (MenuPanels_wraps_ctor_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
-#endif
-#else
-extern void MenuPanels_wraps_ctor_c(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define MenuPanels_wraps_ctor_c(sp, ...) (MenuPanels_wraps_ctor_c)(__VA_ARGS__)
-#endif
-uintptr_t MenuPanels_CreateAndLoadEntries(uint32_t pnx_entry, void *self, uint32_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+uintptr_t MenuPanels_CreateAndLoadEntries(uint32_t pnx_entry, void *self, uintptr_t in_cf, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
@@ -148,7 +137,7 @@ E_1022775a:;
         {
             pnx_callee_eax = (*out_eax);
             pnx_callee_esi = reg_esi;
-            t4 = (MenuPanels_wraps_ctor_c(-4, (uintptr_t)((struct o_10227750_v53 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+            t4 = ((XI_AT(-4) MenuPanels_wraps_ctor_c((struct o_102278b0_0 *)((struct o_10227750_v53 *)eax), &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
         }
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -216,11 +205,11 @@ E_102277b0:;
     eax = t15;
     edx = t16;
 E_102277b7:;
-    *(&g_106671a4.f_10) = (struct o_102277e0_v23 *)eax;
+    *(&g_106671a4.f_10) = (struct o_100bf3e0_v1606 *)eax;
     *out_edx = edx;
     {
         pnx_callee_eax = eax;
-        return (XI_AT(0) MenuPanels_LoadNamedEntries(0u, (struct o_102271d0_1 *)eax, in_cf, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebp, (struct o_10153ef0_v30 *)reg_ebx, (struct o_102271d0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        return (XI_AT(0) MenuPanels_LoadNamedEntries(0u, (struct o_102271d0_1 *)eax, in_cf, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebp, (struct o_102271d0_9 *)reg_ebx, (struct o_102271d0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
 L_102277c3:;
 E_102277c3:;
@@ -228,11 +217,9 @@ E_102277c3:;
     *out_edx = edx;
     {
         pnx_callee_eax = 0u;
-        return (XI_AT(0) MenuPanels_LoadNamedEntries(0u, 0, in_cf, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebp, (struct o_10153ef0_v30 *)reg_ebx, (struct o_102271d0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+        return (XI_AT(0) MenuPanels_LoadNamedEntries(0u, 0, in_cf, reg_ebp, reg_ebx, reg_edi, edx, reg_esi, reg_ebp, (struct o_102271d0_9 *)reg_ebx, (struct o_102271d0_1 *)reg_edi, reg_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     }
 }
 
-#undef MenuPanels_wraps_ctor_c
-
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_CreateAndLoadEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) MenuPanels_CreateAndLoadEntries(((a0) == 0x1022775au ? 1u : (a0) == 0x10227761u ? 2u : (a0) == 0x10227768u ? 3u : (a0) == 0x1022776fu ? 4u : (a0) == 0x10227779u ? 5u : (a0) == 0x10227783u ? 6u : (a0) == 0x1022778au ? 7u : (a0) == 0x10227791u ? 8u : (a0) == 0x10227798u ? 9u : (a0) == 0x102277a2u ? 10u : (a0) == 0x102277a9u ? 11u : (a0) == 0x102277b0u ? 12u : (a0) == 0x102277b7u ? 13u : (a0) == 0x102277c3u ? 14u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))
+#define MenuPanels_CreateAndLoadEntries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)(XI_SP(a8) MenuPanels_CreateAndLoadEntries(((a0) == 0x1022775au ? 1u : (a0) == 0x10227761u ? 2u : (a0) == 0x10227768u ? 3u : (a0) == 0x1022776fu ? 4u : (a0) == 0x10227779u ? 5u : (a0) == 0x10227783u ? 6u : (a0) == 0x1022778au ? 7u : (a0) == 0x10227791u ? 8u : (a0) == 0x10227798u ? 9u : (a0) == 0x102277a2u ? 10u : (a0) == 0x102277a9u ? 11u : (a0) == 0x102277b0u ? 12u : (a0) == 0x102277b7u ? 13u : (a0) == 0x102277c3u ? 14u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))))

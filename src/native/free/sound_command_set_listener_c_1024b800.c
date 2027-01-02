@@ -3,7 +3,7 @@
 #include "sound_command_set_listener_c_1024b800.h"
 #include "sound_command_set_listener_c_inner_step_1024abf0.h"
 
-void sound_command_set_listener_c(struct o_1000bb90_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void sound_command_set_listener_c(struct o_10002130_13 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t edx;
@@ -19,8 +19,7 @@ void sound_command_set_listener_c(struct o_1000bb90_1 *param_1, uintptr_t *out_e
     *out_eax = (uintptr_t)param_1;
     *out_edx = param_1->f_0;
     t4 = param_1->f_0;
-    sound_command_set_listener_c_inner_step(t1, t4, t3, t2);
-    t5 = 0u;
+    t5 = sound_command_set_listener_c_inner_step(t1, t4, t3, t2);
     t6 = (uint32_t)(*out_edx);
     eax = t5;
     edx = t6;
@@ -32,4 +31,4 @@ void sound_command_set_listener_c(struct o_1000bb90_1 *param_1, uintptr_t *out_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sound_command_set_listener_c(a0, a1, a2, a3) sound_command_set_listener_c((struct o_1000bb90_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define sound_command_set_listener_c(a0, a1, a2, a3) sound_command_set_listener_c((struct o_10002130_13 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

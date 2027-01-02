@@ -231,14 +231,14 @@ void Thread_ResumeAndWait(uint32_t pnx_entry, uintptr_t self, uint32_t in_ebp, u
     }
     eax = ((struct o_100396a0_1 *)self)->f_8;
 E_100396ad:;
-    if (((struct o_100396a0_1 *)self)->f_4 != 1u)
+    if (((struct o_100396a0_1 *)self)->f_4_1 != 1u)
     {
-        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4;
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4_1;
         edx = in_edx;
     }
     else
     {
-        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4;
+        ecx = ((uint32_t)self & 0xffffff00u) | ((struct o_100396a0_1 *)self)->f_4_1;
     E_100396b9:;
         *out_ecx = ecx;
         *out_edx = in_edx;
@@ -248,11 +248,11 @@ E_100396ad:;
         ecx = t1;
         edx = t2;
     E_100396c0:;
-        ((struct o_100396a0_1 *)self)->f_4 = (uint8_t)0u;
-        ((struct o_100396a0_1 *)self)->f_5 = (uint8_t)1u;
+        ((struct o_100396a0_1 *)self)->f_4_1 = (uint8_t)0u;
+        ((struct o_100396a0_1 *)self)->f_5_1 = (uint8_t)1u;
     }
 E_100396c7:;
-    t3 = ((struct o_100396a0_1 *)self)->f_5;
+    t3 = ((struct o_100396a0_1 *)self)->f_5_1;
     if (((uint8_t)t3) != 1u)
     {
         goto L_100396f8;
@@ -284,7 +284,7 @@ E_100396e7:;
     ecx = t8;
     edx = t9;
 E_100396ea:;
-    t10 = ((struct o_100396a0_1 *)self)->f_5;
+    t10 = ((struct o_100396a0_1 *)self)->f_5_1;
     if (((uint8_t)t10) == 1u)
     {
         goto L_100396d8;
@@ -297,7 +297,7 @@ E_100396ef:;
     return;
 L_100396f4:;
 E_100396f4:;
-    ((struct o_100396a0_1 *)self)->f_5 = (uint8_t)0u;
+    ((struct o_100396a0_1 *)self)->f_5_1 = (uint8_t)0u;
 L_100396f8:;
 E_100396f8:;
     *out_ebx = in_ebx;

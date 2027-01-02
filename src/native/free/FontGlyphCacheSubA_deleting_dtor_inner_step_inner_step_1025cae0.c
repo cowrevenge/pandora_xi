@@ -5,11 +5,11 @@
 void FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(void)
 {
     uintptr_t eax;
-    if (g_10669468 != 0)
+    if ((*((uintptr_t *)&g_10668c78.a_0[0].p_7f0)) != 0)
     {
-        eax = g_10669468;
+        eax = *((uintptr_t *)&g_10668c78.a_0[0].p_7f0);
         XI_CALL((uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
     }
-    g_10669468 = 0u;
+    *((uintptr_t *)&g_10668c78.a_0[0].p_7f0) = 0u;
     return;
 }

@@ -2,53 +2,36 @@
 #define XI_TYPED
 #include "menu_link_open_group_search_101e5c50.h"
 #include "FFWCaInitQueryGroupInfo_10103f60.h"
+#include "YkWndSearchList_OpenSearch_1020a9d0.h"
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
+#include "gcGroupComlinkActiveGet_100e9730.h"
 #include "menu_link_open_group_search_store_members_helper_10107660.h"
 #include "menu_link_open_group_search_store_members_helper_a_10107670.h"
 
-/* not converted yet: gcGroupComlinkActiveGet */
-#ifdef XI_JUDGE32
-#include "gcGroupComlinkActiveGet_100e9730.h"
-#define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-/* not converted yet: YkWndSearchList_OpenSearch */
-#ifdef XI_JUDGE32
-#include "YkWndSearchList_OpenSearch_1020a9d0.h"
-#ifdef XI_STACK
-#define YkWndSearchList_OpenSearch(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(YkWndSearchList_OpenSearch)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#else
-#define YkWndSearchList_OpenSearch(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22) ((uintptr_t)(uint32_t)(YkWndSearchList_OpenSearch)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
-#endif
-#else
-extern uintptr_t YkWndSearchList_OpenSearch(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#define YkWndSearchList_OpenSearch(sp, ...) (YkWndSearchList_OpenSearch)(__VA_ARGS__)
-#endif
 void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t in_df, uint32_t in_ebp, uintptr_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_20 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-32)))
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-4)))
-#define a_4 (*(struct o_10004eb0_0 *)(uintptr_t)(xi_my + (4)))
+#define l_4 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-4)))
+#define arg_at_4 (*(struct x_XiDateTime *)(uintptr_t)(xi_my + (4)))
 #else
     struct o_100013c0_t3 l_20;
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_18;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
     struct o_100013c0_t3 l_8;
-    struct o_10010020_4 l_4;
-    struct o_10004eb0_0 a_4;
-    a_4.f_0 = (uint32_t)arg1;
+    struct o_10005a40_v6732 l_4;
+    struct x_XiDateTime arg_at_4;
+    arg_at_4.tick_count = (uint32_t)arg1;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -68,7 +51,7 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
     uintptr_t t12;
     uintptr_t t2;
     uintptr_t t3;
-    struct o_10030c40_0 *t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
@@ -136,10 +119,10 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
     l_c.f_0 = arg1;
     l_10.f_0 = 0u;
     l_14.f_0 = 0u;
-    l_18.f_0 = (uintptr_t)(&a_4);
-    *out_eax = (uintptr_t)(&a_4);
+    l_18.f_0 = (uintptr_t)(&arg_at_4);
+    *out_eax = (uintptr_t)(&arg_at_4);
     *out_edx = in_edx;
-    t1 = gcGroupComlinkActiveGet((uintptr_t)self, arg1, (uintptr_t)(&a_4), 0u, 0u, (*out_eax), out_edx);
+    t1 = gcGroupComlinkActiveGet((uintptr_t)self, arg1, (uintptr_t *)(&arg_at_4), 0, 0u, (*out_eax), out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -154,12 +137,12 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
         edx = t3;
     E_101e5c6c:;
         *out_edi = arg1;
-        *out_eax = (uintptr_t)((struct o_10030c40_0 *)eax);
+        *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
         {
-            pnx_callee_eax = (uintptr_t)((struct o_10030c40_0 *)(*out_eax));
-            t4 = (gcCacheGetQueryGrpInfoArea(&pnx_callee_eax, out_ecx, out_edx), ((struct o_10030c40_0 *)pnx_callee_eax));
+            pnx_callee_eax = (*out_eax);
+            t4 = (gcCacheGetQueryGrpInfoArea(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
         }
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -170,14 +153,14 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
         }
         else
         {
-            eax = (uintptr_t)t4;
+            eax = t4;
             ecx = t5;
             edx = t6;
-            esi = (uintptr_t)t4;
+            esi = t4;
         E_101e5c77:;
-            l_c.f_0 = (uintptr_t)((struct o_10030c40_0 *)esi);
+            l_c.f_0 = (uintptr_t)((struct o_101e5c50_v64 *)esi);
             *out_edx = edx;
-            FFWCaInitQueryGroupInfo((struct o_10030c20_0 *)((struct o_10030c40_0 *)esi));
+            FFWCaInitQueryGroupInfo((struct o_10103f60_0 *)((struct o_101e5c50_v64 *)esi));
             t7 = (*out_edx);
             if (((uint8_t)arg1) == 1u)
             {
@@ -193,11 +176,11 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
             }
         E_101e5c8d:;
             l_c.f_0 = *((uintptr_t *)arg1);
-            l_10.f_0 = (uintptr_t)((struct o_100a8fb0_v426 *)esi);
+            l_10.f_0 = (uintptr_t)((struct o_10028930_9 *)esi);
             *out_eax = ((uint8_t)arg1) - 2u;
             *out_edx = *((uintptr_t *)arg1);
             t8 = *((uintptr_t *)arg1);
-            t9 = menu_link_open_group_search_store_members_helper_a((struct o_10107670_0 *)((struct o_100a8fb0_v426 *)esi), t8);
+            t9 = menu_link_open_group_search_store_members_helper_a((struct o_10028930_v89 *)((struct o_10028930_9 *)esi), t8);
             t10 = (*out_edx);
             eax = t9;
             edx = t10;
@@ -211,7 +194,7 @@ void menu_link_open_group_search(uint32_t pnx_entry, void *self, uintptr_t arg1,
             l_18.f_0 = 0u;
             l_1c.f_0 = esi;
             l_20.f_0 = 3u;
-            YkWndSearchList_OpenSearch(-36, 0x0u, (uintptr_t)g_10663524, 0u, 0u, arg1, 3u, esi, 0u, in_df, eax, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+            (XI_AT(-36) YkWndSearchList_OpenSearch(0u, (uintptr_t)g_10663524, 0u, 0u, arg1, 3u, esi, 0u, in_df, eax, reg_ebp, reg_ebx, (*out_edi), (*out_edx), (*out_esi), (*out_esi), &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
             loc_4 = l_4.f_0;
             loc_8 = l_8.f_0;
         }
@@ -223,10 +206,10 @@ E_101e5cc1:;
 L_101e5c9c:;
 E_101e5c9c:;
     l_c.f_0 = *((uintptr_t *)arg1);
-    l_10.f_0 = (uintptr_t)((struct o_100215c0_9 *)esi);
+    l_10.f_0 = (uintptr_t)((struct o_100394d0_v48 *)esi);
     *out_eax = arg1;
     *out_edx = edx;
-    t11 = menu_link_open_group_search_store_members_helper((struct o_1007c570_v69 *)((struct o_100215c0_9 *)esi), *((uintptr_t *)arg1));
+    t11 = menu_link_open_group_search_store_members_helper((struct o_10074e60_v26 *)((struct o_100394d0_v48 *)esi), *((uintptr_t *)arg1));
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -234,9 +217,7 @@ E_101e5c9c:;
     return;
 }
 
-#undef gcGroupComlinkActiveGet
-#undef YkWndSearchList_OpenSearch
-#undef a_4
+#undef arg_at_4
 #undef l_10
 #undef l_14
 #undef l_18

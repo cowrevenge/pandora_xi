@@ -4,7 +4,7 @@
 
 void CXiControlActor_IsWalkLock_Set(struct o_100a4680_0 *param_1, uint32_t param_2)
 {
-    param_1->f_fa_1 = (uint8_t)param_2;
+    param_1->f_fa = (uint8_t)param_2;
     return;
 }
 

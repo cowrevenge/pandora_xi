@@ -6,8 +6,8 @@ void XiZone_RestoreSavedFields(void)
 {
     if (g_10488978 != 0)
     {
-        ((struct o_10046380_v14 *)g_1065cb04)->f_138 = g_104882b0;
-        ((struct o_10046380_v14 *)g_1065cb04)->f_13c = *(&g_10489108.a_5e0[65]);
+        ((struct o_1003d9a0_v19 *)g_1065cb04)->f_138 = g_104882b0;
+        ((struct o_1003d9a0_v19 *)g_1065cb04)->f_13c = g_104897ec;
     }
     g_10488978 = 0;
     return;

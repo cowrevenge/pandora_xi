@@ -1,4 +1,5 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10153050 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
 #define XI_TYPED
 #include "TargetMenu_bit_math_small_10153050.h"
 
@@ -11,7 +12,7 @@ uint32_t TargetMenu_bit_math_small(uint32_t param1, uintptr_t param2, uint32_t e
     }
     else
     {
-        g_10578548[(int32_t)param1] = param2;
+        *(struct o_10153310_v1909 **)(r_10578548 + ((int32_t)param1) * XI_BY(4, 8)) = (struct o_10153310_v1909 *)param2;
         result = (param1 & 0xFFFFFF00u) | 1u;
     }
     *out_ecx = param2;

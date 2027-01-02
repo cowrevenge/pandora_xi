@@ -8,15 +8,15 @@ uint32_t OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv(
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_18 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_18 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_101768a0_v76 *)(uintptr_t)(xi_my + (-12)))
+#define l_c (*(struct o_10278eb0_v299 *)(uintptr_t)(xi_my + (-12)))
 #else
-    struct o_10010020_4 l_18;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_18;
+    struct o_10005a40_v6732 l_14;
     struct o_100013c0_t3 l_10;
-    struct o_101768a0_v76 l_c;
+    struct o_10278eb0_v299 l_c;
 #endif
     double d1;
     double d3;
@@ -29,12 +29,12 @@ uint32_t OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv(
     uint32_t t12;
     uintptr_t t13;
     uintptr_t t2;
-    struct o_100013c0_v172 *t4;
+    struct o_10037730_v6 *t4;
     uintptr_t t5;
     uintptr_t t6;
     double x0;
     l_10.f_0 = in_esi;
-    d1 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10040220_v657 *)g_1047bfa8)->f_eb0));
+    d1 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_1003d220_v238 *)g_1047bfa8)->f_eb0));
     t2 = g_1047bfa8;
     d3 = (double)g_103295d8;
     self->f_74 = (float)((float)d1);
@@ -50,7 +50,7 @@ uint32_t OnMove__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv(
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t4 = self->f_0;
-    t5 = XI_CALL_AT(-16, (uintptr_t)t4->f_18, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
+    t5 = XI_CALL_AT(-16, (uintptr_t)t4->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t6 = (*out_edx);
     *out_edx = t6;
     return ((uint32_t)t5 & 0xffffff00u) | 1u;
@@ -58,16 +58,16 @@ L_10043b34:;
     d7 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_8c) - ((double)self->f_80)) * xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, x0 / ((double)self->f_78)))) + ((double)self->f_80)));
     l_c.f_0 = (float)((float)d7);
     d8 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_90) - ((double)self->f_84)) * xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, x0 / ((double)self->f_78)))) + ((double)self->f_84)));
-    ((struct o_10014390_v713 *)&l_c.p_4)->f_0 = (float)((float)d8);
+    *((float *)&l_c.a_4[0]) = (float)((float)d8);
     d9 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_94) - ((double)self->f_88)) * xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, x0 / ((double)self->f_78)))) + ((double)self->f_88)));
-    ((struct o_10014390_v713 *)&l_c.p_8)->f_0 = (float)((float)d9);
+    *((float *)&l_c.a_4[1]) = (float)((float)d9);
     *out_eax = eax;
-    t10 = ((struct o_10043ab0_t3 *)(XI_AT(-20) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_34[0]), (*out_edx), out_edx)));
+    t10 = ((struct o_10043ab0_t3 *)(XI_AT(-20) YmAttachments_YmAttachments_GetCaster((struct o_1003b6d0_0 *)(&self->a_4[12]), (*out_edx), out_edx)));
     l_14.f_0 = (uintptr_t)(&l_c);
     t11 = self->f_7c;
     l_18.f_0 = t11;
     *out_edx = t11;
-    t12 = (XI_AT(-28) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)t10, t11, (struct o_1001e6d0_1 *)(&l_c), in_fswx, pnx_st, pnx_top, pnx_fcw));
+    t12 = (XI_AT(-28) XiDoorActor_SetDoorAngle((struct o_100acdb0_0 *)t10, t11, (struct o_1004e360_1 *)(&l_c), in_fswx, pnx_st, pnx_top, pnx_fcw));
     t13 = (*out_edx);
     *out_edx = t13;
     return t12 & 0xffffff00u;

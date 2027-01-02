@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012ada0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012ada0 */
+#define XI_TYPED
 #include "CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive_1012ada0.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
@@ -7,75 +7,93 @@
 #include "XiActorHandle_GetActor_10081550.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(struct o_1012ada0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t reg_ebx = 0u;
-    uint32_t reg_esi = 0u;
-    uint32_t in0_edx = (*out_edx);
-    uint32_t in_edx = in0_edx;
+    uintptr_t reg_esi = 0u;
+    uintptr_t in0_edx = (*out_edx);
+    uintptr_t in_edx = in0_edx;
     uint32_t in_ebx = 0u;
     uint32_t in_esi = 0u;
-    uint32_t in0_edi = (*out_edi);
+    uint32_t in0_edi = (uint32_t)(*out_edi);
     uint32_t in_edi = in0_edi;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    void *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     *out_edx = in_edx;
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), (*out_edx), reg_esi, (pnx_sp0_src - 0x10u), &pnx_callee_eax, out_edx);
-    t2 = (*out_ecx);
+    t1 = (XI_AT(-16) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), (*out_edx), reg_esi, &pnx_callee_eax, out_edx));
+    t2 = ((void *)(*out_ecx));
     t3 = (*out_edx);
     eax = t1;
-    ecx = t2;
+    ecx = (uintptr_t)t2;
     edx = t3;
-    if (eax == 0u) goto L_1012ae63;
-    if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u) goto L_1012ae63;
-    eax = (XI_GLOBAL(uint32_t, 0x1057876cu));
-    if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
+    if (eax == 0)
     {
-        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
+        goto L_1012ae63;
+    }
+    if (g_1057876c == 0)
+    {
+        goto L_1012ae63;
+    }
+    eax = g_1057876c;
+    if (g_10485f7a.f_0_2 == 0u)
+    {
+        eax = ((uint32_t)eax & 0xffff0000u) | g_10485f7a.f_0_2;
         esi = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
-        esi = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u));
-        eax = (uint32_t)(int16_t)eax;
+        eax = ((uint32_t)eax & 0xffff0000u) | g_10485f7a.f_0_2;
+        esi = g_10480af0.a_0[(int32_t)((uint32_t)((int16_t)((uint32_t)eax)))];
+        eax = (uint32_t)((int16_t)((uint32_t)eax));
     }
     *out_edx = edx;
-    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, ecx), 0u, eax, (*out_edx), (pnx_sp0_src - 0x14u), out_ecx, out_edx);
+    t4 = CTkMenuMng_fn_10087070((uintptr_t)((void *)ecx), 0u, eax, (*out_edx), out_ecx, out_edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
-    if ((uint8_t)eax != 0u) goto L_1012ae4f;
-    if (esi == 0u) goto L_1012adfe;
-    if (xi_ld32(XI_PTR(unsigned char *, esi + 0x170u)) == 2u) goto L_1012ae4f;
-    esi = xi_ld32(XI_PTR(unsigned char *, esi + 0x170u));
-    if (esi == 3u) goto L_1012ae4f;
-L_1012adfe: ;
+    if (((uint8_t)eax) != 0u)
+    {
+        goto L_1012ae4f;
+    }
+    if (((struct o_10084370_v0 *)esi) == 0)
+    {
+        goto L_1012adfe;
+    }
+    if (((struct o_10084370_v0 *)esi)->f_170 == 2u)
+    {
+        goto L_1012ae4f;
+    }
+    esi = ((struct o_10084370_v0 *)esi)->f_170;
+    if (((uint32_t)esi) == 3u)
+    {
+        goto L_1012ae4f;
+    }
+L_1012adfe:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
@@ -85,42 +103,45 @@ L_1012adfe: ;
     eax = t7;
     ecx = t8;
     edx = t9;
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x14u), (uint32_t)(eax));
+    param_1->f_14 = eax;
     *out_eax = eax;
     *out_edx = edx;
     t10 = (get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
     t11 = (*out_edx);
     eax = t10;
     edx = t11;
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x18u), (uint32_t)(eax));
+    param_1->f_18 = eax;
     esi = 1u;
-L_1012ae1a: ;
-    *out_edi = param_1;
+L_1012ae1a:;
+    *out_edi = (uintptr_t)param_1;
     *out_eax = eax;
-    t12 = CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u))), esi, 0u, edx, (pnx_sp0_src - 0x18u), out_edx);
+    t12 = (XI_AT(-24) CTkMenuCtrlData_DisableDrawButton((void *)param_1->f_8, esi, 0u, edx, out_edx));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
-    if ((int32_t)(esi + 1u) <= 13)
+    if (((int32_t)((uint32_t)esi + 1u)) <= 13)
     {
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_1012ae1a;
     }
-    xi_st16(XI_PTR(unsigned char *, param_1 + 0x50u), (uint16_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x52u), (uint8_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, param_1 + 0x60u), (uint32_t)(0x42700000u));
-    XI_GLOBAL(uint8_t, 0x10578174u) = (uint8_t)(0u);
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1 + 8u)) + 0x84u), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, param_1 + 0x53u), (uint8_t)(0u));
+    param_1->f_50 = (uint16_t)0u;
+    param_1->f_52 = (uint8_t)1u;
+    param_1->f_60 = 0x42700000u;
+    g_10578174 = (uint8_t)0u;
+    param_1->f_8->f_84 = (uint8_t)0u;
+    param_1->f_53 = (uint8_t)0u;
     reg_ebx = in_ebx;
     reg_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    { *out_eax = eax; return; }
-L_1012ae4f: ;
-    t14 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    {
+        *out_eax = eax;
+        return;
+    }
+L_1012ae4f:;
+    t14 = (uintptr_t)param_1->f_8;
     *out_edx = t14;
-    t15 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t14, 1u, eax, (*out_edx), (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_edx);
+    t15 = (XI_AT(-24) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t14, 1u, eax, (*out_edx), &pnx_callee_eax, out_edx));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -128,11 +149,14 @@ L_1012ae4f: ;
     reg_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    { *out_eax = eax; return; }
-L_1012ae63: ;
-    t17 = xi_ld32(XI_PTR(unsigned char *, param_1 + 8u));
+    {
+        *out_eax = eax;
+        return;
+    }
+L_1012ae63:;
+    t17 = (uintptr_t)param_1->f_8;
     *out_edx = edx;
-    t18 = CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t17, 1u, t17, (*out_edx), (pnx_sp0_src - 0x18u), &pnx_callee_eax, out_edx);
+    t18 = (XI_AT(-24) CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), (struct o_1015e790_1 *)t17, 1u, t17, (*out_edx), &pnx_callee_eax, out_edx));
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -140,5 +164,11 @@ L_1012ae63: ;
     reg_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    { *out_eax = eax; return; }
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CTkBattleMode_CTkBattleMode_OnInitialUpdatePrimitive((struct o_1012ada0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101360c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101360c0 */
+#define XI_TYPED
 #include "FFwFontSubA_OnDrawCalc_inner_step_101360c0.h"
 
-uint32_t FFwFontSubA_OnDrawCalc_inner_step(unsigned char *self)
+uint32_t FFwFontSubA_OnDrawCalc_inner_step(struct o_101360c0_0 *self)
 {
-uint32_t eax = xi_ld32(self + (8));
-    if (eax == 0u)
+    uintptr_t eax;
+    if (self->a_0[0].f_8 == 0)
     {
-        return 0u;
+        eax = self->a_0[0].f_8;
+        goto L_101360da;
     }
-
-    eax = (XI_GLOBAL(uint32_t, 0x10663740u));
-    if (eax == 0u)
+    if (g_10663740 == 0)
     {
-        return 0u;
+        eax = g_10663740;
+        goto L_101360da;
     }
-
-    uint32_t ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    if (ecx == 0u)
+    eax = g_10663740;
+    if (((struct o_10130a80_v322 *)eax)->f_8 == 0)
     {
-        return eax & 0xFFFFFF00u;
+        goto L_101360da;
     }
-
-    return (eax & 0xFFFFFF00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_101360da:;
+    return (uint32_t)eax & 0xffffff00u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFwFontSubA_OnDrawCalc_inner_step(a0) FFwFontSubA_OnDrawCalc_inner_step((struct o_101360c0_0 *)(uintptr_t)(a0))

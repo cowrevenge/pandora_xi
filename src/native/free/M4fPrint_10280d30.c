@@ -15,17 +15,17 @@
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
-void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void M4fPrint(uint32_t pnx_entry, void *self, struct o_10027e90_1 *arg1, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     XI_ENTER
 #ifdef XI_STACK
 #define l_28 (*(double *)(uintptr_t)(xi_my + (-40)))
 #define l_8 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(struct o_10005a40_v6146 *)(uintptr_t)(xi_my + (-4)))
 #else
     double l_28;
     struct o_100013c0_t3 l_8;
-    uintptr_t l_4;
+    struct o_10005a40_v6146 l_4;
 #endif
     uintptr_t pnx_callee_esi = 0u;
     double d14;
@@ -76,9 +76,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             ecx = (uintptr_t)((void *)(*out_ecx));
             edx = (*out_edx);
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280d3c;
         case 2:
             eax = (*out_eax);
@@ -86,9 +86,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280d67;
         case 3:
             eax = (*out_eax);
@@ -96,9 +96,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280d6d;
         case 4:
             eax = (*out_eax);
@@ -106,9 +106,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280d95;
         case 5:
             eax = (*out_eax);
@@ -116,9 +116,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280d9b;
         case 6:
             eax = (*out_eax);
@@ -126,9 +126,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280dc3;
         case 7:
             eax = (*out_eax);
@@ -136,9 +136,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280dc9;
         case 8:
             eax = (*out_eax);
@@ -146,9 +146,9 @@ void M4fPrint(uint32_t pnx_entry, void *self, struct o_10028170_0 *arg1, uintptr
             edx = (*out_edx);
             loc_28_d = l_28;
             in_edi = l_8.f_0;
-            in_esi = l_4;
+            in_esi = l_4.f_0;
             *out_edi = l_8.f_0;
-            *out_esi = l_4;
+            *out_esi = l_4.f_0;
             goto E_10280df1;
         default:
             break;
@@ -255,4 +255,4 @@ E_10280df1:;
 #undef l_8
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define M4fPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) M4fPrint(((a0) == 0x10280d3cu ? 1u : (a0) == 0x10280d67u ? 2u : (a0) == 0x10280d6du ? 3u : (a0) == 0x10280d95u ? 4u : (a0) == 0x10280d9bu ? 5u : (a0) == 0x10280dc3u ? 6u : (a0) == 0x10280dc9u ? 7u : (a0) == 0x10280df1u ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define M4fPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) M4fPrint(((a0) == 0x10280d3cu ? 1u : (a0) == 0x10280d67u ? 2u : (a0) == 0x10280d6du ? 3u : (a0) == 0x10280d95u ? 4u : (a0) == 0x10280d9bu ? 5u : (a0) == 0x10280dc3u ? 6u : (a0) == 0x10280dc9u ? 7u : (a0) == 0x10280df1u ? 8u : 0u), (void *)(uintptr_t)(a1), (struct o_10027e90_1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

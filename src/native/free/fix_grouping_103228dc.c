@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fix_grouping_103228dc.h"
 
-void fix_grouping(uint32_t pnx_entry, struct o_10064440_0 *arg1, uintptr_t in_eax, struct o_10004f10_18 *in_ecx, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t machine_edx, uintptr_t *out_esi)
+void fix_grouping(uint32_t pnx_entry, struct o_10067de0_1 *arg1, uintptr_t in_eax, struct o_10004f10_18 *in_ecx, uintptr_t in_edx, uintptr_t machine_eax, uintptr_t machine_edx, uintptr_t *out_esi)
 {
     struct o_100013c0_t3 l_4;
     uintptr_t eax;
@@ -110,9 +110,9 @@ E_103228dc:;
         ecx = (uint32_t)ecx + 1u;
     L_103228f4:;
     E_103228f4:;
-        if (((struct o_10064440_0 *)ecx)->f_0 != 0u)
+        if (((struct o_10067de0_1 *)ecx)->f_0 != 0u)
         {
-            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10064440_0 *)ecx)->f_0;
+            eax = ((uint32_t)eax & 0xffffff00u) | ((struct o_10067de0_1 *)ecx)->f_0;
             goto L_103228e7;
         }
     E_103228fa:;
@@ -126,7 +126,7 @@ E_103228fc:;
         goto L_103228f3;
     }
 E_10322900:;
-    eax = (uintptr_t)((struct o_10064440_0 *)ecx);
+    eax = (uintptr_t)((struct o_10067de0_1 *)ecx);
 L_10322902:;
 E_10322902:;
     t1 = ((struct o_10004f10_v370 *)eax)[1].f_0;
@@ -145,4 +145,4 @@ E_10322911:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fix_grouping(a0, a1, a2, a3, a4, a5, a6, a7, a8) fix_grouping(((a0) == 0x103228e6u ? 1u : (a0) == 0x103228e7u ? 2u : (a0) == 0x103228ebu ? 3u : (a0) == 0x103228efu ? 4u : (a0) == 0x103228f3u ? 5u : (a0) == 0x103228f4u ? 6u : (a0) == 0x103228fau ? 7u : (a0) == 0x103228fbu ? 8u : (a0) == 0x103228fcu ? 9u : (a0) == 0x10322900u ? 10u : (a0) == 0x10322902u ? 11u : (a0) == 0x10322911u ? 12u : 0u), (struct o_10064440_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))
+#define fix_grouping(a0, a1, a2, a3, a4, a5, a6, a7, a8) fix_grouping(((a0) == 0x103228e6u ? 1u : (a0) == 0x103228e7u ? 2u : (a0) == 0x103228ebu ? 3u : (a0) == 0x103228efu ? 4u : (a0) == 0x103228f3u ? 5u : (a0) == 0x103228f4u ? 6u : (a0) == 0x103228fau ? 7u : (a0) == 0x103228fbu ? 8u : (a0) == 0x103228fcu ? 9u : (a0) == 0x10322900u ? 10u : (a0) == 0x10322902u ? 11u : (a0) == 0x10322911u ? 12u : 0u), (struct o_10067de0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10004f10_18 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8))

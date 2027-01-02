@@ -2,39 +2,28 @@
 #define XI_TYPED
 #include "CBaseRenderer_dtor_1025e3a0.h"
 #include "CAMEvent_dtor_10265bb0.h"
+#include "CBaseFilter_dtor_102612f0.h"
 #include "CBaseRenderer_ClearPendingSample_1025f310.h"
 #include "CBaseRenderer_StopStreaming_1025f660.h"
 
-/* not converted yet: CBaseFilter_dtor */
-#ifdef XI_JUDGE32
-#include "CBaseFilter_dtor_102612f0.h"
-#ifdef XI_STACK
-#define CBaseFilter_dtor(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (CBaseFilter_dtor)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#else
-#define CBaseFilter_dtor(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (CBaseFilter_dtor)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
-#endif
-#else
-extern void CBaseFilter_dtor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#define CBaseFilter_dtor(sp, ...) (CBaseFilter_dtor)(__VA_ARGS__)
-#endif
-void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10010020_4 *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10005a40_v6732 *in_fs_base, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-24)))
 #define l_14 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-20)))
-#define l_10 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-8)))
+#define l_10 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-8)))
 #define l_4 (*(struct o_100013c0_t3 *)(uintptr_t)(xi_my + (-4)))
 #else
-    struct o_10010020_4 l_1c;
+    struct o_10005a40_v6732 l_1c;
     struct o_100013c0_t3 l_18;
     struct o_100013c0_t3 l_14;
-    struct o_10010020_4 l_10;
-    struct o_10010020_4 l_c;
-    struct o_10010020_4 l_8;
+    struct o_10005a40_v6732 l_10;
+    struct o_10005a40_v6732 l_c;
+    struct o_10005a40_v6732 l_8;
     struct o_100013c0_t3 l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
@@ -76,7 +65,7 @@ void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_
     l_14.f_0 = in_esi;
     l_18.f_0 = in_edi;
     l_10.f_0 = (uintptr_t)self;
-    self->f_0 = (struct o_10026c70_v26 *)(&g_10340478);
+    self->f_0 = (struct o_100224d0_v1167 *)(&g_10340478);
     self->f_c = (uintptr_t)c_1034043c;
     self->f_10 = (uintptr_t)c_10340428;
     l_4.f_0 = 6u;
@@ -133,26 +122,25 @@ void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_
     *out_edx = (uintptr_t)(&self->p_7c);
     t15 = XI_CALL_AT(-24, (uintptr_t)t10, 0x12u, (uintptr_t)0u, (uintptr_t)t14, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_7c));
     t16 = (*out_edx);
-    CAMEvent_dtor((struct o_10002780_0 *)(&self->p_5c));
+    CAMEvent_dtor((uintptr_t *)(&self->p_5c));
     t17 = 0u;
     t18 = (*out_edx);
-    CAMEvent_dtor((struct o_10002780_0 *)(&self->p_58));
+    CAMEvent_dtor((uintptr_t *)(&self->p_58));
     t19 = 0u;
     t20 = (*out_edx);
-    CAMEvent_dtor((struct o_10002780_0 *)(&self->p_54));
+    CAMEvent_dtor((uintptr_t *)(&self->p_54));
     t21 = 0u;
     t22 = (*out_edx);
     l_4.f_0 = 0xffffffffu;
     {
         pnx_callee_eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
-        (CBaseFilter_dtor(-28, 0x0u, (uintptr_t)self, t22, reg_esi, (uintptr_t)in_fs_base, reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi), pnx_callee_eax);
+        ((XI_AT(-28) CBaseFilter_dtor(0u, (struct o_102612f0_1 *)self, t22, reg_esi, in_fs_base, (struct o_102612f0_1 *)reg_esi, &pnx_callee_eax, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     }
     t23 = l_c.f_0;
     in_fs_base->f_0 = t23;
     return;
 }
 
-#undef CBaseFilter_dtor
 #undef l_10
 #undef l_14
 #undef l_18
@@ -162,4 +150,4 @@ void CBaseRenderer_dtor(struct o_1025e3a0_0 *self, uint32_t in_edi, uint32_t in_
 #undef l_c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CBaseRenderer_dtor((struct o_1025e3a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10010020_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))
+#define CBaseRenderer_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CBaseRenderer_dtor((struct o_1025e3a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_10005a40_v6732 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

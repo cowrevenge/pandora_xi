@@ -83,7 +83,7 @@ uintptr_t recv_0x03A_magicschedulor(uint32_t pnx_entry, struct o_1009d9d0_1 *arg
     uintptr_t t60;
     uintptr_t t61;
     uint32_t t62;
-    struct o_1009d9d0_v406 *t63;
+    struct o_10057fb0_v24128 *t63;
     uintptr_t t64;
     uintptr_t t65;
     uintptr_t t7;
@@ -895,7 +895,7 @@ E_1009da65:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009da6f:;
 E_1009da6f:;
-    t11 = ((struct o_10087480_v148 *)ecx)->f_120;
+    t11 = ((struct o_10084a80_v2 *)ecx)->f_120;
     if ((t11 >> 9u) & 1u)
     {
         ebp = t11;
@@ -911,7 +911,7 @@ E_1009da7f:;
     return (uint32_t)eax & 0xffffff00u;
 L_1009da89:;
 E_1009da89:;
-    t12 = ((struct o_10087480_v148 *)eax)->f_120;
+    t12 = ((struct o_10084a80_v2 *)eax)->f_120;
     if ((t12 >> 9u) & 1u)
     {
         edi = t12;
@@ -1011,12 +1011,12 @@ L_1009db27:;
 E_1009db27:;
     if (arg3->f_12 > 0xcu)
     {
-        eax = ((struct o_1008f740_v11733 *)eax)->f_a0;
+        eax = ((struct o_1008b460_v2590 *)eax)->f_a0;
         edx = arg3->f_12;
         goto L_1009dcd5;
     }
-    eax = ((struct o_1008f740_v11733 *)eax)->f_a0;
-    ecx = ((struct o_1005e540_0 *)ecx)->f_a0;
+    eax = ((struct o_1008b460_v2590 *)eax)->f_a0;
+    ecx = ((struct o_1004e8d0_v14810 *)ecx)->f_a0;
     edx = arg3->f_12;
 E_1009db41:;
     switch ((uint32_t)edx)
@@ -1055,9 +1055,9 @@ L_1009db48:;
 E_1009db48:;
     t62 = arg3->f_10;
     *out_eax = t62;
-    *out_edx = (uintptr_t)(*((struct o_1009d9d0_v406 **)ecx));
-    t63 = *((struct o_1009d9d0_v406 **)ecx);
-    t64 = XI_CALL_AT(-24, (uintptr_t)t63->f_2c4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_1009d9d0_v406 **)ecx), (uintptr_t)0u, 5u, (uintptr_t)t62, (uintptr_t)eax, (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
+    *out_edx = (uintptr_t)(*((struct o_10057fb0_v24128 **)ecx));
+    t63 = *((struct o_10057fb0_v24128 **)ecx);
+    t64 = XI_CALL_AT(-24, (uintptr_t)t63->f_2c4, 0x12u, (uintptr_t)0u, (uintptr_t)((struct o_10057fb0_v24128 **)ecx), (uintptr_t)0u, 5u, (uintptr_t)t62, (uintptr_t)eax, (uintptr_t)0x6e69616du, (uintptr_t)0u, (uintptr_t)0u);
     t65 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

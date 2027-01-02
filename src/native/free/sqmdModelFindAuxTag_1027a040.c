@@ -20,11 +20,11 @@ uintptr_t sqmdModelFindAuxTag(void *self, struct o_10278010_v1395 *arg1, uintptr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_1c (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-28)))
-#define l_14 (*(struct o_10010020_4 *)(uintptr_t)(xi_my + (-20)))
+#define l_1c (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-28)))
+#define l_14 (*(struct o_10005a40_v6732 *)(uintptr_t)(xi_my + (-20)))
 #else
-    struct o_10010020_4 l_1c;
-    struct o_10010020_4 l_14;
+    struct o_10005a40_v6732 l_1c;
+    struct o_10005a40_v6732 l_14;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -97,7 +97,7 @@ L_1027a06a:;
     return 0u;
 L_1027a092:;
     *out_eax = eax;
-    t4 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)arg1, 4u, esi, (*out_eax), (*out_edx), (struct o_10001e70_v187 *)reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    t4 = (uintptr_t)sqmdModel_GetItemName(0u, (struct o_10279ad0_1 *)arg1, 4u, esi, (*out_eax), (*out_edx), (struct o_10001520_v178 *)reg_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     return t4;
 }
 

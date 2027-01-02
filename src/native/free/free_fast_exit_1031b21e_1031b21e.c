@@ -4,7 +4,7 @@
 
 uint32_t free_fast_exit_1031b21e(uint32_t pnx_entry, uint32_t in_eax, uint32_t machine_eax, uintptr_t *out_edx, uintptr_t *out_fcw)
 {
-    struct o_10015cb0_v964 l_4;
+    struct o_10008020_v122 l_4;
     uint32_t t1;
     switch (pnx_entry)
     {

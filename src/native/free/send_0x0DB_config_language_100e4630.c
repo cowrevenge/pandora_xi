@@ -1,52 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e4630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e4630 */
+#define XI_TYPED
 #include "send_0x0DB_config_language_100e4630.h"
 #include "enQueSet_100ddd20.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t send_0x0DB_config_language(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t send_0x0DB_config_language(uint32_t arg1, uintptr_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t reg_ebp = 0u;
-    uint32_t reg_edi = 0u;
-    uint32_t reg_edx = 0u;
-    uint32_t eax;
-    uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t reg_ebp = 0u;
+    uintptr_t reg_edi = 0u;
+    uintptr_t reg_edx = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100e464e;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+    eax = g_104dfd98;
     *out_eax = eax;
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u, reg_ebp, (*out_ecx), reg_edi, reg_edx, reg_edx, 0xdbu, &pnx_callee_eax, out_ecx, &reg_edx);
-    if (t1 != 0u)
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 1u, 1u, reg_ebp, (uintptr_t)((void *)(*out_ecx)), reg_edi, reg_edx, reg_edx, 0xdbu, &pnx_callee_eax, out_ecx, &reg_edx);
+    if (t1 != 0)
     {
         eax = t1;
         goto L_100e4651;
     }
     eax = t1;
-L_100e464e: ;
-    return eax & 0xffffff00u;
-L_100e4651: ;
-    xi_st32(XI_PTR(unsigned char *, eax + 4u), (uint32_t)(0u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2cfd8u));
-    t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(XI_PTR(unsigned char *, eax + 8u), (uint32_t)(t2));
-    t4 = xi_ld32(XI_PTR(unsigned char *, t3 + 0x2cfdcu));
-    xi_st32(XI_PTR(unsigned char *, eax + 0xcu), (uint32_t)(t4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, t3 + 0x2cfe0u));
-    xi_st8(XI_PTR(unsigned char *, eax + 5u), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax + 0x10u), (uint32_t)(t5));
-    xi_st8(XI_PTR(unsigned char *, eax + 6u), (uint8_t)((uint8_t)arg1));
-    xi_st32(XI_PTR(unsigned char *, eax + 0x24u), (uint32_t)(arg2));
+L_100e464e:;
+    return (uint32_t)eax & 0xffffff00u;
+L_100e4651:;
+    ((struct o_100e4630_v10 *)eax)->f_4_4 = 0u;
+    t2 = ((struct o_10014220_v6 *)g_104dfd98)->f_2cfd8_4;
+    t3 = g_104dfd98;
+    ((struct o_100e4630_v10 *)eax)->f_8 = t2;
+    t4 = ((struct o_10014220_v6 *)t3)->f_2cfdc;
+    ((struct o_100e4630_v10 *)eax)->f_c = t4;
+    t5 = ((struct o_10014220_v6 *)t3)->f_2cfe0;
+    ((struct o_100e4630_v10 *)eax)->f_5_1 = (uint8_t)0u;
+    ((struct o_100e4630_v10 *)eax)->f_10 = t5;
+    ((struct o_100e4630_v10 *)eax)->f_6_1 = (uint8_t)((uint8_t)arg1);
+    ((struct o_100e4630_v10 *)eax)->f_24 = arg2;
     *out_eax = eax;
-    t6 = enQueSet(eax, 0x28u, 0u, &reg_edx);
-    return (t6 & 0xffffff00u) | 1u;
+    t6 = enQueSet((struct o_100ddd20_0 *)eax, 0x28u, 0u, &reg_edx);
+    return ((uint32_t)t6 & 0xffffff00u) | 1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_0x0DB_config_language(a0, a1, a2, a3, a4) send_0x0DB_config_language((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

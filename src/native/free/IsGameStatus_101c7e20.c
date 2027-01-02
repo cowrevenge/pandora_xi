@@ -1,48 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c7e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c7e20 */
+#define XI_TYPED
 #include "IsGameStatus_101c7e20.h"
 
-void IsGameStatus(uint32_t *param_1, uint32_t *out_eax)
+void IsGameStatus(struct o_101c7e20_0 *param_1, uintptr_t *out_eax)
 {
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t uVar2;
-    int iVar3;
-    int iVar4;
-    uint32_t piVar5;
-    uint32_t puVar6;
-    uint32_t uVar7;
-    iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)));
-      iVar3 = 0;
-      if (0 < iVar1) {
-    piVar5 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u)));
-        do {
-          if (xi_ld32(XI_PTR(unsigned char *, piVar5) + (0)) == -2) {
-            *out_eax = (uint32_t)(iVar3); return;
-          }
-          iVar3 = iVar3 + 1;
-          piVar5 = piVar5 + 4u * (uint32_t)(1);
-        } while (iVar3 < iVar1);
-      }
-    puVar6 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u)));
-      iVar4 = 1;
-      iVar3 = 0;
-      uVar7 = xi_ld32(XI_PTR(unsigned char *, puVar6) + (0));
-      if (1 < iVar1) {
-        do {
-          puVar6 = puVar6 + 4u * (uint32_t)(1);
-          uVar2 = xi_ld32(XI_PTR(unsigned char *, puVar6) + (0));
-          if ((-1 < (int)uVar2) && (uVar2 < uVar7)) {
-            iVar3 = iVar4;
-            uVar7 = uVar2;
-          }
-          iVar4 = iVar4 + 1;
-        } while (iVar4 < iVar1);
-      }
-      *out_eax = (uint32_t)(iVar3); return;
-/* COW_LIFTED END */
+    uint32_t eax;
+    uintptr_t ebx;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    if (((int32_t)param_1->f_8) <= 0)
+    {
+        esi = param_1->f_8;
+        goto L_101c7e3b;
+    }
+    esi = param_1->f_8;
+    eax = 0u;
+    edx = (uintptr_t)param_1->f_10;
+L_101c7e2e:;
+    t1 = *((uint32_t *)edx);
+    if (t1 == 0xfffffffeu)
+    {
+        goto L_101c7e66;
+    }
+    if (((int32_t)(eax + 1u)) < ((int32_t)esi))
+    {
+        eax = eax + 1u;
+        edx = (uintptr_t)(((uint32_t *)edx) + (1));
+        goto L_101c7e2e;
+    }
+L_101c7e3b:;
+    if (((int32_t)esi) <= 1)
+    {
+        eax = 0u;
+    }
+    else
+    {
+        edx = (uintptr_t)param_1->f_10;
+        edi = param_1->f_10->a_0[0].f_0;
+        eax = 0u;
+        ecx = 1u;
+        ebx = (uint32_t)edx + 4u;
+    L_101c7e4f:;
+        if (((int32_t)(*((uintptr_t *)ebx))) >= 0)
+        {
+            edx = *((uintptr_t *)ebx);
+            if ((uint32_t)edx < (uint32_t)edi)
+            {
+                eax = ecx;
+                edi = edx;
+            }
+        }
+        if (((int32_t)(ecx + 1u)) < ((int32_t)esi))
+        {
+            ecx = ecx + 1u;
+            ebx = (uintptr_t)(((uintptr_t *)ebx) + (1));
+            goto L_101c7e4f;
+        }
+    }
+L_101c7e66:;
+    {
+        *out_eax = eax;
+        return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IsGameStatus(a0, a1) IsGameStatus((struct o_101c7e20_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "CYySoundElem_AppendToQueue_10036870.h"
 
-void CYySoundElem_AppendToQueue(struct o_10036870_v3 **param_1)
+void CYySoundElem_AppendToQueue(struct o_1000b460_v72 **param_1)
 {
     uint32_t eax;
-    struct o_10036870_v3 *ecx;
+    struct o_1000b460_v72 *ecx;
     uintptr_t t1;
     uintptr_t t2;
     if (param_1 != 0)
@@ -27,4 +27,4 @@ void CYySoundElem_AppendToQueue(struct o_10036870_v3 **param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYySoundElem_AppendToQueue(a0) CYySoundElem_AppendToQueue((struct o_10036870_v3 **)(uintptr_t)(a0))
+#define CYySoundElem_AppendToQueue(a0) CYySoundElem_AppendToQueue((struct o_1000b460_v72 **)(uintptr_t)(a0))

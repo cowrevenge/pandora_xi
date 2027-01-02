@@ -3,7 +3,7 @@
 #include "POL_STATUS_OnlineMessageModeGet_100f1980.h"
 #include "sqPlayOnlineSearchPolIdCheck_10310141.h"
 
-void POL_STATUS_OnlineMessageModeGet(uint32_t param_1, struct o_1000da80_t3 *param_2, uint32_t in_ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void POL_STATUS_OnlineMessageModeGet(uint32_t param_1, struct o_100033c0_v18 *param_2, uint32_t in_ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -27,4 +27,4 @@ void POL_STATUS_OnlineMessageModeGet(uint32_t param_1, struct o_1000da80_t3 *par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define POL_STATUS_OnlineMessageModeGet(a0, a1, a2, a3, a4, a5) POL_STATUS_OnlineMessageModeGet((a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define POL_STATUS_OnlineMessageModeGet(a0, a1, a2, a3, a4, a5) POL_STATUS_OnlineMessageModeGet((a0), (struct o_100033c0_v18 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

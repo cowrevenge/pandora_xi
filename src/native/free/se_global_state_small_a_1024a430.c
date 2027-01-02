@@ -7,9 +7,9 @@ void se_global_state_small_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *ou
     *out_edx = param_1;
     *out_edx = param_1;
     uintptr_t uVar1;
-    if (0 < (int32_t)param_1)
+    if (0 < param_1)
     {
-        uVar1 = g_106690c8;
+        uVar1 = *((uintptr_t *)&g_10668c78.a_0[0].p_450);
         do
         {
             if (((int32_t)((struct o_10246180_v4 *)uVar1)->f_c0) == param_1)
@@ -19,7 +19,7 @@ void se_global_state_small_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *ou
             }
             uVar1 = (uintptr_t)((((struct o_10246180_v4 *)uVar1) + (1)));
         }
-        while ((uint32_t)uVar1 < (uint32_t)(g_106690c8 + 0x1310));
+        while ((uint32_t)uVar1 < (uint32_t)((*((uintptr_t *)&g_10668c78.a_0[0].p_450)) + 0x1310));
     }
     *out_eax = 0;
     return;

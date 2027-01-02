@@ -16,12 +16,12 @@ uint32_t XiAtelBuff_DefSchedularCall(struct o_1008f250_0 *self, uint32_t in_edx,
     struct o_1008b060_v22 **t4;
     struct o_1008b060_v22 *t5;
     uintptr_t t6;
-    if ((((uint32_t)self->f_120 >> 8u) & 2u) != 0u)
+    if ((((uint32_t)self->a_0[2].f_30_4 >> 8u) & 2u) != 0u)
     {
-        eax = self->f_120;
+        eax = self->a_0[2].f_30_4;
         goto L_1008f25e;
     }
-    eax = self->f_120;
+    eax = self->a_0[2].f_30_4;
     return (uint32_t)eax & 0xffffff00u;
 L_1008f25e:;
     if (self->f_170 == 0x22u)

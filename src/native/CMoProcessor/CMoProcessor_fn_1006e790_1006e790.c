@@ -1,26 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006e790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006e790 */
+/* XI_BY(a, b): the distance in the 32-bit layout and in the 64-bit layout */
+#define XI_TYPED
 #include "CMoProcessor_fn_1006e790_1006e790.h"
 
-void CMoProcessor_fn_1006e790(struct CMoProcessor *self, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uintptr_t CMoProcessor_fn_1006e790(struct o_1006e790_0 *self, uintptr_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    XI_ENTER
+    double d1;
     double d2;
-    ;
-
-    d1 = xi_fr(pnx_fcw, cos((double)xi_as_f32(arg_0xc)));
-    self->field_0x8e4 = (float)((float)d1);
-;
-    self->field_0x8d0 = (float)((float)d1);
-;
-    d2 = xi_fr(pnx_fcw, sin((double)xi_as_f32(arg_0xc)));
-    arg_0xc = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8d0u);
-    self->field_0x8d4 = (float)((float)d2);
-;
-    self->field_0x8e0 = (float)((float)-d2);
-;
-    *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (32))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x8d0u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)))); return;
+    d1 = xi_fr(pnx_fcw, cos((double)xi_as_f32((uint32_t)arg_0xc)));
+    self->f_8e4 = (float)((float)d1);
+    self->f_8d0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, sin((double)xi_as_f32((uint32_t)arg_0xc)));
+    arg_0xc = (uintptr_t)(&self->f_8d0);
+    self->f_8d4 = (float)((float)d2);
+    self->f_8e0 = (float)((float)(-d2));
+    *out_edx = (uintptr_t)self->f_0;
+    return XI_CALL_AT(0, (uintptr_t)(*(uintptr_t *)((unsigned char *)(self->f_0) + XI_BY(0x20, 0x40))), 0x17u, (uintptr_t)(&self->f_8d0), (uintptr_t)self, (uintptr_t)self->f_0, 3u, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, (uintptr_t)arg_0xc);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_fn_1006e790(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a1) CMoProcessor_fn_1006e790((struct o_1006e790_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (a7), (a8))))

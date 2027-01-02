@@ -3,14 +3,8 @@
 #include "gcTrackingListReqSet_100f9360.h"
 #include "enQueSet_100ddd20.h"
 #include "gcTrackingEndSet_100f9430.h"
-
-/* not converted yet: gcZoneSendQueSearch */
-#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
-#else
-extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
-#endif
+
 uint32_t gcTrackingListReqSet(uint32_t pnx_entry, void *self, uint32_t in_df, uintptr_t in_eax, uint32_t in_edi, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -28,31 +22,31 @@ uint32_t gcTrackingListReqSet(uint32_t pnx_entry, void *self, uint32_t in_df, ui
         case 1:
             in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
-            edx = (uintptr_t)((struct o_100f9360_10 *)(*out_edx));
+            edx = (*out_edx);
             in_edi = machine_edi;
             goto E_100f936a;
         case 2:
             in_eax = (*out_eax);
             self = ((void *)(*out_ecx));
-            edx = (uintptr_t)((struct o_100f9360_10 *)(*out_edx));
+            edx = (*out_edx);
             in_edi = machine_edi;
             goto E_100f9373;
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)((struct o_100f9360_10 *)(*out_edx));
+            edx = (*out_edx);
             in_edi = machine_edi;
             goto E_100f9378;
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)((struct o_100f9360_10 *)(*out_edx));
+            edx = (*out_edx);
             in_edi = machine_edi;
             goto E_100f939c;
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uintptr_t)((struct o_100f9360_10 *)(*out_edx));
+            edx = (*out_edx);
             in_edi = machine_edi;
             goto E_100f939f;
         default:
@@ -87,7 +81,7 @@ E_100f9378:;
     *out_eax = (uint32_t)eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t1 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, reg_ebp, (*out_ecx), (*out_edi), (*out_edx), (*out_edx), 0xf4u, &pnx_callee_eax, out_ecx, out_edx, 0xf4u, 0u, 0u);
+    t1 = gcZoneSendQueSearch((*out_ecx), 0u, 0u, reg_ebp, (*out_ecx), (*out_edi), (*out_edx), (*out_edx), 0xf4u, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0)
@@ -104,14 +98,12 @@ E_100f939c:;
     return (uint32_t)eax & 0xffffff00u;
 L_100f939f:;
 E_100f939f:;
-    ((struct o_1000be50_v51 *)eax)->f_4 = 1u;
-    *out_eax = (uintptr_t)((struct o_1000be50_v51 *)eax);
-    t4 = enQueSet((struct o_100ddd20_0 *)((struct o_1000be50_v51 *)eax), 8u, 0u, out_edx);
+    ((struct o_1000d400_0 *)eax)->f_4 = 1u;
+    *out_eax = (uintptr_t)((struct o_1000d400_0 *)eax);
+    t4 = enQueSet((struct o_100ddd20_0 *)((struct o_1000d400_0 *)eax), 8u, 0u, out_edx);
     *out_edi = in_edi;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
 }
-
-#undef gcZoneSendQueSearch
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcTrackingListReqSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) gcTrackingListReqSet(((a0) == 0x100f936au ? 1u : (a0) == 0x100f9373u ? 2u : (a0) == 0x100f9378u ? 3u : (a0) == 0x100f939cu ? 4u : (a0) == 0x100f939fu ? 5u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

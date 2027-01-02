@@ -16,14 +16,14 @@ void png_global_state_routine(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t 
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    if (g_1066942c == 0)
+    if ((*((uint8_t **)&g_10668c78.a_0[0].p_7b4)) == 0)
     {
-        eax = (uintptr_t)g_1066942c;
+        eax = (uintptr_t)(*((uint8_t **)&g_10668c78.a_0[0].p_7b4));
         edx = in_edx;
     }
     else
     {
-        eax = (uintptr_t)g_1066942c;
+        eax = (uintptr_t)(*((uint8_t **)&g_10668c78.a_0[0].p_7b4));
         if (((uint8_t *)eax)[-1] == 0u)
         {
             ecx = (self & 0xffffff00u) | ((uint8_t *)eax)[-1];
@@ -38,9 +38,9 @@ void png_global_state_routine(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t 
         edx = in_edx;
     }
 L_10254456:;
-    g_1066942c = 0;
-    g_10669430 = 0u;
-    g_10669434 = 0u;
+    *((uint8_t **)&g_10668c78.a_0[0].p_7b4) = 0;
+    *((uint32_t *)&g_10668c78.a_0[0].p_7b8) = 0u;
+    *((uint32_t *)&g_10668c78.a_0[0].p_7bc) = 0u;
     *out_edx = edx;
     {
         *out_eax = eax;
