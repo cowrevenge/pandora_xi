@@ -89,6 +89,7 @@ L_100a28a2:;
     t19 = XI_CALL_AT(-4, (uintptr_t)t18->a_0[0].f_18_4, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)1u);
     t20 = (*out_edx);
     *out_edx = t20;
+    *out_eax = ((uintptr_t)((uint32_t)t19 & 0xffffff00u) | 1u);
     return ((uint32_t)t19 & 0xffffff00u) | 1u;
 L_100a2871:;
     *out_eax = eax;
@@ -153,6 +154,7 @@ L_100a289b:;
     goto L_100a28a2;
 L_100a28b5:;
     *out_edx = edx;
+    *out_eax = (uintptr_t)((uint32_t)eax & 0xffffff00u);
     return (uint32_t)eax & 0xffffff00u;
 }
 

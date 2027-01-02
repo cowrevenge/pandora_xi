@@ -98,6 +98,7 @@ E_1025aeec:;
     ((struct o_100c3200_0 *)esi)->f_8 = 8u;
     *out_eax = eax;
     *out_edx = edx;
+    *out_ecx = (uintptr_t)self;
     t5 = DmsgText_AppendNode((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_100c3200_0 *)esi), out_edx);
     t6 = ((struct o_1018a760_0 *)(*out_ecx));
     t7 = (*out_edx);

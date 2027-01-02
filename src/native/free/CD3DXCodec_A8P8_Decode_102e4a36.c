@@ -42,9 +42,9 @@ uintptr_t CD3DXCodec_A8P8_Decode(struct o_102e4a36_0 *self, uint32_t arg2, uint3
         esi = t6;
         edi = ((struct o_102e4a36_v21 *)edx);
         edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
+        ((struct o_102e4a36_v21 *)((uintptr_t)edi + 4u))->f_0 = ((struct o_10111f10_t3 *)((uintptr_t)esi + 4u))->f_0;
+        ((struct o_102e4a36_v21 *)((uintptr_t)edi + 8u))->f_0 = ((struct o_10111f10_t3 *)((uintptr_t)esi + 8u))->f_0;
+        ((struct o_102e4a36_v21 *)((uintptr_t)edi + 12u))->f_0 = ((struct o_10111f10_t3 *)((uintptr_t)esi + 12u))->f_0;
         t7 = ((struct o_100024f0_v27 *)eax)->f_1;
         arg_0xc = t7;
         t8 = arg_0x4;

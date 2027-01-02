@@ -28,7 +28,7 @@ uintptr_t menu_mp_mnnm_OnDrawCalc(struct x_menu_lnowin *self, uint32_t in_eax, u
     }
     *out_edx = in_edx;
     t1 = (XI_AT(-8) XiActorHandle_GetActor((struct o_10081550_0 *)(&g_1047d600), edx, 0u, &pnx_callee_eax, out_edx));
-    t2 = ((struct x_XiDateTime *)(*out_ecx));
+    t2 = ((struct x_XiDateTime *)(self));
     t3 = (*out_edx);
     if (t1 == 0)
     {

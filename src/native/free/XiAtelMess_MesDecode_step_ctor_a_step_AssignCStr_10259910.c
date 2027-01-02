@@ -81,7 +81,7 @@ E_10259924:;
     t4 = (*out_edx);
     ((struct o_102593b0_v23 *)esi)->f_0 = (uintptr_t)c_1033cec4;
     *out_edx = t4;
-    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_102593b0_v23 *)esi), out_edx);
+    t5 = DmsgText_Append((struct o_10259120_0 *)self, (struct o_100141c0_0 *)((struct o_102593b0_v23 *)esi), out_ecx);
     t6 = ((struct o_1018a760_0 *)(*out_ecx));
     t7 = (*out_edx);
     {
@@ -95,7 +95,7 @@ L_1025995d:;
 E_1025995d:;
     *out_eax = eax;
     *out_edx = edx;
-    t8 = DmsgText_Append((struct o_10259120_0 *)self, 0, out_edx);
+    t8 = DmsgText_Append((struct o_10259120_0 *)self, 0, out_ecx);
     t9 = ((struct o_1018a760_0 *)(*out_ecx));
     t10 = (*out_edx);
     {

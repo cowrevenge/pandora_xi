@@ -5,7 +5,7 @@
 void YkMyroom_GetFurnitureProperty(struct o_10028850_v110 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_ecx = param_2;
-    if (0xdff < param_2)
+    if (0xdff < (int32_t)param_2)
     {
         param_2 = param_2 + (-0xc00);
     }

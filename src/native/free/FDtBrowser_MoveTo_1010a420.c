@@ -14,7 +14,7 @@ uintptr_t FDtBrowser_MoveTo(struct o_1010a420_0 *self, uintptr_t arg1, uint32_t 
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = 0u;
     struct o_1010a420_v4 *ecx;
-    uintptr_t edx;
+    uintptr_t edx = in_edx;
     struct o_1000d400_0 *t1;
     uintptr_t t2;
     uint32_t t3;

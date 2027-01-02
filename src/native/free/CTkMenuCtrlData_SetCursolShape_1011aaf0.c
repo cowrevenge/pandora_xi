@@ -91,7 +91,7 @@ L_1011ab27:;
     l_14.f_0 = t7;
     *out_edx = t7;
     t8 = CTkMenuCursol_set_shape((struct o_10119f00_0 *)((struct o_1011aaf0_t3 *)ecx), t7, t6, t5, t6);
-    t9 = ((struct o_10117520_v686 *)(*out_ecx));
+    t9 = ((struct o_10117520_v686 *)ecx);
     t10 = (*out_edx);
     eax = t8;
     ecx = (uintptr_t)t9;

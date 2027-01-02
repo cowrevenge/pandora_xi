@@ -55,7 +55,7 @@ E_100613ec:;
     *out_eax = arg4;
     {
         reg_ecx = (uintptr_t)self;
-        t2 = (XI_AT(-16) YmSchedulerTask_GetCaster_b((*out_eax), &reg_ecx, out_edx));
+        t2 = (XI_AT(-16) YmSchedulerTask_GetCaster_b((uintptr_t)self, &reg_ecx, out_edx));
     }
     eax = (uintptr_t)t2;
 E_10061421:;

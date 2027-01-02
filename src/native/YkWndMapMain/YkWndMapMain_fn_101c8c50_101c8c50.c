@@ -7,7 +7,7 @@ void YkWndMapMain_fn_101c8c50(uintptr_t param_1, uintptr_t param_2, uintptr_t *o
     *out_ecx = param_1;
     uint32_t uVar1;
     uVar1 = 0xffffffff;
-    if (0 < (uint32_t)param_2)
+    if (0 < (int32_t)(uint32_t)param_2)
     {
         do
         {

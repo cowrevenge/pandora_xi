@@ -10,6 +10,7 @@ void XiEvent_CodeWaitEntityScheduler(uintptr_t *out_eax, uintptr_t *out_ecx, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (XI_AT(-12) XiEvent_CodeWAITSCHEDULOR((struct o_100b0380_0 *)((struct x_XiEvent *)(*out_ecx)), 0u, 0u, 0u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_ecx = (uintptr_t)(struct x_XiEvent *)(*out_ecx);
     return;
 }
 

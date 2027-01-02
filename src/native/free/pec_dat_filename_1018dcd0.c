@@ -33,7 +33,7 @@ uintptr_t pec_dat_filename(struct o_1018dcd0_0 *self, uint32_t in_df)
         ecx = (uintptr_t)g_10662db0;
         {
             l_24.f_0 = eax;
-            ((XI_AT(-44) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->p_8), 0x500u, (uintptr_t)c_1018dfd0, (uintptr_t)self, 1u, 2u, (uintptr_t)(&g_10377c80), reg_esi, &pnx_callee_eax, &reg_edx)), (uint32_t)pnx_callee_eax);
+            ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->p_8), 0x500u, (uintptr_t)c_1018dfd0, (uintptr_t)self, 1u, 2u, (uintptr_t)(&g_10377c80), reg_esi, &pnx_callee_eax, &reg_edx)), (uint32_t)pnx_callee_eax);
         }
     }
     return (uintptr_t)self;

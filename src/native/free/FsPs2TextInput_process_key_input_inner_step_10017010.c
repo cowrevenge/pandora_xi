@@ -14,7 +14,7 @@ void FsPs2TextInput_process_key_input_inner_step(uintptr_t in_edx, uintptr_t arg
     eax = g_10456a48;
     t1 = arg_0x8;
     arg_0x8 = t1;
-    XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)t1, (uintptr_t)in_edx);
+    XI_CALL_AT(0, (uintptr_t)eax, 0x18u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)t1, (uintptr_t)in_edx);
     return;
     return;
 L_10017023:;

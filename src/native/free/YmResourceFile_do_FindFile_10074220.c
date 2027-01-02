@@ -115,7 +115,7 @@ E_10074238:;
     *out_edx = (uint32_t)edx;
     {
         pnx_callee_eax = (*out_eax);
-        t1 = (YmResourceFile_FindFile(0u, &pnx_callee_eax), pnx_callee_eax);
+        t1 = (YmResourceFile_FindFile((uintptr_t)edx, &pnx_callee_eax), pnx_callee_eax);
     }
     t2 = (uint32_t)(*out_edx);
     if (t1 != t2)

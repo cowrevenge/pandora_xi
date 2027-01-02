@@ -23,7 +23,8 @@ uintptr_t D3DX_reset_input_controller(void *self, struct o_102f5e3b_1 *arg1, uin
     *out_eax = (uintptr_t)arg1->f_190;
     *out_edx = t3;
     t4 = arg1->f_190;
-    t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    XI_CALL_AT(-8, (uintptr_t)t4->f_0, 0x12u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t5 = (uint32_t)(*out_eax);
     t6 = (uint32_t)(*out_edx);
     arg1->f_8c = 0u;
     *out_edx = t6;

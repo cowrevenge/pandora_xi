@@ -8,7 +8,7 @@ uint32_t CD3DXCodec_ConvertFrom_eh_unwind(struct o_100083d0_v160 *ebp, uint32_t 
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t arg = 0u;
-    arg = ebp->f_10;
+    arg = *(const uint32_t *)((const unsigned char *)(ebp) - 0x10u);
     *out_eax = (XI_AT(-8) operator_delete(arg, out_eax, &pnx_callee_ecx));
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);

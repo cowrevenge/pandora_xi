@@ -17,7 +17,7 @@ void forward_to_YkBitmap_Free_stub(struct o_10010d20_v1456 *self, uintptr_t in_e
         pnx_callee_edi = reg_edi;
         reg_edx = in_edx;
         pnx_callee_esi = reg_esi;
-        (XI_AT(0) YkBitmap_YkBitmap_Free((struct o_1010c990_v323 *)self, in_eax, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
+        (XI_AT(0) YkBitmap_YkBitmap_Free((struct o_1010c990_v323 *)self, 0, &reg_ecx, &pnx_callee_edi, &reg_edx, &pnx_callee_esi));
     }
     return;
 }

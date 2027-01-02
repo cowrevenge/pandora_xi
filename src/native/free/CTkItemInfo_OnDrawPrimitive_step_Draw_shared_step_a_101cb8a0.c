@@ -37,7 +37,7 @@ L_101cb8c4:;
         pnx_callee_eax = reg_eax;
         t1 = (item_info_format_imbue_puzzle_line_shared_step_a(arg1, arg2, (uint8_t *)arg3, &pnx_callee_eax, &reg_ecx, out_edx), pnx_callee_eax);
     }
-    t2 = (*out_edx);
+    t2 = arg1;
     if (t1 == 0)
     {
         eax = t1;

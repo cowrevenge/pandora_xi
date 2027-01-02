@@ -13,6 +13,8 @@ void YkBitmap_YkBitmap_Free(struct o_1010c990_v323 *param_1, uintptr_t in_eax, u
     if (param_1->f_c != 0)
     {
         (XI_AT(-16) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
+        *out_ecx = pnx_callee_ecx;
+        *out_edx = in_eax;
         param_1->f_c = 0;
     }
     param_1->f_4 = 0;

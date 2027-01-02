@@ -196,7 +196,7 @@ E_100e8031:;
         *out_eax = (uint32_t)eax + 0x7f4u;
         *out_ecx = ecx;
         *out_edx = (uint32_t)eax + 0x800u;
-        t16 = (NetCellFont_AcquireIfFree(0xau, (uintptr_t)c_100f19d0, (uintptr_t)c_100f19f0, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx), (struct o_100e7a20_v7 *)0);
+        t16 = (NetCellFont_AcquireIfFree(0xau, (uintptr_t)c_100f19d0, (uintptr_t)c_100f19f0, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx), (struct o_100e7a20_v7 *)(*out_eax));
         t17 = (*out_ecx);
         t18 = (uint32_t)(*out_edx);
         ecx = t17;

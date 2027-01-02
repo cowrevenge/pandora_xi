@@ -45,7 +45,9 @@ struct o_1011e360_v74 *menu_choice_list_get_entry(struct o_10126670_0 *self, uin
         edi = eax;
     L_1012668b:;
         l_c.f_0 = (uintptr_t)(&arg_at_4);
-        CTkObList_GetNext((struct o_100016c0_v553 **)(&arg_at_4), (uintptr_t)(&arg_at_4), &reg_edx);
+        arg_at_4.f_0_4 = (uint32_t)arg_0x4;
+        CTkObList_GetNext((struct o_100016c0_v553 **)(uintptr_t)l_c.f_0, (uintptr_t)(&arg_at_4), &reg_edx);
+        arg_0x4 = (uintptr_t)arg_at_4.f_0_4;
         if (((uint32_t)edi) != 1u)
         {
             edi = ((uint32_t)edi) - 1u;

@@ -33,9 +33,9 @@ uintptr_t CD3DXCodec_P8_Decode(struct o_102e4a36_0 *self, uint32_t arg1, uint32_
         esi = &self->a_30[(int32_t)t1];
         edi = ((struct o_100283c0_v9 *)ebx);
         edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
-        edi->f_0 = esi->f_0;
+        *((uint32_t *)((uint8_t *)edi + (in_df ? -4 : 4))) = *((uint32_t *)((uint8_t *)esi + (in_df ? -4 : 4)));
+        *((uint32_t *)((uint8_t *)edi + (in_df ? -8 : 8))) = *((uint32_t *)((uint8_t *)esi + (in_df ? -8 : 8)));
+        *((uint32_t *)((uint8_t *)edi + (in_df ? -12 : 12))) = *((uint32_t *)((uint8_t *)esi + (in_df ? -12 : 12)));
         if ((uintptr_t)(((uint8_t *)eax) + (1)) < edx)
         {
             eax = (uintptr_t)(((uint8_t *)eax) + (1));

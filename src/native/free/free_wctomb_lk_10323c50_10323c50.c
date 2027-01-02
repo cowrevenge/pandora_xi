@@ -65,7 +65,7 @@ L_10323c5c:;
     *((uint8_t *)eax) = (uint8_t)((uint8_t)arg2);
     return 1u;
 L_10323c77:;
-    arg_0x4 = 0u;
+    arg_at_4.f_0_4 = 0u;
     l_8.f_0 = (uintptr_t)(&arg_at_4);
     l_c.f_0 = 0u;
     l_10.f_0 = g_103d023c;
@@ -88,7 +88,7 @@ L_10323c77:;
     eax = t1;
     ecx = t2;
     edx = t3;
-    if (((uint32_t)arg_0x4) == 0u)
+    if (arg_at_4.f_0_4 == 0u)
     {
         goto L_10323cb7;
     }

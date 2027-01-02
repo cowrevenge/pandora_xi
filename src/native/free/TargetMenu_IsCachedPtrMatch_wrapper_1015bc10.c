@@ -38,6 +38,9 @@ uintptr_t TargetMenu_IsCachedPtrMatch_wrapper(void *self, uintptr_t arg1, uint32
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
+    *out_eax = eax;
+    *out_ecx = ecx;
+    *out_edx = edx;
     t3 = (uint32_t)TargetMenu_IsCachedPtrMatch((struct o_1015b190_0 *)((struct o_1015b9e0_v113 *)ecx));
     t4 = (*out_ecx);
     t5 = (*out_edx);

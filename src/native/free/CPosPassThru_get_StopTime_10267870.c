@@ -59,7 +59,8 @@ uintptr_t CPosPassThru_get_StopTime(struct o_10267870_0 *arg1, uintptr_t arg2, u
         *out_eax = arg2;
         *out_edx = (uintptr_t)arg1->f_0;
         t4 = arg1->f_0;
-        t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+        XI_CALL_AT(-8, (uintptr_t)t4->f_28, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+        t5 = (uint32_t)(*out_eax);
         t6 = (*out_edx);
         l_c.f_0 = (uintptr_t)arg1;
         *out_edx = t6;

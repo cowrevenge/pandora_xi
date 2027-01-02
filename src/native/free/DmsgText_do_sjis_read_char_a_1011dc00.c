@@ -32,12 +32,12 @@ uint32_t DmsgText_do_sjis_read_char_a(uintptr_t in_edx, uintptr_t arg_0x8, uintp
     t3 = (*out_edx);
     ecx = t2;
     edx = t3;
-    if (((uint16_t)arg_0x8) < 0x61u)
+    if (((uint16_t)arg_at_8.tick_count) < 0x61u)
     {
-        eax = arg_0x8;
+        eax = arg_at_8.tick_count;
         goto L_1011dc30;
     }
-    eax = arg_0x8;
+    eax = arg_at_8.tick_count;
     if (((uint16_t)eax) > 0x7au)
     {
         goto L_1011dc30;

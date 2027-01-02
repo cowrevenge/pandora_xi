@@ -6648,7 +6648,6 @@ parameter,101c6ff0 album_photo_delete_files,in_df,uintptr_t,1,passed on or copie
 parameter,101c70d0 album_do_dtor,arg3,uintptr_t,1,passed on or copied as one
 parameter,101c7220 YkBitmap_YkBitmap_Free,in_eax,uintptr_t,1,passed on or copied as one
 parameter,101c7270 YkBitmap_ctor_alt,param_2,uintptr_t,1,passed on or copied as one
-parameter,101c72d0 forward_to_YkBitmap_Free_stub,in_eax,uintptr_t,1,passed on or copied as one
 parameter,101c72e0 YkBitmap_YkBitmap_read_user_file,arg1,uintptr_t,1,passed on or copied as one
 parameter,101c73d0 album_photo_write_and_remove_old,arg1,uintptr_t,1,passed on or copied as one
 parameter,101c7cb0 YkWndListItem_wraps_InitFourSlots_step_DrawSpriteAlphaTested,arg3,uintptr_t,1,passed on or copied as one

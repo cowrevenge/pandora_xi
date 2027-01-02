@@ -81,18 +81,18 @@ L_101a1aa6:;
         *out_edx = (uintptr_t)(&self->f_1dbc);
         {
             l_28.f_0 = 0u;
-            t3 = ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->f_1dbc), 4u, (uintptr_t)c_101a23d0, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa40), reg_esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+            t3 = ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)((struct o_1018d640_v6 *)ecx), (uintptr_t)(&self->f_1dbc), 4u, (uintptr_t)c_101a23d0, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa40), reg_esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
         }
         t4 = (uint32_t)(*out_edx);
         *out_edx = t4;
         {
             l_28.f_0 = 0u;
-            ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1dc6), 0x140u, (uintptr_t)c_101a2410, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa38), reg_esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
+            ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1dc6), 0x140u, (uintptr_t)c_101a2410, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa38), reg_esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
         }
         t5 = (uint32_t)(*out_edx);
         {
             l_28.f_0 = 0u;
-            ((XI_AT(-48) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1f06), 0x140u, (uintptr_t)c_101a2440, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa2c), reg_esi, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+            ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)g_10662db0, (uintptr_t)(&self->p_1f06), 0x140u, (uintptr_t)c_101a2440, (uintptr_t)self, 1u, 1u, (uintptr_t)(&g_1037aa2c), reg_esi, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
         }
     }
     self->f_21c4 = 0xffffffffu;

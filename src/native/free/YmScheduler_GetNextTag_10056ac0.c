@@ -10,7 +10,7 @@ struct x_menu_conf1 *YmScheduler_GetNextTag(struct o_10056ac0_0 *p)
         goto L_10056ad5;
     }
     eax = p->f_0_4;
-    return &p->a_0_1[(int32_t)((eax >> 6u) & 0x7cu)];
+    return (struct x_menu_conf1 *)((uint8_t *)p + ((eax >> 6u) & 0x7cu));
 L_10056ad5:;
     return 0;
 }

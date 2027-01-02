@@ -15,7 +15,8 @@ uintptr_t CBaseOutputPin_GetDeliveryBuffer(struct o_102631d0_0 *self, uint32_t a
     eax = self->f_98;
     *out_eax = (uintptr_t)eax;
     *out_edx = arg1;
-    t1 = XI_CALL_AT(0, (uintptr_t)(*eax)->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(*eax), (uintptr_t)0u, 5u, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
+    XI_CALL_AT(0, (uintptr_t)(*eax)->f_1c, 0x12u, (uintptr_t)0u, (uintptr_t)(*eax), (uintptr_t)0u, 5u, (uintptr_t)eax, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
+    t1 = (uint32_t)(*out_eax);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;

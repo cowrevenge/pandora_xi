@@ -31,7 +31,7 @@ uintptr_t cig_dat_filename(uint8_t *self, uint32_t in_edx, uintptr_t *out_edx)
         edx = t2;
         {
             l_20.f_0 = 0u;
-            ((XI_AT(-40) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)ecx, (uintptr_t)self, 1u, 0u, 0u, 1u, 3u, (uintptr_t)(&g_103862a0), reg_esi, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
+            ((XI_AT(-36) FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v((struct o_101b9ec0_0 *)ecx, (uintptr_t)self, 1u, 0u, 0u, 1u, 3u, (uintptr_t)(&g_103862a0), reg_esi, &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
         }
     }
     return (uintptr_t)self;

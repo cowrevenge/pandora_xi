@@ -21,7 +21,7 @@ uint32_t KzOSM_KzOSM_IsDistortion(struct o_100251a0_0 *self, uint32_t arg4, uint
     }
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    t4 = KzOSM_IsDistortion_noop_helper(reg_eax);
+    t4 = KzOSM_IsDistortion_noop_helper(t2);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;
