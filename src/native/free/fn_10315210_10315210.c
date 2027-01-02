@@ -390,7 +390,11 @@ E_10010315200:;
     l_4.f_0 = in_ebx;
     *out_ebx = (uint8_t)arg2;
     *out_edx = edx;
-    return XI_CALL_AT(0, (uintptr_t)c_10315200, 0x7u, (uintptr_t)(((uint32_t)((uint8_t)arg2)) << 8u), (uintptr_t)ecx, (uintptr_t)edx, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+    {
+        uintptr_t r = XI_CALL_AT(0, (uintptr_t)c_10315200, 0x7u, (uintptr_t)(((uint32_t)((uint8_t)arg2)) << 8u), (uintptr_t)ecx, (uintptr_t)edx, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+        *out_ebx = in_ebx;
+        return r;
+    }
 }
 
 #undef l_4

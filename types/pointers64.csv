@@ -439,8 +439,9 @@ field,o_10293040_0,f_50,?,1,passed on or copied as one
 field,o_10293620_4,f_8,?,1,passed on or copied as one
 field,o_10294500_0,f_38,?,1,passed on or copied as one
 field,o_10294520_0,f_38,?,1,passed on or copied as one
-field,o_102984f0_0,f_60,?,1,passed on or copied as one
-field,o_102984f0_0,f_e0,?,1,passed on or copied as one
+field,o_102984f0_0,f_18,?,1,passed on or copied as one
+field,o_102984f0_0,f_28,?,1,passed on or copied as one
+field,o_102984f0_0,f_38,?,1,passed on or copied as one
 field,o_1029a350_0,f_40,?,1,passed on or copied as one
 field,o_102ac4b0_1,f_48,?,1,passed on or copied as one
 field,o_102ac4b0_1,f_4c,?,1,passed on or copied as one
@@ -449,8 +450,8 @@ field,o_102ad010_0,f_140,?,1,passed on or copied as one
 field,o_102ad010_0,f_180,?,1,passed on or copied as one
 field,o_102ad010_0,f_190,?,1,passed on or copied as one
 field,o_102ad010_0,f_1a0,?,1,passed on or copied as one
-field,o_102b5400_0,f_130,?,1,passed on or copied as one
-field,o_102b5400_0,f_140,?,1,passed on or copied as one
+field,o_102b5400_0,f_4c,?,1,passed on or copied as one
+field,o_102b5400_0,f_50,?,1,passed on or copied as one
 field,o_102b5d60_0,f_130,?,1,passed on or copied as one
 field,o_102b5d60_0,f_140,?,1,passed on or copied as one
 field,o_102b6d90_0,f_4c,?,1,passed on or copied as one
@@ -5048,7 +5049,6 @@ parameter,101610c0 CTkPersonaMainSubB_OnCalc_step_reset_thunk_a,arg1,uintptr_t,1
 parameter,101610c0 CTkPersonaMainSubB_OnCalc_step_reset_thunk_a,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,101610c0 CTkPersonaMainSubB_OnCalc_step_reset_thunk_a,in_esi,uintptr_t,1,passed on or copied as one
 parameter,101611a0 menu_levmeri2_OnCreate_step_Init,in_esi,uintptr_t,1,passed on or copied as one
-parameter,10161200 menu_levmeri2_OnDestroy_step_free_buffers,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,arg_0x4,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_ebp,uintptr_t,1,passed on or copied as one
 parameter,10161250 MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step,in_edi,uintptr_t,1,passed on or copied as one
@@ -5732,7 +5732,6 @@ parameter,1019d3b0 FsKeyboardConfigMenu_do_mouse_wheel_mode_is_camera,in_sf,uint
 parameter,1019d3b0 FsKeyboardConfigMenu_do_mouse_wheel_mode_is_camera,in_zf,uint32_t,1,passed on or copied as one
 parameter,1019d5b0 CTkObject_dtor_wrapper,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019d6b0 FsKeyLayoutMenu_do_GetButtonLocate,in_fswx,uintptr_t,1,passed on or copied as one
-parameter,1019d790 FsShortcutConfigMenu_deleting_dtor,in_esi,uintptr_t,1,passed on or copied as one
 parameter,1019d920 FsShortcutConfigMenu_OnInitialUpdatePrimitive,in_df,uintptr_t,1,passed on or copied as one
 parameter,1019d920 FsShortcutConfigMenu_OnInitialUpdatePrimitive,in_fswx,uintptr_t,1,passed on or copied as one
 parameter,1019d920 FsShortcutConfigMenu_OnInitialUpdatePrimitive,in_of,uint32_t,1,passed on or copied as one
@@ -9835,6 +9834,8 @@ parameter,10298d50 sqrdTextureFindBump,in_esi,uintptr_t,1,passed on or copied as
 parameter,10298dc0 sqmdParseTextureTag_step_sqimImageNew,arg1,uintptr_t,1,passed on or copied as one
 parameter,10298e30 Texture_CreateEntry,arg1,uintptr_t,1,passed on or copied as one
 parameter,10298e30 Texture_CreateEntry,in_edi,uintptr_t,1,passed on or copied as one
+parameter,10299390 sqrdTextureDestroy_wrapper,arg_0x4,uintptr_t,1,passed on or copied as one
+parameter,10299390 sqrdTextureDestroy_wrapper,in_edx,uintptr_t,1,passed on or copied as one
 parameter,10299630 sqsdAniso_BakeOntoShape,arg2,uintptr_t,1,passed on or copied as one
 parameter,10299870 sqsdGlowNew,in_edi,uintptr_t,1,passed on or copied as one
 parameter,10299870 sqsdGlowNew,in_esi,uintptr_t,1,passed on or copied as one

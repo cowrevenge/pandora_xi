@@ -101,7 +101,8 @@ uintptr_t D3DXDecodeDXT1(struct o_10001520_v178 *arg1, uint32_t in_df, uint32_t 
         l_3c.f_0 = (float)((float)d10);
         d11 = xi_fr(pnx_fcw, ((double)l_48.f_0) - ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].f_4)->f_0));
         d12 = (double)g_1032a84c;
-        arg_0x8 = (float)((float)d11);
+        float arg_0x8_f;
+        arg_0x8_f = (float)(d11);
         d13 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d11 * d12) + ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].f_4)->f_0)));
         l_38.f_0 = (float)((float)d13);
         d14 = (double)((float)xi_fr(pnx_fcw, ((double)l_44.f_0) - ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].p_8)->f_0)));
@@ -114,7 +115,7 @@ uintptr_t D3DXDecodeDXT1(struct o_10001520_v178 *arg1, uint32_t in_df, uint32_t 
         l_30.f_0 = (float)((float)d17);
         d18 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d9 * ((double)g_1032b6d4)) + ((double)l_5c.f_0_4)));
         l_2c.f_0 = (float)((float)d18);
-        d19 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x8)) * ((double)g_1032b6d4)) + ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].f_4)->f_0)));
+        d19 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x8_f) * ((double)g_1032b6d4)) + ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].f_4)->f_0)));
         l_28.f_0 = (float)((float)d19);
         d20 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d14 * ((double)g_1032b6d4)) + ((double)((struct o_10005a40_v6653 *)&l_5c.a_0_16[0].p_8)->f_0)));
         l_24.f_0 = (float)((float)d20);

@@ -8,7 +8,7 @@ void sqsdAnisoDestroy(struct o_10005a40_v6732 *param_1, uintptr_t *out_eax, uint
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (XI_AT(-12) sqrdTextureDestroy_wrapper((uintptr_t)((struct o_10299310_2 *)(*out_eax)), (uintptr_t)((struct o_10299310_2 *)(*out_eax))));
+    *out_eax = (XI_AT(-12) sqrdTextureDestroy_wrapper((uintptr_t)((struct o_10299310_2 *)(param_1->f_0)), (uintptr_t)((struct o_10299310_2 *)(param_1->f_0))));
     *out_eax = (XI_AT(-24) sqMemFree(param_1->f_0, (uintptr_t)(&g_103bbf60), 0x3b, 0u, out_eax, &pnx_callee_ecx, out_edx));
     param_1->f_0 = 0;
     return;

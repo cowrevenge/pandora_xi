@@ -32,13 +32,13 @@ uintptr_t FDtCheckInFieldCB(uintptr_t arg4, uintptr_t in_edx, uintptr_t *out_edx
     t3 = (XI_AT(-8) GNString__copyData((struct o_101092c0_0 *)arg4, (struct o_10001520_v178 *)(&g_1034f488), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     t4 = (*out_edx);
     *out_edx = t4;
-    return eax;
+    return pnx_callee_eax;
 L_10114dd9:;
     *out_edx = edx;
     t5 = (XI_AT(-8) GNString__copyData((struct o_101092c0_0 *)arg4, (struct o_10001520_v178 *)(&g_10357d7c), 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
-    return eax;
+    return pnx_callee_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

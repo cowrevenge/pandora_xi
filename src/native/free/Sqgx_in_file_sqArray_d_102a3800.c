@@ -7,7 +7,7 @@ void Sqgx_in_file_sqArray_d(struct o_10005a40_v6463 *param_1, uintptr_t *out_eax
 {
     XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uintptr_t)param_1->f_20;
     if (param_1->f_20 != 0)
     {
         (XI_AT(-16) sqMemFree((*out_eax), (uintptr_t)(&g_103bd72c), 60u, 0u, out_eax, &pnx_callee_ecx, out_edx));

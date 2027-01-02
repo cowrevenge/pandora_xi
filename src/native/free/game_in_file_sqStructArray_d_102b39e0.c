@@ -10,6 +10,7 @@ void game_in_file_sqStructArray_d(struct o_10005a40_v6049 *param_1, uintptr_t *o
     *out_eax = (uintptr_t)param_1;
     if (param_1->f_24 != 0)
     {
+        *out_eax = (uintptr_t)param_1->f_24;
         (XI_AT(-16) sqMemFree((*out_eax), (uintptr_t)(&g_103bfe40), 99u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     return;

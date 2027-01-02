@@ -68,10 +68,10 @@ void MenuPanels_SetTargetValuesWithCallback(uintptr_t in_ebx, uintptr_t in_edi, 
     l_10.f_0 = 1u;
     l_14.f_0 = (uintptr_t)(&arg_at_4);
     t2 = g_1057876c;
-    arg_0x4 = ((uint32_t)arg_0x4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
-    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)((uint8_t)ebx))) << 8);
-    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
-    arg_0x4 = (((uint32_t)arg_0x4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
+    arg_at_4.f_0_4 = ((uint32_t)arg_at_4.f_0_4 & (~(0xffu << 0))) | (((uint32_t)((uint8_t)1u)) << 0);
+    arg_at_4.f_0_4 = (((uint32_t)arg_at_4.f_0_4) & (~(0xffu << 8))) | (((uint32_t)((uint8_t)((uint8_t)ebx))) << 8);
+    arg_at_4.f_0_4 = (((uint32_t)arg_at_4.f_0_4) & (~(0xffu << 16))) | (((uint32_t)((uint8_t)0u)) << 16);
+    arg_at_4.f_0_4 = (((uint32_t)arg_at_4.f_0_4) & (~(0xffu << 24))) | (((uint32_t)((uint8_t)1u)) << 24);
     *out_eax = 1u;
     *out_edx = (uintptr_t)(&arg_at_4);
     t3 = CTkInputCtrl_fn_10157780((struct o_10157780_0 *)t2, (uint32_t *)(&arg_at_4), 1u);

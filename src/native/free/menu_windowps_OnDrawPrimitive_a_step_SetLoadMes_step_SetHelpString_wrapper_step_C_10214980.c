@@ -186,7 +186,7 @@ L_10214ac0:;
     l_20.f_0 = (uintptr_t)(&l_8);
     t8 = ((uint32_t)((int16_t)((struct o_10214980_1 *)arg4)->f_2)) + (((struct o_10214980_1 *)arg4)->f_a >> 1u);
     l_4.f_0 = t8;
-    t9 = (XI_AT(-36) CTkMouse_CTkMouse_SetMousePoint((struct o_10124700_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)), (uintptr_t)(&l_8), 0u, edi, in_esi, 0u, (uintptr_t)(&l_8), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t9 = (XI_AT(-36) CTkMouse_CTkMouse_SetMousePoint((struct o_10124700_0 *)(*((uintptr_t *)&g_104e1958.a_0[0].p_3f4)), (uintptr_t)(&l_8), 0u, edx, in_esi, 0u, (uintptr_t)(&l_8), 0u, pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     self->f_178_1 = (uint8_t)0u;
     return ((uint32_t)t9 & 0xffff0000u) | 1u;
 L_10214b1d:;

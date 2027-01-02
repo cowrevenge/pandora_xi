@@ -31,14 +31,14 @@ void D3DXMatrixOrthoOffCenterRH(uintptr_t arg_0x4, float arg_0x8, float arg_0xc,
     t3->f_20 = (float)((float)0.0);
     t3->f_24 = (float)((float)0.0);
     d7 = xi_fr(pnx_fcw, d6 / xi_fr(pnx_fcw, ((double)arg_0x18) - ((double)arg_0x1c)));
-    arg_0x4 = (float)((float)d7);
+    arg_0x4 = (uintptr_t)xi_as_u32((float)d7);
     t3->f_28 = (float)((float)d7);
     t3->f_2c = (float)((float)0.0);
     d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x8) + ((double)arg_0xc)) * d2);
     t3->f_30 = (float)((float)(-d8));
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x10) + ((double)arg_0x14)) * d1);
     t3->f_34 = (float)((float)(-d9));
-    d10 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)arg_0x18));
+    d10 = xi_fr(pnx_fcw, ((double)xi_as_f32((uint32_t)arg_0x4)) * ((double)arg_0x18));
     t3->f_38 = (float)((float)d10);
     t3->f_3c = (float)((float)1.0);
     return;

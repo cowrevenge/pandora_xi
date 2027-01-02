@@ -71,12 +71,11 @@ L_1015955d:;
         ecx = ((uint32_t)ecx & 0xffffff00u) | (((struct o_10159540_v36 *)((struct o_10159540_0 *)param_1)->f_c)->f_b2_1 & 2u);
         goto L_10159579;
     }
-    eax = ((struct o_10159540_0 *)param_1)->f_c;
-    *out_esi = in_esi;
-    {
-        *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
-        return;
-    }
+        *out_esi = in_esi;
+        {
+            *out_eax = ((uint32_t)eax & 0xffffff00u) | 1u;
+            return;
+        }
 L_10159579:;
     *out_edx = edx;
     t4 = menu_fulllog_fn_101cc4f0();

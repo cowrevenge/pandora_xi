@@ -39,7 +39,7 @@ L_1021c01d:;
     if (ebx != 1u)
     {
         ebx = ebx - 1u;
-        esi = (uintptr_t)((((struct o_1021c010_v10 *)esi) + (1)));
+        esi = (uintptr_t)((uintptr_t)esi + 0x18u);
         goto L_1021c01d;
     }
     param_1->f_4 = (uint8_t)0u;

@@ -19,13 +19,13 @@ uint32_t YkCommon_DrawFractionItem1A_wrapper(struct o_100446a0_v319 *param_1, ui
     uint32_t t3;
     t1 = param_1->f_1c;
     reg_eax = t1;
-    *out_edx = param_2 + 8u;
+    *out_edx = param_2;
     {
         l_8.f_0 = t1;
         (XI_AT(-20) YkCommon_DrawFractionItem1A((void *)(&param_3->p_9), 0u, param_2 + 8u, (uintptr_t)(&param_3->p_9), out_ecx));
         t2 = 0u;
     }
-    t3 = (uint32_t)(*out_edx);
+    t3 = 0u;
     eax = t2;
     edx = t3;
     *out_edx = edx;

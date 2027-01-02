@@ -237,7 +237,7 @@ E_1024fef2:;
             E_1024ff27:;
                 l_20.f_0 = (uintptr_t)(&l_10);
                 l_24.f_0 = (uintptr_t)((struct o_1024fee0_v99 *)esi);
-                t5 = arg_0x4;
+                t5 = arg_at_4.f_0;
                 ((struct o_1024fee0_v99 *)esi)->f_3c = t5;
                 (XI_AT(-40) StAvatar_GetOffset((struct o_1024ff70_0 *)((struct o_1024fee0_v99 *)esi), (struct o_10003890_v392 *)(&l_10), (*out_edx), pnx_callee_st, &pnx_callee_top, 0x27fu, &pnx_callee_eax, out_ecx, out_edx));
             E_1024ff39:;

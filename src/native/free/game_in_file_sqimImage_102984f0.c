@@ -9,15 +9,15 @@ void game_in_file_sqimImage(struct o_102984f0_0 *param_1, uintptr_t *out_eax, ui
     uintptr_t pnx_callee_ecx = 0u;
     if ((param_1->f_28 != 0) && ((param_1->f_14 & 1) == 0))
     {
-        *out_eax = (XI_AT(-20) sqMemFree((*out_eax), (uintptr_t)(&g_103bbc70), 40u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_28, (uintptr_t)(&g_103bbc70), 40u, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     if (param_1->f_38 != 0)
     {
-        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_e0, (uintptr_t)(&g_103bbc70), 0x2a, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_38, (uintptr_t)(&g_103bbc70), 0x2a, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     if (param_1->f_18 != 0)
     {
-        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_60, (uintptr_t)(&g_103bbc70), 0x2c, 0u, out_eax, &pnx_callee_ecx, out_edx));
+        *out_eax = (XI_AT(-20) sqMemFree(param_1->f_18, (uintptr_t)(&g_103bbc70), 0x2c, 0u, out_eax, &pnx_callee_ecx, out_edx));
     }
     return;
 }

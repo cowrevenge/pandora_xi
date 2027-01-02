@@ -29,7 +29,7 @@ uint32_t fn_10323fda(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_eb
     uint32_t t8;
     uintptr_t t9;
     *out_edx = in_edx;
-    t1 = XI_CALL_AT(0, (uintptr_t)g_10329198, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_109f8410));
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329198, 0x12u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)0u, 1u, (uintptr_t)(&g_109f8410));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (g_109f840c == 0u)
@@ -48,7 +48,7 @@ uint32_t fn_10323fda(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_eb
         edi = g_10329194;
         *out_eax = eax;
         *out_edx = edx;
-        t4 = XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_109f8410));
+        t4 = XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&g_109f8410));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         t7 = (uint32_t)(XI_AT(-32) free_lock_1031d016(0u, (void *)t5, 0x13u, in_ebp, ebx, edi, t6, in_esi, edi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
@@ -68,7 +68,7 @@ uint32_t fn_10323fda(void *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_eb
         eax = t10;
         ecx = t11;
         edx = t12;
-        *out_eax = XI_CALL_AT(-16, (uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_109f8410));
+        *out_eax = XI_CALL_AT(-16, (uintptr_t)edi, 0x12u, (uintptr_t)0u, (uintptr_t)ecx, (uintptr_t)0u, 1u, (uintptr_t)(&g_109f8410));
     }
     else
     {
